@@ -221,6 +221,35 @@ def save(known):
             w.writerow(r)
 
 
+BRANCH = os.environ.get("DRAFTS_BRANCH", "claude/awesome-rubin-dvstz2")
+REPO = os.path.dirname(os.path.abspath(__file__))
+
+
+def git_checkpoint(msg):
+    """Commit data/ and push to BRANCH. Best effort: never raises, never force-pushes."""
+    import subprocess
+    def run(*cmd):
+        return subprocess.run(["git", "-C", REPO, *cmd], capture_output=True, text=True, timeout=300)
+    try:
+        run("add", "data")
+        if run("diff", "--cached", "--quiet").returncode == 0:
+            return
+        run("commit", "-q", "-m", msg)
+        for attempt in range(4):
+            if run("pull", "--rebase", "-q", "origin", BRANCH).returncode != 0:
+                run("rebase", "--abort")
+                print("  checkpoint: rebase conflict, will retry later", file=sys.stderr)
+                return
+            r = run("push", "-q", "origin", f"HEAD:{BRANCH}")
+            if r.returncode == 0:
+                print("  checkpoint pushed", file=sys.stderr)
+                return
+            time.sleep(2 ** attempt * 3)
+        print("  checkpoint: push failed: " + r.stderr.strip()[-200:], file=sys.stderr)
+    except Exception as e:  # noqa: BLE001
+        print(f"  checkpoint failed: {e}", file=sys.stderr)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--since", default="2026-09-29", help="creation date cutoff (UTC, inclusive)")
@@ -229,34 +258,40 @@ def main():
                          "(0 = page all the way back to --since)")
     ap.add_argument("--backfill", type=int, default=40,
                     help="max older records per run to fill in submitted_at/disclosed_at")
+    ap.add_argument("--max-minutes", type=float, default=0,
+                    help="stop gracefully after this long (0 = no limit); progress is saved")
+    ap.add_argument("--push-every-minutes", type=float, default=0,
+                    help="commit and push data/ to the branch this often (0 = never)")
     a = ap.parse_args()
     os.makedirs(DATA, exist_ok=True)
     path = os.path.join(DATA, "drafts.json")
     known = json.load(open(path)) if os.path.exists(path) else {}
     stamp = lambda: time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    t0 = time.time()
+    last_push = [t0]
+    over = lambda: bool(a.max_minutes) and time.time() - t0 > a.max_minutes * 60
 
-    # 1) refresh status of known drafts, 50 per request (deleted drafts stay deleted)
-    live = [r for r in known.values() if r.get("status") != "deleted"]
-    states = page_states([r.get("current_title", r["title"]) for r in live])
-    for rec in live:
-        t = rec.get("current_title", rec["title"])
-        rec.update(resolve_status(rec, states.get(t)))
-        rec["status_checked"] = stamp()
-    save(known)
-    print(f"refreshed {len(live)} known drafts", file=sys.stderr)
+    def checkpoint(force=False):
+        save(known)
+        if a.push_every_minutes and (force or time.time() - last_push[0] > a.push_every_minutes * 60):
+            git_checkpoint("Scheduled collection checkpoint")
+            last_push[0] = time.time()
 
-    # 2) discover new drafts: search results arrive newest-created first, content included
+    # 1) discover new drafts first (they are the ones that may vanish): search results arrive
+    #    newest-created first with content included, so one request covers 50 pages
     claimed = {r.get("current_title") for r in known.values()} | set(known)
     horizon = ""
     if a.lookback_days:
         horizon = time.strftime("%Y-%m-%d", time.gmtime(time.time() - a.lookback_days * 86400))
     cont, done, new = {}, False, 0
-    while not done:
+    while not done and not over():
         d = api(action="query", generator="search", gsrsearch=f'insource:"{PHRASE}"',
                 gsrnamespace="0|118", gsrlimit=50, gsrsort="create_timestamp_desc",
                 prop="info|revisions", rvprop="content", rvslots="main", **cont)
         pages = sorted(d.get("query", {}).get("pages", []), key=lambda p: p.get("index", 0))
         for p in pages:
+            if over():
+                break
             title = p["title"]
             if title in claimed:
                 rec = known.get(title)
@@ -281,29 +316,56 @@ def main():
                    "submitted_at": hi["submitted_at"], "disclosed_at": hi["disclosed_at"],
                    "history_checked": stamp(), "first_seen": stamp()}
             rec.update(resolve_status(rec, st))
+            rec["status_checked"] = stamp()
             known[title] = rec
             claimed.add(title)
             new += 1
             print("+", title, rec["status"], file=sys.stderr)
-            save(known)
+            checkpoint()
         if "continue" not in d:
             break
         cont = d["continue"]
+    checkpoint()
+    print(f"discovery done: {new} new" + (" (time budget hit)" if over() else ""), file=sys.stderr)
+
+    # 2) refresh status of known drafts, least recently checked first, 50 per request.
+    #    A run that runs out of time resumes where it left off next time.
+    live = sorted((r for r in known.values() if r.get("status") != "deleted"),
+                  key=lambda r: r.get("status_checked", ""))
+    refreshed = 0
+    for i in range(0, len(live), 50):
+        if over():
+            break
+        chunk = live[i:i + 50]
+        states = page_states([r.get("current_title", r["title"]) for r in chunk])
+        for rec in chunk:
+            if over():
+                break
+            rec.update(resolve_status(rec, states.get(rec.get("current_title", rec["title"]))))
+            rec["status_checked"] = stamp()
+            refreshed += 1
+        checkpoint()
+    print(f"refreshed {refreshed}/{len(live)} known drafts", file=sys.stderr)
 
     # 3) backfill submission/disclosure times for older records, newest first, a few per run
     todo = sorted((r for r in known.values() if "history_checked" not in r),
                   key=lambda r: r["created"], reverse=True)[:a.backfill]
+    filled = 0
     for rec in todo:
+        if over():
+            break
         t = rec.get("current_title", rec["title"])
         hi = history_info(t) or history_info(rec["title"])
         rec["history_checked"] = stamp()
         if hi:
             rec["submitted_at"], rec["disclosed_at"] = hi["submitted_at"], hi["disclosed_at"]
-    if todo:
-        save(known)
+        filled += 1
+        if filled % 10 == 0:
+            checkpoint()
     left = sum("history_checked" not in r for r in known.values())
-    print(f"{new} new; {len(known)} drafts total; backfilled {len(todo)} ({left} left)", file=sys.stderr)
-    save(known)
+    print(f"{new} new; {len(known)} drafts total; backfilled {filled} ({left} left); "
+          f"{round((time.time() - t0) / 60)} min", file=sys.stderr)
+    checkpoint(force=True)
 
 
 if __name__ == "__main__":
