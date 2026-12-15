@@ -283,7 +283,7 @@ def main():
     horizon = ""
     if a.lookback_days:
         horizon = time.strftime("%Y-%m-%d", time.gmtime(time.time() - a.lookback_days * 86400))
-    cont, done, new = {}, False, 0
+    cont, done, new, stale_run = {}, False, 0, 0
     while not done and not over():
         d = api(action="query", generator="search", gsrsearch=f'insource:"{PHRASE}"',
                 gsrnamespace="0|118", gsrlimit=50, gsrsort="create_timestamp_desc",
@@ -295,10 +295,17 @@ def main():
             title = p["title"]
             if title in claimed:
                 rec = known.get(title)
+                # stop only after a long unbroken run of already-known drafts older than the
+                # horizon; one stray old record (a recreated or moved page) must not end the scan
                 if horizon and rec and rec["created"][:10] < horizon:
-                    done = True
-                    break
+                    stale_run += 1
+                    if stale_run >= 100:
+                        done = True
+                        break
+                else:
+                    stale_run = 0
                 continue
+            stale_run = 0
             st = _st(p)
             text = st["text"]
             i = " ".join(text.split()).lower().find(NORM)
