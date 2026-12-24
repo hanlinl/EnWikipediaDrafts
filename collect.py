@@ -23,7 +23,7 @@ _last = [0.0]
 def api(**params):
     params.update(format="json", formatversion="2", maxlag="5")
     url = API + "?" + urllib.parse.urlencode(params)
-    for attempt in range(12):
+    for attempt in range(20):
         wait = 1.0 - (time.time() - _last[0])  # polite pacing: ~1 request/sec
         if wait > 0:
             time.sleep(wait)
@@ -37,14 +37,14 @@ def api(**params):
                 continue
             return d
         except urllib.error.HTTPError as e:
-            if e.code not in (429, 503) or attempt == 11:
+            if e.code not in (429, 503) or attempt == 19:
                 raise
             ra = e.headers.get("Retry-After", "")
-            delay = max(int(ra) if ra.isdigit() else 0, 5) * (1 + attempt // 3)
+            delay = max(int(ra) if ra.isdigit() else 0, 5) * (1 + min(attempt, 8) // 3)
             print(f"  HTTP {e.code}; waiting {delay}s", file=sys.stderr)
             time.sleep(delay)
         except Exception:
-            if attempt == 11:
+            if attempt == 19:
                 raise
             time.sleep(min(2 ** attempt, 30))
 
