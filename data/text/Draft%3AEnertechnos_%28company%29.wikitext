@@ -1,0 +1,144 @@
+{{AfC submission|d|corp|u=MfaceyContributor|ns=118|decliner=S0091|declinets=20261102204127|reason2=ai|ts=20261102203125}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=See [[WP:Your first article]].  [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 20:41, 2 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Not Applicable</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:MfaceyContributor|MfaceyContributor]] ([[User talk:MfaceyContributor|talk]]) 20:31, 2 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:MfaceyContributor|MfaceyContributor]] ([[User talk:MfaceyContributor|talk]]) 18:49, 2 November 2026 (UTC)}}
+
+----
+
+{{Short description|This is a profile of the UK Company - Enertechnos Ltd - and its parent Enertechnos Holdings}}
+{{Draft topics|business-and-economics|technology}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox company
+| name          = Enertechnos Limited
+| type          = Private limited company
+| industry      = Electrical engineering, Power distribution
+| founded       = 2014
+| founder       = {{Unbulleted list | Dominic Quennell | Gareth O'Brien}}
+| headquarters  = London, United Kingdom
+| area_served   = Worldwide
+| key_people    = Dominic Quennell (CEO)
+| products      = Capacitive Transfer System (CTS) cable architecture
+| website       = {{URL|https://www.enertechnos.com/}}
+}}
+'''Enertechnos Limited''' is a British technology and electrical 
+engineering company that develops low-loss power transmission 
+infrastructure. The company is best known for commercialising the 
+'''Capacitive Transfer System (CTS)''', an alternative cable geometry 
+engineered to reduce reactive power losses and voltage drops within 
+electrical grids.
+== History and Origins ==
+=== Technology Genesis and Zero Loss Concepts (2004–2012) ===
+The underlying architecture of the Capacitive Transfer System (CTS)—
+alternatively described in early academic literature as a Charge Transfer 
+Cable (CTC)—combats inductive reactance within alternating current (AC) 
+power distribution systems via internal linear capacitance. The earliest 
+foundational geometry and physical parameters for this linear-capacitance 
+charge transfer structure were filed in UK and international patent 
+applications between 2004 and 2008 by British inventor Paul Lenworth 
+Mantock.
+
+These initial filings included foundational work on core cable parameters and alternative applications, 
+such as a buffer capacitor design filed under the World Intellectual 
+Property Organization (WIPO) and international registries, including 
+registrations MY141079A and MYPI20040120, {{cite patent | country=MY | 
+number=141079 | title=Buffer capacitor | status=grant | assignee=Paul 
+Lenworth Mantock | gdate=2010-03-15 | fdate=2004-01-16 | url=https://patentscope.wipo.int/search/en/detail.jsf?docId=MY87265882}} alongside early transmission frameworks under the UK Intellectual Property Office 
+(UKIPO) such as GB2349975A.{{cite patent | country=GB | number=2349975 | 
+title=Low resistance cable | status=application | assignee=Paul Lenworth 
+Mantock | pubdate=2000-11-15 | fdate=1999-05-14 | url=https://
+worldwide.espacenet.com/patent/search/family/010156948/publication/
+GB2349975A?q=GB2349975A}} Later design iterations expanded into zero-loss 
+multi-GW power cable infrastructure validated under international patent 
+families such as AU2009289054B2.{{cite patent | country=AU | 
+number=2009289054 | title=A charge transfer zero loss power and signal transmission cable | status=grant | assignee=Enertechnos Limited | gdate=2015-11-19 | fdate=2009-07-01 | url=https://worldwide.espacenet.com/
+patent/search/family/041049755/publication/AU2009289054B2?
+q=AU2009289054B2}}.
+
+In August 2010, Paul lenworth Mantock incorporated Zero Loss Concepts Limited (UK 
+Company No. 07351411) as the primary corporate incubator vehicle for the 
+technology. Corporate history published by Enertechnos acknowledges that 
+its primary intellectual property was acquired from an early incubator 
+company,{{cite web | title=About Enertechnos: Our Journey | url=https://www.enertechnos.com/ | publisher=Enertechnos Limited | 
+accessdate=2026-10-31}} which operated legally as Zero Loss Concepts 
+Limited until its dissolution on 31 January 2012.{{cite web | title=ZERO LOSS CONCEPTS LIMITED overview | url=https://find-and-update.company-information.service.gov.uk/company/07351411 | publisher=Companies House |accessdate=2026-10-31}}. 
+The foundational patents and early commercial strategy developed under Zero Loss Concepts formed the technical and 
+business baseline upon which the subsequent commercial operations were 
+established.
+=== Incorporation of Enertechnos and Academic Validation (2012–present) ===
+To transition the validated technology into a commercial framework, 
+Enertechnos Limited was incorporated on 18 August 2014 (Company No. 
+09178932) to serve as the primary operational and trading arm.{{cite web |title=ENERTECHNOS LIMITED overview | url=https://find-and-update.company-information.service.gov.uk/company/09178932 | publisher=Companies House | accessdate=2026-10-31}} 
+Five weeks later, on 25 September 2014, Enertechnos Holdings Limited was incorporated (Company No. 09235779) to establish a 
+parent holding structure to secure the underlying patent portfolio and manage corporate governance
+{{cite web | title=ENERTECHNOS HOLDINGS LIMITED overview | url=https://find-and-update.company-information.service.gov.uk/company/09235779 | publisher=Companies House | accessdate=2026-10-31}}.
+
+The corporate group was co-founded by Dominic Quennell and Gareth O'Brien to 
+scale and bring the low-loss cable technology to market {{cite web |title=Meet the Enertechnos Team | url=https://www.enertechnos.com/enertechnos-team/ | publisher=Enertechnos Limited | accessdate=2026-10-31}}. 
+
+Following the intellectual property transition from the incubator phase, 
+formal academic modeling and physical validation began in 2012. Project 
+collaborators engaged with Dr Mohamed Darwish, then head of the Power 
+Electronics group at Brunel University London, introducing the cable design 
+for evaluation. Under the guidance and oversight of Darwish, PhD researcher 
+Mansour Salehi-Moghadam performed the initial mathematical simulation, 
+computer modeling, and laboratory testing of the cable structure. This collaborative academic evaluation culminated in a peer-reviewed paper presented at the 47th International Universities Power Engineering 
+Conference (UPEC 2012), titled "A Charge Transfer Cable (CTC) 'an ultra-low 
+loss cable'". The paper formally credited Paul L. Mantock as the lead 
+author alongside M.S. Moghadam and Mohamed Darwish.{{cite conference | 
+last1=Mantock | first1=P. L. | last2=Moghadam | first2=M. S. | 
+last3=Darwish | first3=M. | title=A Charge Transfer Cable (CTC) 'an ultra low loss cable' | book-title=Proceedings of the 47th International Universities Power Engineering Conference (UPEC 2012) | publisher=Brunel University | year=2012 | url=https://bura.brunel.ac.uk/handle/2438/21111}} 
+Subsequent engineering iterations and commercial scaling were conducted by 
+Salehi-Moghadam following his integration into the Enertechnos engineering 
+department as a senior engineer.
+== Technology and Mechanism ==
+The primary solution developed by Enertechnos is the Capacitive Transfer 
+System (CTS) cable. The design counteracts the inductive reactance 
+generated by alternating current (AC) flow, reducing total cable impedance 
+and technical distribution losses. By mitigating voltage drop, an 
+identically sized CTS cable can expand the transmission range and capacity 
+of conventional cabling without increasing physical cross-sections. 
+Internal validation indicates that the design provides up to a 10% 
+reduction in power delivery losses, optimizing grid integration between 
+renewable generation facilities and end consumers.
+== Commercialisation and Expansion ==
+Enertechnos scales its intellectual property using a commercial licensing 
+model, delivering its topology to standard cable manufacturers who produce 
+the cables using conventional fabrication equipment. In 2018, the company 
+partnered with global cable manufacturer Tratos Group to trial and 
+manufacture the low-loss cables.{{cite web | title=Tratos joins forces to manufacture revolutionary energy loss cable | url=https://tratosgroup.com/news/tratos-joins-forces-to-manufacture-revolutionary-energy-loss-cable/ | publisher=Tratos Group | date=2018-04-12 | accessdate=2026-10-31}} In 2019,the firm received clean-tech sector validation, winning the Energy 
+Environmental Award at the Rushlight Awards.{{cite magazine | title=Enertechnos hailed as clean-tech industry leader |url=https://tradexnews.co.uk/wp-content/uploads/2019/08/415.pdf | magazine=Tradex News | date=2019-08-23 | page=6}}.
+National media features have highlighted the technology as an essential upgrade path for legacy grid distribution layouts to curb system-wide household inefficiencies.{{cite news |author=Money Desk |title=How electricity wastage costs us £100 each |url=https://www.thetimes.com/money/family-finances/article/how-electricity-wastage-costs-us-100-each-0872nx9b8 | work=The Times |
+date=2022-08-21 | accessdate=2026-10-31}}.
+In August 2024, the commercial footprint expanded globally following a development and licensing agreement signed with the 
+Riyadh Cables Group at the CIGRÉ Paris Session to deploy linear-capacitor cable topologies across electricity distribution networks in the Middle East.{{cite web | title=Riyadh Cables Group and Enertechnos Sign a Development & Licensing Agreement
+|url=https://www.enertechnos.com/news/press-releases/riyadh-cables-group-dla/ | publisher=Enertechnos Limited | date=2024-08-28 | accessdate=2026-10-31}} 
+=== Wireless Charging Sector ===
+To apply its linear-capacitor topology to the transportation and logistics 
+sectors, Enertechnos launched a dedicated subsidiary called Electric Green. 
+The brand commercialises bi-directional, wireless electric vehicle (EV) 
+charging infrastructure that leverages the CTS cable's capability to 
+deliver high-capacity power at high frequency over physical distance 
+without traditional plugging-in mechanisms or bulky depot furniture.{{cite web | title=Written evidence submitted by Enertechnos (POW0069) | url=https://committees.parliament.uk/writtenevidence/123683/pdf/ | publisher=UK Parliament Energy Security and Net Zero Committee | date=2023-08-15 | accessdate=2026-10-31}}.  
+
+In December 2023, Electric Green partnered with Royal Mail and Q Energy to 
+launch the "V2Geasy" pilot scheme, funded by the Department for Energy 
+Security and Net Zero and delivered by Innovate UK.{{cite web |title=Wireless-vehicle-to-grid fleet charging trial launched | url=https://www.gov.uk/government/news/innovate-uk-funds-revolutionary-wireless-ev-charging-trials | publisher=Innovate UK / Department for Energy Security and Net Zero | date=2023-12-05 | accessdate=2026-10-31}}.
+
+The project utilizes CTS-enabled groundpad induction arrays to support fleet charging 
+and vehicle-to-grid (V2G) power feedback capabilities. In March 2026, the 
+company signed a Memorandum of Understanding with heavy-duty automotive 
+manufacturer Shaanxi Automobile Group (SHACMAN) to develop vehicle-side and 
+ground-side wireless inductive charging programs for electric heavy goods 
+vehicles (eHGVs).{{cite web | title=Electric Green and SHACMAN sign MoU for wireless eHGV charging integration |url=https://www.enertechnos.com/news/electric-green-shacman-mou/ | publisher=Electric Green Limited | date=2026-03-11 | accessdate=2026-10-31}}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{Reflist}}
+[[:Category:Power electronics]]
+[[:Category:Electrical components]]
+[[:Category:British inventions]]

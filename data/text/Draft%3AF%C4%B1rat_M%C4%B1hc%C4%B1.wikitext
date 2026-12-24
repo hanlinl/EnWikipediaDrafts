@@ -1,0 +1,52 @@
+{{AfC submission|d|ai|u=Firatmihci|ns=118|decliner=Jishara|declinets=20261201225706|ts=20261001135806}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=That goes beyond NOLLM, unfortunately [[User:Jishara|Jishara (please ping upon response)]] ([[User talk:Jishara|talk]]) 22:57, 1 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The draft text was prepared with the help of an AI assistant (Claude), working only from the sources cited in it. Every source link, title, date and figure was opened and checked against the original article before submission.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Firatmihci|Firatmihci]] ([[User talk:Firatmihci|talk]]) 13:58, 1 October 2026 (UTC)}}
+
+----
+{{Short description|Turkish computational linguist and entrepreneur}}
+{{Draft topics|biography|internet-culture|media|stem}}
+{{AfC topic|blp}}
+
+'''Fırat Mıhcı''' is a Turkish computational linguist and entrepreneur. He is the founder of HumanizeMyAI, an AI writing platform operated by Mihci AI Studios LLC, and has published corpus studies on how vocabulary associated with large language models appears in human-written text.<ref name="techradar"/>
+
+== Career ==
+Mıhcı founded HumanizeMyAI, an AI writing platform operated by Mihci AI Studios LLC. In interviews he has described the product as built on a corpus of 2,590 essays containing more than five million words, and as part of a wider computational linguistics research program.<ref name="leaders"/>
+
+== Research ==
+=== Language model vocabulary in scientific writing ===
+In 2026 Mıhcı published a study of 18,989 scientific abstracts published between 2019 and 2026 in three academic fields. The study tracked words commonly associated with text produced by large language models, such as ''delve'', ''intricate'' and ''underscore'', and reported that their frequency rose in human-authored abstracts after the release of [[ChatGPT]] in some fields, while mathematics abstracts showed no statistically distinguishable change. Mıhcı presented the study as evidence of a blind spot in vocabulary-based [[Artificial intelligence content detection|AI text detection]].<ref name="techradar"/><ref name="rg-convergence"/>
+
+The findings were reported by ''[[TechRadar]]'' Pro,<ref name="techradar"/> whose article was republished by ''[[Yahoo! News|Yahoo Tech]]''<ref name="yahoo"/> and [[MSN]],<ref name="msn"/> and in several language editions of the South Korean technology outlet ''DigitalToday'',<ref name="digitaltoday"/><ref name="digitaltoday-cn"/> the Indonesian technology site ''Telset'',<ref name="telset"/> and the Turkish site ''FikirPilot''.<ref name="fikirpilot"/>
+
+=== Tourism review analysis in Alanya ===
+In June 2026 Mıhcı led an analysis of 12,222 online tourist reviews of [[Alanya]], carried out with a working group of the Alanya City Council. The results, which concerned visitor satisfaction and price-to-value perceptions, were reported by local media in Alanya.<ref name="sonalanya"/><ref name="haberibizden"/><ref name="megatv"/><ref name="gazetealanya"/>
+
+=== United Nations General Assembly speeches ===
+In September 2026 he released a study of 956 speeches from the [[General debate of the United Nations General Assembly|General Debate of the United Nations General Assembly]], comparing the frequency of ceremonial vocabulary before and after the release of ChatGPT.<ref name="rg-unga"/> A follow-up in October 2026 added the 2026 debate, reporting that the rate had peaked in 2025 and declined in 2026 while remaining above its pre-ChatGPT level.<ref name="unga-2026"/>
+
+== References ==
+{{reflist|refs=
+<ref name="techradar">{{cite web |title='The disguise becomes part of the answer key': Researchers find that AI is redefining what human writing means by self-correcting itself |url=https://www.techradar.com/pro/the-disguise-becomes-part-of-the-answer-key-researchers-find-that-ai-is-redefining-what-human-writing-means-by-self-correcting-itself |work=TechRadar Pro |date=1 September 2026 |access-date=29 September 2026}}</ref>
+<ref name="yahoo">{{cite web |title=AI vocabulary is creeping into research written under human names |url=https://tech.yahoo.com/ai/articles/ai-vocabulary-creeping-research-written-201500367.html |work=Yahoo Tech |date=1 September 2026 |access-date=1 October 2026}}</ref>
+<ref name="msn">{{cite web |title=AI vocabulary is creeping into research written under human names |url=https://www.msn.com/en-us/news/other/ai-vocabulary-is-creeping-into-research-written-under-human-names/ar-AA2bn9OV |work=MSN |date=September 2026 |access-date=1 October 2026}}</ref>
+<ref name="digitaltoday">{{cite web |title=AI가 자주 쓰던 단어, 인간도 쓰기 시작…탐지기 '혼란' |url=https://www.digitaltoday.co.kr/news/articleView.html?idxno=697654 |work=DigitalToday |date=2 September 2026 |language=ko |access-date=29 September 2026}}</ref>
+<ref name="digitaltoday-cn">{{cite web |title=研究称AI常见词汇进入人类写作，词汇式AI检测可靠性走低 |url=https://www.digitaltoday.co.kr/cn/view/99411/ai-frequent-words-spread-to-humans-confusing-detectors |work=DigitalToday |date=2 September 2026 |language=zh |access-date=29 September 2026}}</ref>
+<ref name="telset">{{cite web |title=Studi: Kosakata AI Makin Sulit Dibedakan dari Tulisan Manusia |url=https://telset.id/news/ai/studi-kosakata-ai-makin-sulit-dibedakan-dari-tulisan-manusia |work=Telset |date=2 September 2026 |language=id |access-date=29 September 2026}}</ref>
+<ref name="fikirpilot">{{cite web |title=Yapay Zeka İnsan Metinlerini Dönüştürüyor: Tespit Sistemleri İşlevini Yitiriyor |url=https://fikirpilot.com/yapay-zeka-insan-metinlerini-donusturuyor-tespit-sistemleri-islevini-yitiriyor/ |work=FikirPilot |date=2 September 2026 |language=tr |access-date=29 September 2026}}</ref>
+<ref name="sonalanya">{{cite web |title=Alanya’nın Turizm Karnesi Açıklandı: Turist Seviyor, Fiyat-Değer Dengesini Sorguluyor |url=https://www.sonalanya.com/haber-alanyanin-turizm-karnesi-aciklandi-turist-seviyor-fiyatdeger-dengesini-sorguluyor-49174.html |work=Son Alanya |date=19 June 2026 |language=tr |access-date=29 September 2026}}</ref>
+<ref name="haberibizden">{{cite web |title=Alanya’nın Turizm Karnesi Açıklandı: Turist Memnun, Fiyat-Hizmet Dengesi Alarm Veriyor |url=https://www.haberibizden.com/alanyanin-turizm-karnesi-aciklandi-turist-memnun-fiyat-hizmet-dengesi-alarm-veriyor/ |work=Haberi Bizden |date=June 2026 |language=tr |access-date=29 September 2026}}</ref>
+<ref name="megatv">{{cite web |title=Alanya Turizmine Yapay Zekâ Analizi |url=https://www.megatv.com.tr/alanya-turizmine-yapay-zeka-analizi/ |work=Mega TV |date=19 June 2026 |language=tr |access-date=29 September 2026}}</ref>
+<ref name="gazetealanya">{{cite web |title=İşte 12 bin yorumdan çıkan Alanya gerçeği |url=https://www.gazetealanya.com/iste-12-bin-yorumdan-cikan-alanya-gercegi |work=Gazete Alanya |date=June 2026 |language=tr |access-date=29 September 2026}}</ref>
+<ref name="leaders">{{cite web |title=Preserving meaning over detector scores at HumanizeMy.ai |url=https://leadersperception.com/preserving-meaning-over-detector-scores-at-humanizemy-ai/ |work=Leaders Perception |date=13 August 2026 |access-date=29 September 2026}}</ref>
+<ref name="rg-convergence">{{cite web |title=The Fingerprint Is Leaking Into the Record |url=https://humanizemy.ai/research/human-convergence-nlp |publisher=HumanizeMyAI |year=2026 |access-date=29 September 2026}}</ref>
+<ref name="unga-2026">{{cite web |title=UNGA 2026: ChatGPT's Favourite Words Peaked, and "Profound" Took Over |url=https://humanizemy.ai/research/un-general-assembly-2026-nlp |publisher=HumanizeMyAI |date=1 October 2026 |access-date=1 October 2026}}</ref>
+<ref name="rg-unga">{{cite web |title=UN General Assembly Speeches Now Sound More Like ChatGPT |url=https://humanizemy.ai/research/un-general-assembly-ai-speech-nlp |publisher=HumanizeMyAI |year=2026 |access-date=29 September 2026}}</ref>
+}}
+
+{{DEFAULTSORT:Mihci, Firat}}
+[[:Category:Living people]]
+[[:Category:Turkish linguists]]
+[[:Category:Natural language processing researchers]]
+[[:Category:21st-century Turkish businesspeople]]

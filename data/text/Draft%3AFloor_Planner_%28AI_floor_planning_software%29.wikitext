@@ -1,0 +1,42 @@
+{{AfC submission|d|nn|u=Violet hopps|ns=118|decliner=Silvers Rayleigh|declinets=20261013085327|ts=20261013084512}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help generate the initial English draft based on information about Floor Planner, as well as to assist with formatting and navigating Wikipedia's article creation process. The AI-generated text was copied into the draft. Independent references have not yet been added.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Violet hopps|Violet hopps]] ([[User talk:Violet hopps|talk]]) 08:45, 13 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Violet hopps|Violet hopps]] ([[User talk:Violet hopps|talk]]) 07:51, 13 October 2026 (UTC)}}
+
+----
+
+{{Draft topics|architecture|libraries-and-information}}
+{{AfC topic|product}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''Floor Planner''' is a web-based floor planning application that provides tools for creating, editing, and converting architectural floor plans. Available at floor-planner.ai, the platform combines artificial intelligence-assisted floor plan generation, manual layout editing, and file conversion tools. It is designed for use in residential planning, interior design, architectural visualization, and property renovation.<ref>{{Cite web |title=Floor Planner: 平面图规划是一款在线平面图设计平台，主要提供四项核心功能：AI 平面图生成、AI 平面图编辑、完整的平面图编辑器，以及图片与 CAD 文件转换。你可以根据文字描述生成方案，上传已有图纸并仅修改指定区域，在编辑器中手动优化，或在 DXF、DWG 等 CAD 格式与图片之间进行转换，覆盖从构思、修改到交付的完整流程。 |url=https://www.toolify.ai/zh/tool/floor-planner |access-date=2026-10-13 |website=www.toolify.ai |language=zh}}</ref>
+
+== Features ==
+
+=== AI Floor Plan Generation ===
+Floor Planner supports the generation of two-dimensional floor plans from text descriptions and structured room specifications. Users can define room types, dimensions, and spatial requirements. The application provides three generation modes: Room, House, and Custom, allowing users to create individual room layouts, complete residential floor plans, or customized arrangements.
+
+=== AI Floor Plan Editing ===
+The platform allows users to upload existing floor plans, including scanned drawings, architectural sketches, and digital layouts. Its AI-assisted editing tools support modifications to selected areas through text instructions. Users can adjust spatial arrangements, remove objects or annotations, and compare edited plans with their original versions.
+
+=== Floor Plan Editor ===
+Floor Planner includes a manual editing interface for adjusting walls, room dimensions, doors, windows, and furniture arrangements. Users can refine AI-generated layouts or create and modify floor plans manually.
+
+=== Image and CAD Conversion ===
+The application provides conversion tools between floor plan images and computer-aided design formats, including DXF and DWG. These features support the transfer of architectural drawings between image-based and CAD-based workflows.
+
+== Applications ==
+Floor Planner can be used for residential space planning, interior design, renovation projects, real estate presentations, and architectural concept development. It also provides tools for students and individuals exploring spatial layouts without specialized desktop design software.
+
+== Availability ==
+Floor Planner operates through a web browser without requiring local software installation. The platform provides a free starting option and supports multiple languages.
+
+== External links ==
+
+* [https://floor-planner.ai/ Floor Planner] — Official website
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

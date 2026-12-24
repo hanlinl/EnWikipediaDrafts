@@ -1,0 +1,96 @@
+{{AfC submission|d|ai|u=Mittshrum|ns=118|decliner=MSK|declinets=20261112190258|ts=20261019034807}} <!-- Do not remove this line! -->
+{{AfC submission|d|prof|u=Mittshrum|ns=118|decliner=Quid Est Squid|declinets=20261018233650|reason2=ilc|small=yes|ts=20261018233420}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Mittshrum|ns=118|decliner=Sulfurboy|declinets=20261010074449|small=yes|ts=20261010035000}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I fixed the formatting errors from the last one</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Mittshrum|Mittshrum]] ([[User talk:Mittshrum|talk]]) 03:48, 19 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Grammarly to clean up my English and bad grammar</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Mittshrum|Mittshrum]] ([[User talk:Mittshrum|talk]]) 03:50, 10 October 2026 (UTC)}}
+
+----
+
+{{Short description|Article about Faydor Litvin, academic}}
+{{Draft topics|biography|stem}}
+{{AfC topic|bdp}}
+
+{{AI-generated|date=October 2026}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Draft biography}}
+
+{{Infobox scientist
+| name              = Faydor Litvin
+| birth_date        = {{birth date|1914|1|21}}
+| death_date        = {{death date and age|2017|4|26|1914|1|21}}
+| fields            = Mechanical engineering
+| workplaces        = University of Illinois at Chicago
+| known_for         = Theory of gearing
+| alma_mater        = Leningrad Polytechnic Institute
+}}
+
+'''Faydor L. Litvin''' (January 21, 1914 – April 26, 2017) was a mechanical engineering researcher who contributed to the development of the modern theory of gearing and the theory of mechanisms. He was a distinguished professor emeritus in the Department of Mechanical Engineering and director of the Gear Research Center at the [[University of Illinois Chicago|University of Illinois at Chicago]] (UIC).<ref name="chen">{{cite journal |last=Chen |first=Wei |title=In Memoriam: Faydor L. Litvin (1914–2017) |journal=Journal of Mechanical Design |date=October 2018 |volume=140 |issue=10 |page=100101 |doi=10.1115/1.4040905 |url=https://asmedigitalcollection.asme.org/mechanicaldesign/article/140/10/100101/366927/In-Memoriam-Faydor-L-Litvin-1914-2017}}</ref>
+
+An expert in [[kinematics]] and the theory of gearing, his research included high-precision gear mechanisms used in the rotorcraft and aerospace industries.<ref name="chen" /> His contributions were recognized in the scholarly volume ''Theory and Practice of Gearing and Transmissions: In Honor of Professor Faydor L. Litvin'', published by Springer to commemorate the centenary of his birth.<ref name="honorvolume">{{cite book |editor-last1=Goldfarb |editor-first1=Veniamin |editor-last2=Barmina |editor-first2=Natalya |title=Theory and Practice of Gearing and Transmissions: In Honor of Professor Faydor L. Litvin |publisher=Springer |year=2016 |series=Mechanisms and Machine Science |volume=34 |doi=10.1007/978-3-319-19740-1 |isbn=978-3-319-19739-5 |url=https://link.springer.com/book/10.1007/978-3-319-19740-1}}</ref>
+
+== Early life and education ==
+
+Litvin left home at the age of 14 to pursue an education in Leningrad, now [[Saint Petersburg]]. He graduated from Leningrad Polytechnic Institute with distinction in 1937, earned his PhD at [[Tomsk Polytechnic University]] in 1944, and received his Doctor of Technical Science degree at Leningrad Polytechnic Institute in 1954.<ref name="chen" />
+
+He continued to research and teach at Leningrad Polytechnic Institute before joining the Institute of Precision Mechanics and Optics in Leningrad, where he served as department head and professor of mechanical engineering.<ref name="chen" />
+
+== Career in the United States ==
+
+In 1979, at the age of 65, Litvin emigrated to the United States and joined the Department of Mechanical Engineering at the University of Illinois at Chicago as a professor.<ref name="chen" /> He directed the Gear Research Center and continued his research until his retirement at the age of 93.<ref name="rit">{{cite web |title=Remembering UIC Distinguished Professor Emeritus Faydor L. Litvin |url=https://www.rit.edu/grc/lab-news/remembering-uic-distinguished-professor-emeritus-faydor-l-litvin |website=Gear Research Laboratory |publisher=Rochester Institute of Technology}}</ref> He was named distinguished professor emeritus in 1993.<ref name="uic">{{cite web |title=Celebrating the life of Distinguished Professor Emeritus Faydor Litvin |url=https://engineering.uic.edu/news-stories/celebrating-the-life-of-distinguished-professor-emeritus-faydor-litvin/ |website=College of Engineering |publisher=University of Illinois Chicago |date=April 27, 2018}}</ref>
+
+Throughout his career, Litvin trained and supervised approximately 100 PhD students and visiting scholars. Many went on to hold teaching and research positions around the world.<ref name="chen" />
+
+== Publications and inventions ==
+
+Litvin had more than 350 publications, including 10 monographs. His work led to 25 inventions, including three U.S. patents.<ref name="chen" />
+
+His monograph ''Theory of Gearing'' went through six editions.<ref name="uic" /> His books ''Theory of Gearing'', published by NASA in 1989, and ''Gear Geometry and Applied Theory'', published by Prentice Hall in 1994, were described in his ''Journal of Mechanical Design'' memorial as among the most comprehensive and most cited works in the field. He contributed 35 publications to that journal.<ref name="chen" />
+
+== Research and engineering contributions ==
+
+Litvin's research focused on gear geometry, the simulation of meshing, and tooth contact analysis. His work included methods for localizing bearing contact and designing parabolic transmission-error functions to reduce the effects of gear misalignment and lower operational noise.<ref name="nasa1989">{{cite report |last1=Litvin |first1=Faydor L. |last2=Lee |first2=Hong-Tao |title=Generation and tooth contact analysis of spiral bevel gears with predesigned parabolic functions of transmission errors |publisher=NASA |date=November 1, 1989 |id=NASA-CR-4259 |url=https://ntrs.nasa.gov/citations/19900002717}}</ref><ref name="nasa1995">{{cite report |last1=Litvin |first1=Faydor L. |last2=Chen |first2=Ningxin |last3=Chen |first3=Jui-Sheng |last4=Lu |first4=Jian |last5=Handschuh |first5=Robert F. |title=Computerized Design and Generation of Low-Noise Gears with Localized Bearing Contact |publisher=NASA |date=April 1, 1995 |id=NASA-TM-106880 |url=https://ntrs.nasa.gov/citations/19950019654}}</ref>
+
+Together with his students and colleagues, he developed methods for designing and manufacturing spiral bevel, helical, hypoid and face gears.<ref name="nasa1995" /><ref name="chen" /> His research connected mathematical models of gear tooth surfaces with the machine-tool settings needed to manufacture them.<ref name="nasa1989" />
+
+=== Collaboration with NASA and the rotorcraft industry ===
+
+For more than 25 years, Litvin collaborated with [[NASA]], the U.S. Army and the rotorcraft industry on research grants and contracts.<ref name="chen" />
+
+One of his principal contributions was the development of lightweight, low-noise, high-strength spiral bevel gears with low transmission errors. His approach involved carefully controlling gear tooth machine-tool settings during manufacturing, a practice described in his ''Journal of Mechanical Design'' memorial as having been adopted across the aerospace gearing industry.<ref name="chen" />
+
+He also contributed to face gear grinding technology. Together with his PhD students, he developed a manufacturing technique that provided lightweight, high-accuracy gearing for improvements in helicopter gear systems.<ref name="chen" />
+
+== Awards and honors ==
+
+Litvin was a Fellow of the [[American Society of Mechanical Engineers]] (ASME), a member of its Gear Power Transmission Committee, and a member of the American Gear Manufacturers Association. He served on the editorial board of ''Computer Methods in Applied Mechanics and Engineering'' and the honorary editorial advisory board of ''Mechanism and Machine Theory''.<ref name="chen" />
+
+His awards included 12 NASA Tech Brief Awards, the Thomas Bernard Hall Prize from the Institution of Mechanical Engineers in the United Kingdom, ASME's Thomas A. Edison Award, and the IFToMM Merit Award from the International Federation for the Promotion of Mechanism and Machine Science.<ref name="chen" />
+
+He received an honorary doctorate from the [[University of Miskolc]] in Hungary in recognition of his influence on research into noncircular gears.<ref name="uic" /> He was also recognized by the Citizenship Council of Metropolitan Chicago as an Outstanding New Citizen of 1984–1985 for his work at UIC. In 2001, he was named UIC's Inventor of the Year.<ref name="chen" />
+
+In 2015, Litvin received ASME's Darle W. Dudley Award for lifetime contributions to gear and power transmission technology.<ref name="dudley">{{cite web |title=Darle W. Dudley Award |url=https://www.asme.org/about-asme/honors-awards/unit-awards/darle-w-dudley-award |publisher=American Society of Mechanical Engineers}}</ref>
+
+The Springer volume honoring him brought together research on gears and transmissions, including chapters devoted to his career in the United States and his contribution to the Russian school of gearing theory.<ref name="honorvolume" /><ref name="fuentes">{{cite book |last=Fuentes |first=A. |chapter=Prof. Faydor L. Litvin: A Life Dedicated to the Development of the Modern Theory of Gearing |editor-last1=Goldfarb |editor-first1=Veniamin |editor-last2=Barmina |editor-first2=Natalya |title=Theory and Practice of Gearing and Transmissions: In Honor of Professor Faydor L. Litvin |publisher=Springer |year=2016 |pages=1–17 |doi=10.1007/978-3-319-19740-1_1 |chapter-url=https://link.springer.com/chapter/10.1007/978-3-319-19740-1_1}}</ref><ref name="lagutin">{{cite book |last1=Lagutin |first1=S. |last2=Barmina |first2=N. |chapter=Prof. F.L. Litvin: Contribution to the Formation of the Russian School of the Theory of Gearing |editor-last1=Goldfarb |editor-first1=Veniamin |editor-last2=Barmina |editor-first2=Natalya |title=Theory and Practice of Gearing and Transmissions: In Honor of Professor Faydor L. Litvin |publisher=Springer |year=2016 |pages=19–36 |doi=10.1007/978-3-319-19740-1_2 |chapter-url=https://link.springer.com/chapter/10.1007/978-3-319-19740-1_2}}</ref>
+
+== Personal interests and recollections ==
+
+Litvin's wife, Shifra, died before him; he was survived by two children, Boris and Julia.<ref name="tribune-obit">{{cite web |title=Feydor Litvin Obituary |url=https://www.chicagotribune.com/obituaries/feydor-litvin-skokie-il/ |work=Chicago Tribune |date=April 28, 2017 |access-date=October 18, 2026}}</ref>
+
+Litvin's interests included art, literature, music, philosophy, religion and politics.<ref name="chen" /><ref name="uic" /> Former students remembered him for encouraging them to read and appreciate the arts alongside their technical education.<ref name="uic" />
+
+Mechanical engineer Wei Chen, who worked alongside Litvin at UIC from 1998 to 2003, recalled his cheerful manner, energy and close relationships with his students.<ref name="chen" /> His former student Vincenzo Parenti Castelli, a professor at the University of Bologna, wrote: "Somebody said that we are little people on the shoulders of a giant. He was such a giant!"<ref name="uic" />
+
+== References ==
+ 
+{{reflist}}
+
+== References ==
+{{reflist}}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

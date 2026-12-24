@@ -1,0 +1,415 @@
+{{AfC submission|d|ai|u=Riseley|ns=118|decliner=Sulfurboy|declinets=20261203071619|ts=20261203013134}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We appreciate your enthusiasm, unfortunately we do not allow AI generated content. Please see [[WP:NOLLM]] [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 07:16, 3 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>AI assisted me primarily with research, specificity, and formatting.  My own interest in this location was a field trip that I went on in the 1970s and revisiting its chronological development leading to what I saw -- literally the dump -- and following its evolution toward the regional park that it is heading toward becoming has been very satisfying.  I have checked every single citation and link personally and find this to be a useful contribution. I hope you too will find this a useful contribution to this great project.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Riseley|Riseley]] ([[User talk:Riseley|talk]]) 01:31, 3 December 2026 (UTC)}}
+
+----
+{{Short description|Former landfill in Los Angeles}}
+{{Draft topics|north-america}}
+{{AfC topic|geo}}
+
+<!-- EDIT BELOW THIS LINE -->
+
+<!-- Introductory summary -->
+{{Infobox
+ | above = Mission Canyon Landfill
+ | subheader = Former municipal solid waste landfill
+ | label1 = Location
+ | data1 = [[Santa Monica Mountains]], [[Los Angeles]], California, United States
+ | label2 = Coordinates
+ | data2 = {{coord|34|7|3.3|N|118|28|58.4|W|type:landmark_region:US-CA|display=inline,title}}<ref name="CEQACoordinates2026">{{cite web
+ |title=Grant Real Estate License to the Los Angeles Department of Water and Power at the County-Owned Mission Canyon Landfill
+ |publisher=Los Angeles County
+ |date=November 24, 2026
+ |url=https://ceqanet.lci.ca.gov/2026110857
+ }}</ref>
+ | label3 = Opened
+ | data3 = June 1, 1960
+ | label4 = Closed
+ | data4 = January 9, 1982<ref name="LACountyFacilities" />
+ | label5 = Historical operator
+ | data5 = Sanitation Districts of Los Angeles County
+ | label6 = Landfill units
+ | data6 = 8
+ | label7 = Status
+ | data7 = Closed
+ | label8 = Subsequent uses
+ | data8 = Golf course, open space
+ | label9 = Proposed redevelopment
+ | data9 = Mission Canyon Regional Park (approximately {{convert|500|acre|ha}})
+ | label10 = Website
+ | data10 = [https://www.missioncanyonpark.com/ Mission Canyon Park Project]
+}}
+'''Mission Canyon Landfill''' is a former municipal solid waste disposal complex in the [[Santa Monica Mountains]] of Los Angeles, California, west of the [[Sepulveda Pass]]. Established in response to the region's growing waste disposal needs, the complex consisted of eight numbered landfill units, with disposal operations extending from 1960 to 1982.<ref name="EPA1978" /><ref name="LACountyFacilities" /> The eventual conversion of the county-owned property into recreational land was envisioned from the project's inception.<ref name="Edmiston2019" />
+
+Efforts to reclaim portions of the landfill for recreational and residential use were complicated by ground settlement, methane migration and other environmental concerns. The Mountaingate Golf Course, constructed over two of the filled canyons, experienced ground settlement of as much as {{convert|11|ft|m}} in a single year.<ref name="EPA1978Golf" /> Methane recovered from the landfill was subsequently distributed for off-site energy use, primarily at the [[University of California, Los Angeles]].<ref name="Berggruen2020" />
+
+Proposals to resume landfill operations generated prolonged disputes between the city and county of Los Angeles and organized opposition from neighboring communities.<ref name="LAT1985GarbageWars">{{cite news
+ |title='Garbage Wars' Simmering Again: Supervisors, Council Dispute Use of Canyons as Landfills
+ |newspaper=Los Angeles Times
+ |date=June 2, 1985
+ |url=https://www.latimes.com/archives/la-xpm-1985-06-02-we-15266-story.html
+}}</ref> Additional residential development proposals encountered environmental and regulatory obstacles.<ref name="LAT1990Housing">{{cite news
+ |title=Brentwood: Landfill Housing Rejected
+ |newspaper=Los Angeles Times
+ |date=March 15, 1990
+ |url=https://www.latimes.com/archives/la-xpm-1990-03-15-we-219-story.html
+}}</ref> In 1996, Los Angeles County abandoned plans for further waste disposal at Mission Canyon.<ref name="Berry1996" />
+
+Subsequent reclamation efforts have focused on open space preservation and recreational development. The Mission Canyon Regional Park project, a partnership between Los Angeles County and the [[Mountains Recreation and Conservation Authority]], proposes the conversion of approximately {{convert|500|acre|ha}} of former landfill property into public recreational space.<ref name="MRCA2022">{{cite report
+ |title=Mission Canyon Park Project: Initial Study / Mitigated Negative Declaration
+ |publisher=Mountains Recreation and Conservation Authority
+ |date=January 2022
+ |url=https://ceqanet.lci.ca.gov/2018081044/2
+}}</ref><ref name="MRCAPark">{{cite web
+ |title=Park Development
+ |publisher=Mountains Recreation and Conservation Authority
+ |url=https://mrca.ca.gov/park-projects/
+ |access-date=November 30, 2026
+}}</ref> As of December 2026, construction was anticipated to begin in spring 2028.<ref name="MissionCanyonPark2026" />
+== Geography and location ==
+The former landfill occupies a series of canyons in the eastern Santa Monica Mountains, south of [[Mulholland Drive]] and west of [[Interstate 405 (California)|Interstate 405]] (the San Diego Freeway). The approximately {{convert|500|acre|ha|adj=on}} site associated with the Mission Canyon Regional Park project is located at 2301 North Sepulveda Boulevard.<ref name="CEQA2022">{{cite web
+ |title=Mission Canyon Park Project: Notice of Determination
+ |publisher=California Governor's Office of Planning and Research
+ |date=July 12, 2022
+ |url=https://ceqanet.lci.ca.gov/2018081044/3
+ |access-date=November 30, 2026
+}}</ref>
+
+The surrounding land uses include residential properties and private schools to the north, the Mountaingate Country Club to the south, and the Westridge-Canyonback Wilderness Park to the west. Although situated within mountainous terrain, portions of the former landfill consist of relatively level ground enclosed by steep hillsides.<ref name="MRCA2022Geography">{{cite report
+ |title=Mission Canyon Park Project: Initial Study / Mitigated Negative Declaration
+ |publisher=Mountains Recreation and Conservation Authority
+ |date=January 2022
+ |page=9
+ |url=https://ceqanet.lci.ca.gov/2018081044/2
+ |access-date=November 30, 2026
+}}</ref>
+== History ==
+=== Planning and establishment ===
+The establishment of Mission Canyon Landfill followed changes in municipal waste disposal practices in Los Angeles during the 1950s, when efforts to reduce air pollution led to restrictions on the burning of household refuse. Los Angeles County acquired 496 acres in Mission Canyon during the latter part of the decade to provide additional landfill capacity.<ref name="Klein1987">{{cite news
+ |last=Klein
+ |first=Patricia
+ |title=Bernardi Wants L.A. to Reopen Mission Canyon Landfill
+ |newspaper=Los Angeles Times
+ |date=January 31, 1987
+ |url=https://www.latimes.com/archives/la-xpm-1987-01-31-me-2403-story.html
+}}</ref>
+
+The project incorporated plans for the eventual recreational use of the property following the completion of landfill operations. This objective was subsequently reaffirmed in planning documents produced by the Mountains Recreation and Conservation Authority in connection with the development of Mission Canyon Park.<ref name="Edmiston2019">{{cite report
+ |last=Edmiston
+ |first=Joseph T.
+ |title=Agenda Item VI(b): Mission Canyon Park Project
+ |publisher=Mountains Recreation and Conservation Authority
+ |date=April 3, 2019
+ |page=1
+ |url=https://mrca.ca.gov/wp-content/uploads/2019/03/4-3-19-Item-VIb-Staff-Report.pdf
+}}</ref>
+=== Landfill operations ===
+Sanitary landfill operations commenced in Mission Canyons 1, 2, and 3 in June 1960. The canyons were filled in stages, with operations in Canyon 1 ending in 1963. In October 1965, disposal operations moved southward into Canyons 4 and 5.<ref name="EPA1978">{{cite report
+ |last1=Flower
+ |first1=Franklin B.
+ |last2=Leone
+ |first2=Ida A.
+ |last3=Gilman
+ |first3=Edward F.
+ |last4=Arthur
+ |first4=John J.
+ |title=A Study of Vegetation Problems Associated with Refuse Landfills
+ |publisher=United States Environmental Protection Agency
+ |date=May 1978
+ |id=EPA-600/2-78-094
+ |pages=91–94
+ |url=https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=9101FOBI.TXT
+}}</ref>
+
+The transfer of operations to adjacent privately owned land in 1965 was intended to extend the operational life of the county's landfill property by preserving its remaining disposal capacity.<ref name="Klein1987" />
+
+The depth of accumulated refuse varied considerably according to the original contours of the canyons. In Mission Canyon 3, the buried waste reportedly reached a depth of approximately {{convert|200|ft|m}}. A portion of this canyon was subsequently developed as a {{convert|10|acre|ha|adj=on}} park.<ref name="EPA1978" />
+
+Disposal continued in other portions of the Mission Canyon complex after the closure of the original three landfill units. Mission Canyon 8, encompassing approximately {{convert|50|acre|ha}}, received an estimated five million tons of municipal solid waste between July 1978 and January 1982.<ref name="Mountaingate2003Safety">{{cite report
+ |title=Mountaingate Draft Environmental Impact Report
+ |chapter=IV.R: Safety
+ |publisher=City of Los Angeles
+ |date=July 2003
+ |page=IV.R-1
+ |url=https://planning.lacity.gov/eir/Mountaingate/DEIR/Mountaingatepdfs/IVRSafety.pdf#page=6
+}}</ref>
+
+Los Angeles County records identify June 1, 1960, as the opening date of the Mission Canyon landfill facility and January 9, 1982, as its final closure date.<ref name="LACountyFacilities">{{cite report
+ |title=Regional Facilities
+ |publisher=County of Los Angeles
+ |url=https://file.lacounty.gov/SDSInter/bos/supdocs/112144.pdf#page=28
+}}</ref>
+
+=== Public relations and promotion ===
+
+The proposed landfill initially encountered opposition from residents of the surrounding area. According to the institutional history of the County Sanitation Districts, groups of citizens were taken to inspect existing landfill operations at Palos Verdes and Pomona. The account reported that opposition diminished after disposal operations commenced at Mission Canyon.<ref name="CSDHistory" />
+
+The anticipated conversion of the landfill into public parkland was also associated with residential development along its boundaries. The Sanitation Districts' historical account noted the construction and sale of homes valued at approximately $125,000 (in 1960 dollars) on lots bordering the disposal area, attributing their desirability in part to the anticipated recreational use of the reclaimed land.<ref name="CSDHistory">{{cite book
+ |title=Narrative – C.S.D.
+ |publisher=County Sanitation Districts of Los Angeles County
+ |page=160
+ |url=https://www.lacsd.org/home/showpublisheddocument/6359/637674871795000000#page=167
+}}</ref>
+== Engineering and environmental impacts ==
+=== Ground settlement and vegetation ===
+
+The reclamation of the filled canyons presented engineering and landscaping challenges associated with the uneven settlement of buried refuse. A study published by the United States Environmental Protection Agency in 1978 documented these conditions in the first three Mission Canyon landfill units.
+
+Although irrigated grasses had become established in Mission Canyon 1, continued settlement produced cracks along the boundary between the landfill and the surrounding natural ground. In Mission Canyon 3, settlement following the initial landscaping in 1973 altered the drainage pattern of the park, directing surface runoff toward its center rather than its perimeter. Researchers also observed areas of damaged vegetation and poor tree health.<ref name="EPA1978" />
+=== Landfill gas and methane ===
+The decomposition of buried organic waste necessitated the installation of gas collection systems. By the mid-1970s, five gas-extraction wells were operating in Mission Canyon 2 to limit the migration of landfill gases into surrounding areas. Ten additional extraction wells were situated around Mission Canyon 3. Gas collected from the latter site was burned at a facility near the bottom of the canyon.<ref name="EPA1978" />
+
+Concerns about the migration of landfill gases persisted after the closure of the original disposal areas. In 1985, Carole Stevens, president of the Hillside and Canyon Federation of homeowners' associations, reported that gases from the landfill continued to migrate into neighboring residential areas and had contributed to the corrosion of underground utility pipes.<ref name="LAT1985GarbageWars" />
+
+In 1984, the collection and distribution of methane from Mission Canyon 8 for off-site energy use commenced. The recovered gas was supplied primarily to the [[University of California, Los Angeles]]. A flare was maintained at the landfill to burn excess gas.<ref name="Berggruen2020" />
+=== Groundwater contamination ===
+In 1987, the Los Angeles Regional Water Quality Control Board identified Mission Canyon as one of nine regional landfills with potentially inadequate methods of disposing of condensate produced by gas-extraction systems. The liquid was identified as a potential source of groundwater pollution.<ref name="LAT1987Groundwater">{{cite news
+ |title=Byproduct of Methane at 9 Landfills May Imperil Water
+ |newspaper=Los Angeles Times
+ |date=February 1, 1987
+ |url=https://www.latimes.com/archives/la-xpm-1987-02-01-me-466-story.html
+}}</ref>
+
+On March 16, 1998, the Regional Water Quality Control Board issued a cleanup and abatement order concerning Mission Canyon 6. Investigations had revealed groundwater contamination originating from the landfill, together with deterioration of drainage infrastructure, erosion, mudslides and instability of the landfill slopes.
+
+The order was directed to American Golf Corporation, Castle and Cook, the County Sanitation Districts of Los Angeles County, and the Mountaingate Open Space Maintenance Association. Emergency measures included temporary slope stabilization and improvements to drainage, accompanied by further groundwater testing.<ref name="WaterBoard1998">{{cite report
+ |last=Dickerson
+ |first=Dennis A.
+ |title=Executive Officer's Report
+ |publisher=California Regional Water Quality Control Board, Los Angeles Region
+ |date=May 18, 1998
+ |url=https://www.waterboards.ca.gov/losangeles/board_info/eo_reports/past_eo_report/98_0518_eorpt.pdf#page=4
+}}</ref>
+== Closure and political controversy ==
+=== Proposals to reopen the landfill ===
+Although the county-owned portion of Mission Canyon retained unused disposal capacity after 1965, the construction of homes, schools and religious institutions nearby complicated proposals to resume landfill operations. The Los Angeles City Council rejected the county's applications to reopen the site in 1977 and 1981.<ref name="LAT1985CityCounty">{{cite news
+ |title=City, County Argue Plan to Turn Canyons Into Landfills
+ |newspaper=Los Angeles Times
+ |date=June 2, 1985
+ |url=https://www.latimes.com/archives/la-xpm-1985-06-02-me-15059-story.html
+}}</ref>
+
+In January 1987, Los Angeles City Councilman [[Ernani Bernardi]] renewed the proposal. Bernardi argued that the [[San Fernando Valley]], which generated approximately 43 percent of the city's refuse, was receiving approximately 93 percent of it for disposal.<ref name="Klein1987" />
+
+In March 1987, the Los Angeles County Board of Supervisors requested assistance from the [[Santa Monica Mountains Conservancy]] in identifying an alternative landfill location within the city of Los Angeles. The request came amid legislative efforts to preserve Mission, Rustic and Sullivan canyons as parkland.<ref name="Stewart1987">{{cite news
+ |last=Stewart
+ |first=Jill
+ |title=Irate Supervisors Seek Landfill Foe's Help
+ |newspaper=Los Angeles Times
+ |date=March 11, 1987
+ |url=https://www.latimes.com/archives/la-xpm-1987-03-11-me-9844-story.html
+}}</ref>
+=== Community opposition ===
+Beginning in 1977, residents of approximately 150 neighboring homes organized opposition to the reopening of Mission Canyon Landfill, with the Hillside and Canyon Federation coordinating the campaign.<ref name="LAT1985CityCounty" />
+
+By 1987, opposition had extended beyond the immediate neighborhood. Betty Laties, a former president of the Brentwood Community Federation, recalled that 48 homeowners' associations had participated in an earlier hearing.<ref name="Klein1987" />
+
+On October 30, 1990, approximately 200 demonstrators gathered near Mulholland Drive to oppose renewed landfill proposals. Participants included 22 fifth-grade students from the neighboring Westland School.<ref name="Berger1990">{{cite news
+ |last=Berger
+ |first=Leslie
+ |title=Foes Attack County Study of 3 Canyons as Landfill Sites
+ |newspaper=Los Angeles Times
+ |date=November 1, 1990
+ |url=https://www.latimes.com/archives/la-xpm-1990-11-01-we-4925-story.html
+}}</ref>
+=== City and county disputes ===
+In 1984, under the leadership of County Supervisor [[Pete Schabarum]], the county withheld approval of the regional solid waste management plan in an effort to pressure the city into accepting additional landfill operations within its boundaries.<ref name="StewartSept1987">{{cite news
+ |last=Stewart
+ |first=Jill
+ |title=City, County to Discuss Alternatives: Landfill Site Proposal in Jeopardy
+ |newspaper=Los Angeles Times
+ |date=September 6, 1987
+ |url=https://www.latimes.com/archives/la-xpm-1987-09-06-we-6020-story.html
+}}</ref>
+
+In March 1987, California Assemblyman [[Terry Friedman]] introduced legislation to prohibit waste disposal within the Santa Monica Mountains National Recreation Area. Los Angeles Mayor [[Tom Bradley (American politician)|Tom Bradley]] endorsed the proposal.<ref name="Ferrell1987">{{cite news
+ |last=Ferrell
+ |first=David
+ |title=Trash Ban in Santa Monica Mountains Sought
+ |newspaper=Los Angeles Times
+ |date=March 5, 1987
+ |url=https://www.latimes.com/archives/la-xpm-1987-03-05-mn-7910-story.html
+}}</ref>
+
+After that measure stalled, Friedman introduced a more limited proposal. In April 1988, the Assembly Natural Resources Committee approved $9.5 million in proposed funding to acquire the three canyons for conservation.<ref name="Gladstone1988">{{cite news
+ |last=Gladstone
+ |first=Mark
+ |title=Panel Approves Bill to Preserve Landfill Sites as Open Space
+ |newspaper=Los Angeles Times
+ |date=April 5, 1988
+ |url=https://www.latimes.com/archives/la-xpm-1988-04-05-me-435-story.html
+}}</ref>
+
+On November 11, 1996, County Supervisor [[Zev Yaroslavsky]] announced the removal of Mission, Rustic and Sullivan canyons from consideration for future landfill development. County public works director Harry W. Stone cited federal restrictions on waste disposal within the [[National Park System]] in explaining the decision.<ref name="Berry1996">{{cite news
+ |last=Berry
+ |first=Steve
+ |title=County Rules Out 3 Canyons as Landfill Sites
+ |newspaper=Los Angeles Times
+ |date=November 12, 1996
+ |url=https://www.latimes.com/archives/la-xpm-1996-11-12-me-63857-story.html
+}}</ref>
+== Proposed residential development ==
+In 1974, the Los Angeles City Council approved a master tract map for the 870-acre Mountaingate residential community, permitting the construction of 870 dwellings. Development proceeded in several phases beginning in 1976, with homes constructed along ridges adjoining the former and then-active landfill sites.<ref name="Mountaingate2003History">{{cite report
+ |title=Mountaingate Draft Environmental Impact Report
+ |chapter=II: Project Description
+ |publisher=City of Los Angeles
+ |date=July 2003
+ |pages=II-2–II-6
+ |url=https://planning.lacity.gov/eir/Mountaingate/DEIR/Mountaingatepdfs/IIProjectDescription/IIProjectDescription.pdf
+}}</ref>
+
+In 1989, real estate developer Ray A. Watt proposed a series of land exchanges involving properties in California and Wyoming. His proposal included acquiring Mission Canyon from Los Angeles County and obtaining permission to construct up to 750 residences in Mission and Mandeville canyons.<ref name="Miller1989">{{cite news
+ |last=Miller
+ |first=Alan C.
+ |title=Developer Tries to Put Houses on Eastport Site: Mission Canyon Ownership Key to Land-Swap Proposal
+ |newspaper=Los Angeles Times
+ |date=July 16, 1989
+ |url=https://www.latimes.com/archives/la-xpm-1989-07-16-me-5843-story.html
+}}</ref>
+
+On March 20, 1990, the Los Angeles City Council voted unanimously against a separate proposal to add 165 homes to the Mountaingate community. Concerns about methane migration from the former landfill influenced the decision.<ref name="LAT1990Housing" /><ref name="LAT1990Council">{{cite news
+ |title=Brentwood: Mountaingate Plan Rejected
+ |newspaper=Los Angeles Times
+ |date=March 22, 1990
+ |url=https://www.latimes.com/archives/la-xpm-1990-03-22-we-1093-story.html
+}}</ref>
+
+Later that month, federal judge [[Terry J. Hatter Jr.]] ruled that earlier development approvals for the Mandeville Canyon property had expired. Watt also announced his withdrawal from the proposed Mission Canyon land exchange.<ref name="LAT1990Conservancy">{{cite news
+ |title=Conservancy Aided in Drive for Mission Canyon Land
+ |newspaper=Los Angeles Times
+ |date=March 29, 1990
+ |url=https://www.latimes.com/archives/la-xpm-1990-03-29-me-116-story.html
+}}</ref>
+
+Subsequent residential proposals for Mountaingate were progressively reduced in scale. On August 2, 2006, the city approved a subdivision permitting a maximum of 29 single-family residential lots and three open-space lots.<ref name="Mountaingate2006">{{cite web
+ |title=Vesting Tentative Tract No. 53072 & CPC-2000-2276-GPA-VZC
+ |publisher=California Environmental Quality Act Database
+ |date=August 9, 2006
+ |url=https://ceqanet.lci.ca.gov/2003071197/3
+}}</ref> The approved development provided for approximately 424 acres of open space, including the former Mission Canyon 8 landfill.<ref name="Berggruen2020">{{cite report
+ |title=Berggruen Institute Project: Initial Study
+ |publisher=City of Los Angeles
+ |date=November 2020
+ |pages=11–12
+ |url=https://planning.lacity.gov/odocument/4c72b779-dc74-4368-ac58-9e26ed8743b1/Berggruen_Institute_Project_Initial_Study_%28November_2020%29.pdf#page=16
+}}</ref>
+== Land reclamation ==
+=== Mountaingate Golf Course ===
+Mission Canyons 4 and 5 were converted into a privately owned 18-hole golf course during the early 1970s. Landscaping undertaken in 1973 included eucalyptus, Aleppo pine, acacia and several varieties of grass.
+
+The development experienced substantial engineering difficulties associated with the settlement of buried refuse. A 1978 study published by the United States Environmental Protection Agency reported settlement of up to {{convert|11|ft|m}} in a single year. Portions of the irrigation system were installed above ground and equipped with flexible connections to accommodate movement. Despite these measures, breaks in the feeder pipes occurred approximately twice a week. Concrete slabs were installed beneath seven of the putting greens situated over the landfill.<ref name="EPA1978Golf">{{cite report
+ |last1=Flower
+ |first1=Franklin B.
+ |last2=Leone
+ |first2=Ida A.
+ |last3=Gilman
+ |first3=Edward F.
+ |last4=Arthur
+ |first4=John J.
+ |title=A Study of Vegetation Problems Associated with Refuse Landfills
+ |publisher=United States Environmental Protection Agency
+ |date=May 1978
+ |id=EPA-600/2-78-094
+ |pages=90–91
+ |url=https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=9101FOBI.TXT
+}}</ref>
+
+In 1985, golf course superintendent Bob Holtzen reported that continuing ground movement necessitated the annual reconstruction of tees and putting greens.<ref name="Enriquez1985">{{cite news
+ |last=Enriquez
+ |first=Sam
+ |title=Repairs at Shifting Golf Course Being Considered
+ |newspaper=Los Angeles Times
+ |date=October 31, 1985
+ |url=https://www.latimes.com/archives/la-xpm-1985-10-31-gl-13672-story.html
+}}</ref>
+
+By 1998, the environmental and financial challenges experienced at Mountaingate were cited in public discussions concerning the proposed conversion of other Los Angeles landfills into golf courses.<ref name="Edwards1998">{{cite news
+ |last=Edwards
+ |first=Holly
+ |title=Big Stink Greets Links at Landfill
+ |newspaper=Los Angeles Times
+ |date=November 3, 1998
+ |url=https://www.latimes.com/archives/la-xpm-1998-nov-03-me-38779-story.html
+}}</ref>
+=== Open space preservation ===
+In 1995, the Los Angeles Department of Water and Power considered Mission Canyon as a potential location for a $250 million water filtration plant. Opposition from neighboring homeowners and concerns about the introduction of industrial facilities into the Santa Monica Mountains prompted the Los Angeles City Council to postpone consideration of the proposal. In August 1995, Councilman [[Marvin Braude]] reported that the proposed facility would violate existing city zoning regulations.<ref name="LAT1995Filtration">{{cite news
+ |last=Hernandez
+ |first=Efrain
+ |title=Canyon Lacks Zoning for Filtration Plant
+ |newspaper=Los Angeles Times
+ |date=August 25, 1995
+ |url=https://www.latimes.com/archives/la-xpm-1995-08-25-me-38837-story.html
+}}</ref>
+
+In 2005, the Joint Powers Agreement between Los Angeles County and County Sanitation District No. 2 was amended to terminate the district's landfill operating rights and provide funding for the property's long-term maintenance and recreational development.
+
+The amendment provided for the transfer of approximately $7.6 million from the Los Angeles County Refuse Disposal Trust Fund. Of this amount, approximately $6.83 million was designated for an anticipated 25 years of maintenance, with an additional $774,000 allocated to capital improvements for recreational use. The agreement also established provisions for continued monitoring and maintenance of the landfill's environmental control systems.<ref name="JPA2005">{{cite report
+ |title=Third Amendment to Amended Joint Powers Agreement – Mission Canyon Landfill
+ |publisher=County of Los Angeles
+ |date=2005
+ |at=Sections 3 and 4 of the amendment
+ |url=https://file.lacounty.gov/SDSInter/bos/supdocs/22425.pdf#page=5
+}}</ref>
+
+In November 2014, Los Angeles County awarded the [[Mountains Recreation and Conservation Authority]] $1.2 million to develop a public access trailhead at Mission Canyon. An additional $359,900 was earmarked for the project by the [[California Department of Transportation]] as mitigation for impacts to the Getty View Trailhead associated with the widening of Interstate 405.<ref name="Edmiston2019" />
+== Mission Canyon Regional Park ==
+In August 2018, the Mountains Recreation and Conservation Authority (MRCA) initiated public environmental review of its proposal to develop the county-owned portion of Mission Canyon as a regional park. Subsequent planning addressed concerns regarding traffic circulation and access from Sepulveda Boulevard. The resulting design incorporated a proposed traffic signal at the intersection of Sepulveda Boulevard and Mission Canyon Road.<ref name="Guldimann2025">{{cite news
+ |last=Guldimann
+ |first=Suzanne
+ |title=Mission Canyon Park—Coming Soon!
+ |newspaper=Topanga New Times
+ |date=November 14, 2025
+ |url=https://topanganewtimes.com/2025/11/14/mission-canyon-park-coming-soon/
+}}</ref>
+
+On July 7, 2022, the MRCA approved the park project and its Mitigated Negative Declaration under the [[California Environmental Quality Act]]. Approval included provisions for environmental mitigation and a monitoring program.<ref name="CEQA2022" />
+
+The proposed park incorporates a {{convert|2.5|mi|km|adj=on}} loop trail, picnic facilities, native vegetation, exercise stairs, educational displays, parking, restrooms and a staff residence. Future trail connections are intended to link Mission Canyon with San Vicente Mountain Park and Westridge-Canyonback Wilderness Park.<ref name="MRCAPark" />
+
+Negotiations between Los Angeles County and the MRCA have included the allocation of responsibility for the maintenance of the landfill's environmental control systems. Under the proposed arrangements, the county would retain responsibility for landfill-related environmental issues, while the MRCA would oversee the development and operation of the recreational facilities.<ref name="Guldimann2025" />
+
+A further public information session was held on July 28, 2026. As of December 2026, the project's published schedule anticipated the commencement of permitting in January 2027 and construction in spring 2028.<ref name="MissionCanyonPark2026">{{cite web
+ |title=Mission Canyon Park Project
+ |publisher=Mountains Recreation and Conservation Authority
+ |url=https://www.missioncanyonpark.com/
+ |access-date=December 1, 2026
+}}</ref>
+
+== Berggruen Institute development proposal ==
+
+In 2015, investor and philanthropist [[Nicolas Berggruen]] acquired approximately 450 acres of the former Mountaingate development property from Castle & Cooke for $45 million, with the intention of establishing a permanent campus for the [[Berggruen Institute]].<ref name="Curwen2016">{{cite news
+ |last=Curwen
+ |first=Thomas
+ |title=On his Santa Monica mountaintop, a billionaire envisions lofty thoughts on politics and culture
+ |newspaper=Los Angeles Times
+ |date=April 30, 2016
+ |url=https://www.latimes.com/local/california/la-me-nicolas-berggruen-think-tank-20160429-snap-story.html
+}}</ref>
+
+In November 2020, the City of Los Angeles initiated environmental review of the proposed research campus. The plans called for academic facilities, a library, an auditorium and residential accommodation for visiting scholars. Construction would be concentrated along Stoney Hill and Canyonback ridges, with approximately 424 acres designated as open space.<ref name="BerggruenCEQA2020">{{cite web
+ |title=Berggruen Institute Project
+ |publisher=California Environmental Quality Act Database
+ |date=November 20, 2020
+ |url=https://ceqanet.lci.ca.gov/2020110343/2
+}}</ref>
+
+The project site includes the former Mission Canyon 8 landfill, which remains subject to environmental monitoring and post-closure maintenance. The city's initial environmental study identified potentially unstable landfill materials and the presence of methane beneath portions of the property as issues requiring further investigation.<ref name="Berggruen2020Environmental">{{cite report
+ |title=Berggruen Institute Project: Initial Study
+ |publisher=City of Los Angeles
+ |date=November 2020
+ |pages=44–45, 48
+ |url=https://planning.lacity.gov/odocument/4c72b779-dc74-4368-ac58-9e26ed8743b1/Berggruen_Institute_Project_Initial_Study_%28November_2020%29.pdf
+}}</ref>
+
+== See also ==
+* [[Fresh Kills Landfill]]
+* [[Landfill gas utilization]]
+* [[Land reclamation]]
+* [[Puente Hills Landfill]]
+* [[Scholl Canyon Landfill]]
+* [[South Coast Botanic Garden]]
+* [[Toyon Canyon Landfill]]
+== References ==
+{{Reflist}}

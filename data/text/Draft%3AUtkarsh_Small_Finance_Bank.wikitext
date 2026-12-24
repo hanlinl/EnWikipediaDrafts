@@ -1,0 +1,59 @@
+{{AfC submission|d|ai|u=TableInspector|ns=118|decliner=Helpful Raccoon|declinets=20261010030724|reason2=corp|ts=20261008131049}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used AI to help improve the English wording, grammar, and readability of the draft.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:TableInspector|TableInspector]] ([[User talk:TableInspector|talk]]) 13:10, 8 October 2026 (UTC)}}
+
+----
+
+{{Short description|Indian small finance bank}}
+{{Draft topics|south-asia|business-and-economics}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Use Indian English|date=October 2026}}
+{{Use dmy dates|date=October 2026}}
+{{Infobox company
+| name          = Utkarsh Small Finance Bank Limited
+| type          = [[Public company|Public]]<ref name="incorporation">{{cite web |title=General Information |url=https://www.utkarsh.bank.in/uploads/pdf/Letter_of_Offer.pdf |publisher=Utkarsh Small Finance Bank |access-date=8 October 2026}}</ref>
+| traded_as     = {{plainlist|
+*{{BSE|543942}}
+*{{NSE|UTKARSHBNK}}}}<ref name="exchange">{{cite web |title=Integrated Filing – Governance |url=https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_GOVERNANCE_156269_08052026124605_iXBRL_WEB.html |publisher=[[National Stock Exchange of India]] |date=8 May 2026 |access-date=8 October 2026}}</ref>
+| ISIN          = INE735W01017<ref name="exchange"/>
+| industry      = {{plainlist|
+*[[Banking]]
+*[[Financial services]]}}
+| founded       = {{start date and age|2009}}<ref name="founding">{{cite web |title=Annual Report 2019-20 |url=https://www.utkarsh.bank/xsite/assests/pdf/Utkarsh_Bank_AR_2019_20.pdf |publisher=Utkarsh Small Finance Bank |date=2020 |access-date=8 October 2026}}</ref>
+| founder       = Govind Singh<ref name="founder">{{cite web |title=Annual Report 2019-20 |url=https://www.utkarsh.bank.in/xsite/assests/pdf/Utkarsh_Bank_AR_2019_20.pdf |publisher=Utkarsh Small Finance Bank |date=2020 |access-date=8 October 2026}}</ref>
+| hq_location   = [[Varanasi]], [[Uttar Pradesh]], India<ref name="hq">{{cite web |title=Contact Us |url=https://www.utkarsh.bank.in/contact-us |publisher=Utkarsh Small Finance Bank |access-date=8 October 2026}}</ref>
+| area_served   = India<ref name="about">{{cite web |title=About Utkarsh Small Finance Bank Limited |url=https://www.utkarsh.bank.in/about-us |publisher=Utkarsh Small Finance Bank |access-date=8 October 2026}}</ref>
+| key_people    = {{ubl|
+*Dr. Kshatrapati Shivaji (Independent Director and Part Time Chairman)<ref name="chairman">{{cite web |title=Dr. Kshatrapati Shivaji |url=https://www.utkarsh.bank.in/about-us/Dr-Kshatrapati-Shivaji |publisher=Utkarsh Small Finance Bank |access-date=8 October 2026}}</ref>
+*Govind Singh (MD & CEO)<ref name="mdceo">{{cite web |title=Mr. Govind Singh |url=https://www.utkarsh.bank.in/about-us/mr--govind-singh |publisher=Utkarsh Small Finance Bank |access-date=8 October 2026}}</ref>}}
+| revenue       = {{INRconvert|3809.75|c}} (FY2025–26)<ref name="fy26">{{cite web |title=Integrated Filing – Banking |url=https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_BANKING_156577_09052026214555_iXBRL_WEB.html |publisher=[[National Stock Exchange of India]] |date=9 May 2026 |access-date=8 October 2026}}</ref>
+| net_income    = {{INRconvert|1150.98|c}} loss (FY2025–26)<ref name="fy26"/>
+| equity        = {{INRconvert|2775.60|c}} (FY2025–26)<ref name="fy26"/>
+| num_employees = 18,400 (2026)<ref name="employees">{{cite web |title=Utkarsh Small Finance Bank Employees |url=https://stockanalysis.com/quote/nse/UTKARSHBNK/employees/ |website=Stock Analysis |access-date=8 October 2026}}</ref>
+| website       = {{URL|https://www.utkarsh.bank.in}}
+}}
+
+'''Utkarsh Small Finance Bank Limited''' is an Indian [[Small finance bank|small finance bank]] headquartered in Varanasi, Uttar Pradesh. It traces its origins to Utkarsh Micro Finance, which began operations in 2009, and commenced operations as a [[Small finance bank|small finance bank]] in January 2017.<ref>{{cite web |title=IPO Review: Utkarsh Small Finance Bank |url=https://www.moneylife.in/events/Daily_Newsletter/14july2023.html |website=Moneylife |date=14 July 2023 |access-date=8 October 2026}}</ref>
+
+== History ==
+Utkarsh Micro Finance began operations in September 2009. It initially provided loans through the joint liability group (JLG) model and later expanded into micro-enterprise loans and pension products.<ref name="ET2013">{{cite web |last=Gooptu |first=Biswarup |title=Utkarsh Microfinance raises Rs 75.8 crore through NCDs |url=https://economictimes.indiatimes.com/markets/ipos/fpos/utkarsh-microfinance-raises-rs-75-8-crore-through-ncds/articleshow/27688971.cms |website=The Economic Times |date=20 December 2013 |access-date=8 October 2026}}</ref>
+
+In 2015, the [[Reserve Bank of India]] gave Utkarsh in-principle approval to establish a small finance bank. In November 2016, the RBI granted the bank a licence to operate as a small finance bank.<ref name="ET2016">{{cite web |last=Bhakta |first=Pratik |title=Utkarsh Micro Finance gets final nod to set up Small Finance Bank |url=https://economictimes.indiatimes.com/industry/banking/finance/utkarsh-micro-finance-gets-final-nod-to-set-up-small-finance-bank/articleshow/55666511.cms |website=The Economic Times |date=28 November 2016 |access-date=8 October 2026}}</ref>
+
+Utkarsh Small Finance Bank commenced banking operations on 23 January 2017.<ref name="ET2017">{{cite web |last=Ray |first=Atmadip |title=Two small finance banks begin journey, bringing 19 lakh in banking fold |url=https://economictimes.indiatimes.com/industry/banking/finance/banking/two-small-finance-banks-begin-journey-bringing-19-lakh-in-banking-fold/articleshow/56739312.cms |website=The Economic Times |date=23 January 2017 |access-date=8 October 2026}}</ref>
+
+In 2018, Utkarsh Micro Finance was converted into a core investment company and renamed Utkarsh CoreInvest Limited. The Reserve Bank of India lists Utkarsh CoreInvest as a core investment company and identifies Utkarsh Micro Finance Limited as its former name.<ref>{{cite web |title=List of NBFCs registered with the RBI as on June 30, 2024 |url=https://www.rbi.org.in/hindi1/Upload/content/PDFs/NBFCsandARCs26032024.PDF |publisher=Reserve Bank of India |date=2024 |access-date=8 October 2026}}</ref>
+
+== Regulatory actions ==
+
+In July 2021, the [[Reserve Bank of India]] imposed a monetary penalty of ₹1 crore on Utkarsh Small Finance Bank for contravention of RBI directions relating to advances sanctioned to a non-banking financial company and its group companies. The bank paid the penalty on 17 July 2021.<ref>{{cite news |last=Shukla |first=Saloni |title=RBI penalises 14 banks for non-adherence to rules on lending to NBFCs |url=https://economictimes.indiatimes.com/industry/banking/finance/banking/rbi-penalises-14-banks-for-non-adherence-to-rules-on-lending-to-nbfcs/articleshow/84208927.cms |work=The Economic Times |date=7 July 2021 |access-date=8 October 2026}}</ref><ref>{{cite web |title=Annual Report 2021-22 |url=https://www.utkarsh.bank/xsite/assests/pdf/Utkarsh_Bank_AR_2021_22.pdf |publisher=Utkarsh Small Finance Bank |date=2022 |access-date=8 October 2026}}</ref>
+
+In September 2023, the [[Securities and Exchange Board of India]] imposed a ₹1 lakh monetary penalty on the bank concerning a ₹25 crore issue of [[non-convertible debenture]]s to Karvy Capital Limited. The debentures, issued as a private placement, were subsequently transferred by Karvy Capital to 355 investors. SEBI determined that the issue amounted to a deemed public issue and found that the bank had not complied with several requirements applicable to public issues of debt securities.<ref>{{cite web |title=Adjudication Order in the matter of Utkarsh Small Finance Bank Limited |url=https://www.sebi.gov.in/enforcement/orders/sep-2023/adjudication-order-in-the-matter-of-utkarsh-small-finance-bank-limited_77144.html |publisher=SEBI |date=20 September 2023 |access-date=8 October 2026}}</ref><ref>{{cite web |title=SEBI Penalty Intimation |url=https://www.utkarsh.bank.in/uploads/pdf/disclosures/template_eleven/SEBIpenaltyIntimation.pdf |publisher=Utkarsh Small Finance Bank |date=21 September 2023 |access-date=8 October 2026}}</ref>
+
+In April 2024, the bank settled proceedings initiated by SEBI concerning prior-period reporting non-compliances under the [[SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015|SEBI Listing Obligations and Disclosure Requirements Regulations]]. The settlement was made without admitting or denying the findings of fact or conclusions of law, upon payment of ₹1,24,23,600 to SEBI. The bank remitted the settlement amount on 27 March 2024.<ref>{{cite web |title=Settlement Order in respect of Utkarsh Small Finance Bank Limited |url=https://www.sebi.gov.in/enforcement/orders/apr-2024/settlement-order-in-respect-of-utkarsh-small-finance-bank-limited_82868.html |publisher=SEBI |date=10 April 2024 |access-date=8 October 2026}}</ref><ref>{{cite news |title=Utkarsh Small Finance Bank pays Rs 1.24 cr to settle allegations of violations of LODR Regulations |url=https://www.moneycontrol.com/news/business/markets/utkarsh-small-finance-bank-pays-rs-1-24-cr-to-settle-allegations-of-violations-of-lodr-regulations-12616831.html |work=Moneycontrol |date=10 April 2024 |access-date=8 October 2026}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

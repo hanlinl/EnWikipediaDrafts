@@ -1,0 +1,70 @@
+{{Short description|Description of the normalized lift, a dimensionless number used in fluid-dynamics and aeronautics}}
+{{Draft topics|transportation|engineering|physics}}
+{{AfC topic|stem}}
+{{AfC submission|||ts=20261030155643|u=Aerophiliac|ns=2}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I have not used AI, Grammarly or Google Translate.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Aerophiliac|Aerophiliac]] ([[User talk:Aerophiliac|talk]]) 15:56, 30 October 2026 (UTC)}}
+===<big>Normalized lift</big>===
+== Outline ==
+The '''normalized lift''' (<math>n_L</math> for 3-d, <math>n_l</math> for 2-d) is a dimensionless number that derives from the lift coefficient <math>C_L</math> and is capable of comparing the ability of generating lift by two or three-dimensional lifting elements of different configurations (e.g., a flying wing, a tail-configured airplane, propeller blades, a hovering bird), of different provenance (e.g, engineered, biological, or biomechanical), and operational modes (i.e., translation, rotation, roto-translation, or flapping)<ref>{{cite journal |last1=Burgers |first1=Phillip |last2=Alexander |first2=David E. |title=Normalized lift: An energy interpretation of the lift coefficient simplifies comparisons of the lifting abilty of rotating and flapping surfaces |journal=PLOS ONE |date=May 21, 2012 |volume=7 |issue=5 |article-number=e36732 |doi=10.1371/journal.pone.0036732 |doi-access=free |pmid=22629326 |pmc=3357408 |bibcode=2012PLoSO...736732B }}</ref>. 
+
+The normalized lift is derived from the equation for the [[lift coefficient]]:
+
+:<math>C_L ={\frac{L}{q\  S_p}}= {\frac{L}{(\frac{1}{2}\rho \ u^2 ) S_p}} ={\frac{L}{(\frac{1}{2}\ u^2 ) \ \rho \ S_p}}  ={\frac{L}{e_{k\ trans} \ \rho \ S_p}} </math>
+
+where 
+* <math>C_L</math>, lift coefficient (in 3-d)
+* <math>L</math>, lift
+* <math>q</math>, dynamic pressure, <math>{(=\frac{1}{2}\rho \ u^2)= {e_{k\ trans} \ \rho }}</math>
+* <math>\rho</math>, density 
+* <math> u </math>, velocity due to translation 
+* <math>S_p</math>, planform (or projected) area of translating lifting surface
+* <math>e_{k\ trans}</math>, kinetic energy due to translation   
+ 
+To arrive at the normalized lift, the lift coefficient undergoes two modifications: (i) the kinetic energy due to translation <math>e_{k\ trans}</math> is uncoupled from the dynamic pressure <math>q</math>, and (ii) the physically relevant wetted surface <math>S_w</math> is chosen in lieu of the legacy arbitrary planform (or projected) area <math>S_p</math>.
+
+== Definition ==
+The equation of the normalized lift, <math>n_L</math>, contains some of the useful features of the lift coefficient, and expands on others. The definition of the normalized lift is:
+
+:<math>n_L = {\frac{L}{e_k \ \rho \ S_w}} </math>   
+
+where 
+* <math>n_L</math>, normalized lift
+* <math>e_k</math>, kinetic energy, in its possible formats: translation, <math>e_{k\ trans}={\tfrac{1}{2}}u^2</math>; rotation and flapping flight during hover, <math>e_{k rot}={\tfrac{1}{2}}{\tfrac{I}{m}} \omega^2</math>; or roto-translation and forward flapping flight, <math> e_{k\ rot\ trans}={\tfrac{1}{2}}u^2 +{\tfrac{1}{2}}{\tfrac{I}{m}} \omega^2</math>.
+* <math>S_w</math>, wetted ''surface'' of lifting surface (in lieu of the legacy planform ''area'' <math>S_p</math>)
+
+The ratio <math>{\tfrac{I}{m}}</math> is the specific moment of inertia, which, as an example, is given for a cylinder in Magnus effect: <math> {\tfrac{1}{2}}\R^2</math>.
+
+The above kinetic energy equations are obtained from any physics book.<ref>{{cite book |last1=Halliday |first1=David |last2=Resnick |first2=Robert |title=Fundamentals of physics |date=1981 |publisher=John Wiley $ Sons |isbn=0-471-08005-5 |page=186 |edition=second}}</ref>
+
+== Uncoupling the kinetic energy ==
+
+The kinetic energy due to translation <math>e_{k\ trans}</math> is imbedded in the lift coefficient equation within the dynamic pressure <math>q</math> as the product of the kinetic energy <math>e_{k\ trans}</math> and density <math>  \rho </math> <ref>{{cite book |last1=Oertel |first1=Herbert |title=Prandtl's essentials of fluid mechanics |date=2024 |publisher=Springer |isbn=978-0-387-40437-0 |page=70}}</ref>. This condition constrains the use of the energy term to translating flyers with fixed wings, and impedes the direct calculation of the lift coefficient of rotating, roto-translating and flapping aerodynamic surfaces. Because of this shortcoming, it makes it necessary to resort to a distinct theory for propellers<ref>{{cite book |last1=McCormick |first1=Barnes W. |title=Aerodynamics, aeronautics, and flight mechanics |date=1979 |publisher=John Wiley & Sons |isbn=0-471-03032-5 |page=343}}</ref>, and rotors<ref>{{cite book |last1=Leishman |first1=J. Gordon |title=Principles of helicopter aerodynamics |date=2016 |publisher=Cambridge University Press |isbn=9781107013353 |edition=2nd.}}</ref>, or introduce involved mathematical alterations to obtain the average lift force and coefficients <ref>{{cite journal |last1=Ellington |first1=C.P. |last2=Dudley |first2=Robert |title=Mechanics of forward flight in bumblebees. I Kinematics and morphology |journal=Journal of Experimental Biology |date=1990 |volume=148 |issue=1 |pages=19–52 |doi=10.1242/jeb.148.1.19 |doi-access=free |bibcode=1990JExpB.148...19D }}</ref>.   
+
+== The wetted area as a geometric reference ==
+
+During flight, the lifting surface, say, of a fixed, translating wing, is subjected to an anisotropic pressure distribution over its wetted surface <math>S_w</math>. In contrast, the lift coefficient assumes a pressure distribution acting on its wing's planform area <math>S_p</math>, which is approximately half its wetted surface. For a given lift ''L'', this increases the pressure on the wing twofold, a choice justified in textbooks covering dimensional analysis using the Buckingham <math>\pi</math> theorem<ref>{{cite book |last1=Granger |first1=Robert A. |title=Fluid Mechanics |date=1985 |publisher=CBS College Publishing |isbn=0-03-062951-9 |page=367}}</ref>. 
+
+A computational fluid dynamic (CFD) approach calculates the generation of lift by a wing by solving the governing fluid equations to obtain pressure and wall shear stress distribution along its outer mold line (OML, or wetted surface) of the wing. The lift force is then obtained by integrating the component of the pressure and viscous forces acting normal to the flight or wind axis over the wetted surface. For reasons yet to be understood, the calculation of the lift coefficient does not use its OML or wetted surface <math>S_w</math>, but ''re-references'' these results to its planform area <math>S_p</math>, a practice that started in the early 1920s<ref>{{cite journal |last1=Prandtl |first1=Ludwig |title=Applications of modern hydrodynamics to aeronautics |journal=NACA Report No. 116 |date=1923}}</ref>. 
+
+The normalized lift is re-referenced back to the wetted surface <math>S_w</math> (or OML) <math> (= 2 \ S_p)</math>, a physics-based geometric reference used in a routine basis in CFD <ref>{{cite book |last1=Katz |first1=Joseph |last2=Plotkin |first2=Allen |title=Low speed aerodynamics |date=2001 |publisher=Cambridge University Press |isbn=978-0-521-66219-2}}</ref>.
+
+== Comparing the normalized lift and the lift coefficient == 
+The normalized lift and the lift coefficient are next applied to evaluate the ability to generate maximum lift by two dissimilar, two-dimensional, lift-generating devices, namely, a translating airfoil, and a roto-translating cylinder in Magnus effect.
+
+The typical maximum normalized lift of a 5-digit airfoil, <math>n_{l\ max\ airfoil}</math>, is 0.9 by a NACA 23012 @ 8.8x106 (= 1.8 / 2 <ref>Abbott, Ira H.; von Doenhoff, Albert E. Theory of wing sections. Dover Publications. p. 498. ISBN 978-0486605869.</ref>, as <math>S_w /S_p</math> = 2). A typical maximum normalized lift of a cylinder, <math>n_{l\ max\ cyl}</math>, is 0.15<ref>{{cite journal |last1=Burgers |first1=Phillip |title=The normalized lift and drag as efficiencies according to the aerodynamic equation of state |journal=SAE |series=SAE Technical Paper Series |date=2026 |volume=1 |article-number=2026-01-6000 |doi=10.4271/2026-01-6000}}</ref>. According to these values, the airfoil is capable of generating a maximum lift that is (= 0.9/0.15) 6 times higher than that of the cylinder. 
+
+The typical maximum lift coefficient of the same 5-digit airfoil, <math>c_{l\ max\ airfoil}</math>, is 1.8 <ref>Abbott, Ira H.; von Doenhoff, Albert E. Theory of wing sections. Dover Publications. p. 498. ISBN 978-0486605869.</ref>. The typical maximum lift coefficient of a cylinder, <math>c_{l\ max\ cyl}</math> is, say, 10 <ref>{{cite journal |last1=Seifert |first1=Jost |title=A review of the Magnus effect in aeronautics |journal=Progress in Aerospace Sciences |date=2012 |volume=55 |pages=17–45 |doi=10.1016/j.paerosci.2012.07.001 |bibcode=2012PrAeS..55...17S }}</ref>. According to these results, the cylinder is capable of generating a maximum lift that is (= 10/1.8) 5.5 times higher than that of the airfoil.  
+
+These conflicting results derive from a consistent overestimation of the legacy lift coefficients of both the airfoil and the cylinder. The <math>C_L</math> of an airfoil
+is overestimated (by a factor of 2) as it uses the planform area <math>S_p</math> instead of the wetted surface (i.e., <math>S_w</math> = <math> 2 \ S_p</math> ). The cause for overestimating the lift coefficient of the cylinder in Magnus effect is more insidious as (i) its kinetic energy term accounts only for its translation, and does not include the term for rotation <math>{(i.e., \frac{1}{2} \ R^2 \ \omega^2) }</math>, and (ii) the cylinder's planform area, <math>S_p</math>, is three times smaller than its wetted area <math>S_w</math> (i.e., <math>S_w = \pi\ S_p</math>). For these two reasons, we obtain the following inequality between the lift coefficient and the normalized lift of a cylinder in Magnus effect: 
+
+:<math>\qquad C_{L\ cyl} >> n_{L\ cyl} \quad;\quad {\frac{L}{(\frac{1}{2}\ u^2)\  \rho\ S_p}} >> {\frac{L}{(\frac{1}{2}\ u^2 + \frac{1}{2} \ R^2 \ \omega^2)\ \rho \ S_w }}\quad;\quad 10 >> 0.15 </math>
+
+A second example of overestimation occurs when calculating the lift coefficient of an aircraft of canard configuration, as (i) its planform area is half its wetted area and (ii) the geometric reference only accounts for the main wing and excludes the lifting canard surface.  
+
+== Other applications == 
+Literature review indicates that the normalized lift is used to evaluate a novel gust generator developed to study the interaction of wings with vertical gusts of controllable interaction time with magnitudes up to 30% of the freestream velocity at low Reynolds numbers.<ref>{{cite journal |last1=Stutz |first1=Colin |last2=Hrynuk |first2=John |last3=Bohl |first3=Douglas |title=Investigation of static wings interacting with vertical gusts of indefinite length at low Reynolds numbers |journal=Experiments in Fluids |date=2022 |volume=63 |issue=82 |article-number=82 |doi=10.1007/s00348-022-03432-7 |bibcode=2022ExFl...63...82S }}</ref>. 
+
+The normalized lift is used to measure force histories on a flat plate wing during different sine-squared plunge maneuvers that significantly exceeded the limits of small-perturbation and small-angle approximations. Agreement is found between potential flow models and the unsteady measurements extended to plunge maneuvers with moderate unsteady to steady velocity ratios <ref>{{cite journal |last1=Perrotta |first1=Gino |last2=Anya R. Jones |first2=Anya R. |title=Quasi-steady approximation of forces on flat plate due to large amplitude plunging maneuvers |journal=AIAAJ |date=20 September 2018 |volume=56 |issue=11 |pages=4232–4242 |doi=10.2514/1.J057194 |bibcode=2018AIAAJ..56.4232P }}</ref>.
+
+An early form of the normalized lift has been used to evaluate the progressive performance of wing flapping while generating thrust while running during the take-off run. This allowed for the quantification of kinetic energy levels output involved in the development of the cursorial approach to the evolution of flapping flight of ''Archaeopteryx''. This approach published in ''Nature''<ref>{{cite journal |last1=Burgers |first1=Phillip |last2=Chiappe |first2=Luis M. |title=The wing of Archaeopteryx as a primary thrust generator |journal=Nature |date=6 May 1999 |volume=399 |pages=60-62}}</ref> is the first attempt at defining realistic energy outputs by the protobird without exceeding its physically realistic limit parameters.

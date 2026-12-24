@@ -1,0 +1,108 @@
+{{AfC submission|d|ai|u=~2026-56697-40|ns=118|decliner=EatingCarBatteries|declinets=20261212045404|ts=20261023155838}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used it to help me write the draft based on websites and publications about Weitzman's index and other overlap coefficients that compare probability distributions.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-56697-40|~2026-56697-40]] ([[User talk:~2026-56697-40|talk]]) 15:58, 23 October 2026 (UTC)}}
+
+----
+{{Short description|Overlap of 2 distributions, normalized coefficient}}
+{{Draft topics|mathematics}}
+{{AfC topic|stem}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+The '''overlap coefficient''' ('''OVL'''), also called '''Weitzman's delta''' or the '''Szymkiewicz–Simpson coefficient''' in its set-theoretic form, is a [[Statistic|statistical]] measure of similarity between two [[Probability distribution|probability distributions]] or two [[Set (mathematics)|sets]]. It measures the proportion of distributional area or set membership that two groups share.<ref name="metricgate">{{cite web |title=Overlap Coefficient (Weitzman's OVL) |url=https://metricgate.com/docs/overlap-coefficient/ |access-date=23 October 2026 |website=MetricGate Documentation}}</ref>
+
+## Definition
+
+For two [[Continuous probability distribution|continuous probability distributions]] with [[Probability density function|probability density functions]] <math>f_1(x)</math> and <math>f_2(x)</math>, the overlap coefficient is the integral of their pointwise minimum:
+
+<math display="block">
+\operatorname{OVL} = \int_{-\infty}^{\infty} \min\bigl(f_1(x), f_2(x)\bigr)\,dx .
+</math>
+
+The coefficient ranges from 0 to 1. A value of 0 indicates no overlap between the distributions, while a value of 1 indicates identical distributions. For [[Discrete probability distribution|discrete probability distributions]], the integral is replaced by a sum.
+
+For two finite sets <math>A</math> and <math>B</math>, the analogous set-theoretic measure is
+
+<math display="block">
+\operatorname{OVL}(A,B) = \frac{|A \cap B|}{\min(|A|,|B|)} .
+</math>
+
+This version equals 1 when one set is fully contained in the other.
+
+## Origin
+
+The overlap coefficient was introduced by M. S. Weitzman in 1970 as a measure of agreement between income distributions across social groups.<ref name="weitzman1970">{{cite journal |last=Weitzman |first=M. S. |year=1970 |title=Measures of overlap of income distributions of white and Negro families in the United States |journal=U.S. Bureau of the Census Technical Paper |volume=22}}</ref> It was later studied by Bradley and Piantadosi (1982) and Inman (1984), among others.<ref name="bradley1982">{{cite journal |last1=Bradley |first1=E. L. |last2=Piantadosi |first2=S. |year=1982 |title=The overlapping coefficient as a measure of agreement between probability distributions and point estimation of the overlap of two normal densities |journal=Communications in Statistics - Theory and Methods |volume=11 |issue=19 |pages=2271–2294}}</ref><ref name="inman1984">{{cite journal |last=Inman |first=H. F. |year=1984 |title=The overlapping coefficient as a measure of agreement between probability distributions |journal=Communications in Statistics - Theory and Methods |volume=13 |issue=11 |pages=1345–1352}}</ref>
+
+## Interpretation
+
+The overlap coefficient is bounded and symmetric. It is often interpreted using conventional thresholds:
+{| class="wikitable"
+!OVL value
+!Interpretation
+|-
+|Above 0.70
+|High similarity; distributions largely overlap
+|-
+|0.40–0.70
+|Moderate separation; substantial but incomplete overlap
+|-
+|Below 0.40
+|Strong separation; distributions are mostly distinct
+|}
+Unlike [[Cohen's d]], which expresses differences in standardized mean units, the overlap coefficient describes practical overlap in terms of the proportion of the distributions that coincide.
+
+## Relationship to other coefficients
+
+The overlap coefficient is related to several other similarity measures:
+
+* The [[Jaccard index]] divides the intersection by the union of two sets, whereas the overlap coefficient divides by the size of the smaller set. The overlap coefficient is therefore more sensitive to subset relationships and can be larger than the Jaccard index.
+* For two [[Normal distribution|normal distributions]] with equal variance, the overlap coefficient has the closed-form relationship
+
+<math display="block">
+\operatorname{OVL} = 2\Phi\left(-\frac{|d|}{2}\right),
+</math> where <math>\Phi</math> is the [[standard normal]] cumulative distribution function and <math>d</math> is Cohen's d. An OVL of approximately 0.69 corresponds to <math>d = 0.8</math>.
+
+* **Matusita's <math>\rho</math>** (Matusita, 1955) is an affinity measure based on the [[geometric mean]] of the two densities rather than their pointwise minimum. For two continuous probability density functions <math>f_1(x)</math> and <math>f_2(x)</math>, it is defined as
+<math display="block">
+\rho = \int_{-\infty}^{\infty} \sqrt{f_1(x)\,f_2(x)}\; dx .
+</math>
+Like the overlap coefficient, <math>\rho</math> ranges from 0 (no common support) to 1 (identical densities), and the integral is replaced by a sum for discrete distributions.<ref name="eidous2022">{{cite journal |last1=Eidous |first1=Omar M. |last2=Daradkeh |first2=Salam K. |year=2022 |title=Estimation of Matusita Overlapping Coefficient <math>\rho</math> for Pair Normal Distributions |journal=Jordan Journal of Mathematics and Statistics |volume=15 |issue=4B |pages=1137–1151}}</ref> Matusita's <math>\rho</math> is sometimes preferred in [[classification|classification and discrimination]] contexts because the geometric mean downweights regions where one density is very small, making it less sensitive to tail behavior than the pointwise-minimum definition.<ref name="mulekar2000">{{cite journal |last1=Mulekar |first1=M. S. |last2=Mishra |first2=S. N. |year=2000 |title=Overlap coefficients of two normal densities: equal means case |journal=Journal of the Japan Statistical Society |volume=30 |issue=2 |pages=169–180}}</ref>
+
+* **Morisita's <math>\lambda</math>** (Morisita, 1959) is an overlap index developed for [[ecology|ecological]] count data and is typically defined for two discrete samples or communities. Let <math>x_{ij}</math> be the count (or proportion) of category <math>i</math> in sample <math>j</math>, and let <math>N_j = \sum_i x_{ij}</math> be the total count in sample <math>j</math>. Morisita's index of overlap between samples <math>j</math> and <math>k</math> is
+<math display="block">
+C_{\lambda} = \frac{2 \sum_{i} x_{ij}\,x_{ik}}{(\lambda_j + \lambda_k)\,N_j\,N_k},
+</math>
+where <math>\lambda_j</math> is the [[Simpson index|Simpson diversity index]] of sample <math>j</math>,
+<math display="block">
+\lambda_j = \frac{\sum_{i} x_{ij}(x_{ij}-1)}{N_j(N_j-1)} .
+</math>
+The coefficient ranges from 0 (no shared categories) to 1 (the two samples use categories in identical proportions).<ref name="morisita1959">{{cite journal |last=Morisita |first=Masaaki |year=1959 |title=Measuring of interspecific association and similarity between communities |journal=Memoirs of the Faculty of Science, Kyushu University, Series E (Biology) |volume=3 |pages=65–80}}</ref><ref name="horn1966">{{cite journal |last=Horn |first=Henry S. |year=1966 |title=Measurement of "Overlap" in comparative ecological studies |journal=The American Naturalist |volume=100 |issue=914 |pages=419–424}}</ref> A widely used modification by [[Henry Horn|Horn]] (1966) replaces the Simpson-index terms with sums of squared proportions and is often written
+<math display="block">
+C = \frac{2 \sum_i p_{ij}\,p_{ik}}{\sum_i p_{ij}^2 + \sum_i p_{ik}^2},
+</math>
+where <math>p_{ij} = x_{ij}/N_j</math> is the proportion of category <math>i</math> in sample <math>j</math>.<ref name="horn1966"/>
+## Estimation
+
+In practice, the overlap coefficient is often estimated using [[kernel density estimation]] (KDE). Smooth density curves are estimated for each group on a shared grid of values, and the pointwise minimum of the two curves is integrated numerically. This approach makes no distributional assumptions and can be used with skewed, multimodal, or non-normal data.<ref name="schmid2000">{{cite journal |last1=Schmid |first1=F. |last2=Schmidt |first2=A. |year=2000 |title=A nonparametric measure of the overlapping coefficient |journal=Computational Statistics & Data Analysis |volume=34 |issue=1 |pages=51–61}}</ref>
+
+When normal distributions can be assumed, a parametric estimate based on the closed-form expression above may be used. [[Bootstrapping (statistics)|Bootstrap]] confidence intervals can be used to quantify sampling uncertainty.
+
+## Applications
+
+The overlap coefficient is used in several fields:
+
+* [[Ecology]]: to quantify resource utilization overlap between species.
+* [[Psychology]] and [[medicine]]: to assess the practical significance of treatment effects.
+* [[Quality control]]: to compare product measurement distributions with specifications.
+* [[Data mining]] and [[network analysis]]: as a similarity metric for sets of features or graph connections, often under the name Szymkiewicz–Simpson coefficient.
+
+## See also
+
+* [[Jaccard index]]
+* [[Dice–Sørensen coefficient]]
+* [[Cohen's d]]
+* [[Kernel density estimation]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

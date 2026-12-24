@@ -1,0 +1,80 @@
+{{AfC submission|d|ai|u=GracyV|ns=118|decliner=Kisseran|declinets=20261201141514|ts=20261201140619}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The draft text was written with Claude (an AI assistant by Anthropic) at my request, using information from the company's own websites. I reviewed it before submitting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:GracyV|GracyV]] ([[User talk:GracyV|talk]]) 14:06, 1 December 2026 (UTC)}}
+
+----
+{{Short description|Indian information technology company}}
+{{Draft topics|south-asia|technology}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name             = NAOMI TECH Solutions
+| type             = Private
+| industry         = [[Information technology]]
+| founded          = 2020
+| founder          = Gracy V.
+| hq_location_city = [[Coimbatore]], [[Tamil Nadu]]
+| hq_location_country = India
+| key_people       = Gracy V. (founder and CEO)
+| products         = NaomiEduHub, Naomi Gospel Stream, WayUP, church management software, two-wheeler service centre software
+| services         = Web development, software development, mobile app development, telecommunications services
+| website          = {{URL|https://naomitechsolutions.com}}
+}}
+
+'''NAOMI TECH Solutions''' is an Indian [[information technology]] company based in Vellalore, [[Coimbatore]], [[Tamil Nadu]]. Founded in 2020 by Gracy V., it develops websites, custom software and mobile applications, provides telecommunications services to businesses, and publishes its own software products for schools, churches and vehicle service centres.<ref name="about">{{cite web |title=About Us |url=https://naomitechsolutions.com/about |publisher=NAOMI TECH Solutions |access-date=1 December 2026}}</ref><!-- NEEDS INDEPENDENT SOURCE -->
+
+== History ==
+=== Founder ===
+The company was founded by Gracy V., who holds a [[Master of Business Administration]] degree and serves as its founder and chief executive officer, overseeing the company's technology strategy and business operations.<ref name="about" /><!-- NEEDS INDEPENDENT SOURCE: e.g. a newspaper article or interview about the founder -->
+
+=== Company history ===
+NAOMI TECH Solutions was established in Coimbatore in 2020.<ref name="about" /><!-- NEEDS INDEPENDENT SOURCE: e.g. a newspaper article about the company launch --> It initially offered web and software development services to local businesses in Coimbatore and Tamil Nadu, and later expanded into mobile applications, cloud services, cybersecurity and telecommunications services.<ref name="about" /> The company subsequently began developing its own software products, including a school management system (NaomiEduHub), a Tamil Christian music streaming platform (Naomi Gospel Stream) and a product launch board (WayUP).<ref name="products" /><!-- NEEDS INDEPENDENT SOURCE -->
+
+== Products ==
+In addition to client projects, the company develops and sells its own software products, offered either free of charge or on annual subscription.<ref name="products">{{cite web |title=Our Products |url=https://naomitechsolutions.com/products |publisher=NAOMI TECH Solutions |access-date=1 December 2026}}</ref>
+
+=== NaomiEduHub ===
+NaomiEduHub is a cloud-based school management system designed for Indian schools.<ref name="eduhub">{{cite web |title=NaomiEduHub |url=https://www.naomieduhub.com/ |publisher=NAOMI TECH Solutions |access-date=1 December 2026}}</ref><!-- NEEDS INDEPENDENT SOURCE -->
+
+'''Administration.''' The software handles student admissions, fee collection, student and staff attendance, class timetables, leave management, staff payroll and payslips, library records, identity cards and school transport tracking. Fees can be paid online through [[Unified Payments Interface|UPI]], cards and net banking, with receipts generated automatically.<ref name="eduhub" />
+
+'''Academics.''' It supports both online and manual examinations and produces report cards in [[Central Board of Secondary Education|CBSE]], [[Indian Certificate of Secondary Education|ICSE]] and state board formats.<ref name="eduhub" />
+
+'''Communication and apps.''' Schools can send notices and messages to parents through [[WhatsApp]] and mobile push notifications. Separate web and mobile apps are provided for staff, parents and students using a single login, with 23 built-in user roles.<ref name="eduhub" />
+
+'''School website.''' Each school receives a mobile-friendly public website, hosted on a NaomiEduHub subdomain or the school's own domain and managed from the same admin panel.<ref name="eduhub" />
+
+'''AI features.''' The system includes AI tools for drafting notices in six Indian languages, analysing learning gaps, suggesting report card remarks, suggesting timetables and substitute teachers, and answering admission enquiries on the school website. Student names are masked before data is processed by the AI features.<ref name="eduhub" />
+
+'''Multi-branch and data handling.''' Schools with several campuses can give each branch administrator access to their own campus while owners view all branches. Each school's data is kept separate, access is role-based, and important changes are logged. Existing student data can be imported from spreadsheets.<ref name="eduhub" />
+
+=== Naomi Gospel Stream ===
+Naomi Gospel Stream is a free online streaming platform for Tamil [[Christian music|Christian and gospel music]], available in Tamil and English.<ref name="gospel">{{cite web |title=Naomi Gospel Stream |url=https://naomigospelstream.com/ |publisher=NAOMI TECH Solutions |access-date=1 December 2026}}</ref><!-- NEEDS INDEPENDENT SOURCE --> Its catalogue contains more than 270 songs across more than 15 albums and 9 genres, including songs by [[D. G. S. Dhinakaran]], John Berchmans and Paul Thangiah, along with collections such as ''Siluvai Paadalgal'' and Sunday school songs.<ref name="products" /><ref name="gospel" /> Listeners can browse by artist, album, genre or playlist, view artist and album profiles, and register for an account to create their own playlists. The platform works on both mobile and desktop browsers.<ref name="products" />
+
+=== WayUP ===
+WayUP is an online launch board on which independent developers and small businesses list new products, apps, websites and social media profiles.<ref name="wayup">{{cite web |title=WayUP |url=https://wayup.lol/ |publisher=NAOMI TECH Solutions |access-date=1 December 2026}}</ref><!-- NEEDS INDEPENDENT SOURCE --> Listings are free on a community board, while paid placements are ranked on weekly and all-time leaderboards according to the amount paid; paid listings are labelled and weekly rankings reset every Monday.<ref name="wayup" /> Listings are organised into 32 categories, such as developer tools, AI agents, productivity tools and business software, as well as country boards. Each listing publicly displays its number of clicks and visitors, and makers are given a badge and sharing kit to promote their listing.<ref name="products" />
+
+=== Church management software ===
+The company's church management application allows churches to maintain a member directory with family groups and profiles, schedule services, events and meetings, collect tithes and donations online, record prayer requests and testimonies, organise ministry groups, host a sermon library with streaming, and send announcements to members through push notifications.<ref name="products" />
+
+=== Two-wheeler service centre software ===
+The company's service centre software is designed for motorcycle and scooter workshops and tracks a vehicle from customer walk-in to delivery. It provides digital job cards with vehicle photographs, real-time spare-parts inventory tracking, customer and vehicle service history, automatic [[Goods and Services Tax (India)|GST]]-compliant invoicing, service reminders by SMS and WhatsApp, tracking of mechanic performance and payments, and support for multiple branches.<ref name="products" />
+
+=== School website templates ===
+The company also offers a mobile-responsive website template for schools, colleges and other educational institutions. It includes online admission enquiry forms, photo and video galleries, news and events sections, faculty profile and achievement pages, a parent portal and search engine optimisation.<ref name="products" />
+
+== Services ==
+The company offers web design and development, custom software development, mobile app development for [[Android (operating system)|Android]] and [[iOS]], [[cloud computing]] services, [[computer security|cybersecurity]] services, [[Voice over IP|VoIP]] and network infrastructure, IT consulting and technical support.<ref name="services">{{cite web |title=Our Services |url=https://naomitechsolutions.com/services |publisher=NAOMI TECH Solutions |access-date=1 December 2026}}</ref>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://naomitechsolutions.com}}
+
+{{Draft categories|
+[[Category:Information technology companies of India]]
+[[Category:Companies based in Coimbatore]]
+[[Category:Software companies established in 2020]]
+[[Category:Indian companies established in 2020]]
+}}

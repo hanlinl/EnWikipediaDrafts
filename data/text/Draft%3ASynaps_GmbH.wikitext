@@ -1,0 +1,69 @@
+{{Short description|Austrian architectural design software company}}
+{{Draft topics|software|business-and-economics|technology}}
+{{AfC topic|org}}
+{{AfC submission|||ts=20261224142602|u=Eris at Synaps|ns=2}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Claude (AI) helped me find sources and fixed grammar in my sentences.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Eris at Synaps|Eris at Synaps]] ([[User talk:Eris at Synaps|talk]]) 14:26, 24 December 2026 (UTC)}}
+{{Use dmy dates|date=December 2026}}
+{{Use British English|date=December 2026}}
+
+{{Infobox company
+| name = synaps GmbH
+| type = Private company (GmbH)
+| industry = [[Computer-aided design]] software
+| founded = {{start date and age|2023|4|28|df=y}}
+| founder = Brendon Ahmeti<br />Agron Bajraktari<br />Kevin Cobaj
+| hq_location = [[Vienna]]
+| hq_location_country = Austria
+| key_people = Brendon Ahmeti (CEO)
+| products = Synaps
+| website = {{URL|https://synaps.app}}
+}}
+
+'''synaps GmbH''' is an Austrian software company headquartered in [[Vienna]]. It develops Synaps, a browser-based architectural design and drafting application used for creating and editing architectural drawings and three-dimensional visualisations.<ref name="company">{{cite web |url=https://synaps.app/company/ |title=About Synaps - the team behind the AI architecture software |website=Synaps |access-date=18 December 2026}}</ref><ref name="home">{{cite web |url=https://synaps.app/ |title=Synaps - AI architecture software for building drawings |website=Synaps |access-date=18 December 2026}}</ref>
+
+The company was founded in 2023 by Brendon Ahmeti, Agron Bajraktari and Kevin Cobaj.<ref name="company" /><ref name="tt2026">{{cite web |url=https://www.trendingtopics.eu/viennas-synaps-raises-3-6m-pre-seed-to-build-ai-canvas-for-architects/ |title=Vienna’s Synaps Raises $3.6M Pre-Seed to Build “AI Canvas” for Architects |website=Trending Topics |last=Steinschaden |first=Jakob |date=6 May 2026 |access-date=18 December 2026}}</ref>
+
+== History ==
+
+The company was registered in Austria on 28 April 2023 under the name synaps GmbH, with its registered office in Vienna..<ref name="northdata">{{cite web |url=https://www.northdata.com/synaps%20GmbH,%20Wien/603572g |title=synaps GmbH, Vienna, Austria, Firmenbuch 603572g: Network, Financial information |website=North Data |access-date=18 December 2026}}</ref><ref name="firmenatlas">{{cite web |url=https://www.firmenatlas.com/firma/603572g |title=synaps GmbH - Firmenbuch & Jahresabschlüsse kostenlos |website=Firmenatlas |language=de |access-date=18 December 2026}}</ref> Its registered business purpose includes software development and the provision of information technology services.<ref name="northdata" />
+
+According to ''[[Tech.eu]]'', the company spent approximately two years in stealth mode before publicly introducing its software.<ref name="techeu2025">{{cite web |url=https://tech.eu/2025/02/05/synaps-emerges-from-stealth-mode-with/ |title=Synaps emerges from stealth mode with €1.4M funding for its ‘Figma for Architects’ |website=Tech.eu |last=Lawrence |first=Cate |date=5 February 2025 |access-date=18 December 2026}}</ref>
+
+In February 2025, Synaps announced €1.4 million in pre-launch funding and opened a beta programme for its collaborative architectural planning application.<ref name="techeu2025" /><ref name="bk2025">{{cite web |url=https://brutkasten.com/artikel/synaps-wiener-proptech-sichert-sich-fuer-erste-beta-version-14-mio-pre-launch-investment |title=Synaps: Wiener PropTech sichert sich für erste Beta-Version 1,4 Mio. Pre-Launch-Investment |website=brutkasten |author=Die Redaktion |date=5 February 2025 |language=de |access-date=18 December 2026}}</ref>
+
+The funding round included business angels such as Martin Müller, former chief executive of JP Immobilien, and Fredrik Björk, chief executive of Grafbase.<ref name="techeu2025" /> Separately, the Austrian Research Promotion Agency (FFG) funded a research project by the company titled "Synaps - AI-driven collaborative canvas for architects". The project ran from April 2024 to April 2026.<ref name="ffg">{{cite web |url=https://projekte.ffg.at/projekt/5128816 |title=Synaps - AI-driven collaborative canvas for architects |website=FFG Projektdatenbank |access-date=18 December 2026}}</ref>
+
+In November 2025, the company presented a beta version of Synaps at an event in [[Tirana]], Albania.<ref name="tnw2026">{{cite web |url=https://thenextweb.com/news/synaps-3-6m-pre-seed-ai-architecture-exclusive |title=Exclusive: Synaps raises $3.6M to build an AI design canvas for architects that could challenge AutoCAD |website=The Next Web |last=Stanciuc |first=Ana-Maria |date=30 April 2026 |access-date=18 December 2026}}</ref><ref name="tt2026" />
+
+In April 2026, Synaps announced a US$3.6 million pre-seed funding round, equivalent to approximately €3.06 million. The investors included [[Plug and Play Tech Center|Plug and Play]] and the Zagreb-based venture capital firm Fil Rouge Capital.<ref name="tnw2026" /><ref name="eus2026">{{cite web |url=https://www.eu-startups.com/2026/05/if-figma-and-lovable-had-a-child-that-became-an-architect-synaps-raises-e3-06-million-to-rival-autocad/ |title=“If Figma and Lovable had a child that became an architect”: Synaps raises €3.06 million to rival AutoCAD |website=EU-Startups |last=Raj |first=Rahul |date=1 May 2026 |access-date=18 December 2026}}</ref><ref name="bk2026">{{cite web |url=https://brutkasten.com/artikel/synaps-wiener-proptech-erhaelt-36-millionen-us-dollar-investment-von-plug-and-play-und-fil-rouge |title=Synaps: Wiener PropTech erhält 3,6 Millionen US-Dollar-Investment von Plug and Play und Fil Rouge |website=brutkasten |author=Die Redaktion |date=7 May 2026 |language=de |access-date=18 December 2026}}</ref>
+
+At the time of the funding announcement, the company reported approximately 60,000 registered users, 1,500 daily active users and several hundred paying customers. It also reported opening an office in [[San Francisco]].<ref name="tt2026" /><ref name="bk2026" />
+
+== Founders ==
+
+Synaps was founded by Brendon Ahmeti, Agron Bajraktari and Kevin Cobaj. Ahmeti serves as the company's chief executive officer.<ref name="company" /><ref name="tt2026" />
+
+According to ''Trending Topics'', the founders are of Albanian origin and studied and lived in Vienna.<ref name="tt2026" /> The three founders are also registered as managing directors of synaps GmbH.<ref name="northdata" />
+
+== Software ==
+
+Synaps is a browser-based architectural design and drafting application that combines computer-aided design tools with artificial intelligence-assisted features.<ref name="home" /><ref name="techeu2025" />
+
+The software allows users to create and edit floor plans, trace existing drawings and sketches into editable plans, and generate layouts from text descriptions.<ref name="home" /><ref name="cc2026">{{cite web |url=https://computingchronicle.com/ai/ai-drafting-startup-synaps-enters-crowded-architecture-software-market |title=AI drafting startup Synaps enters crowded architecture software market |website=The Computing Chronicle |author=Staff Reporter |date=9 July 2026 |access-date=18 December 2026}}</ref>
+
+The application supports architectural views including floor plans, sections, elevations and three-dimensional models of buildings. The company describes these views as linked within the same project.<ref name="home" />
+
+Synaps also supports real-time collaboration on shared projects and the export of drawings in PDF, DWG, DXF and IFC formats.<ref name="home" /><ref name="techeu2025" />
+
+The company's artificial intelligence-based floor plan generation technology is marketed under the name Vecy. It is used to generate architectural floor plan layouts from text descriptions.<ref name="home" /><ref name="tt2026" />
+
+== References ==
+
+{{Reflist}}
+
+== External links ==
+
+* {{Official website|https://synaps.app}}
+
+[[:Category:Companies based in Vienna]]
+[[:Category:Computer-aided design software]]

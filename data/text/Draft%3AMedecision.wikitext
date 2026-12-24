@@ -1,0 +1,92 @@
+{{AfC submission|d|corp|u=SuperBossGeorge|ns=118|decliner=Sulfurboy|declinets=20261124202311|ts=20261124202216}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=SuperBossGeorge|ns=118|decliner=Theroadislong|declinets=20261030225247|small=yes|ts=20261030221630}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=[[WP:ORGTRIV]] and [[WP:CHURN]] do not demonstrate notability. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 20:23, 24 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>All prose was rewritten after the LLM decline by a professional writer (agency Superside), working from the cited sources. The writer was restricted from using AI tools and confirmed none were used.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:SuperBossGeorge|SuperBossGeorge]] ([[User talk:SuperBossGeorge|talk]]) 20:22, 24 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to help research sources, assess them against WP:NCORP, and draft the initial text and citation formatting. I reviewed the draft and its sources, and colleagues and our agency edited it. The chat contains confidential internal company discussion, so I'm describing the use rather than sharing the transcript.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:SuperBossGeorge|SuperBossGeorge]] ([[User talk:SuperBossGeorge|talk]]) 22:16, 30 October 2026 (UTC)}}
+
+----
+
+{{Short description|American health care software company}}
+{{Draft topics|software|business-and-economics|stem}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name             = Medecision
+| former_name      = MEDecision, Inc.
+| type             = [[Subsidiary]]
+| industry         = [[Health information technology]]
+| founded          = 1988 in [[Wayne, Pennsylvania]], U.S.
+| founder          = David St. Clair
+| hq_location_city = [[King of Prussia, Pennsylvania|King of Prussia]], Pennsylvania
+| hq_location_country = U.S.
+| key_people       = Kenneth Young ([[Chief executive officer|CEO]])
+| parent           = [[Health Care Service Corporation]]
+| traded_as        = Formerly {{NASDAQ|MEDE}}
+| website          = {{URL|https://www.medecision.com}}
+}}
+
+'''Medecision''' is an American software company headquartered in [[King of Prussia, Pennsylvania]].<ref name="pr2024" /> The company's solutions focus on care management, [[utilization management]], and population health functions.<ref name="excell2025" /> Its core clients include health plans, third-party administrators, and healthcare organizations.<ref name="excell2025" /> In August 2008, Medecision completed a merger with [[Health Care Service Corporation]] (HCSC), one of its largest clients at the time, and became a wholly-owned subsidiary.<ref name="sec2008" /><ref name="hfn2008" />
+
+== History ==
+Medecision was founded in 1988 in [[Wayne, Pennsylvania]], by David St. Clair, who served as CEO for two decades.<ref name="secproxy2008" /><ref name="inquirer2008" /> The company held an [[initial public offering]] in 2006 and listed its shares on the [[Nasdaq]] under the ticker symbol MEDE.<ref name="sec2008" /><ref name="hfnchief2008" /> By the time it was acquired two years later, Medecision was run with approximately 250 employees.<ref name="inquirer2008" /> Its solutions included Alineo, a health care management platform for managing case, utilization, and disease management, and Nexalign, a healthcare information exchange service.<ref name="sec2008" /> The software was used by insurance companies to manage the care of subscribers with chronic illnesses.<ref name="inquirer2008" />
+
+== Acquisition by HCSC ==
+Following its partnership with Medecision to consolidate its care management systems serving four existing plans into one care management platform, HCSC acquired all outstanding Medecision shares and completed its acquisition in August 2008.<ref name="hfn2008" /><ref name="sec2008" /><ref name="instech2008" /> HCSC was the largest customer-owned health insurer in the US, operating [[Blue Cross Blue Shield Association|Blue Cross and Blue Shield]] Plans in New Mexico, Texas, Illinois, and Oklahoma.<ref name="hfn2008" /> The acquisition announcement stated that Medecision would continue operating independently under HCSC ownership.<ref name="sec2008" />
+
+== Leadership and expansion ==
+David St. Clair briefly returned from retirement to serve as CEO of Medecision in 2010.<ref name="mh2010" /> Deborah M. Gage succeeded him in February 2011 and held the position for the next 10 years.<ref name="bw2011" /><ref name="di2021" /> Kenneth Young has served as CEO since April 2021, having previously held leadership roles at Medecision from 2010 to 2016.<ref name="di2021" /><ref name="ceo2026" />
+
+In 2017, Medecision acquired AxisPoint Health's platform business client base, which consisted mainly of government payer organizations.<ref name="signify2017" /> Medecision planned to transition those clients to its own Aerial population health platform.<ref name="hit2017" /><ref name="signify2017" /> In 2019, Medecision also acquired GSI Health, whose founder and CEO LeRoy E. Jones agreed to take on the role of Senior Vice President.<ref name="hit2019" /> In 2025, Medecision acquired healthcare consultancy Excell Healthcare Advisors.<ref name="excell2025" />
+
+== Platform ==
+In 2026, Medecision stated that its Aerial Platform had been updated and unified under the Medecision name.<ref name="bb2026" />
+
+== References ==
+{{reflist|refs=
+
+<ref name="pr2024">{{cite press release |title=Medecision launches advanced Aerial Data Platform and Clinical Intelligence Engine |publisher=Medecision |via=PR Newswire |date=18 June 2024 |url=https://www.prnewswire.com/news-releases/medecision-launches-advanced-aerial-data-platform-and-clinical-intelligence-engine-302174888.html |access-date=27 October 2026}}</ref>
+
+<ref name="excell2025">{{cite press release |title=Medecision announces strategic acquisition of Excell Healthcare Advisors |publisher=Medecision |date=2025 |url=https://www.medecision.com/medecision-announces-strategic-acquisition-of-excell-healthcare-advisors-a-nationally-recognized-healthcare-consultancy/ |access-date=27 October 2026}}</ref>
+
+<ref name="sec2008">{{cite web |title=MEDecision to operate independently and continue focus on technology development and customer service |publisher=U.S. Securities and Exchange Commission |date=15 August 2008 |url=https://www.sec.gov/Archives/edgar/data/1367705/000110465908053229/a08-21711_1ex99d1.htm |access-date=27 October 2026}}</ref>
+
+<ref name="hfn2008">{{cite news |title=MEDecision agrees to merger with HCSC |work=Healthcare Finance News |date=18 June 2008 |url=https://www.healthcarefinancenews.com/news/medecision-agrees-merger-hcsc |access-date=27 October 2026}}</ref>
+
+<ref name="secproxy2008">{{cite web |title=MEDecision, Inc. definitive proxy statement (Schedule 14A) |publisher=U.S. Securities and Exchange Commission |date=2008 |url=https://www.sec.gov/Archives/edgar/data/1367705/000104746908005038/a2184872zdef14a.htm |access-date=27 October 2026}}</ref>
+
+<ref name="inquirer2008">{{cite news |title=MEDecision sale to Chicago insurer completed |work=The Philadelphia Inquirer |date=15 August 2008 |url=https://www.inquirer.com/philly/business/homepage/20080815_MEDecision_sale_to_Chicago_firm_completed.html |access-date=27 October 2026}}</ref>
+
+<ref name="hfnchief2008">{{cite news |title=MEDecision chief eyes success with HCSC |work=Healthcare Finance News |date=23 July 2008 |url=https://www.healthcarefinancenews.com/news/medecision-chief-eyes-success-hcsc |access-date=27 October 2026}}</ref>
+
+<ref name="instech2008">{{cite news |title=Inside HCSC's MEDecision buy |work=Insurance & Technology |date=2008 |url=http://www.insurancetech.com/inside-hcscandrsquos-medecision-buy/d/d-id/1310533 |url-status=dead |archive-url=https://web.archive.org/web/20150716004304/http://www.insurancetech.com:80/inside-hcscandrsquos-medecision-buy/d/d-id/1310533 |archive-date=16 July 2015 |access-date=27 October 2026}}</ref>
+
+<ref name="mh2010">{{cite news |title=HITS Alert: MEDecision founder re-joins as CEO |work=Modern Healthcare |date=30 July 2010 |url=https://www.modernhealthcare.com/article/20100730/NEWS/307309974/hits-alert-medecision-founder-re-joins-as-ceo/ |access-date=27 October 2026}}</ref>
+
+<ref name="bw2011">{{cite news |title=Gage named MEDecision president, CEO |work=HealthExec |url=https://healthexec.com/topics/patient-care/precision-medicine/gage-named-medecision-president-ceo |access-date=27 October 2026}}</ref>
+
+<ref name="di2021">{{cite news |title=DI People: Kimberly-Clark, Medecision, Comerica Bank, and More Make Moves |work=Dallas Innovates |date=16 April 2021 |url=https://dallasinnovates.com/di-people-kimberly-clark-medecision-comerica-bank-and-more-make-moves/ |access-date=27 October 2026}}</ref>
+
+<ref name="ceo2026">{{cite web |title=From mandate to opportunity: Why healthcare must gear up for AI now |publisher=Medecision |url=https://www.medecision.com/from-mandate-to-opportunity-why-healthcare-must-gear-up-for-ai-now/ |access-date=27 October 2026}}</ref>
+
+<ref name="signify2017">{{cite web |title=Medecision acquires AxisPoint Health's platform clients |publisher=Signify Research |url=https://www.signifyresearch.net/insights/medecision-acquires-axispoint-healths-platform-clients/ |access-date=27 October 2026}}</ref>
+
+<ref name="hit2017">{{cite news |title=Medecision acquires AxisPoint Health platform |work=HIT Consultant |date=4 October 2017 |url=https://hitconsultant.net/2017/10/04/medecision-acquires-axispoint-health-platform/ |access-date=27 October 2026}}</ref>
+
+<ref name="hit2019">{{cite news |title=Medecision acquires population health platform GSI Health |work=HIT Consultant |date=29 October 2019 |url=https://hitconsultant.net/2019/10/29/medecision-acquires-gsi-health/ |access-date=27 October 2026}}</ref>
+
+<ref name="bb2026">{{cite press release |title=Medecision named #1 care management, LTSS, and complex care coordination technology vendor by Black Book Research in 2026 |publisher=Medecision |via=GlobeNewswire |date=10 June 2026 |url=https://www.globenewswire.com/news-release/2026/06/10/3309666/0/en/Medecision-Named-1-Care-Management-LTSS-and-Complex-Care-Coordination-Technology-Vendor-by-Black-Book-Research-in-2026.html |access-date=27 October 2026}}</ref>
+
+}}
+
+== External links ==
+* {{Official website|https://www.medecision.com}}
+
+[[:Category:Health care software companies]]
+[[:Category:Software companies based in Pennsylvania]]
+[[:Category:Companies based in Montgomery County, Pennsylvania]]
+[[:Category:Software companies established in 1988]]
+[[:Category:1988 establishments in Pennsylvania]]
+[[:Category:2008 mergers and acquisitions]]

@@ -1,0 +1,1024 @@
+{{Short description|The article presents a summary of genetic ancestry across Latin America and the Caribbean}}
+{{Draft topics|central-america|north-america|south-america|biology|society|history}}
+{{AfC topic|stem}}
+{{AfC submission|||ts=20261110180237|u=Domen von Wielkopolska|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I did not use an AI chatbot.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Domen von Wielkopolska|Domen von Wielkopolska]] ([[User talk:Domen von Wielkopolska|talk]]) 18:02, 10 November 2026 (UTC)}}
+{{AfC submission|t||ts=20261110174121|u=Domen von Wielkopolska|ns=118|demo=}}
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+The genetic ancestry of [[Latin America|Latin American]] and [[Caribbean]] ([[Latin America and the Caribbean|LAC]]) populations reflects the complex demographic history of the Americas, shaped by [[Population history of the Indigenous peoples of the Americas|Indigenous American populations]], [[European colonization of the Americas|European colonization]], the [[Atlantic slave trade|transatlantic slave trade]], and subsequent waves of migration. The genetic composition of these populations varies considerably across the region, reflecting differences in colonial history, settlement patterns, migration, and the demographic structure of individual countries and territories. However, most contemporary Latin American and Caribbean populations exhibit varying degrees of admixture between three principal ancestral components: Indigenous American, European (predominantly [[Southern Europe|Southern European]], particularly [[Spaniards|Spanish]] and [[Portuguese people|Portuguese]]), and [[Sub-Saharan Africa|Sub-Saharan African]].<ref name="De_OliveiraSecolinLopes-Cendes2023-1">{{Cite journal |last1=De Oliveira |first1=Thais C. |last2=Secolin |first2=Rodrigo |last3=Lopes-Cendes |first3=Iscia |date=2023-01-19 |title=A review of ancestrality and admixture in Latin America and the caribbean focusing on native American and African descendant populations |journal=Frontiers |language=English |volume=14 |article-number=1091269 |doi=10.3389/fgene.2023.1091269 |doi-access=free |pmid=36741309 |pmc=9893294 |issn=1664-8021}}</ref> The relative proportions of these ancestries differ substantially between and within countries. Indigenous American ancestry is more prevalent in the [[Andes|Andean region]] (especially [[Bolivia]] and [[Peru]]), in parts of [[Mexico]], and in parts of [[Central America]] (especially [[Guatemala]] and [[Panama]]), while European ancestry is particularly prominent in [[Uruguay]], parts of [[Argentina]], parts of [[Caribbean|the Caribbean]] (especially [[Cuba]]) and in [[South Region, Brazil|southern Brazil]]. Sub-Saharan African ancestry is especially significant in the Caribbean (including [[Haiti]] and [[Jamaica]]), as well as in coastal regions of Brazil, Colombia, Venezuela and other areas with substantial histories of enslaved African populations. Additional contributions from Middle Eastern, East Asian and South Asian populations are also present in certain communities, resulting from immigration during the [[19th century|nineteenth]] and [[20th century|twentieth]] centuries.<ref name="Lizcano">{{cite journal|last=Lizcano Fernández|first=Francisco|date=May–August 2005|title=Composición Étnica de las Tres Áreas Culturales del Continente Americano al Comienzo del Siglo XXI|journal=Convergencia|volume=38|pages=185–195|publisher=[[Universidad Autónoma del Estado de México]], Centro de Investigación en Ciencias Sociales y Humanidades|location=Mexico|issn=1405-1435|url=http://convergencia.uaemex.mx/rev38/38pdf/LIZCANO.pdf|language=es|url-status=dead|archive-url=https://web.archive.org/web/20080920172933/http://convergencia.uaemex.mx/rev38/38pdf/LIZCANO.pdf|archive-date=2008-09-20}}</ref>
+
+== Global ancestry proportions in Latin American and Caribbean countries ==
+Global genetic ancestry is defined as the relative proportion of ancestral blocks inherited from different populations across an individual's genome. The chromosomes of an individual with admixed ancesttry consist of a mosaic of blocks from his ancestral populations, and the overall genetic ancestry, or global ancestry of an individual, is the relative proportion of ancestral blocks from each contributing population across the chromosomes.<ref>{{Cite journal |last1=Thornton |first1=Timothy A. |last2=Bermejo |first2=Justo Lorenzo |date=2014 |title=Local and global ancestry inference and applications to genetic association analysis for admixed populations |journal=Genetic Epidemiology |volume=38 Suppl 1 |issue=1 |pages=S5–S12 |doi=10.1002/gepi.21819 |issn=1098-2272 |pmc=4339867 |pmid=25112189}}</ref>
+
+=== South America ===
+
+==== Argentina ====
+Based on ten genetic studies of the Argentinian population published between 2007 and 2020, the average [[Autosome|autosomal ancestry]] proportions in Argentina are 72.36% of European and [[Middle East and North Africa|MENA]] ancestry, 23.76% of Indigenous American and East Asian ancestry, and 3.87% of Sub-Saharan African ancestry.
+{| class="wikitable sortable"
+|+
+!Study
+!European and MENA ancestry
+!Indigenous American and East Asian ancestry
+!Sub-Saharan African ancestry
+|-
+|Seldin et al. 2007<ref>{{Cite journal |last1=Seldin |first1=Michael F. |last2=Tian |first2=Chao |last3=Shigeta |first3=Russell |last4=Scherbarth |first4=Hugo R. |last5=Silva |first5=Gabriel |last6=Belmont |first6=John W. |last7=Kittles |first7=Rick |last8=Gamron |first8=Susana |last9=Allevi |first9=Alberto |last10=Palatnik |first10=Simon A. |last11=Alvarellos |first11=Alejandro |last12=Paira |first12=Sergio |last13=Caprarulo |first13=Cesar |last14=Guillerón |first14=Carolina |last15=Catoggio |first15=Luis J. |date=2007 |title=Argentine population genetic structure: large variance in Amerindian contribution |journal=American Journal of Physical Anthropology |volume=132 |issue=3 |pages=455–462 |doi=10.1002/ajpa.20534 |issn=0002-9483 |pmc=3142769 |pmid=17177183 |bibcode=2007AJPA..132..455S }}</ref>
+|78.00%
+|19.50%
+|2.50%
+|-
+|Godinho 2008<ref name="Godinho2008-1">{{Cite book |last=Godinho |first=Neide Maria de Oliveira |url=http://repositorio.unb.br/bitstream/10482/5542/1/2008_NeideMOGodinho.pdf |title=O impacto das migrações na constituição genética de populações latino-americanas |year=2008 |location=Brasília |archive-url=https://web.archive.org/web/20160416095955/http://repositorio.unb.br/bitstream/10482/5542/1/2008_NeideMOGodinho.pdf |archive-date=16 April 2016 }}</ref>
+|60.20%
+|30.80%
+|9.00%
+|-
+|Corach et al. 2009<ref>{{Cite journal |last1=Corach |first1=Daniel |last2=Lao |first2=Oscar |last3=Bobillo |first3=Cecilia |last4=Van Der Gaag |first4=Kristiaan |last5=Zuniga |first5=Sofia |last6=Vermeulen |first6=Mark |last7=Van Duijn |first7=Kate |last8=Goedbloed |first8=Miriam |last9=Vallone |first9=Peter M. |last10=Parson |first10=Walther |last11=De Knijff |first11=Peter |last12=Kayser |first12=Manfred |date=2009 |title=Inferring Continental Ancestry of Argentineans from Autosomal, Y-Chromosomal and Mitochondrial DNA |url=https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1469-1809.2009.00556.x |journal=Annals of Human Genetics |language=en |volume=74 |issue=1 |pages=65–76 |doi=10.1111/j.1469-1809.2009.00556.x |pmid=20059473 |issn=1469-1809}}</ref>
+|78.57%
+|17.28%
+|4.15%
+|-
+|Sanchez et al. 2010<ref name="SanchezWebbRasmussenKelly2010-1">{{Cite journal |last1=Sanchez |first1=Elena |last2=Webb |first2=Ryan D. |last3=Rasmussen |first3=Astrid |last4=Kelly |first4=Jennifer A. |last5=Riba |first5=Laura |last6=Kaufman |first6=Kenneth M. |last7=Garcia-de la Torre |first7=Ignacio |last8=Moctezuma |first8=Jose F. |last9=Maradiaga-Ceceña |first9=Marco A. |last10=Cardiel-Rios |first10=Mario H. |last11=Acevedo |first11=Eduardo |last12=Cucho-Venegas |first12=Mariano |last13=Garcia |first13=Mercedes A. |last14=Gamron |first14=Susana |last15=Pons-Estel |first15=Bernardo A. |date=2010 |title=Genetically determined Amerindian ancestry correlates with increased frequency of risk alleles for systemic lupus erythematosus |journal=Arthritis and Rheumatism |volume=62 |issue=12 |pages=3722–3729 |doi=10.1002/art.27753 |issn=1529-0131 |pmc=3078084 |pmid=20848568}}</ref>
+|74.50%
+|24.70%
+|0.80%
+|-
+|Toscanini et al. 2011<ref>{{Cite journal |last1=Toscanini |first1=Ulises |last2=Gusmão |first2=Leonor |last3=Berardi |first3=Gabriela |last4=Gómez |first4=A. |last5=Pereira |first5=Rui |last6=Raimondi |first6=Eduardo |date=2011-08-01 |title=Ancestry proportions in urban populations of Argentina |url=https://www.researchgate.net/publication/236270865 |journal=Elsevier |volume=3 |pages=e387–e388 |doi=10.1016/j.fsigss.2011.09.055}}</ref>
+|72.30%
+|25.20%
+|2.50%
+|-
+|Avena et al. 2012<ref>{{Cite journal |last1=Avena |first1=Sergio |last2=Via |first2=Marc |last3=Ziv |first3=Elad |last4=Pérez-Stable |first4=Eliseo J. |last5=Gignoux |first5=Christopher R. |last6=Dejean |first6=Cristina |last7=Huntsman |first7=Scott |last8=Torres-Mejía |first8=Gabriela |last9=Dutil |first9=Julie |last10=Matta |first10=Jaime L. |last11=Beckman |first11=Kenneth |last12=Burchard |first12=Esteban González |last13=Parolin |first13=María Laura |last14=Goicoechea |first14=Alicia |last15=Acreche |first15=Noemí |date=2012-04-10 |title=Heterogeneity in Genetic Admixture across Different Regions of Argentina |journal=PLOS ONE |language=en |publisher=Public Library of Science |volume=7 |issue=4 |article-number=e34695 |doi=10.1371/journal.pone.0034695 |doi-access=free |issn=1932-6203 |pmc=3323559 |pmid=22506044 |bibcode=2012PLoSO...734695A }}</ref>
+|65.00%
+|31.00%
+|4.00%
+|-
+|Salzano and Sans 2014<ref name="SalzanoSans2014-1">{{Cite journal |last1=Salzano |first1=Francisco Mauro |last2=Sans |first2=Mónica |date=2014 |title=Interethnic admixture and the evolution of Latin American populations |journal=Genetics and Molecular Biology |volume=37 |issue=1 Suppl |pages=151–170 |doi=10.1590/s1415-47572014000200003 |issn=1415-4757 |pmc=3983580 |pmid=24764751}}</ref>
+|74.00%
+|23.00%
+|3.00%
+|-
+|Homburger et al. 2015<ref name="HomburgerMoreno-EstradaGignouxNelson2015-1">{{Cite journal |last1=Homburger |first1=Julian R. |last2=Moreno-Estrada |first2=Andrés |last3=Gignoux |first3=Christopher R. |last4=Nelson |first4=Dominic |last5=Sanchez |first5=Elena |last6=Ortiz-Tello |first6=Patricia |last7=Pons-Estel |first7=Bernardo A. |last8=Acevedo-Vasquez |first8=Eduardo |last9=Miranda |first9=Pedro |last10=Langefeld |first10=Carl D. |last11=Gravel |first11=Simon |last12=Alarcón-Riquelme |first12=Marta E. |last13=Bustamante |first13=Carlos D. |date=2015 |title=Genomic Insights into the Ancestry and Demographic History of South America |journal=PLOS Genetics |volume=11 |issue=12 |article-number=e1005602 |doi=10.1371/journal.pgen.1005602 |doi-access=free |issn=1553-7404 |pmc=4670080 |pmid=26636962}}</ref>
+|67.30%
+|29.10%
+|3.60%
+|-
+|Rodrigues-Soares et al. 2020<ref name="Rodrigues-SoaresPeñas-LledóTarazona-SantosSosa-Macías2020-1">{{Cite journal |last1=Rodrigues-Soares |first1=Fernanda |last2=Peñas-Lledó |first2=Eva M. |last3=Tarazona-Santos |first3=Eduardo |last4=Sosa-Macías |first4=Martha |last5=Terán |first5=Enrique |last6=López-López |first6=Marisol |last7=Rodeiro |first7=Idania |last8=Moya |first8=Graciela E. |last9=Calzadilla |first9=Luis R. |last10=Ramírez-Roa |first10=Ronald |last11=Grazina |first11=Manuela |last12=Estévez-Carrizo |first12=Francisco E. |last13=Barrantes |first13=Ramiro |last14=LLerena |first14=Adrián |last15=RIBEF Ibero-American Network of Pharmacogenetics and Pharmacogenomics |date=2020 |title=Genomic Ancestry, CYP2D6, CYP2C9, and CYP2C19 Among Latin Americans |url=https://onlinelibrary.wiley.com/doi/abs/10.1002/cpt.1598 |journal=Clinical Pharmacology & Therapeutics |language=en |volume=107 |issue=1 |pages=257–268 |doi=10.1002/cpt.1598 |pmid=31376146 |issn=1532-6535}}</ref>
+|81.40%
+|13.30%
+|5.30%
+|-
+!'''Average of all cited studies'''
+!'''72.36%'''
+!'''23.76%'''
+!'''3.87%'''
+|}
+
+==== Bolivia ====
+Based on three genetic studies of the Bolivian population published between 2013 and 2015, the average autosomal ancestry proportions in Bolivia are 76.73% of Indigenous American and East Asian ancestry, 22.20% of European and MENA ancestry and 1.07% of Sub-Saharan African ancestry.
+{| class="wikitable"
+|+
+!Study
+!European and MENA ancestry
+!Indigenous American and East Asian ancestry
+!Sub-Saharan African ancestry
+|-
+|Taboada-Echalar et al. 2013<ref>{{Cite journal |last1=Taboada-Echalar |first1=Patricia |last2=Álvarez-Iglesias |first2=Vanesa |last3=Heinz |first3=Tanja |last4=Vidal-Bralo |first4=Laura |last5=Gómez-Carballa |first5=Alberto |last6=Catelli |first6=Laura |last7=Pardo-Seco |first7=Jacobo |last8=Pastoriza |first8=Ana |last9=Carracedo |first9=Ángel |last10=Torres-Balanza |first10=Antonio |last11=Rocabado |first11=Omar |last12=Vullo |first12=Carlos |last13=Salas |first13=Antonio |date=2013-03-20 |title=The Genetic Legacy of the Pre-Colonial Period in Contemporary Bolivians |journal=PLOS ONE |language=en |publisher=Public Library of Science |volume=8 |issue=3 |article-number=e58980 |doi=10.1371/journal.pone.0058980 |doi-access=free |issn=1932-6203 |pmc=3604014 |pmid=23527064 |bibcode=2013PLoSO...858980T }}</ref>
+|24.60%
+|74.70%
+|0.70%
+|-
+|Heinz et al. 2013<ref>{{Cite journal |last1=Heinz |first1=Tanja |last2=Álvarez-Iglesias |first2=Vanesa |last3=Pardo-Seco |first3=Jacobo |last4=Taboada-Echalar |first4=Patricia |last5=Gómez-Carballa |first5=Alberto |last6=Torres-Balanza |first6=Antonio |last7=Rocabado |first7=Omar |last8=Carracedo |first8=Ángel |last9=Vullo |first9=Carlos |last10=Salas |first10=Antonio |date=2013-09-01 |title=Ancestry analysis reveals a predominant Native American component with moderate European admixture in Bolivians |url=https://www.sciencedirect.com/science/article/pii/S1872497313001336 |journal=Forensic Science International: Genetics |volume=7 |issue=5 |pages=537–542 |doi=10.1016/j.fsigen.2013.05.012 |pmid=23948324 |issn=1872-4973}}</ref>
+|16.20%
+|82.20%
+|1.60%
+|-
+|Tanja Maria Heinz 2015<ref>{{Cite book |last=Heinz |first=Tanja Maria |url=https://minerva.usc.es/entities/publication/5fe8c6ae-4f07-4d38-9296-9eea5d7ac56f/full |title=Genetic ancestry of the Bolivian population |date=2015-05-08 |publisher=Universidade de Santiago de Compostela |year=2015}}</ref>
+|25.80%
+|73.30%
+|0.90%
+|-
+!'''Average of all cited studies'''
+!'''22.20%'''
+!'''76.73%'''
+!'''1.07%'''
+|}
+
+==== Brazil ====
+Based on five genetic studies of the Brazilian population published between 2008 and 2024, the average autosomal ancestry proportions in Brazil are 63.43% of European and MENA ancestry, 24.12% of Sub-Saharan African ancestry and 12.45% of Indigenous American and East Asian ancestry.
+{| class="wikitable"
+|+
+!Study
+!European and MENA ancestry
+!Indigenous American and East Asian ancestry
+!Sub-Saharan African ancestry
+|-
+|Godinho 2008<ref name="Godinho2008-1" />
+|65.90%
+|9.30%
+|24.80%
+|-
+|Moura et al. 2015<ref name="MouraCoelhoBalbinoCrovella2015-1">{{Cite journal |last1=Moura |first1=Ronald Rodrigues de |last2=Coelho |first2=Antonio Victor Campos |last3=Balbino |first3=Valdir de Queiroz |last4=Crovella |first4=Sergio |last5=Brandão |first5=Lucas André Cavalcanti |date=2015 |title=Meta-analysis of Brazilian genetic admixture and comparison with other Latin America countries |journal=American Journal of Human Biology: The Official Journal of the Human Biology Council |volume=27 |issue=5 |pages=674–680 |doi=10.1002/ajhb.22714 |issn=1520-6300 |pmid=25820814}}</ref>
+|62.00%
+|17.00%
+|21.00%
+|-
+|De Souza et al. 2019<ref>{{Cite journal |last1=Souza |first1=Aracele Maria de |last2=Resende |first2=Sarah Stela |last3=Sousa |first3=Taís Nóbrega de |last4=Brito |first4=Cristiana Ferreira Alves de |date=2019 |title=A systematic scoping review of the genetic ancestry of the Brazilian population |journal=Genetics and Molecular Biology |volume=42 |issue=3 |pages=495–508 |doi=10.1590/1678-4685-GMB-2018-0076 |issn=1415-4757 |pmc=6905439 |pmid=31188926}}</ref>
+|68.10%
+|12.30%
+|19.60%
+|-
+|Borda et al. 2024<ref name="BordaLoeschGuoLaboulaye2024-1">{{Cite journal |last1=Borda |first1=Victor |last2=Loesch |first2=Douglas P. |last3=Guo |first3=Bing |last4=Laboulaye |first4=Roland |last5=Veliz-Otani |first5=Diego |last6=French |first6=Jennifer N. |last7=Leal |first7=Thiago Peixoto |last8=Gogarten |first8=Stephanie M. |last9=Ikpe |first9=Sunday |last10=Gouveia |first10=Mateus H. |last11=Mendes |first11=Marla |last12=Abecasis |first12=Gonçalo R. |last13=Alvim |first13=Isabela |last14=Arboleda-Bustos |first14=Carlos E. |last15=Arboleda |first15=Gonzalo |date=2024-11-13 |title=Genetics of Latin American Diversity Project: Insights into population genetics and association studies in admixed groups in the Americas |journal=Cell Genomics |volume=4 |issue=11 |article-number=100692 |doi=10.1016/j.xgen.2024.100692 |pmid=39486408 |pmc=11605695 |issn=2666-979X}}</ref>
+|62.15%
+|9.63%
+|28.22%
+|-
+|Nunes et al. 2025<ref>{{Cite journal |last1=Nunes |first1=Kelly |last2=Araújo Castro e Silva |first2=Marcos |last3=Rodrigues |first3=Maíra R. |last4=Lemes |first4=Renan Barbosa |last5=Pezo-Valderrama |first5=Patricio |last6=Kimura |first6=Lilian |last7=de Sena |first7=Lucas Schenatto |last8=Krieger |first8=José Eduardo |last9=Catoia Varela |first9=Margareth |last10=de Azevedo |first10=Luiz Otávio |last11=Aranha Camargo |first11=Luis Marcelo |last12=Ferreira |first12=Ricardo G. M. |last13=Krieger |first13=Henrique |last14=Bortolini |first14=Maria Cátira |last15=Mill |first15=José Geraldo |date=2025-05-15 |title=Admixture's impact on Brazilian population evolution and health |url=https://www.science.org/doi/10.1126/science.adl3564 |journal=Science |publisher=American Association for the Advancement of Science |volume=388 |issue=6748 |article-number=eadl3564 |doi=10.1126/science.adl3564 |pmid=40373151 |bibcode=2025Sci...388L3564N }}</ref>
+|59.00%
+|14.00%
+|27.00%
+|-
+!'''Average of all cited studies'''
+!'''63.43%'''
+!'''12.45%'''
+!'''24.12%'''
+|}
+
+==== Chile ====
+Based on nine genetic studies of the Chilean population published between 2008 and 2024, the average autosomal ancestry proportions in Chile are 50.81% of European and MENA ancestry, 45.49% of Indigenous American and East Asian ancestry and 3.70% of Sub-Saharan African ancestry.
+{| class="wikitable"
+|+
+!Study
+!European and MENA ancestry
+!Indigenous American and East Asian ancestry
+!Sub-Saharan African ancestry
+|-
+|Godinho 2008<ref name="Godinho2008-1" />
+|51.60%
+|42.10%
+|6.30%
+|-
+|Fuentes et al. 2014<ref>{{Cite journal |last1=Fuentes |first1=Macarena |last2=Pulgar |first2=Iván |last3=Gallo |first3=Carla |last4=Bortolini |first4=María-Cátira |last5=Canizales-Quinteros |first5=Samuel |last6=Bedoya |first6=Gabriel |last7=González-José |first7=Rolando |last8=Ruiz-Linares |first8=Andrés |last9=Rothhammer |first9=Francisco |date=2014 |title=[Gene geography of Chile: regional distribution of American, European and African genetic contributions] |journal=Revista Medica de Chile |volume=142 |issue=3 |pages=281–289 |doi=10.4067/S0034-98872014000300001 |issn=0717-6163 |pmid=25052264}}</ref>
+|51.80%
+|44.40%
+|3.80%
+|-
+|Ruiz-Linares et al. 2014<ref name="Ruiz-LinaresAdhikariAcuña-AlonzoQuinto-Sanchez2014-1">{{Cite journal |last1=Ruiz-Linares |first1=Andrés |last2=Adhikari |first2=Kaustubh |last3=Acuña-Alonzo |first3=Victor |last4=Quinto-Sanchez |first4=Mirsha |last5=Jaramillo |first5=Claudia |last6=Arias |first6=William |last7=Fuentes |first7=Macarena |last8=Pizarro |first8=María |last9=Everardo |first9=Paola |last10=Avila |first10=Francisco de |last11=Gómez-Valdés |first11=Jorge |last12=León-Mimila |first12=Paola |last13=Hunemeier |first13=Tábita |last14=Ramallo |first14=Virginia |last15=Cerqueira |first15=Caio C. Silva de |date=2014-09-25 |title=Admixture in Latin America: Geographic Structure, Phenotypic Diversity and Self-Perception of Ancestry Based on 7,342 Individuals |journal=PLOS Genetics |language=en |publisher=Public Library of Science |volume=10 |issue=9 |article-number=e1004572 |doi=10.1371/journal.pgen.1004572 |doi-access=free |issn=1553-7404 |pmc=4177621 |pmid=25254375 |bibcode=2014PLOSG..10.4572R }}</ref>
+|46.10%
+|49.10%
+|4.80%
+|-
+|Eyheramendy et al. 2015<ref>{{Cite journal |last1=Eyheramendy |first1=Susana |last2=Martinez |first2=Felipe I. |last3=Manevy |first3=Federico |last4=Vial |first4=Cecilia |last5=Repetto |first5=Gabriela M. |date=2015-03-17 |title=Genetic structure characterization of Chileans reflects historical immigration patterns |journal=Nature Communications |language=en |publisher=Nature Publishing Group |volume=6 |issue=1 |pages=6472 |doi=10.1038/ncomms7472 |doi-access=free |pmid=25778948 |pmc=4382693 |bibcode=2015NatCo...6.6472E |issn=2041-1723}}</ref>
+|54.40%
+|43.20%
+|2.40%
+|-
+|Bermejo et al. 2017<ref>{{Cite journal |last1=Bermejo |first1=Justo Lorenzo |last2=Boekstegers |first2=Felix |last3=Silos |first3=Rosa González |last4=Marcelain |first4=Katherine |last5=Benavides |first5=Pablo Baez |last6=Ponce |first6=Carol Barahona |last7=Müller |first7=Bettina |last8=Ferreccio |first8=Catterina |last9=Koshiol |first9=Jill |last10=Fischer |first10=Christine |last11=Peil |first11=Barbara |last12=Sinsheimer |first12=Janet |last13=Guajardo |first13=Macarena Fuentes |last14=Barajas |first14=Olga |last15=Gonzalez-Jose |first15=Rolando |date=2017-05-25 |title=Subtypes of Native American ancestry and leading causes of death: Mapuche ancestry-specific associations with gallbladder cancer risk in Chile |journal=PLOS Genetics |language=en |publisher=Public Library of Science |volume=13 |issue=5 |article-number=e1006756 |doi=10.1371/journal.pgen.1006756 |doi-access=free |issn=1553-7404 |pmc=5444600 |pmid=28542165}}</ref>
+|49.00%
+|48.00%
+|3.00%
+|-
+|Chacón-Duque et al. 2018<ref name="Chacón-DuqueAdhikariFuentes-GuajardoMendoza-Revilla2018-1">{{Cite journal |last1=Chacón-Duque |first1=Juan-Camilo |last2=Adhikari |first2=Kaustubh |last3=Fuentes-Guajardo |first3=Macarena |last4=Mendoza-Revilla |first4=Javier |last5=Acuña-Alonzo |first5=Victor |last6=Barquera |first6=Rodrigo |last7=Quinto-Sánchez |first7=Mirsha |last8=Gómez-Valdés |first8=Jorge |last9=Everardo Martínez |first9=Paola |last10=Villamil-Ramírez |first10=Hugo |last11=Hünemeier |first11=Tábita |last12=Ramallo |first12=Virginia |last13=Silva de Cerqueira |first13=Caio C. |last14=Hurtado |first14=Malena |last15=Villegas |first15=Valeria |date=2018-12-19 |title=Latin Americans show wide-spread Converso ancestry and imprint of local Native ancestry on physical appearance |journal=Nature Communications |language=en |publisher=Nature Publishing Group |volume=9 |issue=1 |pages=5388 |doi=10.1038/s41467-018-07748-z |doi-access=free |pmid=30568240 |pmc=6300600 |bibcode=2018NatCo...9.5388C |issn=2041-1723}}</ref>
+|49.60%
+|47.67%
+|2.73%
+|-
+|Vidal et al. 2019<ref>{{Cite journal |last1=Vidal |first1=Elena |last2=Moyano Yugovic |first2=Tomas |last3=Bustos |first3=Bernabe |last4=Perez |first4=Eduardo |last5=Moraga Quinteros |first5=Carol |last6=Riveras |first6=Eleodoro |last7=Montecinos |first7=Alejandro |last8=Azocar |first8=Lorena |last9=Soto |first9=Daniela C. |last10=Vidal |first10=Mabel |last11=Di Genova |first11=Alex |last12=Puschel |first12=Klaus |last13=Nürnberg |first13=Peter |last14=Buch |first14=Stephan |last15=Hampe |first15=Jochen |date=2019-02-14 |title=Whole Genome Sequence, Variant Discovery and Annotation in Mapuche-Huilliche Native South Americans |url=https://www.researchgate.net/publication/331097332 |journal=Scientific Reports |volume=9 |issue=1 |article-number=2132 |doi=10.1038/s41598-019-39391-z |doi-access=free |pmid=30765821 |pmc=6376018 |bibcode=2019NatSR...9.2132V }}</ref>
+|50.00%
+|45.50%
+|4.50%
+|-
+|Verdugo et al. 2020<ref>{{Cite journal |last1=Verdugo |first1=Ricardo A. |last2=Di Genova |first2=Alex |last3=Herrera |first3=Luisa |last4=Moraga |first4=Mauricio |last5=Acuña |first5=Mónica |last6=Berríos |first6=Soledad |last7=Llop |first7=Elena |last8=Valenzuela |first8=Carlos Y. |last9=Bustamante |first9=M. Leonor |last10=Digman |first10=Dayhana |last11=Symon |first11=Adriana |last12=Asenjo |first12=Soledad |last13=López |first13=Pamela |last14=Blanco |first14=Alejandro |last15=Suazo |first15=José |date=2020-04-16 |title=Development of a small panel of SNPs to infer ancestry in Chileans that distinguishes Aymara and Mapuche components |journal=Biological Research |volume=53 |issue=1 |pages=15 |doi=10.1186/s40659-020-00284-5 |doi-access=free |issn=0717-6287 |pmc=7161194 |pmid=32299502}}</ref>
+|53.00%
+|43.00%
+|4.00%
+|-
+|Borda et al. 2024<ref name="BordaLoeschGuoLaboulaye2024-1" />
+|51.75%
+|46.45%
+|1.80%
+|-
+!'''Average of all cited studies'''
+!'''50.81%'''
+!'''45.49%'''
+!'''3.70%'''
+|}
+
+==== Colombia ====
+Based on twelve genetic studies of the Colombian population published between 1993 and 2025, the average autosomal ancestry proportions in Chile are 51.97% of European and MENA ancestry, 32.11% of Indigenous American and East Asian ancestry and 15.93% of Sub-Saharan African ancestry.
+{| class="wikitable"
+|+
+!Study
+!European and MENA ancestry
+!Indigenous American and East Asian ancestry
+!Sub-Saharan African ancestry
+|-
+|Yunis et al. 1993<ref>{{Cite journal |last1=Sandoval |first1=Carlos |last2=Hoz |first2=Antonio de la |last3=Yunis |first3=Emilio |date=1993-01-01 |title=Estructura genética de la población colornbiana |url=https://revistas.unal.edu.co/index.php/revfacmed/article/view/27220 |journal=Revista de la Facultad de Medicina |language=es |volume=41 |issue=1 |pages=3–14 |issn=2357-3848}}</ref>
+|60.90%
+|25.30%
+|13.80%
+|-
+|Godinho 2008<ref name="Godinho2008-1" />
+|45.90%
+|33.80%
+|20.30%
+|-
+|Rojas et al. 2010<ref>{{Cite journal |last1=Rojas |first1=Winston |last2=Parra |first2=Maria |last3=Campo |first3=Omer |last4=Caro |first4=María |last5=Lopera |first5=Juan |last6=Arias Pérez |first6=William |last7=Duque |first7=Constanza |last8=Naranjo-González |first8=Carlos Andrés |last9=García |first9=Jharley |last10=Vergara |first10=Candelaria |last11=Lopera |first11=Jaime |last12=Hernández |first12=Erick |last13=Valencia |first13=Ana |last14=Caicedo |first14=Yuri |last15=cuartas arias |first15=Jorge |date=2010-08-16 |title=Genetic make up and structure of Colombian populations by means of uniparental and biparental DNA markers |url=https://www.researchgate.net/publication/45822469 |journal=American Journal of Physical Anthropology |volume=143 |issue=1 |pages=13–20 |doi=10.1002/ajpa.21270 |pmid=20734436 |bibcode=2010AJPA..143...13R }}</ref>
+|42.00%
+|47.00%
+|11.00%
+|-
+|Ruiz-Linares et al. 2014<ref name="Ruiz-LinaresAdhikariAcuña-AlonzoQuinto-Sanchez2014-1" />
+|56.50%
+|27.40%
+|16.10%
+|-
+|Ibarra et al. 2014<ref>{{Cite journal |last1=Ibarra Rodríguez |first1=Adriana |last2=Freire-Aradas |first2=Ana |last3=Martinez |first3=martha eugenia |last4=Fondevila |first4=Manuel |last5=Burgos |first5=German |last6=Camacho |first6=Mauricio |last7=Ostos |first7=Henry |last8=Suarez |first8=Zuleyma |last9=Carracedo |first9=Angel |last10=Santos |first10=Sidney |last11=Gusmão |first11=Leonor |date=2013-05-12 |title=Comparison of the genetic background of different Colombian populations using the SNPforID 52plex identification panel |url=https://www.researchgate.net/publication/236691650 |journal=International Journal of Legal Medicine |volume=128 |issue=1 |pages=19–25 |doi=10.1007/s00414-013-0858-z |pmid=23665814 }}</ref>
+|37.80%
+|36.60%
+|25.60%
+|-
+|Cardona-Castro et al. 2015<ref>{{Cite journal |last1=Cardona-Castro |first1=Nora |last2=Cortés |first2=Edwin |last3=Beltrán |first3=Camilo |last4=Romero |first4=Marcela |last5=Badel-Mogollón |first5=Jaime E. |last6=Bedoya |first6=Gabriel |date=2015 |title=Human Genetic Ancestral Composition Correlates with the Origin of Mycobacterium leprae Strains in a Leprosy Endemic Population |journal=PLOS Neglected Tropical Diseases |volume=9 |issue=9 |article-number=e0004045 |doi=10.1371/journal.pntd.0004045 |doi-access=free |issn=1935-2735 |pmc=4567314 |pmid=26360617 |bibcode=2015PNTDi...904045C }}</ref>
+|52.00%
+|23.80%
+|24.20%
+|-
+|Homburger et al. 2015<ref name="HomburgerMoreno-EstradaGignouxNelson2015-1" />
+|62.50%
+|28.30%
+|9.20%
+|-
+|Ossa et al. 2016<ref>{{Cite journal |last1=Ossa |first1=Humberto |last2=Aquino |first2=Juliana |last3=Pereira |first3=Rui |last4=Ibarra |first4=Adriana |last5=Ossa |first5=Rafael H. |last6=Pérez |first6=Luz Adriana |last7=Granda |first7=Juan David |last8=Lattig |first8=Maria Claudia |last9=Groot |first9=Helena |last10=Carvalho |first10=Elizeu Fagundes de |last11=Gusmão |first11=Leonor |date=2016-10-13 |title=Outlining the Ancestry Landscape of Colombian Admixed Populations |journal=PLOS ONE |language=en |publisher=Public Library of Science |volume=11 |issue=10 |article-number=e0164414 |doi=10.1371/journal.pone.0164414 |doi-access=free |issn=1932-6203 |pmc=5063461 |pmid=27736937 |bibcode=2016PLoSO..1164414O }}</ref>
+|52.20%
+|32.50%
+|15.30%
+|-
+|Chacón-Duque et al. 2018<ref name="Chacón-DuqueAdhikariFuentes-GuajardoMendoza-Revilla2018-1" />
+|61.48%
+|29.15%
+|9.37%
+|-
+|Chande et al. 2021<ref>{{Cite journal |last1=Chande |first1=Aroon T. |last2=Nagar |first2=Shashwat Deepali |last3=Rishishwar |first3=Lavanya |last4=Mariño-Ramírez |first4=Leonardo |last5=Medina-Rivas |first5=Miguel A. |last6=Valderrama-Aguirre |first6=Augusto E. |last7=Jordan |first7=I. King |last8=Gallo |first8=Juan Esteban |date=2021 |title=The Impact of Ethnicity and Genetic Ancestry on Disease Prevalence and Risk in Colombia |url=https://jordan.biosci.gatech.edu/pubs/Chande-FrontGenet-2021.pdf |journal=Frontiers in Genetics |volume=12 |article-number=690366 |doi=10.3389/fgene.2021.690366 |doi-access=free |issn=1664-8021 |pmc=8507149 |pmid=34650589}}</ref>
+|49.00%
+|29.70%
+|21.30%
+|-
+|Criollo-Rayo et al. 2023<ref>{{Citation |last1=Criollo-Rayo |first1=Angel |title=Colorectal Cancer Risk and Ancestry in Colombian admixed Populations |date=2023-03-02 |url=https://www.medrxiv.org/content/10.1101/2023.03.02.23286692v1 |access-date=2026-11-10 |publisher=medRxiv |language=en |doi=10.1101/2023.03.02.23286692 |last2=Bohórquez |first2=Mabel Elena |last3=Lott |first3=Paul |last4=Carracedo |first4=Angel |last5=Tomlinson |first5=Ian |last6=Castro |first6=Jorge Mario |last7=Mateus |first7=Gilbert |last8=Molina |first8=Daniel |last9=Vargas |first9=Catalina Rubio}}</ref>
+|52.70%
+|39.00%
+|8.30%
+|-
+|Mariño-Ramírez 2025<ref>{{Cite journal |last1=Mariño-Ramírez |first1=Leonardo |last2=Sharma |first2=Shivam |last3=Hamilton |first3=James Matthew |last4=Nguyen |first4=Thanh Long |last5=Gupta |first5=Sonali |last6=Natarajan |first6=Aravinth Venkatesh |last7=Nagar |first7=Shashwat Deepali |last8=Menuey |first8=Jay Landon |last9=Chen |first9=Wei-An |last10=Sánchez-Gómez |first10=Adalberto |last11=Satizábal-Soto |first11=José María |last12=Martínez |first12=Beatriz |last13=Marrugo |first13=Javier |last14=Medina-Rivas |first14=Miguel A. |last15=Gallo |first15=Juan Esteban |date=2025-07-17 |title=The Consortium for Genomic Diversity, Ancestry, and Health in Colombia (CÓDIGO): building local capacity in genomics and bioinformatics |journal=Communications Biology |language=en |publisher=Nature Publishing Group |volume=8 |issue=1 |pages=1062 |doi=10.1038/s42003-025-08496-9 |doi-access=free |pmid=40676265 |pmc=12271396 |issn=2399-3642}}</ref>
+|50.60%
+|32.80%
+|16.70%
+|-
+!'''Average of all cited studies'''
+!'''51.97%'''
+!'''32.11%'''
+!'''15.93%'''
+|}
+
+==== Ecuador ====
+Based on five genetic studies of the Ecuadorian population published between 2008 and 2020, the average autosomal ancestry proportions in Ecuador are 57.76% of Indigenous American and East Asian ancestry, 34.10% of European and MENA ancestry, and 8.14% of Sub-Saharan African ancestry.
+{| class="wikitable"
+|+
+!Study
+!European and MENA ancestry
+!Indigenous American and East Asian ancestry
+!Sub-Saharan African ancestry
+|-
+|Godinho 2008<ref name="Godinho2008-1" />
+|31.00%
+|64.60%
+|4.40%
+|-
+|Salazar-Flores et al. 2015<ref name="JoelF.Zuñiga-ChiqueteRubi-CastellanosÁlvarez-Miranda2015-1">{{Cite journal |last1=Joel |first1=Salazar-Flores |last2=F.Zuñiga-Chiquete |last3=Rubi-Castellanos |first3=R. |last4=Álvarez-Miranda |first4=J.L. |last5=Zetina-Hernández |first5=A. |last6=Martínez-Sevilla |first6=V.M. |last7=González-Andrade |first7=Fabricio |last8=Corach |first8=Daniel |last9=Vullo |first9=Carlos |last10=Alvarez |first10=J. |last11=LORENTE |first11=Jose |last12=Sánchez-Diz |first12=Paula |last13=Herrera |first13=R.J. |last14=Cerda-Flores |first14=Ricardo |last15=Rangel-Villalobos |first15=Héctor |date=2015-02-01 |title=Admixture and genetic relationships of Mexican Mestizos regarding Latin American and Caribbean populations based on 13 CODIS-STRs |url=https://www.researchgate.net/publication/265048126 |journal=HOMO - Journal of Comparative Human Biology |volume=66 |issue=1 |pages=44–59 |doi=10.1016/j.jchb.2014.08.005 |pmid=25435058 }}</ref>
+|39.50%
+|56.00%
+|4.50%
+|-
+|Paz y Miño et al. 2016<ref>{{Cite journal |last1=Paz-y-Miño |first1=Cesar |last2=Burgos |first2=German |last3=López-Cortés |first3=Andrés |last4=Herrera |first4=Camilo |last5=Gaviria |first5=Anibal |last6=Tejera |first6=Eduardo |last7=Cabrera-Andrade |first7=Alejandro |date=2016-05-06 |title=A study of the molecular variants associated with lactase persistence in different Ecuadorian ethnic groups |url=https://www.researchgate.net/publication/302271169 |journal=American Journal of Human Biology |volume=28 |issue=6 |pages=774–781 |doi=10.1002/ajhb.22865 |pmid=27153930 }}</ref>
+|38.30%
+|47.10%
+|14.60%
+|-
+|Zambrano et al. 2019<ref>{{Cite journal |last1=Zambrano |first1=Ana Karina |last2=Gaviria |first2=Aníbal |last3=Cobos-Navarrete |first3=Santiago |last4=Gruezo |first4=Carmen |last5=Rodríguez-Pollit |first5=Cristina |last6=Armendáriz-Castillo |first6=Isaac |last7=García-Cárdenas |first7=Jennyfer M. |last8=Guerrero |first8=Santiago |last9=López-Cortés |first9=Andrés |last10=Leone |first10=Paola E. |last11=Pérez-Villa |first11=Andy |last12=Guevara-Ramírez |first12=Patricia |last13=Yumiceba |first13=Verónica |last14=Fiallos |first14=Gisella |last15=Vela |first15=Margarita |date=2019-06-25 |title=The three-hybrid genetic composition of an Ecuadorian population using AIMs-InDels compared with autosomes, mitochondrial DNA and Y chromosome data |journal=Scientific Reports |language=en |publisher=Nature Publishing Group |volume=9 |issue=1 |pages=9247 |doi=10.1038/s41598-019-45723-w |doi-access=free |pmid=31239502 |pmc=6592923 |bibcode=2019NatSR...9.9247Z |issn=2045-2322}}</ref>
+|28.80%
+|59.60%
+|11.60%
+|-
+|Rodrigues-Soares et al. 2020<ref name="Rodrigues-SoaresPeñas-LledóTarazona-SantosSosa-Macías2020-1" />
+|32.90%
+|61.50%
+|5.60%
+|-
+!'''Average of all cited studies'''
+!'''34.10%'''
+!'''57.76%'''
+!'''8.14%'''
+|}
+
+==== Paraguay ====
+Based on three genetic studies of the Paraguayan population published between 2015 and 2021, the average autosomal ancestry proportions in Paraguay are 60.83% of European and MENA ancestry, 30.83% of Indigenous American and East Asian ancestry and 7.97% of Sub-Saharan African ancestry.
+{| class="wikitable"
+|+
+!Study
+!European and MENA ancestry
+!Indigenous American and East Asian ancestry
+!Sub-Saharan African ancestry
+|-
+|Salazar-Flores et al. 2015<ref name="JoelF.Zuñiga-ChiqueteRubi-CastellanosÁlvarez-Miranda2015-1" />
+|67.20%
+|27.80%
+|3.90%
+|-
+|Simão et al. 2017<ref>{{Cite journal |last1=Simão |first1=F. |last2=Ferreira |first2=A.P. |last3=Vullo |first3=C. |last4=Xavier |first4=C. |last5=Huber |first5=G. |last6=Quiroz |first6=A. |last7=Machado |first7=P. |last8=Velázquez |first8=V. |last9=Carvalho |first9=E.F. |last10=Gusmão |first10=L. |last11=Parson |first11=W. |date=2017-12-01 |title=Paraguay: Unveiling migration patterns with ancestry genetic markers |url=https://www.sciencedirect.com/science/article/abs/pii/S1875176817300252 |journal=Forensic Science International: Genetics Supplement Series |language=en-US |volume=6 |doi=10.1016/j.f |doi-broken-date=10 November 2026 |issn=1875-1768}}</ref>
+|59.90%
+|30.90%
+|9.20%
+|-
+|Simão et al. 2021<ref>{{Cite journal |last1=Simão |first1=Filipa |last2=Ribeiro |first2=Julyana |last3=Vullo |first3=Carlos |last4=Catelli |first4=Laura |last5=Gomes |first5=Verónica |last6=Xavier |first6=Catarina |last7=Huber |first7=Gabriela |last8=Bodner |first8=Martin |last9=Quiroz |first9=Alfredo |last10=Ferreira |first10=Ana Paula |last11=Carvalho |first11=Elizeu F. |last12=Parson |first12=Walther |last13=Gusmão |first13=Leonor |date=2021 |title=The Ancestry of Eastern Paraguay: A Typical South American Profile with a Unique Pattern of Admixture |journal=Genes |language=en |publisher=Multidisciplinary Digital Publishing Institute |volume=12 |issue=11 |pages=1788 |doi=10.3390/genes12111788 |doi-access=free |pmid=34828394 |pmc=8625094 |issn=2073-4425}}</ref>
+|55.40%
+|33.80%
+|10.80%
+|-
+!'''Average of all cited studies'''
+!'''60.83%'''
+!'''30.83%'''
+!'''7.97%'''
+|}
+
+==== Peru ====
+Based on fourteen genetic studies of the Peruvian population published between 2008 and 2026, the average autosomal ancestry proportions in Peru are 74.20% of Indigenous American and East Asian ancestry, 21.64% of European and MENA ancestry and 4.16% of Sub-Saharan African ancestry.
+{| class="wikitable"
+|+
+!Study
+!European and MENA ancestry
+!Indigenous American and East Asian ancestry
+!Sub-Saharan African ancestry
+|-
+|Godinho 2008<ref name="Godinho2008-1" />
+|15.10%
+|73.00%
+|11.90%
+|-
+|Sanchez et al. 2010<ref name="SanchezWebbRasmussenKelly2010-1" />
+|24.20%
+|72.60%
+|3.20%
+|-
+|Sandoval et al. 2013<ref>{{Cite journal |last1=Sandoval Sandoval |first1=Jose |last2=Granara |first2=Alberto Alcibíades |last3=Acosta |first3=Oscar |last4=Castillo-Herrera |first4=Wilder |last5=Fujita |first5=Ricardo |last6=Pena |first6=Sergio |last7=Santos |first7=Fabricio |date=2013-07-18 |title=Tracing the genomic ancestry of Peruvians reveals a major legacy of pre-Columbian ancestors |url=https://www.researchgate.net/publication/249997244 |journal=Journal of Human Genetics |volume=58 |issue=9 |pages=627–634 |doi=10.1038/jhg.2013.73 |pmid=23863748 }}</ref>
+|10.00%
+|88.00%
+|2.00%
+|-
+|Ruiz-Linares et al. 2014<ref name="Ruiz-LinaresAdhikariAcuña-AlonzoQuinto-Sanchez2014-1" />
+|23.60%
+|73.30%
+|3.10%
+|-
+|Montinaro et al. 2015<ref name="MontinaroBusbyPascaliMyers2015-1">{{Cite journal |last1=Montinaro |first1=Francesco |last2=Busby |first2=George B. J. |last3=Pascali |first3=Vincenzo L. |last4=Myers |first4=Simon |last5=Hellenthal |first5=Garrett |last6=Capelli |first6=Cristian |date=2015-03-24 |title=Unravelling the hidden ancestry of American admixed populations |journal=Nature Communications |volume=6 |article-number=6596 |doi=10.1038/ncomms7596 |doi-access=free |issn=2041-1723 |pmc=4374169 |pmid=25803618 |bibcode=2015NatCo...6.6596M }}</ref>
+|19.80%
+|79.10%
+|1.10%
+|-
+|Homburger et al. 2015<ref name="HomburgerMoreno-EstradaGignouxNelson2015-1" />
+|26.00%
+|70.80%
+|3.20%
+|-
+|Cornejo-Olivas et al. 2017<ref name="Cornejo-OlivasTorresVelit-SalazarInca-Martinez2017-1">{{Cite journal |last1=Cornejo-Olivas |first1=Mario |last2=Torres |first2=Luis |last3=Velit-Salazar |first3=Mario R. |last4=Inca-Martinez |first4=Miguel |last5=Mazzetti |first5=Pilar |last6=Cosentino |first6=Carlos |last7=Micheli |first7=Federico |last8=Perandones |first8=Claudia |last9=Dieguez |first9=Elena |last10=Raggio |first10=Victor |last11=Tumas |first11=Vitor |last12=Borges |first12=Vanderci |last13=Ferraz |first13=Henrique B. |last14=Rieder |first14=Carlos R. M. |last15=Shumacher-Schuh |first15=Artur |date=2017-06-02 |title=Variable frequency of LRRK2 variants in the Latin American research consortium on the genetics of Parkinson's disease (LARGE-PD), a case of ancestry |journal=npj Parkinson's Disease |language=en |publisher=Nature Publishing Group |volume=3 |issue=1 |pages=19 |doi=10.1038/s41531-017-0020-6 |doi-access=free |pmid=28649619 |pmc=5460260 |issn=2373-8057}}</ref>
+|17.20%
+|79.50%
+|3.30%
+|-
+|Chacón-Duque et al. 2018<ref name="Chacón-DuqueAdhikariFuentes-GuajardoMendoza-Revilla2018-1" />
+|30.68%
+|65.72%
+|3.60%
+|-
+|Rodrigues-Soares et al. 2020<ref name="Rodrigues-SoaresPeñas-LledóTarazona-SantosSosa-Macías2020-1" />
+|24.10%
+|71.10%
+|4.80%
+|-
+|Marker et al. 2020<ref>{{Cite journal |last1=Marker |first1=Katie M. |last2=Zavala |first2=Valentina A. |last3=Vidaurre |first3=Tatiana |last4=Lott |first4=Paul C. |last5=Vásquez |first5=Jeannie Navarro |last6=Casavilca-Zambrano |first6=Sandro |last7=Calderón |first7=Mónica |last8=Abugattas |first8=Julio E. |last9=Gómez |first9=Henry L. |last10=Fuentes |first10=Hugo A. |last11=Picoaga |first11=Ruddy Liendo |last12=Cotrina |first12=Jose M. |last13=Neciosup |first13=Silvia P. |last14=Castañeda |first14=Carlos A. |last15=Morante |first15=Zaida |date=2020-05-01 |title=Human Epidermal Growth Factor Receptor 2–Positive Breast Cancer Is Associated with Indigenous American Ancestry in Latin American Women |url=https://doi.org/10.1158/0008-5472.CAN-19-3659 |journal=Cancer Research |volume=80 |issue=9 |pages=1893–1901 |doi=10.1158/0008-5472.CAN-19-3659 |pmid=32245796 |pmc=7202960 |issn=0008-5472}}</ref>
+|18.00%
+|78.00%
+|4.00%
+|-
+|Marca et al. 2021<ref>{{Cite journal |last1=Marca-Ysabel |first1=Maria Victoria |last2=Rajabli |first2=Farid |last3=Cornejo-Olivas |first3=Mario |last4=Whitehead |first4=Patrice G. |last5=Hofmann |first5=Natalia K. |last6=Illanes Manrique |first6=Maryenela Zaida |last7=Veliz Otani |first7=Diego Martin |last8=Milla Neyra |first8=Ana Karina |last9=Castro Suarez |first9=Sheila |last10=Meza Vega |first10=Maria |last11=Adams |first11=Larry D. |last12=Mena |first12=Pedro R. |last13=Rosario |first13=Isasi |last14=Cuccaro |first14=Michael L. |last15=Vance |first15=Jeffery M. |date=2021 |title=Dissecting the role of Amerindian genetic ancestry and the ApoE ε4 allele on Alzheimer disease in an admixed Peruvian population |journal=Neurobiology of Aging |volume=101 |pages=298.e11–298.e15 |doi=10.1016/j.neurobiolaging.2020.10.003 |issn=1558-1497 |pmc=8122013 |pmid=33541779}}</ref>
+|29.70%
+|66.50%
+|3.80%
+|-
+|Cubas-Montecino 2022<ref>{{Cite journal |last1=Cubas-Montecino |first1=Diana |last2=Rajabli |first2=Farid |last3=Illanes-Manrique |first3=Maryenela |last4=Kushch |first4=Nicholas A. |last5=Mena |first5=Pedro Ramon |last6=Whitehead |first6=Patrice L. |last7=Hamilton-Nelson |first7=Kara L. |last8=Milla-Neyra |first8=Karina |last9=Marca |first9=Victoria |last10=Sarapura-Castro |first10=Elison |last11=Manrique-Enciso |first11=Carla |last12=Mejía |first12=Koni K. |last13=Isasi |first13=Rosario |last14=Castro-Suarez |first14=Sheila |last15=Araujo-Aliaga |first15=Ismael |date=2022 |title=Admixed ancestral composition with Amerindian predominance at the Peruvian Alzheimer Disease Initiative (PeADI) |journal=Alzheimer's & Dementia |language=en |volume=18 |issue=S3 |article-number=e068155 |doi=10.1002/alz.068155 |doi-access=free |issn=1552-5279}}</ref>
+|31.80%
+|65.70%
+|2.50%
+|-
+|Borda et al. 2024<ref name="BordaLoeschGuoLaboulaye2024-1" />
+|16.79%
+|79.93%
+|3.28%
+|-
+|Borda et al. 2026<ref>{{Cite journal |last1=Borda |first1=Victor |last2=Caceres |first2=Omar |last3=Sanchez |first3=Cesar |last4=Padilla |first4=Carlos |last5=Veliz-Otani |first5=Diego |last6=Mendes |first6=Marla |last7=Silva-Carvalho |first7=Carolina |last8=Alvim |first8=Isabela |last9=Maron |first9=Bradley A. |last10=Gouveia |first10=Mateus H. |last11=Tarazona-Santos |first11=Eduardo |last12=Guio |first12=Heinner |last13=O’Connor |first13=Timothy D. |date=2026-04-02 |title=Unraveling the genetic landscape and admixture dynamics of urban populations across Peru |journal=Communications Biology |language=en |publisher=Nature Publishing Group |volume=9 |issue=1 |pages=410 |doi=10.1038/s42003-026-09671-2 |doi-access=free |pmid=41927995 |pmc=13046959 |issn=2399-3642}}</ref>
+|15.98%
+|75.58%
+|8.44%
+|-
+!'''Average of all cited studies'''
+!'''21.64%'''
+!'''74.20%'''
+!'''4.16%'''
+|}
+
+==== Uruguay ====
+Based on five genetic studies of the Uruguayan population published between 2005 and 2024, the average autosomal ancestry proportions in Uruguay are 80.56% of European and MENA ancestry, 13.61% of Indigenous American and East Asian ancestry and 5.83% of Sub-Saharan African ancestry.
+{| class="wikitable"
+|+
+!Study
+!European and MENA ancestry
+!Indigenous American and East Asian ancestry
+!Sub-Saharan African ancestry
+|-
+|Hidalgo et al. 2005<ref>{{Cite journal |last1=Hidalgo Calcines |first1=Pedro C. |last2=Bengochea |first2=Milka |last3=Abilleira |first3=D. |last4=Cabrera |first4=Adriana |last5=Alvarez |first5=Inés |date=2017-09-04 |title=Genetic Admixture Estimate in the Uruguayan Population Based on the Loci LDLR, GYPA, HBGG, GC and D7S8 |url=https://www.researchgate.net/publication/200048815 |journal=International Journal of Human Genetics |volume=5 |issue=3 |pages=217–222 |doi=10.1080/09723757.2005.11885929}}</ref>
+|84.00%
+|10.40%
+|5.60%
+|-
+|Bonilla et al. 2015<ref>{{Cite journal |last1=Bonilla |first1=Carolina |last2=Bertoni |first2=Bernardo |last3=Hidalgo |first3=Pedro C. |last4=Artagaveytia |first4=Nora |last5=Ackermann |first5=Elizabeth |last6=Barreto |first6=Isabel |last7=Cancela |first7=Paula |last8=Cappetta |first8=Mónica |last9=Egaña |first9=Ana |last10=Figueiro |first10=Gonzalo |last11=Heinzen |first11=Silvina |last12=Hooker |first12=Stanley |last13=Román |first13=Estela |last14=Sans |first14=Mónica |last15=Kittles |first15=Rick A. |date=2015 |title=Breast cancer risk and genetic ancestry: a case-control study in Uruguay |journal=BMC Women's Health |volume=15 |article-number=11 |doi=10.1186/s12905-015-0171-8 |doi-access=free |issn=1472-6874 |pmc=4341228 |pmid=25783644}}</ref>
+|76.60%
+|14.00%
+|9.40%
+|-
+|Cornejo-Olivas et al. 2017<ref name="Cornejo-OlivasTorresVelit-SalazarInca-Martinez2017-1" />
+|82.70%
+|15.70%
+|1.60%
+|-
+|Rodrigues-Soares et al. 2020<ref name="Rodrigues-SoaresPeñas-LledóTarazona-SantosSosa-Macías2020-1" />
+|77.50%
+|14.90%
+|7.60%
+|-
+|Borda et al. 2024<ref name="BordaLoeschGuoLaboulaye2024-1" />
+|81.99%
+|13.07%
+|4.94%
+|-
+!'''Average of all cited studies'''
+!'''80.56%'''
+!'''13.61%'''
+!'''5.83%'''
+|}
+
+==== Venezuela ====
+Based on four genetic studies of the Venezuelan population published between 2001 and 2015, the average autosomal ancestry proportions in Venezuela are 55.83% of European and MENA ancestry, 25.50% of Indigenous American and East Asian ancestry and 18.67% of Sub-Saharan African ancestry.
+{| class="wikitable"
+|+
+!Study
+!European and MENA ancestry
+!Indigenous American and East Asian ancestry
+!Sub-Saharan African ancestry
+|-
+|Larralde et al. 2001<ref>{{Cite journal |last1=Rodríguez-Larralde |first1=Álvaro |last2=Castro de Guerra |first2=Dinorah |last3=González-Coira |first3=Mercedes |last4=Morales |first4=Jorge |date=January 2001 |title=Frecuencia génica y porcentaje de mezcla en diferentes áreas geográficas de Venezuela, de acuerdo a los grupos RH y ABO |trans-title=Gene frequency and admixture percentage in different geographical areas of Venezuela, according to the RH and ABO blood groups |url=https://www.analesdenutricion.org.ve/publicaciones/384.pdf |journal=Interciencia |language=es |publisher=Asociación Interciencia |volume=26 |issue=1 |pages=8–12 |archive-url=https://web.archive.org/web/20200925091213/https://www.analesdenutricion.org.ve/publicaciones/384.pdf |archive-date=25 September 2020 }}</ref>
+|58.80%
+|28.60%
+|12.60%
+|-
+|Simmons et al. 2007<ref>{{Cite journal |last1=Simmons |first1=Alexandra D. |last2=Rodriguez-Arroyo |first2=Greta |last3=Rodriguez-Larralde |first3=Alvaro |date=2007 |title=Admixture estimates based on ABO, Rh and nine STRs in two Venezuelan regions |journal=Annals of Human Biology |volume=34 |issue=1 |pages=56–67 |doi=10.1080/03014460601075736 |issn=0301-4460 |pmid=17536755}}</ref>
+|48.10%
+|24.80%
+|27.10%
+|-
+|Godinho et al. 2008<ref name="Godinho2008-1" />
+|60.60%
+|23.10%
+|16.30%
+|-
+|Moura et al. 2015<ref name="MouraCoelhoBalbinoCrovella2015-1" />
+|60.00%
+|26.00%
+|14.00%
+|-
+!'''Average of all cited studies'''
+!'''56.88%'''
+!'''25.63%'''
+!'''17.50%'''
+|}
+
+=== North and Central America ===
+
+==== Costa Rica ====
+Based on six genetic studies of the Costa Rican population published between 2003 and 2024, the average autosomal ancestry proportions in Costa Rica are 53.65% of European and MENA ancestry, 36.83% of Indigenous American and East Asian ancestry and 9.51% of Sub-Saharan African ancestry.
+{| class="wikitable"
+|+
+!Study
+!European and MENA ancestry
+!Indigenous American and East Asian ancestry
+!Sub-Saharan African ancestry
+|-
+|Morera et al. 2003<ref>{{Cite journal |last1=Morera |first1=B. |last2=Barrantes |first2=R. |last3=Marin-Rojas |first3=R. |date=2003 |title=Gene Admixture in the Costa Rican Population |url=https://onlinelibrary.wiley.com/doi/abs/10.1046/j.1469-1809.2003.00010.x |journal=Annals of Human Genetics |language=en |volume=67 |issue=1 |pages=71–80 |doi=10.1046/j.1469-1809.2003.00010.x |pmid=12556237 |issn=1469-1809}}</ref>
+|61.00%
+|30.00%
+|9.00%
+|-
+|Godinho 2008<ref name="Godinho2008-1" />
+|38.10%
+|49.70%
+|12.20%
+|-
+|Ruiz-Narváez et al. 2010<ref>{{Cite journal |last1=Ruiz-Narváez |first1=Edward A. |last2=Bare |first2=Lance |last3=Arellano |first3=Andre |last4=Catanese |first4=Joseph |last5=Campos |first5=Hannia |date=2010 |title=West African and Amerindian ancestry and risk of myocardial infarction and metabolic syndrome in the Central Valley population of Costa Rica |journal=Human Genetics |volume=127 |issue=6 |pages=629–638 |doi=10.1007/s00439-010-0803-x |issn=1432-1203 |pmid=20213474}}</ref>
+|58.00%
+|38.00%
+|4.00%
+|-
+|Segura-Wang et al. 2010<ref>{{Cite journal |last1=Segura-Wang |first1=Maia |last2=Raventós |first2=Henriette |last3=Escamilla |first3=Michael |last4=Barrantes |first4=Ramiro |date=2010 |title=Assessment of Genetic Ancestry and Population Substructure in Costa Rica by Analysis of Individuals with a Familial History of Mental Disorder |journal=Annals of Human Genetics |language=en |volume=74 |issue=6 |pages=516–524 |doi=10.1111/j.1469-1809.2010.00612.x |issn=1469-1809 |pmc=2956602 |pmid=20946256}}</ref>
+|54.10%
+|32.20%
+|13.70%
+|-
+|Campos-Sánchez et al. 2013<ref>{{Cite journal |last1=Campos-Sánchez |first1=Rebeca |last2=Raventós |first2=Henriette |last3=Barrantes |first3=Ramiro |date=2013-09-10 |title=Ancestry Informative Markers Clarify The Regional Admixture Variation In The Costa Rican Population |url=https://www.researchgate.net/publication/256835078 |journal=Human Biology Open Access Pre-Prints |volume=85 |issue=5 |pages=721–740 |doi=10.3378/027.085.0505 |pmid=25078957 }}</ref>
+|49.20%
+|37.80%
+|12.90%
+|-
+|Borda et al. 2024<ref name="BordaLoeschGuoLaboulaye2024-1" />
+|61.51%
+|33.26%
+|5.23%
+|-
+!'''Average of all cited studies'''
+!'''53.65%'''
+!'''36.83%'''
+!'''9.51%'''
+|}
+
+==== El Salvador ====
+Based on two genetic studies of the Salvadoran population published between 2015 and 2021, the average autosomal ancestry proportions in El Salvador are 50.40% of Indigenous American and East Asian ancestry, 42.85% of European and MENA ancestry and 6.75% of Sub-Saharan African ancestry.
+{| class="wikitable"
+|+
+!Study
+!European and MENA ancestry
+!Indigenous American and East Asian ancestry
+!Sub-Saharan African ancestry
+|-
+|Salazar-Flores et al. 2015<ref name="JoelF.Zuñiga-ChiqueteRubi-CastellanosÁlvarez-Miranda2015-1" />
+|46.70%
+|48.80%
+|4.50%
+|-
+|Horimoto et al. 2021<ref name="HorimotoCaiThorntonFranceschini2021-1">{{Cite journal |last1=Horimoto |first1=A. |last2=Cai |first2=J. |last3=Thornton |first3=T. |last4=Franceschini |first4=N. |date=2021-04-01 |title=POS-424 Genetic Admixture of U.S. Hispanics from Central America |url=https://www.kireports.org/article/S2468-0249(21)00593-3/fulltext |journal=Kidney International Reports |language=English |publisher=Elsevier |volume=6 |issue=4 |pages=S183 |doi=10.1016/j.ekir.2021.03.447 |issn=2468-0249}}</ref>
+|39.00%
+|52.00%
+|9.00%
+|-
+!'''Average of all cited studies'''
+!'''42.85%'''
+!'''50.40%'''
+!'''6.75%'''
+|}
+
+==== Guatemala ====
+Based on two genetic studies of the Guatemalan population published between 2015 and 2024, the average autosomal ancestry proportions in Guatemala are 73.49% of Indigenous American and East Asian ancestry, 23.51% of European and MENA ancestry and 3.01% of Sub-Saharan African ancestry.
+{| class="wikitable"
+|+
+!Study
+!European and MENA ancestry
+!Indigenous American and East Asian ancestry
+!Sub-Saharan African ancestry
+|-
+|Söchtig et al. 2015<ref name="SöchtigÁlvarez-IglesiasMosquera-MiguelGelabert-Besada2015-1">{{Cite journal |last1=Söchtig |first1=Jens |last2=Álvarez-Iglesias |first2=Vanesa |last3=Mosquera-Miguel |first3=Ana |last4=Gelabert-Besada |first4=Miguel |last5=Gómez-Carballa |first5=Alberto |last6=Salas |first6=Antonio |date=2015-02-25 |title=Genomic insights on the ethno-history of the Maya and the 'Ladinos' from Guatemala |journal=BMC Genomics |volume=16 |issue=1 |pages=131 |doi=10.1186/s12864-015-1339-1 |doi-access=free |issn=1471-2164 |pmc=4422311 |pmid=25887241}}</ref> (weighted average of the Maya and Ladinos based on the 2018 Census)<ref name=Guatemala2018>{{cite web |url=https://censo2018.ine.gob.gt/archivos/Principales_resultados_Censo2018.pdf#page=20 |title=Principales Resultados del Censo 2018 |trans-title=Main Results of the 2018 Census |page=10 |access-date=29 April 2021 |publisher=Instituto Nacional de Estadística |language=es |archive-date=29 April 2021 |archive-url=https://web.archive.org/web/20210429223246/https://www.censopoblacion.gt/archivos/Principales_resultados_Censo2018.pdf#page=20 |url-status=live}}</ref>
+|26.50%
+|71.20%
+|2.30%
+|-
+|Borda et al. 2024<ref name="BordaLoeschGuoLaboulaye2024-1" />
+|20.51%
+|75.78%
+|3.71%
+|-
+!'''Average of all cited studies'''
+!'''23.51%'''
+!'''73.49%'''
+!'''3.01%'''
+|}
+
+==== Honduras ====
+Based on two genetic studies of the Honduran population published between 2015 and 2021, the average autosomal ancestry proportions in Honduras are 49.20% of European and MENA ancestry, 37.60% of Indigenous American and East Asian ancestry and 13.20% of Sub-Saharan African ancestry.
+{| class="wikitable"
+|+
+!Study
+!European and MENA ancestry
+!Indigenous American and East Asian ancestry
+!Sub-Saharan African ancestry
+|-
+|Salazar-Flores et al. 2015<ref name="JoelF.Zuñiga-ChiqueteRubi-CastellanosÁlvarez-Miranda2015-1" />
+|58.40%
+|36.20%
+|5.40%
+|-
+|Horimoto et al. 2021<ref name="HorimotoCaiThorntonFranceschini2021-1" />
+|40.00%
+|39.00%
+|21.00%
+|-
+!'''Average of all cited studies'''
+!'''49.20%'''
+!'''37.60%'''
+!'''13.20%'''
+|}
+
+==== Mexico ====
+Based on eight genetic studies of the Mexican population published between 2008 and 2024, the average autosomal ancestry proportions in Mexico are 57.60% of Indigenous American and East Asian ancestry, 37.50% of European and MENA ancestry and 4.90% of Sub-Saharan African ancestry.
+{| class="wikitable"
+|+
+!Study
+!European and MENA ancestry
+!Indigenous American and East Asian ancestry
+!Sub-Saharan African ancestry
+|-
+|Godinho 2008<ref name="Godinho2008-1" />
+|29.80%
+|60.10%
+|10.10%
+|-
+|Sanchez et al. 2010<ref name="SanchezWebbRasmussenKelly2010-1" />
+|44.90%
+|52.90%
+|2.20%
+|-
+|Salzano and Sans 2014<ref name="SalzanoSans2014-1" />
+|42.30%
+|54.00%
+|3.70%
+|-
+|Ruiz-Linares et al. 2014<ref name="Ruiz-LinaresAdhikariAcuña-AlonzoQuinto-Sanchez2014-1" />
+|37.20%
+|57.50%
+|5.30%
+|-
+|Galanter et al. 2017<ref name="GalanterGignouxOhTorgerson2017-1">{{Cite journal |last1=Galanter |first1=Joshua M |last2=Gignoux |first2=Christopher R |last3=Oh |first3=Sam S |last4=Torgerson |first4=Dara |last5=Pino-Yanes |first5=Maria |last6=Thakur |first6=Neeta |last7=Eng |first7=Celeste |last8=Hu |first8=Donglei |last9=Huntsman |first9=Scott |last10=Farber |first10=Harold J |last11=Avila |first11=Pedro C |last12=Brigino-Buenaventura |first12=Emerita |last13=LeNoir |first13=Michael A |last14=Meade |first14=Kelly |last15=Serebrisky |first15=Denise |date=2017-01-03 |title=Differential methylation between ethnic sub-groups reflects the effect of genetic ancestry and environmental exposures |url=https://elifesciences.org/articles/20532 |journal=eLife |language=en |volume=6 |article-number=e20532 |doi=10.7554/eLife.20532 |doi-access=free |pmid=28044981 |pmc=5207770 |issn=2050-084X |archive-url=http://web.archive.org/web/20260910061937/https://elifesciences.org/articles/20532 |archive-date=2026-09-10}}</ref>
+|40.40%
+|55.30%
+|4.30%
+|-
+|Chacón-Duque et al. 2018<ref name="Chacón-DuqueAdhikariFuentes-GuajardoMendoza-Revilla2018-1" />
+|38.15%
+|58.39%
+|3.46%
+|-
+|Fritz et al. 2020<ref>{{Cite journal |last1=Fritz |first1=Jimena |last2=Lopez-Ridaura |first2=Ruy |last3=Choudhry |first3=Shweta |last4=Razo |first4=Christian |last5=Lamadrid-Figueroa |first5=Hector |date=2020 |title=The association of Native American genetic ancestry and high-density lipoprotein cholesterol: A representative study of a highly admixed population |url=https://onlinelibrary.wiley.com/doi/abs/10.1002/ajhb.23426 |journal=American Journal of Human Biology |language=en |volume=32 |issue=6 |article-number=e23426 |doi=10.1002/ajhb.23426 |pmid=32329554 |issn=1520-6300}}</ref>
+|39.10%
+|53.60%
+|7.30%
+|-
+|Borda et al. 2024<ref name="BordaLoeschGuoLaboulaye2024-1" />
+|28.17%
+|68.97%
+|2.86%
+|-
+!'''Average of all cited studies'''
+!'''37.50%'''
+!'''57.60%'''
+!'''4.90%'''
+|}
+
+==== Nicaragua ====
+Based on four genetic studies of the Nicaraguan population published between 2006 and 2021, the average autosomal ancestry proportions in Nicaragua are 44.65% of European and MENA ancestry, 40.83% of Indigenous American and East Asian ancestry and 14.52% of Sub-Saharan African ancestry.
+{| class="wikitable"
+|+
+!Study
+!European and MENA ancestry
+!Indigenous American and East Asian ancestry
+!Sub-Saharan African ancestry
+|-
+|Morera 2006<ref>{{Cite journal |last=Morera |first=Bernal |date=2006-01-01 |title=Estimación de la mezcla genética en la población de Nicaragua [Admixture estimates in the population of Nicaragua]. |url=https://www.researchgate.net/publication/235435226 |journal=Cuadernos de Antropología |volume=16 |pages=39–46}}</ref>
+|46.88%
+|36.83%
+|16.29%
+|-
+|Arrieta-Bolaños et al. 2018<ref>{{Cite book |last1=Arrieta Bolaños |first1=Esteban |url=https://www.researchgate.net/publication/325012577 |title=Approximating admixture in Latin American populations using analysis of high-resolution HLA extended haplotypes: differential admixture proportions in neighboring countries |last2=Acuña-Alonzo |first2=Victor |last3=Barquera |first3=Rodrigo |last4=Madrigal-Sánchez |first4=Juan |last5=Stein |first5=Jeremy |last6=Orlich-Pérez |first6=Priscilla |last7=Moreira-Espinoza |first7=María |last8=Paredes |first8=Edel |last9=Vanegas |first9=Yondra |date=2018-05-08 |doi=10.1111/tan.13280) |doi-broken-date=10 November 2026 }}</ref>
+|43.00%
+|41.00%
+|16.00%
+|-
+|Rodrigues-Soares et al. 2020<ref name="Rodrigues-SoaresPeñas-LledóTarazona-SantosSosa-Macías2020-1" />
+|44.70%
+|41.50%
+|13.80%
+|-
+|Horimoto et al. 2021<ref name="HorimotoCaiThorntonFranceschini2021-1" />
+|44.00%
+|44.00%
+|12.00%
+|-
+!'''Average of all cited studies'''
+!'''44.65%'''
+!'''40.83%'''
+!'''14.52%'''
+|}
+
+==== Panama ====
+Based on two genetic studies of the Panamanian population published between 2002 and 2016, the average autosomal ancestry proportions in Panama are 43.44% of Indigenous American and East Asian ancestry, 31.36% of Sub-Saharan African ancestry and 25.21% of European and MENA ancestry.
+{| class="wikitable"
+|+
+!Study
+!European and MENA ancestry
+!Indigenous American and East Asian ancestry
+!Sub-Saharan African ancestry
+|-
+|Arias et al. 2002<ref>{{Cite journal |last1=Arias |first1=Tomás D. |last2=Castro |first2=Edgardo |last3=Ruiz |first3=Edward |last4=Barrantes |first4=Ramiro |last5=Jorge-Nebert |first5=Lucía |date=2002 |title=Racial mix of the Panamanian population |journal=Revista Medica de Panama |volume=27 |pages=5–17 |issn=0379-1629 |pmid=16737193}}</ref>
+|25.41%
+|35.87%
+|38.72%
+|-
+|Castro-Perez et al. 2016<ref>{{Cite journal |last1=Castro-Pérez |first1=Edgardo |last2=Trejos |first2=Diomedes E. |last3=Hrbek |first3=Tomas |last4=Setaluri |first4=Vijayasaradhi |last5=Ramos |first5=Carlos W. |date=2016-09-06 |title=Genetic Ancestry of the Panamanian Population: Polymorphic Structure, Chibchan Amerindian Genes; and Biological Perspectives on Diseases |url=https://ispub.com/IJBA/9/1/44045 |journal=The Internet Journal of Biological Anthropology |volume=9 |issue=1 |archive-url=http://web.archive.org/web/20250428165027/https://ispub.com/IJBA/9/1/44045 |archive-date=2025-04-28}}</ref>
+|25.00%
+|51.00%
+|24.00%
+|-
+!'''Average of all cited studies'''
+!'''25.21%'''
+!'''43.44%'''
+!'''31.36%'''
+|}
+
+=== The Caribbean, Lucayan Archipelago ===
+
+==== Bahamas ====
+Based on two genetic studies of the Bahamian population published between 2008 and 2012, the average autosomal ancestry proportions in the Bahamas are 79.80% of Sub-Saharan African ancestry, 12.05% of European and MENA ancestry and 8.15% of Indigenous American and East Asian ancestry.
+{| class="wikitable"
+|+
+!Study
+!European and MENA ancestry
+!Indigenous American and East Asian ancestry
+!Sub-Saharan African ancestry
+|-
+|Godinho 2008<ref name="Godinho2008-1" />
+|6.80%
+|8.00%
+|85.20%
+|-
+|Simms et al. 2012<ref>{{Cite journal |last1=Simms |first1=Tanya M. |last2=Barrett |first2=Dianne A. |last3=McCartney |first3=Quinn |last4=Herrera |first4=Rene J. |date=2012-01-01 |title=Divergent genetic strata in five Bahamian islands |url=https://www.sciencedirect.com/science/article/pii/S187249731100041X |journal=Forensic Science International: Genetics |volume=6 |issue=1 |pages=81–90 |doi=10.1016/j.fsigen.2011.02.005 |pmid=21482214 |issn=1872-4973}}</ref>
+|17.30%
+|8.30%
+|74.40%
+|-
+!'''Average of all cited studies'''
+!'''12.05%'''
+!'''8.15%'''
+!'''79.80%'''
+|}
+
+=== The Caribbean, Greater Antilles ===
+
+==== Cuba ====
+Based on five genetic studies of the Cuban population published between 2014 and 2023, the average autosomal ancestry proportions in Cuba are 73.46% of European and MENA ancestry, 19.13% of Sub-Saharan African ancestry and 7.41% of Indigenous American and East Asian ancestry.
+{| class="wikitable"
+|+
+!Study
+!European and MENA ancestry
+!Indigenous American and East Asian ancestry
+!Sub-Saharan African ancestry
+|-
+|Meredith L. Tise 2014<ref>{{Cite book |last=Tise |first=Meredith L. |url=https://digitalcommons.usf.edu/cgi/viewcontent.cgi?article=6337&context=etd |title=Craniometric Ancestr aniometric Ancestry Proportions among Gr tions among Groups Consider oups Considered Hispanic: Genetic Biological Variation, Sex-Biased Asymmetry, and Forensic Applications |publisher=University of South Florida |year=2014}}</ref>
+|73.60%
+|8.00%
+|18.40%
+|-
+|Marcheco-Teruel et al. 2014<ref>{{Cite journal |last1=Marcheco-Teruel |first1=Beatriz |last2=Parra |first2=Esteban J. |last3=Fuentes-Smith |first3=Evelyn |last4=Salas |first4=Antonio |last5=Buttenschøn |first5=Henriette N. |last6=Demontis |first6=Ditte |last7=Torres-Español |first7=María |last8=Marín-Padrón |first8=Lilia C. |last9=Gómez-Cabezas |first9=Enrique J. |last10=Álvarez-Iglesias |first10=Vanesa |last11=Mosquera-Miguel |first11=Ana |last12=Martínez-Fuentes |first12=Antonio |last13=Carracedo |first13=Ángel |last14=Børglum |first14=Anders D. |last15=Mors |first15=Ole |date=2014-07-24 |title=Cuba: Exploring the History of Admixture and the Genetic Basis of Pigmentation Using Autosomal and Uniparental Markers |journal=PLOS Genetics |language=en |publisher=Public Library of Science |volume=10 |issue=7 |article-number=e1004488 |doi=10.1371/journal.pgen.1004488 |doi-access=free |issn=1553-7404 |pmc=4109857 |pmid=25058410}}</ref>
+|72.00%
+|8.00%
+|20.00%
+|-
+|Fortes-Lima et al. 2018<ref>{{Cite journal |last1=Fortes-Lima |first1=Cesar |last2=Bybjerg-Grauholm |first2=Jonas |last3=Marin-Padrón |first3=Lilia Caridad |last4=Gomez-Cabezas |first4=Enrique Javier |last5=Bækvad-Hansen |first5=Marie |last6=Hansen |first6=Christine Søholm |last7=Le |first7=Phuong |last8=Hougaard |first8=David Michael |last9=Verdu |first9=Paul |last10=Mors |first10=Ole |last11=Parra |first11=Esteban J. |last12=Marcheco-Teruel |first12=Beatriz |date=2018-07-30 |title=Exploring Cuba's population structure and demographic history using genome-wide data |journal=Scientific Reports |language=en |publisher=Nature Publishing Group |volume=8 |issue=1 |pages=11422 |doi=10.1038/s41598-018-29851-3 |doi-access=free |pmid=30061702 |pmc=6065444 |bibcode=2018NatSR...811422F |issn=2045-2322}}</ref>
+|71.00%
+|8.00%
+|21.00%
+|-
+|Wang et al. 2019<ref name="WangCadeSoferSands2019-1">{{Cite journal |last1=Wang |first1=Heming |last2=Cade |first2=Brian E. |last3=Sofer |first3=Tamar |last4=Sands |first4=Scott A. |last5=Chen |first5=Han |last6=Browning |first6=Sharon R. |last7=Stilp |first7=Adrienne M. |last8=Louie |first8=Tin L. |last9=Thornton |first9=Timothy A. |last10=Johnson |first10=W. Craig |last11=Below |first11=Jennifer E. |last12=Conomos |first12=Matthew P. |last13=Evans |first13=Daniel S. |last14=Gharib |first14=Sina A. |last15=Guo |first15=Xiuqing |date=2019-02-15 |title=Admixture mapping identifies novel loci for obstructive sleep apnea in Hispanic/Latino Americans |journal=Human Molecular Genetics |volume=28 |issue=4 |pages=675–687 |doi=10.1093/hmg/ddy387 |issn=1460-2083 |pmc=6360325 |pmid=30403821}}</ref>
+|79.00%
+|5.80%
+|15.20%
+|-
+|Oliveira et al. 2023<ref name="De_OliveiraSecolinLopes-Cendes2023-1" />
+|71.70%
+|7.24%
+|21.06%
+|-
+!'''Average of all cited studies'''
+!'''73.46%'''
+!'''7.41%'''
+!'''19.13%'''
+|}
+
+==== Dominican Republic ====
+Based on four genetic studies of the Dominican population published between 2013 and 2024, the average autosomal ancestry proportions in the Dominican Republic are 53.89% of European and MENA ancestry, 37.07% of Sub-Saharan African ancestry and 9.05% of Indigenous American and East Asian ancestry.
+{| class="wikitable"
+|+
+!Study
+!European and MENA ancestry
+!Indigenous American and East Asian ancestry
+!Sub-Saharan African ancestry
+|-
+|Moreno-Estrada et al. 2013<ref>{{Cite journal |last1=Moreno-Estrada |first1=Andrés |last2=Gravel |first2=Simon |last3=Zakharia |first3=Fouad |last4=McCauley |first4=Jacob L. |last5=Byrnes |first5=Jake K. |last6=Gignoux |first6=Christopher R. |last7=Ortiz-Tello |first7=Patricia A. |last8=Martínez |first8=Ricardo J. |last9=Hedges |first9=Dale J. |last10=Morris |first10=Richard W. |last11=Eng |first11=Celeste |last12=Sandoval |first12=Karla |last13=Acevedo-Acevedo |first13=Suehelay |last14=Norman |first14=Paul J. |last15=Layrisse |first15=Zulay |date=2013-11-14 |title=Reconstructing the Population Genetic History of the Caribbean |journal=PLOS Genetics |language=en |publisher=Public Library of Science |volume=9 |issue=11 |article-number=e1003925 |doi=10.1371/journal.pgen.1003925 |doi-access=free |issn=1553-7404 |pmc=3828151 |pmid=24244192}}</ref>
+|57.00%
+|8.00%
+|35.00%
+|-
+|Montinaro et al. 2015<ref name="MontinaroBusbyPascaliMyers2015-1" />
+|52.20%
+|8.30%
+|39.50%
+|-
+|Mathias et al. 2016<ref name="MathiasTaubGignouxFu2016-1">{{Cite journal |last1=Mathias |first1=Rasika Ann |last2=Taub |first2=Margaret A. |last3=Gignoux |first3=Christopher R. |last4=Fu |first4=Wenqing |last5=Musharoff |first5=Shaila |last6=O'Connor |first6=Timothy D. |last7=Vergara |first7=Candelaria |last8=Torgerson |first8=Dara G. |last9=Pino-Yanes |first9=Maria |last10=Shringarpure |first10=Suyash S. |last11=Huang |first11=Lili |last12=Rafaels |first12=Nicholas |last13=Boorgula |first13=Meher Preethi |last14=Johnston |first14=Henry Richard |last15=Ortega |first15=Victor E. |date=2016-10-11 |title=A continuum of admixture in the Western Hemisphere revealed by the African Diaspora genome |journal=Nature Communications |language=en |publisher=Nature Publishing Group |volume=7 |issue=1 |article-number=12522 |doi=10.1038/ncomms12522 |doi-access=free |pmid=27725671 |pmc=5062574 |bibcode=2016NatCo...712522M |issn=2041-1723}}</ref>
+|52.00%
+|10.00%
+|38.00%
+|-
+|Borda et al. 2024<ref name="BordaLoeschGuoLaboulaye2024-1" />
+|54.36%
+|9.88%
+|35.76%
+|-
+!'''Average of all cited studies'''
+!'''53.89%'''
+!'''9.05%'''
+!'''37.07%'''
+|}
+
+==== Haiti ====
+Based on one genetic study of the Haitian population published in 2010, the average autosomal ancestry proportions in Haiti are 95.40% of Sub-Saharan African ancestry, 4.30% of European and MENA ancestry and 0.30% of Indigenous American and East Asian ancestry.
+{| class="wikitable"
+|+
+!Study
+!European and MENA ancestry
+!Indigenous American and East Asian ancestry
+!Sub-Saharan African ancestry
+|-
+|Simms et al. 2010<ref name="SimmsRodriguezRodriguezHerrera2010-1">{{Cite journal |last1=Simms |first1=Tanya M. |last2=Rodriguez |first2=Carol E. |last3=Rodriguez |first3=Rosa |last4=Herrera |first4=Rene J. |date=2010 |title=The genetic structure of populations from Haiti and Jamaica reflect divergent demographic histories |journal=American Journal of Physical Anthropology |volume=142 |issue=1 |pages=49–66 |doi=10.1002/ajpa.21194 |issn=1096-8644 |pmid=19918989 |bibcode=2010AJPA..142...49S }}</ref>
+|4.30%
+|0.30%
+|95.40%
+|-
+!'''Average of all cited studies'''
+!'''4.30%'''
+!'''0.30%'''
+!'''95.40%'''
+|}
+
+==== Jamaica ====
+Based on three genetic studies of the Jamaican population published between 2008 and 2013, the average autosomal ancestry proportions in Jamaica are 83.43% of Sub-Saharan African ancestry, 10.03% of European and MENA ancestry and 6.57% of Indigenous American and East Asian ancestry.
+{| class="wikitable"
+|+
+!Study
+!European and MENA ancestry
+!Indigenous American and East Asian ancestry
+!Sub-Saharan African ancestry
+|-
+|Godinho 2008<ref name="Godinho2008-1" />
+|4.10%
+|5.70%
+|90.30%
+|-
+|Simms et al. 2010<ref name="SimmsRodriguezRodriguezHerrera2010-1" />
+|16.00%
+|6.00%
+|78.00%
+|-
+|Torres et al. 2013<ref name="TorresStoneKittles2013-1">{{Cite journal |last1=Torres |first1=Jada Benn |last2=Stone |first2=Anne C. |last3=Kittles |first3=Rick |date=2013 |title=An anthropological genetic perspective on creolization in the anglophone caribbean |url=https://onlinelibrary.wiley.com/doi/abs/10.1002/ajpa.22261 |journal=American Journal of Physical Anthropology |language=en |volume=151 |issue=1 |pages=135–143 |doi=10.1002/ajpa.22261 |pmid=23553646 |bibcode=2013AJPA..151..135T |issn=1096-8644}}</ref>
+|10.00%
+|8.00%
+|82.00%
+|-
+!'''Average of all cited studies'''
+!'''10.03%'''
+!'''6.57%'''
+!'''83.43%'''
+|}
+
+==== Puerto Rico ====
+Based on ten genetic studies of the Puerto Rican population published between 2006 and 2024, the average autosomal ancestry proportions in Puerto Rico are 63.42% of European and MENA ancestry, 22.14% of Sub-Saharan African ancestry and 14.43% of Indigenous American and East Asian ancestry.
+{| class="wikitable"
+|+
+!Study
+!European and MENA ancestry
+!Indigenous American and East Asian ancestry
+!Sub-Saharan African ancestry
+|-
+|Choudhry et al. 2006<ref>{{Cite journal |last1=Choudhry |first1=Shweta |last2=Burchard |first2=Esteban González |last3=Borrell |first3=Luisa N. |last4=Tang |first4=Hua |last5=Gomez |first5=Ivan |last6=Naqvi |first6=Mariam |last7=Nazario |first7=Sylvette |last8=Torres |first8=Alphonso |last9=Casal |first9=Jesus |last10=Martinez-Cruzado |first10=Juan Carlos |last11=Ziv |first11=Elad |last12=Avila |first12=Pedro C. |last13=Rodriguez-Cintron |first13=William |last14=Risch |first14=Neil J. |date=2006-11-15 |title=Ancestry-environment interactions and asthma risk among Puerto Ricans |journal=American Journal of Respiratory and Critical Care Medicine |volume=174 |issue=10 |pages=1088–1093 |doi=10.1164/rccm.200605-596OC |issn=1073-449X |pmc=2648109 |pmid=16973984}}</ref>
+|60.20%
+|19.60%
+|20.20%
+|-
+|Godinho 2008<ref name="Godinho2008-1" />
+|60.30%
+|13.20%
+|26.40%
+|-
+|Via et al. 2011<ref>{{Cite journal |last1=Via |first1=Marc |last2=Gignoux |first2=Christopher R. |last3=Roth |first3=Lindsey A. |last4=Fejerman |first4=Laura |last5=Galanter |first5=Joshua |last6=Choudhry |first6=Shweta |last7=Toro-Labrador |first7=Gladys |last8=Viera-Vera |first8=Jorge |last9=Oleksyk |first9=Taras K. |last10=Beckman |first10=Kenneth |last11=Ziv |first11=Elad |last12=Risch |first12=Neil |last13=Burchard |first13=Esteban González |last14=Martínez-Cruzado |first14=Juan Carlos |date=2011-01-31 |title=History shaped the geographic distribution of genomic admixture on the island of Puerto Rico |journal=PLOS ONE |volume=6 |issue=1 |article-number=e16513 |doi=10.1371/journal.pone.0016513 |doi-access=free |issn=1932-6203 |pmc=3031579 |pmid=21304981 |bibcode=2011PLoSO...616513V }}</ref>
+|63.60%
+|15.20%
+|21.20%
+|-
+|Torgerson et al. 2012<ref>{{Cite journal |last1=Torgerson |first1=Dara G. |last2=Gignoux |first2=Christopher R. |last3=Galanter |first3=Joshua M. |last4=Drake |first4=Katherine A. |last5=Roth |first5=Lindsey A. |last6=Eng |first6=Celeste |last7=Huntsman |first7=Scott |last8=Torres |first8=Raul |last9=Avila |first9=Pedro C. |last10=Chapela |first10=Rocio |last11=Ford |first11=Jean G. |last12=Rodríguez-Santana |first12=José R. |last13=Rodríguez-Cintrón |first13=William |last14=Hernandez |first14=Ryan D. |last15=Burchard |first15=Esteban G. |date=2012-07-01 |title=Case-control admixture mapping in Latino populations enriches for known asthma-associated genes |journal=Journal of Allergy and Clinical Immunology |volume=130 |issue=1 |pages=76–82.e12 |doi=10.1016/j.jaci.2012.02.040 |pmid=22502797 |pmc=3593143 |issn=0091-6749}}</ref>
+|67.00%
+|13.00%
+|20.00%
+|-
+|Mathias et al. 2016<ref name="MathiasTaubGignouxFu2016-1" />
+|61.00%
+|12.00%
+|27.00%
+|-
+|Galanter et al. 2017<ref name="GalanterGignouxOhTorgerson2017-1" />
+|65.70%
+|11.50%
+|22.80%
+|-
+|Wang et al. 2019<ref name="WangCadeSoferSands2019-1" />
+|64.50%
+|13.70%
+|21.80%
+|-
+|Feliciano-Astacio et al. 2019<ref>{{Cite journal |last1=Feliciano-Astacio |first1=Briseida E. |last2=Celis |first2=Katrina |last3=Ramos |first3=Jairo |last4=Rajabli |first4=Farid |last5=Adams |first5=Larry Deon |last6=Rodriguez |first6=Alejandra |last7=Rodriguez |first7=Vanessa |last8=Bussies |first8=Parker L. |last9=Sierra |first9=Carolina |last10=Manrique |first10=Patricia |last11=Mena |first11=Pedro R. |last12=Grana |first12=Antonella |last13=Prough |first13=Michael |last14=Hamilton-Nelson |first14=Kara L. |last15=Feliciano |first15=Nereida |date=2019-06-19 |title=The Puerto Rico Alzheimer Disease Initiative (PRADI): A Multisource Ascertainment Approach |journal=Frontiers in Genetics |language=English |publisher=Frontiers |volume=10 |article-number=538 |doi=10.3389/fgene.2019.00538 |doi-access=free |pmid=31275353 |pmc=6593074 |issn=1664-8021}}</ref>
+|69.30%
+|13.40%
+|17.30%
+|-
+|Pérez-Mayoral et al. 2019<ref>{{Cite journal |last1=Perez-Mayoral |first1=Julyann |last2=Gonzalez-Pons |first2=Maria |last3=Centeno-Girona |first3=Hilmaris |last4=Montes-Rodríguez |first4=Ingrid M. |last5=Soto-Salgado |first5=Marievelisse |last6=Suárez |first6=Belisa |last7=Rodríguez |first7=Natalia |last8=Colón |first8=Giancarlo |last9=Sevilla |first9=Javier |last10=Jorge |first10=Daphne |last11=Llor |first11=Xavier |last12=Xicola |first12=Rosa M. |last13=Toro |first13=Doris H. |last14=Tous-López |first14=Luis |last15=Torres-Torres |first15=Marla |date=2023-04-11 |title=Molecular and Sociodemographic Colorectal Cancer Disparities in Latinos Living in Puerto Rico |journal=Genes |volume=14 |issue=4 |pages=894 |doi=10.3390/genes14040894 |doi-access=free |issn=2073-4425 |pmc=10138302 |pmid=37107652}}</ref>
+|61.00%
+|18.00%
+|21.00%
+|-
+|Borda et al. 2024<ref name="BordaLoeschGuoLaboulaye2024-1" />
+|61.61%
+|14.65%
+|23.74%
+|-
+!'''Average of all cited studies'''
+!'''63.42%'''
+!'''14.43%'''
+!'''22.14%'''
+|}
+
+=== The Caribbean, Lesser Antilles ===
+
+==== Barbados ====
+Based on two genetic studies of the Barbadian population published in 2015, the average autosomal ancestry proportions in Barbados are 87.85% of Sub-Saharan African ancestry, 11.39% of European and MENA ancestry and 0.76% of Indigenous American and East Asian ancestry.
+{| class="wikitable"
+|+
+!Study
+!European and MENA ancestry
+!Indigenous American and East Asian ancestry
+!Sub-Saharan African ancestry
+|-
+|Montinaro et al. 2015<ref name="MontinaroBusbyPascaliMyers2015-1" />
+|11.70%
+|0.60%
+|87.70%
+|-
+|Fortes-Lima 2015<ref>{{Cite book |last=Fortes Lima |first=César Augusto |url=http://thesesups.ups-tlse.fr/2957/1/2015TOU30237.pdf |title=Tracing the genetic origin of African descendants from South America |publisher=Universiy of Toulouse |year=2015 |location=Toulouse |archive-url=https://web.archive.org/web/20181101015612/http://thesesups.ups-tlse.fr/2957/1/2015TOU30237.pdf |archive-date=1 November 2018 }}</ref>
+|11.08%
+|0.92%
+|88.00%
+|-
+!'''Average of all cited studies'''
+!'''11.39%'''
+!'''0.76%'''
+!'''87.85%'''
+|}
+
+==== Dominica ====
+Based on one genetic study of Dominica's population published in 2013, the average autosomal ancestry proportions in Dominica are 56.00% of Sub-Saharan African ancestry, 28.00% of European and MENA ancestry and 16.00% of Indigenous American and East Asian ancestry.<ref name="TorresStoneKittles2013-1" />
+
+==== Grenada ====
+Based on one genetic study of the Grenadian population published in 2013, the average autosomal ancestry proportions in Grenada are 81.00% of Sub-Saharan African ancestry, 12.00% of European and MENA ancestry and 7.00% of Indigenous American and East Asian ancestry.<ref name="TorresStoneKittles2013-1" />
+
+==== Saint Kitts and Nevis ====
+Based on one genetic study of Saint Kitts and Nevis's population published in 2013, the average autosomal ancestry proportions in Saint Kitts and Nevis are 85.90% of Sub-Saharan African ancestry, 8.20% of European and MENA ancestry and 5.90% of Indigenous American and East Asian ancestry.<ref name="TorresStoneKittles2013-1" />
+
+==== Saint Lucia ====
+Based on one genetic study of Saint Lucia's population published in 2013, the average autosomal ancestry proportions in Saint Lucia are 75.00% of Sub-Saharan African ancestry, 18.00% of European and MENA ancestry and 7.00% of Indigenous American and East Asian ancestry.<ref name="TorresStoneKittles2013-1" />
+
+==== Saint Vincent and the Grenadines ====
+Based on one genetic study of Saint Vincent and the Grenadines's population published in 2013, the average autosomal ancestry proportions in Saint Vincent and the Grenadines are 81.00% of Sub-Saharan African ancestry, 13.00% of European and MENA ancestry and 6.00% of Indigenous American and East Asian ancestry.<ref name="TorresStoneKittles2013-1" />
+
+==== Trinidad and Tobago ====
+Based on one genetic study of Trinidad and Tobago's population published in 2013, the average autosomal ancestry proportions in Trinidad and Tobago are 75.00% of Sub-Saharan African ancestry, 15.80% of European and MENA ancestry and 9.20% of Indigenous American and East Asian ancestry.<ref name="TorresStoneKittles2013-1" />
+
+==== U.S. Virgin Islands ====
+Based on one genetic study of the population of U.S. Virgin Islands published in 2013, the average autosomal ancestry proportions on Saint Thomas are 77.40% of Sub-Saharan African ancestry, 16.90% of European and MENA ancestry and 5.70% of Indigenous American and East Asian ancestry.<ref name="TorresStoneKittles2013-1" />
+
+== Paternal lineages (Y-DNA haplogroups) ==
+[[File:Y-DNA Q-M242 and C-P39 in the Americas.png|alt=Frequency of Q-M242 and C-P36 Y-DNA haplogroups|thumb|Native American-associated Y-DNA haplogroups in the Americas, 2026]]
+Among the [[Mestizo]] population (people of mixed European and Indigenous American ancestry) there is evidence of a gender-biased admixture history between European males and Native American females. For example among Mexican Mestizos paternal lineages of Eurasian (including European) origin are 64.9% of all lineages, while paternal lineages of Native American origin are only 30.8%, and 4.2% are African lineages.<ref>{{Cite journal |last1=Martínez-Cortés |first1=Gabriela |last2=Joel |first2=Salazar-Flores |last3=Fernández-Rodríguez |first3=Laura |last4=Rubi-Castellanos |first4=Rodrigo |last5=Rodríguez-Loya |first5=Carmen |last6=Félix |first6=Jesús |last7=Muñoz-Valle |first7=José |last8=Parra-Rojas |first8=Isela |last9=Rangel-Villalobos |first9=Héctor |date=2012-07-26 |title=Admixture and population structure in Mexican-Mestizos based on paternal lineages |url=https://www.researchgate.net/publication/230567872 |journal=Journal of Human Genetics |volume=57 |issue=9 |page=Table 2 |doi=10.1038/jhg.2012.67 |pmid=22832385 }}</ref> Also a study of Guatemalan population showed that 75% of [[Ladino people|Ladinos]] have European Y-DNA, but among the [[Maya peoples|Maya]] 94% have Indigenous American Y-DNA.<ref name="SöchtigÁlvarez-IglesiasMosquera-MiguelGelabert-Besada2015-1" />
+
+== Maternal lineages (mtDNA haplogroups) ==
+Maternal lineages in the admixed Latin American population are predominantly of Indigenous American origin, as evidenced for example by a recent genetic study from Colombia which showed that 89.27 % of haplotypes in the total sample belonged to mtDNA macro-haplogroups A2, B4, C1, and D associated with Indigenous American ancestry, while the remaining lineages were of Eurasian (6.65%) and African (4.08%) origin.<ref>{{Cite journal |last1=Castillo |first1=Adriana |last2=Gomes |first2=Verónica |last3=Ossa |first3=Humberto |last4=Ribeiro |first4=Bibiana |last5=Prata |first5=Maria João |last6=Rondón |first6=Fernando |last7=Simão |first7=Filipa |last8=Gusmão |first8=Leonor |date=2025-06-01 |title=An overview of the mtDNA diversity across the Colombian Andean region |url=https://www.sciencedirect.com/science/article/pii/S1872497325000687 |journal=Forensic Science International: Genetics |volume=78 |article-number=103288 |doi=10.1016/j.fsigen.2025.103288 |pmid=40286600 |issn=1872-4973}}</ref> Also among Ladinos (people of mixed European and Indigenous American ancestry) from Guatemala, the vast majority have Indigenous American mtDNA.<ref name="SöchtigÁlvarez-IglesiasMosquera-MiguelGelabert-Besada2015-1" />
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

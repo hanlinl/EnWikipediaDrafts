@@ -1,0 +1,602 @@
+{{AfC submission|d|ai|u=Sirius1225|ns=118|decliner=S0091|declinets=20261210172416|ts=20261210150506}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>An LLM was used to find sources, which were either accepted or rejected following a manual literature review to assess their reliability and relevance. Google Translate and LLMs were used concurrently to translate documents in German to ensure correct translations.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Sirius1225|Sirius1225]] ([[User talk:Sirius1225|talk]]) 15:05, 10 December 2026 (UTC)}}
+
+----
+{{Short description|German lithography equipment manufacturer}}
+{{Draft topics|western-europe|stem}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox company
+ | name = Heidelberg Instruments Mikrotechnik GmbH
+ | type = [[Gesellschaft mit beschränkter Haftung|GmbH]]
+ | industry = Semiconductor equipment
+ | founded = 1984 (predecessor); 1989 (current company)
+ | headquarters_location = [[Heidelberg]]
+ | headquarters_location = Germany
+ | key_people = {{Unbulleted list
+   | Konrad Roessler (CEO)
+   | Steffen Diez (COO)
+   }}
+ | products = Lithography and nanofabrication equipment
+ | net_income = €6.7 million (2025)
+ | total_equity = €26.2 million (2025)
+ | num_employees = around 400
+ | num_employees_year = 2025
+ | parent = LAB14 Group
+ | website = {{URL|heidelberg-instruments.com}}
+ | footnotes = <ref name="HIAboutUs" /><ref name="HI-Lithographer2025" /><ref name="RAGFinancialStatements2025" />
+}}
+
+Heidelberg Instruments Mikrotechnik GmbH is a German lithography equipment manufacturer established in 1984 in Heidelberg.<ref name="HIAboutUs">{{cite web
+ |title=About Us
+ |website=Heidelberg Instruments
+ |url=https://heidelberg-instruments.com/about-us/
+ |access-date=2026-12-07
+}}</ref> It took its current form in 1989 following a restructure. Heidelberg Instruments is part of the LAB14 group and wholly owned by RAG-Stiftung through the LAB14 group, which is itself fully owned by the RAG Foundation.<ref name="HI-Lithographer2025" /><ref name="RAGFinancialStatements2025">{{cite report
+ |author=RAG-Stiftung
+ |title=Annual Financial Statements 2025
+ |year=2026
+ |pages=18, 20
+ |url=https://www.rag-stiftung.de/fileadmin/user_upload/Jahresabschluss/2025/RAG-Stiftung_Jahresabschluss_2025_EN.pdf
+ |access-date=2026-12-10
+}}</ref><ref name="LAB14Group">{{cite web
+ |title=The LAB14 Group
+ |website=LAB14
+ |url=https://lab14.group/
+ |access-date=2026-12-10
+}}</ref><ref name="HICorporateOwnership">{{cite web
+ |title=Work at Heidelberg Instruments
+ |website=Heidelberg Instruments
+ |url=https://heidelberg-instruments.com/career/
+ |access-date=2026-12-10
+}}</ref>
+
+It produces direct write laser lithography systems, maskless aligners, photomask writers, and thermal scanning probe nanolithography tools with applications in fabricating micro-optics, photomasks, and the semiconductor industry. <ref name="HIAboutUs" /><ref name="HIProducts">{{cite web
+ |title=Products
+ |website=Heidelberg Instruments
+ |url=https://heidelberg-instruments.com/products/
+ |access-date=2026-12-10
+}}</ref>
+
+== History ==
+
+Heidelberg Instruments was founded in 1984 by Josef Bille, Siegfried Hunklinger, Siegfried Kalbitzer, Reinhard Männer, and Roel Wijnaendts (Geschichte der Physik an der Universität Heidelberg) as a [[Corporate spin-off|spin-off]] from [[Heidelberg University]] <ref name="Heintze2019">{{cite book
+ |last1=Heintze
+ |first1=Joachim
+ |last2=DeKieviet
+ |first2=Maarten
+ |last3=Hüfner
+ |first3=Jörg
+ |title=Geschichte der Physik an der Universität Heidelberg
+ |trans-title=History of Physics at the University of Heidelberg
+ |publisher=Heidelberg University Publishing
+ |location=Heidelberg
+ |year=2019
+ |pages=187, 188
+ |isbn=978-3-947732-27-2
+ |doi=10.17885/heiup.441
+ |language=de
+ |url=https://heiup.uni-heidelberg.de/catalog/view/441/653/113243#page=189
+ |doi-access=free
+}}</ref><ref name="HI-Confocal2017">{{cite book
+ |last=Hunklinger
+ |first=Siegfried
+ |chapter=Mein Weg nach Heidelberg
+ |title=Heidelberger Physiker berichten
+ |publisher=Universitätsbibliothek Heidelberg
+ |year=2017
+ |pages=53, 70, 71, 72
+ |doi=10.11588/heibooks.253.c3933
+ |isbn=978-3-946531-66-1
+ |language=de
+}}</ref>. Bille, Hunklinger, and Männer were from Heidelberg University's Institute of Applied Physics and physics respectively, Kalbitzer was from the Max Planck Institute for Nuclear Physics, and Wijnaendts from the [[European Molecular Biology Laboratory]].<ref name="Heintze2019" /> Hunklinger's research in laser lithography and confocal microscopy formed the basis of the company's products, and the company's initial products <ref name="HI-History">{{cite web
+ |title=History
+ |url=https://heidelberg-instruments.com/history/
+ |website=Heidelberg Instruments
+ |access-date=2026-12-02
+}}</ref> eventually came to consist of a Line Profile Measurement system, a confocal laser scanning microscope <ref name="HI-Confocal2017" /><ref name="AmosWhite2003">{{cite journal
+ |last1=Amos
+ |first1=W. B.
+ |last2=White
+ |first2=J. G.
+ |title=How the Confocal Laser Scanning Microscope entered Biological Research
+ |journal=Biology of the Cell
+ |date=September 2003
+ |volume=95
+ |issue=6
+ |pages=335–342
+ |doi=10.1016/S0248-4900(03)00078-9
+ |pmid=14519550
+ |issn=0248-4900
+ |url=https://microscopist.co.uk/files/wp-content/uploads/2017/04/how-confocal-microscope-entered-bio-research.pdf
+ |access-date=2026-12-02
+}}</ref>, a laser lithography system <ref name="HI-LaserLithography1986">{{cite patent
+ |country=EP
+ |number=0173849A2
+ |status=application
+ |title=Laser lithography
+ |invent1=Bille, Josef
+ |invent2=Hunklinger, Siegfried
+ |assign1=Heidelberg Instruments GmbH
+ |pridate=1984-07-26
+ |fdate=1985-07-25
+ |pubdate=1986-03-12
+ |url=https://patents.google.com/patent/EP0173849A2/en
+}}</ref>, a wafer inspection system <ref name="HI-WaferInspection1986">{{cite patent
+ |country=EP
+ |number=0168643A2
+ |status=application
+ |title=Device for the inspection of wafers
+ |invent1=Bille, Josef
+ |invent2=Hunklinger, Siegfried
+ |assign1=Heidelberg Instruments GmbH
+ |pridate=1984-06-14
+ |fdate=1985-06-14
+ |pubdate=1986-01-22
+ |url=https://patents.google.com/patent/EP0168643A2/en
+}}</ref>, and a laser tomographic scanner. <ref name="HI-EyeImaging1986">{{cite patent
+ |country=EP
+ |number=0167877A2
+ |status=application
+ |title=Apparatus for imaging sections of the human eye
+ |invent1=Bille, Josef
+ |assign1=Heidelberg Instruments GmbH
+ |pridate=1984-06-14
+ |fdate=1985-06-14
+ |pubdate=1986-01-15
+ |url=https://patents.google.com/patent/EP0167877A2/en
+}}</ref><ref name="HI-LTS2019">{{cite book
+ |last1=Fischer
+ |first1=Jörg
+ |last2=Otto
+ |first2=Tilman
+ |last3=Delori
+ |first3=François
+ |last4=Pace
+ |first4=Lucia
+ |last5=Staurenghi
+ |first5=Giovanni
+ |editor-last=Bille
+ |editor-first=Josef F.
+ |chapter=Scanning Laser Ophthalmoscopy (SLO)
+ |chapter-url=https://www.ncbi.nlm.nih.gov/books/NBK554043/
+ |title=High Resolution Imaging in Microscopy and Ophthalmology
+ |publisher=Springer
+ |year=2019
+ |doi=10.1007/978-3-030-16638-0_2
+ |access-date=2026-12-02
+}}</ref> By 1989, the company had to undergo a restructuring due to an unsuitable management structure and too many products being pursued that resulted in an unsustainable business <ref name="Heintze2019" /><ref name="HI-Confocal2017" /><ref name="HI-History" />, resulting in the company being split into three. The confocal laser microscope and its research was taken over by Wild Leitz (later Leica Lasertechnik GmbH), the laser tomograph was taken over by Heidelberg Instruments Engineering, and Heidelberg Instruments itself continued to concentrate on direct-write lithography. <ref name="HI-Confocal2017" /><ref name="HI-History" />
+
+After restructuring, Heidelberg Instruments developed a direct-write system known as the DWL2.0 under the auspices of the ESPIRIT programme and marketed through Lasarray.<ref name="HI-History" /><ref name="ESPRIT1992">{{cite report
+ |author=Commission of the European Communities
+ |title=ESPRIT: Results and Progress 1991/92
+ |publisher=Office for Official Publications of the European Communities
+ |location=Luxembourg
+ |year=1992
+ |pages=18, 123
+ |isbn=92-826-4695-5
+ |issn=1018-5593
+ |url=https://aei.pitt.edu/39306/1/ESprit.1991-92.pdf
+ |access-date=2026-12-04
+}}</ref> With a helium-cadmium laser at a wavelength of 442 nm, the DWL2.0 was used to fabricate ASICs with an irregular pattern resolution of 0.8 μm, and capable of customising 2.0 μm, 1.2 μm, and 0.8 μm CMOS ASICs.<ref name="HI-History" /><ref name="Schomburg1997">{{cite journal
+ |last1=Schomburg
+ |first1=C.
+ |last2=Höfflinger
+ |first2=B.
+ |last3=Springer
+ |first3=R.
+ |last4=Wijnaendts-van-Resandt
+ |first4=R.
+ |title=Economic production of submicron ASICs with laser beam direct write lithography
+ |journal=Microelectronic Engineering
+ |date=February 1997
+ |volume=35
+ |issue=1–4
+ |pages=509–512
+ |doi=10.1016/S0167-9317(96)00197-9
+ |issn=0167-9317
+}}</ref><ref name="MannheimDWL1997">{{cite report
+ |last1=Krackhardt
+ |first1=U. W.
+ |last2=Kraft
+ |first2=M.
+ |title=Annual Report 1997
+ |chapter=Laboratory Facilities
+ |publisher=University of Mannheim, Chair of Optoelectronics
+ |year=1997
+ |page=9
+ |url=https://www.ziti.uni-heidelberg.de/uploads/stories/opto-emeritiert/Annual-Report-1997.pdf#page=10
+ |access-date=2026-12-02
+}}</ref> The company would go on to develop a different direct-write system in 1995 known as the DWL66, intended for research institutes and universities whose microstructure fabrication needs called for low volume but high precision direct patterning.<ref name="HI-Lithographer2025">{{cite magazine
+ |title=40 Years of Direct Writing
+ |magazine=The Lithographer
+ |issue=3
+ |year=2025
+ |pages=5–6
+ |publisher=Heidelberg Instruments
+ |url=https://heidelberg-instruments.com/wp-content/uploads/2025/05/The-Lithographer-Surface-Issue.pdf#page=6
+ |access-date=2026-12-02
+}}</ref> The DWL66 was capable of producing surface topographies with varying depths through greyscale lithography, and could produce features down to 500 nm in size.<ref name="CornellDWL662004">{{cite magazine
+ |title=Heidelberg Instruments DWL 66
+ |magazine=NanoMeter
+ |publisher=Cornell NanoScale Science & Technology Facility
+ |date=October 2004
+ |volume=15
+ |issue=2
+ |page=5
+ |url=https://www.cnf.cornell.edu/sites/default/files/nanometer-issues/cnfNMv15n2.pdf#page=5
+ |access-date=2026-12-04
+}}</ref><ref name="CornellDWL662006">{{cite magazine
+ |title=Photolithography
+ |magazine=NanoMeter
+ |publisher=Cornell NanoScale Science & Technology Facility
+ |date=Spring 2006
+ |volume=16
+ |issue=1
+ |page=12
+ |url=https://www.cnf.cornell.edu/sites/default/files/nanometer-issues/2006V16N1NM.pdf#page=12
+ |access-date=2026-12-04
+}}</ref> Heidelberg Instruments would produce the MaskWrite 800, a laser lithography system with an exposure area of 800 × 600 mm intended for industrial photomask production in PCBs and semiconductor backend.<ref name="HI-History" /><ref name="MaskWriteCustoms1996">{{cite web
+ |author=United States Customs Service
+ |title=The tariff classification of flatbed laser imagers from Germany
+ |id=NY A87419
+ |date=1996-09-26
+ |website=Customs Rulings Online Search System (CROSS)
+ |publisher=U.S. Customs and Border Protection
+ |url=https://rulings.cbp.gov/search?term=A87419&collection=ALL&commodityGrouping=ALL&sortBy=RELEVANCE&pageSize=30&page=1
+ |access-date=2026-12-05
+}}</ref> It would also pursue a collaboration with Gerber Systems Corporation in developing the MaskWrite 1550, a direct-write laser system that was touted as the world's largest high resolution direct imaging system in 1997. The system was used for large-area photomask fabrication and intended for the manufacture of plasma displays and LCDs, and was installed in several factories in Japan and Korea amidst the company's growth into markets in Asia-Pacific during this period.<ref name="HI-History" /><ref name="YoungMaskWrite1997">{{cite magazine
+ |last=Young
+ |first=Ross
+ |title=FPD Manufacturing Equipment and Materials
+ |magazine=Information Display
+ |publisher=Society for Information Display
+ |date=September 1997
+ |volume=13
+ |issue=9
+ |pages=35–36
+ |issn=0362-0972
+ |url=https://archive.informationdisplay.org/Portals/InformationDisplay/IssuePDF/1997September.pdf#page=34
+ |access-date=2026-12-02
+}}</ref>
+
+Heidelberg Instruments launched the µPG 101 in 2006, which was a tabletop micro pattern generator for low volume mask making and prototyping of microstructures, with the ability to create features down to a size of 5 µm.<ref name="HI-History" /><ref name="ClarkeUPG2006">{{cite news
+ |last=Clarke
+ |first=Peter
+ |title=Heidelberg offers tabletop maskless litho
+ |work=EE Times
+ |date=2006-05-15
+ |url=https://www.eetimes.com/heidelberg-offers-tabletop-maskless-litho/
+ |access-date=2026-12-05
+}}</ref> The company would introduce the VPG 800 the next year, which was developed for high volume photomask fabrication for semiconductor packaging, LCDs, and touchscreens. The VPG 800 is capable of patterning an 800 × 800 mm area, and was installed at a PCB manufacturer in Taiwan and a Japanese photomask producer.<ref name="HI-History" /><ref name="HIVPG8002014">{{cite press release
+ |author=Heidelberg Instruments GmbH
+ |title=Heidelberg Instruments Announced Order for an Advanced VPG Maskless Lithography System from Japan
+ |date=2014-01-10
+ |via=PRWeb
+ |url=https://www.prweb.com/releases/heidelberg_instruments_announced_order_for_an_advanced_vpg_maskless_lithography_system_from_japan/prweb11474804.htm
+ |access-date=2026-12-05
+}}</ref> The VPG series of machines was further expanded with newer entrants with the VPG 200, meant for smaller substrates and low to mid volume applications such as photomask fabrication, advanced packaging, and MEMS.<ref name="HI-History" /><ref name="HIVPG200EPFL2014">{{cite press release
+ |author=Heidelberg Instruments GmbH
+ |title=Heidelberg Instruments Announced Order for an Advanced VPG Maskless Lithography System from the Swiss Federal Institute of Technology (EPFL)
+ |date=2014-04-18
+ |via=PRWeb
+ |url=https://www.prweb.com/releases/heidelberg_instruments_announced_order_for_an_advanced_vpg_maskless_lithography_system_from_the_swiss_federal_institute_of_technology_epfl_/prweb11767685.htm
+ |access-date=2026-12-06
+}}</ref> The VPG 200 has a minimum feature size of 500 nm, and an approximate patterning area of 178 × 178 mm.<ref name="EPFLVPG200">{{cite web
+ |title=Heidelberg Instruments VPG200
+ |website=Center of MicroNanoTechnology
+ |publisher=École polytechnique fédérale de Lausanne
+ |url=https://www.epfl.ch/research/facilities/cmi/equipment/photolithography/heidelberg-instruments-vpg200/
+ |access-date=2026-12-05
+}}</ref> Heidelberg Instruments was wholly acquired in 2015 by the RAG Foundation through its holding company RAG-Stiftung.<ref name="HIMTMerger2014">{{cite web
+ |title=RAG-Stiftung Beteiligungsgesellschaft mbH; Heidelberg Instruments Mikrotechnik GmbH
+ |id=BWB/Z-2536
+ |website=Bundeswettbewerbsbehörde
+ |date=2014-12-22
+ |url=https://www.bwb.gv.at/zusammenschluesse/2014/2523
+ |language=de
+}}</ref><ref name="RAGHeidelberg2015">{{cite press release
+ |author=RAG-Stiftung
+ |title=Heidelberg Instruments Mikrotechnik GmbH – weiteres Investment der RAG-Stiftung
+ |date=2015-02-25
+ |url=https://www.rag-stiftung.de/presse/pressemitteilung/heidelberg-instruments-mikrotechnik-gmbh-weiteres-investment-der-rag-stiftung-1-252/
+ |language=de
+}}</ref> The MLA 150 was released later that year, which permitted for direct-writing without the use of a physical photomask with a minimum feature size of 1 µm, a front and back overlay accuracy of 500 nm and 1000 nm respectively, and a maximum exposure area of 150 × 150 mm.<ref name="NISTMLA150">{{cite web
+ |title=NanoFab Tool: Heidelberg MLA150 Maskless Aligner
+ |publisher=National Institute of Standards and Technology
+ |url=https://www.nist.gov/laboratories/tools-instruments/nanofab-tool-heidelberg-mla150-maskless-aligner
+ |access-date=2026-12-07
+}}</ref><ref name="HIMLA150Anniversary">{{cite web
+ |title=MLA 150 Anniversary – A Decade of Discovery
+ |website=Heidelberg Instruments
+ |url=https://heidelberg-instruments.com/mla-150-anniversary/
+ |access-date=2026-12-07
+}}</ref>
+
+In 2018, Heidelberg Instruments released the ULTRA semiconductor mask writer, intended for cost-effectively producing photomasks for the 150 nm node and below.<ref name="HIUltra2018">{{cite press release
+ |author=Heidelberg Instruments
+ |title=Heidelberg Instruments Enters the Semiconductor Photomask Market
+ |date=2018-10-22
+ |via=PRWeb
+ |url=https://www.prweb.com/releases/Heidelberg_Instruments_Enters_the_Semiconductor_Photomask_Market/prweb15854940.htm
+}}</ref> The ULTRA is capable of a maximum writing speed of 580 mm²/min, being able to write a photomask for a 6 inch (approximately 150 mm) mask in 45 minutes.<ref name="ChengLithography2026">{{cite journal
+ |last1=Cheng
+ |first1=Ziyi
+ |last2=Zhong
+ |first2=Zihan
+ |last3=Wang
+ |first3=Qisen
+ |last4=Wu
+ |first4=Yuefeng
+ |display-authors=etal
+ |title=Maskless photolithography for micro- and nanofabrication
+ |journal=Moore and More
+ |date=2026-04-29
+ |volume=3
+ |article-number=7
+ |doi=10.1007/s44275-026-00046-7
+ |doi-access=free
+}}</ref><ref name="HIUltraProduct">{{cite web
+ |title=ULTRA Semiconductor Mask Writer
+ |website=Heidelberg Instruments
+ |url=https://heidelberg-instruments.com/product/ultra/
+ |access-date=2026-12-08
+}}</ref>
+
+Heidelberg Instruments acquired a 70% stake in SwissLitho in 2018 for €11.7M, thus adding thermal scanning probe lithography to its portfolio.<ref name="RAGSwissLitho2018">{{cite report
+ |author=RAG-Stiftung
+ |title=Konzernabschluss zum 31. Dezember 2017 und Konzernlagebericht 2017
+ |year=2018
+ |page=43
+ |url=https://www.rag-stiftung.de/fileadmin/Konzernabschluss2017_RAG-Stiftung_Konzernabschluss_2017_Bundesanzeiger.pdf#page=113
+ |language=de
+}}</ref> SwissLitho's NanoFrazor uses a heated microscopy tip to pattern temperature sensitive resists and inspect the patterned structures in-situ.<ref name="EPFLThermalLithography">{{cite web
+ |title=Thermal Scanning Probe Lithography
+ |website=Microsystems Laboratory
+ |publisher=École polytechnique fédérale de Lausanne
+ |url=https://www.epfl.ch/labs/lmis1/research/t-spl/
+ |access-date=2026-12-07
+}}</ref><ref name="HowellTSPL2020">{{cite journal
+ |last1=Howell
+ |first1=Samuel Tobias
+ |last2=Grushina
+ |first2=Anya
+ |last3=Holzner
+ |first3=Felix
+ |last4=Brugger
+ |first4=Juergen
+ |title=Thermal scanning probe lithography—a review
+ |journal=Microsystems & Nanoengineering
+ |date=2020-04-06
+ |volume=6
+ |article-number=21
+ |doi=10.1038/s41378-019-0124-8
+ |pmc=8433166
+ |pmid=34567636
+ |doi-access=free
+}}</ref>
+
+In 2019 the MLA series of machines had new products in the form of the MLA 300 and the µMLA. The MLA 300 could expose wafers up to 315 x 315 mm² without photomasks, with a minimum feature size of 1.5 µm and a maximum write rate of up to 18000mm²/min. It could be used with the wider semiconductor industry in applications such as advanced packaging, and the production of other ICs and ASICs.<ref name="HIMLA300Product">{{cite web
+ |title=MLA 300 Maskless Aligner
+ |website=Heidelberg Instruments
+ |url=https://heidelberg-instruments.com/product/mla300/
+ |access-date=2026-12-08
+}}</ref><ref name="GeorgiaTechLithography">{{cite web
+ |title=Lithography
+ |website=Institute for Matter and Systems
+ |publisher=Georgia Institute of Technology
+ |url=https://matter-systems.gatech.edu/cleanroom/capabilities/photolithography
+ |access-date=2026-12-08
+}}</ref> The µMLA is a tabletop sized machine incorporating features from the earlier µPG, and intended for various purposes in research and prototyping, such as microfluidics, MEMS, and small-scale photomask writing.<ref name="HIUMLAProduct">{{cite web
+ |title=µMLA Maskless Aligner
+ |website=Heidelberg Instruments
+ |url=https://heidelberg-instruments.com/product/%CE%BCmla/
+ |access-date=2026-12-08
+}}</ref><ref name="HeidelbergUniversityUMLA">{{cite web
+ |title=Equipment for the production and validation of microfluidic chips
+ |website=Institute for Molecular Systems Engineering and Advanced Materials
+ |publisher=Heidelberg University
+ |url=https://www.imseam.uni-heidelberg.de/en/core-facilities/microfluidics-core-facility/equipment-for-the-production-and-validation-of-microfluidic-chips
+ |access-date=2026-12-07
+}}</ref>
+
+Heidelberg Instruments fully acquired Multiphoton Optics in 2021, expanding its capabilities and portfolio to include two-photon polymerisation through the MPO 100.<ref name="HIMultiphoton2021">{{cite press release
+ |author=Heidelberg Instruments
+ |title=Merger of Heidelberg Instruments and Multiphoton Optics
+ |date=2021-03-30
+ |url=https://heidelberg-instruments.com/heidelberg-instruments-multiphoton-optics-merger/
+}}</ref><ref name="HIMultiphoton2022">{{cite press release
+ |author=Heidelberg Instruments
+ |title=Multiphoton Optics becomes a Heidelberg Instruments branch office from January 1st, 2023
+ |date=2022-08-03
+ |url=https://heidelberg-instruments.com/wp-content/uploads/2022/08/2022-08-03-EN-PR-Multiphoton-Optics-becomes-Heidelberg-Instruments-branch.pdf
+}}</ref> The MPO 100 was introduced in January 2022, and is capable of 3D fabrication in applications such as microfluidics, micro-mechanical parts, and micro-optics.<ref name="ANFFMPO100">{{cite web
+ |title=Lithography
+ |website=Australian National Fabrication Facility – Queensland Node
+ |url=https://anff-qld.org.au/facilities/lithography/
+ |access-date=2026-12-07
+}}</ref><ref name="ANFFMPO2022">{{cite press release
+ |author1=Multiphoton Optics
+ |author2=Australian National Fabrication Facility – Queensland Node
+ |title=MPO 100 goes Australia: ANFF-Q purchases 3D nanoprinter
+ |date=2022-05-31
+ |url=https://heidelberg-instruments.com/wp-content/uploads/2022/05/2022-05-EN-PR-ANFF-Q-MPO-100-purchase_final.pdf
+}}</ref>
+
+The company also received its ISO 9001:2015 certification from TÜV SÜD in 2021 for its core business of lithography systems.<ref name="HIISO2021">{{cite press release
+ |author=Heidelberg Instruments
+ |title=Heidelberg Instruments receives ISO Certification
+ |date=2021-09-22
+ |url=https://heidelberg-instruments.com/heidelberg-instruments-receives-iso-90012015-certificate-for-extraordinary-quality-management/
+}}</ref><ref name="HITUV2024">{{cite report
+ |author=TÜV SÜD Management Service GmbH
+ |title=Certificate: Heidelberg Instruments Mikrotechnik GmbH
+ |id=12 100 62527 TMS
+ |date=2024-07-15
+ |page=1
+ |url=https://heidelberg-instruments.com/wp-content/uploads/2024/08/62527_00_ms_en.pdf
+}}</ref> The same year, Heidelberg Instruments became part of the LAB14 group, which was also part of the RAG-Stiftung. This LAB14 group brings together companies that are specialised in products and services for nanofabrication, microfabrication, and surface analysis.<ref name="HI-Lithographer2025" /><ref name="HI-History" /><ref name="LAB14Launch2022">{{cite web
+ |title=Lab14 Group reveals itself at the SEMICON WEST 2022
+ |website=LAB14 Group
+ |date=2022-07-18
+ |url=https://lab14.group/lab14-group-reveals-itself-at-the-semicon-west-2022/
+}}</ref>
+
+== Products ==
+
+=== DWL 66+ ===
+
+The DWL 66+ is a direct write laser lithography system for research, prototyping, and low volume photomask production.<ref name="HIDWL66Product">{{cite web
+ |title=DWL 66+ Laser Lithography System
+ |website=Heidelberg Instruments
+ |url=https://heidelberg-instruments.com/product/dwl-66/
+ |access-date=2026-12-10
+}}</ref> It is capable of fabricating structures down to 200 nm, and greyscale exposures with 65,536 levels in creating 2.5D topographies.<ref name="HIDWL66Datasheet">{{cite report
+ |title=DWL 66+ — The Ultimate Lithography Research Tool
+ |publisher=Heidelberg Instruments Mikrotechnik GmbH
+ |date=October 2025
+ |id=HIMT V3.3.1
+ |pages=2–4
+ |url=https://heidelberg-instruments.com/wp-content/uploads/2025/06/Heidelberg-Instruments-DWL66Plus-Datasheet.pdf
+ |access-date=2026-12-10
+}}</ref> The DWL 66+ has been used to fabricate silicon carbide lenses with a radius of 5 µm.<ref name="Bekker2023">{{cite journal
+ |last1=Bekker
+ |first1=Christiaan
+ |last2=Arshad
+ |first2=Muhammad Junaid
+ |last3=Cilibrizzi
+ |first3=Pasquale
+ |last4=Nikolatos
+ |first4=Charalampos
+ |last5=Lomax
+ |first5=Peter
+ |last6=Wood
+ |first6=Graham S.
+ |last7=Cheung
+ |first7=Rebecca
+ |last8=Knolle
+ |first8=Wolfgang
+ |last9=Ross
+ |first9=Neil
+ |last10=Gerardot
+ |first10=Brian
+ |last11=Bonato
+ |first11=Cristian
+ |title=Scalable fabrication of hemispherical solid immersion lenses in silicon carbide through grayscale hard-mask lithography
+ |journal=Applied Physics Letters
+ |date=2023-04-27
+ |volume=122
+ |issue=17
+ |article-number=173507
+ |doi=10.1063/5.0144684
+ |doi-access=free
+ |url=https://pure.hw.ac.uk/ws/portalfiles/portal/94465343/173507_1_5.0144684.pdf
+}}</ref>
+
+=== MLA 150 ===
+
+The MLA 150 allows for direct wafer writing and eliminates the need for a photomask through direct exposure of the photoresist through a spatial light modulator.<ref name="NISTMLA150" /><ref name="HIMLA150Product">{{cite web
+ |title=MLA 150 Maskless Aligner
+ |website=Heidelberg Instruments
+ |url=https://heidelberg-instruments.com/product/mla150/
+ |access-date=2026-12-10
+}}</ref> Its intended applications include MEMS, micro-optics, and microfluidics, amongst other uses.<ref name="HIMLA150Datasheet">{{cite report
+ |title=MLA 150 — The Advanced Maskless Aligner
+ |publisher=Heidelberg Instruments Mikrotechnik GmbH
+ |date=December 2025
+ |id=HIMT V1.7
+ |pages=2–4
+ |url=https://heidelberg-instruments.com/wp-content/uploads/2025/06/Heidelberg-Instruments-MLA150-Datasheet.pdf
+ |access-date=2026-12-10
+}}</ref> It has an optional minimum feature size of 450 nm, and a maximum write speed of up to 1400 mm²/min.<ref name="HIMLA150Datasheet" />
+
+=== NanoFrazor ===
+
+The NanoFrazor is a system that uses thermal scanning probe lithography (t-SPL) that uses a probe to pattern nanostructures and inspect the patterned nanostructure at the same time.<ref name="HowellTSPL2020"/><ref name="HINanoFrazorDatasheet">{{cite report
+ |title=NanoFrazor — The Versatile and Modular Nanofabrication Tool
+ |publisher=Heidelberg Instruments
+ |date=July 2024
+ |id=HIMT V1.8.2
+ |pages=2–4
+ |url=https://heidelberg-instruments.com/wp-content/uploads/2024/05/Fact-Sheet-NanoFrazor-V1.8.2.pdf
+ |access-date=2026-12-10
+}}</ref> The NanoFrazor is capable of patterning structures of 15 nm in size, and grayscale lithography with <2 nm of vertical precision. <ref name="HINanoFrazorProduct">{{cite web
+ |title=NanoFrazor Nanolithography Tool
+ |website=Heidelberg Instruments
+ |url=https://heidelberg-instruments.com/product/nanofrazor/
+ |access-date=2026-12-10
+}}</ref> This machine was used to create source drain electrodes that were 200 nm apart for indium antimonide nanowires.<ref name="Shani2024">{{cite journal
+ |last1=Shani
+ |first1=Lior
+ |last2=Chaaban
+ |first2=Jana
+ |last3=Nilson
+ |first3=Alec
+ |last4=Clerc
+ |first4=Eliott
+ |last5=Menning
+ |first5=Gavin
+ |last6=Riggert
+ |first6=Colin
+ |last7=Lueb
+ |first7=Pim
+ |last8=Rossi
+ |first8=Marco
+ |last9=Badawy
+ |first9=Ghada
+ |last10=Bakkers
+ |first10=Erik P. A. M.
+ |last11=Pribiag
+ |first11=Vlad S.
+ |title=Thermal scanning probe and laser lithography for patterning nanowire based quantum devices
+ |journal=Nanotechnology
+ |date=2024-04-04
+ |volume=35
+ |issue=25
+ |article-number=255302
+ |doi=10.1088/1361-6528/ad3257
+ |pmid=38467064
+ |doi-access=free
+ |url=https://pure.tue.nl/ws/files/349776333/Shani_2024_Nanotechnology_35_255302.pdf
+}}</ref>
+
+=== VPG+ 1400 FPD / VPG+ 1850 FPD ===
+
+The VPG+ 1400 and 1850 machines are industrial scale photomask fabricators for producing photomasks intended for LCDs and OLED displays.<ref name="HIVPGFPDProduct">{{cite web
+ |title=VPG+ 1400 FPD / VPG+ 1850 FPD Volume Pattern Generators
+ |website=Heidelberg Instruments
+ |url=https://heidelberg-instruments.com/product/vpg-1400-1850-fpd/
+ |access-date=2026-12-10
+}}</ref> The machines have a maximum exposure area of 1400 x 1400 mm² (for the VPG+ 1400) and 1400 x 1800 mm² (VPG+ 1850), and are capable of a minimum structure size of 800 nm.<ref name="HIVPGFPDDatasheet">{{cite report
+ |title=VPG+ 1400 FPD / VPG+ 1850 FPD — Volume Pattern Generators for High-Volume Display Photomask Production
+ |publisher=Heidelberg Instruments Mikrotechnik GmbH
+ |date=August 2025
+ |id=HIMT V1.1.1
+ |pages=2–4
+ |url=https://heidelberg-instruments.com/wp-content/uploads/2025/08/Heidelberg-Instruments-VPGPlus-1400-1850-FPD-Datasheet.pdf
+ |access-date=2026-12-10
+}}</ref> Heidelberg Instruments saw orders for the VPG+ 1400 from major photomask manufacturers in 2024, with deliveries slated for 2025.<ref name="HIVPGFPDOrders2024">{{cite press release
+ |author=Heidelberg Instruments Mikrotechnik GmbH
+ |title=Heidelberg Instruments Reports Major Orders for the VPG+ 1400 FPD Volume Pattern Generator from Leading Asian Photomask Manufacturers
+ |date=2024-11-07
+ |url=https://heidelberg-instruments.com/heidelberg-instruments-reports-major-orders-for-the-vpgsup-sup-1400-fpd-volume-pattern-generator-from-leading-asian-photomask-manufacturers/
+ |access-date=2026-12-10
+}}</ref>
+
+=== ULTRA ===
+
+The ULTRA is a laser photomask writer for the production of mature nodes intended for microcontrollers and power management ICs, amongst others.<ref name="HIUltraProduct" /> The machine features two spatial light modulators, and a minimum feature size of 500 nm and up to a 580 mm²/min write speed.<ref name="HIUltraDatasheet">{{cite report
+ |title=ULTRA — The Semiconductor Mask Writer
+ |publisher=Heidelberg Instruments Mikrotechnik GmbH
+ |date=November 2024
+ |id=HIMT V3.5
+ |pages=2–4
+ |url=https://heidelberg-instruments.com/wp-content/uploads/2021/02/Fact-Sheet-ULTRA-V3.5.pdf
+ |access-date=2026-12-10
+}}</ref>
+
+== References ==
+{{reflist}}

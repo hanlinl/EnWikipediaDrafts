@@ -1,0 +1,77 @@
+{{AfC submission|d|corp|u=Serapolous|ns=118|decliner=Jishara|declinets=20261202014010|ts=20261022104658}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=we generally consider funding rounds as being routine sourcing. [[User:Jishara|Jishara (please ping upon response)]] ([[User talk:Jishara|talk]]) 01:40, 2 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I wrote it by myself. I looked at several company profiles and aimed to have a natural tone of voice. Being native German I looked up several words on DeepL for finding the correct englisch words.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Serapolous|Serapolous]] ([[User talk:Serapolous|talk]]) 10:46, 22 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Serapolous|Serapolous]] ([[User talk:Serapolous|talk]]) 10:41, 22 October 2026 (UTC)}}
+
+----
+{{Short description|Austrian software company}}
+{{Draft topics|internet-culture|software|business-and-economics|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Use dmy dates|date=October 2026}}
+{{Infobox company
+| name = Storyblok
+| logo = Storyblok Primary Full.svg
+| type = [[Privately held company|Private]]
+| industry = [[Software]]
+| founded = {{Start date|2017}}
+| founders = {{Plainlist|
+* Dominik Angerer
+* Alexander Feiglstorfer
+}}
+| hq_location = [[Linz]], [[Austria]]
+| key_people = Dominik Angerer ([[Chief executive officer|CEO]])
+| products = Headless [[content management system]]
+| num_employees = c. 240 (2024)
+| website = {{URL|storyblok.com}}
+}}
+
+'''Storyblok''' is an Austrian software company based in [[Linz]] that develops a [[headless content management system]] (CMS). The product separates the storage and editing of content from the way it is displayed, and delivers content through an [[API]] to websites, mobile apps and other channels. The company was founded in 2017 by Dominik Angerer and Alexander Feiglstorfer and operates as a fully remote organisation.<ref name="brutkasten2024" /><ref name="crn2024" />
+
+In June 2024, Storyblok raised US$80 million in a Series C round led by Brighton Park Capital, bringing its total funding to US$138 million.<ref name="tc2024" /> The Austrian business magazine ''trend'' described the round as the largest investment in an Austrian start-up.<ref name="trend2024" />
+
+== History ==
+Angerer and Feiglstorfer developed the first version of the system while working at the Linz digital agency Netural, after they were unable to find a CMS that suited both developers and content editors.<ref name="trend2024" /><ref name="startupguide2023" /> They launched Storyblok as a separate company in 2017.<ref name="tc2022" />
+
+In February 2021, the company raised a US$8.5 million Series A round led by [[Mubadala Capital]].<ref name="tc2022" /> In May 2022, it raised a US$47 million Series B led by Mubadala Capital and HV Capital, with participation from 3VC and firstminute Capital. At the time, TechCrunch reported that about 74,000 companies were using the product to build roughly 120,000 projects.<ref name="tc2022" />
+
+In June 2024, Storyblok announced the US$80 million Series C round, with Brighton Park Capital as the new lead investor and HV Capital, Mubadala Capital, 3VC and firstminute Capital participating.<ref name="tc2024" /> The company reported that its user base had grown from 74,000 in 2022 to 200,000. Its chief executive said the company expected to become profitable by the end of 2025.<ref name="tc2024" /> A US subsidiary in [[Delaware]] had been founded on 1 January 2024, and the United States accounted for about 20 percent of revenue at the time of the funding round.<ref name="brutkasten2024" />
+
+== Product ==
+Storyblok's platform is a headless CMS in which developers build reusable components, or "blocks", that editors without programming knowledge can then arrange and update using a visual editor. Published content is delivered through an API, so that an update appears on every connected channel.<ref name="tc2022" /> In 2024 the company introduced a beta feature called "Ideation Room" that uses [[generative artificial intelligence]] to assist with content creation, developed with [[OpenAI]].<ref name="tc2024" />
+
+The company competes with other headless CMS vendors such as Contentful, Prismic, Contentstack and Strapi,<ref name="tc2022" /> and, according to its chief executive, with enterprise systems from Adobe and Sitecore.<ref name="brutkasten2024" />
+
+== Organisation ==
+Storyblok has no central office; its employees, about 240 in 2024, work remotely from around 45 countries.<ref name="crn2024" /><ref name="brutkasten2024" />
+
+== References ==
+{{Reflist|refs=
+<ref name="tc2022">{{cite web |last=Lunden |first=Ingrid |title=Storyblok raises $47M to build out its headless CMS aimed at non-technical users like marketers |url=https://techcrunch.com/2022/05/17/storyblok-raises-47m-to-build-out-its-headless-cms-aimed-at-non-technical-users-like-marketers/ |website=[[TechCrunch]] |date=17 May 2022 |access-date=22 October 2026}}</ref>
+
+<ref name="tc2024">{{cite web |title=Storyblok raises $80M to add more AI to its 'headless' CMS aimed at non-technical people |url=https://techcrunch.com/2024/06/04/storyblok-raises-80m-to-bring-more-ai-into-its-headless-cms-aimed-at-non-technical-people/ |website=[[TechCrunch]] |date=4 June 2024 |access-date=22 October 2026}}</ref>
+
+<ref name="brutkasten2024">{{cite web |title=Storyblok: Linzer Content-Management-Scaleup holt sich 80 Millionen US-Dollar Investment |url=https://brutkasten.com/artikel/storyblok-series-c-80-mio-dollar |website=brutkasten |date=June 2024 |language=de |access-date=22 October 2026}}</ref>
+
+<ref name="trend2024">{{cite magazine |title=Storyblok: Baukasten für Geschichten |url=https://www.trend.at/unternehmen/storyblok-headless-cms |magazine=[[Trend (Austrian magazine)|trend]] |date=28 August 2024 |language=de |access-date=22 October 2026}}</ref>
+
+<ref name="crn2024">{{cite web |title=80 Mio. Dollar für Storyblok: Eine der höchsten Series-C-Finanzierungsrunden in Österreich |url=https://www.crn.de/news/4267899/80-mio-dollar-storyblok-eine-der-ochsten-series-finanzierungsrunden-osterreich |website=CRN Germany |date=4 June 2024 |language=de |access-date=22 October 2026}}</ref>
+
+<ref name="startupguide2023">{{cite web |title=Dominik Angerer |url=https://www.startupguide.com/dominik-angerer |website=Startup Guide |date=20 September 2023 |access-date=22 October 2026}}</ref>
+}}
+
+{{DEFAULTSORT:Storyblok}}
+[[:Category:Software companies of Austria]]
+[[:Category:Companies based in Linz]]
+[[:Category:Content management systems]]
+[[:Category:Software companies established in 2017]]
+[[:Category:Austrian companies established in 2017]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

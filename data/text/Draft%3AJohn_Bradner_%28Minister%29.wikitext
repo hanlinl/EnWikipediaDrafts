@@ -1,0 +1,55 @@
+{{AfC submission|d|ai|u=BradnerFamilyDescendant|ns=118|decliner=ChrysGalley|declinets=20261122082409|reason2=bio|ts=20261122020409}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Two issues: This article is clearly AI assisted, and will need to be rewritten from scratch by a human being, per [[WP:NOLLM]]. Secondly there seems to be only one substantive source for notability, whereas the requirement is ideally three. Two may sometimes be oK, but one source rarely is. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 08:24, 22 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used Gemini to help organize verified historical sources, format wikitext citations/infoboxes, and check neutral tone; all facts and sources were reviewed and verified by the author.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:BradnerFamilyDescendant|BradnerFamilyDescendant]] ([[User talk:BradnerFamilyDescendant|talk]]) 02:04, 22 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:BradnerFamilyDescendant|BradnerFamilyDescendant]] ([[User talk:BradnerFamilyDescendant|talk]]) 01:51, 22 November 2026 (UTC)}}
+
+----
+
+{{Short description|American Presbyterian minister (c. 1692–1732)}}
+{{Draft topics|biography|north-america}}
+{{AfC topic|bdp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox Christian leader
+| type               = Minister
+| name               = John Bradner
+| birth_date         = c. 1692
+| birth_place        = [[Scotland]]
+| death_date         = {{death year and age|1732|1692}}
+| death_place        = [[Goshen, New York]], Province of New York
+| resting_place      = Slate Hill Cemetery, Goshen, New York
+| denomination       = [[Presbyterianism]]
+| spouse             = Christian Colville
+| alma_mater         = [[University of Edinburgh]] (M.A., 1712)
+| ordination         = May 6, 1715
+| known_for          = Founding settled pastor of [[Cold Spring Presbyterian Church]] (NJ) and [[First Presbyterian Church of Goshen]] (NY)
+}}
+
+'''John Bradner''' (c. 1692 – 1732/1733) was a Scottish-educated [[Presbyterian]] minister who served as the first settled pastor of [[Cold Spring Presbyterian Church]] in [[Cape May County, New Jersey]] (1714–1721) and the founding settled pastor of the [[First Presbyterian Church of Goshen]] in [[Orange County, New York]] (1721–1732).
+
+== Early life and education ==
+Bradner was born in Scotland around 1692. He attended the [[University of Edinburgh]], studying natural philosophy under Professor Robert Stewart and graduating with a [[Master of Arts]] degree in February 1712.<ref>{{cite book |title=A Catalogue of the Graduates in the Faculties of Arts, Divinity, and Law of the University of Edinburgh, Since Its Foundation |publisher=Neill and Company |year=1858 |location=Edinburgh |page=187}}</ref> Shortly after graduating, he married Christian (or Christiana) Colville.<ref name="Webster">{{cite book |last=Webster |first=Richard |title=A History of the Presbyterian Church in America, from Its Origin Until the Year 1760 |publisher=Joseph M. Wilson |year=1857 |location=Philadelphia |pages=354–355}}</ref>
+
+== Ministry in America ==
+=== Cold Spring, New Jersey (1714–1721) ===
+Bradner and his family sailed from Britain intending to settle in [[Charleston, South Carolina]], but following a shipwreck and prolonged delay at the [[Isle of Man]], they landed instead at [[Cape May, New Jersey]].<ref name="Webster" /> In March 1714, he was examined and licensed to preach by neighboring Presbyterian ministers, and on May 6, 1715, he was formally ordained and installed as the first settled pastor of [[Cold Spring Presbyterian Church]] in [[Lower Township, New Jersey]].<ref name="Webster" /><ref>{{cite book |last=Stevens |first=Lewis Townsend |title=The History of Cape May County, New Jersey |publisher=Lewis T. Stevens |year=1897 |location=Cape May City, NJ |pages=74–76}}</ref> During his tenure, he acquired roughly 200 acres bordering the church property; a freshwater stream running through the tract was named '''Bradner's Run''' after him.<ref>{{cite web |title=Bradner's Run Nature Trail |url=https://www.hmdb.org/m.asp?m=109248 |website=The Historical Marker Database |access-date=2026-11-21}}</ref>
+
+=== Goshen, New York (1721–1732) ===
+In 1721, Bradner accepted a call to the frontier settlement of [[Goshen, New York]], becoming the first settled minister of the [[First Presbyterian Church of Goshen]], the oldest organized religious congregation in Orange County.<ref name="Eager">{{cite book |last=Eager |first=Samuel W. |title=An Outline History of Orange County |publisher=S. T. Callahan |year=1846 |location=Newburgh, NY |pages=424–426}}</ref> In April 1722, local patent proprietors deeded him the town's designated minister's lands, and in 1724 the congregation erected its first permanent meetinghouse.<ref name="Eager" /> Bradner continued to serve the Goshen congregation until his death in 1732 (recorded in some probate sources by September 1733).<ref name="Webster" />
+
+== Legacy ==
+Bradner is commemorated by a memorial tablet inside Cold Spring Presbyterian Church, historical markers along Bradner's Run in Lower Township, New Jersey, and a stone inscription at the First Presbyterian Church of Goshen.<ref name="Webster" /><ref name="Eager" />
+
+== References ==
+{{Reflist}}
+
+{{DEFAULTSORT:Bradner, John}}
+[[:Category:1690s births]]
+[[:Category:1732 deaths]]
+[[:Category:University of Edinburgh alumni]]
+[[:Category:18th-century American Presbyterian ministers]]
+[[:Category:People from Cape May County, New Jersey]]
+[[:Category:People from Goshen, New York]]

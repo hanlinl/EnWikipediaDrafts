@@ -1,0 +1,298 @@
+{{Short description|Ukrainian scientist in Artificial Intelligence}}
+{{Family name hatnote|Mykhailovych|Sineglazov|lang=Eastern Slavic}}
+{{Infobox scientist
+| name             = Victor Sineglazov
+| native_name      = Віктор Михайлович Синєглазов<ref name="r2" />
+| native_name_lang = uk
+| birth_date       = {{birth date and age|1950|8|9|df=yes}}<ref name="r1" />
+| birth_place      = [[Odesa]]<ref name="r1" />
+| fields           = {{plainlist|
+* [[Artificial intelligence]]
+* [[Computer-aided design]]
+* [[Control systems]]
+}}<ref name="r1" />
+| workplaces       = [[Kyiv Polytechnic Institute|Igor Sikorsky Kyiv Polytechnic Institute]]<ref name="r7" />
+| education        = Kyiv Polytechnic Institute (1973), automation and telemechanics<ref name="r2" />
+| awards           = {{plainlist|
+* [[State Prize of Ukraine in Science and Technology]] (2004)<ref name="r2" />
+* [[Honored Science and Technology Figure of Ukraine|Honoured Worker of Science and Technology of Ukraine]] (2009)<ref name="r6" />
+}}
+}}
+
+'''Victor Mykhailovych Sineglazov''' ({{langx|uk|Віктор Михайлович Синєглазов}}; born 1950) is a Ukrainian professor and researcher in hybrid neural networks, [[computer vision]], [[control system]]s and [[computer-aided design]].<ref name="r2" /><ref name="r1" /> His honours include the [[State Prize of Ukraine in Science and Technology]] (2004)<ref name="state-prize-2004" /> and the honorary title of [[Honored Science and Technology Figure of Ukraine|Honoured Worker of Science and Technology of Ukraine]] (2009).<ref name="r6" />
+
+He co-authored the monograph ''Artificial Intelligence Systems Based on Hybrid Neural Networks: Theory and Applications'' ([[Springer Science+Business Media|Springer]], 2021).<ref name="nas-book" /><ref name="r3" /> He was included in the single-year table of the 2025 Elsevier–Stanford citation database, commonly called the [[Science-wide author databases of standardized citation indicators|World's Top 2% Scientists list]]. The table uses citations received in 2024.<ref name="r4" /><ref name="r5" />
+
+== Early life and education ==
+
+Sineglazov was born in [[Odesa]] on 9 August 1950.<ref name="r1" /> In 1973, he graduated from the Faculty of Automation and Electrical Instrument Engineering at [[Kyiv Polytechnic Institute]] with a degree in [[automation]] and telemechanics.<ref name="r2" />
+
+Sineglazov earned the [[Candidate of Sciences|Candidate of Technical Sciences]] degree in 1980 and the [[Doctor of Sciences|Doctor of Technical Sciences]] degree in 1995, and received the academic title of professor in 1995.<ref name="r2" />
+
+== Career ==
+
+Sineglazov worked as an engineer in Kyiv Polytechnic Institute's Department of Technical Cybernetics in 1973–1974. He undertook postgraduate study there from 1974 to 1977 and subsequently worked as a senior researcher. At the [[National Aviation University]], he was an associate professor from 1989 to 1995 and later headed the Department of Aviation Computer-Integrated Complexes. He directed the Institute of Electronics and Control Systems from 2003 to 2010.<ref name="r2" /><ref name="r1" />
+
+As of 2026, Sineglazov is a professor in Kyiv Polytechnic Institute's Department of Artificial Intelligence.<ref name="r7" /> He is also deputy director for research and teaching (technology transfer) at the university's Educational and Scientific Institute of Applied System Analysis.<ref name="r13" />
+
+=== Professional activities ===
+
+Sineglazov is editor-in-chief of ''Electronics and Control Systems'' and a Senior Member of the [[Institute of Electrical and Electronics Engineers]] (IEEE).<ref name="r8" />
+
+He chaired the organising committees of the 2025 IEEE International Conference on Methods and Systems of Navigation and Motion Control (MSNMC) and the 2026 IEEE International Conference on Actual Problems of Unmanned Aerial Vehicles Development (APUAVD).<ref name="r15" /><ref name="r16" /> The International Student Research Competition in Artificial Intelligence website also lists him as chair of its computer vision section.<ref name="r20" />
+
+== Research ==
+
+Sineglazov studies [[Control theory|control]] and [[Mathematical optimization|optimisation]], [[Neural network (machine learning)|neural network]] design and [[image analysis]], and their applications in [[aviation]], [[renewable energy]] and [[medical imaging]].<ref name="r2" /><ref name="r1" /><ref name="r41" /><ref name="r50" /> His aviation research has included protecting aircraft and rocket systems from [[lightning]].<ref name="r2" />
+
+Sineglazov and V. A. Sydoruk developed methods for forming [[Training, validation, and test data sets|training datasets]] to optimise neural network tuning through [[semi-supervised learning]]. The [[National Academy of Sciences of Ukraine]]'s report for 2023 identifies its potential applications in medicine and defence.<ref name="r28" />
+
+Sineglazov directed the National Aviation University's renewable energy centre, where [[wind turbine]]s and rotating solar installations were developed.<ref name="r41" />
+
+Sineglazov was one of the developers of a [[tuberculosis]] diagnostic system presented publicly in October 2021.<ref name="r50" /> He developed neural network methods for analysing [[CT scan|computed tomography]] (CT) images and assessing tuberculosis activity.<ref name="r49" />
+
+== Selected publications ==
+
+* ''Aircraft Active Control Systems'' (2009), co-authored with M. K. Filyashkin, M. F. Tupitsin and O. O. Gurska.<ref name="aircraft-manual" />
+* ''Artificial Intelligence Systems Based on Hybrid Neural Networks: Theory and Applications'' (2021), co-authored with [[Mykhailo Zghurovskyi|Michael Zgurovsky]] and Elena Chumachenko.<ref name="nas-book" /><ref name="r3" />
+* "FrYOLO: Fractional-Order Feature Propagation for Object Detection in Forward-Looking Sonar" (2026), co-authored with Mykhailo Savchenko. ''Journal of Marine Science and Engineering''.<ref name="fryolo-2026" />
+* "Per-Vertebra Prediction of Future Osteoporotic Fractures from Routine Computed Tomography Using a Two-Stage Machine Learning Framework" (2026), co-authored with Kirill Riazanovskiy and colleagues. ''Medicina''.<ref name="fractures-2026" />
+
+== Awards and honours ==
+
+* [[State Prize of Ukraine in Science and Technology]] (2004).<ref name="state-prize-2004" />
+* [[Honored Science and Technology Figure of Ukraine|Honoured Worker of Science and Technology of Ukraine]] (2009).<ref name="r6" />
+* Medal "For Diligent Work" (2001).<ref name="r1" />
+* Badge "Excellence in Education of Ukraine" (2002).<ref name="r1" />
+* [[Petro Mohyla]] badge of the [[Ministry of Education and Science of Ukraine]] (2007).<ref name="r1" />
+* [[Mikhail Yangel|M. K. Yangel]] badge (2010).<ref name="r1" />
+* Certificate of Honour from the [[State Space Agency of Ukraine|National Space Agency of Ukraine]] (2011).<ref name="r1" />
+* [[Oleksandr Makarov|O. M. Makarov]] badge (2012).<ref name="r1" />
+
+== References ==
+
+{{reflist|refs=
+<ref name="r2">{{cite web
+ |title=Biographical profile of Viktor Mykhailovych Sineglazov
+ |url=https://akik.kai.edu.ua/index.php?id=13
+ |publisher=Department of Avionics and Control Systems, Kyiv Aviation Institute
+ |language=uk
+}}</ref>
+
+<ref name="r1">{{cite web
+ |title=Синєглазов Віктор Михайлович
+ |trans-title=Viktor Mykhailovych Sineglazov
+ |url=https://www.logos-ukraine.com.ua/articles/syniehlazov-viktor-mykhailovych
+ |website=Науковці України — еліта держави VII
+ |publisher=Logos Ukraine
+ |language=uk
+}}</ref>
+
+<ref name="r7">{{cite report
+ |title=Order No. НОД/18/26 of 13 January 2026
+ |url=https://osvita.kpi.ua/sites/default/files/downloads/Nakaz_NOD-18-26_13-01-2026_Zminy_2.pdf
+ |publisher=Igor Sikorsky Kyiv Polytechnic Institute
+ |date=13 January 2026
+ |language=uk
+}}</ref>
+
+<ref name="r6">{{cite web
+ |title=Про відзначення державними нагородами України з нагоди Дня працівників ракетно-космічної галузі України
+ |url=https://www.president.gov.ua/documents/2322009-8791
+ |publisher=President of Ukraine
+ |date=9 April 2009
+ |at=Decree No. 232/2009
+ |language=uk
+}}</ref>
+
+<ref name="state-prize-2004">{{cite report
+ |title=Державна премія України в галузі науки і техніки
+ |trans-title=State Prize of Ukraine in Science and Technology
+ |url=https://www.kdpu-nt.gov.ua/sites/default/files/pages/52_istorychnyy_oglyad_prysudzhennya_derzhpremiyi.pdf
+ |publisher=Committee for State Prizes of Ukraine in Science and Technology
+ |page=150
+ |language=uk
+ |archive-url=https://web.archive.org/web/20230302221137/https://www.kdpu-nt.gov.ua/sites/default/files/pages/52_istorychnyy_oglyad_prysudzhennya_derzhpremiyi.pdf
+ |archive-date=2 March 2023
+ |url-status=dead
+}}</ref>
+
+<ref name="nas-book">{{cite web
+ |title=Artificial Intelligence Systems Based on Hybrid Neural Networks. Theory and Applications
+ |url=https://nvd-nanu.org.ua/en/artificial-intelligence-systems-based-on-hybrid-neural-networks-theory-and-applications/
+ |publisher=Scientific and Publishing Council of the National Academy of Sciences of Ukraine
+}}</ref>
+
+<ref name="r3">{{cite book
+ |last1=Zgurovsky |first1=Michael |author-link1=Mykhailo Zghurovskyi
+ |last2=Sineglazov |first2=Victor
+ |last3=Chumachenko |first3=Elena
+ |title=Artificial Intelligence Systems Based on Hybrid Neural Networks: Theory and Applications
+ |series=Studies in Computational Intelligence
+ |volume=904
+ |publisher=Springer
+ |location=Cham
+ |year=2021
+ |doi=10.1007/978-3-030-48453-8
+|isbn=978-3-030-48452-1
+ }}</ref>
+
+<ref name="r4">{{cite web
+ |last=Ioannidis
+ |first=John P. A.
+ |title=August 2025 data-update for "Updated science-wide author databases of standardized citation indicators"
+ |url=https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/8
+ |website=Elsevier Data Repository
+ |date=19 September 2025
+ |volume=8
+ |at=Version 8, single-year table for citation year 2024
+ |doi=10.17632/btchxktzyw.8
+}}</ref>
+
+<ref name="r5">{{cite news
+ |title=Семеро київських науковців увійшли до рейтингу найцитованіших учених світу
+ |trans-title=Seven Kyiv scientists included in the ranking of the world's most-cited scientists
+ |url=https://www.kashtan.news/semero-kyivskykh-naukovtsiv-uviyshly-do-reytynhu-naytsytovanishykh-uchenykh-svitu/
+ |work=Kashtan News
+ |date=28 October 2025
+ |language=uk
+}}</ref>
+
+<ref name="r13">{{cite web
+ |title=Адміністрація
+ |trans-title=Administration
+ |date=12 May 2026
+ |url=https://iasa.kpi.ua/administracia/
+ |publisher=Educational and Scientific Institute of Applied System Analysis, Igor Sikorsky Kyiv Polytechnic Institute
+ |language=uk
+ |access-date=22 November 2026
+}}</ref>
+
+<ref name="r8">{{cite web
+ |title=Editorial Team
+ |url=https://jrnl.kai.edu.ua/index.php/ESU/about/editorialTeam
+ |website=Electronics and Control Systems
+}}</ref>
+
+<ref name="r15">{{cite web
+ |title=Conference committee
+ |url=https://msnmc.ieee.org.ua/conference-committee/
+ |website=IEEE MSNMC 2025
+}}</ref>
+
+<ref name="r16">{{cite web
+ |title=Conference Committee
+ |url=https://apuavd.ieee.org.ua/conference-committee/
+ |website=IEEE APUAVD 2026
+}}</ref>
+
+<ref name="r20">{{cite web
+ |title=Конкурсна комісія
+ |trans-title=Competition commission
+ |url=https://aic.kpi.ua/commission/
+ |website=International Student Research Competition in Artificial Intelligence
+ |publisher=Igor Sikorsky Kyiv Polytechnic Institute
+ |language=uk
+}}</ref>
+
+<ref name="r41">{{cite web
+ |title=Інноваціїї у відновлюваній енергетиці від українських науковців!
+ |trans-title=Renewable-energy innovations from Ukrainian scientists
+ |url=https://saee.gov.ua/news/innovaciyiyi-u-vidnovliuvanii-energetici-vid-ukrayinskix-naukovciv
+ |publisher=State Agency on Energy Efficiency and Energy Saving of Ukraine
+ |date=19 February 2018
+ |language=uk
+}}</ref>
+
+<ref name="r50">{{cite news
+ |last=Svitlanova
+ |first=Viktoriia
+ |title=Штучний інтелект діагностує захворювання
+ |trans-title=Artificial intelligence diagnoses diseases
+ |url=https://www.golos.com.ua/article/351858
+ |work=Holos Ukrainy
+ |date=2 October 2021
+ |language=uk
+}}</ref>
+
+<ref name="r28">{{cite report
+ |title=Звіт про діяльність Національної академії наук України у 2023 році
+ |trans-title=Report on the activities of the National Academy of Sciences of Ukraine in 2023
+ |url=https://www.nas.gov.ua/storage/editor/files/2023.pdf#page=41
+ |publisher=National Academy of Sciences of Ukraine
+ |year=2024
+ |page=41
+ |isbn=978-966-360-502-9
+ |language=uk
+}}</ref>
+
+<ref name="r49">{{cite journal
+ |last1=Sineglazov |first1=Victor
+ |last2=Riazanovskiy |first2=Kirill
+ |last3=Klanovets |first3=Alexander
+ |last4=Chumachenko |first4=Elena
+ |last5=Linnik |first5=Nikolai
+ |title=Intelligent tuberculosis activity assessment system based on an ensemble of neural networks
+ |journal=Computers in Biology and Medicine
+ |date=August 2022
+ |volume=147
+ |article-number=105800
+ |doi=10.1016/j.compbiomed.2022.105800
+ |pmid=35809407
+|doi-access=free
+ }}</ref>
+
+<ref name="aircraft-manual">{{cite journal
+ |title=Aircraft active control systems
+ |url=https://www.ukrbook.net/litopys/Knigki/2010/L_k_22_2010.pdf
+ |journal=Літопис книг
+ |publisher=Book Chamber of Ukraine
+ |year=2010
+ |issue=22
+ |at=Entry 16195
+}}</ref>
+
+<ref name="fryolo-2026">{{cite journal
+ |last1=Sineglazov |first1=Victor
+ |last2=Savchenko |first2=Mykhailo
+ |title=FrYOLO: Fractional-Order Feature Propagation for Object Detection in Forward-Looking Sonar
+ |journal=Journal of Marine Science and Engineering
+ |date=15 June 2026
+ |volume=14
+ |issue=12
+ |article-number=1102
+ |doi=10.3390/jmse14121102
+|doi-access=free
+ |bibcode=2026JMSE...14.1102S
+ }}</ref>
+
+<ref name="fractures-2026">{{cite journal
+ |last1=Riazanovskiy |first1=Kirill
+ |last2=Orlovs |first2=Dāvids
+ |last3=Stepanova |first3=Jekaterina
+ |last4=Sineglazov |first4=Victor
+ |last5=Platkajis |first5=Ardis
+ |last6=Chumachenko |first6=Olena
+ |title=Per-Vertebra Prediction of Future Osteoporotic Fractures from Routine Computed Tomography Using a Two-Stage Machine Learning Framework
+ |journal=Medicina
+ |date=6 August 2026
+ |volume=62
+ |issue=8
+ |article-number=1518
+ |doi=10.3390/medicina62081518
+ |doi-access=free
+ |pmid=42654415
+|pmc=13514964
+ }}</ref>
+}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Sineglazov, Victor}}
+[[Category:1950 births]]
+[[Category:Living people]]
+[[Category:Ukrainian scientists]]
+[[Category:Kyiv Polytechnic Institute alumni]]
+[[Category:Ukrainian academics]]
+[[Category:Ukrainian engineers]]
+[[Category:Kyiv Polytechnic Institute people]]

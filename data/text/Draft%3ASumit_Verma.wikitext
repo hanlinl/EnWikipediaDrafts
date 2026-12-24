@@ -1,0 +1,74 @@
+{{AfC submission|d|ai|u=Varun365|ns=118|decliner=Kisseran|declinets=20261218201450|ts=20261218200309}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The draft text was written by an AI assistant from the subject's own profile pages, the sources cited in the draft, and the subject's resume, and was then posted by the editor. The editor is the subject of the article or connected to the subject, which is declared as a conflict of interest. No chat transcript link is available.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Varun365|Varun365]] ([[User talk:Varun365|talk]]) 20:03, 18 December 2026 (UTC)}}
+
+----
+{{Short description|Indian AI researcher and engineer}}
+{{Draft topics|asia|stem}}
+{{AfC topic|blp}}
+
+{{Infobox person
+| name         = Sumit Verma
+| image        = Sumit Verma 2026.png
+| caption      = Verma in 2026
+| occupation   = AI researcher, engineer, YouTuber
+| education    = {{plainlist|
+* [[Indian Institute of Technology Kharagpur]] (M.Tech.)
+* [[Kamla Nehru Institute of Technology]] (B.Tech.)
+}}
+| known_for    = Co-founding RAIL Intelligence; the RAIL Score responsible AI evaluation framework; YouTube channel ''The AI Maze with Sumit''
+| employer     = [[Infopro Learning]] (OneGuru)
+| website      = {{plainlist|
+* {{URL|https://sumitaiguy.netlify.app}}
+* {{URL|https://www.youtube.com/@sumit-ai-maze|YouTube channel}}
+}}
+}}
+
+'''Sumit Verma''' is an Indian artificial intelligence researcher and engineer known for work on responsible AI evaluation and LLM agent safety. He is a co-founder and director of '''RAIL Intelligence''' (formerly Responsible AI Labs) and hosts the YouTube channel ''The AI Maze with Sumit''.{{citation needed|date=December 2026}}
+
+== Early life and education ==
+Verma earned a Bachelor of Technology in computer science and engineering from Kamla Nehru Institute of Technology, Sultanpur, in 2016, and a Master of Technology in computer science and engineering from the [[Indian Institute of Technology Kharagpur]] in 2019.<ref name="site">{{cite web |title=Sumit Verma |url=https://sumitaiguy.netlify.app/ |website=Personal website |access-date=2026-12-19}}</ref>
+
+== Career ==
+=== Industry in Japan ===
+After an internship as a data science intern at [[Flipkart]] in Bengaluru in 2018, Verma worked as a machine learning engineer at [[Mercari]] in Tokyo from October 2019 to January 2022, where he built marketplace moderation models.<ref name="site" /><ref name="yt">{{cite web |title=The AI Maze with Sumit |url=https://www.youtube.com/@sumit-ai-maze |website=YouTube |access-date=2026-12-19}}</ref> He then joined [[Rakuten]] in Tokyo as a data science engineer from February 2022 to May 2024, working on large-model training and distributed training infrastructure.<ref name="site" />
+
+=== OpenSense Labs ===
+From August 2024 to June 2025 he was AI Architect and Head of AI Engineering at OpenSense Labs in Delhi.<ref name="site" />
+
+=== RAIL Intelligence ===
+Verma co-founded Responsible AI Labs, later renamed RAIL Intelligence, an AI safety research and evaluation company based in Delhi, with fellow IIT Kharagpur alumnus Pritam Prasun.<ref name="asiantalks">{{cite news |title=India's Answer to AI Safety: IIT Engineer Takes on Tech Giants' Oversight Gap |url=https://theasiantalks.com/indias-answer-to-ai-safety-iit-engineer-takes-on-tech-giants-oversight-gap/ |work=The Asian Talks |date=2025-10-08 |access-date=2026-12-19}}</ref> He served as chief technology officer until July 2026 and has been a director since August 2026.<ref name="site" /><ref name="rail">{{cite web |title=RAIL Intelligence |url=https://railintelligence.in/ |access-date=2026-12-19}}</ref> He is credited as the original author of the RAIL Score framework for responsible AI evaluation and of its open-source Python SDK.<ref name="gprofile">{{cite web |title=Sumit Verma |url=https://profile.google.com/@sumit-ai-maze |website=Google Profile |access-date=2026-12-19}}</ref>
+
+=== Infopro Learning ===
+Since October 2026 he has been Technical Lead, AI, for the OneGuru platform at [[Infopro Learning]].<ref name="site" />
+
+== Research ==
+Verma is the lead author of two arXiv preprints from RAIL Intelligence:
+* "RAIL in the Wild: Operationalizing Responsible AI Evaluation Using Anthropic's Value Dataset" (April 2025), written with Pritam Prasun, Arpit Jaiswal and Pritish Kumar. It maps the value expressions in Anthropic's ''Values in the Wild'' dataset to the eight dimensions of the RAIL framework and computes synthetic scores for them.<ref>{{cite arXiv |last1=Verma |first1=Sumit |last2=Prasun |first2=Pritam |last3=Jaiswal |first3=Arpit |last4=Kumar |first4=Pritish |eprint=2505.00204 |title=RAIL in the Wild: Operationalizing Responsible AI Evaluation Using Anthropic's Value Dataset |date=2025-04-30 |class=cs.AI }}</ref>
+* "RAIL Guard: Closing the Evaluation-to-Remediation Gap in Responsible AI for LLM Agents" (May 2026), written with Pritam Prasun and Pritish Kumar. It describes a closed-loop pipeline that scores LLM outputs on eight dimensions, rewrites failing outputs and re-evaluates them, rather than blocking them outright. In tests on four large language models, the authors report that closed-loop remediation converged on 96.9% of cases against 49.1% for block-and-retry, and that evaluating agent tool calls before execution reduced unsafe executions by 33% with no effect on task completion.<ref>{{cite arXiv |last1=Verma |first1=Sumit |last2=Prasun |first2=Pritam |last3=Kumar |first3=Pritish |eprint=2607.16215 |title=RAIL Guard: Closing the Evaluation-to-Remediation Gap in Responsible AI for LLM Agents |date=2026 |class=cs.AI }}</ref>
+
+=== Open-source software and datasets ===
+Under the Responsible AI Labs GitHub organization, Verma's group has released:
+* '''rail-score-mcp''', an MIT-licensed remote [[Model Context Protocol]] server with nine tools covering prompt-injection detection, tool-call gating, PII scanning and compliance checks under India's Digital Personal Data Protection (DPDP) law. It is listed in the official MCP registry.<ref>{{cite web |title=rail-score-mcp |url=https://github.com/Responsible-AI-Labs/rail-score-mcp |website=GitHub |access-date=2026-12-19}}</ref>
+* '''RAIL Score SDK''', an MIT-licensed Python library that scores AI outputs across the eight RAIL dimensions and supports guardrails, safe regeneration and agent tool-call evaluation.<ref>{{cite web |title=rail-score-sdk |url=https://github.com/Responsible-AI-Labs/rail-score-sdk |website=GitHub |access-date=2026-12-19}}</ref>
+* The '''Indian Responsible AI Benchmark''', 212 adversarial prompts in 22 India-specific categories for red-teaming language models.<ref name="rail" />
+* '''RAIL-HH-10K''', a 10,000-entry helpful-and-harmless alignment dataset of multi-turn conversations annotated across the RAIL dimensions.<ref name="rail" />
+
+== Media and public speaking ==
+Verma hosts ''The AI Maze with Sumit'', a YouTube channel about taking LLM systems and autonomous agents from prototype to production, covering guardrails, runtime security, the Model Context Protocol and evaluation.<ref name="yt" /> As of December 2026 the channel had more than 110,000 subscribers.<ref name="gprofile" /> He also writes on Medium and Towards AI.
+
+He was a panelist at the Masters' Union AI Summit in Gurugram in April 2026 and gave a masterclass on conversational AI at MasaiVerse in October 2025.<ref name="site" /> His work has been profiled by Indian online outlets including The Asian Talks<ref name="asiantalks" /> and Global Entrepreneurs,<ref>{{cite news |title=Coming Home to Build the Future |url=https://globalentrepreneurs.in/coming-home-to-build-the-future/ |work=Global Entrepreneurs |date=2025-10-06 |access-date=2026-12-19}}</ref> and The AI Chronicle published an analysis of the RAIL Guard research in July 2026.<ref>{{cite web |title=The Labyrinth of Multi-Agent Systems: Fixing the Planner's Blind Spot |url=https://theaicronicle.com/en/daedalus-lab/multi-agent-llm-security-planflip-rail-guard |website=The AI Chronicle |date=2026-07-21 |access-date=2026-12-19}}</ref>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{official website|https://sumitaiguy.netlify.app}}
+* [https://www.youtube.com/@sumit-ai-maze ''The AI Maze with Sumit''] on YouTube
+* [https://github.com/SumitVermakgp Sumit Verma] on GitHub
+
+{{DEFAULTSORT:Verma, Sumit}}
+[[:Category:Living people]]
+[[:Category:Indian artificial intelligence researchers]]
+[[:Category:IIT Kharagpur alumni]]
+[[:Category:Indian YouTubers]]

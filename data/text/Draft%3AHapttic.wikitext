@@ -1,0 +1,38 @@
+{{AfC submission|d|v|u=Ebib8|ns=118|decliner=S0091|declinets=20261128220749|reason2=corp|ts=20261128213738}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT for grammar corrections. I didn't use Grammarly, Google Translate, or other tools, because I wrote everything in English and corrected only grammar by ChatGPT.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Ebib8|Ebib8]] ([[User talk:Ebib8|talk]]) 21:37, 28 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Ebib8|Ebib8]] ([[User talk:Ebib8|talk]]) 21:35, 28 November 2026 (UTC)}}
+
+----
+
+{{Short description|AI-Native Marketing and Customer Intelligence Platform}}
+{{Draft topics|internet-culture|software|business-and-economics|technology}}
+{{AfC topic|product}}
+
+'''Hapttic''' is a U.S-based software company with R&D in Tbilisi, Georgia, developing an AI-native marketing and customer intelligence platform. It develops an AI-native marketing and customer intelligence platform that brings together online mentions, customer feedback, AI search visibility, and marketing performance data. Businesses use the platform to research markets, monitor brand reputation, benchmark competitors, and analyze customer experience and campaign performance.<ref name="bmg2024">{{cite web |date=19 November 2024 |title=Hapttic - ინოვაციური ციფრული მედია მონიტორინგის ხელსაწყო - ელენე ბიბილეიშვილი ქალების ნარატივში |url=https://bm.ge/news/hapttic-inovatsiuri-tsifruli-media-monitoringis-khelsatsyo-elene-bibileishvili-qalebis-narativshi |website=Business Media Georgia |language=ka}}</ref><ref>{{Cite web |last=სტატია |first=პარტნიორის |date=2024-10-30 |title=Hapttic - ინოვაციური ციფრული მედია მონიტორინგის ხელსაწყო |url=https://www.entrepreneur.com/ka/zrdis-strategiebi/hapttic-tsifruli-media/482179 |access-date=2026-11-28 |website=Entrepreneur |language=ka}}</ref>
+
+== History ==
+The idea for Hapttic emerged while its founders were working together at [https://noxtton.com Noxtton], a Georgian technology consultancy. Their work on the [https://www.entrepreneur.com/ka/siakhleebi-da-tendentsiebi/tourism-matching-fund-usaid-is/385931 Tourism Matching Fund], a project implemented by Noxtton under USAID’s Economic Security Program, involved managing digital campaigns and analyzing audience behavior for tourism and hospitality businesses in Georgia. That experience helped shape the idea for a platform that would bring marketing data from multiple sources into one place.<ref>{{Cite web |last=გუნდი |first=Entrepreneur-ის |date=2021-09-16 |title='Tourism Matching Fund' USAID-ის ეკონომიკური უსაფრთხოების პროგრამის ახალი პროექტი, რომელსაც კომპანია Noxtton ახორციელებს |url=https://www.entrepreneur.com/ka/siakhleebi-da-tendentsiebi/tourism-matching-fund-usaid-is/385931 |access-date=2026-11-28 |website=Entrepreneur |language=ka}}</ref>
+
+The founders began developing [https://hapttic.com Hapttic] as a digital media monitoring tool for social listening, brand health management, market research, and competitor analysis. The company launched in October 2024, and Hapttic acquired its first paying customers in January 2025.<ref>{{Cite web |title=Hapttic {{!}} WEPs |url=https://www.weps.org/company/hapttic |access-date=2026-11-28 |website=www.weps.org |language=en}}</ref><ref>{{Cite web |title=Hapttic - Crunchbase Company Profile & Funding |url=https://www.crunchbase.com/organization/hapttic |access-date=2026-11-28 |website=Crunchbase |language=en}}</ref>
+
+Hapttic expanded beyond media monitoring by adding AI visibility tracking, customer conversation and review analysis, ad performance analysis, content tracking and tools for internal data source analytics, that made it all-in-one user analysis platform for brands and agencies. It also expanded beyond Georgia into Armenia, Azerbaijan, and Kuwait.<ref>{{Cite web |last=სტატია |first=პარტნიორის |date=2026-11-13 |title=Hapttic's Expansion into Kuwait: A New Partnership with KEM |url=https://www.entrepreneur.com/ka/siakhleebi-da-tendentsiebi/hapttics-expansion-into-kuwait-a-new-partnership-with-kem/505835 |access-date=2026-11-28 |website=Entrepreneur |language=ka}}</ref>
+
+== Platform ==
+Hapttic brings together social listening, AI visibility tracking, customer feedback analysis, and marketing performance analytics. Businesses use it to understand how their brands are discussed online, compare their visibility with competitors, and identify recurring themes in customer feedback. 
+
+Its social listening tools track mentions of brands, competitors, and topics across social media and other online sources. Users can analyze sentiment, identify emerging topics, and measure their share of voice relative to competitors. 
+
+Hapttic’s AI Listening feature for AI visibility optimisation tracks a different kind of exposure: how often AI-generated answers mention or recommend a brand, and which sources they cite in response to selected queries. 
+
+The platform analyzes customer conversations and reviews to surface recurring questions, complaints, and feedback. Its content and advertising tools let teams compare messaging, audience engagement, and campaign performance. An integrated AI assistant lets users ask questions about their data in natural language across these areas. 
+
+Hapttic is offered as subscription software, with standard plans and custom enterprise packages.
+
+== References ==
+{{Reflist}}<!-- Important, do not remove anything above this line before article has been created. -->
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

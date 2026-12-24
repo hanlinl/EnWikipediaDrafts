@@ -1,0 +1,87 @@
+{{AfC submission|d|ai|u=Nonbiryani|ns=118|decliner=S0091|declinets=20261214154744|ts=20261214140506}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used AI to keep the language neutral as I did not wish for it to come across as promotional. If there is still is anything promotional, please feel free to share edits, happy to implement. I came across this organisation when searching female founded companies and was very inspired based on its mission.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Nonbiryani|Nonbiryani]] ([[User talk:Nonbiryani|talk]]) 14:05, 14 December 2026 (UTC)}}
+
+----
+{{Short description|Femtech company in Abu Dhabi}}
+{{Draft topics|asia|business-and-economics|technology}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name             = Ovasave
+| type             = [[Privately held company|Private]]
+| industry         = [[Femtech]], [[digital health]], [[online pharmacy]]
+| founded          = 2022{{efn|name=founding}}
+| founders         = {{plainlist|
+* Torkia Mahloul
+* Majd Abu Zant
+}}
+| hq_location_city    = [[Abu Dhabi]]
+| hq_location_country = United Arab Emirates
+| key_people       = Torkia Mahloul ([[Chief executive officer|CEO]])<ref name="menabytes2025" />
+| services         = At-home hormone testing, teleconsultations, referrals to fertility clinics
+| website          = {{URL|https://www.ovasave.com}}
+}}
+
+'''Ovasave''' is a [[femtech|women's health technology]] company based in [[Abu Dhabi]], United Arab Emirates, focusing on fertility and [[menopause]] care. It sells at-home hormone tests, including tests for [[anti-Müllerian hormone]] (AMH), offers virtual consultations, and refers users to partner fertility clinics for [[oocyte cryopreservation]] (egg freezing).<ref name="national2023" /><ref name="menabytes2025" /> The company was founded by Torkia Mahloul and Majd Abu Zant and joined the Abu Dhabi start-up programme [[Hub71]] in 2023.<ref name="hub71" /> In 2025 it raised US$1.2&nbsp;million in pre-seed funding.<ref name="menabytes2025" /><ref name="incarabia2025" />
+
+== History ==
+Mahloul, who previously worked in banking and technology, including at [[Careem]], has said the idea for the company came from her own experience of egg freezing.<ref name="national2023" /><ref name="entrepreneur2023" /><ref name="khaleej2024" /> She was introduced through a mutual friend to Abu Zant, who was then chief executive of United Eastern Medical Services (UEMedical), an operator of hospitals and fertility clinics in the United Arab Emirates and Saudi Arabia.<ref name="national2023" />
+
+According to ''[[The National (Abu Dhabi)|The National]]'', the founders set up Ovasave in November 2022 and soft-launched the service in July 2023.<ref name="national2023" />{{efn|name=founding}} At the time, they said they had invested US$400,000 of their own money in the company.<ref name="national2023" /> In June 2023, Ovasave was one of 15 start-ups selected for Hub71's first cohort of that year.<ref name="hub71" />
+
+In July 2025, Ovasave announced a US$1.2&nbsp;million pre-seed round led by PlusVC, Annex Investments and the New York–based firm 25 Madison, with participation from angel investors and family offices in the United Arab Emirates and Saudi Arabia.<ref name="menabytes2025" /><ref name="incarabia2025" /> The company said the funds would be used to expand into Saudi Arabia and other [[Gulf Cooperation Council]] countries, to grow its corporate partnerships, and to develop its mobile app.<ref name="menabytes2025" /><ref name="incarabia2025" />
+
+== Services ==
+Ovasave first started with the AMH test. Users order an AMH test online, collect a sample at home, and discuss the result with a fertility specialist in a teleconsultation.<ref name="national2023" /><ref name="khaleej2024" /> AMH levels correspond to the number of eggs remaining in the ovaries; Users who decide to freeze their eggs are referred to partner clinics, where egg retrieval and storage take place. The founders said in 2023 that the company charges partner clinics a fee and expected home testing to provide most of its revenue.<ref name="national2023" /> To make fertility treatments more affordable, Ovasave has also launched an egg freezing plan where women can spread the cost of their treatments over an agreed number of months.<ref name="entrepreneur2023" /><ref name="hub71profile" />
+
+By 2025, the company also offered other hormone and perimenopause test panels, [[dietary supplement]]s, and services for [[menopause]].<ref name="menabytes2025" /><ref name="incarabia2025" /> It also offers a fertility benefits programme, through which companies provide fertility and menopause support to their employees as part of workplace wellbeing benefits; employers it has worked with include [[Aldar Properties|Aldar]], [[Boston Consulting Group]] and [[WeWork]].<ref name="menabytes2025" /><ref name="incarabia2025" /><ref name="future100" />
+
+Ovasave Health Technologies Limited is listed by the [[Department of Health (Abu Dhabi)|Department of Health – Abu Dhabi]] among companies registered to provide healthcare services through mobile applications.<ref name="doh" />
+
+== Recognition ==
+In October 2026, Ovasave was featured in the 2025/26 list of Future 100, an initiative of the UAE [[Ministry of Economy (United Arab Emirates)|Ministry of Economy]] and the Office of Government Development and the Future that recognises UAE-based companies contributing to the country's future economy.<ref name="future100" /><ref name="future100about" /> In 2026, ''Inc. Arabia'' included Mahloul in its "Women of Influence" list of 60 women business leaders in the Middle East and North Africa, selected from more than 300 entries.<ref name="incwoi2026" /><ref name="incwoi2026profile" /> The same year, ''[[Forbes]] Middle East'' ranked Abu Zant 28th on its "Top Healthcare Leaders 2026: Founders & Shareholders" list, which cites his roles at Global Fertility and Bnoon and as a co-founder of Ovasave.<ref name="forbes2026" />
+
+== Notes ==
+{{notelist|refs=
+{{efn|name=founding|Sources differ on the founding date. ''The National'' (August 2023) gives November 2022, with a soft launch in July 2023;<ref name="national2023" /> ''Entrepreneur Middle East'' (September 2023) gives July 2022;<ref name="entrepreneur2023" /> and 2025 reports on the company's funding round give 2023.<ref name="menabytes2025" /><ref name="incarabia2025" />}}
+}}
+
+== References ==
+{{reflist|refs=
+<ref name="national2023">{{cite news |last=Kamel |first=Deena |title=Generation Start-up: How Ovasave is empowering women to tackle complex fertility choices |url=https://www.thenationalnews.com/business/technology/2023/08/28/generation-start-up-how-ovasave-is-empowering-women-to-tackle-complex-fertility-choices/ |work=[[The National (Abu Dhabi)|The National]] |date=28 August 2023 |access-date=16 October 2026}}</ref>
+
+<ref name="entrepreneur2023">{{cite news |author=Entrepreneur Middle East Staff |title=Abu Dhabi-Based Femtech Startup Ovasave Is On A Mission To Help Women Achieve Their Reproductive Freedom |url=https://mena.entrepreneur.com/entrepreneurs/abu-dhabi-based-femtech-startup-ovasave-is-on-a-mission-to/459265 |work=Entrepreneur Middle East |date=20 September 2023 |access-date=16 October 2026}}</ref>
+
+<ref name="hub71">{{cite press release |title=Hub71 continues growth with the selection of 15 startups to join Abu Dhabi's tech ecosystem and scale globally |url=https://www.hub71.com/latest-news/press-release/hub71-continues-growth-with-the-selection-of-15-startups-to-join-abu-dhabi-s-tech-ecosystem-and-scale-globally |publisher=Hub71 |date=22 June 2023 |access-date=16 October 2026}}</ref>
+
+<ref name="hub71profile">{{cite web |title=Ovasave |url=https://www.hub71.com/startups/ovasave |publisher=Hub71 |access-date=4 November 2026}}</ref>
+
+<ref name="khaleej2024">{{cite news |last=Abdulla |first=Nasreen |title=UAE: Seen this purple bus? Company offers free fertility testing to women |url=https://www.khaleejtimes.com/uae/uae-seen-this-purple-bus-company-offers-free-fertility-testing-to-women |work=[[Khaleej Times]] |date=17 September 2024 |access-date=16 October 2026}}</ref>
+
+<ref name="aletihad2024">{{cite news |last=Ibrahim |first=Mays |title=UAE's 'Fertility Your Way' campaign aims to normalise conversations around reproductive health |url=https://en.aletihad.ae/news/uae/4518028/uae-s--fertility-your-way--campaign-aims-to-normalise-conver |work=Aletihad |date=27 September 2024 |access-date=16 October 2026}}</ref>
+
+<ref name="menabytes2025">{{cite news |author=MB Staff |title=Abu Dhabi's Ovasave raises $1.2 million pre-seed to bring at-home fertility preservation and testing to Saudi |url=https://www.menabytes.com/ovasave-pre-seed/ |work=MENAbytes |date=17 July 2025 |access-date=16 October 2026}}</ref>
+
+<ref name="incarabia2025">{{cite news |author=Inc. Arabia Staff |title=UAE-Based Femtech Startup Ovasave Raises US$1.2 Million Pre-Seed |url=https://en.incarabia.com/femtech-ovasave-raises-us12-million-preseed-round-765143.html |work=Inc. Arabia |date=4 August 2025 |access-date=16 October 2026}}</ref>
+
+<ref name="future100">{{cite news |author=Entrepreneur Middle East Staff |title=Future 100 – 2025 Winner: Ovasave |url=https://mena.entrepreneur.com/?p=41736 |work=Entrepreneur Middle East |date=11 October 2026 |access-date=17 October 2026}}</ref>
+
+<ref name="future100about">{{cite news |author=Entrepreneur Middle East Staff |title=Future 100 – 2025: Be Recognized Among the UAE's Most Promising Companies |url=https://mena.entrepreneur.com/growth-strategies/future-100/495952 |work=Entrepreneur Middle East |date=15 August 2025 |access-date=17 October 2026}}</ref>
+
+<ref name="incwoi2026">{{cite news |author=Inc. Arabia Staff |title=Inc. Arabia's Women Of Influence 2026: 60 Female Leaders Setting New Standards For Business In The MENA Region |url=https://en.incarabia.com/inc-arabias-women-of-influence-2026-60-female-leaders-setting-new-standards-for-business-in-the-mena-region-879078.html |work=Inc. Arabia |date=4 August 2026 |access-date=17 October 2026}}</ref>
+
+<ref name="incwoi2026profile">{{cite news |author=Inc. Arabia Staff |title=Inc. Arabia's Women Of Influence 2026: Ovasave's Torkia Mahloul |url=https://en.incarabia.com/inc-arabia%E2%80%99s-women-of-influence-2026-ovasaves-torkia-mahloul-891016.html |work=Inc. Arabia |date=1 October 2026 |access-date=17 October 2026}}</ref>
+
+<ref name="forbes2026">{{cite web |title=Majd Abu Zant – Top Healthcare Leaders 2026: Founders & Shareholders |url=https://www.forbesmiddleeast.com/lists/top-healthcare-leaders-2026-founders-shareholders/majd-abu-zant/ |website=Forbes Middle East |year=2026 |access-date=17 October 2026}}</ref>
+
+<ref name="doh">{{cite web |title=Registration of the Companies Providing Healthcare Services via Mobile Applications |url=https://www.doh.gov.ae/en/eservices/mobile-apps-accreditation |publisher=Department of Health – Abu Dhabi |access-date=16 October 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://www.ovasave.com}}
+
+[[:Category:Health care companies of the United Arab Emirates]]
+[[:Category:Companies based in Abu Dhabi]]
+[[:Category:Fertility]]
+[[:Category:Technology companies established in 2022]]

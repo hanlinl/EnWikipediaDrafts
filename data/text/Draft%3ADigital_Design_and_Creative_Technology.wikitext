@@ -1,0 +1,38 @@
+{{AfC submission|d|nn|u=Pupa Tha|ns=118|decliner=Sulfurboy|declinets=20261116031223|ts=20261115125930}} <!-- Do not remove this line! -->
+{{AfC submission|d|v|u=Pupa Tha|ns=118|decliner=Spiderone|declinets=20261001133515|reason2=corp|small=yes|ts=20261001125807}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Pupa Tha|ns=118|decliner=AriuCH|declinets=20261001122344|reason2=v|small=yes|ts=20261001121250}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI chatbot only to check and correct the grammar and wording of my English. It did not write the content or choose the references, and I checked all the information against the cited sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Pupa Tha|Pupa Tha]] ([[User talk:Pupa Tha|talk]]) 12:59, 15 November 2026 (UTC)}}
+
+----
+
+{{Short description|DDCT faculty from KMUTT University}}
+{{Draft topics|asia}}
+{{AfC topic|org}}
+
+The '''Digital Design and Creative Technology''' ('''DDCT''') is a joint effort to develop academic programs by the leading Thai digital content industry, represented by the Digital Innovative Design and Technology Center (DIDTC), [[King Mongkut's University of Technology Thonburi]], and [[DigiPen Institute of Technology]], USA.<ref name="digipen">{{cite web |title=International Partnerships |url=https://www.digipen.edu/about/international-partnerships |publisher=DigiPen Institute of Technology |access-date=8 November 2026}}</ref><ref name="kt">{{cite news |title=DDCT มจธ. ปั้นไทยสู่ฮับเกมโลก! เน้น "สร้างได้จริง" ชิงตลาด 3.5 หมื่นล้าน |url=https://www.bangkokbiznews.com/sustainability/education/1214093 |work=Krungthep Turakij |date=28 December 2025 |language=th |access-date=8 November 2026}}</ref>
+
+== Activities ==
+=== Innovative Camp ===
+Every October, the faculty organizes the Innovative Camp, a five-day program for high school students. Participants are divided into groups and work collaboratively to develop a game or animation project throughout the camp.<ref name="camp">{{cite web |title=DDCT Innovative Camp 2026 |url=https://www.camphub.in.th/ddct-innovative-camp-2026/ |publisher=CampHub |language=th |access-date=8 November 2026}}</ref><ref name="camp25">{{cite web |title=DDCT Innovative Camp 2025 |url=https://www.camphub.in.th/ddct-innovative-camp-2025/ |publisher=CampHub |language=th |access-date=8 November 2026}}</ref>
+
+== Course ==
+The Digital Design and Creative Technology program is a four-year undergraduate program. Graduates receive a Bachelor of Science degree from King Mongkut's University of Technology Thonburi (KMUTT).<ref name="kt" /><ref name="ddct">{{cite web |title=Digital Design Program |url=https://dd-ct.kmutt.ac.th/dd-program |publisher=King Mongkut's University of Technology Thonburi |access-date=8 November 2026}}</ref> For the 2027 academic year (TCAS70), the program lists 114 places across its three majors in the portfolio round: 58 in Animation and Visual Effects, 28 in Game Design and Production, and 28 in Creative Technology.<ref name="tcas-av">{{cite web |title=TCAS70 – Bachelor of Science Program in Digital Design (International Program), Animation and Visual Effects |url=https://course.mytcas.com/programs/10140136210801E?major=B |website=Thai University Central Admission System |publisher=Association of University Presidents of Thailand |language=th |access-date=8 November 2026}}</ref><ref name="tcas-gdp">{{cite web |title=TCAS70 – Bachelor of Science Program in Digital Design (International Program), Game Design and Production |url=https://course.mytcas.com/programs/10140136210802E?major=A |website=Thai University Central Admission System |publisher=Association of University Presidents of Thailand |language=th |access-date=8 November 2026}}</ref><ref name="tcas-ct">{{cite web |title=TCAS70 – Bachelor of Science Program in Creative Technology (International Program) |url=https://course.mytcas.com/programs/10140136210803E |website=Thai University Central Admission System |publisher=Association of University Presidents of Thailand |language=th |access-date=8 November 2026}}</ref>
+
+The program has a partnership with DigiPen Institute of Technology that provides double-degree programs. Students in the Digital Design (DD) program may pursue degrees in Animation and Visual Effects or Game Design and Production, corresponding to DigiPen's Bachelor of Fine Arts in Digital Art and Animation and Bachelor of Arts in Game Design, respectively. Students in the Creative Technology (CT) program may pursue degrees in Interactive Simulation or Game Engineering, corresponding to DigiPen's Bachelor of Science in Computer Science in Real-Time Interactive Simulation and Bachelor of Science in Computer Science and Game Design, respectively.<ref name="digipen" />
+
+== Partnerships ==
+=== Industry partnerships ===
+* Thailand Animation and Computer Graphics Associations (TACGA)
+* Thai Game Software Industry Association (TGA)
+* Digital Content Association of Thailand (DCAT)
+* Bangkok – ACM SIGGRAPH Partnership
+* Digital Innovative Design and Technology Center (DIDTC)
+<ref name="industry">{{cite web |title=Industry Partnerships |url=https://dd-ct.kmutt.ac.th/industry-partnerships |publisher=King Mongkut's University of Technology Thonburi |access-date=8 November 2026}}</ref><ref name="didtc">{{cite web |title=Digital Innovative Design and Technology Center |url=https://www.didtc.com/ |publisher=DIDTC |access-date=8 November 2026}}</ref>
+
+=== International partnerships ===
+* DigiPen Institute of Technology<ref name="digipen" />
+* Tokyo University of Technology<ref name="intl">{{cite web |title=International Partnerships |url=https://www.dd-ct.kmutt.ac.th/international-partnerships |publisher=King Mongkut's University of Technology Thonburi |access-date=8 November 2026}}</ref>
+
+== References ==
+{{reflist}}

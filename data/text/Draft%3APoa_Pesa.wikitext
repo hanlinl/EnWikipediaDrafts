@@ -1,0 +1,46 @@
+{{AfC submission|d|nn|u=~2026-65304-47|ns=118|decliner=Qcne|declinets=20261216113245|ts=20261216104641}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help find and organize sources about Poa Pesa and Ajax Credit Kenya Limited, generate an initial English draft, and format it as Wikipedia wikitext with citations. I also used ChatGPT to troubleshoot the infobox and citation display.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-65304-47|~2026-65304-47]] ([[User talk:~2026-65304-47|talk]]) 10:46, 16 December 2026 (UTC)}}
+
+----
+{{Short description|Kenyan personal loan app}}
+{{Draft topics|internet-culture|africa|business-and-economics}}
+{{AfC topic|product}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox software
+| name = Poa Pesa
+| developer = Ajax Credit Kenya Limited
+| released = 17 March 2026<ref name="appsxray">{{cite web |title=Poa Pesa - kenya AI credit |url=https://appsxray.com/app/com.poapesa.creditloan.safeaireview |website=AppsXray}}</ref>
+| operating_system = [[Android (operating system)|Android]]
+| type = Personal loan application
+| website = {{URL|https://www.obbson.com/}}
+}}
+
+'''Poa Pesa''' is an [[Android (operating system)|Android]] application for personal loans in Kenya, operated by Ajax Credit Kenya Limited.<ref name="business-radar">{{cite web |last=Waceke |first=Norah |title=Poa Pesa Loan App Kenya: Limits, Interest, Fees and CBK Licence (2026) |url=https://businessradar.co.ke/poa-pesa-loan-app-kenya/ |website=Business Radar |date=13 October 2026}}</ref> It is distributed through [[Google Play]] under the name ''Poa Pesa - kenya AI credit''.<ref name="google-play">{{cite web |title=Poa Pesa - kenya AI credit |url=https://play.google.com/store/apps/details?hl=en-US&id=com.poapesa.creditloan.safeaireview |website=Google Play}}</ref>
+
+== Operator and licensing ==
+Ajax Credit Kenya Limited is a digital lender based in Nairobi. The [[Central Bank of Kenya]] lists its office at Adams Arcade Building on Ngong Road. The company received a digital credit provider licence on 2 September 2025 as part of a group of 27 newly licensed providers. The bank announced the group on 4 September, and the company was named in ''The Kenya Gazette'' on 12 September under Gazette Notice No. 12862.<ref>{{cite web |title=Ajax Credit Kenya Limited |url=https://centralbank.go.ke/licensed_institution/digital-credit-providers/ajax-credit-kenya-limited/ |publisher=Central Bank of Kenya}}</ref><ref>{{cite press release |title=Licensing of Digital Credit Providers |url=https://www.centralbank.go.ke/uploads/press_releases/1415166150_Press%20Release%20on%20licensing%20of%20Digital%20Credit%20Providers%20%28DCP%27s%29%20-September%202025.pdf |publisher=Central Bank of Kenya |date=4 September 2025 |format=PDF}}</ref><ref>{{cite news |title=Gazette Notice No. 12862: Licensing of Digital Credit Providers |url=https://new.kenyalaw.org/akn/ke/officialGazette/2025-09-12/192/eng%402025-09-12/source#page=12 |work=The Kenya Gazette |date=12 September 2025 |format=PDF}}</ref>
+
+Kenya's Office of the Data Protection Commissioner lists Ajax Credit Kenya Limited as both a data controller and a data processor.<ref>{{cite web |title=Registered Data Handlers |url=https://odpc.go.ke/registered-data-handlers/?page=15&q= |publisher=Office of the Data Protection Commissioner}}</ref> Google Play displays AJAX CREDIT LIMITED as the publisher and AJAX CREDIT KENYA LIMITED in the developer details.<ref name="google-play" />
+
+== Release and media coverage ==
+The app-tracking service AppsXray records 17 March 2026 as the app's release date.<ref name="appsxray" /> In October 2026, ''Business Radar'' reported that its Google Play listing showed at least 100,000 downloads.<ref name="business-radar" />
+
+''Money254'' named Ajax Credit Kenya Limited in its September 2025 reporting on the licensing round.<ref>{{cite web |last=Mito |first=Washington |title=CBK Issues Licenses to 27 New Digital Lenders |url=https://www.money254.co.ke/post/cbk-issues-license-to-27-new-digital-lenders-list-news |website=Money254 |date=4 September 2025}}</ref> In October 2026, ''Business Radar'' published a profile of Poa Pesa covering its loan terms and licensing. It also included the app in a comparison of 33 loan apps run by licensed providers in Kenya.<ref name="business-radar" /><ref>{{cite web |title=CBK-Licensed Loan Apps in Kenya (2026): 33 Apps Compared |url=https://businessradar.co.ke/loan-apps-kenya/ |website=Business Radar}}</ref>
+
+== Lending service ==
+The operator publishes loan amounts of 6,000 to 40,000 [[Kenyan shilling]]s and repayment periods of 100 to 300 days. Its stated eligibility criteria include Kenyan citizenship, an age of 18 to 65, regular income, and valid identification. Applicants register a mobile number and provide identification details, income information, the requested amount, and an emergency contact. The app shows the status of the application and the interest, fees, and due date on an individual offer.<ref>{{cite web |title=How to apply |url=https://www.obbson.com/how-to-apply/ |website=Poa Pesa}}</ref><ref name="loan-costs">{{cite web |title=Loan costs |url=https://www.obbson.com/loan-costs/ |website=Poa Pesa}}</ref><ref>{{cite web |title=Poa Pesa Kenya |url=https://www.obbson.com/ |website=Poa Pesa}}</ref>
+
+The operator's published example uses a loan of KES 10,000 for 120 days. At an annual simple interest rate of 24%, calculated on a 360-day year, the example yields KES 800 in interest and a single repayment of KES 10,800.<ref name="loan-costs" />
+
+''Business Radar'' reported that loans are usually disbursed through [[M-Pesa]].<ref name="business-radar" /> Borrowers can view the outstanding balance and due date in the app and authorise repayment through M-Pesa. The operator provides chat and email channels for complaints, including disputes about payments.<ref>{{cite web |title=Repayment guide |url=https://www.obbson.com/how-to-repay/ |website=Poa Pesa}}</ref><ref>{{cite web |title=Help and complaints |url=https://www.obbson.com/support/ |website=Poa Pesa}}</ref>
+
+== Data handling ==
+A privacy policy published by the developer describes the collection of device information, selected emergency contacts, and, with permission, information from financial text messages. It identifies credit assessment and fraud prevention among the purposes for processing financial message data.<ref>{{cite web |title=Poa Pesa privacy policy |url=https://sites.google.com/view/poapesa/home |publisher=Ajax Credit Kenya Limited}}</ref> The developer's Google Play disclosure states that the app may collect personal and financial information and that users can request deletion.<ref name="google-play" />
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://www.obbson.com/}}

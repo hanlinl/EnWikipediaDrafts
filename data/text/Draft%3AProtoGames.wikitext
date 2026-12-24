@@ -1,0 +1,82 @@
+{{AfC submission|d|ai|u=Nickyfot|ns=118|decliner=Kisseran|declinets=20261108191109|reason2=corp|ts=20261108151038}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude Opus 5.5 (AI chatbot) to help with formatting the source code and references. The content jas been polished for grammar but not generated with AI.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Nickyfot|Nickyfot]] ([[User talk:Nickyfot|talk]]) 15:10, 8 November 2026 (UTC)}}
+
+----
+
+{{Short description|Video game division of Protostream Ltd}}
+{{Draft topics|internet-culture|video-games}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Use dmy dates|date=November 2026}}
+{{Use British English|date=November 2026}}
+{{Infobox company
+| name             = ProtoGames
+| type             = [[Division (business)|Division]]
+| industry         = [[Video game industry|Video games]]
+| parent           = Protostream Limited<ref name="ch" />
+| hq_location_city = [[Woking]]
+| hq_location_country = England
+| key_people       = Stathis Aposporis (lead developer and designer)<ref name="rogueliker" />
+| products         = ''[[#Band of Brigands|Band of Brigands]]'' (2024)<br />''[[#Spaceborn: Awakening|Spaceborn: Awakening]]'' (2026)
+| website          = {{URL|https://www.protogames.uk/}}
+}}
+
+'''ProtoGames''' is the [[video game]] division of Protostream Limited, a British software company based in [[Woking]], England.<ref name="steam-bob" /><ref name="ch" /> Its lead developer and designer is Stathis Aposporis.<ref name="rogueliker" /> The division is known for the multiplayer turn-based [[dungeon crawl|dungeon crawler]] ''Band of Brigands'' (2024) and the narrative-driven [[Roguelike|roguelite]] ''Spaceborn: Awakening'', scheduled for release on [[Steam (service)|Steam]] in November 2026.<ref name="steam-bob" /><ref name="steam-sb" /> It self-publishes its games for [[Microsoft Windows|Windows]], [[macOS]] and [[Linux]].<ref name="steam-bob" /><ref name="steam-sb" />
+
+== History ==
+Protostream Limited was incorporated in England on 1 August 2019, with its registered office in Woking.<ref name="ch" /> Its registered business activities include ready-made interactive leisure and entertainment software development, alongside business software development and IT consultancy.<ref name="ch" /> The company holds the copyright to ProtoGames' releases.<ref name="steam-bob" />
+
+The division's first release, ''Band of Brigands'', launched on Steam on 25 April 2024.<ref name="steam-bob" /> Aposporis has described ''Band of Brigands'' as his first game as a solo developer.<ref name="rogueliker" />
+
+ProtoGames announced ''Spaceborn: Awakening'' with a 2026 release window.<ref name="bleedingcool" /> Its demo took part in [[Steam Next Fest]] in June 2026.<ref name="boosteroid" /> The game was also featured in Rogue Bots 2026, a curated Steam festival of more than 200 roguelike and roguelite games centred on robots, AI and mechs.<ref name="roguebots" /> In September 2026, the studio released a major demo update and a new gameplay trailer, and confirmed a November 2026 launch on PC.<ref name="rogueliker" /><ref name="techmash" />
+
+== Video games ==
+{| class="wikitable sortable"
+! Year !! Title !! Genre !! Platforms
+|-
+| 2024 || ''Band of Brigands'' || Multiplayer dungeon crawler || Windows, macOS, Linux
+|-
+| 2026 || ''Spaceborn: Awakening'' || Roguelite, bullet heaven || Windows, macOS, Linux
+|}
+
+=== Band of Brigands ===
+''Band of Brigands'' is a multiplayer turn-based, roguelite, deck builder, dungeon crawler for up to four players, released in April 2024.<ref name="steam-bob" /> Players initially cooperate to fight monsters and gain loot, but only one will escape each level.<ref name="steam-bob" /> The game has four available classes: Warrior, Mage, Bard or Rogue.<ref name="steam-bob" />
+
+Dungeon layouts, loot and monster spawns are [[Procedural generation|randomised]] on every run.<ref name="steam-bob" /> The game supports [[cross-platform play|cross-platform multiplayer]] and is optimised for [[Steam Deck]].<ref name="steam-bob" /> The aggregator GameBrain lists a 100% audience score based on 12 reviews.<ref name="gamebrain" />
+
+=== Spaceborn: Awakening ===
+''Spaceborn: Awakening'' is a single-player, narrative-driven [[Bullet hell|bullet-heaven]] roguelite scheduled for release in November 2026.<ref name="steam-sb" /> The player's crew answers a distress signal from a long-silent space station and fights through the Voss Praetor's corrupted army inside it.<ref name="steam-sb" /> Weapons fire automatically, so play centres on movement, positioning and ability timing.<ref name="bleedingcool" />
+
+Story chapters unlock each class's full abilities, and Survival and Endless modes follow the campaign.<ref name="steam-sb" /> Aposporis has described the story as the game's progression system, saying the narrative and the roguelite loop are "one and the same".<ref name="rogueliker" /> A free demo covering the opening chapter is available on Steam.<ref name="steam-demo" />
+
+==== Reception ====
+The demo was reviewed by YouTuber Gohjoe on 4 March 2026, who found its story-driven approach a fresh direction for the survivor-like genre.<ref name="gohjoe" />
+
+== References ==
+{{Reflist|refs=
+<ref name="ch">{{cite web |title=PROTOSTREAM LIMITED overview |url=https://find-and-update.company-information.service.gov.uk/company/12134399 |website=Find and update company information |publisher=[[Companies House]] |access-date=8 November 2026}}</ref>
+<ref name="steam-bob">{{cite web |title=Band of Brigands on Steam |url=https://store.steampowered.com/app/2712920/Band_of_Brigands/ |website=Steam |publisher=Valve Corporation |access-date=8 November 2026}}</ref>
+<ref name="steam-sb">{{cite web |title=Spaceborn Awakening on Steam |url=https://store.steampowered.com/app/3049240/Spaceborn_Awakening/ |website=Steam |publisher=Valve Corporation |access-date=8 November 2026}}</ref>
+<ref name="steam-demo">{{cite web |title=Spaceborn Awakening Demo on Steam |url=https://store.steampowered.com/app/4133320 |website=Steam |publisher=Valve Corporation |access-date=8 November 2026}}</ref>
+<ref name="rogueliker">{{cite web |last=Holmes |first=Mike |title=Spaceborn: Awakening's demo gets a big update + new trailer and release plan revealed |url=https://rogueliker.com/spaceborn-awakening-release-demo-trrailer/ |website=Rogueliker |date=18 September 2026 |access-date=8 November 2026}}</ref>
+<ref name="techmash">{{cite web |title=Cosmic Chaos Unleashed — Spaceborn: Awakening Drops Blistering New Gameplay Trailer! |url=https://techmash.co.uk/2026/09/18/cosmic-chaos-unleashed-spaceborn-awakening-drops-blistering-new-gameplay-trailer/ |website=TECHMASH |date=18 September 2026 |access-date=8 November 2026}}</ref>
+<ref name="bleedingcool">{{cite web |title=Spaceborn: Awakening Announced For 2026 Release |url=https://bleedingcool.com/games/spaceborn-awakening-announced-for-2026-release |website=[[Bleeding Cool]] |access-date=8 November 2026}}</ref>
+<ref name="boosteroid">{{cite web |title=Try Next Fest June 2026 Game Demos on Boosteroid |url=https://boosteroid.com/blog/?p=9003 |website=Boosteroid |access-date=8 November 2026}}</ref>
+<ref name="gamebrain">{{cite web |title=Band of Brigands |url=https://gamebrain.co/game/band-of-brigands |website=GameBrain |access-date=8 November 2026}}</ref>
+<ref name="gohjoe">{{cite AV media |people=Gohjoe |date=4 March 2026 |title=Becoming a COSMIC GOD in this New Story Heavy Action Roguelite! - Spaceborn |medium=Video |url=https://www.youtube.com/watch?v=MpFdfxC7F5Y |publisher=YouTube |access-date=8 November 2026}}</ref>
+<ref name="roguebots">{{cite web |title=Don't Mind the Robots - Rogue Bots 2026 Festival |url=https://store.steampowered.com/news/app/3656070/view/515236085341619268 |website=Steam |publisher=Valve Corporation |date=2 March 2026 |access-date=8 November 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://www.protogames.uk/}}
+* [https://store.steampowered.com/app/2712920/Band_of_Brigands/ ''Band of Brigands''] on Steam
+* [https://store.steampowered.com/app/3049240/Spaceborn_Awakening/ ''Spaceborn: Awakening''] on Steam
+
+[[:Category:Video game companies of the United Kingdom]]
+[[:Category:Video game development companies]]
+[[:Category:Video game publishers]]
+[[:Category:Indie video game developers]]
+[[:Category:Companies based in Woking]]

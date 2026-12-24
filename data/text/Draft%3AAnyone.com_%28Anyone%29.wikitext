@@ -1,0 +1,48 @@
+{{AfC submission|d|corp|u=James at Anyone|ns=118|decliner=MSK|declinets=20261212032838|ts=20261211145716}} <!-- Do not remove this line! -->
+{{AfC submission|d|nn|u=AnyoneHomes|ns=118|decliner=ChrysGalley|declinets=20261210172930|small=yes|ts=20261210164512}} <!-- Do not remove this line! -->
+{{AfC submission|d|adv|u=AnyoneHomes|ns=118|decliner=RangersRus|declinets=20261210155414|small=yes|ts=20261210154215}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Thank you for improving the draft, and I can see that it is more encyclopedic. However I don't think there is sufficient sourcing - at this stage - to show notability. Why is this platform of note? Under Wikipedia's policies and guidelines that is shown via reliable independent sources covering the site at length. Some source here are from anyone.com - that's OK to prove particular facts, but won't help with the notability issue. That leaves The Negotiator, Inman and Real Estate News. None of them come across as truly independent pieces of journalism, indeed they read more like PR pieces with clear signs of company assistance / interviews / photos in the pieces. What we ideally want is are (e.g.) reliable newspaper sources giving a truly independent profile, rather than industry publications giving PR style coverage. So at this stage more work is needed. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 17:29, 10 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used Grammarly for a grammar check and to remove/prevent typos.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:AnyoneHomes|AnyoneHomes]] ([[User talk:AnyoneHomes|talk]]) 15:42, 10 December 2026 (UTC)}}
+
+----
+{{Short description|Real estate technology company}}
+{{Draft topics|internet-culture|software|technology}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name                  = Anyone
+| founder               = Reza Sardeha
+| headquarters_location = Amsterdam, Netherlands
+| industry              = Real estate technology
+| website               = {{URL|https://anyone.com}}
+}}
+
+'''Anyone''', also known as '''Anyone.com''', is a real estate technology company founded by Reza Sardeha. It operates an international platform that combines property listings with tools for managing viewings, communication, offers and transaction documents.<ref name="negotiator">{{cite web |last=Lewis |first=Nigel |title=Home buying and selling platform launches in UK and nine other countries |url=https://thenegotiator.co.uk/news/products-services-news/home-buying-and-selling-platform-launches-in-uk-and-nine-other-countries/ |website=The Negotiator |date=30 April 2025 |access-date=11 December 2026}}</ref><ref name="inman">{{cite news |last=Rowe |first=Craig C. |title=Anyone.com promises 1st fully digital home sale |url=https://www.inman.com/2025/04/30/anyone-com-promises-1st-fully-digital-home-sale/ |work=Inman |date=30 April 2025 |access-date=11 December 2026}}</ref><ref name="keycrew">{{cite web |last=Marcinuk |first=Steve |title=From Domain Names to Real Estate: How Anyone.com is Building the 'Uber of Property Transactions' |url=https://keycrew.co/journal/from-domain-names-to-real-estate-how-anyone-com-is-building-the-uber-of-property-transactions/ |website=KeyCrew |date=26 June 2025 |access-date=11 December 2026}}</ref>
+
+Anyone launched its platform in 2025. It serves buyers, sellers and real estate agents, and allows homeowners to list a property independently or work with an agent.<ref name="negotiator" /><ref name="inman" /><ref name="listing">{{cite web |title=List your property as a home owner (FSBO) |url=https://help.anyone.com/en/articles/10952168-list-your-property-as-a-home-owner-fsbo |website=Anyone Help Center |access-date=11 December 2026}}</ref>
+
+== History ==
+
+Before founding Anyone, Reza Sardeha founded Undeveloped.com, a domain-name marketplace that became Dan.com.<ref name="domaininvesting">{{cite web |last=Silver |first=Elliot |title=Anyone.com Domain Name was Acquired for $400k |url=https://domaininvesting.com/anyone-com-domain-name-was-acquired-for-400k/ |website=DomainInvesting.com |date=1 May 2025 |access-date=11 December 2026}}</ref><ref name="danfunding">{{cite news |last=Allemann |first=Andrew |title=DAN.com domain name platform raises series A funding |url=https://domainnamewire.com/2020/02/07/dan-com-domain-name-platform-raises-series-a-funding/ |work=Domain Name Wire |date=7 February 2020 |access-date=11 December 2026}}</ref>
+
+In June 2022, GoDaddy announced an agreement to acquire Dan.com. The acquisition was completed in July 2022.<ref name="godaddy">{{cite press release |title=GoDaddy Acquires Dan.com |url=https://aboutus.godaddy.net/newsroom/company-news/news-details/2022/GoDaddy-Acquires-Dan/default.aspx |publisher=GoDaddy |date=28 June 2022 |access-date=11 December 2026}}</ref><ref name="godaddyannual">{{cite web |title=GoDaddy Inc. 2022 Annual Report |url=https://www.sec.gov/Archives/edgar/data/1609711/000160971123000031/gddy-20221231.htm |publisher=U.S. Securities and Exchange Commission |access-date=11 December 2026}}</ref>
+
+In 2025, Anyone was a finalist in the Company of the Year and Most Innovative Client Experience Solution categories at the Inman Innovator Awards.<ref name="inmanawards2025">{{cite web |title=2025 Inman Innovator Awards |url=https://www.inman.com/inman-innovator-awards-2025/ |website=Inman |access-date=11 December 2026}}</ref> In 2026, Inman listed Sardeha among its Future Leaders in Real Estate in the Technology and Data category.<ref name="inmanleaders2026">{{cite web |title=The 2026 Inman Future Leaders in Real Estate |url=https://www.inman.com/future-leaders-of-real-estate-awards/ |website=Inman |access-date=11 December 2026}}</ref>
+
+== Operations ==
+
+Anyone operates a digital real estate platform for buyers, sellers and agents. The platform includes property listings and tools for communication, viewing appointments, offers and transaction documents. Homeowners can sell independently or work with a real estate agent.<ref name="keycrew" /><ref name="listing" /><ref name="fsbo">{{cite web |title=What is FSBO and how can I sell my home myself? |url=https://help.anyone.com/en/articles/16666853-what-is-fsbo-and-how-can-i-sell-my-home-myself |website=Anyone Help Center |access-date=11 December 2026}}</ref>
+
+Anyone also offers an agent-matching service based on agent-performance data.<ref name="negotiator" /><ref name="marketplaces">{{cite web |last=Keith |first=Edmund |title=10 Questions with Reza Sardeha, Founder of Anyone.com |url=https://www.onlinemarketplaces.com/articles/10-questions-with-reza-sardeha-founder-of-anyone-com/ |website=Online Marketplaces |date=14 May 2025 |access-date=11 December 2026}}</ref><ref name="findagent">{{cite web |title=Find the best real estate agents near you |url=https://anyone.com/find-agent |website=Anyone.com |access-date=11 December 2026}}</ref>
+
+In April 2026, Anyone introduced off-market property data for real estate agents and brokerages.<ref name="realestatenews">{{cite news |title=Zillow's 'Buzz' sheds light on user engagement; Side enhances app |url=https://www.realestatenews.com/2026/04/16/zillows-buzz-sheds-light-on-user-engagement-side-enhances-app |work=Real Estate News |date=16 April 2026 |access-date=11 December 2026}}</ref>
+
+== References ==
+
+{{reflist}}
+
+== External links ==
+
+* {{official website|https://anyone.com}}

@@ -1,0 +1,58 @@
+{{AfC submission|d|ai|u=Luckt23|ns=118|decliner=Kisseran|declinets=20261216195742|ts=20261215224427}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Luckt23|ns=118|decliner=Gurkubondinn|declinets=20261215215439|small=yes|ts=20261215215252}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Grok Bot helped prepare and tighten the draft and identify sources. The transcript is not included.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Luckt23|Luckt23]] ([[User talk:Luckt23|talk]]) 21:52, 15 December 2026 (UTC)}}
+
+----
+{{Short description|American software company}}
+{{Draft topics|software|business-and-economics|computing|technology}}
+{{AfC topic|org}}
+
+{{AI-generated|reason=[[Special:Diff/1391756200]]|date=December 2026}}
+
+{{Draft article}}
+{{Infobox company
+| name = Conifer
+| industry = Artificial intelligence software
+| founded = 2026
+| founders = {{ubl|Charles Muehlberger|Yavuz Inan|Michael Jeffords}}
+| hq_location = Princeton, New Jersey
+| products = {{ubl|Conifer Gateway|Router|Juniper|Parallax}}
+| website = {{URL|https://conifer.build}}
+}}
+
+'''Conifer''' is an American software company that develops tools for routing requests between artificial intelligence models. It took part in [[Y Combinator]]'s Summer 2026 batch.<ref name="bi">{{cite news |last1=Bharade |first1=Aditi |last2=Chandonnet |first2=Henry |title=Meet the coaches, measurers, and builders carving out a slice of the AI cost-saving business |url=https://www.businessinsider.com/ai-cost-saving-businesses-startups-roi-2026-7 |work=Business Insider |date=2026-08-03 |access-date=2026-12-15}}</ref><ref name="yc">{{cite web |title=Conifer: Intelligent decisions for critical AI operations |url=https://www.ycombinator.com/companies/conifer |website=Y Combinator |access-date=2026-12-15}}</ref> Its products include a gateway that gives access to models from multiple providers through one API, a router that selects a model for each request, and Parallax, which reviews sessions of AI coding agents.<ref name="fl2">{{cite news |title=Conifer launches AI router to cut token costs by 70% |url=https://www.founderland.ai/articles/conifer-launches-ai-router-to-cut-token-costs-by-70-mudyjv2z |work=Founderland |date=2026-09-23 |access-date=2026-12-15}}</ref><ref name="parallax">{{cite web |title=Parallax: review of coding agent work |url=https://www.conifer.build/docs/parallax/ |website=Conifer Docs |access-date=2026-12-15}}</ref>
+
+'''Conifer''' ('''Conifer Solutions, Inc.''') is an American software company that develops tools for routing requests to artificial intelligence models. It took part in [[Y Combinator]]'s Summer 2026 batch.<ref name="yc">{{cite web |url=https://www.ycombinator.com/companies/conifer |title=Conifer: Intelligent decisions for critical AI operations |website=Y Combinator |access-date=2026-12-15}}</ref><ref name="bi" /> The company initially presented its product as a local-first system that ran open-source models on users' own hardware. By late 2026 it described itself as a provider of a multi-provider gateway, a model router and Parallax, a tool that reviews the sessions of AI coding agents.<ref name="launch">{{cite web |url=https://www.ycombinator.com/launches/RY1-conifer-local-first-least-cost-routing-system |title=Launch YC: Conifer: Local-first least cost routing system |last=Jeffords |first=Michael |website=Y Combinator |access-date=2026-12-15}}</ref><ref name="yc" /><ref name="parallax" />
+
+== History ==
+Conifer was founded in May 2026 and was incorporated in Delaware as Conifer Solutions, Inc. on May 27, 2026.<ref name="exa">{{cite web |url=https://exa.ai/library/legal/entity/pvwytbyxbyl |title=CONIFER SOLUTIONS, INC. |website=Exa (corporate registry data from OpenCorporates) |access-date=2026-12-15}}</ref> Y Combinator lists the company's location as Princeton, New Jersey.<ref name="yc" />
+
+The team consists of Charles Muehlberger, Yavuz Inan, Michael Jeffords, and Loc Tran. Muehlberger, a Princeton University student, took a gap year to work on the startup.<ref name="ent">{{cite news |url=https://www.entrepreneur.com/business-news/elite-students-are-pursuing-startup-dreams-this-summer |title=Elite Students Are Turning Away From Cushy Jobs in Finance, Tech and Consulting. Here's the Unexpected Route They're Taking Instead. |last=Shibu |first=Sherin |work=Entrepreneur |date=2026-07-07 |access-date=2026-12-15}}</ref> In the summer of 2026, Conifer was one of the teams in the first cohort of TekTrek, a startup program for undergraduates, where it was listed with Muehlberger and Akachukwu Egbosimba as its Princeton founders.<ref name="tektrek">{{cite web |url=https://tektrek.com/showcase/cohort1 |title=Cohort One |website=TekTrek |access-date=2026-12-15}}</ref>
+
+In July 2026, ''[[The Wall Street Journal]]'' featured Muehlberger in an article about college students who skipped summer internships to start companies in San Francisco. It described his startup, without naming it, as aiming to bring open-source models offline and onto local devices.<ref name="wsj">{{cite news |url=https://www.wsj.com/tech/ai/forget-wall-street-elite-students-are-spending-their-summers-on-startup-dreams-e7191994 |title=Forget Wall Street. Elite Students Are Spending Their Summers on Startup Dreams. |last=Li |first=Tina |work=The Wall Street Journal |date=2026-07-05 |access-date=2026-12-15}}</ref> ''[[Entrepreneur (magazine)|Entrepreneur]]'' reported on the same trend, named the startup as Conifer, and said it sought to bring open-source AI models offline and make them locally available on devices.<ref name="ent" />
+
+Also in July 2026, Conifer released Juniper, a desktop application that the company described as its consumer-facing product. Juniper sent each request first to models running on the user's own hardware, then to a lower-cost cloud model, and finally to a frontier model, and offered a local-only mode for sensitive data. The company said it had written its local inference engine in Rust.<ref name="juniper">{{cite web |url=https://www.linkedin.com/posts/coniferbuild_juniper-is-live-stop-paying-cloud-prices-activity-7483295598495064064-53ii |title=Juniper: Route AI Queries to Your Hardware for Free |website=LinkedIn |publisher=Conifer (YC S26) |date=2026-07-15 |access-date=2026-12-15}}</ref><ref name="launch" /> In August 2026, ''[[Business Insider]]'' included Conifer in an article on companies that help businesses reduce spending on AI. It reported that the product would break queries into pieces and send the pieces to different models, including local ones, and quoted Muehlberger and Jeffords.<ref name="bi" />
+
+In October 2026, Conifer released Parallax and listed it on [[Product Hunt]].<ref name="parallaxli">{{cite web |url=https://www.linkedin.com/posts/coniferbuild_parallax-run-every-coding-agent-side-by-activity-7516898426962415620-l3pV |title=We're excited to announce we are launching Parallax! |website=LinkedIn |publisher=Conifer (YC S26) |date=2026-10-16 |access-date=2026-12-15}}</ref><ref name="ph">{{cite web |url=https://www.producthunt.com/products/parallax-5 |title=Parallax: Every coding agent you run, in one place. |website=Product Hunt |access-date=2026-12-15}}</ref> According to Conifer's documentation, Parallax records the sessions of AI coding agents and, after a session ends, has models from other labs review what the agent did against what the user asked and what the agent claimed.<ref name="parallax" /> By December 2026, Y Combinator's profile described Conifer as building "the decision layer between agents and the people in charge". It said the company's gateway gave access to more than 240 models from 28 providers through one key, that its router chose a model for each request by weighing the task against its cost, and that Parallax reviewed the code that agents write.<ref name="yc" />
+
+== References ==
+{{reflist}}
+
+== Products ==
+According to ''Business Insider'', Conifer's product was designed to break queries into pieces and send the pieces to different models, including models run locally.<ref name="bi" />
+
+'''Conifer Gateway''' provides a single API, compatible with OpenAI and Anthropic client libraries, for models from multiple providers.<ref name="fl2" /> The '''router''' selects a model for each request. Founderland reported that it tries open-weights models on the user's own hardware first, then lower-cost cloud models, and uses frontier models only when needed.<ref name="fl2" /><ref name="fl1">{{cite news |title=YC's Conifer Cuts AI Costs 80% With Local-First Routing System |url=https://www.founderland.ai/articles/ycs-conifer-cuts-ai-costs-80-with-local-first-routing-system-mslzu70d |work=Founderland |date=2026-08-09 |access-date=2026-12-15}}</ref>
+
+'''Juniper''' is a desktop application for running models locally. It was released for macOS, and a command-line tool was released for Mac, Windows and Linux.<ref name="fl2" />
+
+'''Parallax''' records sessions of AI coding agents and has models from other labs review them after the session ends. The reviewers compare what the agent did with what the user asked for and what the agent claimed, and each finding cites the session events it is based on.<ref name="parallax" />
+
+== References ==
+{{reflist}}
+
+[[:Category:Artificial intelligence companies]]
+[[:Category:Software companies of the United States]]
+[[:Category:Companies based in Princeton, New Jersey]]
+[[:Category:Software companies established in 2026]]
+[[:Category:Y Combinator companies]]

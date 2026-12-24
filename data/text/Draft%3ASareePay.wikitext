@@ -1,0 +1,62 @@
+{{AfC submission|d|v|u=Khalilharthy|ns=118|decliner=DoubleGrazing|declinets=20261216153016|reason2=corp|ts=20261216145233}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Drafted with the help of Claude (Anthropic) from sources I collected; I checked every claim against the cited sources and edited the text myself.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Khalilharthy|Khalilharthy]] ([[User talk:Khalilharthy|talk]]) 14:52, 16 December 2026 (UTC)}}
+
+----
+{{Short description|Financial technology company}}
+{{Draft topics|internet-culture|media|business-and-economics}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = SareePay
+| type = Private
+| industry = [[Financial technology]]
+| founded = 2026<ref name="linkedin">{{Cite web |title=Smart Automated Remittance Electronic Ecosystem FZCO – SareePay: About |url=https://www.linkedin.com/company/sareepay/about/ |website=LinkedIn}}</ref>
+| founder = Ahmed Sulaiman Abu Mustafa<ref name="ceo-article">{{Cite web |last=Sulaiman |first=Ahmed |title=For Seventy Years, We Built the Roads Money Travels – Now the Race Is to Build the Intelligence That Manages Them |url=https://www.linkedin.com/pulse/seventy-years-we-built-roads-money-travels-now-race-build-sulaiman-pt4gf/ |website=LinkedIn |date=24 August 2026}}</ref>
+| headquarters_location = [[Dubai]], United Arab Emirates
+| key_people = Ahmed Sulaiman Abu Mustafa (CEO)<br />Saifudeen Abu Mustafa (COO)<br />Abdul Malik Ahmed (CGO)<br />Suhail Abumustafa (CCSO)<br />Mohammed AbdelWahhab (CLO)<br />Mohammed Haddadi (CRLO)<br />Tito Guevara (CSO and head of R&D)
+| num_employees = 11–50<ref name="linkedin" />
+| website = {{URL|https://sareepay.com/en|sareepay.com}}
+}}
+
+'''SareePay''' is a [[financial technology]] startup based in [[Dubai]], United Arab Emirates, offering financial facilitation and international remittance services.<ref name="mubasher">{{Cite web |last=Ismail |first=Ghada |title=SareePay officially launches its operations at Money20/20 Middle East 2026 |url=https://www.sharikatmubasher.com/media-hub/news/21574851/sareepay-officially-launches-its-operations-at-money20-20-middle-east-2026?lang=en |website=Sharikat Mubasher |date=16 September 2026}}</ref><ref name="mubasher-ar">{{Cite web |last=Ibrahim |first=Shaimaa |title=SareePay تعلن إطلاقها الرسمي خلال فعاليات موني 20/20 الشرق الأوسط |trans-title=SareePay announces its official launch during Money20/20 Middle East |url=https://www.sharikatmubasher.com/media-hub/news/21574837/sareepay-20-20- |website=Sharikat Mubasher |date=16 September 2026 |language=ar}}</ref> The company says it is not a bank, and that banking services are provided by licensed financial partners.<ref name="appstore">{{Cite web |title=SareePay |url=https://apps.apple.com/sa/app/sareepay/id6759468459 |website=App Store}}</ref> SareePay was founded by Ahmed Sulaiman Abu Mustafa<ref name="ceo-article" /> and officially launched at [[Money20/20]] Middle East in [[Riyadh]] in September 2026.<ref name="mubasher" /><ref name="alyaum">{{Cite web |title=SareePay من الرياض: مستقبل الخدمات المالية يبدأ بتكاملها |trans-title=SareePay from Riyadh: The future of financial services begins with integration |url=https://www.alyaum.com/articles/6683776/ |website=Al Yaum |date=23 September 2026 |language=ar}}</ref>
+
+== History ==
+The SareePay trademark was filed in the United Arab Emirates in February 2026 and registered in April 2026.<ref name="trademark">{{Cite web |title=SareePay – UAE trademark 474211 |url=https://www.trademarkshub.com/uae-trademark/474211-sareepay |website=TrademarksHub}}</ref>
+
+Before founding SareePay, Ahmed Sulaiman Abu Mustafa worked for nearly two decades in industrial automation and project management in Saudi Arabia, with roles at [[Emerson Electric|Emerson]], [[Saudi Aramco]], [[Invensys]] and [[Honeywell]].<ref name="ceo-li">{{Cite web |title=Ahmed Sulaiman |url=https://www.linkedin.com/in/ahmed-sulaiman-974573385/ |website=LinkedIn}}</ref> In an August 2026 article describing the company's vision, he wrote: "For seventy years, we built the roads money travels — now the race is to build the intelligence that manages them", presenting SareePay as a coordination layer between users and financial infrastructure.<ref name="ceo-article" />
+
+Co-founder Saifudeen Abu Mustafa has served as the company's chief operating officer since its founding. He was involved in building SareePay's early operations and oversees operations across the company's AI and digital platform. He studied at [[Brunel University London]] and is based in the United Kingdom.<ref name="saif-li">{{Cite web |title=Saifudeen Abu Mustafa |url=https://www.linkedin.com/in/saifudeen-abu-mustafa-8ba63517b/ |website=LinkedIn}}</ref>
+
+=== Launch at Money20/20 Middle East ===
+SareePay exhibited at the second edition of Money20/20 Middle East, held from 14 to 16 September 2026 at the Riyadh Exhibition & Convention Centre in [[Malham]],<ref name="zawya">{{Cite web |title=Money20/20 Middle East returns to Riyadh as global fintech leaders gather to shape the future of finance |url=https://www.zawya.com/en/press-release/events-conferences/money2020-middle-east-returns-to-riyadh-as-global-fintech-leaders-gather-to-shape-the-future-of-finance-428155 |website=Zawya}}</ref><ref name="m2020">{{Cite web |title=SareePay |url=https://money2020middleeast.com/sareepay |website=Money20/20 Middle East}}</ref> and commercially launched its platform there on 15 September 2026.<ref name="alyaum" />
+
+Speaking to ''Sharikat Mubasher'' at the event, chief growth officer Abdul Malik Ahmed said the company had developed an AI-based program to support its services and speed up transactions. He said its participation had produced more than 45 confirmed cooperation opportunities.<ref name="mubasher" /><ref name="mubasher-ar" /> According to figures published by the company, SareePay had by then facilitated more than 5,000 transactions worth over US$1.5 million in more than 25 countries.<ref name="mubasher" /><ref name="site">{{Cite web |title=SareePay – Your money, ready for the world |url=https://sareepay.com/en |website=SareePay}}</ref> Tito Guevara, the company's chief strategy officer and head of research and development, also represented SareePay at the event.<ref name="gulfmag">{{Cite web |last=Daudi |first=Burhanuddin |title=Tito Guevara Is Connecting Global Finance Through Bold Innovation |url=https://gulfmagazine.co/tito-guevara-connecting-global-finance/ |website=Gulf Magazine |date=7 October 2026}}</ref>
+
+== Services ==
+SareePay lets businesses receive international payments, hold balances in supported currencies including US dollars, euros and [[USD Coin|USDC]], and pay overseas suppliers or contractors through [[Automated Clearing House|ACH]], [[wire transfer]] and [[Single Euro Payments Area|SEPA]].<ref name="site" /><ref name="appstore" /> Eligible customers can also use a virtual [[Visa Inc.|Visa]] card.<ref name="site" />
+
+== Partners ==
+SareePay works with financial service providers including [[Bridge (company)|Bridge]] and [[Circle Internet Group|Circle]], the issuer of USDC.<ref name="site" />
+
+== Corporate affairs ==
+SareePay is operated by ''Smart Automated Remittance Electronic Ecosystem FZCO'', a company registered in the United Arab Emirates and based at the [[Dubai Multi Commodities Centre|DMCC]] Business Centre in Dubai.<ref name="terms">{{Cite web |title=Terms of Service |url=https://sareepay.com/en/terms |website=SareePay}}</ref>
+
+== Leadership ==
+* Ahmed Sulaiman Abu Mustafa – founder and chief executive officer<ref name="ceo-article" /><ref name="alyaum" />
+* Saifudeen Abu Mustafa – co-founder and chief operating officer<ref name="saif-li" />
+* Abdul Malik Ahmed – chief growth officer<ref name="mubasher" /><ref name="mubasher-ar" />
+* Suhail Abumustafa – chief corporate services officer<ref name="suhail-li">{{Cite web |title=Suhail Abumustafa |url=https://www.linkedin.com/in/suhail-abumustafa-24472754/ |website=LinkedIn}}</ref>
+* Mohammed AbdelWahhab – chief legal officer<ref name="abdelwahhab-li">{{Cite web |title=Mohammed AbdelWahhab |url=https://www.linkedin.com/in/mohammed-abdelwahhab-407855436/ |website=LinkedIn}}</ref>
+* Mohammed Haddadi – chief regulatory and licensing officer<ref name="haddadi-li">{{Cite web |title=Dr MBH Hadaddi |url=https://www.linkedin.com/in/dr-mbh-hadaddi-b3a68253/ |website=LinkedIn}}</ref>
+* Tito Guevara – co-founder, chief strategy officer and head of research and development<ref name="gulfmag" />
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://sareepay.com/en}}
+
+[[:Category:Financial technology companies]]
+[[:Category:Companies based in Dubai]]
+[[:Category:Financial services companies established in 2026]]

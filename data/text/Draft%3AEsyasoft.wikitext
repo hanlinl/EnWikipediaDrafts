@@ -1,0 +1,91 @@
+{{AfC submission|d|corp|u=Jaseel-Writes|ns=118|decliner=Stuartyeates|declinets=20261201090606|ts=20261130124805}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Too many press releases and recycled press releases. [[User:Stuartyeates|Stuartyeates]] ([[User talk:Stuartyeates|talk]]) 09:06, 1 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiWe prepared the draft using independent news coverage, published reports, and factual details from the company's website. 
+ChatGPT was used only during the drafting process to help organize section structure, compare how sources covered milestones, and refine wording for clarity and neutrality. 
+All article prose, dates, figures, and citations were reviewed and verified manually against the cited sources through multiple editorial passes to remove promotional language and ensure accuracy. 
+A single shareable chat transcript is not available, as the work took place across multiple working sessions.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Jaseel-Writes|Jaseel-Writes]] ([[User talk:Jaseel-Writes|talk]]) 12:48, 30 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Jaseel-Writes|Jaseel-Writes]] ([[User talk:Jaseel-Writes|talk]]) 12:37, 30 November 2026 (UTC)}}
+
+----
+{{Short description|Emirati energy technology company}}
+{{Draft topics|business-and-economics|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Use dmy dates|date=November 2026}}
+{{Use British English|date=November 2026}}
+{{Infobox company
+| name = Esyasoft
+| type = [[Privately held company|Private]]
+| industry = Energy technology
+| founded = {{start date and age|2014}}, [[Bengaluru]], India
+| founder = Bipin Chandra
+| hq_location_country = United Arab Emirates
+| key_people = Bipin Chandra (founder)
+| products = {{plainlist|
+* [[Smart meter]]s
+* Utility software
+* [[Battery energy storage system]]s
+* Software analytics and AI
+* Energy-as-a-Service
+* E-mobility
+}}
+| subsid = {{plainlist|
+* [[Good Energy|Good Energy Group]]
+* Engage Consulting
+* Float
+* CyanConnode
+* Correla
+* Vision Metering
+}}
+| website = {{URL|https://esyasoft.com}}
+}}
+'''Esyasoft''' is an energy technology company based in the United Arab Emirates. It develops [[smart meter|smart metering]] systems and software for electricity and gas utilities, and is involved in battery energy storage and electric mobility.<ref name="g25">{{cite news |last=Jolly |first=Jasper |date=27 January 2025 |title=Good Energy agrees near-£100m takeover by UAE-linked firm |work=The Guardian |url=https://www.theguardian.com/business/2025/jan/27/good-energy-takeover-uae-esyasoft |access-date=23 November 2026}}</ref><ref name="agbi25">{{cite news |last=Halligan |first=Neil |date=28 January 2025 |title=UAE's Esyasoft to buy UK provider Good Energy |work=AGBI |url=https://www.agbi.com/energy/2025/01/uaes-esyasoft-to-buy-uk-provider-good-energy/ |access-date=23 November 2026}}</ref><ref name="tbd">{{cite news |last=Hollinshead |first=Ellie |date=8 September 2026 |title=Energy tech firm sold to global group in NorthEdge Fund III exit |work=TheBusinessDesk.com |url=https://www.thebusinessdesk.com/westmidlands/news/2116625-energy-tech-firm-sold-to-global-group-in-northedge-fund-iii-exit |access-date=23 November 2026}}</ref><ref name="ot" /> The company was founded in [[Bengaluru]], India, in 2014 by Bipin Chandra. It later expanded into the Middle East, Azerbaijan, Europe, the United Kingdom and the United States. [[International Holding Company]] (IHC), an Abu Dhabi investment group, holds an interest in Esyasoft through its subsidiary Sirius International Holding.<ref name="agbi25" /><ref name="gerns">{{cite press release |date=27 January 2025 |title=Recommended Cash Acquisition of Good Energy Group |publisher=Good Energy Group plc |url=https://goodenergy2018corp.q4web.com/ir-iframe/regulatory-news/regulatory-news-details/2025/Recommended-Cash-Acquisition-of-Good-Energy-Group/default.aspx |access-date=30 November 2026}}</ref>
+
+== History ==
+
+=== Founding and early growth ===
+
+Bipin Chandra founded Esyasoft in Bengaluru in 2014 and, {{as of|2026|lc=y}}, remains its group chief executive.<ref name="story">{{cite web |title=Our Story |publisher=Esyasoft |url=https://esyasoft.com/our-story |access-date=23 November 2026}}</ref><ref name="gerns" /> According to the company's published history, it delivered its first [[smart grid]] project in India in 2015 and began working in other markets in 2018. It established a presence in the United Arab Emirates in 2019, followed by the formation of Esyasoft Holdings in 2020, alongside investment from IHC.<ref name="story" />
+
+The company states that it delivered an advanced metering infrastructure programme across five emirates in 2021. In 2023, it established operations in Azerbaijan to support utility projects in the wider [[Commonwealth of Independent States]] region.<ref name="story" />
+
+In January 2026, ''Utilities Middle East'' reported that the [[World Economic Forum]] had recognised Esyasoft as a [[Unicorn (finance)|unicorn]], a company valued at more than US$1&nbsp;billion.<ref name="unicorn">{{cite news |last=Watts |first=Nora |date=21 January 2026 |title=WEF recognises Abu Dhabi-based Esyasoft as UAE's third unicorn |work=Utilities Middle East |url=https://www.utilities-me.com/news/wef-abu-dhabi-esyasoft-unicorn |access-date=23 November 2026}}</ref>
+
+=== Expansion into Europe and the United Kingdom ===
+
+In August 2024, Esyasoft said it had bought a majority stake in Float, a Dutch [[Internet of things]] company, as part of a move into smart water technology.<ref name="float">{{cite press release |date=12 August 2024 |title=Esyasoft Holding Acquires 70% Stake in Dutch IoT Innovator Float |publisher=Esyasoft |url=https://esyasoft.com/news/esyasoft-holding-acquires-70-stake-in-dutch-iot-innovator-float-expanding |access-date=23 November 2026}}</ref> The group also acquired the British utilities consultancy Engage Consulting in 2024.<ref name="tbd" />
+
+In October 2024, [[Good Energy|Good Energy Group]], a British renewable electricity supplier then listed on London's [[Alternative Investment Market]], disclosed that it had received a takeover approach from Esyasoft.<ref name="g24">{{cite news |last=Simpson |first=Jack |date=28 October 2024 |title=Good Energy receives takeover approach from UAE-linked firm |work=The Guardian |url=https://www.theguardian.com/business/2024/oct/28/good-energy-takeover-approach-renewable-energy-esyasoft |access-date=23 November 2026}}</ref><ref name="g25" /> Good Energy supplied about 245,000 homes and businesses at the time.<ref name="g25" /> The [[High Court of Justice|High Court]] sanctioned the takeover in April 2025.<ref name="court">{{cite news |date=7 April 2025 |title=Good Energy takeover by Esyasoft sanctioned by court |work=Alliance News |via=MarketScreener |url=https://www.marketscreener.com/quote/stock/GOOD-ENERGY-GROUP-PLC-11146125/news/Good-Energy-takeover-by-Esyasoft-sanctioned-by-court-49547853/ |access-date=23 November 2026}}</ref>
+
+The transaction also gave Esyasoft an indirect investment in Zapmap, an electric vehicle charging app in which Good Energy held a stake.<ref name="gerns" />
+
+Esyasoft's takeover of CyanConnode, a British smart meter communications company, took effect in September 2026.<ref name="eff">{{cite press release |date=14 September 2026 |title=Scheme Effective |publisher=CyanConnode Holdings plc |via=Investegate |url=https://www.investegate.co.uk/announcement/rns/cyanconnode-holdings--cyan/scheme-effective/9770657 |access-date=23 November 2026}}</ref><ref name="techrevolt">{{cite news |last=Gamal |first=Nermeen |date=27 November 2026 |title=UAE's Esyasoft Targets Next-Generation Smart Grids With CyanConnode Acquisition |work=Tech Revolt |url=https://www.techrevolt.org/articles/uae-s-esyasoft-targets-next-generation-smart-grids-with-cyanconnode-acquisition |access-date=30 November 2026}}</ref> That month Esyasoft also bought Correla, a [[Solihull]] energy data and services firm, from the private equity investor NorthEdge.<ref name="tbd" />
+
+=== Expansion into the United States ===
+
+In May 2026, Esyasoft acquired Vision Metering, a meter company in [[York, South Carolina]], along with the old Ross Cannon Mill it had occupied since 2001. According to ''The Herald'', Vision Metering's chief executive said the mill would become Esyasoft's North American headquarters.<ref name="herald">{{cite news |last=Marks |first=John |date=20 May 2026 |title=Dubai energy firm buys historic York mill site and company |work=The Herald |url=https://www.heraldonline.com/news/business/article315814513.html |access-date=30 November 2026}}</ref> Esyasoft has separately named Washington, D.C., as the location of its US head office.<ref name="usexp">{{cite press release |date=29 April 2026 |title=Esyasoft Expands Operations into the United States |publisher=Esyasoft |url=https://esyasoft.com/news/esyasoft-expands-operations-into-the-united-states |access-date=30 November 2026}}</ref>
+
+== Operations ==
+
+Esyasoft develops smart metering systems, [[meter data management]] software and analytics for utilities, and its activities also include battery energy storage, energy-as-a-service and electric mobility.<ref name="tbd" /> [[Gartner]]'s January 2023 ''Market Guide for Meter Data Management Systems'' listed Esyasoft among 19 representative vendors in the market and included a profile of its MDMS product.<ref name="gartner">{{cite report |last=Jones |first=Lloyd |last2=Sumic |first2=Zarko |date=24 January 2023 |title=Market Guide for Meter Data Management Systems |publisher=Gartner |id=G00763735 |page=17}}</ref>
+
+In January 2025, ''AGBI'' reported that Esyasoft's smart meter platform served more than 25&nbsp;million consumers.<ref name="agbi25" /> Through Good Energy, the group also supplies renewable electricity in the United Kingdom.<ref name="g25" />
+
+In July 2025, Esyasoft signed a US$480&nbsp;million contract with Azerigaz, a subsidiary of Azerbaijan's state energy company [[SOCAR]], to build a smart gas network. The contract followed a cooperation agreement made during the [[2024 United Nations Climate Change Conference|COP29]] climate conference in Baku. It covers about 2.5&nbsp;million smart meters and a control centre over a period of about 14 years.<ref name="ot">{{cite news |last=Sailo |first=Robert |date=18 July 2025 |title=Azerigaz and Esyasoft sign $480m Smart Gas Network contract |work=Offshore Technology |url=https://www.offshore-technology.com/news/azerigaz-and-esyasoft-sign-480m-smart-gas-network-contract/ |access-date=23 November 2026}}</ref>
+
+In July 2026, Esyasoft announced an agreement with [[Tesla, Inc.|Tesla]] under which the two companies plan to develop more than 15&nbsp;GWh of [[battery energy storage system|battery energy storage]] in the United Kingdom, Western Europe, the Gulf states and India.<ref name="meed">{{cite news |last=Foreman |first=Colin |date=7 July 2026 |title=IHC's Esyasoft partners Tesla for battery storage |work=MEED |url=https://www.meed.com/ihcs-esyasoft-partners-tesla-on-storage |access-date=23 November 2026}}</ref><ref name="ume">{{cite news |last=Watts |first=Nora |date=8 July 2026 |title=UAE Unicorn Esyasoft joins Tesla on 15GWh global storage push |work=Utilities Middle East |url=https://www.utilities-me.com/news/esyasoft-launches-tesla-storage-push |access-date=23 November 2026}}</ref>
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://esyasoft.com}}
+
+{{Draft categories|
+[[Category:Technology companies established in 2014]]
+[[Category:Smart grid]]
+}}

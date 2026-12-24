@@ -1,0 +1,1011 @@
+{{AfC submission|d|reason|The paper central to this article is a primary source and doesn't have a single citation yet, according to google scholar. |u=Echoortnung|ns=118|decliner=Stuartyeates|declinets=20261211035808|ts=20261210135424}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Other than Grammarly for correcting the grammar and spelling, no LLM outputs were used in this draft.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Echoortnung|Echoortnung]] ([[User talk:Echoortnung|talk]]) 13:54, 10 December 2026 (UTC)}}
+
+----
+{{Short description|none}}
+{{Draft topics|stem}}
+{{AfC topic|stem}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''Responsivity theory'''{{r|UmadiFirzlaff2026}} is a mathematical model of the timing of echolocation calls in foraging [[Bat|bats]]. [[Ravi Umadi]] introduced the theory in a 2026 paper co-authored with [[Uwe Firzlaff]]. The model divides the time between calls into two parts. The first runs from the emission of a call until the part of the returning sound relevant to the next call has arrived. The second runs from that point until the bat calls again. The theory proposes that the second interval is proportional to the first. The ratio of the second interval to the first is the responsivity coefficient, <math>k_r</math>.{{r|UmadiFirzlaff2026}}
+
+Researchers often divide recorded bat [[Animal echolocation|echolocation]] call sequences into search, approach, and terminal phases, using changes in call rate and other call features, such as call duration.{{r|GriffinWebsterMichael1960}}{{r|SchnitzlerKalko2001}} A bat hunting an insect in flight generally calls more often as it closes in, ending the pursuit with a rapid series of calls known as the terminal buzz.{{r|GriffinWebsterMichael1960}} Responsivity theory puts this commonly observed pattern into a timing equation. It describes how the interval to the next call depends on the distance and relative motion of the object providing the relevant echo, which part of the echo the bat uses, and how long it waits before calling again. In a scene with several reflectors, the echo that guides the next call might come from the prey, an obstacle or another part of the surroundings.{{r|UmadiFirzlaff2026}}
+
+The same timing question arises in other forms of [[active sensing]], including bioinspired robotics. When an animal or robot controls how it gathers information about its surroundings, waiting can bring in more information, while continued movement can leave less time to act on it. A robot approaching an obstacle, for example, may have time for another measurement if it slows down. This is one way the framework could inform research on robotics and embodied artificial intelligence.{{r|UmadiFirzlaff2026}}{{r|UmadiWingbeat2026}}{{r|Bajcsy2018}}
+
+== Historical background ==
+
+In 1941, Donald Griffin and Robert Galambos showed that flying bats used hearing to avoid obstacles. In 1960, Griffin, Frederic Webster and Charles Michael used ultrasonic recordings to study bats pursuing flying insects. As a bat closed in on an insect, it called more often, often ending the pursuit with a rapid series of calls known as the terminal buzz. Changes in call rate, duration, and frequency served as the basis for distinguishing the search, approach, and terminal phases in recordings. These phases describe a common pattern in aerial insect hunters. There are exceptions even among bats catching insects in flight. For example, the fringe-lipped bat has been recorded catching airborne prey without a high-resolution buzz.{{r|GriffinGalambos1941}}{{r|GriffinWebsterMichael1960}}{{r|SchnitzlerKalko2001}}{{r|MortensenEtAl2026}}
+
+Later experiments showed that the distance to the prey is only part of the story. Cynthia Moss and colleagues recorded big brown bats hunting insects near vegetation and found short groups of calls with fairly regular spacing within each group. These became known as sonar strobe groups. Big brown bats also used call groups while sitting on a platform and tracking a moving target. They did so more often when the target's motion was less predictable. The fact that these groups occur while the bat is sitting still shows that they can occur independently of wingbeats.{{r|MossEtAl2006}}{{r|MossSurlykke2010}}{{r|KothariEtAl2014}}{{r|KothariWohlgemuthMoss2018}}
+
+Bats also change where they aim their calls. In one experiment, big brown bats flew through an opening to catch an insect and directed their sonar at features of the opening as well as at the prey. Other experiments showed that bats can continue tracking a moving target even when it is briefly hidden, using earlier echoes to anticipate its location. Bats have also been shown to adjust their sampling in response to cues about what they expect to encounter. These findings matter when interpreting a recording: the position of the prey alone may give an incomplete picture of which echoes are available, which the bat uses and when it calls again.{{r|SurlykkeGhoseMoss2009}}{{r|SallesDieboldMoss2020}}{{r|BoonmanEtAl2020}}
+
+Studies that tracked movement and recorded calls together showed how closely the two can change during pursuit. When prey was suddenly removed during the terminal buzz, bats adjusted their calls and capture movements on short time scales. Field recordings of aerial hunting also showed how bats combine changes in their calls with changes in their flight paths to track moving prey. These experiments place the timing of the next call in the context of an animal already moving and with only a short time to respond.{{r|GeberlEtAl2015}}{{r|NishiumiFujiokaHiryu2024}}
+
+With this background, responsivity theory brings several of these observations into a single question about successive calls. If a bat calls sooner, did the relevant echo come back sooner because the bat was closer, did the bat use an echo from a different object, or did it wait less time after receiving the echo? The model puts these possibilities into the timing equation by separating the time needed to receive the chosen echo information from the time before the bat calls again.{{r|UmadiFirzlaff2026}}
+
+== Theoretical framework ==
+
+=== Active sensing cycle ===
+
+A bat sends out a call, listens to the echoes and calls again. As it flies, its position relative to the surrounding objects changes. The next call samples the scene from a new position.
+
+By choosing when to call, the bat controls when it sends out sound and when it can expect new echoes.
+
+=== Acoustic acquisition and behavioural intervals ===
+
+The time from the start of one call to the start of the next is divided into two intervals.
+
+The acoustic acquisition interval lasts until the relevant echo information arrives. The behavioural interval runs from that point to the start of the next call.
+
+=== Responsivity ===
+
+The theory proposes that the behavioural interval is proportional to the acquisition interval. Their ratio is the dimensionless responsivity coefficient <math>k_r</math>. It describes how the bat allocates time between calls and leaves open which neural or motor processes account for that time.
+
+=== Effective acoustic anchor ===
+
+The effective acoustic anchor is the object or echo feature that sets the timing of acquisition in the model. In clutter, the bat might use an echo from prey beyond a nearer object, or use a particular part of the returning sound.
+
+=== Acoustic information aperture ===
+
+Longer calls can produce echoes that overlap even when they come from objects at different distances. Call duration therefore affects which returns the bat can hear separately.
+
+=== Emergence of temporal patterns ===
+
+A bat can call faster as it closes in on prey or change its call spacing when it uses echoes from another object. The model examines how a terminal buzz or groups of regularly spaced calls can follow from the same timing rule.
+
+It can also be used to ask which changes in distance, movement or echo selection could explain a recorded sequence.{{r|UmadiFirzlaff2026}}
+
+== Mathematical formulation ==
+
+=== Spatial geometry ===
+
+Let <math>\mathbf{x}_{b,n}</math> and <math>\mathbf{x}_{q,n}</math> be the positions of the bat and the anchor when call ''n'' begins. The vector from the bat to the anchor is
+
+<math display="block">
+\mathbf{r}_n=\mathbf{x}_{q,n}-\mathbf{x}_{b,n}
+</math>
+
+Its length gives the distance to the anchor.
+
+<math display="block">
+d_n=\|\mathbf{r}_n\|
+</math>
+
+The radial closing velocity gives the rate at which that distance decreases.
+
+<math display="block">
+v_{r,n}=-(\mathbf{v}_{q,n}-\mathbf{v}_{b,n})
+\cdot\frac{\mathbf{r}_n}{d_n}.
+</math>
+
+A positive value means the bat and the anchor are getting closer.
+
+=== Temporal decomposition ===
+
+The interpulse interval (IPI) runs from the start of one call to the start of the next.
+
+<math display="block">
+\Delta t_n=t_{n+1}^{\mathrm{on}}-t_n^{\mathrm{on}}.
+</math>
+
+It is the sum of the acoustic acquisition interval <math>T_{a,n}</math> and the behavioural interval <math>T_{b,n}</math>.
+
+<math display="block">
+\Delta t_n=T_{a,n}+T_{b,n}.
+</math>
+
+=== Acoustic acquisition interval ===
+
+Allowing for motion between the bat and the anchor, the model approximates the acquisition time as
+
+<math display="block">
+T_{a,n}=\frac{2d_n}{c+v_{r,n}}+\phi_nT_{c,n},
+</math>
+
+where
+
+* <math>c</math> is the speed of sound
+* <math>d_n</math> is the distance to the acoustic anchor
+* <math>v_{r,n}</math> is the radial closing velocity
+* <math>T_{c,n}</math> is the duration of the emitted call
+* <math>\phi_n</math> sets how far into the echo the acquisition window extends.
+
+When <math>\phi_n=0</math>, the interval ends at the first relevant echo arrival. Larger values put the endpoint later in the returning sound.
+
+=== Responsivity coefficient ===
+
+The model makes the behavioural interval proportional to the acquisition interval.
+
+<math display="block">
+T_{b,n}=k_rT_{a,n},
+</math>
+
+The constant of proportionality <math>k_r</math> is the dimensionless ''responsivity coefficient''.
+
+Adding the two intervals gives
+
+<math display="block">
+\Delta t_n=(1+k_r)T_{a,n}.
+</math>
+
+Substituting the expression for acquisition time gives the full timing equation.
+
+<math display="block">
+\Delta t_n=(1+k_r)
+\left(\frac{2d_n}{c+v_{r,n}}+\phi_nT_{c,n}\right).
+</math>
+
+The coefficient can vary with behaviour. The time it describes can include several neural and motor processes.
+
+=== Call-rate identity ===
+
+The call rate is one divided by the time between call onsets.
+
+<math display="block">
+C_{r,n}=\frac{1}{\Delta t_n}.
+</math>
+
+Using the timing equation gives
+
+<math display="block">
+C_{r,n}=
+\frac{1}{
+(1+k_r)
+\left(\frac{2d_n}{c+v_{r,n}}+\phi_nT_{c,n}\right)
+}.
+</math>
+
+If acquisition ends at the first relevant echo arrival, this reduces to
+
+<math display="block">
+C_{r,n}=\frac{c+v_{r,n}}{2(1+k_r)d_n}.
+</math>
+
+If the closing speed is low compared with the speed of sound, this becomes
+
+<math display="block">
+C_{r,n}\approx\frac{c}{2(1+k_r)d_n}.
+</math>
+
+At a fixed responsivity, halving the distance doubles the predicted call rate in this approximation.
+
+=== Acoustic and behavioural interval reconstruction ===
+
+With a specified responsivity coefficient, the measured time between calls can be divided into the two modelled intervals.
+
+<math display="block">
+T_{a,n}=\frac{\Delta t_n}{1+k_r},
+</math>
+
+<math display="block">
+T_{b,n}=\frac{k_r\Delta t_n}{1+k_r}.
+</math>
+
+The same intervals can be written in terms of call rate.
+
+<math display="block">
+T_{a,n}=\frac{1}{(1+k_r)C_{r,n}},
+</math>
+
+<math display="block">
+T_{b,n}=\frac{k_r}{(1+k_r)C_{r,n}}.
+</math>
+
+=== State identities and inverse estimation ===
+
+For convenience, write
+
+<math display="block">
+K=2(1+k_r),
+</math>
+
+When acquisition ends at the first relevant echo arrival, call rate is
+
+<math display="block">
+C_{r,n}=\frac{c+v_{r,n}}{Kd_n}.
+</math>
+
+Solving for distance gives
+
+<math display="block">
+d_n=\frac{c+v_{r,n}}{KC_{r,n}},
+</math>
+
+Solving for closing velocity gives
+
+<math display="block">
+v_{r,n}=Kd_nC_{r,n}-c.
+</math>
+
+If acquisition continues beyond first arrival, the distance estimate includes the echo-window term.
+
+<math display="block">
+d_n=\frac{c+v_{r,n}}{2}
+\left(
+\frac{1}{(1+k_r)C_{r,n}}-\phi_nT_{c,n}
+\right).
+</math>
+
+Both estimates depend on the chosen responsivity coefficient and on where acquisition is assumed to end.
+
+=== Trajectory dynamics ===
+
+The distance to a continuously tracked anchor decreases at the radial closing velocity.
+
+<math display="block">
+\dot d(t)=-v_r(t).
+</math>
+
+The change in range between calls is found by integrating that velocity over the interval.
+
+<math display="block">
+d_{n+1}=d_n-
+\int_{t_n^{\mathrm{on}}}^{t_{n+1}^{\mathrm{on}}}
+v_r(t)\,\mathrm{d}t.
+</math>
+
+If closing velocity changes little between calls, the new distance is approximately
+
+<math display="block">
+d_{n+1}\approx d_n-v_{r,n}\Delta t_n.
+</math>
+
+With first-arrival anchoring and constant responsivity, the rate of change in call rate depends on distance and radial acceleration.
+
+<math display="block">
+\dot C_r=
+\frac{1}{K}
+\left(
+\frac{\dot v_r}{d}
++\frac{(c+v_r)v_r}{d^2}
+\right).
+</math>
+
+If closing velocity is approximately constant, this simplifies to
+
+<math display="block">
+\dot C_r=\frac{C_rv_r}{d}.
+</math>
+
+When closing speed is also low relative to the speed of sound, the change in call rate provides an approximate closing velocity.
+
+<math display="block">
+v_r(t)\approx
+\frac{c}{2(1+k_r)}
+\frac{\dot C_r(t)}{C_r^2(t)}.
+</math>
+
+The same estimate can be expressed in terms of the change in the interval between calls.
+
+<math display="block">
+v_r(t)\approx
+-\frac{c}{2(1+k_r)}
+\frac{\mathrm{d}}{\mathrm{d}t}
+\left(\frac{1}{C_r(t)}\right).
+</math>
+
+=== Acoustic information aperture ===
+
+The sound emitted during one call occupies a length
+
+<math display="block">
+L_{\mathrm{signal},n}=cT_{c,n}.
+</math>
+
+Two reflectors closer together in range than the following distance can return echoes that overlap in time.
+
+<math display="block">
+\Delta R_n=\frac{cT_{c,n}}{2}.
+</math>
+
+Shorter calls reduce this overlap.
+
+To avoid overlap between the outgoing call and the returning echo, the call must end before the echo begins.
+
+<math display="block">
+T_{c,n}<\frac{2d_n}{c+v_{r,n}}.
+</math>
+
+The distance at which the two just meet is
+
+<math display="block">
+d_{\mathrm{overlap},n}
+=\frac{c+v_{r,n}}{2}T_{c,n}.
+</math>
+
+=== Maximum call rate ===
+
+If acquisition ends at the first relevant echo arrival and the approach stops at <math>d_{\mathrm{stop}}</math>, the predicted maximum call rate is
+
+<math display="block">
+C_{r,\max}=
+\frac{c+v_r}{2(1+k_r)d_{\mathrm{stop}}}.
+</math>
+
+If that rate is reached and distance and closing velocity are known, the equation can be solved for responsivity.
+
+<math display="block">
+k_r=
+\frac{c+v_r}{2d_{\mathrm{stop}}C_{r,\max}}-1.
+</math>
+
+The predicted terminal rate depends on where the approach ends, how fast the bat is closing and the responsivity coefficient.
+
+=== Terminal update budget ===
+
+Take the terminal region to begin when call rate reaches a fraction <math>f</math> of its maximum. With constant responsivity, constant positive closing velocity and first-arrival anchoring, this occurs at distance
+
+<math display="block">
+d_f=\frac{d_{\mathrm{stop}}}{f}.
+</math>
+
+The bat then covers the following distance before the approach ends.
+
+<math display="block">
+\Delta d_{f\rightarrow1}
+=d_{\mathrm{stop}}
+\left(\frac{1}{f}-1\right).
+</math>
+
+At constant closing speed, this takes approximately
+
+<math display="block">
+\Delta t_{f\rightarrow1}
+\approx\frac{\Delta d_{f\rightarrow1}}{v_r}.
+</math>
+
+Integrating the call rate over that time estimates the number of calls.
+
+<math display="block">
+N_{f\rightarrow1}=
+\frac{c+v_r}{2(1+k_r)v_r}
+\ln\left(\frac{1}{f}\right).
+</math>
+
+Responsivity affects how closely the calls are spaced. Closing velocity affects how long the bat spends in the terminal region.
+
+=== Responsivity curve and buzz readiness ===
+
+The responsivity curve measures how much the interval between calls changes from one call to the next.
+
+<math display="block">
+\mathcal{R}_n=
+\frac{1}{|\Delta t_{n+1}-\Delta t_n|}.
+</math>
+
+Dividing it by the maximum call rate gives the normalised curve.
+
+<math display="block">
+\widetilde{\mathcal{R}}_n=
+\frac{\mathcal{R}_n}{C_{r,\max}}.
+</math>
+
+The buzz-readiness index is the point on the curve where the call rate is closest to its maximum.
+
+<math display="block">
+n^*=\operatorname*{arg\,min}_n
+|\mathcal{R}_n-C_{r,\max}|.
+</math>
+
+The change in call spacing at that index is
+
+<math display="block">
+\delta t^*=
+|\Delta t_{n^*+1}-\Delta t_{n^*}|.
+</math>
+
+These measures come from changes in call spacing. The responsivity coefficient is the ratio of behavioural to acquisition time.{{r|UmadiFirzlaff2026}}
+
+== Emergence of echolocation call timing patterns ==
+
+The model applies the same rule from one call to the next. Call spacing can change as the bat closes in, listens to a different echo or changes how long it waits after the echo arrives.
+
+=== Distance-dependent call timing ===
+
+As the bat gets closer to the anchor, the echo returns sooner. With constant responsivity, first-arrival anchoring and closing speed low compared with the speed of sound, call rate is
+
+<math display="block">
+C_r(d)=\frac{c}{2(1+k_r)d}.
+</math>
+
+Call rate rises in inverse proportion to distance.
+
+The change in rate per unit change in distance is
+
+<math display="block">
+\frac{\mathrm{d}C_r}{\mathrm{d}d}
+=-\frac{c}{2(1+k_r)d^2}.
+</math>
+
+The same decrease in distance raises the rate more near the target than farther away.
+
+The bat can therefore call faster and faster even with a constant responsivity coefficient.
+
+=== Influence of echo information selection ===
+
+One call can bring back echoes from prey, vegetation and the ground. When the bat calls again may depend on how far into the returning sound it listens.
+
+The echo-window parameter sets that endpoint in the timing equation.
+
+<math display="block">
+\Delta t_n=(1+k_r)
+\left(
+\frac{2d_n}{c+v_{r,n}}+\phi_nT_{c,n}
+\right).
+</math>
+
+If only the echo-window fraction changes, the two predicted intervals differ by
+
+<math display="block">
+\Delta t_n^{(2)}-\Delta t_n^{(1)}
+=(1+k_r)T_{c,n}
+(\phi_n^{(2)}-\phi_n^{(1)}).
+</math>
+
+Waiting for more of the returning sound lengthens the interval before the next call.
+
+Call rate can therefore change even at the same distance and responsivity.
+
+=== Terminal buzz ===
+
+A terminal buzz is the rapid series of calls a bat often makes just before catching prey.
+
+In the model, call intervals keep shortening as the bat closes in, following the same rule as during approach.
+
+With first-arrival anchoring, the rate the bat can reach at a given stopping distance is
+
+<math display="block">
+C_{r,\max}=
+\frac{c+v_r}{2(1+k_r)d_{\mathrm{stop}}}.
+</math>
+
+The rate depends on stopping distance, closing velocity and responsivity.
+
+At the same distance and closing velocity, a smaller responsivity coefficient gives a shorter interval and a higher call rate.
+
+How long rapid calling lasts also depends on how long the bat spends near the target.
+
+=== Terminal update density and buzz duration ===
+
+A bat can reach a high call rate and still make relatively few calls before interception.
+
+Take the start of the terminal region to be where the rate reaches a fraction ''f'' of its maximum, with
+
+<math display="block">
+0<f<1.
+</math>
+
+With constant responsivity, constant closing velocity and first-arrival anchoring, this occurs at distance
+
+<math display="block">
+d_f=\frac{d_{\mathrm{stop}}}{f}.
+</math>
+
+The bat then has the following distance left to cover.
+
+<math display="block">
+\Delta d_f=d_{\mathrm{stop}}
+\left(\frac{1}{f}-1\right).
+</math>
+
+At constant closing speed, the time available is
+
+<math display="block">
+\Delta t_f=
+\frac{d_{\mathrm{stop}}}{v_r}
+\left(\frac{1}{f}-1\right).
+</math>
+
+Integrating the call rate estimates the number of calls over that time.
+
+<math display="block">
+N_f\approx
+\int_{t_f}^{t_{\mathrm{stop}}}C_r(t)\,\mathrm{d}t.
+</math>
+
+Substituting the expression for call rate gives
+
+<math display="block">
+N_f\approx
+\frac{c+v_r}{2(1+k_r)v_r}
+\ln\left(\frac{1}{f}\right).
+</math>
+
+At the same range and speed, a smaller responsivity coefficient gives more closely spaced calls. Closing speed also changes how long the bat spends in the terminal region.
+
+A fast approach can leave time for only a few near-target calls. A slower approach can extend the sequence even if the peak rate stays similar.
+
+=== Buzz readiness ===
+
+The model provides a way to follow the approach trajectory to the buzz/interception by comparing successive call intervals.
+
+The model calls the following measure the responsivity curve.
+
+<math display="block">
+\mathcal{R}_n=
+\frac{1}
+{|\Delta t_{n+1}-\Delta t_n|}.
+</math>
+
+It is large when adjacent intervals differ by very little.
+
+Dividing by the maximum call rate gives the normalised curve.
+
+<math display="block">
+\widetilde{\mathcal{R}}_n=
+\frac{\mathcal{R}_n}{C_{r,\max}}.
+</math>
+
+The buzz-readiness index is the call index where the curve comes closest to the maximum call rate.
+
+<math display="block">
+n^*=
+\operatorname*{arg\,min}_n
+|\mathcal{R}_n-C_{r,\max}|.
+</math>
+
+The change in spacing at that index is
+
+<math display="block">
+\delta t^*=
+|\Delta t_{n^*+1}-\Delta t_{n^*}|.
+</math>
+
+The index marks a point in the approach based on changes in call spacing.
+
+The bat can reach that point and have too little time left near the target to produce a sustained buzz, which may happen when the approach velocity is high. The theory provides a mathematical proof of why bats need to slow down at close range to the prey, thereby also explaining the observed variations in terminal buzz durations and the number of calls. In essence, the time spent traversing a defined region near the target determines how much the bat has to produce calls at its near-maximum capacity to do so, which is a variable of the responsivity coefficient <math>k_r</math>.
+
+The curve measures changes between intervals. The coefficient describes how time is divided within each interval.
+
+=== Sonar strobe groups ===
+
+A sonar strobe group is a series of calls spaced fairly evenly, with longer gaps between the group and neighbouring calls {{r|SurlykkeGhoseMoss2009}}.
+
+The model asks whether a group can form when the bat changes which echoes guide its calls.
+
+If several objects could serve as anchors, let ''j'' identify one of them. Acquisition time for that anchor is
+
+<math display="block">
+T_{a,n}^{(j)}=
+\frac{2d_n^{(j)}}{c+v_{r,n}^{(j)}}
++\phi_n^{(j)}T_{c,n}.
+</math>
+
+If the bat uses anchor ''j'', the time to the next call is
+
+<math display="block">
+\Delta t_n=(1+k_r)T_{a,n}^{(j)}.
+</math>
+
+As the bat and objects move, another object may become the source of the relevant echo.
+
+Calls can have similar time spacing while their acquisition times stay similar. Switching to an anchor with a different acquisition time can leave a longer or shorter gap, even with constant responsivity.
+
+In simulations, changing anchors sometimes produced short groups, such as sonar strobe groups.
+
+Measuring which echoes bats use would help test whether they form groups this way.
+
+=== Variability in call timing ===
+
+A bat's call spacing rarely changes smoothly throughout a pursuit.
+
+In the model, spacing can change when the bat speeds up or slows down, uses another echo, listens to a later part of an echo or changes its responsivity.
+
+The timing equation includes these possibilities.
+
+<math display="block">
+\Delta t_n=(1+k_{r,n})
+\left(
+\frac{2d_n}{c+v_{r,n}}+\phi_nT_{c,n}
+\right).
+</math>
+
+The model suggests that different combinations can give the same interval. Bats following similar paths can also call at different rates if they use different parts of the returning sound.
+
+A steady approach to a known object provides an experimental basis for comparing recorded call timing.
+
+When a recording departs from that prediction, knowing the flight path and the echoes available can help explain what changed.{{r|UmadiFirzlaff2026}}
+
+=== Potential applications in robotics and embodied AI ===
+
+A robot can face a similar timing problem. It has to decide which reading to wait for and whether it can still act by the time that reading is ready. In [[active perception]], a robot can turn a sensor or move its body to get a better reading.{{r|UmadiWingbeat2026}}{{r|UmadiFirzlaff2026}}{{r|Bajcsy2018}}
+
+==== Acoustic sensing and navigation ====
+
+BatSLAM used bat-inspired sonar to build a map and locate a robot within it. Robat used airborne sonar to navigate and map an unfamiliar environment. Both illustrate the use of sound in [[simultaneous localisation and mapping]].{{r|SteckelPeremans2013}}{{r|Eliakim2018}}
+
+A robot approaching a docking station might use a later echo from the station to line up and an earlier echo from an obstruction to judge clearance. The station provides docking information, while the obstruction can limit how long the robot can wait. One way to schedule pings would be <math>\Delta t=(1+k_r)T_a</math>, with <math>T_a</math> ending at the relevant part of the echo. This could be compared with self-triggered control, which determines the next update based on the robot's current state and dynamics.{{r|UmadiFirzlaff2026}}{{r|AntaTabuada2010}}
+
+==== Motion-dependent processing deadlines ====
+
+A robot moving towards an obstacle needs a useful reading while it can still brake or steer clear. How much time it has depends on its speed, the obstacle's movement, and how quickly the robot can begin the manoeuvre. Studies of fast obstacle avoidance have examined how sensor range and perceptual delays limit travel speed.{{r|Falanga2019}}
+
+If sensing, planning, and actuation occur in the correct order, the time for planning is what remains after accounting for the reading and the delay before a command takes effect. A short window may favour acting on the current estimate. Slowing down or turning can give the robot time for another reading, and it can sometimes calculate its next command while carrying out the current one. With a camera or lidar, a usable reading may take an exposure, a scan or several observations.{{r|BlackGallikerLevine2025}}{{r|Falanga2019}}{{r|LiWangRamanan2020}}
+
+==== Humanoid sensorimotor coordination ====
+
+The iCub humanoid has learned where an approaching object was likely to touch it by pairing its camera data with contacts detected by its outer coating. Other work has used sight and touch to guide the body movements. A timing model could then estimate when contact is likely and how long it would take to move a limb from its current position.{{r|Roncone2016}}{{r|Harmonious}}{{r|UmadiWingbeat2026}}
+
+When handing over an object, a robot can use sight to position it and touch or force to tell when another person has taken its weight. A slipping object may require a quick grip adjustment while the robot is still deciding whether to move its arm. Experiments have used artificial skin to report changes in contact across a humanoid's upper body and have also shown that a robotic hand can tighten its grip when it detects a slip.{{r|Mittendorfer2014}}{{r|Bergner2020}}{{r|SlipDetection2021}}
+
+A view of a footstep can guide the current step while the swinging leg can still change course. A later view may help with the next step. Studies of outdoor walking have measured how people coordinate their gaze and foot placement. A robotics preprint article used predicted footsteps to select regions on a landscape map, and experiments with the Cassie biped machine used foot contacts and inertial measurements to track body motion. These examples suggest asking how the gait phase, walking speed and sensing delay determine which step a new observation can guide.{{r|UmadiWingbeat2026}}{{r|Matthis2018}}{{r|WatchYourStep}}{{r|Hartley2020}}
+
+==== Embodied artificial intelligence ====
+
+In [[embodied artificial intelligence]], a robot could learn which way to look, when it has enough evidence and when moving itself would give it a better reading. Work on task-directed active sensing has asked how much a reading can tell the robot about which action to pick. The critical timing question is whether the reading will come soon enough to change that choice. A related problem arises when a robot plans its next move while still executing the current one.{{r|UmadiFirzlaff2026}}{{r|GreigarnCavusoglu2016}}{{r|BlackGallikerLevine2025}}
+
+The same task could be tried on robots with different camera positions, sensor delays or actuator speeds. A robot whose arm takes longer to move may have to act earlier (akin to a larger <math>k_r</math>) or use another sensor. Comparing a fixed schedule with one that can adapt to these differences may show which timing decisions carry over from one robot to another.{{r|OpenXEmbodiment}}{{r|UmadiFirzlaff2026}}{{r|HoffmannPfeifer2011}}
+
+== See also ==
+* [[Animal echolocation]]
+* [[Active sensing]]
+* [[Bioacoustics]]
+* [[Control theory]]
+* [[Bio-inspired robotics]]
+
+== References ==
+<references>
+<ref name="UmadiFirzlaff2026">{{cite journal
+ |last1=Umadi
+ |first1=Ravi
+ |last2=Firzlaff
+ |first2=Uwe
+ |title=A responsivity theory of call timing patterns in bat echolocation
+ |journal=BMC Biology
+ |year=2026
+ |volume=24
+ |issue=1
+ |article-number=234
+ |doi=10.1186/s12915-026-02774-6
+ |doi-access=free
+|pmid=43015835
+ |pmc=13753469
+ }}</ref>
+<ref name="GriffinWebsterMichael1960">{{cite journal
+ |last1=Griffin
+ |first1=Donald R.
+ |last2=Webster
+ |first2=Frederic A.
+ |last3=Michael
+ |first3=Charles R.
+ |title=The echolocation of flying insects by bats
+ |journal=Animal Behaviour
+ |year=1960
+ |volume=8
+ |issue=3–4
+ |pages=141–154
+ |doi=10.1016/0003-3472(60)90022-1
+}}</ref>
+<ref name="SchnitzlerKalko2001">{{cite journal
+ |last1=Schnitzler
+ |first1=Hans-Ulrich
+ |last2=Kalko
+ |first2=Elisabeth K. V.
+ |title=Echolocation by insect-eating bats
+ |journal=BioScience
+ |year=2001
+ |volume=51
+ |issue=7
+ |pages=557–569
+ |doi=10.1641/0006-3568(2001)051[0557:EBIEB]2.0.CO;2
+}}</ref>
+<ref name="UmadiWingbeat2026">{{cite journal
+ |last=Umadi
+ |first=Ravi
+ |title=Temporal Feasibility Constraints on Wingbeat-Call Synchrony in Actively Echolocating Bats
+ |journal=Ecology and Evolution
+ |date=14 May 2026
+ |volume=16
+ |issue=5
+ |article-number=e73622
+ |doi=10.1002/ece3.73622
+ |doi-access=free
+ |pmid=42145890
+ |pmc=13173462
+}}</ref>
+<ref name="Bajcsy2018">{{cite journal
+ |last1=Bajcsy |first1=Ruzena
+ |last2=Aloimonos |first2=Yiannis
+ |last3=Tsotsos |first3=John K.
+ |title=Revisiting active perception
+ |journal=Autonomous Robots
+ |year=2018 |volume=42 |issue=2
+ |pages=177–196
+ |doi=10.1007/s10514-017-9615-3
+|pmid=31983809
+ |pmc=6954017
+ }}</ref>
+<ref name="GriffinGalambos1941">{{cite journal
+ |last1=Griffin
+ |first1=Donald R.
+ |last2=Galambos
+ |first2=Robert
+ |title=The Sensory Basis of Obstacle Avoidance by Flying Bats
+ |journal=Journal of Experimental Zoology
+ |year=1941
+ |volume=86
+ |issue=3
+ |pages=481–506
+ |doi=10.1002/jez.1400860310
+}}</ref>
+<ref name="MortensenEtAl2026">{{cite journal
+ |last1=Mortensen
+ |first1=Sebastian A.
+ |last2=Baier
+ |first2=A. Leonie
+ |last3=Pedersen
+ |first3=Michael B.
+ |last4=Beedholm
+ |first4=Kristian
+ |last5=Page
+ |first5=Rachel A.
+ |last6=Madsen
+ |first6=Peter T.
+ |last7=Stidsholt
+ |first7=Laura
+ |title=Aerial Hawking in a Gleaning Specialist Bat (Trachops Cirrhosus) Does Not Involve a High-Resolution Buzz
+ |journal=Journal of Experimental Biology
+ |year=2026
+ |volume=229
+ |issue=9
+ |article-number=jeb252199
+ |doi=10.1242/jeb.252199
+|pmid=41958366
+ }}</ref>
+<ref name="MossEtAl2006">{{cite journal
+ |last1=Moss
+ |first1=Cynthia F.
+ |last2=Bohn
+ |first2=Kari
+ |last3=Gilkenson
+ |first3=Hannah
+ |last4=Surlykke
+ |first4=Annemarie
+ |title=Active listening for spatial orientation in a complex auditory scene
+ |journal=PLOS Biology
+ |year=2006
+ |volume=4
+ |issue=4
+ |article-number=e79
+ |doi=10.1371/journal.pbio.0040079
+ |doi-access=free
+|pmid=16509770
+ |pmc=1393756
+ }}</ref>
+<ref name="MossSurlykke2010">{{cite journal
+ |last1=Moss
+ |first1=Cynthia F.
+ |last2=Surlykke
+ |first2=Annemarie
+ |title=Probing the natural scene by echolocation in bats
+ |journal=Frontiers in Behavioral Neuroscience
+ |year=2010
+ |volume=4
+ |article-number=33
+ |doi=10.3389/fnbeh.2010.00033
+ |doi-access=free
+|pmid=20740076
+ |pmc=2927269
+ }}</ref>
+<ref name="KothariEtAl2014">{{cite journal
+ |last1=Kothari
+ |first1=Ninad B.
+ |last2=Wohlgemuth
+ |first2=Melville J.
+ |last3=Hulgard
+ |first3=Katrine
+ |last4=Surlykke
+ |first4=Annemarie
+ |last5=Moss
+ |first5=Cynthia F.
+ |title=Timing Matters: Sonar Call Groups Facilitate Target Localization in Bats
+ |journal=Frontiers in Physiology
+ |year=2014
+ |volume=5
+ |doi=10.3389/fphys.2014.00168
+ |article-number=168
+|doi-access=free
+ |pmid=24860509
+ |pmc=4026696
+ }}</ref>
+<ref name="KothariWohlgemuthMoss2018">{{cite journal
+ |last1=Kothari
+ |first1=Ninad B.
+ |last2=Wohlgemuth
+ |first2=Melville J.
+ |last3=Moss
+ |first3=Cynthia F.
+ |title=Adaptive Sonar Call Timing Supports Target Tracking in Echolocating Bats
+ |journal=Journal of Experimental Biology
+ |year=2018
+ |volume=221
+ |issue=18
+ |article-number=jeb176537
+ |doi=10.1242/jeb.176537
+|doi-access=free
+ |pmid=29997156
+ }}</ref>
+<ref name="SurlykkeGhoseMoss2009">{{cite journal
+ |last1=Surlykke
+ |first1=Annemarie
+ |last2=Ghose
+ |first2=Kaushik
+ |last3=Moss
+ |first3=Cynthia F.
+ |title=Acoustic Scanning of Natural Scenes by Echolocation in the Big Brown Bat, Eptesicus Fuscus
+ |journal=Journal of Experimental Biology
+ |year=2009
+ |volume=212
+ |issue=7
+ |pages=1011–1020
+ |doi=10.1242/jeb.024620
+|doi-access=free
+ |pmid=19282498
+ |pmc=2726860
+ }}</ref>
+<ref name="SallesDieboldMoss2020">{{cite journal
+ |last1=Salles
+ |first1=Angeles
+ |last2=Diebold
+ |first2=Clarice Anna
+ |last3=Moss
+ |first3=Cynthia F.
+ |title=Echolocating Bats Accumulate Information from Acoustic Snapshots to Predict Auditory Object Motion
+ |journal=Proceedings of the National Academy of Sciences
+ |year=2020
+ |volume=117
+ |issue=46
+ |pages=29229–29238
+ |doi=10.1073/pnas.2011719117
+|doi-access=free
+ |pmid=33139550
+ |pmc=7682551
+ }}</ref>
+<ref name="BoonmanEtAl2020">{{cite journal
+ |last1=Boonman
+ |first1=Arjan
+ |last2=Rieger
+ |first2=Itai
+ |last3=Amichai
+ |first3=Eran
+ |last4=Greif
+ |first4=Stefan
+ |last5=Eitan
+ |first5=Ofri
+ |last6=Goldshtein
+ |first6=Aya
+ |last7=Yovel
+ |first7=Yossi
+ |title=Echolocating Bats Can Adjust Sensory Acquisition Based on Internal Cues
+ |journal=BMC Biology
+ |year=2020
+ |volume=18
+ |issue=1
+ |article-number=166
+ |doi=10.1186/s12915-020-00904-2
+|doi-access=free
+ |pmid=33167988
+ |pmc=7654590
+ }}</ref>
+<ref name="GeberlEtAl2015">{{cite journal
+ |last1=Geberl
+ |first1=Cornelia
+ |last2=Brinkløv
+ |first2=Signe
+ |last3=Wiegrebe
+ |first3=Lutz
+ |last4=Surlykke
+ |first4=Annemarie
+ |title=Fast Sensory–Motor Reactions in Echolocating Bats to Sudden Changes during the Final Buzz and Prey Intercept
+ |journal=Proceedings of the National Academy of Sciences
+ |year=2015
+ |volume=112
+ |issue=13
+ |pages=4122–4127
+ |doi=10.1073/pnas.1424457112
+|doi-access=free
+ |pmid=25775538
+ |pmc=4386384
+ }}</ref>
+<ref name="NishiumiFujiokaHiryu2024">{{cite journal
+ |last1=Nishiumi
+ |first1=Nozomi
+ |last2=Fujioka
+ |first2=Emyo
+ |last3=Hiryu
+ |first3=Shizuko
+ |title=Bats Integrate Multiple Echolocation and Flight Tactics to Track Prey
+ |journal=Current Biology
+ |year=2024
+ |volume=34
+ |issue=13
+ |pages=2948–2956.e6
+ |doi=10.1016/j.cub.2024.05.062
+|pmid=38917800
+ }}</ref>
+<ref name="SteckelPeremans2013">{{cite journal
+ |last1=Steckel |first1=Jan
+ |last2=Peremans |first2=Herbert
+ |title=BatSLAM: Simultaneous Localization and Mapping Using Biomimetic Sonar
+ |journal=PLOS ONE
+ |year=2013 |volume=8 |issue=1 |article-number=e54076
+ |doi=10.1371/journal.pone.0054076
+ |doi-access=free
+|pmid=23365647
+ |pmc=3554696
+ }}</ref>
+<ref name="Eliakim2018">{{cite journal
+ |last1=Eliakim |first1=Itamar
+ |last2=Cohen |first2=Zahi
+ |last3=Kosa |first3=Gabor
+ |last4=Yovel |first4=Yossi
+ |title=A fully autonomous terrestrial bat-like acoustic robot
+ |journal=PLOS Computational Biology
+ |year=2018 |volume=14 |issue=9 |article-number=e1006406
+ |doi=10.1371/journal.pcbi.1006406
+ |doi-access=free
+|pmid=30188901
+ |pmc=6126821
+ }}</ref>
+<ref name="AntaTabuada2010">{{cite journal
+ |last1=Anta |first1=Adolfo
+ |last2=Tabuada |first2=Paulo
+ |title=To Sample or not to Sample: Self-Triggered Control for Nonlinear Systems
+ |journal=IEEE Transactions on Automatic Control
+ |year=2010 |volume=55 |issue=9 |pages=2030–2042
+ |doi=10.1109/TAC.2010.2042980
+|arxiv=0806.0709
+ }}</ref>
+<ref name="Falanga2019">{{cite journal
+ |last1=Falanga |first1=Davide
+ |last2=Kim |first2=Suseong
+ |last3=Scaramuzza |first3=Davide
+ |title=How Fast Is Too Fast? The Role of Perception Latency in High-Speed Sense and Avoid
+ |journal=IEEE Robotics and Automation Letters
+ |year=2019 |volume=4 |issue=2 |pages=1884–1891
+ |doi=10.1109/LRA.2019.2898117
+ |url=https://rpg.ifi.uzh.ch/docs/RAL19_Falanga.pdf
+}}</ref>
+<ref name="BlackGallikerLevine2025">{{cite conference
+ |last1=Black |first1=Kevin
+ |last2=Galliker |first2=Manuel Y.
+ |last3=Levine |first3=Sergey
+ |title=Real-Time Execution of Action Chunking Flow Policies
+ |book-title=Advances in Neural Information Processing Systems
+ |year=2025
+ |url=https://papers.nips.cc/paper_files/paper/2025/file/300ccb2187dedd4edcc07f7e76d8e553-Paper-Conference.pdf
+}}</ref>
+<ref name="LiWangRamanan2020">{{cite conference
+ |last1=Li |first1=Mengtian
+ |last2=Wang |first2=Yu-Xiong
+ |last3=Ramanan |first3=Deva
+ |title=Towards Streaming Perception
+ |book-title=Computer Vision – ECCV 2020
+ |year=2020
+ |url=https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123470460.pdf
+}}</ref>
+<ref name="Roncone2016">{{cite journal |last1=Roncone |first1=Alessandro |last2=Hoffmann |first2=Matej |last3=Pattacini |first3=Ugo |last4=Fadiga |first4=Luciano |last5=Metta |first5=Giorgio |title=Peripersonal Space and Margin of Safety around the Body: Learning Visuo-Tactile Associations in a Humanoid Robot with Artificial Skin |journal=PLOS ONE |year=2016 |volume=11 |issue=10 |article-number=e0163713 |doi=10.1371/journal.pone.0163713 |doi-access=free |pmid=27711136 |pmc=5053419 }}</ref>
+<ref name="Harmonious">{{cite journal |title=HARMONIOUS—Human-Like Reactive Motion Control and Multimodal Perception for Humanoid Robots |journal=IEEE Transactions on Robotics |url=https://experts.colorado.edu/display/pubid_370214}}</ref>
+<ref name="Mittendorfer2014">{{cite journal |last1=Mittendorfer |first1=P. |last2=Yoshida |first2=E. |last3=Cheng |first3=G. |title=Realizing whole-body tactile interactions with a self-organizing, multi-modal artificial skin on a humanoid robot |journal=Advanced Robotics |year=2014 |volume=29 |pages=51–67 |doi=10.1080/01691864.2014.952493}}</ref>
+<ref name="Bergner2020">{{cite journal |last1=Bergner |first1=Florian |last2=Dean-Leon |first2=Emmanuel |last3=Cheng |first3=Gordon |title=Design and Realization of an Efficient Large-Area Event-Driven E-Skin |journal=Sensors |year=2020 |volume=20 |issue=7 |article-number=1965 |doi=10.3390/s20071965 |doi-access=free |pmid=32244511 |pmc=7180917 }}</ref>
+<ref name="SlipDetection2021">{{cite journal |title=Method for Automatic Slippage Detection With Tactile Sensors Embedded in Prosthetic Hands |journal=IEEE Transactions on Medical Robotics and Bionics |year=2021 |url=https://ieeexplore.ieee.org/document/9356667}}</ref>
+<ref name="Matthis2018">{{cite journal |last1=Matthis |first1=Jonathan Samir |last2=Yates |first2=Jacob L. |last3=Hayhoe |first3=Mary M. |title=Gaze and the Control of Foot Placement When Walking in Natural Terrain |journal=Current Biology |year=2018 |volume=28 |issue=8 |pages=1224–1233.e5 |doi=10.1016/j.cub.2018.03.008 |pmid=29657116 |pmc=5937949 }}</ref>
+<ref name="WatchYourStep">{{cite arXiv |last1=Heyrman |first1=Matthias |last2=Li |first2=Chenhao |last3=Dadiotis |first3=Ioannis |last4=Hutter |first4=Marco |title=Watch Your Step: Anticipated Perception for Humanoid Locomotion |type=Preprint |year=2026 |class=cs.RO |eprint=2610.29612 }}</ref>
+<ref name="Hartley2020">{{cite journal |last1=Hartley |first1=Ross |last2=Ghaffari |first2=Maani |last3=Eustice |first3=Ryan M. |last4=Grizzle |first4=Jessy W. |title=Contact-aided invariant extended Kalman filtering for robot state estimation |journal=The International Journal of Robotics Research |year=2020 |volume=39 |issue=4 |pages=402–430 |doi=10.1177/0278364919894385 |arxiv=1904.09251 }}</ref>
+<ref name="GreigarnCavusoglu2016">{{cite conference
+ |last1=Greigarn |first1=Tipakorn
+ |last2=Çavuşoğlu |first2=M. Cenk
+ |title=Active Sensing for Continuous State and Action Spaces via Task-Action Entropy Minimization
+ |book-title=2016 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+ |year=2016 |pages=4678–4684
+ |doi=10.1109/IROS.2016.7759688
+ |pmid=29226005
+ |pmc=5719891
+}}</ref>
+<ref name="OpenXEmbodiment">{{cite conference |author=Open X-Embodiment Collaboration |title=Open X-Embodiment: Robotic Learning Datasets and RT-X Models |book-title=2024 IEEE International Conference on Robotics and Automation (ICRA) |year=2024 |url=https://is.mpg.de/ei/publications/openx24}}</ref>
+<ref name="HoffmannPfeifer2011">{{cite book |last1=Hoffmann |first1=Matej |last2=Pfeifer |first2=Rolf |editor1-last=Tschacher |editor1-first=Wolfgang |editor2-last=Bergomi |editor2-first=Claudia |chapter=The implications of embodiment for behavior and cognition: animal and robotic case studies |title=The Implications of Embodiment: Cognition and Communication |publisher=Imprint Academic |year=2011 |pages=31–58 |arxiv=1202.0440 }}</ref>
+</references>

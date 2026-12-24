@@ -1,0 +1,107 @@
+{{AI-generated|reason=[[Wikipedia:AI noticeboard/JohannKarl847]]|date=December 2026}}
+{{AfC submission|d|e|u=JoEliJu|ns=118|decliner=S0091|declinets=20261208180542|reject=yes|ts=20261203090618}} <!-- Do not remove this line! -->
+{{AfC submission|d|reason|Your attribution was done incorrectly. It just links to a person's user page. Did you use an LLM in trying to apply the attribution?|u=JoEliJu|ns=118|decliner=Sulfurboy|declinets=20261203084435|small=yes|ts=20261203083512}} <!-- Do not remove this line! -->
+{{AfC submission|d|reason|Please see [[WP:LLMTRANSLATE]], particularly prong five. We can not consider translated drafts that aren't properly attributed.|u=JoEliJu|ns=118|decliner=Sulfurboy|declinets=20261203082857|small=yes|ts=20261203082437}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=LLM and socking. [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 18:05, 8 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Google Gemini as an AI assistant to translate the Japanese Wikipedia article for Tomita Nobutaka into English, format the content into valid MediaWiki markup (Wikitext), compile citation templates ({{cite book}}, {{sfn}}), and structure the family section and {{Infobox military person}} according to English Wikipedia guidelines. All source details were verified against Japanese historical reference materials.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:JoEliJu|JoEliJu]] ([[User talk:JoEliJu|talk]]) 08:24, 3 December 2026 (UTC)}}
+
+----
+{{Short description|Japanese samurai and daimyo}}
+{{Draft topics|east-asia}}
+{{AfC topic|bdp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Translated page|ja|富田信高}}
+{{Infobox military person
+| name             = Tomita Nobutaka
+| native_name      = 富田 信高
+| native_name_lang = ja
+| nickname         = Tomokatsu; Tomoharu, Nobukatsu, Tomonobu; Heikurō, Shinano no Kami
+| image            = Tomita Nobutaka and his wife.jpg
+| image_size       = 240px
+| caption          = "Instruction in the Fundamentals of Success" No. 31: Tomita Nobutaka{{Efn|The mounted samurai in the background is Nobutaka. His wife holds the naginata in the foreground.}}<br/>(Art by [[Tsukioka Yoshitoshi]])
+| birth_date       = Unknown
+| death_date       = {{death date|1633|4|7}}
+| death_place      = Iwaki, [[Mutsu Province]], Japan
+| allegiance       = [[Toyotomi clan]]<br/>[[Tokugawa clan]] (Eastern Army)
+| rank             = [[Daimyō]]
+| commands         = Anotsu Castle ([[Tsu Domain]])<br/>[[Uwajima Domain]]
+| battles          = [[Battle of Sekigahara]]<br/>Siege of Anotsu Castle
+| spouse           = Daughter of Ukita Yasunobu{{Efn|name="yasu"|Vassal of Ukita Naoie{{sfn|Hotta|1923|p=831}}.}}<br/>[[Yuki no Kata|Kita no Kata]] (daughter of Ukita Tadaie, adopted daughter of [[Ukita Hideie]]{{sfn|Hotta|1923|p=831}})
+| children         = Tomita Tomoyuki<br/>Tomita Tomoyoshi
+| parents          = Tomita Kazunobu (father)<br/>Daughter of Kuroda Hisatsuna (mother)
+| relatives        = Tomita Takasada (brother)<br>Ren'ichi (brother; Tomita Kengyō{{Efn|Blind person.}})<br>Heisuke (brother)<br>Sano Nobuyoshi (brother; adopted by Sano Fusatsuna)<br>A daughter (sister; wife of Kondo Mochikatsu{{Efn|Mother of Kuroda Mochitsuna{{sfn|Hotta|1923|p=831}}.}})
+}}
+
+'''Tomita Nobutaka''' {{Nihongo||富田 信高|extra=died April 7, 1633}} was a military commander and ''[[daimyō]]'' from the [[Azuchi–Momoyama period]] to the early [[Edo period]]. He served as the lord of Anotsu Castle in [[Ise Province]] and the 2nd lord of [[Tsu Domain]]. Following his service in the [[Battle of Sekigahara]], he was transferred to become the 1st lord of [[Uwajima Domain]] in [[Iyo Province]], but was later subjected to domain forfeiture (''kaieki'').
+
+== Biography ==
+=== Early life and succession ===
+Nobutaka was born in [[Ōmi Province]] as the eldest son of Tomita Kazunobu (also known as Nobuhiro or Tomonobu). His mother was a daughter of Kuroda Hisatsuna. His first wife was a daughter of Ukita Yasunobu,{{efn|name="yasu"}} and his second wife was a daughter of Ukita Tadaie (and adopted daughter of [[Ukita Hideie]]).{{sfn|Hotta|1923|p=831}} The woman famous as a female warrior was the latter, the daughter of Tadaie, [[Yuki no Kata|Kita no Kata]]..<ref name="takamure">[https://dl.ndl.go.jp/pid/1229844/1/196 "Takada Nobutaka's wife"], ''Great Japanese Women's Biographical Dictionary, Revised Edition'', by Takamure Itsue, Koseikaku, 1942.</ref>
+
+According to the ''Kansei Chōshū Shokafu'', his initial given name was '''Tomokatsu'''.<ref name="p830">{{Harvnb|Hotta|1923|p=830}}</ref> Other variants of his given name include '''Tomoharu''', '''Nobukatsu''',<ref name="p170">{{Harvnb|Takayanagi|Matsudaira|1981|loc=p. 170}}</ref> and Nobutaka written with alternate characters. The ''Yashi'' records his given name as "Tomonobu", causing confusion in some publications, but genealogical records indicate this was the name of his father, Kazunobu.{{Sfn|Ugami|2011|p=27}}
+
+Because his father served [[Toyotomi Hideyoshi|Hashiba Hideyoshi]] as a close confidant, Nobutaka also entered the service of the [[Kanpaku]] Hideyoshi in [[Tenshō]] 16 (1588).
+
+In [[Bunroku]] 3 (1594), he was appointed Junior Fifth Rank, Lower Grade, and Governor of Shinano (Shinano no Kami). On February 28, Bunroku 4 (July 15, 1595),{{Efn|The ''Kansei-fu'' lists the date as July 15. The February 28 date is based on the ''Tomita Documents''<ref name="p170"/>.}} his father received an additional stipend of 20,000 ''koku'' in Anno District, Ise Province, which Kazunobu transferred directly to Nobutaka.
+
+In [[Keichō]] 3 (1598), following Hideyoshi's death, Nobutaka received a sword made by Mitsutada as a keepsake. In Keichō 4 (1599), he succeeded his father as head of the family upon Kazunobu's retirement, becoming a ''daimyō'' governing Anotsu Castle with a domain of 50,000 ''koku'' (also recorded as 60,000 ''koku'').
+
+=== Siege of Anotsu Castle ===
+In June 1600 (Keichō 5), when [[Tokugawa Ieyasu]] raised forces for the [[Aizu Campaign]] against the Uesugi clan, Nobutaka joined the expedition leading 300 vassals, assigning himself to the forces of [[Sakakibara Yasumasa]].<ref name="p830"/> On July 12, during the march, [[Ishida Mitsunari]] raised troops. At the Oyama Council, Nobutaka, along with other commanders, decided to support Ieyasu. Although the Tomita clan originated from Ōmi Province like Mitsunari, Nobutaka and Kazunobu were reportedly on bad terms with Mitsunari.{{Sfn|Ugami|2011|p=28}}
+
+To secure Anotsu Castle, a key transit point, Ieyasu ordered Nobutaka and Wakebe Mitsuyoshi, the lord of Ueno Castle in Ise, to return ahead of the main army and strengthen their defenses. On August 1, Nobutaka and Mitsuyoshi departed in haste from [[Oyama, Tochigi|Oyama]] in Shimotsuke Province, proceeded down the Tōkaidō, and reached [[Ikeda Terumasa]]'s [[Yoshida Castle (Mikawa Province)|Yoshida Castle]] in Mikawa Province, where they borrowed hundreds of troop transports to cross [[Mikawa Bay]]. En route, they encountered naval forces of the Western Army under [[Kuki Yoshitaka]] enforcing a blockade on [[Ise Bay]]. However, Nobutaka, who was on friendly terms with Yoshitaka, deceived him by claiming he was abandoning the Eastern Army to join the Western forces, successfully escaping danger.
+
+The Western forces besieging [[Fushimi Castle]] advanced a large army from Iga toward Ise Road, approaching the area. Mitsuyoshi decided his own Ueno Castle was unsuited for defense, abandoned it, and joined Nobutaka at Anotsu Castle to guard the eastern gate. Nobutaka attempted to notify the Eastern Army of the siege and request that Ieyasu hasten his march west, but communications were severed due to Kuki's naval blockade. Meanwhile, [[Furuta Shigekatsu]], lord of [[Matsusaka Castle]] who was besieged by [[Nabeshima Katsushige]], detached a small contingent to reinforce the southern enclosure of Anotsu Castle. Nobutaka prepared for the siege with 1,600 troops<ref name="p1809">{{Harvnb|Dai Nihonjin Biographical Dictionary Publication Society|1926|loc=p. 1809}}</ref> (also reported as 1,700{{Sfn|Ugami|2011|p=28}}). In contrast, Western Army forces under [[Mōri Hidemoto]], [[Natsuka Masaie]], [[Ankokuji Ekei]], Shishido Mototsugu, and [[Kikkawa Hiroie]] totaled 30,000 men. Natsuka Masaie's troops advanced ahead to assault Anotsu Castle, but upon seeing thousands of Nobutaka's men aboard landing vessels on the beach, mistook them for the main Eastern force and fled into the mountains of Suzuka and Kameyama. Realizing the mistake later, they returned, but Nobutaka routed them in a night raid.<ref name="p1809"/>
+
+On August 23, the attack on Anotsu Castle commenced. On August 24, Sairai-ji Temple caught fire, spreading flames into the town. Western troops capitalized on the chaos by scaling the castle walls, prompting Nobutaka and Mitsuyoshi to sally out in counterattack.<ref name="p1809"/> Mitsuyoshi fought bravely but withdrew after exchanging injuries with Shishido Mototsugu. Nobutaka fought personally with a spear until he was surrounded. A young warrior mounted on horseback charged in alone to rescue him. Later historical accounts recounted this warrior's appearance: "Beautiful and brave... hearing of the emergency, charging out alone, armor gleaming, breaking through the ranks, drawing all eyes... and rescuing Nobutaka."<ref>{{cite book |last=Nakai |first=Chikuzan |date=1876 |title=Itsushi |script-title=ja:逸史 |volume=3 |publisher=Asai Kichibei |url=https://dl.ndl.go.jp/pid/781729/1/27 |language=ja}}</ref> This warrior was later identified as Nobutaka's wife. Despite their defense, the outer enclosures fell, forcing the defenders into the inner keep. On August 25, during a general assault, Nobutaka opened the gates, launched a strike that killed over 500 enemy soldiers, repulsed the attackers, and retreated back inside.
+
+On August 26, facing exhaustion, accounts vary as to how the siege ended: Nobutaka threw arrow-letters requesting peace,<ref name="p830"/> Mōri Hidemoto arranged a truce through the monk Mokujiki Ōki,<ref name="p1809"/> or Nobutaka accepted a surrender recommendation from Kikkawa Hiroie.{{Sfn|Ugami|2011|p=29}} Terms were established, the castle was yielded, and Nobutaka entered the priesthood at Takadayama Senshū-ji Temple before departing for [[Mount Kōya]].<ref name="p831"/><ref name="p1809"/>{{Sfn|Ugami|2011|p=29}}
+
+=== Uwajima transfer and domain forfeiture ===
+Following the Eastern Army's victory at Sekigahara, Ieyasu praised Nobutaka's loyalty, restored his original holdings, and granted an additional 20,000 ''koku'' within Ise Province.<ref name="p831">{{Harvnb|Hotta|1923|loc=p. 831}}</ref><ref name="p1809"/> Nobutaka subsequently worked to rebuild the town of Tsu, which had been damaged during the conflict.{{Sfn|Ugami|2011|p=29}}
+
+In 1605, while in Fushimi, [[Sakazaki Naomori]] (lord of [[Tsuwano Domain]] in Iwami Province) discovered that his nephew, Ukita Samon, had been involved in an affair with a servant youth who was the object of Naomori's affection (''[[shūdō]]''). Naomori ordered a retainer to execute the servant youth. Naomori was the younger brother of Nobutaka's wife (Kita no Kata) and thus Nobutaka's brother-in-law, while Ukita Samon was also a nephew to Nobutaka's wife. Angered by the execution, Samon killed the retainer who executed the order and fled to Osaka to his grandfather, Ukita Tadaie. Tadaie, who was also Naomori's father, worried for Samon's safety and sent him with a letter to take refuge with Nobutaka. Naomori sent men demanding Samon's custody. Nobutaka concealed Samon, claiming he had already departed, and denied Naomori entry to search Tsu Castle due to the lord's absence. Naomori then seized Nobutaka's retainers as hostages and pursued Nobutaka to Fushimi. Retainers dissuaded Naomori from attacking Nobutaka directly, so Naomori instead filed a formal complaint with Ieyasu, accusing Nobutaka of sheltering a fugitive. Ieyasu declined to intervene, noting that government authority had been transferred to [[Tokugawa Hidetada]].<ref name="p831"/><ref name="p1809"/><ref>{{Citation|last=Okimoto|first=Tsunekichi|title=Sakazaki Dewa-no-kami (Tsuwano Monogatari; 4)|year=1972|chapter=The Dispute with Tomita Nobutaka|publisher=Tsuwano History Series Publication Society|pages=40–41|url={{NDLDC|9572669/27}}}}</ref>
+
+On September 15, 1608, Nobutaka was transferred to Itajima Castle in Iyo Province, establishing [[Uwajima Domain]] assessed at 101,900 ''koku''.{{Sfn|Ugami|2011|pp=27–29}} (Some sources record an addition of 50,000 ''koku'' for a total of 120,000 ''koku''.<ref name="p831"/>) In the same year, he was promoted to Junior Fourth Rank, Lower Grade. Nobutaka undertook maritime and excavation works to establish the administration of Uwajima Domain.{{Sfn|Ugami|2011|p=30}}
+
+Following the transfer, Ukita Samon secretly left the domain and sought refuge with Takahashi Mototane (lord of [[Nobeoka Domain]] in Hyūga Province). Nobutaka's wife took pity on Samon and sent him an allowance of 300 ''koku'' of rice. However, a servant stolen her letter and fled to Naomori, seeking a pardon to return home. In 1613, Naomori brought the letter to Edo and appealed directly to Shogun Hidetada. Ieyasu was present at Edo Castle alongside Hidetada and the [[Rōjū]]. On October 8, a verdict was issued faulting Nobutaka's wife, resulting in the forfeiture of Nobutaka's domain (''kaieki''). His younger brother Sano Nobuyoshi (lord of [[Sano Domain]] in Shimotsuke Province) and Takahashi Mototane, who had harbored Samon, were also stripped of their domains. Samon was executed.<ref name="p831"/><ref name="p1809"/> On October 25, Nobutaka was placed under the custody of [[Torii Tadamasa]] of [[Iwakidaira Domain]] in Mutsu Province and confined to Iwaki.<ref name="p831"/> Historical analysis suggests that the 8-year-old feud served as a pretext, and the actual cause was involvement in the Ōkubo Nagayasu Incident.{{Sfn|Ugami|2011|p=35}}{{Efn|The primary wife of Ōkubo Nagayasu's eldest son was a daughter of Ishikawa Yasunaga, whose sisters were married to Nobutaka and Takahashi Mototane.}}
+
+Nobutaka died in 1633 at Zenchō-ji, a temple of the Myōshin-ji branch of Rinzai Zen in Onahama (present-day [[Iwaki, Fukushima]]).{{Sfn|Ugami|2011|p=35}}
+
+== Family ==
+* '''Father:''' Tomita Kazunobu (d. 1599)
+* '''Mother:''' Daughter of Kuroda Hisatsuna
+* '''Siblings:'''
+** Tomita Takasada (brother)
+** Ren'ichi (brother; Tomita Kengyō){{Efn|A blind person.}}
+** Heisuke (brother)
+** Sano Nobuyoshi (brother){{Efn|Adopted by Sano Fusatsuna.}}
+** Sister (wife of Kondo Mochikatsu){{Efn|Mother of Kuroda Mochitsuna.{{sfn|Hotta|1923|p=831}}}}
+* '''Spouses:'''
+** Daughter of Ukita Yasunobu{{Efn|Vassal of Ukita Naoie.{{sfn|Hotta|1923|p=831}}}}
+** Kita no Kata – Daughter of Ukita Tadaie and adopted daughter of [[Ukita Hideie]], commonly known in later popular accounts as [[Yuki no Kata]]{{sfn|Hotta|1923|p=831}}. Famous for her participation as a female warrior during the Siege of Anotsu Castle<ref name="takamure">[https://dl.ndl.go.jp/pid/1229844/1/196 "Takada Nobutaka's wife"], ''Great Japanese Women's Biographical Dictionary, Revised Edition'', by Takamure Itsue, Koseikaku, 1942.</ref>
+* '''Children:'''
+** Tomita Tomoyuki (eldest son; born to Kita no Kata) – Also known as Tōgorō, Yo'emon, and Raimo. Served [[Tokugawa Yorifusa]]; his descendants continued as retainers of the [[Mito Domain]].
+** Tomita Tomoyoshi (second son; born to a concubine, daughter of Ōmori Sakon) – Served [[Tokugawa Tsunayoshi]] during his tenure as lord of [[Tatebayashi Domain]] and later became a [[hatamoto]]; his son Tomosato reached 7,000 ''koku'' as an upper-tier hatamoto.
+
+== Notes ==
+{{Notelist}}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+
+== Bibliography ==
+* {{cite book |last=Ugami |first=Yukio |date=July 2011 |title=Uwajima Domain |series=Series: Domain Stories |publisher=Gendaishokan |language=ja |isbn=978-4-7684-7126-5}}
+* {{cite book |last=Hotta |first=Masaatsu |year=1923 |chapter=Tomita clan |title=Kansei Chōshū Shokafu |volume=7 |publisher=Kokumin Tosho |url=https://dl.ndl.go.jp/pid/1082721/1/426 |language=ja}}
+* {{cite book |editor-last=Dai Nihonjin Biographical Dictionary Publication Society |year=1926 |title=Dai Nihonjin Biographical Dictionary |volume=2 |publisher=Dai Nihonjin Biographical Dictionary Publication Society |url=https://dl.ndl.go.jp/pid/1879535/1/184 |language=ja}}
+* {{cite book |last1=Takayanagi |first1=Mitsutoshi |last2=Matsudaira |first2=Toshiichi |year=1981 |title=Dictionary of Sengoku Period Figures |publisher=Yoshikawa Kōbunkan |pages=170 |language=ja}}
+
+{{DEFAULTSORT:Tomita Nobutaka}}
+[[:Category:daimyō]]
+[[:Category:Tozama daimyō]]
+[[:Category:16th-century births]]
+[[:Category:1633 deaths]]

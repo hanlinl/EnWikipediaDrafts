@@ -1,0 +1,70 @@
+{{Short description|Nature reserve in Limpopo, South Africa}}
+{{Draft topics|southern-africa}}
+{{AfC topic|geo}}
+{{AfC submission|||ts=20261207181046|u=SehmL|ns=118}}
+{{AfC submission|d|ai|u=SehmL|ns=118|decliner=Theroadislong|declinets=20261012140059|ts=20261012132954}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I wrote the original draft and selected the sources. I used Claude (Anthropic) to edit it for Wikipedia style, convert it to wikitext and format the citations. I checked the content against the cited sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:SehmL|SehmL]] ([[User talk:SehmL|talk]]) 13:29, 12 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:SehmL|SehmL]] ([[User talk:SehmL|talk]]) 13:24, 12 October 2026 (UTC)}}
+
+----
+
+'''Karongwe Private Game Reserve''', also known as '''Karongwe Game Reserve''', is in [[Limpopo]], South Africa, near [[Hoedspruit]] and the [[Drakensberg]] escarpment. The reserve forms part of the Kruger to Canyons Biosphere Region, which is recognised by UNESCO.
+
+The reserve is home to a wide range of wildlife, including [[lion]], [[leopard]], [[African bush elephant|elephant]], [[African buffalo|Cape buffalo]], [[rhinoceros|rhino]], [[cheetah]] and [[African wild dog]]s.<ref name="travelage2016" /> It has also been the focus of scientific research into large predators and how they are managed in fenced reserves. In March 2024, Karongwe was formally declared a nature reserve under Limpopo provincial legislation.
+
+== History ==
+Karongwe was established in the late 1990s when neighbouring farms in Limpopo's [[Lowveld]] were brought together to create a larger conservation area. Fences between the properties were removed, allowing wildlife to move more freely across the reserve.<ref name="lehmann2008" />
+
+The Karongwe Association was established in 2001 to help landowners work together to manage the reserve and its wildlife.<ref name="wheretostay" />
+
+Scientific studies dating back to 1999 describe Karongwe as a protected area covering around 85km².<ref name="lehmann2008" />
+
+=== Protected-area status ===
+On 22 March 2024, Karongwe Game Reserve was officially declared a nature reserve under Limpopo provincial law (Provincial Notice 534 of 2024, Gazette No. 3503).<ref name="gazette2024" /> The Kruger to Canyons Biosphere Region has identified Karongwe as one of several newly declared protected areas that help connect the Greater Kruger landscape with the Drakensberg escarpment. These connections allow wildlife and natural habitats to extend across a wider area.<ref name="k2c2024" /><ref name="k2ccorridor" />
+
+=== Ownership ===
+Historically, the land within Karongwe has been owned by several landowners. In December 2024, the Hanni family sold the Karongwe Portfolio to Karongwe Investment Holdings. Trade reports said the sale included five safari lodges and a majority interest in the land within the reserve.<ref name="govacation2025" />
+
+== Geography ==
+Karongwe is in north-eastern South Africa, west of the [[Kruger National Park]] and near the Drakensberg escarpment. The landscape includes open [[savanna]], vegetation along the rivers and streams that flow seasonally.<ref name="travelage2016" />
+
+The reserve is part of the wider Kruger to Canyons Biosphere Region, which connects Kruger National Park, the [[Blyde River Canyon]] and surrounding protected areas. These include privately owned reserves, communal land and areas formally protected by government.<ref name="unesco" />
+
+== Wildlife and research ==
+After the internal fences were removed, native wildlife was reintroduced to the former farmland. Today, the reserve is home to the [[Big Five game|Big Five]], along with cheetahs, African wild dog, [[spotted hyena]], [[giraffe]], [[zebra]] and a variety of antelope species.<ref name="travelage2016" />
+
+=== Lion research ===
+Between 1999 and 2005, researchers monitored lions that had been reintroduced to Karongwe. They used [[radio telemetry]] to study how the lions moved around the reserve, defended their territory, reproduced and hunted for food.<ref name="lehmann2008" /> Findings from this research have also been referenced in the South African government's Biodiversity Management Plan for the African Lion.<ref name="lionbmp" />
+
+=== Large carnivore ecology ===
+Researchers at Karongwe have also studied how the risk of encountering lions affects animals such as [[plains zebra]] and [[blue wildebeest]]. The research looked at how this risk influences the size of their groups and the areas where they choose to live and feed.<ref name="plos2010" />
+
+=== Cheetah and wild dog conservation ===
+In South Africa, cheetahs and African wild dogs are sometimes moved between fenced reserves as part of coordinated conservation efforts, called [[metapopulation]] programmes. These moves help maintain healthy populations and genetic diversity. Karongwe has taken part in these initiatives.<ref name="travelage2016" />
+
+== Tourism ==
+Safari tourism is Karongwe's main economic activity. In 2016, travel-industry coverage reported that the reserve had five safari lodges.<ref name="travelage2016" /> By 2026, its accommodation options included Becks Safari Lodge, Chisomo Safari Camp, Karongwe River Safari Lodge, Kuname Safari Lodge, Shidluli Safari Lodge, and Noka House.<ref name="safaricom2026" />
+
+== Community involvement ==
+Businesses within Karongwe have supported environmental education and community projects in the surrounding areas. These include the Little Paws Programme, which gives children opportunities to learn about nature and conservation and was up and running by 2020.<ref name="ntaba2020" />
+
+== References ==
+{{reflist|refs=
+<ref name="lehmann2008">{{cite journal |last1=Lehmann |first1=M. B. |last2=Funston |first2=P. J. |last3=Owen |first3=C. R. |last4=Slotow |first4=R. |date=2008 |title=Home range utilisation and territorial behaviour of lions (''Panthera leo'') on Karongwe Game Reserve, South Africa |journal=PLOS ONE |volume=3 |issue=12 |page=e3998 |doi=10.1371/journal.pone.0003998 |doi-access=free}}</ref>
+<ref name="plos2010">{{cite journal |last1=Thaker |first1=M. |last2=Vanak |first2=A. T. |last3=Owen |first3=C. R. |last4=Ogden |first4=M. B. |last5=Slotow |first5=R. |date=2010 |title=Group dynamics of zebra and wildebeest in a woodland savanna: effects of predation risk and habitat density |journal=PLOS ONE |volume=5 |issue=9 |page=e12758 |doi=10.1371/journal.pone.0012758 |doi-access=free}}</ref>
+<ref name="lionbmp">{{cite web |title=Biodiversity Management Plan for the African Lion (''Panthera leo'') |publisher=Department of Environmental Affairs, Government of South Africa |date=December 2015 |url=https://www.gov.za/sites/default/files/gcis_document/201512/39468gen1190.pdf |access-date=9 October 2026}}</ref>
+<ref name="gazette2024">{{cite journal |title=Provincial Notice 534 of 2024: Declaration of Karongwe Game Reserve as a nature reserve |journal=Limpopo Provincial Gazette |issue=3503 |date=22 March 2024}}<!-- add a URL if an online copy of the gazette can be located --></ref>
+<ref name="unesco">{{cite web |title=Kruger to Canyons Biosphere Reserve, South Africa |publisher=UNESCO |url=https://www.unesco.org/en/mab/kruger-canyons |access-date=9 October 2026}}</ref>
+<ref name="k2c2024">{{cite web |title=Newly declared protected areas in the Kruger to Canyons Biosphere Region |publisher=Kruger to Canyons Biosphere Region |date=5 April 2024 |url=https://kruger2canyons.org/2024/04/05/1949/ |access-date=9 October 2026}}<!-- check exact page title --></ref>
+<ref name="k2ccorridor">{{cite web |title=Project profile: Corridor Initiative |publisher=Kruger to Canyons Biosphere Region |date=2025 |url=https://kruger2canyons.org/wp-content/uploads/2025/05/K2C-Project-Profile-Corridor-Initiative.pdf |access-date=9 October 2026}}</ref>
+<ref name="travelage2016">{{cite web |title=Search for the Big Five at Karongwe Private Game Reserve |work=TravelAge West |date=2016 |url=https://www.travelagewest.com/Travel/Hotels/Search-for-The-Big-Five-at-Karongwe-Private-Game-Reserve |access-date=9 October 2026}}</ref>
+<ref name="govacation2025">{{cite web |title=What's up in Africa – 21 January 2025 |work=Go Vacation Africa |date=21 January 2025 |url=https://www.go-vacation.co.za/whats-up-in-africa-21-january-2025/ |access-date=9 October 2026}}</ref>
+<ref name="wheretostay">{{cite web |title=Karongwe Private Game Reserve, Limpopo |work=WhereToStay |url=https://www.wheretostay.co.za/topic/5504-karongwe-private-game-reserve-limpopo |access-date=9 October 2026}}</ref>
+<ref name="ntaba2020">{{cite web |title=Karongwe Portfolio |publisher=Ntaba Africa |date=2020 |url=https://ntabaafrica.com/karongwe-portfolio/ |access-date=9 October 2026}}</ref>
+<ref name="safaricom2026">{{cite web |title=Why Karongwe is one of South Africa's best-value luxury safari destinations |work=Safari.com |date=11 August 2026 |url=https://www.safari.com/blog/karongwe-best-value-luxury-safari |access-date=9 October 2026}}</ref>
+}}
+
+<!-- CATEGORIES: while this is in Draft space, keep the leading colon so the page isn't added to live categories. Remove the colon after acceptance. -->
+[[:Category:Protected areas of Limpopo]]

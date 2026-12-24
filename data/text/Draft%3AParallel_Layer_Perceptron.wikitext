@@ -1,0 +1,110 @@
+{{Short description|Multiplicative artificial neural network architecture}}
+{{Draft topics|stem}}
+{{AfC topic|other}}
+{{AfC submission|||ts=20261207155044|u=~2026-63974-86|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>In the first submited version I have used the Gemini to fix grammar contents. This new version was fully edited without any assistence of AI, not even for text corrections. This version is considerably distinct to the previous ones. 
+
+The equations it self and mathematical part were kept as in the original since they are a precise description/reproduction of the original papers. 
+
+I believe this version is better suited for the compliance. With you have any comments or suggestion, please let me know. 
+
+Kind Regards,</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-63974-86|~2026-63974-86]] ([[User talk:~2026-63974-86|talk]]) 15:50, 7 December 2026 (UTC)}}
+{{AfC submission|d|ai|u=Douglas.agv|ns=118|decliner=Gurkubondinn|declinets=20261205122705|ts=20261205120921}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiIt was used to help to validate the adherence with the Wiki rules and grammar. The following pront was used in loop through Gemini. 
+confira o texto se está de acordo com as poíticas da wiki e faça as correções gramaticaise ortográficas necessárias. não altere o estilo e sginificado do texto. formate o material para publicação.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Douglas.agv|Douglas.agv]] ([[User talk:Douglas.agv|talk]]) 12:09, 5 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Douglas.agv|Douglas.agv]] ([[User talk:Douglas.agv|talk]]) 22:54, 4 December 2026 (UTC)}}
+
+----
+
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+[[File:PLP - Parallel Layer Perceptron.svg|thumb|Architecture of the parallel layer perceptron]]
+
+The '''parallel layer perceptron''' ('''PLP''') is a multiplicative feedforward [[artificial neural network]] architecture in which parallel layers of [[perceptron]]s are combined through a product of functions (multiplicative network), instead of the composition of functions across successive layers (additive network) used in [[multilayer perceptron]]s (MLPs).<ref name="Caminhas2003">{{cite journal |last1=Caminhas |first1=Walmir M. |last2=Vieira |first2=Douglas A. G. |last3=Vasconcelos |first3=João A. |year=2003 |title=Parallel layer perceptron |journal=Neurocomputing |volume=55 |issue=3–4 |pages=771–778 |doi=10.1016/S0925-2312(03)00440-5}}</ref><ref name="Rumelhart1986">{{cite book |last1=Rumelhart |first1=David E. |last2=Hinton |first2=Geoffrey E. |last3=Williams |first3=Ronald J. |year=1986 |chapter=Learning internal representations by error propagation |editor1-last=Rumelhart |editor1-first=David E. |editor2-last=McClelland |editor2-first=James L. |title=Parallel Distributed Processing: Explorations in the Microstructure of Cognition |volume=1 |publisher=MIT Press |pages=318–362}}</ref> 
+
+Some extentions include: [[multi-objective optimization|multiobjective]] complexity control<ref name="Vieira2007">{{cite journal |last1=Vieira |first1=Douglas A. G. |last2=Vasconcelos |first2=João A. |last3=Caminhas |first3=Walmir M. |year=2007 |title=Controlling the parallel layer perceptron complexity using a multiobjective learning algorithm |journal=Neural Computing and Applications |volume=16 |issue=4–5 |pages=317–325 |doi=10.1007/s00521-006-0052-z}}</ref>, an [[extreme learning machine]] (ELM) <ref name="Tavares2015">{{cite journal |last1=Tavares |first1=L. D. |last2=Saldanha |first2=R. R. |last3=Vieira |first3=D. A. G. |year=2015 |title=Extreme learning machine with parallel layer perceptrons |journal=Neurocomputing |volume=166 |pages=164–171 |doi=10.1016/j.neucom.2015.04.018}}</ref>, and variants of the reference architecture<ref name="Henriquez2017">{{cite journal |last1=Henríquez |first1=Pablo A. |last2=Ruz |first2=Gonzalo A. |year=2017 |title=Extreme learning machine with a deterministic assignment of hidden weights in two parallel layers |journal=Neurocomputing |volume=226 |pages=109–116 |doi=10.1016/j.neucom.2016.11.040}}</ref><ref name="LiG2018">{{cite journal |last1=Li |first1=Guoqiang |last2=Qi |first2=Xiaobin |last3=Chen |first3=Bin |last4=Ma |first4=Yunpeng |last5=Niu |first5=Peifeng |last6=Chen |first6=Zhiwang |year=2018 |title=Fast Learning Network with Parallel Layer Perceptrons |journal=Neural Processing Letters |volume=47 |issue=2 |pages=549–564 |doi=10.1007/s11063-017-9667-6}}</ref>.
+
+== Architecture ==
+Consider a network with <math>n</math> inputs and <math>m</math> perceptrons in each parallel layer, the output <math>y_t</math> for the <math>t</math>-th sample is<ref name="Caminhas2003" />
+
+<math display="block">y_t = \beta\left( \sum_{j=1}^{m} \gamma(a_{jt})\,\phi(b_{jt}) \right),</math>
+
+where:
+* <math>\beta(\cdot)</math>, <math>\gamma(\cdot)</math> and <math>\phi(\cdot)</math> are [[activation function]]s, such as hyperbolic tangent, Gaussian or identity function;
+* <math>a_{jt} = \sum_{i=0}^{n} p_{ji} x_{it}</math> and <math>b_{jt} = \sum_{i=0}^{n} v_{ji} x_{it}</math> are linear combinations (weighted sums) of the inputs;
+* <math>p_{ji}</math> and <math>v_{ji}</math> are the elements of the weight matrices <math>P</math> and <math>V</math>, both of size <math>m \times (n+1)</math>;
+* <math>x_{0t} = 1</math> is a constant input, thus, <math>p_{j0}</math> and <math>v_{j0}</math> act as bias terms.
+
+=== Linear–nonlinear formulation ===
+Consider a general nonlinear <math>\phi(\cdot)</math> , and setting <math>\gamma(\cdot)</math> and <math>\beta(\cdot)</math> as an identity function, for an special case for which an efficient training algorithm was deployed. The output is a multiplicative network, were the output can be written as:<ref name="Caminhas2003" />
+
+<math display="block">y_t = \sum_{j=1}^{m} a_{jt}\,\phi(b_{jt}) = \sum_{j=1}^{m} L_j N_j,</math>
+
+where:
+* <math>L_j = a_{jt}</math>, is the linear layer, and;
+* <math>N_j = \phi(b_{jt})</math>, is the nonlinear layer. 
+
+
+This special case was deployed aiming to have a convex quadratic function for the sum of the squared errors, when N is fixed. <ref name="Caminhas2003" />
+
+== Universal approximation ==
+A single-hidden-layer feed forward network is a particular case of the PLP archtecture, considering the linear-nonlinear PLP with the linear weights equal to zero for for <math>i \ge 1</math>. As a result, the universal approximation theorem can be applied, given that <math>\phi(\cdot)</math> is continuous, bounded and non-constant function. Consequently, for functions, such as logistic, hyperbolic tangent or Gaussian it can approximate any continuous function on a compact set to arbitrary accuracy.<ref name="Caminhas2003" /><ref name="Hornik1991">{{cite journal |last1=Hornik |first1=Kurt |year=1991 |title=Approximation capabilities of multilayer feedforward networks |journal=Neural Networks |volume=4 |issue=2 |pages=251–257 |doi=10.1016/0893-6080(91)90009-T |bibcode=1991NN......4..251H }}</ref>. 
+
+== Learning algorithm ==
+This linear-nonlinear case was inspired by the Multi-layer Perceptrons (MPLs) and [[adaptive neuro fuzzy inference system]]s (ANFIS)<ref name="Jang1993">{{cite journal |last1=Jang |first1=J.-S. R. |year=1993 |title=ANFIS: adaptive-network-based fuzzy inference system |journal=IEEE Transactions on Systems, Man, and Cybernetics |volume=23 |issue=3 |pages=665–685 |doi=10.1109/21.256541 |bibcode=1993ITSMC..23..665J }}</ref> , and a combination of [[backpropagation]]<ref name="Rumelhart1986" /> and [[least squares|least-squares estimation]] were considered. For a quadratic errors, we have:
+
+<math display="block">E(P,V) = \frac{1}{2} \sum_{t=1}^{T} \left( y_t - y_{d,t}(P,V) \right)^2,</math>
+
+where <math>y_{d,t}</math> is the desired output for sample <math>t</math> , <math>T</math> is the total number of samples, and P and V are the network weights. The training consists of two steps:<ref name="Caminhas2003" />
+
+# '''Linear weights (<math>P</math>):''' With <math>V</math> fixed, the weights of <math>P</math>  that minimize <math>E</math> are obtained in closed form:
+#: <math display="block">l^* = C^{+} y_d,</math>
+#: where <math>C^{+}</math> is the [[Moore–Penrose inverse]] of <math>C</math>, equal to <math>(C^\mathsf{T} C)^{-1} C^\mathsf{T}</math> when <math>C</math> has full column rank, and <math>C</math> is a <math>T \times m(n+1)</math> matrix with entries <math>c_{tk} = x_{it}\,\phi(b_{jt})</math>.
+#:
+# '''Nonlinear weights (<math>V</math>):''' After updating <math>P</math> it is fixed, and each weight in <math>V</math> is adjusted by gradient descend:
+#: <math display="block">v_{ji} \leftarrow v_{ji} - \alpha \frac{\partial E}{\partial v_{ji}}, \qquad \frac{\partial E}{\partial v_{ji}} = \sum_{t=1}^{T} \left( y_t - y_{d,t} \right) a_{jt}\, \phi'(b_{jt})\, x_{it}.</math> 
+#: where with learning rate <math>\alpha</math>and  <math>\frac{\partial E}{\partial v_{ji}}</math> is the partial derivative of E related to <math>v_{ji}</math>.
+
+== Comparison with MLP and ANFIS ==
+The PLP was designed to incorporate features of both MLPs<ref name="Cybenko1989">{{cite journal |last1=Cybenko |first1=George |year=1989 |title=Approximation by superpositions of a sigmoidal function |journal=Mathematics of Control, Signals, and Systems |volume=2 |issue=4 |pages=303–314 |doi=10.1007/BF02551274 |bibcode=1989MCSS....2..303C |url=https://hal.science/hal-03753170 }}</ref> and ANFIS<ref name="Jang1993" />. A comparison between is presented in the next table. 
+
+{| class="wikitable"
+|-
+! Feature !! Multilayer perceptron (MLP) !! ANFIS !! Parallel layer perceptron (PLP)
+|-
+| '''Mapping mechanism''' || Composition of functions || Fuzzy if–then rules with linear consequents || Product of functions
+|-
+| '''Growth with number of inputs <math>n</math>''' || Linear || Exponential (<math>N = M^n</math> rules) || Linear
+|-
+| '''Error surface''' || Non-convex in hidden-layer weights || Convex quadratic in consequent parameters for fixed premises || Convex quadratic in <math>P</math> for fixed <math>V</math> (linear–nonlinear case)
+|-
+| '''Typical learning''' || [[Backpropagation]] or second-order methods such as [[Levenberg–Marquardt algorithm|Levenberg–Marquardt]]<ref name="Hagan1994">{{cite journal |last1=Hagan |first1=Martin T. |last2=Menhaj |first2=Mohammad B. |year=1994 |title=Training feedforward networks with the Marquardt algorithm |journal=IEEE Transactions on Neural Networks |volume=5 |issue=6 |pages=989–993 |doi=10.1109/72.329697 |pmid=18267874 |bibcode=1994ITNN....5..989H }}</ref> || Hybrid: least squares for consequents, gradient descent for premises<ref name="Jang1993" /> || Hybrid: least squares for <math>P</math>, gradient descent for <math>V</math><ref name="Caminhas2003" />
+|-
+| '''Parallelism''' || Layers evaluated in sequence || Layers evaluated in sequence || Parallel layers can be evaluated independently<ref name="Caminhas2003" />
+|}
+
+== Extensions ==
+
+=== Multiobjective training and structural risk minimization ===
+The [[structural risk minimization]] was treated as a multiobjective optimization training<ref name="Vieira2007" />, which was latter inserted in a framework with  a Q-norm complexity measure and the minimum gradient method<ref name="Vieira2008TNN">{{cite journal |last1=Vieira |first1=Douglas A. G. |last2=Takahashi |first2=Ricardo H. C. |last3=Palade |first3=Vasile |last4=Vasconcelos |first4=João A. |last5=Caminhas |first5=Walmir M. |year=2008 |title=The Q-Norm Complexity Measure and the Minimum Gradient Method: A Novel Approach to the Machine Learning Structural Risk Minimization Problem |journal=IEEE Transactions on Neural Networks |volume=19 |issue=8 |pages=1415–1430 |doi=10.1109/TNN.2008.2000442 |pmid=18701371 }}</ref>.
+
+=== Parallel layer extreme learning machine ===
+The linear-nonlinear PLP was explored in the context of  [[extreme learning machine]] (ELM) approach<ref name="Tavares2015" /> <ref name="Gelvez2024">{{cite journal |last1=Gelvez-Almeida |first1=E. |last2=Mora |first2=M. |last3=Barrientos |first3=R. J. |last4=Hernández-García |first4=R. |last5=Vilches-Ponce |first5=K. |last6=Vera |first6=M. |year=2024 |title=A Review on Large-Scale Data Processing with Parallel and Distributed Randomized Extreme Learning Machine Neural Networks |journal=Mathematical and Computational Applications |volume=29 |issue=3 |pages=40 |doi=10.3390/mca29030040 |doi-access=free }}</ref>, proving its suitability for this tranning approach.
+
+=== Variants ===
+Variants of the PLP was proposed by research groups which were not involved in the original. Many cases are related to ELM. A topology in which both parallel layers are nonlinear was explored in<ref name="Henriquez2017" />, while  a parallel single-hidden-layer network was added to the fast learning network<ref name="LiG2018" />.
+
+== Applications ==
+The PLP was applied in a large range of application, including: electromagnetic devices optimization<ref name="Vieira2008TMAG">{{cite journal |last1=Vieira |first1=D. A. G. |last2=Vasconcelos |first2=J. A. |last3=Palade |first3=V. |last4=Caminhas |first4=W. M. |year=2008 |title=The Minimum Gradient Complexity Control Applied to Sensitivity Extraction of Electromagnetic Devices |journal=IEEE Transactions on Magnetics |volume=44 |issue=6 |pages=1114–1117 |doi=10.1109/TMAG.2007.915896 |bibcode=2008ITM....44.1114V }}</ref>, [[ground-penetrating radar]] data<ref name="Travassos2009">{{cite journal |last1=Travassos |first1=X. L. |last2=Vieira |first2=D. A. G. |last3=Palade |first3=V. |last4=Nicolas |first4=A. |year=2009 |title=Noise Reduction in a Non-Homogenous Ground Penetrating Radar Problem by Multiobjective Neural Networks |journal=IEEE Transactions on Magnetics |volume=45 |issue=3 |pages=1454–1457 |doi=10.1109/TMAG.2009.2012677 |bibcode=2009ITM....45.1454T }}</ref>,  [[electrical capacitance tomography]]<ref name="Zhang2021">{{cite journal |last1=Zhang |first1=Lifeng |last2=Zhu |first2=Yanfeng |year=2021 |title=基于MO-PLP-ELM及电容层析成像的两相流流型辨识 |trans-title=Identification of two-phase flow based on MO-PLP-ELM and electrical capacitance tomography |journal=Acta Metrologica Sinica |language=zh |volume=42 |issue=3 |pages=334–338 |doi=10.3969/j.issn.1000-1158.2021.03.12}}</ref>, surgical steps segmentation<ref name="Ibragimov2024">{{cite journal |last1=Ibragimov |first1=B. |last2=Mello-Thoms |first2=C. |year=2024 |title=The Use of Machine Learning in Eye Tracking Studies in Medical Imaging: A Review |journal=IEEE Journal of Biomedical and Health Informatics |volume=28 |issue=6 |pages=3597–3612 |doi=10.1109/JBHI.2024.3371893 |pmid=38421842 |pmc=11262011 |bibcode=2024IJBHI..28.3597I }}</ref>,  [[NOx|NO<sub>x</sub>]] emissions of a boiler<ref name="LiX2018">{{cite journal |last1=Li |first1=Xia |last2=Niu |first2=Peifeng |last3=Liu |first3=Jianping |last4=Liu |first4=Qing |year=2018 |title=Improved Teaching-Learning-Based Optimization Algorithm for Modeling NOX Emissions of a Boiler |journal=Computer Modeling in Engineering & Sciences |volume=117 |issue=1 |pages=29–57 |doi=10.31614/cmes.2018.04020}}</ref>, [[lithium-ion battery|lithium-ion batteries]]  modelling<ref name="Ezemobi2021">{{cite journal |last1=Ezemobi |first1=E. |last2=Tonoli |first2=A. |last3=Silvagni |first3=M. |year=2021 |title=Battery State of Health Estimation with Improved Generalization Using Parallel Layer Extreme Learning Machine |journal=Energies |volume=14 |issue=8 |pages=2243 |doi=10.3390/en14082243 |doi-access=free }}</ref><ref name="Ezemobi2022">{{cite journal |last1=Ezemobi |first1=E. |last2=Silvagni |first2=M. |last3=Mozaffari |first3=A. |last4=Tonoli |first4=A. |last5=Khajepour |first5=A. |year=2022 |title=State of Health Estimation of Lithium-Ion Batteries in Electric Vehicles under Dynamic Load Conditions |journal=Energies |volume=15 |issue=3 |pages=1234 |doi=10.3390/en15031234 |doi-access=free }}</ref> , [[integrated modular avionics]]<ref name="Gao2019">{{cite journal |last1=Gao |first1=Z. |last2=Ma |first2=C. |last3=Zhang |first3=J. |last4=Xu |first4=W. |year=2019 |title=Enhanced Online Sequential Parallel Extreme Learning Machine and its Application in Remaining Useful Life Prediction of Integrated Modular Avionics |journal=IEEE Access |volume=7 |pages=183479–183488 |doi=10.1109/ACCESS.2019.2960406 |doi-access=free |bibcode=2019IEEEA...7r3479G }}</ref> , hydraulic engineering<ref name="Gao2021">{{cite journal |last1=Gao |first1=Z. |last2=Ma |first2=C. |last3=Zhang |first3=J. |last4=Xu |first4=W. |year=2021 |title=Remaining useful life prediction of integrated modular avionics using ensemble enhanced online sequential parallel extreme learning machine |journal=International Journal of Machine Learning and Cybernetics |volume=12 |issue=7 |pages=1893–1911 |doi=10.1007/s13042-021-01283-y}}</ref>, industrial process monitoring<ref name="Carneiro2024">{{cite conference |last1=Carneiro |first1=Lucas Lima |last2=Coutinho |first2=Pedro Henrique Silva |last3=Almeida |first3=Nayron Morais |last4=Bomfim |first4=Carlos Henrique de Morais |year=2024 |title=Rede Neural Adaptativa com Múltiplas Camadas Paralelas: Aplicação ao Monitoramento de Processos Industriais |trans-title=Adaptive neural network with multiple parallel layers: application to industrial process monitoring |conference=XXV Congresso Brasileiro de Automática (CBA 2024) |language=pt |doi=10.20906/CBA2024/4474}}</ref> , among others. 
+
+== See also ==
+* [[Gated linear unit]]
+
+== References ==
+{{Reflist}}
+
+[[:Category:Artificial neural networks]]
+[[:Category:Machine learning]]

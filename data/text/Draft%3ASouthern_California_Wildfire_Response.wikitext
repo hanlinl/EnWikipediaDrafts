@@ -1,0 +1,61 @@
+{{AfC submission|d|ai|u=~2026-53056-88|ns=118|decliner=Hurricane Wind and Fire|declinets=20261008181058|reason2=corp|ts=20261008172942}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=~2026-53056-88|ns=118|decliner=Sulfurboy|declinets=20261008023205|small=yes|ts=20261007181750}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Interviews are not [[WP:INDEPENDENT|independent sources]], and we require a complete rewrite from scratch, not changing a few words here and there. 🌀[[User:Hurricane Wind and Fire|Hurricane Wind and Fire]], [[User:Hurricane Wind and Fire/draft|why'd you decline my draft?]] [[User talk:Hurricane Wind and Fire|(talk,]] [[Special:Contribs/Hurricane Wind and Fire|contribs)]]🔥 18:10, 8 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used AI to help organize the article into a neutral encyclopedic structure, and suggest wording phrases based on the sources I provided. I drafted, reviewed and and checked the cited sources manually before submitting the draft.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-53056-88|~2026-53056-88]] ([[User talk:~2026-53056-88|talk]]) 18:17, 7 October 2026 (UTC)}}
+
+----
+
+{{Short description|Volunteer wildland fire department in Los Angeles}}
+{{Draft topics|north-america|stem}}
+{{AfC topic|org}}
+
+{{AI-generated|date=October 2026}}
+
+{{Infobox organization
+| name             = Southern California Wildfire Response
+| abbreviation     = SCWR
+| formation        = 2021
+| type             = [[Volunteer fire department]]
+| headquarters     = [[Los Angeles]], California
+| region_served    = [[Santa Monica Mountains]], [[San Fernando Valley]]
+| leader_title     = Fire chief
+| leader_name      = Johnathan Martin
+| website          = {{URL|socalwildfire.org}}
+}}
+'''Southern California Wildfire Response''' ('''SCWR''') is a [[volunteer fire department]] in [[Los Angeles]], California, that responds to [[wildland fire]]s and other emergencies.<ref name="mynewsla" /> It was founded in 2021 and grew out of LAIT911, an emergency-incident information service.<ref name="angeleno" /><ref name="mynewsla" /> It operates mainly in the [[Santa Monica Mountains]] and the [[San Fernando Valley]].<ref name="mynewsla" />
+
+== History ==
+=== LAIT911 ===
+LAIT911, short for Los Angeles Incident Tracker, launched in June 2022.<ref name="dotla" /> It collected incident information from the dispatch feeds of the [[Los Angeles Fire Department]], the [[Los Angeles County Fire Department]] and the [[California Highway Patrol]], and volunteers checked the reports for accuracy.<ref name="dotla" /> During the January 2023 storms in Southern California, the service said its incident reports had been viewed more than 75,000 times in less than a week.<ref name="dotla" />
+
+In May 2024, [[KCAL-TV]] reported on a volunteer public-safety program that LAIT911 started in the [[Hansen Dam]] area of the northeast San Fernando Valley.<ref name="cbs" /> [[KTLA]] later reported that LAIT911 volunteers helped an injured horseback rider at Hansen Dam.<ref name="ktla" />
+
+=== Wildfire and emergency response ===
+SCWR is staffed by volunteer firefighters and emergency medical technicians. They handle wildfire prevention and suppression, emergency medical calls and incident support.<ref name="mynewsla" /><ref name="angeleno" /> SCWR says it had crews staged in the San Fernando Valley ahead of forecast [[Santa Ana winds]] when the [[January 2025 Southern California wildfires]] began. During the fires, those crews dealt with small fires, traffic control and downed trees in the Valley.<ref name="angeleno" />
+
+In May 2026, during the Sandy Fire in [[Simi Valley, California|Simi Valley]], SCWR handed out N95 respirators at an evacuation center.<ref name="abc7" />
+
+=== Dispatch center ===
+In August 2026, SCWR announced that it was building a 24-hour dispatch center in [[Brentwood, Los Angeles|Brentwood]], near the [[Sepulveda Pass]].<ref name="mynewsla" /><ref name="westside" /> Before that, it had run dispatch from its fire station off Coldwater Canyon.<ref name="mynewsla" /> The center was meant to dispatch SCWR crews and coordinate with city and county fire agencies. It was not set up to take [[9-1-1|911]] calls from the public.<ref name="angeleno" /> Construction was expected to be finished by mid-September 2026.<ref name="mynewsla" />
+
+== References ==
+{{Reflist|refs=
+<ref name="dotla">{{cite news |last=Amore |first=Samson |title=This Emergency Alert Nonprofit Saw Over 75,000 Incident Reports During the SoCal Storm |work=dot.LA |date=January 11, 2023 |url=https://dot.la/incident-tracker-la-2659097369.html |access-date=October 7, 2026}}</ref>
+<ref name="cbs">{{cite news |title=All-volunteer non-profit launches new initiative to keep Hansen Dam area safe |work=CBS News Los Angeles |date=May 22, 2024 |url=https://www.cbsnews.com/losangeles/video/all-volunteer-non-profit-launches-new-initiative-to-keep-hansen-dam-area-safe/ |access-date=October 7, 2026}}</ref>
+<ref name="ktla">{{cite news |title=Volunteers rescue injured equestrian at Hansen Dam |work=KTLA |url=https://ktla.com/news/local-news/volunteers-rescue-injured-equestrian-at-hansen-dam/ |access-date=October 7, 2026}}</ref>
+<ref name="abc7">{{cite news |title=Sandy Fire now 15% contained |work=ABC7 Los Angeles |date=May 20, 2026 |url=https://abc7.com/live-updates/sandy-fire-simi-valley-several-structures-burned-184-acres-scorched/19125501/entry/19136930/ |access-date=October 7, 2026}}</ref>
+<ref name="mynewsla">{{cite news |title=Volunteer Fire Dept. Opening New Dispatch Center in Brentwood |work=MyNewsLA |date=August 25, 2026 |url=https://mynewsla.com/weather/2026/08/25/volunteer-fire-dept-opening-new-dispatch-center-in-brentwood/ |access-date=October 7, 2026}}</ref>
+<ref name="westside">{{cite news |title=New wildfire dispatch center aims to fill gaps during major emergencies in West LA |work=Westside Current |date=August 25, 2026 |url=https://www.westsidecurrent.com/la_city_news/new-wildfire-dispatch-center-aims-to-fill-gaps-during-major-emergencies-in-west-la/article_d5a90502-4d64-4c30-aa0e-3af744509a1d.html |access-date=October 7, 2026}}</ref>
+<ref name="angeleno">{{cite news |title=Nonprofit wildfire dispatch center coming to Brentwood as fire danger spikes |work=Angeleno Daily |date=August 26, 2026 |url=https://angelenodaily.com/articles/nonprofit-wildfire-dispatch-center-coming-to-brentwood-as-fire-danger-spikes-mta2qdd8 |access-date=October 7, 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://socalwildfire.org}}
+
+<!-- Categories are disabled with a leading colon while this is a draft; the reviewer enables them on acceptance. -->
+* [[:Category:Organizations established in 2021]]
+* [[:Category:Non-profit organizations based in Los Angeles]]
+* [[:Category:Firefighting in California]]
+* [[:Category:Wildfire prevention]]

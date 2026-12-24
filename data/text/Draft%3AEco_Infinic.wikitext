@@ -1,0 +1,72 @@
+{{AfC submission|d|corp|u=Vee287272|ns=118|decliner=Sulfurboy|declinets=20261008023532|ts=20261008014054}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=[[WP:ORGTRIV]] and [[WP:CHURN]] do nothing to establish notability. See [[WP:BOSS]] [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 02:35, 8 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to review the draft against Wikipedia policies (NPOV, verifiability, WP:NCORP), check that statements matched their cited sources, identify factual errors, and format citations and wikitext. All content and sources were checked by me against the original sources. I am a paid editor employed by Eco Infinic; this is disclosed on my user page and the draft talk page.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Vee287272|Vee287272]] ([[User talk:Vee287272|talk]]) 01:40, 8 October 2026 (UTC)}}
+
+----
+
+{{Short description|Thai tire recycling company}}
+{{Draft topics|asia|technology}}
+{{AfC topic|org}}
+
+{{draft|date=October 2026}}
+
+{{Infobox company
+| name = Eco Infinic Co., Ltd.
+| image = ECO_Factory_Birdeye.jpg
+| native_name = บริษัท อีโค่ อินฟินิค จำกัด
+| native_name_lang = th
+| type = [[Private company limited by shares|Private]]
+| industry = [[Recycling]]
+| founded = 2017
+| hq_location_city = [[Huai Khwang district|Huai Khwang]], [[Bangkok]]
+| hq_location_country = Thailand
+| products = [[Carbon black|Recovered carbon black]], tire pyrolysis oil, recovered steel wire
+| parent = [[Sheico|SHEICO Group]]
+| website = {{URL|https://www.eco-infinic.com/}}
+}}
+
+'''Eco Infinic Co., Ltd.''' is a Thai tire recycling company and a subsidiary of [[Sheico|SHEICO Group]] of Taiwan. The company operates an end-of-life tire [[pyrolysis]] plant in [[Si Racha district|Si Racha]], [[Chonburi province]], which produces recovered carbon black, tire pyrolysis oil and recovered steel wire.<ref name="weibold-lab" />
+
+== History ==
+Eco Infinic was incorporated in Thailand in August 2017<ref>{{cite web |title=บริษัท อีโค่ อินฟินิค จำกัด |trans-title=Eco Infinic Co., Ltd. company profile |url=https://datawarehouse.dbd.go.th/company/profile/50105560143277 |access-date=7 October 2026 |publisher=Department of Business Development, Ministry of Commerce |language=th}}</ref> and was granted investment promotion privileges by the [[Thailand Board of Investment]] (BOI) in 2018.<ref name="boi-2018" /> Production at the Chonburi plant began in 2019, using continuous pyrolysis technology transferred from Taiwan.<ref name="eco-about" /> A second phase expansion of the plant with upgraded process technology raised its processing capacity to 100,000 tonnes of end-of-life tires per year.<ref name="weibold-expand" />
+
+In 2025 the company opened an on-site rubber research and development laboratory at the Chonburi facility for testing and compound formulation of its recovered carbon black products.<ref name="weibold-lab" />
+
+Its quality and environmental management systems are certified to ISO 9001 and ISO 14001, and its operations are certified under the ISCC EU and ISCC PLUS schemes.<ref name="eco-about" />
+
+== Operations and products ==
+The plant processes scrap tires by pyrolysis, thermally decomposing them in the absence of oxygen to recover carbon black, oil and steel wire. It processes about 100,000 tonnes of end-of-life tires a year, producing approximately 30,000 tonnes of recovered carbon black and 30,000–35,000 tonnes of tire pyrolysis oil.<ref name="tyretrends">{{cite magazine |title=Quality and Stability to Be End Game |magazine=Tyre Trends |volume=7 |issue=2 |date=April–May 2026 |pages=96–97 |url=https://www.tyre-trends.com/magazine/tyre-trends-aprilmay-2026 |url-access=registration |access-date=8 October 2026}}</ref> In 2026 the company stated that a further expansion was under way to double processing capacity to 200,000 tonnes a year by late 2027.<ref name="tyretrends" />
+
+The recovered carbon black is sold as a partial substitute for virgin carbon black in rubber compounding.<ref name="weibold-lab" />
+ 
+== United States joint venture ==
+In 2024 the Taiwanese carbon black producer International CSRC approved a joint venture with Eco Infinic to produce recovered carbon black at the Phenix plant site of its American subsidiary, Continental Carbon Company. The venture was to be 65 per cent owned by Eco Infinic, with CSRC and Continental Carbon jointly holding 35 per cent. Production was originally scheduled to begin in 2026, with a planned annual capacity of 30,000 tonnes of recovered carbon black, 35,000 tonnes of tire pyrolysis oil and 2,300 tonnes of steel wire.<ref>{{cite web |title=CSRC partners with SHEICO to establish largest eco-friendly carbon black plant in North America |url=https://rubberworld.com/csrc-partners-with-sheico-to-establish-largest-eco-friendly-carbon-black-plant-in-north-america/ |website=Rubber World |date=4 June 2024 |access-date=8 October 2026}}</ref> In 2026 Eco Infinic said the project had been temporarily delayed by policy changes.<ref name="tyretrends" />
+
+== See also ==
+
+* [[Tire recycling]]
+* [[Carbon black]]
+* [[Pyrolysis oil|Pyrolysis]]
+
+== References ==
+{{reflist|refs=<ref name="boi-2018">{{cite web |title=Board of Investment Press Release: Board Meeting No. 9/2561 |url=https://www.boi.go.th/upload/content/AN9_NO36_K23_5b067ced65a96.pdf |publisher=[[Thailand Board of Investment]] |date=10 April 2018 |access-date=28 September 2026}}</ref>
+
+<ref name="weibold-expand">{{cite web |title=Eco Infinic Co., Ltd. expands plant to boost capacity and strengthen R&D capabilities |url=https://weibold.com/eco-infinic-co-ltd-expands-plant-to-boost-capacity-and-strengthen-r-d-capabilities |publisher=Weibold |type=Press release |date=26 September 2025 |access-date=28 September 2026}}</ref>
+
+<ref name="weibold-lab">{{cite web |title=From waste to world-class: Eco Infinic's dedicated R&D laboratory marks one year of results |url=https://weibold.com/from-waste-to-worldclass-eco-infinics-dedicated-rd-laboratory-marks-one-year-of-results |publisher=Weibold |type=Press release |date=31 May 2026 |access-date=28 September 2026}}</ref>
+
+<ref name="eco-about">{{cite web |title=Company |url=https://www.eco-infinic.com/aboutus |publisher=Eco Infinic Co., Ltd. |access-date=28 September 2026}}</ref>}}
+
+== External links ==
+
+* {{Official website|https://www.eco-infinic.com/}}
+
+<!--{{DEFAULTSORT:Eco Infinic}}
+[[:Category:Recycling companies of Thailand]]
+[[:Category:Chemical companies of Thailand]]
+[[:Category:Manufacturing companies established in 2017]]
+[[:Category:Companies based in Chonburi province]]-->
+
+{{Drafts moved from mainspace|date=October 2026}}

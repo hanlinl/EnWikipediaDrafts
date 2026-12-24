@@ -1,0 +1,38 @@
+{{AfC submission|d|corp|u=Pratikshafanade|ns=118|decliner=Spiderone|declinets=20261104112735|ts=20261104110130}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used AI tool (Gemini) for drafting and structuring assistance.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Pratikshafanade|Pratikshafanade]] ([[User talk:Pratikshafanade|talk]]) 11:01, 4 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Pratikshafanade|Pratikshafanade]] ([[User talk:Pratikshafanade|talk]]) 10:56, 4 November 2026 (UTC)}}
+
+----
+
+{{Short description|Indian software and IT services company}}
+{{Draft topics|business-and-economics|technology}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = LEOIND Private Limited
+| logo =
+| type = [[Private company|Private Limited]]
+| industry = [[Information technology]], [[Software industry|Software Services]]
+| founded = 2013 (as JHA Enterprise)<br />November 24, 2025 (Reincorporated)
+| headquarters = Dombivli East, Maharashtra, India
+| website = {{URL|https://leoind.in}}
+}}
+
+'''LEOIND Private Limited''' is an Indian information technology and software services company headquartered in Dombivli, Maharashtra. The company provides enterprise solutions, software development, cloud services, and digital transformation platforms across various industries.
+
+== History ==
+The enterprise originally began operations in Nagpur, India, in 2013 under the name **JHA Enterprise**, focusing on IT solutions and software services. As operations scaled, the company was officially incorporated and rebranded as **LEOIND Private Limited** on November 24, 2025. 
+
+The company is registered under the Ministry of Corporate Affairs with the Corporate Identity Number (CIN) U73100MH2025PTC461259. It holds certifications including ISO 9001:2015, MSME registration, and recognition under the Startup India initiative.
+
+== Products ==
+LEOIND develops and deploys key enterprise platforms, including:
+* **HRMS:** An end-to-end human resource management system covering attendance, payroll, recruitment, and employee tracking.
+* **Workflow:** Systems designed to configure multi-level approval workflows with role-based approvals and escalation tracking.
+* **LMS:** A learning management system designed to manage educational courses, training programs, and academic assessments.
+* **LEO-Workflow:** An AI-powered banking operations and workflow platform for digital onboarding, approvals, and process automation.
+
+== References ==
+{{reflist}}

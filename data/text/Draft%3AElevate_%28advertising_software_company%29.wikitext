@@ -1,0 +1,54 @@
+{{Paid contributions|date=December 2026}}
+{{AfC submission|d|corp|u=~2026-63849-61|ns=118|decliner=Qcne|declinets=20261207105551|ts=20261207105031}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>AI assistance was used to research potential sources, check the user-written draft for neutral wording, and format citations and wiki markup. The article prose was written and reviewed by the submitter.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-63849-61|~2026-63849-61]] ([[User talk:~2026-63849-61|talk]]) 10:50, 7 December 2026 (UTC)}}
+
+----
+{{Short description|Advertising software company based in Barcelona}}
+{{AfC topic|other}}
+
+'''Elevate''' is an advertising software company based in [[Barcelona]], [[Spain]], founded by Juan Enrique Rueda and Federico Battiston.<ref name="midiamax">{{cite news |title=Elevate, startup de Barcelona, chega ao Brasil com agente de IA para tráfego pago |url=https://midiamax.com.br/conteudo-de-marca/2026/elevate-chega-brasil-agente-ia-trafego-pago/ |work=Jornal Midiamax |author=Conteúdo de Marca |date=4 December 2026 |access-date=7 December 2026 |language=pt-BR}}</ref><ref name="noba">{{cite web |title=NOBA Alumni story: From pushing boxes to building a thriving AI-agent business – Juan's Story |url=https://nobaventures.com/noba-alumni-story-from-pushing-boxes-to-building-a-thriving-ai-agent-business-juans-story/ |website=NOBA Ventures |date=2 July 2026 |access-date=7 December 2026}}</ref> Its product, ElevAgents, uses [[Intelligent agent|AI agents]] to create, monitor and manage advertising campaigns on [[Google Ads]] and [[Meta Platforms|Meta Ads]].<ref name="capterra">{{cite web |title=ElevAgents Software Pricing, Alternatives & More 2026 |url=https://www.capterra.com/p/10299515/ElevAgents/ |website=Capterra |access-date=7 December 2026}}</ref><ref name="midiamax" /> In this context, AI agents are software programs that carry out tasks inside an advertising account. Customers set how much the agents may do on their own and which changes need a person's approval first.<ref name="capterra" /> The founders worked under the Elevate name before the legal entity, ELEVATE AGENTS S.L., was incorporated in October 2026.<ref name="noba" /><ref name="borme">{{cite web |title=Actos de Barcelona del BORME núm. 205 de 2026 |url=https://www.boe.es/borme/dias/2026/10/23/pdfs/BORME-A-2026-205-08.pdf |publisher=Boletín Oficial del Estado |date=23 October 2026 |page=3 |format=PDF |access-date=7 December 2026 |language=es}}</ref>
+
+== History ==
+
+Before developing software, Rueda and Battiston worked in digital marketing and ran advertising accounts for clients as an agency.<ref name="noba" /> According to Midiamax, they managed more than 200 advertising accounts during this period.<ref name="midiamax" />
+
+Their agency experience led them to move away from the service-agency model and toward software in which automated agents do routine account-management work. That work became ElevAgents.<ref name="noba" />
+
+The founders' work under the Elevate name predated the incorporation of ELEVATE AGENTS S.L., which took place in Barcelona on 16 October 2026, according to the ''Boletín Oficial del Registro Mercantil'' (BORME), Spain's official commercial registry gazette.<ref name="borme" />
+
+== ElevAgents ==
+
+ElevAgents creates and manages advertising campaigns on Google Ads and Meta Ads. Meta Ads covers advertising on [[Facebook]] and [[Instagram]].<ref name="capterra" /><ref name="softwareadvice">{{cite web |title=ElevAgents Software Reviews, Demo & Pricing – 2026 |url=https://www.softwareadvice.com/product/806825-ElevAgents/ |website=Software Advice |access-date=7 December 2026}}</ref> The software monitors active campaigns continuously and makes optimization changes, such as adjusting budgets, bids, keywords or targeting.<ref name="midiamax" /><ref name="capterra" />
+
+=== Approval model ===
+
+Customers control how much the agents may do without them. They can require approval for significant changes, or they can let the agents act on their own within limits they set.<ref name="capterra" /><ref name="softwareadvice" />
+
+=== Records and explanations ===
+
+The software records each action it takes along with the reason for it, so users can see why a campaign was modified.<ref name="midiamax" /><ref name="capterra" />
+
+=== Users and languages ===
+
+ElevAgents is aimed at individual businesses and at advertising agencies that manage accounts for several clients.<ref name="capterra" /> It is available in English, Spanish and Brazilian Portuguese.<ref name="midiamax" /><ref name="capterra" /> Within the software, the agent that coordinates the other agents is called "La Patrona".<ref name="capterra" />
+
+== Expansion into Brazil ==
+
+Elevate entered the [[Brazil]]ian market in 2026, as reported by Midiamax and GPS Brasília.<ref name="midiamax" /><ref name="gps">{{cite news |last=Kehrig |first=Amanda |title=Lucas Naegele volta a Brasília para aproximar a IA dos negócios |url=https://gpsbrasilia.com.br/lucas-naegele-volta-a-brasilia-ia-negocios/ |work=GPS Brasília |date=30 July 2026 |access-date=7 December 2026 |language=pt-BR}}</ref> Both outlets named Lucas Naegele as the person responsible for developing the company's business in Brazil.<ref name="midiamax" /><ref name="gps" /> In Brazil the company focuses on businesses, advertising professionals and agencies.<ref name="midiamax" /><ref name="gps" />
+
+== Events ==
+
+Elevate took part in [[Web Summit]], a technology conference held in [[Lisbon]], in 2026.<ref name="websummit">{{cite web |title=Elevate |url=https://websummit.com/appearances/lis26/3f9221f7-c642-4421-9832-1b2b115cda9a/elevate/ |website=Web Summit |access-date=7 December 2026}}</ref>
+
+== Corporate information ==
+
+ELEVATE AGENTS S.L. is a private limited company registered in Barcelona, Spain.<ref name="borme" /> It was incorporated and began operating on 16 October 2026.<ref name="borme" /> Its principal registered activity is computer programming, with additional registered activities covering software publishing and computer consultancy.<ref name="borme" /> Juan Enrique Rueda and Federico Battiston are listed as its administrators.<ref name="borme" />
+
+== External links ==
+
+* {{Official website|https://elevagents.com/}}
+
+== References ==
+
+{{Reflist}}

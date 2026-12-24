@@ -1,0 +1,188 @@
+{{AfC submission|d|corp|u=Siddiiq|ns=118|decliner=Quid Est Squid|declinets=20261023190248|reason2=ai|ts=20261015093438}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help revise the draft’s wording and structure, reduce promotional language, format Wikipedia markup and citations, and research potential references. ChatGPT also helped identify conflicting dates and inaccessible sources. The draft was prepared with AI assistance, and some source details remain unresolved.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Siddiiq|Siddiiq]] ([[User talk:Siddiiq|talk]]) 09:34, 15 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help revise the draft’s wording and structure, reduce promotional language, format Wikipedia markup and citations, and research potential references. ChatGPT also helped identify conflicting dates and inaccessible sources. The draft was prepared with AI assistance, and some source details remain unresolved.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Siddiiq|Siddiiq]] ([[User talk:Siddiiq|talk]]) 06:23, 15 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Siddiiq|Siddiiq]] ([[User talk:Siddiiq|talk]]) 09:14, 29 September 2026 (UTC)}}
+
+----
+
+{{Short description|American supply-chain software company}}
+{{Draft topics|software|business-and-economics|stem}}
+{{AfC topic|product}}
+
+{{Infobox company
+| name = Almasons
+| industry = [[Software development]], [[warehouse management system|warehouse-management software]]
+| founder = Rajesh Mendonca<ref name="AlmasonsAbout">{{cite web
+ |title=About Almasons
+ |url=https://almasons.com/about-us/
+ |website=Almasons
+ |access-date=15 October 2026
+}}</ref>
+| products = GiNi
+| website = {{URL|https://almasons.com/}}
+}}
+
+'''Almasons''' is an American software company that develops applications for warehouse and supply-chain operations. Its software is marketed under the '''GiNi''' name and includes applications for warehouse management, warehouse execution, labor management and voice-directed workflows.<ref name="AlmasonsWebsite">{{cite web
+ |title=AI-Powered Supply Chain Solutions — GiNi by Almasons
+ |url=https://almasons.com/
+ |website=Almasons
+ |access-date=15 October 2026
+}}</ref><ref name="ERPResearch">{{cite web
+ |title=Almasons Consulting LLC — SAP Registered Partner
+ |url=https://erpresearch.com/sap-partners/almasons-consulting-llc
+ |website=ERP Research
+ |access-date=15 October 2026
+}}</ref> The company identifies Rajesh Mendonca as its founder and chief architect and lists an office in [[Cumming, Georgia]].<ref name="AlmasonsAbout"/>
+
+== History and operations ==
+
+Almasons' member profile on MHI states that the company was established in 2013 by founders with experience integrating SAP systems. The profile describes the GiNi platform as providing connections between enterprise systems, interfaces to warehouse technologies, workflow applications and performance-monitoring functions.<ref name="MHI">{{cite web
+ |title=Almasons
+ |url=https://og.mhi.org/members/106286
+ |website=MHI
+ |access-date=15 October 2026
+}}</ref>
+
+<!--
+FOUNDING DATE:
+The MHI member profile states 2013, while the company's About page
+lists "Almasons launch" under 2012. The date is therefore attributed
+in the text and omitted from the infobox pending clarification.
+-->
+
+ERP Research lists Almasons Consulting LLC as an SAP software partner. Its profile describes GiNi as a platform of workflow extensions and connectors for SAP warehouse and transportation systems.<ref name="ERPResearch"/>
+
+== GiNi ==
+
+'''GiNi''' is Almasons' software platform for warehouse and supply-chain applications. According to the company's MHI member profile, the platform supports data exchange between warehouse-management, enterprise resource planning, transportation-management and customer-relationship management systems. It also provides interfaces to technologies such as voice systems, automated material-handling equipment and robotics.<ref name="MHI"/>
+
+The company's product range includes warehouse-management and warehouse-execution applications, voice-directed picking, labor management and operational dashboards.<ref name="AlmasonsWebsite"/>
+
+[[Zebra Technologies]] includes Almasons in the voice-directed picking section of its ''WS50 ISV Solutions Guide''. The guide describes software that connects voice-based warehouse workflows with warehouse-management systems.<ref name="Zebra">{{cite web
+ |title=WS50 ISV Solutions Guide
+ |url=https://sklep.elmatech.pl/templates/images/files/8272/1677580487-ws50-isv-brochure-en-us-53315.pdf
+ |publisher=Zebra Technologies
+ |page=5
+ |format=PDF
+ |access-date=15 October 2026
+}}</ref>
+
+The software directory iTechGuides lists GiNi Labor Management as an application for labor tracking, scheduling, incentive management and forecasting.<ref name="iTechGuides">{{cite web
+ |title=GiNi Labor Management Review (2026): Pricing, Pros & Cons
+ |url=https://www.itechguides.com/products/gini-labor-management/
+ |website=iTechGuides
+ |access-date=15 October 2026
+}}</ref>
+
+== Industry participation ==
+
+The programme for [[ProMat]] 2025 in [[Chicago]] listed Rajesh Mendonca, identified as Almasons' chief architect, as a speaker for sessions on voice-directed warehouse picking and labor-management software.<ref name="ProMat2025">{{cite web
+ |title=Rajesh Mendonca
+ |url=https://pm2025.mapyourshow.com/8_0/sessions/speaker-details.cfm?speakerid=394
+ |website=ProMat 2025
+ |publisher=MHI
+ |access-date=15 October 2026
+}}</ref>
+
+The MODEX 2026 programme in [[Atlanta]] listed Almasons as presenting a customer case study concerning voice picking and labor management at KPM Exceptional.<ref name="MODEX2026">{{cite web
+ |title=MODEX 2026 Expo Guide and Schedule of Events
+ |url=https://www.modexshow.com/downloads/MODEX_Expo_Guide_and_Schedule_of_Events.pdf
+ |publisher=MHI
+ |format=PDF
+}}</ref><ref name="MODEXSession">{{cite web
+ |title=Live Customer Case Study: Learn how AI helped KPM Exceptional improve voice picking & labor management in 4 weeks, boost efficiency by 30% and cut implementation costs by 60%, with no IT, Wi-Fi, WMS, or budget changes.
+ |url=https://mx2026.mapyourshow.com/8_0/sessions/session-details.cfm?scheduleid=248
+ |website=MODEX 2026
+ |publisher=MHI
+}}</ref>
+
+In October 2026, ''News Karnataka'' reported that Rajesh Mendonca was the chief guest at St Joseph Engineering College's College Day in Mangaluru, where he spoke to students about artificial intelligence and adapting to technological change.<ref name="NewsKarnataka">{{cite news
+ |title=SJEC College Day 2026 Celebrates Excellence and Student Achievements
+ |url=https://newskarnataka.com/mangaluru/sjec-college-day-2026-celebrates-excellence-and-student-achievements/09102026/
+ |work=News Karnataka
+ |date=9 October 2026
+ |access-date=15 October 2026
+}}</ref>
+
+== Educational activities ==
+
+An October–November 2022 bulletin published by St Aloysius College records that Almasons Consulting organised a hackathon on 7 November for information-technology students at the St Aloysius Institute of Management and Information Technology in [[Mangalore]]. The event is also recorded in the college's annual report for 2022–2023.<ref name="AloysiusBulletin">{{cite web
+ |title=IQAC Bulletin, October–November 2022
+ |url=https://aimit.edu.in/storage/files/SAC%20-%20IQAC%20Bulletin%20October%20-%20Novemeber%202022.pdf
+ |publisher=St Aloysius College
+ |date=2022
+ |format=PDF
+}}</ref><ref name="AloysiusAnnualReport">{{cite web
+ |title=Annual Report 2022–2023
+ |url=https://staloysius.edu.in/storage/files/documents/ABOUT/aqar/annual%20report/College%20Annual%20Report%202022-23%20Final%20content-1.pdf
+ |publisher=St Aloysius College
+ |format=PDF
+}}</ref>
+
+== Activities in Cambodia ==
+
+On 16 September 2026, representatives of Almasons Consulting and Turning Point Retail Solutions met with the Cambodia Investment Board of the [[Council for the Development of Cambodia]] in [[Phnom Penh]]. The discussions concerned investment opportunities, investment incentives and possible cooperation in modern industries and digital transformation.<ref name="CDC">{{cite web
+ |title=ឯកឧត្តម លឹម វិសាល និងសហការី បានទទួលជួបសម្តែងការគួរសម និងពិភាក្សាការងារជាមួយ គណៈប្រតិភូក្រុមហ៊ុន Almasons Consutling, LLC និងក្រុមហ៊ុន Turning Point Retail Solutions
+ |trans-title=Lim Visal and colleagues meet representatives of Almasons Consulting, LLC and Turning Point Retail Solutions
+ |url=https://cdc.gov.kh/recent-news/%E1%9E%AF%E1%9E%80%E1%9E%A7%E1%9E%8F%E1%9F%92%E1%9E%8F%E1%9E%98-%E1%9E%9B%E1%9E%B9%E1%9E%98-%E1%9E%9C%E1%9E%B7%E1%9E%9F%E1%9E%B6%E1%9E%9B-%E1%9E%93%E1%9E%B7%E1%9E%84%E1%9E%9F%E1%9E%A0%E1%9E%80/
+ |publisher=Council for the Development of Cambodia
+ |language=km
+ |date=16 September 2026
+}}</ref>
+
+''Khmer Times'' and ''Angkor Times'' reported on the meeting in the context of Cambodia's efforts to attract investment in technology and digital industries.<ref name="KhmerTimes">{{cite news
+ |title=Cambodia courts US investors to boost digital, tech sectors
+ |url=https://www.khmertimeskh.com/502025101/cambodia-courts-us-investors-to-boost-digital-tech-sectors/
+ |work=Khmer Times
+ |date=16 September 2026
+}}</ref><ref name="AngkorTimes">{{cite news
+ |title=Cambodia Courts US Investors for Digital and Technology Growth
+ |url=https://news.angkortimes.com/2026/09/cambodia-us-investors-digital-tech-sectors.html
+ |work=Angkor Times
+ |date=17 September 2026
+}}</ref>
+
+== Corporate entities ==
+
+ERP Research identifies the United States business as Almasons Consulting LLC.<ref name="ERPResearch"/>
+
+Almasons Technologies Private Limited was incorporated in India on 20 January 2023. ZaubaCorp's corporate-registration listing identifies it as a private company registered with the Registrar of Companies in Bangalore, with a registered address in Mangalore, Karnataka, and a classification covering computer-related activities.<ref name="Zauba">{{cite web
+ |title=Almasons Technologies Private Limited
+ |url=https://www.zaubacorp.com/ALMASONS-TECHNOLOGIES-PRIVATE-LIMITED-U72900KA2023PTC170619
+ |website=ZaubaCorp
+ |access-date=15 October 2026
+}}</ref>
+
+<!--
+GEORGIA REGISTRATION SOURCE — RETAINED FOR VERIFICATION:
+
+The original draft cited the following filing to support the statement
+that Almasons Consulting, LLC is a Georgia domestic limited liability
+company. The URL returned 404 during checking on 15 October 2026.
+Locate the filing or a valid archived copy before restoring that claim.
+Do not infer a parent/subsidiary relationship between the US and Indian
+entities solely from their names.
+
+Original reference:
+<ref name="GeorgiaSOS">{{cite web
+ |title=Almasons Consulting, LLC — Annual Registration
+ |url=https://ecorp.sos.ga.gov/BusinessSearch/DownloadFile?filingNo=20043659
+ |publisher=Georgia Secretary of State, Corporations Division
+ |access-date=29 September 2026
+}}</ref>
+-->
+
+== References ==
+
+{{reflist}}
+
+== External links ==
+
+* {{Official website|https://almasons.com/}}
+
+<!-- Keep category links disabled while this remains in Draft namespace. -->
+[[:Category:Software companies of the United States]]
+[[:Category:Supply chain software companies]]

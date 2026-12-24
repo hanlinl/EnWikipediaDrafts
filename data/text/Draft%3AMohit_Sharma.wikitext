@@ -1,0 +1,106 @@
+{{Multiple issues|
+{{AI-generated|date=October 2026}}
+{{Autobiography|date=October 2026}}
+}}
+{{AfC submission|d|ai|u=Aries.mohit|ns=118|decliner=Sulfurboy|declinets=20261031154246|ts=20261031134123}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to help draft this article from my CV, my published papers and newspaper clippings I supplied. I am the subject (COI disclosed on my user page) and I checked the facts and sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Aries.mohit|Aries.mohit]] ([[User talk:Aries.mohit|talk]]) 13:41, 31 October 2026 (UTC)}}
+
+----
+
+{{Short description|Indian cardiothoracic surgeon}}
+{{Draft topics|biography|south-asia|stem}}
+{{AfC topic|blp}}
+
+{{Use dmy dates|date=October 2026}}
+{{Use Indian English|date=October 2026}}
+<!--
+  CONFLICT OF INTEREST NOTICE: This draft was prepared by the subject.
+  Disclose this on your user page with {{connected contributor}} / {{UserboxCOI}}
+  before submitting via Articles for Creation.
+
+  NOTE TO SELF (delete before submitting): Every line marked {{cn}} needs an
+  INDEPENDENT reliable source (newspaper, not CV/website/hospital page).
+  Without at least 3 in-depth independent sources, AfC will likely decline.
+-->
+{{Infobox medical person
+| name             = Mohit Sharma
+| image            = <!-- Upload your own photo to Wikimedia Commons under CC BY-SA first -->
+| caption          =
+| birth_date       = <!-- {{birth year and age|1979}} — add only if a published source states it -->
+| birth_place      = [[Rajasthan]], India
+| nationality      = Indian
+| education        = [[Sardar Patel Medical College]], Bikaner (MBBS, MS)<br />[[Sawai Man Singh Medical College]], Jaipur (MCh)
+| profession       = Surgeon
+| field            = [[Cardiothoracic surgery]]
+| work_institutions = [[Sawai Man Singh Medical College|SMS Medical College and Hospital]], Jaipur
+| specialism       = [[Minimally invasive cardiac surgery]], [[valve replacement|valve surgery]], [[congenital heart defect|congenital cardiac surgery]]
+| website          = {{URL|www.drmohitsharma.com}}
+}}
+
+'''Mohit Sharma''' is an Indian [[cardiothoracic surgery|cardiothoracic and vascular surgeon]] and medical educator. He is an associate professor in the Department of Cardiothoracic and Vascular Surgery (CTVS) at [[Sawai Man Singh Medical College|Sawai Man Singh (SMS) Medical College and Hospital]], [[Jaipur]].<ref name="cureus" /> His research has focused on [[minimally invasive cardiac surgery]] through right thoracotomy, and he is also a teacher with the [[Art of Living Foundation]].<ref name="cureus" /> He has written books on cardiac surgery and on the ''[[Yoga Sutras of Patanjali]]''.
+
+== Early life and education ==
+Sharma received his [[Bachelor of Medicine, Bachelor of Surgery|MBBS]] (2003) and [[Master of Surgery|MS]] in general surgery (2012) from [[Sardar Patel Medical College]], [[Bikaner]].<ref name="cureus" /> He completed a [[Master of Chirurgiae|MCh]] in cardiothoracic and vascular surgery at SMS Medical College, Jaipur, in 2015.<ref name="cureus" />
+
+== Career ==
+He was an assistant professor at SMS Medical College from 2016 to 2018. In 2018 he worked as an associate consultant in paediatric cardiac surgery at [[Fortis Healthcare|Fortis Escorts Hospital]], Jaipur.<ref name="cureus" />
+
+On 16 January 2020 he was a member of the SMS Hospital team that performed the first [[heart transplantation|heart transplant]] at a government hospital in Rajasthan.<ref name="ht2020" /><ref name="patrika2020" /><ref name="bhaskar2020" />
+
+At SMS Hospital he has been part of CTVS teams whose operations were reported in the regional press, including the removal of a needle lodged below the diaphragm of a two-year-old girl in 2022<ref name="bhaskar2022" /> and the repair of a [[ventricular septal defect]] and [[patent ductus arteriosus]] in a four-year-old child with [[Down syndrome]] without dividing the breastbone in 2023.<ref name="bhaskar2023" /> In April 2022 he described to ''[[Rajasthan Patrika]]'' the advantages of the department's minimally invasive heart surgery programme, which had passed 1,000 operations.<ref name="patrika2022" />
+
+== Research ==
+Sharma's research has centred on valve surgery performed through a right [[thoracotomy]] with central [[cannulation]], instead of a full [[median sternotomy]]. With colleagues at SMS Hospital, he co-authored a report on ten years of experience with this approach for valve surgery.<ref name="jcts2024" /> Other co-authored studies cover [[mitral valve replacement]] through anterolateral minithoracotomy,<ref name="hv2024" /> repair of [[ventricular septal defect]]s through the same route,<ref name="ijtcvs2020" /> and the comparison of [[cardioplegia]] solutions in double valve replacement.<ref name="perfusion2020" />
+
+He was a co-author of the one-year results of a multicentre trial of a polymer surgical [[mitral valve]], published in the ''[[Journal of the American College of Cardiology]]'' in 2025.<ref name="jacc2025" /> He has also co-authored studies on the effects of meditation on [[heart rate variability]] and blood pressure.<ref name="heartindia2017" />
+
+== Yoga and teaching ==
+Since 2018 Sharma has been a faculty member of the [[Art of Living Foundation]]. He teaches its Happiness Programme, Sahaj Samadhi meditation and yoga courses.<ref name="cureus" />{{cn|date=October 2026}} He has presented his research on the effect of [[Sudarshan Kriya]] and [[Surya Namaskar]] on heart rate and blood pressure at medical institutions, including Meerut Medical College.<ref name="meerut" />
+
+== Books ==
+* ''Mastering Cardiothoracic Surgery: A Comprehensive Guide''. Ahmedabad: Mahi Publication, 2026. {{ISBN|978-93-6678-689-6}}.
+* ''Patanjali Yoga Sutra: Sampurna Bhashya'' (in Hindi). Jaipur: Pothi.com, 2026. {{ISBN|978-93-345-2322-5}}.
+* ''Seene Mein Dard: Gas Hai Ya Heart Attack?'' (in Hindi). Jaipur: Pothi.com, 2026. {{ISBN|978-93-345-4585-2}}.
+* ''Angiography, Angioplasty aur Stent'' (in Hindi). Jaipur: Pothi.com, 2026. {{ISBN|978-93-345-6402-0}}.
+* ''Bypass Surgery Pehle, Dauran aur Baad Mein'' (in Hindi). Jaipur: Pothi.com, 2026. {{ISBN|978-93-345-6837-0}}.
+
+== Selected publications ==
+* {{cite journal |vauthors=Sharma A, Dixit S, Sharma M, Suthar JK, Mittal S |title=Right thoracotomy with central cannulation for valve surgery: 10 years of experience |journal=Journal of Cardiothoracic Surgery |year=2024 |volume=19 |issue=1 |article-number=597 |doi=10.1186/s13019-024-02945-y |doi-access=free |pmid=39380051 |pmc=11459693 }}
+* {{cite journal |vauthors=George I, Rao D, Sharma M, et al. |title=1-Year Results From a Multicenter Trial of a Polymer Surgical Mitral Valve: Insights Into New Technology |journal=Journal of the American College of Cardiology |year=2025 |volume=86 |issue=7 |pages=515–526 |doi=10.1016/j.jacc.2025.06.017 |pmid=40589299 }}
+* {{cite journal |vauthors=Dixit S, Sharma A, Suthar J, Watti V, Sharma M |title=Repair of ventricular septal defect through anterolateral thoracotomy with central cannulation: our experience |journal=Indian Journal of Thoracic and Cardiovascular Surgery |year=2020 |volume=36 |issue=5 |pages=476–482 |doi=10.1007/s12055-020-00929-w |pmid=32421064 |pmc=7223385 }}
+
+== References ==
+{{reflist|refs=
+<ref name="cureus">{{cite web |title=Mohit Sharma – Associate Professor, Sawai Man Singh Medical College |url=https://www.cureus.com/users/389706-mohit-sharma |website=Cureus |access-date=31 October 2026}}</ref>
+<!-- Cureus profile is self-written: fine for basic facts, but does NOT count toward notability. -->
+<ref name="ht2020">{{cite news |title=State records first heart transplant at govt hospital |newspaper=Hindustan Times (Jaipur) |date=17 January 2020 |url=https://www.pressreader.com/india/hindustan-times-st-jaipur/20200117/281569472679474}}</ref>
+<ref name="patrika2020">{{cite news |title=एसएमएस अस्पताल में पहला हार्ट ट्रांसप्लांट: 25 साल का दिल धड़ककर हुआ 17 का |trans-title=First heart transplant at SMS Hospital: a 25-year-old's heart now beats in a 17-year-old |newspaper=[[Rajasthan Patrika]] |edition=Jaipur City |location=Jaipur |date=17 January 2020 |page=2 |language=hi |quote=ये रहे टीम में शामिल: डॉ. अनिल शर्मा, डॉ. रीमा मीणा, डॉ. अंजुम, डॉ. इंदु, डॉ. सुनील दीक्षित, डॉ. केके महावर, डॉ. मोहित, डॉ. विमल यादव}}</ref>
+<ref name="bhaskar2020">{{cite news |title=जयपुर का एसएमएस हार्ट ट्रांसप्लांट करने वाला नॉर्थ इंडिया का पहला सरकारी अस्पताल, बिना बाहरी डॉक्टर बुलाए 5 घंटे में सर्जरी |trans-title=Jaipur's SMS becomes the first government hospital in North India to perform a heart transplant, surgery in 5 hours without outside doctors |newspaper=[[Dainik Bhaskar]] |location=Jaipur |date=17 January 2020 |page=3 |language=hi}}</ref>
+<ref name="bhaskar2022">{{cite news |title=बच्ची के डायफ्राम के नीचे लीवर के बाएं हिस्से में फंसी 'सुई' को निकाला |trans-title=Needle stuck in the left lobe of the liver below a girl's diaphragm removed |newspaper=[[Dainik Bhaskar]] |location=Jaipur |date=4 March 2022 |language=hi}}</ref>
+<ref name="patrika2022">{{cite news |title=अस्पताल में की जा रही फ्री हार्ट सर्जरी, छोटा सा चीरा लगाकर हो रहा इलाज |trans-title=Free heart surgery at the hospital, treatment through a small incision |newspaper=[[Rajasthan Patrika]] |edition=City Prime |location=Jaipur |date=23 April 2022 |page=2 |language=hi}}</ref>
+<ref name="bhaskar2023">{{cite news |title=एसएमएस; 4 साल की मासूम...हार्ट और फेफड़े की तीन गंभीर बीमारियां, बिना हड्डी काटे जान बचाई |trans-title=SMS: four-year-old with three serious heart and lung conditions saved without cutting bone |newspaper=[[Dainik Bhaskar]] |location=Jaipur |date=25 January 2023 |language=hi}}</ref>
+<ref name="meerut">{{cite news |author=Shukla, Santosh |title=योग का करिश्मा देखिए... हृदय गति 110 से 80 हुई |trans-title=See the miracle of yoga... heart rate fell from 110 to 80 |newspaper=<!-- ADD NEWSPAPER NAME --> |location=Meerut |date=<!-- ADD DATE --> |language=hi}}</ref>
+<ref name="jcts2024">{{cite journal |vauthors=Sharma A, Dixit S, Sharma M, Suthar JK, Mittal S |title=Right thoracotomy with central cannulation for valve surgery: 10 years of experience |journal=Journal of Cardiothoracic Surgery |year=2024 |volume=19 |issue=1 |article-number=597 |doi=10.1186/s13019-024-02945-y |doi-access=free |pmid=39380051 |pmc=11459693 }}</ref>
+<ref name="hv2024">{{cite journal |vauthors=Sharma A, Dixit S, Sharma M, Suthar JK, Mittal S |title=Anterolateral minithoracotomy mitral valve surgery with central cannulation: a three-year single-center experience |journal=Heart Views |year=2024 |volume=25 |issue=3 |pages=127–132 |doi=10.4103/heartviews.heartviews_10_24 |doi-access=free |pmid=40028252 |pmc=11867169 }}</ref>
+<ref name="ijtcvs2020">{{cite journal |vauthors=Dixit S, Sharma A, Suthar J, Watti V, Sharma M |title=Repair of ventricular septal defect through anterolateral thoracotomy with central cannulation: our experience |journal=Indian Journal of Thoracic and Cardiovascular Surgery |year=2020 |volume=36 |issue=5 |pages=476–482 |doi=10.1007/s12055-020-00929-w |pmid=32421064 |pmc=7223385 }}</ref>
+<ref name="perfusion2020">{{cite journal |vauthors=Sharma A, Dixit S, Mittal S, Sharma M, Sharma D, Mawar KK |title=Del-Nido cardioplegia versus St Thomas cardioplegia solution in double valve replacement: a single centre experience |journal=Perfusion |year=2020 |volume=36 |issue=4 |pages=476–481 |doi=10.1177/0267659120961921 |pmid=33203307 }}</ref>
+<ref name="jacc2025">{{cite journal |vauthors=George I, Rao D, Sharma M, et al. |title=1-Year Results From a Multicenter Trial of a Polymer Surgical Mitral Valve: Insights Into New Technology |journal=Journal of the American College of Cardiology |year=2025 |volume=86 |issue=7 |pages=515–526 |doi=10.1016/j.jacc.2025.06.017 |pmid=40589299 }}</ref>
+<ref name="heartindia2017">{{cite journal |vauthors=Sharma M, Kacker S, Saboo N, Kapoor P, Sharma M |title=Effect of advance meditation program on electrocardiogram, blood pressure, and stress level in young healthy adults |journal=Heart India |year=2017 |volume=5 |issue=4 |pages=146–151 |doi=10.4103/heartindia.heartindia_23_17 |doi-access=free }}</ref>
+}}
+
+== External links ==
+* {{Official website|https://www.drmohitsharma.com}}
+* [https://www.youtube.com/@DrMohitSharma Dr Mohit Sharma] on YouTube
+
+{{Authority control}}
+
+{{DEFAULTSORT:Sharma, Mohit}}
+{{Draft categories|
+[[Category:Living people]]
+[[Category:Indian cardiac surgeons]]
+[[Category:Medical doctors from Rajasthan]]
+[[Category:People from Jaipur]]
+[[Category:Art of Living Foundation people]]
+[[Category:Academic staff of Sawai Man Singh Medical College]]
+}}

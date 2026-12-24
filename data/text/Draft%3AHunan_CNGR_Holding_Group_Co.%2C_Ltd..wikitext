@@ -1,0 +1,60 @@
+{{AfC submission|d|corp|u=Gwenwen112|ns=118|decliner=Sulfurboy|declinets=20261126061943|reason2=ai|ts=20261126034900}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Just blatant business promotion. [[User:Theroadislong|Theroadislong]] ([[User talk:Theroadislong|talk]]) 07:53, 10 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki><user_query>你好，我的公司CNGR需要创建维基百科英文词条，请问你能查询下CNGR现在公开的资料，模拟下现在的资料我们大概能做成什么样子，并把能引用的链接和资料都给我</user_query></nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Gwenwen112|Gwenwen112]] ([[User talk:Gwenwen112|talk]]) 03:49, 26 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Gwenwen112|Gwenwen112]] ([[User talk:Gwenwen112|talk]]) 03:46, 26 November 2026 (UTC)}}
+
+----
+{{Short description|Chinese Holding Company in Advanced Materials}}
+{{Draft topics|stem}}
+{{AfC topic|org}}
+
+----{{Distinguish|CNGR Advanced Material}}{{Infobox company
+| name = Hunan CNGR Holding Group Co., Ltd.
+| native_name = 湖南中伟控股集团有限公司
+| native_name_lang = zh
+| industry = Holding company; advanced materials
+| founded = {{Start date and age|2004|08|10}} (holding entity)
+| founder = [[Deng Weiming]]
+| hq_location_city = [[Ningxiang]], [[Changsha]], [[Hunan]]
+| hq_location_country = China
+| key_people = Deng Weiming (Chairman)
+| revenue = RMB 40 billion+ (2022, group)
+| subsidiaries = [[CNGR Advanced Material]], CNGR New Silver, CNGR New Platinum, CNGR New Hydrogen
+| website = {{URL|cngr.com.cn}}
+}}
+'''CNGR Group''' ({{zh|c=中伟集团}}), formally '''Hunan CNGR Holding Group Co., Ltd.''' ({{zh|c=湖南中伟控股集团有限公司}}), is a Chinese holding company in advanced materials headquartered in Ningxiang, Changsha, Hunan.<ref name="grouphome">{{cite web |title=湖南中伟控股集团有限公司 |url=http://www.cngr.com.cn/ |access-date=9 November 2026 |publisher=CNGR Group}}</ref> The group traces its origins to 1992, when founder Deng Weiming started his first business in Shaodong, Hunan; the present holding entity was incorporated on 10 August 2004, and the group entered battery materials in 2012–2013.<ref name="qibookB">{{cite web |title=湖南中伟控股集团有限公司 企业基本信息 |url=https://www.qibook.com/company-wiki-s/hunanzhongweikonggujituanyouxiangongsi-c734f884.html |access-date=9 November 2026 |publisher=Qibook}}</ref><ref name="hndaily">{{cite news |date=8 June 2023 |title=衣锦还"湘"｜中伟集团邓伟明：打造世界领先的新材料科技公司 |url=https://news.qq.com/rain/a/20230608A0AVC600 |access-date=9 November 2026 |work=[[Hunan Daily]]}}</ref> In 2022 the group's revenue exceeded RMB 40 billion.<ref name="hndaily" />
+
+== Business segments ==
+
+* '''Battery materials''' — through [[CNGR Advanced Material]], covering nickel-, cobalt-, phosphorus- and sodium-based battery materials.<ref name="grouphome" />
+* '''Advanced functional materials''' — silver-based materials (CNGR New Silver), platinum-group metal catalysts (CNGR New Platinum), and hydrogen materials (CNGR New Hydrogen).<ref name="grouphome" /><ref name="cnfin">{{cite news |date=30 June 2026 |title=光伏用银企业主动拥抱期货工具 |url=https://www.cnfin.com/dz-lb/detail/20260630/4433347_1.html |access-date=9 November 2026 |work=Xinhua Finance (新华财经)}}</ref> The group entered precious-metal functional materials in 2022; its integrated silver materials project at Ningxiang, the first project in the CNGR advanced functional materials industrial park, was built and put into production within nine months, with initial output value exceeding RMB 5 billion.<ref name="xinyin">{{cite news |date=September 2026 |title=蟹眼观沩｜沩水河畔，正在长出一片"产业雨林" |url=https://moment.rednet.cn/pc/content/646043/94/16232598.html |access-date=10 November 2026 |work=Rednet (红网)}}</ref> In October 2026 Guizhou New Platinum Material Technology, operator of the subsidiary's Tongren recycling plant at Dalong Economic Development Zone, received a hazardous-waste operating licence; the plant is designed to process 5,000 tonnes of hematite residue from the oxygen-pressure leaching of high-grade nickel matte and 3,000 tonnes of spent catalysts annually, producing 10 tonnes of platinum-group metals.<ref name="xinbo">{{cite news |date=20 October 2026 |title=中伟新铂铜仁循环工厂关键资质获批 催化材料一体化闭环加速形成 |url=https://finance.sina.com.cn/jjxw/2026-10-20/doc-inivwpzf7737889.shtml |access-date=10 November 2026 |work=Contemporary Pioneer Net (当代先锋网) |via=[[Sina Finance]]}}</ref><ref name="gzfgw">{{cite web |year=2026 |title=Guizhou provincial project document on the hematite-residue resource-utilisation project (高冰镍氧压浸出渣资源综合利用) |url=https://fgw.guizhou.gov.cn/fggz/tzgg/202603/P020260309352900200317.pdf |access-date=23 November 2026 |publisher=Guizhou Provincial Development and Reform Commission (贵州省发展改革委)}}</ref>
+
+== History ==
+{| class="wikitable"
+!Year
+!Event
+|-
+|1992
+|Deng Weiming founds his first company in Shaodong<ref name="hndaily" />
+|-
+|2004
+|Hunan CNGR Holding Group incorporated in Ningxiang<ref name="qibookB" />
+|-
+|2012–13
+|Battery materials designated the group's core business<ref name="grouphome" />
+|-
+|2014
+|CNGR Advanced Material established<ref name="grouphome" />
+|-
+|2020 / 2025
+|Subsidiary [[CNGR Advanced Material|CNGR Advanced Material Co., Ltd.]] listed in Shenzhen in 2020, then Hong Kong in 2025<ref name="grouphome" />
+|}
+
+== Social responsibility ==
+The group funded the "CNGR Avenue" road project in Shaodong (over RMB 80 million) and donated RMB 120 million to build the Shaodong CNGR Meiling Experimental School and a teacher development centre.<ref name="school">{{cite web |date=28 January 2026 |title=中伟集团捐建邵东市中伟梅岭实验学校暨教师发展中心正式奠基 |url=http://www.cngr.com.cn/news/260.html |access-date=9 November 2026 |publisher=CNGR Group}}</ref>
+
+== References ==
+{{Reflist}}{{reflist}}

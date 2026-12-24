@@ -1,0 +1,27 @@
+{{AfC submission|d|bio|u=~2026-61339-71|ns=118|reviewer=Sulfurboy|reviewts=20261121164210|decliner=Sulfurboy|declinets=20261121164409|ts=20261121164048}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used GPT to research and organize publicly available sources, draft an initial biography, and review citation formatting. I subsequently reviewed and revised the article using the cited sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-61339-71|~2026-61339-71]] ([[User talk:~2026-61339-71|talk]]) 16:40, 21 November 2026 (UTC)}}
+
+----
+
+{{Short description|Indian-American technology executive and author}}
+{{Draft topics|biography|stem}}
+{{AfC topic|blp}}
+
+{{Multiple issues|
+{{Notability|1=Biographies|date=November 2026}}
+{{Paid contributions|date=November 2026}}
+}}
+
+Kireet Kokala is an Indian-American technology executive, author, and technical writer whose work includes enterprise data architecture, cloud computing, and artificial intelligence...<ref>{{Cite web |last=Kokala |first=Kireet |title=Kireet Kokala — Author & Keynote Speaker |url=https://kireetverse.com/ |access-date=2026-11-21 |website=Kireet Kokala |language=en}}</ref>
+
+He earned a Master of Science in Computer Science from Georgia State University in 2010<ref>{{Cite web |title=M.S. Graduates (Computer Science, Georgia State University) |url=http://tinman.cs.gsu.edu/~raj/GRAD/ms-graduates.html |archive-url=http://web.archive.org/web/20260214185836/http://tinman.cs.gsu.edu/~raj/GRAD/ms-graduates.html |archive-date=2026-02-14 |access-date=2026-11-21 |website=tinman.cs.gsu.edu}}</ref> and a B.S. in Biology from the University of Georgia in 2006.
+
+Kokala has held technology leadership positions, including Vice President of Big Data Analytics at nClouds and Director of Hyperscaler Data Science at Hitachi Vantara. His published technical work includes articles on cloud data architecture for Amazon Web Services<ref>{{Cite web |date=2020-11-10 |title=Rapid Data Lake Development with Data Lake as Code Using AWS CloudFormation {{!}} AWS Partner Network (APN) Blog |url=https://aws.amazon.com/blogs/apn/rapid-data-lake-development-with-data-lake-as-code-using-aws-cloudformation/ |access-date=2026-11-21 |website=aws.amazon.com}}</ref> and Hitachi Vantara. He was also quoted on executive communication in The Enterprisers Project<ref>{{Cite web |last=Carr |first=David F. |title=How IT leaders can master the art of the elevator pitch {{!}} The Enterprisers Project |url=https://enterprisersproject.com/article/2020/3/how-it-leaders-can-master-elevator-pitches |access-date=2026-11-21 |website=enterprisersproject.com |language=en}}</ref>.
+
+He authored The Graphene Bridge (2025)<ref>{{Cite book |last=Kokala |first=Kireet |url=https://books.google.com/books/about/The_Graphene_Bridge.html?id=wthcEQAAQBAJ |title=The Graphene Bridge: Unlocking Tomorrow with the Graphene Technology Revolution in AI, Quantum Computing, & Atomic Batteries |last2=Banerjee |first2=Supantha |date=2025-06-10 |publisher=Kireet Kokala |isbn=979-8-9985483-0-7 |language=en}}</ref>, a book examining graphene technology and its potential applications. The book was cited in a 2026 research article in the Iranian Journal of Chemistry and Chemical Engineering<ref>{{Cite journal |last=Liang |first=Lyu |last2=Wang |first2=Yuan |date=2026 |title=Innovative Carbon Fiber Reinforced Polymer Nanocomposites for Knee Brace Performance in Throwing Athletes: Merging Virtual Reality and Nanotechnology in Interactive Design and Radiation Applications |url=https://doi.org/10.30492/ijcce.2026.2079450.7405 |journal=Iranian Journal of Chemistry and Chemical Engineering |location=IR |publisher=Iranian Institute of Research and Development in Chemical Industries (IRDCI)-ACECR |issue=Online First |doi=10.30492/ijcce.2026.2079450.7405}}</ref>. Kokala is also a named inventor on a U.S. patent application published in 2025 concerning an AI-augmented real estate platform<ref>{{Cite web |title=U.S. Patent Application for ARTIFICIAL INTELLIGENCE AUGMENTED REAL ESTATE PLATFORM Patent Application (Application #20250139721 issued May 1, 2025) - Justia Patents Search |url=https://patents.justia.com/patent/20250139721 |access-date=2026-11-21 |website=patents.justia.com}}</ref>
+
+His public-speaking activities include Toastmasters leadership; he was listed as a 2024–2025 Division H Director nominee for District 44 in Atlanta, Georgia<ref>{{Cite web |title=2024-2025 District Nominated Candidates |url=https://www.d44toastmasters.org/2024-2025-district-nominated-candidates/ |access-date=2026-11-21 |website=District 44 Toastmasters – Where Leaders Are Made |language=en-US}}</ref>
+
+References:
+<references />

@@ -1,0 +1,80 @@
+{{Multiple issues|
+{{Notability|1=Companies|date=December 2026}}
+{{Paid contributions|date=December 2026}}
+}}
+{{AfC submission|d|n|u=Qingtao Chan|ns=118|decliner=K.e.coffman|declinets=20261208222342|reject=yes|ts=20261118073639}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Qingtao Chan|ns=118|decliner=Sulfurboy|declinets=20261118013905|small=yes|ts=20261118005807}} <!-- Do not remove this line! -->
+{{AfC submission|d|nn|u=Qingtao Chan|ns=118|decliner=ChrysGalley|declinets=20261112083619|reason2=adv|small=yes|ts=20261112072559}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Does not meet [[WP:NORG]] / [[WP:ORGDEPTH]]. [[User:K.e.coffman|K.e.coffman]] ([[User talk:K.e.coffman|talk]]) 22:23, 8 December 2026 (UTC)}}
+
+{{AfC comment|1=This comes across as what the manufacturer would like to tell us about their product. It is factual and not that promotional, but it is also poorly sourced per [[WP:NPRODUCT]] and more generally for notability. I am not certain if this draft can be rescued. but in this form it can't be accepted. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 08:36, 12 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI assistant (ChatGPT/Deepseek) to help translate some factual information from Chinese sources into English, and to assist with the formatting of this Wikipedia draft. All the facts, references, and citations were manually verified by me before publishing.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Qingtao Chan|Qingtao Chan]] ([[User talk:Qingtao Chan|talk]]) 07:25, 12 November 2026 (UTC)}}
+
+----
+{{Short description|Chinese energy storage brand}}
+{{Draft topics|technology}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = Shanghai Sieyuan Watten Technology Co., Ltd.
+| type = [[Subsidiary]]
+| industry = Electrical equipment
+| founded = 2022.10.14
+| hq_location = Minhang District, Shanghai, China
+| products = All-in-One Energy Storage System
+C&I and Residential Storage System
+C&I and Residential Battery System
+EV AC Charger
+| services = After-sales support
+Installer training
+Technical support
+Warranty service
+Remote monitoring
+| parent = Sieyuan Electric Co., Ltd.
+| website = https://www.swatten.com/
+}}
+
+== High-voltage Battery Energy Storage Systems ==
+Swatten is the residential and C&I energy storage brand of Chinese electrical equipment manufacturer Sieyuan Electric.<ref name="Bellini2026-1">{{Cite web |last=Bellini |first=Emiliano |date=2026-12-09 |title=Swatten launches modular high-voltage battery for residential, commercial applications |url=https://www.pv-magazine.com/2026/12/09/swatten-launches-modular-high-voltage-battery-for-residential-commercial-applications/ |access-date=2026-12-22 |website=pv magazine Global |language=en-US}}</ref>
+
+In December 2026, Swatten showcased its HQ14-F series of high-voltage energy storage batteries at the Sustainable Solutions exhibition in Düsseldorf, Germany. This series utilizes lithium iron phosphate (LiFePO4) battery technology and is available in six capacity configurations, ranging from 13.99 kWh to 83.94 kWh.<ref name="Bellini2026-1" />
+
+== Australian Market ==
+As of November 2024, Swatten’s 5 kW and 6 kW single-phase hybrid inverters have been included in the Clean Energy Council (CEC) approved product list in Australia.<ref name="SolarQuotes-2">{{Cite web |title=Swatten {{!}} Solar Inverters Review |url=https://www.solarquotes.com.au/inverters/swatten-review.html |access-date=2026-11-18 |website=SolarQuotes |language=en-US}}</ref>
+
+The Australian solar energy information platform SolarQuotes has listed Swatten’s energy storage batteries and PV inverters, featuring user reviews that cover aspects such as system installation, app-based monitoring, and changes in household electricity costs.<ref name="SolarQuotes-2" /><ref name="SolarQuotes-1">{{Cite web |title=Swatten {{!}} Battery Review: Pros, Cons & Final Verdict |url=https://www.solarquotes.com.au/battery-storage/reviews/swatten-review.html |access-date=2026-11-18 |website=SolarQuotes |language=en-US}}</ref>
+
+In 2026, during the All-Energy Australia exhibition in Melbourne, Australian tech blogger TechManPat interviewed Fan Yang, CEO of Swatten. The interview covered engineering expertise in the field of high-voltage electrical equipment and its application in residential energy storage systems.<ref>{{Cite web |last=Lazarz |first=Patryk |date=2026-11-16 |title=Who Is Swatten? Inside the Energy Company with Its CEO {{!}} All-Energy 2026 |url=https://labs.techmanpat.com/articles/who-is-swatten-inside-the-energy-company-with-its-ceo-all-energy-2026-v15ahibhsco |access-date=2026-12-22 |website=TechManPat Labs |language=en-AU}}</ref>
+
+== European Market and Integrated Energy Storage Systems ==
+In 2026, at the Intersolar Europe exhibition in Munich, Germany, Swatten showcased a residential energy system that integrates solar power generation, energy storage, and electric vehicle charging capabilities.<ref name="Sengupta2026-1">{{Cite web |last=Sengupta |first=Rajarshi |date=2026-08-05 |title=Swatten’s Integrated ESS With Built-In EV Charger |url=https://taiyangnews.info/storage/swatten-all-in-one-ev-charging-intersolar-europe-2026 |access-date=2026-11-18 |website=TaiyangNews - All About Solar Power |language=en}}</ref>
+
+The system features a 20 kW inverter and a 25.6 kWh battery configuration, with energy storage capacity expandable up to 102.4 kWh. It supports applications including solar self-consumption, time-of-use electricity tariff management, emergency backup power, and virtual power plant (VPP) operations.<ref name="Sengupta2026-1" />
+
+== International Certifications ==
+In June 2024, Swatten’s 10 kW hybrid inverter received certificates of compliance with grid-connection standards for Italy and Austria—issued by DEKRA—and was also listed by Oesterreichs Energie.<ref>{{Cite web |date=2024-06-14 |title=思源瓦能10kW混合逆变器荣获DEKRA德凯颁发的意大利并网及奥地利并网标准COC证书 |url=https://www.dekra.com.cn/zh/swatten-was-awarded-the-coc-certificate-by-dekra-dekai/ |access-date=2026-12-22 |website=www.dekra.com.cn |language=zh-CN}}</ref>
+
+In October 2026, DEKRA and CCS jointly issued certificates to Swatten under Australia’s Electrical Equipment Safety System (EESS). With this, Swatten’s high-power hybrid energy storage inverters have officially secured market access for Australia, meeting the compliance requirements for sale and grid connection within the country commercial and industrial (C&I) distributed energy storage sector.<ref>{{Cite web |date=2026-10-30 |title=本次获证产品为思源电气-思源瓦能大功率混合储能逆变器，覆盖30kW、40kW、50kW功率段，面向澳洲工商业分布式储能场景。该产品完成IEC、AS/NZS系列电气安全、电磁兼容与并网性能全套严苛测试， |url=https://www.dekra.com.cn/zh/dekra-ccs-sieuan-eess-certification/ |access-date=2026-12-22 |website=www.dekra.com.cn |language=zh-CN}}</ref>
+
+== Corporate Background and Ownership ==
+Swatten is the residential, commercial and industrial energy storage brand of Chinese electrical equipment manufacturer Sieyuan Electric Co., Ltd.<ref name="cpnn.com.cn-1">{{Cite web |title=思源电气SNEC 2024展会大放异彩创新储能产品和技术引关注--中国能源新闻网 |url=https://cpnn.com.cn/qiye/jishu2023/202406/t20240620_1711973.html |access-date=2026-11-18 |website=cpnn.com.cn}}</ref>
+
+In October 2022, Sieyuan Electric invested in the establishment of Shanghai Sieyuan Watten Technology Co.Ltd., with a registered capital of RMB 30 million. Its registered business activities include battery manufacturing, battery sales and Internet of Things technology services.<ref>{{Cite web |date=2022-10-14 |title=思源电气投资成立新公司 经营范围含电池制造 |url=https://www.stcn.com/article/detail/700927.html |url-status=live |website=证券时报网 |publisher=证券时报}}</ref>
+
+In June 2024, Swatten joined Siyuan Electric at the SNEC International Photovoltaic Power Generation and Smart Energy Exhibition in Shanghai, where it showcased products including single-phase and three-phase PV inverters, as well as stackable and rack-mounted battery systems.<ref name="cpnn.com.cn-1" />
+
+In 2025, Shanghai Sieyuan Watten  Technology establish a owned subsidiary in Rugao Jiangsu Province<ref>{{Cite web |title=思源电气成立科技公司 含集成电路制造业务 |url=https://www.stcn.com/article/detail/1518978.html |access-date=2026-12-22 |website=www.stcn.com}}</ref>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+
+* [https://www.swatten.com/ Offcial web]
+
+[[:Category:Electric power companies of China]]
+[[:Category:Companies based in Shanghai]]
+[[:Category:Energy storage]]
+[[:Category:Electrical equipment manufacturers]]

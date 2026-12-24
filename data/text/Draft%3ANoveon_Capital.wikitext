@@ -1,0 +1,45 @@
+{{AfC submission|d|corp|u=PJTGenesis|ns=118|decliner=ChrysGalley|declinets=20261117105659|ts=20261117100956}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Please read [[WP:NCORP]] - note the distinction between sources with "corporate trivia" and corporate depth. This draft does not source to, or provide critical analysis of, that corporate depth. It would be most unlikely that a new company can make that criteria, the few companies that have entries tend to be long-established as well as in the public eye. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 10:56, 17 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude to check grammar and improve paragraph style. I did not copy and paste from web sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:PJTGenesis|PJTGenesis]] ([[User talk:PJTGenesis|talk]]) 10:09, 17 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:PJTGenesis|PJTGenesis]] ([[User talk:PJTGenesis|talk]]) 10:06, 17 November 2026 (UTC)}}
+
+----
+
+{{Short description|Secondaries PE firm based in Hong Kong}}
+{{Draft topics|asia|business-and-economics}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox company
+| name = Noveon Capital
+| logo = 
+| type = [[Privately held company|Private]]
+| industry = [[Private equity]]
+| founded = 2026
+| founders = Sung Ko<br />Chris Shen
+| hq_location_city = [[Hong Kong]]
+| area_served = Asia
+| key_people = Sung Ko, Chris Shen (managing partners)
+| website = {{URL|www.noveoncapital.com}}
+}}
+
+'''Noveon Capital''' is a private equity firm based in [[Hong Kong]] that buys [[Secondary market (private equity)|secondary]] interests in private equity funds and companies in Asia. It was founded in 2026 by Sung Ko and Chris Shen.<ref name="bloomberg">{{cite news |last=Chan |first=Cathy |date=16 November 2026 |title=Ex-Carlyle Fundraiser Bets on Prized Assets in Asia Secondaries |url=https://www.bloomberg.com/news/articles/2026-11-16/ex-carlyle-fundraiser-bets-on-prized-assets-in-asia-secondaries?srnd=phx-finance-private-markets |url-access=subscription |url-status=live |access-date=16 November 2026 |work=[[Bloomberg News]]}}</ref>
+
+== History ==
+Ko and Shen started the firm in 2026. Ko had previously worked at [[The Carlyle Group]] for 11 years, leaving as a managing director, and before that at [[BlackRock]] and [[HSBC]]. Shen had spent 12 years at [[Warburg Pincus]] and [[Bain Capital]] investing in Asian companies, after starting out in investment banking at [[Morgan Stanley]] in Hong Kong.<ref name="bloomberg" /><ref name="release">{{Cite news |last=Ochoa |first=Fabiana Negrin |date=16 November 2026 |title=Former Buyout Execs Launch Secondaries Firm to Target Hidden-Gem Assets in Asia |url=https://www.wsj.com/pro/private-equity/former-buyout-execs-launch-secondaries-firm-to-target-hidden-gem-assets-in-asia-546861fd |url-access=subscription |url-status=live |access-date=16 November 2026 |work=[[The Wall Street Journal]]}}</ref><ref>{{Cite web |title=Former buyout executives launch Asia secondaries firm Noveon Capital |url=https://www.dealstreetasia.com/stories/asia-secondaries-firm-noveon-capital-501061 |access-date=2026-11-17 |website=DealStreetAsia |language=en}}</ref>
+
+The firm's Hong Kong subsidiary, Noveon Capital Limited, holds a Type 9 (asset management) licence from the [[Securities and Futures Commission]].<ref>{{Cite web |date=16 November 2026 |title=Former Buyout Executives Launch Asia Secondaries Platform Noveon Capital in Hong Kong |url=https://noveoncapital.com/insights/news-and-media/noveon-capital-launches-asia-secondaries-platform |url-status=live |website=[[Noveon Capital]]}}</ref>
+
+Noveon announced its launch in November 2026. At that point it said it had completed three deals during the year with co-investors: a co-lead investment in a GP-led [[Continuation fund|continuation vehicle]] and two purchases of limited partner stakes in China-focused funds.<ref name="bloomberg" /><ref name="release" />
+
+== Investments ==
+The firm invests in Greater China, North Asia and Southeast Asia. It buys limited partner interests in existing funds, takes part in GP-led continuation vehicles, and makes direct secondary investments. According to the company, it usually invests between US$5 million and US$50 million per deal.<ref name="release" />
+
+Noveon is also building an internal software tool, NoveonOS, which uses AI to help review fund documents and monitor portfolio companies.<ref name="release" />
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

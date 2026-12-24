@@ -1,0 +1,72 @@
+{{Short description|French surface engineering company}}
+{{Draft topics|stem}}
+{{AfC topic|org}}
+{{AfC submission|||ts=20261021085418|u=Stickeepaper|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>As visible through the article's editing history, the information present on this article was added little by little, translated from the french page (not with AI translation) and modified to fit english wikipedia standards. I did not use AI</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Stickeepaper|Stickeepaper]] ([[User talk:Stickeepaper|talk]]) 08:54, 21 October 2026 (UTC)}}
+{{AfC submission|d|ai|u=Stickeepaper|ns=118|decliner=Sulfurboy|declinets=20261020150426|ts=20261020135715}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>No AI, mostly just translation and optimisation from the french wiki page with the occasional word search on google translate.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Stickeepaper|Stickeepaper]] ([[User talk:Stickeepaper|talk]]) 13:57, 20 October 2026 (UTC)}}
+
+----
+
+
+
+{{Draft article|nomove=yes}}
+
+<!-- Note: The following pages were redirects to [[HEF_Group]] before draftification:
+*[[User:Stickeepaper/HEF Group]]
+-->
+{{Infobox company
+| name = HEF Groupe
+| logo = 
+| logo_size = 276
+| type = Simplified joint-stock company (SAS)
+| industry = [[Surface engineering]]
+| founded = [[1953]]
+| founder = Jacques Jean Caubet
+| hq_location_city = [[Andrézieux-Bouthéon]]
+| key_people = Georges Cros (former longtime director), Prost Fabrice, Forand Gilbert, Pupier Christophe, Delorme Herve, Ploton Laurent, Germain Chantal
+| products = Nitriding, PVD/PECVD coatings, bearings and friction components, contract surface treatment services, ultrafast laser processing, functionalized powders
+| net_income_year = €327.8 million in 2025.<ref>https://mesinfos.fr/42160-andrezieux-boutheon/le-groupe-hef-renforce-sa-presence-en-amerique-du-nord-avec-une-nouvelle-acquisition-336930.html</ref>
+| num_employees = Around 3,150 employees (2021)<ref>https://www.brefeco.com/actualite/chimie/une-nouvelle-usine-stephanoise-pour-hef</ref>
+| subsidiaries = TS Techniques Surfaces, IREIS Research institute in surface engineering, HEF Durferrit, HEF PHOTONICS
+| website = [http://www.hef.group]
+}}
+
+'''HEF Group''' is a private surface engineering company, founded in 1953 by Jacques-Jean-Caubet. It was founded in the city of [[Saint-Chamond, Loire|Saint-Chamond]] near [[Saint-Étienne]] (France) in the [[Loire (department)|Loire department]]<ref>{{Cite web |title=HEF GROUPE {{!}} Fabricant Intrants de culture {{!}} Directindustry |url=https://www.directindustry.fr/soc/hef-groupe-12952.html |access-date=2026-10-16 |website=www.directindustry.fr}}</ref>. In 2025, the group operates in 23 countries in Europe, North America, South America and Asia. 
+
+Since 1973, HEF is employee-owned, with 75% distributed among employees while the remaining shares are held by the founding family<ref name="Website-1">{{Cite web |title=HEF, ingénierie des matériaux de surface et traitement de surface |url=https://hef.group/ |access-date=2026-10-20 |website=HEF |language=fr-FR}}</ref><ref name="Website-2">{{Cite web |date=2021-01-05 |title=HEF Group Acquires Abrisa Technologies |url=https://abrisatechnologies.com/news/corporate/hef-acquires-at/ |access-date=2026-10-20 |website=Abrisa Technologies |language=en-US}}</ref>. 
+
+== Product focus ==
+HEF Group's activities revolve around products and services such as :
+
+* [[Surface finishing]] in [[ionic liquid]] ;
+* [[Physical vapor deposition|PVD]] and [[Chemical vapor deposition|PECVD]] [[vacuum deposition]] technologies ;
+* The manufacturing of mechanical components such as [[Plain bearing|bushings]], [[Axle|pins]] and [[Mechanical joint|joints]] intended for industrial applications ;
+* [[Tribology]] and surface degradation mechanisms (wear, friction, [[corrosion]] and more) ;
+* [[Hydrogen technologies]] ([[fuel cell]]<ref>{{Cite news |title=A Saint-Etienne, HEF investit dans la production de matériaux pour piles à combustible |url=https://www.usinenouvelle.com/article/a-saint-etienne-hef-investit-dans-la-production-de-materiaux-pour-piles-a-combustible.N2208663 |access-date=2026-10-14 |work=L'Usine Nouvelle |language=fr-FR}}</ref>) since 2024<ref>{{Cite web |date=2024-02-15 |title=Saint-Etienne. Cette entreprise crée une usine unique au monde : 100 emplois prévus |url=https://actu.fr/auvergne-rhone-alpes/saint-etienne_42218/saint-etienne-cette-entreprise-cree-une-usine-unique-au-monde-100-emplois-prevus_60702156.html |access-date=2026-10-14 |website=actu.fr |language=fr}}</ref> ;
+* [[Photonics]]  ([[Laser|lasers]], [[Optical filter|optical filters]]) since 2023<ref>{{Cite web |date=2023-01-30 |title=Une nouvelle usine stéphanoise pour HEF |url=https://www.brefeco.com/actualite/chimie/une-nouvelle-usine-stephanoise-pour-hef |access-date=2026-10-14 |website=www.brefeco.com |language=fr}}</ref> .
+The group develops and sells surface coating services through processes such as nitriding or vacuum deposition<ref>{{Cite web |title=HEF GROUPE |url=https://www.hydrogen-worldexpo.com/exhibitors/hef-groupe |access-date=2026-10-20 |website=Hydrogen and Carbon Capture Technology World Expo 2026 |language=en-GB}}</ref>. 
+
+HEF manufactures friction components, notably metal and [[Composite material|composite]] bushings, and serve industries such as [[Transport|mobility]], [[Energy industry|energy production]], [[manufacturing]] and [[aeronautics]]<ref>{{Cite web |title=HEF PEL Bushings |url=https://www.agriculture-xprt.com/products/hef-model-pel-bushings-587521 |access-date=2026-10-20 |website=Agriculture XPRT |language=es}}</ref><ref>{{Cite web |title=PEL 4.0 |url=https://www.cea.fr/cea-tech/leti/Documents/d%C3%A9monstrateurs/Flyer_PEL-4.0_num.pdf}}</ref>.<br />
+
+== Acquisitions ==
+As part of its strategy to extend its field of activity, HEF Group has acquired various companies.
+
+In the friction components sector, the group acquired companies such as ACM Composite Bearings from the United Kingdom in 2024 and Drie-D from the Netherlands in 2026<ref>{{Cite web |title=Dealmaker {{!}} HEF Groupe acquires DRIE-D Group |url=https://www.dealmaker.nl/deal/hef-groupe-acquires-drie-d-group |access-date=2026-10-20 |website=www.dealmaker.nl}}</ref>.
+
+Beginning in 2021, HEF expanded into the [[photonics]] industry through acquisitions<ref>{{Cite web |date=2021-06-15 |title=Le ligérien HEF accélère sa diversification en reprenant des PME en Bretagne et en région parisienne - Le Journal des Entreprises |url=https://www.lejournaldesentreprises.com/article/le-ligerien-hef-accelere-sa-diversification-en-reprenant-des-pme-en-bretagne-et-en-region-parisienne-1457565 |access-date=2026-10-20 |website=www.lejournaldesentreprises.com |language=fr}}</ref>, and now owns the following French companies:  
+
+* Fichou (2021) <ref>{{Cite web |last=Lagneau |first=Laurent |date=2021-05-19 |title=Le fonds d'investissement du ministère des Armées se désengage de Fichou, spécialiste de l'optique de haute précision |url=https://www.opex360.com/2021/05/19/le-fonds-dinvestissement-du-ministere-des-armees-se-desengage-de-fichou-specialiste-de-loptique-de-haute-precision/ |access-date=2026-10-20 |website=Zone Militaire |language=fr-FR}}</ref>, a company creating key components for the army in France, reason for which the French Ministry of the Armed Forces vetoed against the purchase of the company by an Indian business, leading HEF to be the final buyer <ref>{{Cite web |last=portail-ie |date=2021-05-21 |title=Fichou, spécialiste de l’optique militaire demeure française |url=https://www.portail-ie.fr/univers/defense-industrie-de-larmement-et-renseignement/2021/fichou-specialiste-de-loptique-militaire-demeure-francaise/ |access-date=2026-10-20 |website=Portail de l'IE |language=fr-FR}}</ref>;
+* Kerdry (2021), a company created in 2003 by two former engineers at [[Orange Group|Orange]], specialized in optical and metallic treatments<ref>{{Cite web |title=HEF becomes a major actor in the fields of photonics and defense |url=https://www.technopole-anticipa.com/le-groupe-hef-devient-un-acteur-majeur-de-la-filiere-photonique-civile-et-defense/}}</ref> ;
+* Acerde (October 2021), a company specialized in rotating anodes and X-rays<ref>{{Cite web |title=Startup ACERDE Anodes légères tournantes pour tubes à rayons X |url=https://www.myfrenchstartup.com/fr/startup-france/52534/acerde |access-date=2026-10-20 |website=www.myfrenchstartup.com |language=fr-FR}}</ref>;
+* [[Neyco]] (21 July 2022), renowned for its know-how in vacuum technologies<ref>{{Cite web |title=Cession de NEYCO au groupe HEF {{!}} DELSOL Avocats |url=https://delsolavocats.com/fr/actualite/delsol-avocats-a-conseille-neyco-dans-le-cadre-de-sa-cession-au-groupe-industriel-francais-hef/ |access-date=2026-10-20 |language=fr-FR}}</ref> .
+
+And the following American companies:
+
+* Abrisa Technologies (2021)<ref>{{Cite web |title=Abrisa Technologies Joins HEF Photonics Business Unit |url=https://www.photonicsonline.com/doc/abrisa-technologies-joins-hef-photonics-business-unit-0001 |access-date=2026-10-20 |website=www.photonicsonline.com}}</ref><ref name="Website-3">{{Cite web |date=2021-06-15 |title=Le ligérien HEF accélère sa diversification en reprenant des PME en Bretagne et en région parisienne - Le Journal des Entreprises |url=https://www.lejournaldesentreprises.com/article/le-ligerien-hef-accelere-sa-diversification-en-reprenant-des-pme-en-bretagne-et-en-region-parisienne-1457565 |access-date=2026-10-20 |website=www.lejournaldesentreprises.com |language=fr}}</ref>, a specialist in optical thin film coatings and fabricated technical glass solutions<ref>{{Cite web |title=Hef Group M&A Activity: 1 Transaction {{!}} Mergr |url=https://mergr.com/company/hef-group/ma |access-date=2026-10-20 |website=mergr.com}}</ref> ;
+* The Telic Company (2025), a company specialized in metal deposition and etching<ref>{{Cite web |title=HEF Groupe annonce le rachat de la société TELIC by HEF GROUPEDirectIndustry |url=https://trends.directindustry.fr/hef-groupe/project-12952-1170620.html |access-date=2026-10-20 |website=trends.directindustry.fr |language=fr}}</ref> .
+
+In 2024, the group invested €40 million into developing a new plant dedicated to the development of [[Surface treatment|surface treatments]] for [[Fuel cell|fuel cells]], with the intention of providing an alternative to materials such as gold and platinum<ref>{{Cite web |date=2026-05-06 |title=Hydrogène : le groupe HEF contraint de revoir sa copie faute d'un marché suffisant |url=https://www.latribune.fr/article/entreprises-finance/25493913671414/hydrogene-le-groupe-hef-contraint-de-revoir-sa-copie-faute-dun-marche-suffisant |access-date=2026-10-20 |website=www.latribune.fr |language=fr}}</ref><ref>{{Cite web |title=Plaques bipolaires : fabrication avancée, usinage CNC et revêtements de surface pour les piles à combustible de nouvelle génération |url=https://www.tuofamachining.com/french/news/bipolar-plates-advanced-manufacturing-cnc-machining-and-surface-coatings-for-next-generation-fuel-ce-388818.html |access-date=2026-10-20 |website=Shenzhen Tuofa Technology Co., Ltd. |language=fr}}</ref>.
+
+{{Drafts moved from mainspace|date=October 2026}}

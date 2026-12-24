@@ -1,0 +1,151 @@
+{{AfC submission|d|ai|u=AKrutsko|ns=118|decliner=Kisseran|declinets=20261115225830|ts=20261115200753}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used AI to do a spellchecking and structure text and formattings as per Wiki requirements</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:AKrutsko|AKrutsko]] ([[User talk:AKrutsko|talk]]) 20:07, 15 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:AKrutsko|AKrutsko]] ([[User talk:AKrutsko|talk]]) 20:05, 15 November 2026 (UTC)}}
+
+----
+
+{{Short description|Reconstructing engine fuel-efficiency maps from onboard vehicle measurements}}
+{{Draft topics|transportation|engineering}}
+{{AfC topic|stem}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+<!-- Draft for independent editorial review. The author is associated with the example tool and should disclose this on the article talk page. -->
+= Constructing BSFC maps from vehicle diagnostic data =
+
+'''Vehicle-derived brake-specific fuel consumption mapping''' is a method of reconstructing an experimental engine efficiency map from measurements recorded during vehicle operation. It uses engine speed, effective engine torque and fuel-consumption data obtained from onboard diagnostic systems or other instruments, rather than relying entirely on a controlled engine dynamometer test. The resulting surface is an estimate of fuel consumption across the operating points represented in the recordings, not a certified engine performance map.<ref name="argonne">{{cite report |last1=Jehlik |first1=Forrest |last2=Rask |first2=Eric |title=Development of Variable Temperature Brake Specific Fuel Consumption Engine Maps |year=2010 |publisher=SAE International |series=SAE Technical Paper |doi=10.4271/2010-01-2181}}</ref>
+
+The underlying quantity, [[brake-specific fuel consumption]] (BSFC), and the interpretation of a [[consumption map]] are described in those articles. This article addresses the practical problem of collecting, validating and reconstructing a map from imperfect, irregularly sampled vehicle data.
+
+== Scope and distinction from laboratory mapping ==
+
+Vehicle logs record whichever combinations of engine speed and load occur while driving. They rarely cover the operating envelope evenly. Gear selection, road grade, acceleration, aerodynamic resistance and drivetrain control determine which operating points can be reached and how long they can be maintained. The principal challenge is therefore not drawing contours, but obtaining reliable and sufficiently distributed measurements.
+
+The United States Environmental Protection Agency (EPA) publishes engine benchmarking packages and describes methods of constructing complete engine ALPHA maps from partial test measurements and other technical information.<ref name="epa-tests">{{cite web |title=Benchmarking Advanced Low Emission Light-Duty Vehicle Technology |publisher=United States Environmental Protection Agency |url=https://www.epa.gov/vehicle-and-fuel-emissions-testing/benchmarking-advanced-low-emission-light-duty-vehicle-technology |access-date=2026-11-15}}</ref><ref name="epa-maps">{{cite web |title=Combining Data into Complete Engine ALPHA Maps |publisher=United States Environmental Protection Agency |url=https://www.epa.gov/vehicle-and-fuel-emissions-testing/combining-data-complete-engine-alpha-maps |access-date=2026-11-15}}</ref> Those procedures provide useful context for distinguishing measured and reconstructed portions of an engine map. However, a road-log reconstruction has additional limitations: ECU-reported torque may be modeled, and separately polled diagnostic channels may not refer to the same instant.
+
+== Data collection ==
+
+=== Essential signals ===
+
+A useful dataset needs time-aligned values for engine speed, actual or effective engine torque, and a fuel-consumption signal convertible to fuel mass per unit time. Total engine displacement is needed when the map uses [[brake mean effective pressure]] (BMEP) as its load coordinate. If torque is unavailable but independent effective shaft power is available, the power signal may be used for BSFC calculation, although a torque or equivalent load estimate is still required for a torque–speed or BMEP–speed plot.
+
+Additional signals can help distinguish operating conditions: vehicle speed, gear, accelerator position, coolant and intake temperatures, air flow, intake pressure, fuel rail pressure and injection information. For gasoline engines, actual lambda and throttle position can be useful. For diesel engines, exhaust gas recirculation and particulate-filter regeneration status can be relevant.
+
+Standardized OBD parameters do not guarantee that an ECU exposes a directly measured brake-torque or fuel-flow value. Manufacturer-specific diagnostic identifiers may supply additional channels, but their units, scaling and meaning must be checked for the particular engine and controller. Requested torque and pedal position are not substitutes for effective engine output torque.
+
+=== Obtaining a range of operating points ===
+
+A normal journey may produce thousands of samples concentrated along a small number of speed–load trajectories. A larger file does not necessarily produce a more complete map. To improve coverage, observations may be collected at a range of stabilized engine speeds and loads, complemented by repeatable load sweeps where conditions permit. Several gears may be needed to sample different loads at similar engine speeds.
+
+A constant accelerator-pedal position does not imply constant torque. The recorded torque, rather than the requested pedal percentage, determines the load coordinate. High-load points can be difficult or unsafe to sustain on public roads; controlled facilities or a dynamometer are preferable for those regions. Test procedures must respect traffic laws, vehicle limits and safe operating conditions.
+
+== Fuel-consumption measurement ==
+
+The preferred input is a trustworthy fuel mass-flow rate. Other diagnostic signals can be converted, provided that the underlying ECU definitions and units are known.
+
+=== Direct mass or volume flow ===
+
+A reported fuel mass flow in g/s, g/h or kg/h can be converted to g/h. A volume-flow value, such as litres per hour, requires an assumed or measured fuel density. A distance-normalized consumption figure, such as L/100 km, is not a direct replacement for instantaneous fuel flow without the corresponding vehicle speed and consistent timestamps.
+
+=== Gasoline engines ===
+
+Where direct fuel flow is unavailable, measured mass air flow and actual lambda can provide an estimate. For mass air flow <math>\dot{m}_{air}</math>, stoichiometric air–fuel ratio <math>AFR_s</math> for the fuel in use and actual lambda <math>\lambda</math>:
+
+:<math display="block">\dot{m}_f = \frac{\dot{m}_{air}}{AFR_s \cdot \lambda}</math>
+
+The result uses the same mass-per-time unit as the air-flow input. Actual lambda matters because spark-ignition engines may enrich the mixture under high load. Assuming stoichiometric operation in those conditions can underestimate fuel use. The fuel's stoichiometric ratio must also be appropriate to its composition, including ethanol blends.
+
+=== Diesel engines ===
+
+A diesel engine's fuel flow cannot generally be inferred by dividing mass air flow by a fixed gasoline-like air–fuel ratio: excess-air ratio changes with load. An ECU may instead expose fuel injection mass or volume per cylinder event. To convert that value to mass flow, the engine cycle, number of cylinders, fuel density and exact event definition must be known.
+
+For a four-stroke engine, if <math>q</math> is the ''total'' injected fuel volume in mm³ per cylinder combustion event, <math>n</math> is rpm, <math>N_c</math> is cylinder count and <math>\rho</math> is density in g/mL, then the estimated mass flow in g/h is:
+
+:<math display="block">\dot{m}_f = q \cdot \frac{n}{2} \cdot N_c \cdot \frac{\rho}{1000} \cdot 60</math>
+
+Pilot, main and post-injections must be accounted for without double-counting a total-fuel quantity. Active particulate-filter regeneration can change injection strategy and should normally be identified separately from the principal mapping dataset.
+
+== Preparing a diagnostic dataset ==
+
+=== Synchronization ===
+
+OBD adapters may request parameters sequentially. During a rapid load change, engine speed, torque and fuel flow recorded on the same CSV row may actually represent different instants. Dividing mismatched fuel flow by calculated power can create physically implausible efficiency values. A common timestamp basis, known channel update rates and exclusion of poorly synchronized transient samples are important.<ref name="epa-transient">{{cite report |title=Characterizing Factors Influencing SI Engine Transient Fuel Consumption in ALPHA |publisher=United States Environmental Protection Agency |year=2017 |url=https://www.epa.gov/sites/default/files/2017-06/documents/sae-2017-01-0533-characterizing-factors-influencing-si-engine-transient-fuel-consumption-alpha.pdf}}</ref>
+
+=== Filtering ===
+
+Data preparation typically excludes invalid or missing numeric values, non-positive brake power, fuel cut-off, cold operation where inappropriate, gear changes, unusual engine-protection states and known aftertreatment events. Filters should be documented, since removing observations can materially change the apparent low-consumption region. Stabilized operating points can be summarized over a short time window; dynamic observations need more careful synchronization and interpretation.
+
+=== Interchange format ===
+
+A simple exchange format is a UTF-8 CSV with one time-aligned observation per row and explicitly named physical units. For example, a gasoline dataset with directly reported fuel flow might contain:
+
+<syntaxhighlight lang="text">
+engine_type,timestamp,engine_rpm,engine_torque_nm,fuel_mass_flow_gph
+</syntaxhighlight>
+
+An alternative gasoline dataset can use <code>maf_gps</code> and <code>lambda</code>; a diesel injection dataset can use <code>main_injection_mm3_per_stroke</code> and <code>pilot_injection_mm3_per_stroke</code> when those fields are correctly defined. These names are an illustrative application interchange schema, not standardized OBD identifiers. The same CSV should not silently mix values expressed per cylinder event with values expressed per revolution or per engine cycle.
+
+== Reconstructing the map ==
+
+=== Derived values ===
+
+For speed <math>n</math> in rpm and effective torque <math>T</math> in N·m, brake power in kW is calculated as:
+
+:<math display="block">P_b = \frac{2 \pi n T}{60{,}000}</math>
+
+With fuel mass flow in g/h, estimated BSFC in g/kWh is given by:
+
+:<math display="block">\mathrm{BSFC} = \frac{\dot{m}_f}{P_b}</math>
+
+For a four-stroke engine with total displacement <math>V_d</math> in m³, BMEP in pascals is:
+
+:<math display="block">\mathrm{BMEP} = \frac{4 \pi T}{V_d}</math>
+
+These calculations establish the coordinates and values for the reconstruction; broader explanations of BSFC and map contours are available in [[brake-specific fuel consumption]] and [[consumption map]].
+
+=== Binning and aggregation ===
+
+Because vehicle observations are irregular, they can be grouped into cells spanning specified RPM and torque or BMEP intervals. A representative value, such as the median BSFC, is calculated for each cell containing enough valid observations. The number of samples per cell and their dispersion should be retained as quality indicators. A cluster of many observations in one narrow operating band is not equivalent to broad map coverage.
+
+=== Interpolation and the measurement boundary ===
+
+Interpolation can estimate values between sufficiently sampled cells and make a contour map easier to interpret. Engine-map-based simulation methods also interpolate within tabulated operating-point data.<ref name="model">{{cite journal |title=Parsimonious powertrain modeling for environmental vehicle assessments: part 1—internal combustion vehicles |journal=The International Journal of Life Cycle Assessment |year=2020 |doi=10.1007/s11367-020-01774-0}}</ref> The interpolated surface remains a mathematical estimate. Extrapolation outside the measured region requires additional assumptions and should not be presented as an observation.
+
+A convex hull of sufficiently sampled cells provides a simple outer boundary for interpolation, but it can enclose sparsely measured or empty interior regions. Maps should therefore show or otherwise disclose the location and density of measured cells, not merely a colored polygon.
+
+=== Selecting a plausible high-efficiency region ===
+
+A single minimum BSFC observation is vulnerable to sensor errors, incorrect fuel accounting and timestamp mismatches. A more defensible descriptive approach identifies adjacent, adequately populated cells with consistently low measured BSFC. The selected region can be reported as a range of RPM and BMEP, together with its sample count and the median of observed cell values. Interpolated pixels should not be counted as additional evidence for the minimum.
+
+This procedure identifies a ''candidate'' efficient operating region, not a verified absolute peak. Validation requires independently reliable brake torque and fuel flow.
+
+== Practical implementation example ==
+
+[[File:Bsfc-map.png|thumb]]
+
+The browser-based ''BSFC Map Builder'' illustrates this workflow. It accepts CSV recordings, supports diesel injection-quantity and gasoline direct-flow or MAF/lambda inputs, calculates RPM–BMEP bins, interpolates within the boundary of sampled cells, and highlights a candidate low-BSFC region based on adjacent observed bins.<ref name="builder">{{cite web |title=BSFC Map Builder |url=https://bsfc-calc.krutsko.com/ |access-date=2026-11-15}}</ref> It also provides engine-specific editable parameters, a synthetic gasoline example and a diesel example. Its plots distinguish observed coverage from interpolated regions; the resulting absolute BSFC values depend on the validity of the source measurements and assumptions.
+
+The tool is an implementation example, not independent validation of OBD-derived BSFC maps. A synthetic demonstration map must not be cited as measured engine performance. Because this example is maintained by a contributor connected to the proposed article, its inclusion should be reviewed under Wikipedia's conflict-of-interest and external-link guidelines.
+
+== Limitations and reporting ==
+
+A road-derived BSFC map should be labeled experimental or estimated. A useful accompanying methodology reports the engine and fuel, signal sources and units, how torque and fuel flow were obtained, timestamp alignment, filtering criteria, bin widths, minimum sample counts, interpolation method, measured operating envelope and assumptions about fuel density or heating value. Hybrid powertrains additionally require distinguishing engine shaft output from electric-machine contribution.
+
+The EPA's published benchmark and completed ALPHA maps provide a useful contrast: controlled test measurements and separately modeled portions of a map are identified through a documented procedure.<ref name="epa-maps" /> A reconstructed map from road diagnostics should make the same measured-versus-estimated distinction, without claiming dynamometer-equivalent accuracy.
+
+== See also ==
+* [[Brake-specific fuel consumption]]
+* [[Consumption map]]
+* [[Brake mean effective pressure]]
+* [[On-board diagnostics]]
+* [[Engine test stand]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{Reflist}}
+
+== External links ==
+* [https://www.epa.gov/vehicle-and-fuel-emissions-testing/combining-data-complete-engine-alpha-maps EPA complete engine ALPHA maps]
+* [https://www.epa.gov/vehicle-and-fuel-emissions-testing/benchmarking-advanced-low-emission-light-duty-vehicle-technology EPA engine benchmarking packages]

@@ -1,0 +1,69 @@
+{{Short description|Chinese chemist}}
+{{COI|date=October 2026}}
+{{Draft topics|biography|stem}}
+{{AfC topic|blp}}
+{{AfC submission|||ts=20261012070713|u=Elizaxsy|ns=118}}
+{{AfC submission|d|prof|u=Elizaxsy|ns=118|decliner=Ldm1954|declinets=20261009111133|reason2=not|ts=20261009033245}} <!-- Do not remove this line! -->
+{{AfC submission|d|v|u=Elizaxsy|ns=118|decliner=Timtrent|declinets=20261008075205|small=yes|ts=20261008063807}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=There are some fundamental problems here:
+1. Both Google Scholar and Scopus report vast numbers for his h-factor. The name is very common, the topics in the papers are exceedingly varied so [[WP:NSCHOLAR#C1]] is not a reliable metric.
+2. Almost all his awards are junior, and the descriptions are misleading. In many he was a co-author, and the use of terms such as "the First Prize" is inappropriate when many shared it with him, and there were many so-called first prizes.
+3. The types of awards are consistent with him being an associate professor, inconsistent with his citation metrics.
+4. Many of the selected papers section are multiple authors; omitting this I view as deceptive.
+5. The fact that the page creator has made no other edits make me strongly suspect COI. [[User:Ldm1954|Ldm1954]] ([[User talk:Ldm1954|talk]]) 11:11, 9 October 2026 (UTC)}}
+
+{{AfC comment|1=The subject passes [[WP:NPROF]], but cannto yet move forwards because the references are not yet ready.
+
+For a living person we have a high standard of referencing. Every substantive fact you assert, especially one that is susceptible to potential challenge, requires a citation with a reference that is ''about them'', and is ''independent of them'',  in ''multiple [[WP:SECONDARY|secondary sources]]'' which are ''[[WP:RS]]'', and is ''significant coverage''. Please also see [[WP:PRIMARY]] which details the limited permitted usage of primary sources and [[WP:SELFPUB]] which has clear limitations on self published sources. Providing sufficient references, ideally one per fact cited, that meet these tough criteria is likely to make this draft a clear acceptance (0.9 probability). Lack of them or an inability to find them is likely to mean that the person is not suitable for inclusion, certainly today.
+
+The list of publications is excessive, and also annoying to verify. Please at the very least link the doi numbers.  Wikidtata will handle the full list after putative acceptance 🇵🇸&zwj;🇺🇦&nbsp;[[User:Timtrent|<span style="color:#800">Fiddle</span><sup><small>Timtrent</small></sup>]]&nbsp;[[User talk:Timtrent|<span style="color:#070">Faddle</span><sup><small>Talk&nbsp;to&nbsp;me</small></sup>]]&nbsp;🇺🇦&zwj;🇵🇸 07:52, 8 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: I used ChatGPT to assist with English wording, drafting, formatting, and checking publication details. I reviewed and edited the draft myself. <!--Comment automatically added by the Submission Wizard--> [[User:Elizaxsy|Elizaxsy]] ([[User talk:Elizaxsy|talk]]) 06:38, 8 October 2026 (UTC)}}
+
+----
+
+
+
+[[File:Fan Zhang Fudan University.jpg|thumb|266x266px|Fan Zhang]]
+'''Fan Zhang''' is a Chinese chemist and Ruiqing Chair Professor at Fudan University, where he is affiliated with the Department of Chemistry<ref name=":1">{{Cite web |title=Fan Zhang |url=https://chemistry.fudan.edu.cn/89/36/c45942a690486/page.htm |access-date=7 October 2026 |website=Department of Chemistry, Fudan University}}</ref> and serves as Deputy Director of the College of Smart Materials and Future Energy<ref>{{Cite web |title=Notice on Administrative Appointments at Fudan University |url=https://zzb.fudan.edu.cn/be/34/c2612a769588/page.htm}}</ref>. He is a Fellow of the American Institute for Medical and Biological Engineering (AIMBE)<ref>{{Cite web |title=Fan Zhang, Ph.D. COF-8143 - AIMBE |url=https://aimbe.org/college-of-fellows/cof-8143/ |access-date=2026-10-07 |language=en}}</ref> and the Royal Society of Chemistry (RSC). He also serves on the AIMBE International Committee for the term June 2026–June 2028. He was selected as a New Cornerstone Investigator<ref>{{Cite web |title=新基石研究员项目官网 {{!}} New Cornerstone Investigator Program |url=https://www.newcornerstone.org.cn/#/researcher-resume-preview?applyId=389889007317778432 |access-date=2026-10-07 |website=www.newcornerstone.org.cn}}</ref>and a SANS Exploration Scholar<ref>{{Cite web |title=Personal Homepage（053张凡） – 上海尚思自然科学研究院 |url=https://www.acsans.org.cn/fanzhang/ |access-date=2026-10-07 |language=en-US}}</ref> in 2025. His research focuses on near-infrared optical probes, biomedical imaging, and the development of optical imaging instrumentation.<ref>{{Cite web |title=Group |url=https://nanobiolab.fudan.edu.cn/41504/list.htm |access-date=7 October 2026 |website=NanoBio Lab, Fudan University}}</ref>
+
+== Biography ==
+Fan Zhang received his Ph.D. from the Department of Chemistry at Fudan University in 2008. From 2008 to 2010, he conducted postdoctoral research at the University of California, Santa Barbara. He joined the Department of Chemistry at Fudan University as an associate professor in 2010 and became a professor in 2013.<ref name=":1" />
+
+== Research ==
+Zhang's research focuses on near-infrared optical probes and biomedical imaging, particularly lanthanide-based luminescent probes, fluorescence lifetime imaging, and fluorescence-guided surgery. In 2018, Zhang and his collaborators developed fluorescence lifetime-engineered nanoparticles for multiplexed imaging in the second near-infrared window (NIR-II), an approach subsequently examined in scholarly commentaries and reviews. <ref>{{Cite journal |last=Bünzli |first=Jean-Claude G. |year=2018 |title=Time to multiplex |url=https://www.nature.com/articles/s41565-018-0249-1 |journal=Nature Nanotechnology |language=en |publisher=Nature Publishing Group |volume=13 |issue=10 |pages=879–880 |doi=10.1038/s41565-018-0249-1 |issn=1748-3395}}</ref><ref>{{Cite journal |last=Zhou |first=Jiajia |last2=Chizhik |first2=Alexey I. |last3=Chu |first3=Steven |last4=Jin |first4=Dayong |year=2020 |title=Single-particle spectroscopy for functional nanomaterials |url=https://www.nature.com/articles/s41586-020-2048-8 |journal=Nature |language=en |publisher=Nature Publishing Group |volume=579 |issue=7797 |pages=41–50 |doi=10.1038/s41586-020-2048-8 |issn=1476-4687}}</ref><ref>{{Cite journal |last=Liu |first=Pengfei |last2=Mu |first2=Xiaoyu |last3=Zhang |first3=Xiao-Dong |last4=Ming |first4=Dong |date=2020-02-19 |title=The Near-Infrared-II Fluorophores and Advanced Microscopy Technologies Development and Application in Bioimaging |url=https://doi.org/10.1021/acs.bioconjchem.9b00610 |journal=Bioconjugate Chemistry |volume=31 |issue=2 |pages=260–275 |doi=10.1021/acs.bioconjchem.9b00610 |issn=1043-1802}}</ref>His research has also involved the development of near-infrared probes for biomedical applications, including erbium-based molecular probes for multicolor imaging.<ref>{{Cite web |title=无形“探针”，“洞见”人体—新闻—科学网 |url=https://news.sciencenet.cn/htmlnews/2023/5/500456.shtm |access-date=2026-10-12 |website=news.sciencenet.cn}}</ref><ref>{{Cite journal |last=Tian |first=He |year=2021 |title=Spectrally distinct near-infrared probes for multiplexed biomedical imaging |url=https://link.springer.com/10.1007/s11426-021-1109-4 |journal=Science China Chemistry |language=en |volume=64 |issue=12 |pages=2057–2059 |doi=10.1007/s11426-021-1109-4 |issn=1674-7291}}</ref> His group further developed rare-earth persistent luminescent nanoprobes for NIR-II imaging, which have been discussed in scholarly reviews for their design and biomedical imaging applications<ref>{{Cite journal |last=Zheng |first=Bingzhu |last2=Fan |first2=Jingyue |last3=Chen |first3=Bing |last4=Qin |first4=Xian |last5=Wang |first5=Juan |last6=Wang |first6=Feng |last7=Deng |first7=Renren |last8=Liu |first8=Xiaogang |date=2022-03-23 |title=Rare-Earth Doping in Nanostructured Inorganic Materials |url=https://doi.org/10.1021/acs.chemrev.1c00644 |journal=Chemical Reviews |volume=122 |issue=6 |pages=5519–5603 |doi=10.1021/acs.chemrev.1c00644 |issn=0009-2665}}</ref> <ref>{{Cite journal |last=Xu |first=Hai |last2=Kim |first2=Dahee |last3=Zhao |first3=Yuan-Yuan |last4=Kim |first4=Chowon |last5=Song |first5=Guosheng |last6=Hu |first6=Qiongzheng |last7=Kang |first7=Heemin |last8=Yoon |first8=Juyoung |date=2024 |title=Remote Control of Energy Transformation-Based Cancer Imaging and Therapy |url=https://onlinelibrary.wiley.com/doi/abs/10.1002/adma.202402806 |journal=Advanced Materials |language=en |volume=36 |issue=27 |pages=2402806 |doi=10.1002/adma.202402806 |issn=1521-4095}}</ref>. Zhang has also collaborated with clinical researchers on fluorescence-guided surgery for ovarian cancer<ref>{{Cite web |title=科学网—近红外荧光成像实现精准手术导航 |url=https://news.sciencenet.cn/sbhtmlnews/2018/8/337669.shtm |access-date=2026-10-12 |website=news.sciencenet.cn}}</ref>, lanthanide-based multicolor imaging for surgical navigation<ref>{{Cite web |title=复旦科学家绘制可视化“人体地图”，助力精准手术导航—新闻—科学网 |url=https://news.sciencenet.cn/htmlnews/2025/8/550475.shtm |access-date=2026-10-12 |website=news.sciencenet.cn}}</ref>, and tissue autofluorescence imaging for intraoperative visualization of liver tumors<ref>{{Cite web |title=组织自发荧光近红外成像技术助力肝肿瘤术中精准导航—新闻—科学网 |url=https://news.sciencenet.cn/htmlnews/2026/1/559256.shtm |access-date=2026-10-12 |website=news.sciencenet.cn}}</ref>.
+
+== Honors and awards ==
+2025- CSJ Lectureship Award, Chemical Society of Japan<ref>{{Cite web |title=CSJ Lectureship Award 2025 Winners |url=http://www.chemistry.or.jp/en/news/2025/csj-lectureship-award-2025-winners.html |access-date=2026-10-07 |website=The Chemical Society of Japan |language=en}}</ref>
+
+2023- Rare Earth Science and Technology Award (First Prize), as the first-ranked contributor to the awarded project<ref>{{Cite web |title=关于2023年度稀土科学技术奖获奖项目的公示 - 中国稀土学会 |url=http://www.cs-re.org.cn/award/a2615.html |access-date=2026-10-09 |website=www.cs-re.org.cn}}</ref>
+
+2022- Shanghai Natural Science Award (First Prize), as the first-ranked contributor to the awarded project<ref>{{Cite web |title=关于印发《上海市科学技术奖励规定实施细则》的通知_规范性文件_上海市科学技术委员会 |url=https://stcsm.sh.gov.cn/zwgk/kjzc/zcwj/kwzcxwj/20240126/bea15bb64078429aa82d264f9a2b7f84.html |access-date=2026-10-10 |website=stcsm.sh.gov.cn}}</ref><ref>{{Cite web |title=上海市人民政府关于表彰2022年度上海市科学技术奖获奖人员（项目）的决定 |url=https://www.shanghai.gov.cn/202312zfwj/20230712/6f906602d07a44e287bf55faa9b5ad46.html |access-date=2026-10-09 |website=www.shanghai.gov.cn}}</ref>
+
+2022- Xplorer Prize, Tencent Foundation<ref>{{Cite web |title=科学探索奖 |url=https://www.xplorerprize.org/#/index |access-date=2026-10-10 |website=www.xplorerprize.org}}</ref><ref>{{Cite web |title=Xplorer |url=https://www.acabridge.cn/news/202209/t20220916_2245909.shtml |access-date=2026-10-08 |website=www.xplorerprize.org}}</ref>
+
+2020- Inspiration Award, Frontiers in Chemistry<ref>{{Cite web |title=Frontiers in Chemistry 2020 Awards |url=https://www.frontiersin.org/news/2020/12/14/frontiers-in-chemistry-2020-awards |access-date=2026-10-09 |website=www.frontiersin.org}}</ref>
+
+2020- National Natural Science Award (First Prize), as the fourth-ranked contributor to the awarded project<ref>{{Cite web |title=国家科学技术奖励工作办公室 |url=https://www.nosta.gov.cn/pc/zh/gjkjjl/gjzrkxj/index.shtml |access-date=2026-10-10 |website=www.nosta.gov.cn}}</ref> <ref>{{Cite web |title=2020年度国家自然科学奖获奖项目目录-中华人民共和国科学技术部 |url=https://most.gov.cn/cxfw/kjjlcx/kjjl2020/202111/t20211103_177784.html |archive-url=http://web.archive.org/web/20260218005221/https://most.gov.cn/cxfw/kjjlcx/kjjl2020/202111/t20211103_177784.html |archive-date=2026-02-18 |access-date=2026-10-08 |website=most.gov.cn}}</ref>
+
+2017- Recipient of the National Science Fund for Distinguished Young Scholars<ref>{{Cite web |title=2017年度国家杰出青年科学基金建议资助名单公布 |url=https://www.cernet.edu.cn/rd/gai_kuang/xin_wen_gong_gao/201708/t20170804_1545647.shtml}}</ref>
+
+== Selected publications ==
+The following is a selection of publications for which Zhang served as a corresponding author.
+
+1. Ma, Y., Chen, Y., Wang, S., et al. "Near-infrared spatiotemporal color vision in humans enabled by upconversion contact lenses." ''Cell'', 2025, 188(13), 3375–3388.e18. [[doi:10.1016/j.cell.2025.04.019|DOI: 10.1016/j.cell.2025.04.019.]]
+
+2. Ming, J., Chen, Y., Miao, H., et al. "High-brightness transition metal-sensitized lanthanide near-infrared luminescent nanoparticles." ''Nature Photonics'', 2024, 18, 1254–1262. [[DOI: 10.1038/s41566-024-01517-9]].
+
+3. Yang, Y., Chen, Y., Pei, P., et al. "Fluorescence-amplified nanocrystals in the second near-infrared window for in vivo real-time dynamic multiplexed imaging." ''Nature Nanotechnology'', 2023, 18, 1195–1204. [[doi:10.1038/s41565-023-01422-2|DOI: 10.1038/s41565-023-01422-2.]]
+
+4. Wang, T., Wang, S., Liu, Z., et al. "A hybrid erbium(III)–bacteriochlorin near-infrared probe for multiplexed biomedical imaging." ''Nature Materials'', 2021, 20, 1571–1578. [[doi:10.1038/s41563-021-01063-7|DOI: 10.1038/s41563-021-01063-7.]]
+
+5. Fan, Y., Wang, P., Lu, Y., et al. "Lifetime-engineered NIR-II nanoparticles unlock multiplexed in vivo imaging." ''Nature Nanotechnology'', 2018, 13(10), 941–946. [[DOI: 10.1038/s41565-018-0221-0]]
+
+== External links ==
+[https://nanobiolab.fudan.edu.cn/_t4597/main.psp Nanobio Lab – Fudan University (Official Website)]
+
+== References ==
+{{Reflist}}

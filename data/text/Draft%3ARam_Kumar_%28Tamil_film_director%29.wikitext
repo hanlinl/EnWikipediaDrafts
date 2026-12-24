@@ -1,0 +1,100 @@
+{{AI-generated|date=December 2026}}
+{{AfC submission|d|ai|u=Sureshbup|ns=118|decliner=Sulfurboy|declinets=20261215030044|ts=20261215025559}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow AI usage such as you disclosed and is present in this draft. Please see [[WP:NOLLM]] . This draft will need to be fully re-written, not merely re-phrased, using your own words and citing sources that you check before it should be submitted again. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 03:00, 15 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to assist with drafting the biography, identifying potential references, organizing the article, improving the English language, and formatting the content using Wikipedia markup.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Sureshbup|Sureshbup]] ([[User talk:Sureshbup|talk]]) 02:55, 15 December 2026 (UTC)}}
+
+----
+{{Short description|Ram Kumar, Tamil film director and Filmfare winner, known for Mundasupatti and Ratsasan.}}
+{{Draft topics|biography|media|south-asia}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox person
+| name = Ram Kumar
+| native_name = ராம்குமார்
+| native_name_lang = ta
+| nationality = Indian
+| occupation = Film director, screenwriter
+| years_active = 2014–present
+| known_for = {{ubl|''[[Mundasupatti]]''|''[[Ratsasan]]''}}
+}}
+
+'''Ram Kumar''', also credited as '''Ramkumar''', is an Indian film director and screenwriter who works in Tamil cinema. He made his feature film directorial debut with ''[[Mundasupatti]]'' (2014), followed by the psychological thriller ''[[Ratsasan]]'' (2018).<ref name="tnie2018">{{cite news
+ |last=Darshan
+ |first=Navein
+ |title=I want parents to take their daughters to watch 'Ratsasan', says director Ramkumar
+ |url=https://www.newindianexpress.com/amp/story/entertainment/tamil/2018/oct/03/i-want-parents-to-take-their-daughters-to-watch-ratsasan-says-director-ramkumar-1880624.html
+ |work=The New Indian Express
+ |date=4 October 2018
+ |access-date=14 December 2026
+}}</ref>
+
+== Career ==
+
+=== Mundasupatti (2014) ===
+
+Ram Kumar made his feature film debut with ''Mundasupatti'', a period comedy adapted from his earlier short film of the same name. He spent approximately a year developing the short film into a feature-length screenplay.<ref name="tnie2018" />
+
+The film starred [[Vishnu Vishal]] and [[Nandita Swetha]].
+
+=== Ratsasan (2018) ===
+
+For his second feature film, Ram Kumar moved from comedy to the psychological thriller genre with ''Ratsasan''. He collaborated again with Vishnu Vishal, who starred alongside [[Amala Paul]]. Ram Kumar spent considerable time researching and developing the screenplay before production began.<ref name="tnie2018" />
+
+=== Irandu Vaanam (2026) ===
+
+In January 2023, Ram Kumar announced his third collaboration with Vishnu Vishal, a fantasy romance set in a hill station and produced by Sathya Jyothi Films.<ref>{{cite news
+ |last=Rajaraman
+ |first=Kaushik
+ |title=My next with Vishnu will be stronger than Ratchasan & Mundasupatti
+ |url=https://www.dtnext.in/amp/story/entertainment/cinema/my-next-with-vishnu-will-be-stronger-than-ratchasan-and-mundasupatti-ramkumar
+ |work=DT Next
+ |date=21 January 2023
+ |access-date=14 December 2026
+}}</ref>
+
+The film, titled ''Irandu Vaanam'', stars Vishnu Vishal and [[Mamitha Baiju]]. It is scheduled for theatrical release on 25 December 2026, marking Ram Kumar's return to feature film direction after eight years.<ref name="thr2026">{{cite news
+ |title=Irandu Vaanam: Mamitha Baiju-Vishnu Vishal Fantasy Romance Set For Christmas Release
+ |url=https://www.hollywoodreporterindia.com/amp/story/features/insight/irandu-vaanam-mamitha-baiju-vishnu-vishal-fantasy-romance-set-for-christmas-release
+ |work=The Hollywood Reporter India
+ |date=7 December 2026
+ |access-date=14 December 2026
+}}</ref>
+
+== Filmography ==
+
+{| class="wikitable"
+! Year
+! Film
+! Director
+! Notes
+|-
+| 2014
+| ''[[Mundasupatti]]''
+| Yes
+| Feature film debut
+|-
+| 2018
+| ''[[Ratsasan]]''
+| Yes
+|
+|-
+| 2026
+| ''Irandu Vaanam''
+| Yes
+| Upcoming<ref name="thr2026" />
+|}
+
+== References ==
+{{reflist}}
+
+{{Draft categories|
+[[Category:Living people]]
+[[Category:Tamil film directors]]
+[[Category:Tamil screenwriters]]
+[[Category:21st-century Indian film directors]]
+[[Category:Year of birth missing (living people)]]
+}}

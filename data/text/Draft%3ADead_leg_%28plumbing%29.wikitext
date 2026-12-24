@@ -1,0 +1,20 @@
+{{Short description|Piping with little or no circulation}}
+{{Use British English|date=November 2026}}
+{{hatnote|This is an article about plumbing. For the article about muscle cramps, see [[Charley horse]]}}
+In [[plumbing]], a '''dead leg''' is a section of piping that experiences little to no circulation, usually due to poorly designed redundant pipework.<ref>{{Cite web |last=Centre |first=Water Hygiene |title=How to Manage Dead Legs and Blind Ends in Water Systems |url=https://www.waterhygienecentre.com/blog/what-are-dead-legs |access-date=2026-10-23 |website=www.waterhygienecentre.com |language=en}}</ref> This can lead to stagnant fluid within the pipe, which can promote the growth of waterborne pathogens, particularly ''[[Legionella]]''.<ref>{{Cite journal |last1=Nisar |first1=Muhammad Atif |last2=Ross |first2=Kirstin E. |last3=Brown |first3=Melissa H. |last4=Bentham |first4=Richard |last5=Whiley |first5=Harriet |date=2020-12-14 |title=Water Stagnation and Flow Obstruction Reduces the Quality of Potable Water and Increases the Risk of Legionelloses |journal=Frontiers in Environmental Science |language=English |publisher=Frontiers |volume=8 |article-number=611611 |doi=10.3389/fenvs.2020.611611 |doi-access=free |bibcode=2020FrEnS...811611N |issn=2296-665X}}</ref>
+
+== Health Hazards ==
+''Legionella'' bacteria found in these sections can lead to [[Legionnaires' disease]], a form of atypical pneumonia, which is fatal in approximately 10% of cases.<ref>{{Cite web |title=A safe water supply: information for all organisations |url=https://www.gov.uk/government/publications/guidance-for-organisations-on-supplying-safe-water-supplies/a-safe-water-supply-information-for-all-organisations |access-date=2026-10-23 |website=GOV.UK |language=en}}</ref>
+
+== Regulation ==
+Regulation on dead legs remains mixed internationally.<ref>{{Cite journal |last1=Kenhove |first1=Elisa |last2=Dinne |first2=Karla |last3=Janssens |first3=Arnold |last4=Laverge |first4=Jelle |date=2019-08-01 |title=Overview and comparison of Legionella regulations worldwide |url=https://www.researchgate.net/publication/330264658 |journal=American Journal of Infection Control |volume=47 |issue=8 |pages=968–978 |doi=10.1016/j.ajic.2018.10.006 |pmid=30638676 }}</ref> 
+
+In the [[United Kingdom]], the [[Health and Safety Executive]] states that a dead leg should be removed or the system must be flushed at least weekly.<ref>{{Cite web |title=Hot and cold water systems - things to consider - HSE |url=https://www.hse.gov.uk/Legionnaires/things-to-consider.htm?utm_source=chatgpt.com |access-date=2026-11-19 |website=www.hse.gov.uk}}</ref> In the [[United States]], the [[Centers for Disease Control and Prevention|CDC]] recommends dead legs are eliminated as part of a comprehensive water management programme. This programme also involves control measures such as flushing, cleaning, disinfection of pipes, and the monitoring of their temperature.<ref>{{Cite web |last=CDC |date=2025-06-30 |title=Controlling Legionella in Potable Water Systems |url=https://www.cdc.gov/control-legionella/php/toolkit/potable-water-systems-module.html |access-date=2026-11-19 |website=Controlling Legionella |language=en-us}}</ref> 
+
+Despite warnings from the [[World Health Organization|World Health Organisation]], several countries have no regulation on dead legs, including [[India]].<ref>{{Cite journal |last1=Yao |first1=Xiao Hui |last2=Shen |first2=Fan |last3=Hao |first3=Jing |last4=Huang |first4=Lu |last5=Keng |first5=Bin |date=2024 |title=A review of Legionella transmission risk in built environments: sources, regulations, sampling, and detection |journal=Frontiers in Public Health |volume=12 |article-number=1415157 |doi=10.3389/fpubh.2024.1415157 |doi-access=free |issn=2296-2565 |pmc=11309999 |pmid=39131570 |bibcode=2024FrPH...1215157Y }}</ref> 
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+
+[[Category:Plumbing]]

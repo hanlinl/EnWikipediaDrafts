@@ -1,0 +1,29 @@
+{{AfC submission|d|ai|u=AbodAfterhours|ns=118|decliner=Gurkubondinn|declinets=20261206220534|reason2=corp|ts=20261206211303}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>AI assistants (Claude, ChatGPT) were used to research and verify sources, format the citations and infobox, and remove an unsourced working list. The article sentence comes from the author's own earlier wording in the draft.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:AbodAfterhours|AbodAfterhours]] ([[User talk:AbodAfterhours|talk]]) 21:13, 6 December 2026 (UTC)}}
+
+----
+{{Short description|Australian automotive services company}}
+{{Draft topics|oceania|business-and-economics|politics-and-government}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox company
+| name             = Book A Test Drive
+| type             = [[Privately held company|Private]]
+| industry         = Automotive services
+| founded          = 2022
+| founder          = Alex Bodriagin
+| hq_location_city = Melbourne, Victoria
+| hq_location_country = Australia
+| area_served      = Australia
+| website          = {{URL|bookatestdrive.com.au}}
+}}
+
+'''Book A Test Drive''' is an Australian automotive services company established in 2022 and based in Melbourne, Victoria. It provides vehicle sourcing, test drive arrangements and purchasing assistance through a nationwide dealership, novated lease and finance broker network.<ref name="bna">{{cite news |last=Dedovic |first=Amila |title=Book A Test Drive charts a new path for car buying in Australia |url=https://www.businessnewsaustralia.com/articles/book-a-test-drive-charts-a-new-path-for-car-buying-in-australia.html |work=Business News Australia |date=30 December 2025}}</ref><ref name="casey">{{cite web |title=Book a Test Drive |url=https://businessincasey.com.au/business-stories/book-a-test-drive-2 |website=Backing Business In Casey |publisher=City of Casey}}</ref>
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://www.bookatestdrive.com.au}}

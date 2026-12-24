@@ -1,0 +1,45 @@
+{{AfC submission|d|bio|u=Nosausiomoifo|ns=118|decliner=Sulfurboy|declinets=20261211105154|reason2=ai|ts=20261211104919}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I am the subject of this draft (COI disclosed on User:Nosausiomoifo). I used an AI assistant to help structure MediaWiki markup, Infobox person syntax, citation templates, and neutral encyclopedic phrasing from biographical facts and public repository references that I provided and verified.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Nosausiomoifo|Nosausiomoifo]] ([[User talk:Nosausiomoifo|talk]]) 10:49, 11 December 2026 (UTC)}}
+
+----
+{{Short description|Nigerian software developer and author}}
+{{Draft topics|software|stem}}
+{{AfC topic|blp}}
+
+{{Infobox person
+| name          = Nosakhare Alex Usiomoifo
+| other_names   = Sir A, Nosa Alex Usiomoifo, Alex N. Usiomoifo
+| nationality   = Nigerian
+| alma_mater    = [[University of Lagos]]
+| occupation    = {{hlist|Operating system architect|Cybersecurity engineer|Software developer|Author}}
+| known_for     = Creator of [[Draft:SiraOS|siraOS]], SiraEngine 1.0, and SiraCore; Founder of Sir A Studios and NT Network Solutions
+| notable_works = ''siraOS''<br/>''The Path Within: Family, Love, and the Cosmic Way Forward''
+| website       = {{URL|https://github.com/discointrade/siraOS}}
+}}
+
+'''Nosakhare Alex Usiomoifo''' (also known professionally as '''Sir A''') is a Nigerian operating system architect, cybersecurity engineer, software developer, and author.<ref name="github-siraos">{{cite web |url=https://github.com/discointrade/siraOS |title=siraOS Public Specification, Benchmark Datasets & Evaluator Kit |publisher=GitHub |date=2026-12-10 |access-date=2026-12-11}}</ref> He is the founder of '''Sir A Studios''' and '''NT Network Solutions''', and the principal architect of '''[[Draft:SiraOS|siraOS]]''' (Sir A Operating System), a bare-metal POSIX/Linux workstation, AI-native, and post-quantum security operating system.<ref name="siraos-release">{{cite web |url=https://github.com/discointrade/siraOS/releases/tag/v9.9.0-lts |title=siraOS 9.9.0 LTS (Resolute Sovereign) Public Release |publisher=GitHub |date=2026-12-10 |access-date=2026-12-11}}</ref>
+
+<!-- Add 2-3 independent secondary press citations once published before submitting to WP:AfC -->
+
+== Background and education ==
+Usiomoifo is of [[Edo people|Bini]] heritage from [[Benin City]], [[Edo State]], Nigeria, studied Computer Science at the [[University of Lagos]], and leads his engineering and cloud infrastructure operations from [[Abuja]], Federal Capital Territory, Nigeria.<ref name="github-siraos"/>
+
+== Engineering career ==
+Through '''NT Network Solutions''' (founded May 2005) and '''Sir A Studios''' (founded January 2024), Usiomoifo has focused on systems engineering, [[Linux]] kernel security, [[post-quantum cryptography]], native C++20/GTK4 user interfaces, audio digital signal processing, and local-first AI software.<ref name="github-siraos"/>
+
+His principal software engineering work is '''[[Draft:SiraOS|siraOS]]''' (version 9.9.0 LTS, codenamed ''Resolute Sovereign''), which combines a patched Linux 7.0 base and signed Ring-0 kernel telemetry module with an experimental C17 microkernel core (<code>SiraCore</code>), a clean-room C++20 browser engine core (<code>SiraEngine 1.0</code>), NIST post-quantum encryption tooling (<code>SQOV-1024</code>), Ed25519 binary integrity sealing, and a catalog of 94 integrated applications spanning productivity, Vulkan gaming, audio mastering, communications, and software development.<ref name="siraos-release"/>
+
+== Authorship ==
+Usiomoifo is the author of ''The Path Within: Family, Love, and the Cosmic Way Forward'', a philosophical work examining personal reflection, cultural heritage, and human ethics.<ref name="github-siraos"/>
+
+== See also ==
+* [[Draft:SiraOS]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://github.com/discointrade/siraOS siraOS Public Specification & Benchmark Repository on GitHub]
+* [https://github.com/discointrade Nosakhare Alex Usiomoifo on GitHub]
+* [[d:Q142464121|Nosakhare Alex Usiomoifo on Wikidata (Q142464121)]]

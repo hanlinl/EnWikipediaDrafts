@@ -1,0 +1,29 @@
+{{AfC submission|d|mergeto|Homeostasis|u=~2026-61534-48|ns=118|decliner=Equivalent-Text2598|declinets=20261121223458|ts=20261121222424}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=An article on Homeostasis already exists, and this should be in this article rather than being a separate article.
+
+Cheers. [[User:Equivalent-Text2598|Equivalent-Text2598]] ([[User talk:Equivalent-Text2598|talk]]) 22:34, 21 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used chatgpt to find out a few synonyms of words.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-61534-48|~2026-61534-48]] ([[User talk:~2026-61534-48|talk]]) 22:24, 21 November 2026 (UTC)}}
+
+----
+
+{{Short description| How does the human body detect changes in its surroundings and adjust its internal systems to survi}}
+{{Draft topics|medicine-and-health}}
+{{AfC topic|stem}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+Your body is constantly responding to changes in its surroundings. These changes may seem ordinary but on a deeper level, they reveal something extraordinary. This remarkable process is called [[Homeostasis|homeostasis!]] It’s a self-regulating process by which an [[organism]] tends to maintain stability while adjusting to conditions that are best for its survival ''(Encyclopaedia Britannica, 2026)''<ref>{{Cite web |date=2026-11-06 |title=Homeostasis {{!}} Definition, Function, Examples, & Facts {{!}} Britannica |url=https://www.britannica.com/science/homeostasis |access-date=2026-11-21 |website=www.britannica.com |language=en}}</ref>
+
+Imagine running on a hot day, as your body temperature starts rising, specialized temperature receptors in your body detect the change and send signals to the [[hypothalamus]] (a region of the brain which is responsible for regulating body temperature). The hypothalamus coordinates a response by stimulating [[Sweat gland|sweat glands]] to produce sweat, the sweat then evaporates from your skin removing heat which allows your body to cool down. This process demonstrates exactly how different parts of your body work to maintain homeostasis. 
+
+[[Negative feedback]] is one of the most important mechanisms involved in maintaining homeostasis, it works by counteracting a change when an internal condition moves away from its normal range. The body detects this change and responds in a way that brings the condition back towards its usual range. Once balance is restored, the response decreases allowing the body to regulate its internal conditions despite constant changes ''(OpenStax, 2022)''<ref>{{Cite web |last=Betts |first=J. Gordon |last2=Young |first2=Kelly A. |last3=Wise |first3=James A. |last4=Johnson |first4=Eddie |last5=Poe |first5=Brandon |last6=Kruse |first6=Dean H. |last7=Korol |first7=Oksana |last8=Johnson |first8=Jody E. |last9=Womble |first9=Mark |date=2022-04-20 |title=1.5 Homeostasis - Anatomy and Physiology 2e {{!}} OpenStax |url=https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis |access-date=2026-11-21 |website=openstax.org |publisher=OpenStax |language=English}}</ref>
+
+[[Blood glucose]] regulation is another everyday example of how the body maintains homeostasis. After we eat a meal, the amount of [[glucose]] in our blood increases. The [[pancreas]] detects this change and releases a hormone known as [[Insulin|insulin,]] which helps cells in our body absorb glucose and signals the liver to store excess glucose to use later. As glucose levels return to their normal range, the release of insulin decreases. If blood glucose levels become too high, the body could eventually be placed in a dangerous situation. This is why the regulation of glucose is important, the body depends on a stable internal environment to function properly. Homeostasis may seem ordinary but its work leads to continuation of your life!
+
+Homeostasis is vital because the human body depends on stable internal conditions to survive. Our [[Cell (biology)|cells]] need suitable temperature, enough water and good supply of glucose to function properly. Even small changes can affect how [[Organ (biology)|organs]] work, highlighting that maintaining balance is not a convenience but a necessity.  Without homeostasis, the body would struggle to respond to any of its surroundings and the internal systems would stop functioning. Among the mechanisms responsible for maintaining this special balance, negative feedback is the most vital. It quickly detects when an internal condition moves away from its normal range & immediately triggers a response. As things go back to normal, the body slows down its response. This helps keep everything working properly.
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

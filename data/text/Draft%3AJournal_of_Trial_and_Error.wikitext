@@ -1,0 +1,74 @@
+{{AfC submission|d|nn|u=CapitanFlor|ns=118|decliner=Headbomb|declinets=20261029201333|ts=20261028073621}} <!-- Do not remove this line! -->
+{{AfC submission|d|v|u=CapitanFlor|ns=2|decliner=Timtrent|declinets=20261025170110|reason2=ai|small=yes|ts=20261025164913}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=This has not been rewritten to remove the AI. '''Do not resubmit without a 100% rewrite.'''
+do not be surprised if this s enforced by deletion per [[WP:NOLLM]] in the intervening period 🇵🇸&zwj;🇺🇦&nbsp;[[User:Timtrent|<span style="color:#800">Fiddle</span><sup><small>Timtrent</small></sup>]]&nbsp;[[User talk:Timtrent|<span style="color:#070">Faddle</span><sup><small>Talk&nbsp;to&nbsp;me</small></sup>]]&nbsp;🇺🇦&zwj;🇵🇸 11:25, 2 November 2026 (UTC)}}
+
+{{AfC comment|1=This journal fails [[WP:NJOURNALS]]. I note that there some general news coverage surrounding the launch, but it's rather light and routine. The interviews are interesting, but not really independent.
+
+I'm declining this for now due to the weakness of independent coverage. &#32;<span style="font-variant:small-caps; whitespace:nowrap;">[[User:Headbomb|Headbomb]] {[[User talk:Headbomb|t]] · [[Special:Contributions/Headbomb|c]] · [[WP:PHYS|p]] · [[WP:WBOOKS|b]]}</span> 20:13, 29 October 2026 (UTC)}}
+
+{{AfC comment|1=Regrettably the AI generated material has not been rewritten. If I reviewed it now it would be rejected. I am giving the creating editor a second chance, plus firm advice on their talk page. 🇵🇸&zwj;🇺🇦&nbsp;[[User:Timtrent|<span style="color:#800">Fiddle</span><sup><small>Timtrent</small></sup>]]&nbsp;[[User talk:Timtrent|<span style="color:#070">Faddle</span><sup><small>Talk&nbsp;to&nbsp;me</small></sup>]]&nbsp;🇺🇦&zwj;🇵🇸 10:37, 28 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>gemini was used to create the code of the original format, but the text was written and revised by the volunteer editors from the journal and revised further from the original submit</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:CapitanFlor|CapitanFlor]] ([[User talk:CapitanFlor|talk]]) 07:36, 28 October 2026 (UTC)}}
+
+{{AfC comment|1=Any use of AI in text polishing is deprecated. Im addition, the editors make the need to learn code obsolete. You are far better doing these taks yourself, otherwise we could say ot AI "Generate me all the articles in the world" and fill the encyclopedia with the ordure of AI slop.
+
+I am declining this to allow you to remove the nasty taint of AI running though it. and to allow you to find better referencing and more referencing 🇵🇸&zwj;🇺🇦&nbsp;[[User:Timtrent|<span style="color:#800">Fiddle</span><sup><small>Timtrent</small></sup>]]&nbsp;[[User talk:Timtrent|<span style="color:#070">Faddle</span><sup><small>Talk&nbsp;to&nbsp;me</small></sup>]]&nbsp;🇺🇦&zwj;🇵🇸 17:01, 25 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used gemini to translate the idea into the code to paste into wikipedia and to polish some of the text.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:CapitanFlor|CapitanFlor]] ([[User talk:CapitanFlor|talk]]) 16:49, 25 October 2026 (UTC)}}
+
+----
+
+{{Short description|journal for negative results open science}}
+{{Draft topics|stem}}
+{{AfC topic|org}}
+
+{{Paid contributions|date=October 2026}}
+
+{{Infobox journal
+| title         = Journal of Trial and Error
+| image         =
+| image_size    = 200px
+| caption       = 
+| former_name   = 
+| abbreviation  = J. Trial Error
+| discipline    = Metascience, Open Science, Negative Results
+| language      = English
+| editor        = Sarahanne M. Field
+| publisher     = JOTE Publishers
+| country       = 
+| history       = 2020–present
+| frequency     = Continuous
+| openaccess    = Yes
+| license       = [[CC-BY 4.0]]
+| impact        = 
+| impact-year   = 
+| ISSN          = 2667-1204
+| eISSN         = 
+| CODEN         = 
+| JSTOR         = 
+| LCCN          = 
+| OCLC          = 1273681825
+| website       = {{URL|https://journal.trialanderror.org/}}
+| link1         = 
+| link1-name    = 
+| link2         = 
+| link2-name    = 
+| image_alt     = Logo of the Journal of Trial and Error
+}}
+'''''Journal of Trial and Error''''' ('''''JOTE''''') is a peer-reviewed, [[diamond open access]] academic journal focused on publishing negative results, null findings, methodological errors, and unexpected experimental outcomes across scientific disciplines.<ref name="THE">{{cite news |last=Matthews |first=David |title='Journal of Trial and Error' seeks to normalise research failure |url=https://www.timeshighereducation.com/news/journal-trial-and-error-seeks-normalise-research-failure |journal=Times Higher Education |date=2020-08-26 |access-date=2026-10-21}}</ref> Established in 2020 out of an initiative associated with [[Utrecht University]], the journal aims to address [[publication bias]] and the [[replication crisis]] by encouraging researchers to share failed or non-confirmatory findings.<ref name="UU-OS">{{cite web |title=Good practices: Overarching themes - Open Science |url=https://www.uu.nl/en/research/open-science/good-practices/good-practices-overarching-themes |access-date=2026-10-21 |publisher=Utrecht University}}</ref>
+
+== Overview ==
+The journal operates under an open-access model without article processing charges (APCs), supported by institutional open science funding.Its primary scope encompasses empirical reports of unexpected or negative research outcomes alongside qualitative, historical, and philosophical reflections on scientific methodology.<ref name="THE" /> The editorial mission emphasizes reframing scientific "flaws" as learning opportunities to make research more transparent and efficient.<ref name="SciFri">{{cite news |date=2023-12-08 |title=A Journal For Scientific Failure: Publishing The 'Trial And Error' |url=https://www.sciencefriday.com/segments/journal-of-trial-error-publishing-negative-results/ |access-date=2026-10-21 |work=Science Friday}}</ref> The publication of null and negative findings has been highlighted as part of broader systemic incentives within scholarly communication to address positivity bias and mitigate research waste.<ref name="Nature">{{cite news |last=Brazil |first=Rachel |date=2024-05-08 |title=Illuminating 'the ugly side of science': fresh incentives for reporting negative results |url=https://www.nature.com/articles/d41586-024-01389-7 |access-date=2026-10-21 |journal=Nature}}</ref>
+
+In addition to empirical articles, ''JOTE'' often pairs publis hed manuscripts with reflection articles written by historians, sociologists, or philosophers of science to contextualize research challenges and methodological limitations.<ref name="UU-OS" /> Inspired by rigorous failure analysis in fields like aviation, these reflections aim to move beyond reporting negative results to get to the bottom of why a failure occurred. Analyzing root causes and systemic constraints can provide actionable insights to advance scientific methodology and refine future research design.  
+
+== Format and Indexing ==
+''JOTE'' publishes articles on a rolling basis, which are subsequently compiled into annual or semi-annual electronic issues. Articles are assigned Digital Object Identifiers (DOIs) and published under Creative Commons licensing.
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://journal.trialanderror.org/}}

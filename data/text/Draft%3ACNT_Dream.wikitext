@@ -1,0 +1,104 @@
+{{AfC submission|d|corp|u=Gigilagang|ns=118|decliner=Sulfurboy|declinets=20261119021020|reason2=ai|ts=20261119015839}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Gigilagang|ns=118|decliner=Helpful Raccoon|declinets=20261118084336|small=yes|ts=20261102035205}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Gigilagang|ns=118|decliner=Mekomo|declinets=20261030134033|small=yes|ts=20261030033011}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Please ''delete'' (not just rewrite) all text, while keeping the review templates, and start over without an LLM. See [[Help:Your first article]] for general advice. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 08:43, 18 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help draft, translate, and revise the article's English wording and structure. I reviewed the content and references before submission.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Gigilagang|Gigilagang]] ([[User talk:Gigilagang|talk]]) 03:52, 2 November 2026 (UTC)}}
+
+----
+
+{{Short description|South Korean cosmetics manufacturer}}
+{{AfC topic|org}}
+
+{{Draft topics|fashion|east-asia|business-and-economics}}
+
+{{Infobox company
+| name = CNT Dream
+| native_name = 주식회사 씨엔티드림
+| native_name_lang = ko
+| type = Private
+| industry = [[Cosmetics]] manufacturing
+| founded = {{Start date and age|2011|2|16}}
+| hq_location_city = [[Cheonan]], [[South Chungcheong Province]]
+| hq_location_country = [[South Korea]]
+| products = Skincare, colour cosmetics, hair and body care products, functional cosmetics
+| owner = Morning Star (50.88%, reported in February 2025)
+| website = {{URL|https://www.cntdream.com/}}
+}}
+
+'''CNT Dream''' ({{lang|ko|씨엔티드림}}; also '''C&T Dream''' or '''CTD''') is a South Korean [[original design manufacturer|original design manufacturing]] (ODM) company that develops and manufactures cosmetics for other brands, from formulation through to production. Its products include skincare, colour cosmetics, hair and body care, and functional cosmetics.
+
+== History ==
+
+CNT Dream's business began in 2009, and the company was incorporated on 16 February 2011.<ref name="Edaily2025">{{cite news
+| last = Park
+| first = So-young
+| title = 씨엔티드림, 해외 자금 유치…K뷰티 타고 코스닥 도전하나
+| url = https://marketin.edaily.co.kr/News/Read?newsId=03952406642069864
+| work = Edaily
+| date = 12 February 2025
+| language = ko
+}}</ref><ref name="KRX2022">{{cite web
+| title = 사업보고서 (주식회사 씨엔티드림)
+| url = https://kind.krx.co.kr/external/2022/03/23/001891/20220323007082/11011.htm
+| publisher = Korea Exchange
+| date = 23 March 2022
+| language = ko
+}}</ref> It expanded its production facilities in Cheonan in May 2013 and opened a research laboratory in the city in June of the same year. An overseas business division was added in May 2014. In April 2016 the company acquired another manufacturing facility in Cheonan, and the following month it moved its headquarters there.<ref name="KRX2022"/>
+
+In March 2017, ''The Bell'' reported that CNT Dream intended to raise about 3 billion won by issuing new shares.<ref name="TheBell2017">{{cite news
+| title = 씨엔티드림, 30억 규모 유상증자 추진
+| url = https://www.thebell.co.kr/front/newsview.asp?key=201703200100036670002271
+| work = The Bell
+| date = 20 March 2017
+| language = ko
+}}</ref> Two years later ''The Korea Economic Daily'' published an article on the company's manufacturing and packaging work, which included spout-pouch packaging it had designed for makeup products.<ref name="Hankyung2019">{{cite news
+| title = 립스틱·섀도·마스카라 등 全제품 3500원…씨엔티드림, 가격 경쟁력 비결은
+| url = https://www.hankyung.com/article/2019031316721
+| work = The Korea Economic Daily
+| date = 13 March 2019
+| language = ko
+}}</ref>
+
+CNT Dream's shares began trading on 11 December 2020 on the [[Korea Exchange]]'s market for small and medium-sized enterprises.<ref name="KRX2022"/>
+
+== Ownership ==
+
+The company was delisted from the Korea Exchange in September 2024.<ref name="Edaily2025"/> In October of that year Morning Star, an investment firm owned by Singapore-based Venus Blue Pte Ltd, acquired a 50.88% stake and became the largest shareholder. A2C Angels, which had previously held that position, kept an 11.9% stake.<ref name="Edaily2025"/>
+
+''Edaily'' reported that the investment brought in around 10 billion won, which CNT Dream used to repay more than 90% of its bank loans.<ref name="Edaily2025"/>
+
+== Operations ==
+
+Working as an ODM, CNT Dream handles formulation, research and development, manufacturing and packaging development for its client companies.<ref name="KRX2022"/> Its product categories are skincare, colour cosmetics, hair and body care, and functional cosmetics.<ref name="Edaily2025"/> The company's manufacturing facilities have included sites in Cheonan and Cheongju.<ref name="KRX2022"/>
+
+== Partnerships ==
+
+In November 2024 the Indonesian pharmaceutical company [[Pyridam Farma]], part of PYFAGROUP, announced a collaboration with CNT Dream in connection with the launch of PYFABEAUTY. According to ''Warta Ekonomi'', the partnership involved cosmetics research and product development for the Indonesian market.<ref name="WartaEkonomi2024">{{cite news
+| title = PYFAGROUP Membidik Pasar K-Beauty dengan Menggandeng Perusahaan Kecantikan Terkemuka di Korea
+| url = https://wartaekonomi.co.id/read549986/pyfagroup-membidik-pasar-k-beauty-dengan-menggandeng-perusahaan-kecantikan-terkemuka-di-korea
+| work = Warta Ekonomi
+| date = 19 November 2024
+| language = id
+}}</ref>
+
+== See also ==
+
+* [[Original design manufacturer]]
+* [[K-beauty]]
+
+== References ==
+
+{{Reflist}}
+
+== External links ==
+
+* {{Official website|https://www.cntdream.com/}}
+
+<!-- Categories for use after acceptance:
+[[:Category:Cosmetics companies of South Korea]]
+[[:Category:Manufacturing companies established in 2011]]
+[[:Category:South Korean companies established in 2011]]
+[[:Category:Cheonan]]
+-->

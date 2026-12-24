@@ -1,0 +1,75 @@
+{{AfC submission|d|nn|u=~2026-66378-74|ns=118|decliner=Qcne|declinets=20261223225352|ts=20261223225250}} <!-- Do not remove this line! -->
+{{AfC submission|d|nn|u=~2026-66378-74|ns=118|decliner=Qcne|declinets=20261223225108|small=yes|ts=20261223224327}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Why did you resubmit it...? <span style="background:#006888;border-radius:1em;padding:4px">'''[[User:Qcne|<span style="color:#fff">qcne</span>]]''' <small>[[User talk:Qcne|<span style="color:#fff">(talk)</span>]]</small></span> 22:53, 23 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Please stop</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-66378-74|~2026-66378-74]] ([[User talk:~2026-66378-74|talk]]) 22:52, 23 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>This is a social network moved this draft to Castle (social network)</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-66378-74|~2026-66378-74]] ([[User talk:~2026-66378-74|talk]]) 22:43, 23 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[Special:Contributions/~2026-66378-74|~2026-66378-74]] ([[User talk:~2026-66378-74|talk]]) 22:42, 23 December 2026 (UTC)}}
+
+----
+{{Short description|American social networking service}}
+{{Draft topics|internet-culture|software|video-games|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox website
+| name = Castle
+| logo = Castle Logo.svg
+| logo_caption = Logo used since May 19, 2022
+| screenshot = Castle Homepage Screenshot.png
+| caption = Castle homepage on November 13, 2026
+| website_type = [[Social networking service]]<br>
+[[Game creation system]]
+| language = [[English language|English]]
+| language_count = 1
+| headquarters = [[Palo Alto]], [[California]]
+| headquarters_country = U.S.
+| country_of_origin = [[United States]]
+| area_served = Worldwide
+| owner = Monterey's Coast, inc.
+| creator = Charlie Cheever
+| founder = [[Charlie Cheever]]<br>
+Ben Roth
+| CEO = Ben Roth
+| key_people = Ben Roth (CEO)
+| website = 
+| commercial = No
+| registration = Required
+| launched = {{Start date and age|2021|02|13}}
+| current_status = Online
+| written_in = [[C++]]<br>[[Lua]]<br>[[JavaScript]]
+}}
+
+'''Castle''' is an American [[social networking service]], [[mobile app]] and [[game creation system]], the platform allows users to making, playing, and sharing [[Video game|video games]] and [[art]]. it was developed by Monterey's Coast, inc., a company based in [[Palo Alto, California|Palo Alto]] and was co-founded by [[Charlie Cheever|Charile Cheever]] and Ben Roth.
+
+== Overview ==
+[[File:Castle app.webp|thumb|114x114px|The Castle app icon used since 2022]]
+Castle works as a [[social network]] focused on homemade games and interactive art. Users can build small games, [[Animation|animations]] and [[Drawing|drawings]] on [[iOS]] and [[Android (operating system)|Android]] phones using built-in tools for [[art]], [[physics]], [[logic]], [[music]], and [[sound]]. the platform includes a [[library]] of shared objects and lets users remix games made by other creators. Users can follow creators, leave comments, and play games across categories such as [[puzzle]], [[platformer]], arcade, [[narrative]], [[Strategy video game|strategy]], and [[Action-adventure game|action]].
+
+== History ==
+the platform was founded in 2020 and is operated by Monterey's Coast, Inc., based in [[Palo Alto, California]].<ref name="pitchbook">{{cite web |title=Castle (Entertainment Software) 2026 Company Profile |url=https://pitchbook.com |website=PitchBook |date=March 24, 2026 |access-date=December 23, 2026}}</ref><ref name="googleplay-dev">{{cite web |title=Android Apps by Monterey's Coast, Inc. |url=https://google.com |website=Google Play |access-date=December 23, 2026}}</ref> Its co-founders include [[Charlie Cheever]] previously a co-founder of [[Quora]] and [[Expo (framework)|Expo]] and Ben Roth.<ref name="mondo">{{cite web |title=Charlie Cheever |url=https://mondo.nyc |website=Mondo.NYC |access-date=December 23, 2026}}</ref><ref name="castle-medium">{{cite web |title=About Castle Games Blog |url=https://medium.com |website=Medium |access-date=December 23, 2026}}</ref>
+
+The mobile app had its initial release on February 13, 2021, for [[iOS]] and [[Android (operating system)|Android]], built using [[C++]], [[Lua (programming language)|Lua]], and [[TypeScript]]. Designed around mobile-first creation, the platform lets users build, layer, animate, and share short interactive card-based games (called "decks"), scenes, stories, and drawings directly inside the app.<ref name="pitchbook" /> On May 19, 2022, Castle introduced its app icon.
+
+By November 2024, Castle had conducted online and in-person user experience research with Hemispheres Insights after finding that new users predominantly [[Generation Z]] grasped the app quickly once inside it, but sometimes felt early advertisements gave a misleading impression.<ref name="hemispheres">{{cite web |title=UX Research: A Conversation with Castle Founder Ben Roth |url=https://hemispheresinsights.com |website=Hemispheres Insights |date=November 7, 2024 |access-date=December 23, 2026}}</ref> Following those findings, the company repositioned its messaging around "social media for games" and put greater emphasis on homemade user-created projects.<ref name="hemispheres" />
+
+On February 7, 2025, PitchBook recorded a completed $15 million seed round for Castle's entertainment software business, bringing its reported total venture funding to $27.2 million.<ref name="pitchbook" /> Investors listed for the company included FJ Labs, Revolution, Haystack Management Company, Liquid 2 Ventures, and Red Swan Ventures.<ref name="pitchbook" />
+
+On December 15, 2025, Castle launched Dweller (alongside a higher tier, Dweller+), an optional paid subscription granting profile badges, custom avatar frames, and monthly boosts and Bricks, while keeping game creation and sharing free. Alongside its mobile apps, Castle made community-made games playable directly in web browsers across genres such as action, arcade, platformer, puzzle, strategy, and narrative. By November 30, 2026, the app had reached version 299.0.
+
+== References ==
+{{Reflist}}
+
+{{Draft categories|
+[[Category:2021 software]]
+[[Category:American social networking websites]]
+[[Category:Android (operating system) software]]
+[[Category:Companies based in Palo Alto, California]]
+[[Category:IOS software]]
+[[Category:Social media companies of the United States]]
+[[Category:Social networking services]]
+[[Category:Video game creation software]]
+}}

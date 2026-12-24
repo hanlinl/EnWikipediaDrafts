@@ -1,0 +1,62 @@
+{{AfC submission|d|ai|u=Ahmed Hamdy Mhsb|ns=118|decliner=Theroadislong|declinets=20261115200251|ts=20261115193658}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help reorganize the draft, improve neutral encyclopedic wording, and format citations. I reviewed and edited the content myself and checked the cited sources before submission.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Ahmed Hamdy Mhsb|Ahmed Hamdy Mhsb]] ([[User talk:Ahmed Hamdy Mhsb|talk]]) 19:36, 15 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Ahmed Hamdy Mhsb|Ahmed Hamdy Mhsb]] ([[User talk:Ahmed Hamdy Mhsb|talk]]) 19:04, 15 November 2026 (UTC)}}
+
+----
+
+{{Short description|Egyptian radiologist and medical academic}}
+{{Draft topics|stem}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+= Ahmed Hamdy Mhsb =
+'''Ahmed Hamdy Ahmed Mohasseb''' (also published as '''Ahmed Hamdy Mhsb''' and '''Ahmed Hamdy''') is an Egyptian radiologist and medical academic affiliated with the Department of Diagnostic Radiology at [[Aswan University]] Faculty of Medicine.<ref name="Aswan">{{cite web |title=Diagnostic Radiology |url=https://med.aswu.edu.eg/en/staff-of-radiology/ |access-date=15 November 2026 |website=Faculty of Medicine, Aswan University |publisher=Aswan University}}</ref> His published research has included prostate magnetic resonance imaging, radiological assessment of chronic obstructive pulmonary disease, tuberculosis-related clinical research, and artificial intelligence applications in mammography.<ref name="PIRADS">{{cite journal |last1=Ahmed |first1=Hala Maher |last2=Ebeed |first2=Ahmed Ebrahim |last3=Hamdy |first3=Ahmed |last4=Abou El-Ghar |first4=Mohamed |last5=Abdel Razek |first5=Ahmed Abdel Khalek |year=2021 |title=Interobserver agreement of Prostate Imaging–Reporting and Data System (PI-RADS–v2) |journal=Egyptian Journal of Radiology and Nuclear Medicine |volume=52 |issue=1 |page=5 |doi=10.1186/s43055-020-00378-w |doi-access=free}}</ref><ref name="COPD">{{cite journal |last1=Galal |first1=Islam |last2=Rabie |first2=Zeinab |last3=Ahmed |first3=Shazly |last4=Mhsb |first4=Ahmed Hamdy |year=2023 |title=Clinical, physiological, and radiological different phenotypes of COPD patients |journal=Egyptian Journal of Bronchology |volume=17 |article-number=59 |doi=10.1186/s43168-023-00232-3 |doi-access=free}}</ref><ref name="TB">{{cite journal |last1=Hassanin |first1=Ebtisam S. A. |last2=Hussein |first2=Aliae A. R. Mohamed |last3=Abdelrheem |first3=Shaimaa S. |last4=Dongol |first4=Ebtehal |last5=Mhsb |first5=Ahmed Hamdy Ahmed |year=2023 |title=Frequency of rifampicin-resistant mycobacterium tuberculosis by GeneXpert MTB/RIF assay and its correlates among 2605 probable tuberculosis patients in upper Egypt |journal=Indian Journal of Tuberculosis |volume=70 |issue=3 |pages=345–355 |doi=10.1016/j.ijtb.2022.09.004 |pmid=37562911}}</ref><ref name="AI">{{cite journal |last1=Mhsb |first1=Ahmed Hamdy |last2=Ataky |first2=Maged M. A. |last3=Zaghloul |first3=Boshra Ahmed Mahmoud |year=2026 |title=Artificial Intelligence in Mammography: Current Application and Future Perspectives |journal=Acta Innovations |volume=64 |issue=2s |url=https://actainnovations.com/index.php/pub/article/view/3019 |pages=324–335 |doi=10.62441/actainnovations.vi.3019 |doi-access=free}}</ref>
+
+== Academic career ==
+Mohasseb is affiliated with the Department of Diagnostic Radiology at the Faculty of Medicine, Aswan University. The university's staff directory lists him under the name ''Ahmed Hamdy Ahmed Mohasseb'' as a lecturer in diagnostic radiology.<ref name="Aswan" />
+
+His academic publications have appeared under several variants of his name, including ''Ahmed Hamdy'', ''Ahmed Hamdy Mhsb'', and ''Ahmed Hamdy Ahmed Mhsb''.<ref name="PIRADS" /><ref name="COPD" /><ref name="TB" />
+
+== Research ==
+
+=== Prostate MRI and PI-RADS ===
+In 2021, Mohasseb was a co-author of a study published in the ''Egyptian Journal of Radiology and Nuclear Medicine'' examining interobserver agreement using version 2 of the Prostate Imaging–Reporting and Data System (PI-RADS) in multiparametric MRI.<ref name="PIRADS" />
+
+The study evaluated multiparametric prostate MRI performed at 3 Tesla and assessed agreement between readers when applying PI-RADS criteria to prostate lesions.<ref name="PIRADS" /> The authors reported high overall interobserver agreement.<ref name="PIRADS" />
+
+=== Pulmonary imaging research ===
+In 2023, Mohasseb co-authored a study in the ''Egyptian Journal of Bronchology'' examining clinical, physiological and radiological phenotypes in patients with chronic obstructive pulmonary disease.<ref name="COPD" />
+
+The publication identifies Mohasseb with the Diagnostic Radiology Department at Aswan University and states in its author-contribution section that he was a major contributor to interpretation of the radiological data.<ref name="COPD" />
+
+=== Tuberculosis research ===
+Mohasseb was also a co-author of a study of rifampicin-resistant ''Mycobacterium tuberculosis'' among 2,605 patients with probable tuberculosis in Upper Egypt. The study was published in the ''Indian Journal of Tuberculosis'' in 2023 and is indexed in [[PubMed]].<ref name="TB" />
+
+=== Artificial intelligence in mammography ===
+In 2026, Mohasseb was listed as a co-author of a review titled ''Artificial Intelligence in Mammography: Current Application and Future Perspectives'', which discussed applications of artificial intelligence in mammographic interpretation and breast-cancer screening.<ref name="AI" />
+
+== Selected publications ==
+
+* Ahmed, H. M.; Ebeed, A. E.; Hamdy, A.; Abou El-Ghar, M.; Abdel Razek, A. A. (2021). "Interobserver agreement of Prostate Imaging–Reporting and Data System (PI-RADS–v2)". ''Egyptian Journal of Radiology and Nuclear Medicine''. '''52''': 5. {{doi|10.1186/s43055-020-00378-w|doi-access=free}}.<ref name="PIRADS" />
+
+* Galal, I.; Rabie, Z.; Ahmed, S.; Mhsb, A. H.; ''et al.'' (2023). "Clinical, physiological, and radiological different phenotypes of COPD patients". ''Egyptian Journal of Bronchology''. '''17''': 59. {{doi|10.1186/s43168-023-00232-3|doi-access=free}}.<ref name="COPD" />
+
+* Hassanin, E. S. A.; Hussein, A. A. R. M.; Abdelrheem, S. S.; Dongol, E.; Mhsb, A. H. A.; ''et al.'' (2023). "Frequency of rifampicin-resistant mycobacterium tuberculosis by GeneXpert MTB/RIF assay and its correlates among 2605 probable tuberculosis patients in upper Egypt". ''Indian Journal of Tuberculosis''. '''70''' (3): 345–355. {{doi|10.1016/j.ijtb.2022.09.004}}. {{PMID|37562911}}.<ref name="TB" />
+
+* Mhsb, A. H.; Ataky, M. M. A.; Zaghloul, B. A. M.; ''et al.'' (2026). "Artificial Intelligence in Mammography: Current Application and Future Perspectives". pp. 324–335. {{doi|10.62441/actainnovations.vi.3019}}.<ref name="AI" />
+
+== References ==
+{{Reflist}}
+
+== External links ==
+
+* [https://drahmedmhsb.com/ Official website]
+* [https://med.aswu.edu.eg/en/staff-of-radiology/ Diagnostic Radiology Department – Aswan University]
+{{Authority control}}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

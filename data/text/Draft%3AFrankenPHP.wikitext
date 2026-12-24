@@ -1,0 +1,79 @@
+{{Short description|PHP application server written in Go}}
+
+{{Orphan|date=December 2026}}
+
+{{Use dmy dates|date=October 2026}}
+{{Infobox software
+| name = FrankenPHP
+| author = Kévin Dunglas
+| developer = Kévin Dunglas, Les-Tilleuls.coop, [[The PHP Foundation]], community contributors
+| released = {{Start date and age|2022|10|14|df=yes}}
+| latest_release_version = 1.13.2
+| latest_release_date = 2026<ref name="releases">{{cite web |title=Releases · php/frankenphp |website=GitHub |url=https://github.com/php/frankenphp/releases |access-date=26 October 2026}}</ref>
+| repo = {{URL|https://github.com/php/frankenphp}}
+| programming_language = [[Go (programming language)|Go]], [[C (programming language)|C]]
+| operating_system = [[Linux]], [[macOS]], [[Microsoft Windows|Windows]], [[FreeBSD]]
+| type = [[Application server]], [[web server]], [[PHP]] [[Server application programming interface|SAPI]]
+| license = [[MIT License]]
+| website = {{URL|https://frankenphp.dev}}
+}}
+
+'''FrankenPHP''' is a [[free and open-source software|free and open-source]] [[application server]] for [[PHP]], written in [[Go (programming language)|Go]] and [[C (programming language)|C]] and built on top of the [[Caddy (web server)|Caddy]] web server.<ref name="dunglas2022" /><ref name="official" /> It embeds the official PHP interpreter through its own [[Server application programming interface|server API]] (SAPI), so that a single binary can serve PHP applications without [[PHP-FPM]] or a separate web server.<ref name="official" /><ref name="linuxlinks" /> FrankenPHP can also be used as a Go library to embed PHP in other Go programs.<ref name="dunglas2022" /><ref name="linuxlinks" />
+
+Created by Kévin Dunglas and sponsored by the French cooperative Les-Tilleuls.coop, the project has been officially supported by [[The PHP Foundation]] since May 2025.<ref name="foundation" />
+
+== History ==
+Kévin Dunglas presented FrankenPHP at the AFUP's Forum PHP conference in [[Paris]] and published it on 14 October 2022.<ref name="dunglas2022" /> A 1.0 beta followed in September 2023.<ref name="beta" /> Version 1.0 was released in December 2023, with native support for [[Symfony]], [[Laravel]] and [[WordPress]].<ref name="laravelnews" /><ref name="codezine" /> Later the same month, Laravel announced FrankenPHP as a server option for its Laravel Octane package.<ref name="octaneblog" />
+
+On 15 May 2025, The PHP Foundation announced that it would directly support the project. The source code moved to the PHP project's [[GitHub]] organization and part of the documentation was to be transferred to the php GitHub namespace, while governance stayed with the original maintainers.<ref name="foundation" /> The announcement to the PHP internals mailing list stated that there were no plans to integrate FrankenPHP into php-src the way PHP-FPM or the CLI SAPI are.<ref name="internals" /> Les-Tilleuls.coop said it would keep funding and staffing the project.<ref name="foundation" />
+
+== Features ==
+* '''Classic mode''': serves PHP files from a document root, like a traditional PHP setup.<ref name="official" />
+* '''Worker mode''': boots the application once and keeps it in memory between requests, which reduces bootstrapping overhead. Because the process stays alive, global and static state persists across requests, and code must be written with this in mind.<ref name="phparch" />
+* '''103 Early Hints''': native support for the [[List of HTTP status codes#1xx informational response|HTTP 103]] status code, letting the browser preload resources while PHP builds the response.<ref name="phparch" /><ref name="linuxlinks" />
+* '''Real-time''': a built-in Mercure hub for pushing [[server-sent events]] to connected clients.<ref name="phparch" /><ref name="linuxlinks" />
+* '''Caddy integration''': [[HTTP/1.1]], [[HTTP/2]] and [[HTTP/3]], automatic [[HTTPS]] certificates ([[Let's Encrypt]] or ZeroSSL), compatibility with Caddy modules and [[Prometheus (software)|Prometheus]] metrics.<ref name="laravelnews" /><ref name="linuxlinks" />
+* '''Standalone binaries''': an application can be packaged with the PHP runtime into a single self-executable binary.<ref name="phparch" /><ref name="linuxlinks" />
+* '''[[Docker (software)|Docker]] images''' for [[Debian]] and [[Alpine Linux|Alpine]] variants.<ref name="beta" /><ref name="laravelnews" />
+
+== Adoption ==
+Laravel Octane lists FrankenPHP alongside Swoole, Open Swoole and RoadRunner as a supported application server, and can download the FrankenPHP binary automatically.<ref name="octanedocs" /> Laravel Cloud uses FrankenPHP as part of its Octane runtime option.<ref name="laravelcloud" /> The Caddy project promotes FrankenPHP as its recommended way to run PHP.<ref name="caddy" /> [[Shopware]] has run FrankenPHP in production for more than a year, according to php[architect] in July 2026.<ref name="phparch" /> [[Symfony]] applications can use the worker mode through an official integration.<ref name="linuxlinks" /> [[Yii]] 3 applications can also run in worker mode, through an official runner package maintained by Yii Software.<ref name="yii" />
+
+The [[platform as a service|platform-as-a-service]] providers Upsun and Clever Cloud offer native FrankenPHP support. Upsun provides it as a package in its composable stacks, with both classic and worker modes supported,<ref name="upsun" /> and Clever Cloud has offered it as a dedicated application runtime since March 2025.<ref name="clevercloud" />
+
+== See also ==
+* [[Caddy (web server)]]
+* [[PHP-FPM]]
+* [[RoadRunner (application server)]]
+
+== References ==
+{{Reflist|refs=
+<ref name="dunglas2022">{{cite web |last=Dunglas |first=Kévin |date=14 October 2022 |title=FrankenPHP: The Modern PHP App Server, written in Go |website=dunglas.dev |url=https://dunglas.dev/2022/10/frankenphp-the-modern-php-app-server-written-in-go |access-date=26 October 2026}}</ref>
+<ref name="beta">{{cite web |last=Dunglas |first=Kévin |date=21 September 2023 |title=The PHP Revolution Is Underway: FrankenPHP 1.0 Beta |website=dunglas.dev |url=https://dunglas.dev/2023/09/the-php-revolution-is-underway-frankenphp-1-0-beta/ |access-date=26 October 2026}}</ref>
+<ref name="laravelnews">{{cite web |last=Redmond |first=Paul |date=December 2023 |title=FrankenPHP v1.0 is Here |website=Laravel News |url=https://laravel-news.com/frankenphp |access-date=26 October 2026}}</ref>
+<ref name="codezine">{{cite web |date=14 December 2023 |title=Go言語で書かれたPHPアプリケーションサーバ「FrankenPHP 1.0」がリリース |trans-title=FrankenPHP 1.0, a PHP application server written in Go, released |website=CodeZine |language=ja |url=https://codezine.jp/news/detail/18801 |access-date=26 October 2026}}</ref>
+<ref name="octaneblog">{{cite web |date=19 December 2023 |title=Octane + FrankenPHP |website=Laravel Blog |url=https://laravel.com/blog/octane-frankenphp |access-date=26 October 2026}}</ref>
+<ref name="octanedocs">{{cite web |title=Laravel Octane |website=Laravel documentation |url=https://laravel.com/docs/octane |access-date=26 October 2026}}</ref>
+<ref name="foundation">{{cite web |date=15 May 2025 |title=FrankenPHP Is Now Officially Supported by The PHP Foundation |publisher=The PHP Foundation |url=https://thephp.foundation/blog/2025/05/15/frankenphp/ |access-date=26 October 2026}}</ref>
+<ref name="internals">{{cite mailing list |date=May 2025 |title=FrankenPHP |mailing-list=php-internals |via=externals.io |url=https://externals.io/message/127347 |access-date=26 October 2026}}</ref>
+<ref name="official">{{cite web |title=FrankenPHP |website=frankenphp.dev |url=https://frankenphp.dev |access-date=26 October 2026}}</ref>
+<ref name="phparch">{{cite web |date=9 July 2026 |title=FrankenPHP in Production: Worker Mode, Embedded Binaries, and Real Performance |website=php[architect] |url=https://www.phparch.com/?p=19583 |access-date=26 October 2026}}</ref>
+<ref name="linuxlinks">{{cite web |last=Parris |first=Eilidih |date=23 May 2024 |title=FrankenPHP – modern app server for PHP |website=LinuxLinks |url=https://www.linuxlinks.com/frankenphp-modern-app-server-php |access-date=26 October 2026}}</ref>
+<ref name="laravelcloud">{{cite conference |last=Beer |first=Florian |title=How Laravel Cloud Uses FrankenPHP in Production |conference=API Platform Conference |location=Lille |date=18 September 2025 |url=https://api-platform.com/con/2025/conferences/how-laravel-cloud-uses-frankenphp-in-production/ |access-date=26 October 2026}}</ref>
+<ref name="caddy">{{cite web |title=FrankenPHP Is Now Officially Supported by The PHP Foundation |website=Caddy Community |url=https://caddy.community/t/frankenphp-is-now-officially-supported-by-the-php-foundation/31031 |access-date=26 October 2026}}</ref>
+<ref name="yii">{{cite web |title=Yii3 FrankenPHP worker runner 1.0.0 |website=Yii Framework |url=https://www.yiiframework.com/news/800/yii3-frankenphp-worker-runner-1-0-0 |access-date=26 October 2026}}</ref>
+<ref name="upsun">{{cite web |title=FrankenPHP |website=Upsun documentation |url=https://developer.upsun.com/docs/languages/php/frankenphp |access-date=26 October 2026}}</ref>
+<ref name="clevercloud">{{cite web |last=Legrand |first=David |date=28 March 2025 |title=FrankenPHP is available as a runtime on Clever Cloud |website=Clever Cloud developer changelog |url=https://www.clever.cloud/developers/changelog/2025/03-28-frankenphp-runtime/ |access-date=26 October 2026}}</ref>
+}}
+
+== Further reading ==
+* {{cite web |title=FrankenPHP – Le serveur PHP surpuissant écrit en Go |website=Korben.info |language=fr |url=https://korben.info/frankenphp-serveur-php-surpuissant-kevin-dunglas.html |access-date=26 October 2026}}
+
+== External links ==
+* {{Official website|https://frankenphp.dev}}
+
+[[Category:2022 software]]
+[[Category:Free software programmed in Go]]
+[[Category:Free web server software]]
+[[Category:PHP]]
+[[Category:Software using the MIT license]]

@@ -1,0 +1,54 @@
+{{AfC submission|d|corp|u=Doublemint9838|ns=118|decliner=Sulfurboy|declinets=20261216085734|reason2=npov|ts=20261216065100}} <!-- Do not remove this line! -->
+{{AfC submission|d|nn|u=Doublemint9838|ns=118|decliner=Stuartyeates|declinets=20261203043706|small=yes|ts=20261202082342}} <!-- Do not remove this line! -->
+{{AfC submission|d|npov|u=Doublemint9838|ns=118|reviewer=Sulfurboy|reviewts=20261201044241|decliner=Sulfurboy|declinets=20261201045039|small=yes|ts=20261201044045}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Too many primary sources. [[User:Stuartyeates|Stuartyeates]] ([[User talk:Stuartyeates|talk]]) 04:37, 3 December 2026 (UTC)}}
+
+{{AfC comment|1=This reads like a one sheet for the company and not a tertiary summation of what secondary sources say about the subject. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 04:50, 1 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Codex to help organize the info and sources</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Doublemint9838|Doublemint9838]] ([[User talk:Doublemint9838|talk]]) 04:40, 1 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that this contribution is undertaken as part of my employment with Nanoleaf on behalf of OneRobotics.<!--Comment automatically added by the Article Wizard--> [[User:Doublemint9838|Doublemint9838]] ([[User talk:Doublemint9838|talk]]) 04:21, 1 December 2026 (UTC)}}
+
+----
+{{Short description|Robotics company}}
+{{Draft topics|business-and-economics|technology}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''OneRobotics (Shenzhen) Co., Ltd.''' is a robotics and connected home company.<ref name="caixin">{{cite news |last=Du |first=Zhihang |title=Smart-Home Startup OneRobotics Lands $206 Million in HK IPO, Bets Big on AI Bots |url=https://www.caixinglobal.com/2025-12-31/smart-home-startup-onerobotics-lands-206-million-in-hk-ipo-bets-big-on-ai-bots-102398920.html |work=Caixin Global |date=2025-12-31}}</ref> The company develops robots for household tasks, sports training, compansionship and home automation devices. Its products include the Wonder humanoid robot, Acemate tennis robots, KATA Friends companion robots and SwitchBot devices.<ref name="wonder" /><ref name="caixin" /><ref name="strategy">{{cite news |author=石恩泽 |title=卧安机器人由盈转亏，豪赌“热门”人形机器人 |trans-title=OneRobotics swings from profit to loss as it bets on humanoid robots |url=https://finance.sina.com.cn/roll/2026-08-28/doc-inipvwaa0161336.shtml |work=21st Century Business Herald |via=Sina Finance |date=2026-08-28 |language=zh}}</ref>
+
+== History ==
+OneRobotics' origins date to 2015, when its co-founders established Woan Technology in Shenzhen. The founders were schoolmates at the Harbin Institute of Technology.<ref name="prospectus">{{cite report |title=Global Offering |publisher=OneRobotics (Shenzhen) Co., Ltd. |date=2025-12-18 |pages=26, 167 |url=https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1218/2025121800167.pdf}}</ref><ref name="caixin" />
+
+In 2016, Switch-Bot, a robotic device designed to operate existing switches and buttons remotely, launched as a Kickstarter campaign.<ref name="switchbot2016">{{cite news |last=Knight |first=Shawn |title=Switch-Bot is the mechanical button-presser you've always wanted |url=https://www.techspot.com/news/67162-switch-bot-mechanical-button-presser-youve-always-wanted.html |work=TechSpot |date=2016-11-24}}</ref>
+
+The present company was incorporated on 18 October 2018 as part of a restructuring in which Woan Technology became its wholly owned subsidiary. <ref name="prospectus" />
+
+On 30 December 2025, OneRobotics listed on the Hong Kong Stock Exchange, raising HK$1.64 billion (US$206 million) in its initial public offering.<ref name="caixin" />
+
+In May 2026, OneRobotics announced an agreement to acquire smart lighting company Nanoleaf through a staged transaction valued at approximately US$40.5 million. The transaction provided for four closings over two years. ''Inside Lighting'' described access to Nanoleaf's North American retail distribution as a principal motivation for the deal.<ref name="nanoleaf">{{cite news |title=Nanoleaf Acquired in $40 Million Deal |url=https://inside.lighting/news/26-06/nanoleaf-acquired-40-million-deal |work=Inside Lighting |date=2026-06-04}}</ref>
+
+Japan accounted for 57.7% of the company's revenue in 2024. <ref name="huaxia">{{cite news |author=胡梦然 |author2=黄海婷 |title=上市十日股价从破发到涨超40％，卧安机器人闯过技术关却难越盈利门 |trans-title=Ten days after listing, OneRobotics faces questions over profitability despite technical progress |url=https://finance.sina.com.cn/stock/wbstock/2026-01-09/doc-inhftpvi5677150.shtml |work=China Times (华夏时报) |via=Sina Finance |date=2026-01-09 |language=zh}}</ref> Europe and North America together accounted for 42.1% of revenue in the first half of 2026.<ref name="strategy" />
+== Technology ==
+=== OneModel AI ===
+OneRobotics develops an artificial intelligence system called OneModel. According to the company, the model supports perception, task planning and action execution across different robotic systems. The company describes this approach as "One Brain, Multiple Embodiments", referring to the reuse of a shared AI model across different robot designs. It says operational data and task feedback are used to refine the model.<ref name="interim">{{cite report |title=Interim Report 2026 |publisher=OneRobotics (Shenzhen) Co., Ltd. |date=2026-09-18 |pages=5–6 |url=https://www.onerobot.com/uploads/investor/2026091800725.pdf}}</ref>
+
+== Brands and products ==
+=== Humanoid household robots ===
+OneRobotics designs a household humanoid robot named Wonder.<ref name="wonder">{{cite web |title=Embodied AI Home Service Robot |url=https://www.onerobot.com/products/wonderrobot |website=OneRobotics |access-date=2026-12-04}}</ref>
+
+At CES 2026, the company introduced the onero H1 under the SwitchBot brand. The wheeled humanoid robot was designed for household tasks such as grasping objects, opening doors and organizing items.<ref name="h1">{{cite news |last=Tuohy |first=Jennifer Pattison |title=SwitchBot says its humanoid household robot can do your laundry |url=https://www.theverge.com/news/852741/switchbot-onero-h1-humanoid-household-robot-ces-2026 |work=The Verge |date=2026-01-04}}</ref> OneRobotics reported that it began commercial deliveries of the H1 in the first half of 2026.<ref name="interim" /> ''21st Century Business Herald'' noted that the company had not separately disclosed the H1's sales volumes or revenue.<ref name="strategy" />
+
+=== KATA Friends ===
+KATA Friends is a line of companion robots launched under SwitchBot. The Noa and Niko models were shown at IFA Berlin in September 2025.<ref name="kata">{{cite news |last=Mannan |first=Jasmine |title=5 of the weirdest tech gadgets I saw at IFA 2025: from robots galore to AI everything |url=https://www.techradar.com/tech-events/5-of-the-weirdest-tech-gadgets-i-saw-at-ifa-2025-from-robots-galore-to-ai-everything |work=TechRadar |date=2025-09-08}}</ref> SwitchBot announced their launch in May 2026, describing them as AI pets whose behavior evolves through interactions with users.<ref name="cnet">{{cite news |last=Gragert |first=Anna |title=SwitchBot’s New AI Pets Respond to Your Behavior, Won’t Pee on the Carpet |url=https://tech.yahoo.com/articles/switchbots-ai-pets-respond-behavior-000320113.html |work=CNET |via=Yahoo Tech |date=2026-05-13}}</ref>
+
+=== Acemate ===
+Acemate is OneRobotics' tennis robot line, introduced in 2025.<ref name="strategy" /> Its S10 model moves around the court, tracks incoming balls and returns shots. The S10 Pro was presented at IFA 2026, adding serve-practice, drill and match-style training modes.<ref name="acemate">{{cite news |last=Maslakovic |first=Marko |title=IFA 2026: Acemate tennis robot S10 Pro adds 75 mph feeds & more ways to train |url=https://gadgetsandwearables.com/2026/09/03/acemate-s10-pro-ai-tennis-robot/ |work=Gadgets & Wearables |date=2026-09-15}}</ref>
+
+=== SwitchBot ===
+SwitchBot is the company's connected home brand. Its early products included a device for operating existing switches and buttons without replacing them.<ref name="caixin" /><ref name="switchbot2016" /> The range later expanded to curtain controllers and door locks,<ref name="caixin" /> hubs and sensors,<ref name="ecosystem">{{cite news |last=Werner |first=Silvio |title=SwitchBot-Ökosystem ausprobiert: Breites Portfolio, viele Möglichkeiten |url=https://www.notebookcheck.com/SwitchBot-OEkosystem-ausprobiert-Breites-Portfolio-viele-Moeglichkeiten.1281754.0.html |work=Notebookcheck |date=2026-04-26 |language=de}}</ref> and robot vacuum cleaners.<ref name="vacuum">{{cite news |last=Clover |first=Juli |title=SwitchBot S20 Review: A Budget-Friendly Robot Vacuum and Mop With Matter Support |url=https://www.macrumors.com/review/switchbot-s20-and-k11-plus/ |work=MacRumors |date=2026-04-14}}</ref>
+
+== References ==
+<references />

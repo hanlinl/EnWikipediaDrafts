@@ -1,0 +1,136 @@
+{{AI-generated|date=December 2026}}
+{{AfC submission|d|ai|u=Ddesktopworker03|ns=118|decliner=Sulfurboy|declinets=20261216222830|ts=20261216214325}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=The AI did a lot more than just minor fixes to grammar. We also do not allow AI to format wiki text. Please see [[WP:NOLLM]]. This draft will need to be re-written or reverted to before LLMs were used before it may be submitted again. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 22:28, 16 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to assist with copy-editing grammar and readability and to convert the prepared article into Wikipedia wikitext. The factual content, sources, and article structure were based on the existing draft and supporting source materials.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Ddesktopworker03|Ddesktopworker03]] ([[User talk:Ddesktopworker03|talk]]) 21:43, 16 December 2026 (UTC)}}
+
+----
+{{Short description|American inventor and systems engineer}}
+{{Draft topics|computing|technology}}
+{{AfC topic|blp}}
+
+{{Infobox person
+| name = Richard Arthur Hooker
+| birth_date = {{Birth date and age|1951|3|11}}
+| education = [[Harvard University]]<br>[[SUNY Polytechnic Institute]]
+| occupation = Electrical and systems engineer; software architect; inventor
+| employer = American Rheinmetall (XM30)
+| known_for = Execution-performance patent; PowerPC-related technical work; SPEC MediaMark; locomotive and storage-system patents
+| awards = SUNY Polytechnic Institute Distinguished Alumni Award (2026)
+}}
+
+'''Richard Arthur Hooker''' is an American inventor and electrical and systems engineer whose professional work includes contributions to PowerPC systems, computer-performance evaluation, multimedia benchmarking, storage-system technology, locomotive and vehicle data-management systems, and military software architecture.<ref name="CWG"/><ref name="MicroNews"/><ref name="Patent5787286"/><ref name="SUNYBridge"/>
+
+While at IBM Microelectronics, Hooker provided review comments and/or code examples for ''The PowerPC Compiler Writer's Guide'', published technical writing on the integration of a PowerPC-based system-on-a-chip solution, and was associated with SPEC MediaMark, a multimedia benchmark created by the Standard Performance Evaluation Corporation (SPEC). He is the named inventor of IBM U.S. patent 5,787,286, "Method and system for tabulation of execution performance."<ref name="CWG"/><ref name="MicroNews"/><ref name="Patent5787286"/><ref name="SPECLetter"/>
+
+Subsequent patent records name Hooker as a co-inventor on General Electric locomotive and vehicle data-management technologies and Dell Technologies storage-system technologies. In 2026, SUNY Polytechnic Institute noted that Hooker was working with American Rheinmetall (XM30) in connection with the XM30 Infantry Combat Vehicle project. In September 2026, SUNY Poly presented Hooker with its Distinguished Alumni Award and described him as an inventor or co-inventor on nine U.S. patents.<ref name="SUNYBridge"/><ref name="Patent8295998"/><ref name="Patent8397560"/><ref name="Patent8707018"/><ref name="Patent9753711"/><ref name="Patent10009224"/><ref name="Patent10336351"/><ref name="Patent11292497"/><ref name="SUNYAwards"/>
+
+== Early Life and Education ==
+Hooker's education includes Harvard University and SUNY Polytechnic Institute. A 1979 SUNY institutional publication described him as the first student to receive the institution's new bachelor's-level engineering technology degree and noted that he completed the program with advanced standing. A contemporaneous report in ''The Daily Press'' of Utica stated that Richard A. Hooker "stood alone to receive the sole bachelor's degree in electrical technology" at the 1979 commencement.<ref name="SUNY1979"/><ref name="HarvardPortal"/><ref name="DailyPress"/>
+
+The 1979 publication describes study in communications, microcircuits, and computer technology. SUNY Poly's 2026 alumni-award material also identifies Hooker as a 1979 graduate.<ref name="SUNY1979"/><ref name="SUNYAwards"/>
+
+== Career ==
+=== IBM and PowerPC Work ===
+Hooker worked at IBM Microelectronics. He is acknowledged in ''The PowerPC Compiler Writer's Guide'' as one of the contributors who provided review comments and/or code examples.<ref name="CWG"/>
+
+An ''IBM MicroNews'' article by Hooker about system-on-a-chip integration discussed PowerPC set-top-box design and identified Hooker with IBM Microelectronics. The article also referred to Hooker as vice chair of the SPEC MediaMark multimedia benchmark.<ref name="MicroNews"/>
+
+IBM U.S. patent 5,787,286, filed by Hooker in 1995 and granted in 1998, describes a software technique for tabulating the instruction-execution performance of digital processors.<ref name="Patent5787286"/>
+
+=== SPEC MediaMark and Technical Review ===
+Hooker served as IBM's Primary Representative to the Multimedia Benchmark Committee within the Standard Performance Evaluation Corporation's Graphics Performance Committee and served as Vice Chair of the committee for six years.<ref name="SPECLetter"/>
+
+The Multimedia Benchmark Committee created the SPEC MediaMark multimedia benchmark for evaluating graphics and multimedia performance. SPEC also recognized Hooker's six years of service as Vice Chair, his role as IBM's Primary Representative to the Multimedia Benchmark Committee, and his contributions to the development of SPEC MediaMark.<ref name="SPECLetter"/>
+
+Hooker is also listed as a technical reviewer of Tom Thompson's ''Power Macintosh Programming Starter Kit''.<ref name="PowerMacBook"/>
+
+=== Locomotive, Storage and Later Systems ===
+Hooker is credited as a co-inventor on General Electric technologies relating to the distribution and management of locomotive and vehicle data.<ref name="Patent8295998"/><ref name="Patent8397560"/><ref name="Patent10336351"/><ref name="Patent11292497"/>
+
+He is also named on patents relating to file-system initialization, automated solution deployment, and computer-system management associated with Dell Technologies.<ref name="Patent8707018"/><ref name="Patent9753711"/><ref name="Patent10009224"/>
+
+SUNY Polytechnic Institute reported in 2026 that Hooker was working at American Rheinmetall (XM30) and was involved with the XM30 Infantry Combat Vehicle project.<ref name="SUNYBridge"/>
+
+=== Computer Chronicles and Execution Performance ===
+IBM U.S. patent 5,787,286 describes Hooker's software solution for tabulating instruction-execution performance on a superscalar processor without degrading the performance being measured. According to the patent, compiled instruction sequences may contain idle execution slots, described as "bubbles." Tabulation instructions may be placed in these otherwise unused slots and used to collect performance data with processor resources that would otherwise remain idle while the original program runs. This approach allows execution-performance information to be collected while the original program continues to run, avoiding separate execution overhead for the measurement process.<ref name="Patent5787286"/>
+
+''The PowerPC Compiler Writer's Guide'', which credits Hooker under "Review Comments and/or Code Examples," also covers register allocation as a compiler function used to determine which variables reside in registers, noting the importance of register reuse and renaming in optimization.<ref name="CWG"/> Hooker's patent separately discusses the use of unused execution slots ("bubbles") for performance measurement.<ref name="Patent5787286"/>
+
+The Internet Archive item "Computer Chronicles Power PC Vs Pentium" lists Richard A. Hooker in the item metadata and dates the material to 1994, providing a public record connecting Hooker with a PowerPC-versus-Pentium processor-performance demonstration.<ref name="InternetArchive"/> Separately, the IBM patent describes Hooker's approach to measuring execution performance by using otherwise idle processor resources without adding separate execution overhead.<ref name="Patent5787286"/>
+
+IMDb's public name page and the public listing for the 1994 ''Computer Chronicles'' episode "PowerPC and PowerMac" credit Richard Hooker in connection with the episode.<ref name="IMDbName"/><ref name="IMDbEpisode"/>
+
+== Selected Patents ==
+Hooker is listed in U.S. patent records in the fields of computer performance, storage systems, and locomotive or vehicle data systems. SUNY Poly's 2026 award material states that Hooker is an inventor or co-inventor on nine U.S. patents. The table below includes the nine patent publications or issued patents identified in the supporting record; US20190176860A1 later issued as US11292497B2.<ref name="SUNYAwards"/><ref name="PatentApplication"/>
+
+{| class="wikitable"
+! Patent
+! Year
+! Subject
+|-
+| [https://patents.google.com/patent/US5787286A/en US 5,787,286]
+| 1998
+| Method and system for tabulation of execution performance
+|-
+| [https://patents.google.com/patent/US8295998B2/en US 8,295,998]
+| 2012
+| System for distributing and managing data among locomotive subsystems
+|-
+| [https://patents.google.com/patent/US8397560B2/en US 8,397,560]
+| 2013
+| Sand level monitoring system
+|-
+| [https://patents.google.com/patent/US8707018B1/en US 8,707,018]
+| 2014
+| Managing initialization of file systems
+|-
+| [https://patents.google.com/patent/US9753711B1/en US 9,753,711]
+| 2017
+| Automated implementation of best practices for solution deployment
+|-
+| [https://patents.google.com/patent/US10009224B1/en US 10,009,224]
+| 2018
+| Computer system management in compliance with best practices
+|-
+| [https://patents.google.com/patent/US10336351B2/en US 10,336,351]
+| 2019
+| Distribution and management of data among locomotive subsystems
+|-
+| [https://patents.google.com/patent/US20190176860A1/en US 20190176860A1]
+| 2019
+| System, method, and computer software code for distributing and managing data for use by a plurality of subsystems on a vehicle (application publication; later issued as US 11,292,497 B2)
+|-
+| [https://patents.google.com/patent/US11292497B2/en US 11,292,497]
+| 2022
+| Distribution and management of data among vehicle subsystems
+|}
+
+== Awards and Recognition ==
+SUNY Polytechnic Institute presented its Distinguished Alumni Award to Richard Hooker, Class of 1979, on September 19, 2026. The university's award description highlighted his engineering career, innovation, and record as an inventor or co-inventor on nine U.S. patents.<ref name="SUNYAwards"/>
+
+== References ==
+<references>
+<ref name="CWG">Hoxey, Steve; Karim, Faraydon; Hay, Bill; Warren, Hank, eds. ''The PowerPC Compiler Writer's Guide''. Published for IBM by Warthman Associates, 1996. Contributor credits, p. xvi, list Richard Hooker under "Review Comments and/or Code Examples" as IBM Microelectronics Division; the guide also discusses register allocation and register reuse/renaming in its implementation material.</ref>
+<ref name="MicroNews">Richard Hooker, "System-on-a-Chip Hardware and Software Integration: Set-Top-Box Design," ''IBM MicroNews'', Vol. 7, No. 1, First Quarter 2001, pp. 37–39.</ref>
+<ref name="Patent5787286">{{cite web |title=US5787286A - Method and system for tabulation of execution performance |url=https://patents.google.com/patent/US5787286A/en |website=Google Patents |access-date=2026-12-17}}</ref>
+<ref name="SUNYBridge">{{cite web |title=Class Notes |url=https://bridge.sunypoly.edu/spring-2026/blog/home-page/class-notes/ |website=The Bridge Magazine |publisher=SUNY Polytechnic Institute |date=Spring 2026 |access-date=2026-12-17}}</ref>
+<ref name="SUNY1979">SUNY Polytechnic Institute archival publication (1979), Engineering Technology section; describes Hooker as the first student to receive the institution's new bachelor's-level engineering technology degree and notes that he completed the program with advanced standing.</ref>
+<ref name="PowerMacBook">Thompson, Tom. ''Power Macintosh Programming Starter Kit'', credits page; lists Richard Hooker under Technical Reviewers.</ref>
+<ref name="Patent8295998">{{cite web |title=US8295998B2 |url=https://patents.google.com/patent/US8295998B2/en |website=Google Patents |access-date=2026-12-17}}</ref>
+<ref name="Patent8397560">{{cite web |title=US8397560B2 |url=https://patents.google.com/patent/US8397560B2/en |website=Google Patents |access-date=2026-12-17}}</ref>
+<ref name="Patent8707018">{{cite web |title=US8707018B1 |url=https://patents.google.com/patent/US8707018B1/en |website=Google Patents |access-date=2026-12-17}}</ref>
+<ref name="Patent9753711">{{cite web |title=US9753711B1 |url=https://patents.google.com/patent/US9753711B1/en |website=Google Patents |access-date=2026-12-17}}</ref>
+<ref name="Patent10009224">{{cite web |title=US10009224B1 |url=https://patents.google.com/patent/US10009224B1/en |website=Google Patents |access-date=2026-12-17}}</ref>
+<ref name="Patent10336351">{{cite web |title=US10336351B2 |url=https://patents.google.com/patent/US10336351B2/en |website=Google Patents |access-date=2026-12-17}}</ref>
+<ref name="Patent11292497">{{cite web |title=US11292497B2 |url=https://patents.google.com/patent/US11292497B2/en |website=Google Patents |access-date=2026-12-17}}</ref>
+<ref name="SPECLetter">Standard Performance Evaluation Corporation (SPEC), letter from Dianne Rice, Operations & Administrative Services Manager, September 10, 2026; confirms Hooker as IBM's Primary Representative to the Multimedia Benchmark Committee and elected Vice Chair for six years, describes the committee's SPEC MediaMark work, and recognizes his service and contributions to the committee and benchmark.</ref>
+<ref name="SUNYAwards">{{cite web |title=Alumni Awards |url=https://sunypoly.edu/alumni/alumni-awards.html |website=SUNY Polytechnic Institute |access-date=2026-12-17}} Supporting ceremony material: SUNY Poly Alumni Awards Breakfast, September 19, 2026; identifies Hooker as an inventor or co-inventor on nine U.S. patents.</ref>
+<ref name="InternetArchive">{{cite web |title=Computer Chronicles Power PC Vs Pentium |url=https://archive.org/details/computer-chronicles-power-pc-vs-pentium |website=Internet Archive |date=1994 |access-date=2026-12-17}}</ref>
+<ref name="IMDbName">{{cite web |title=Richard Hooker |url=https://www.imdb.com/name/nm18929146/ |website=IMDb |access-date=2026-12-17}}</ref>
+<ref name="IMDbEpisode">{{cite web |title=PowerPC and PowerMac (1994) |url=https://www.imdb.com/title/tt22085258/ |website=IMDb |access-date=2026-12-17}}</ref>
+<ref name="HarvardPortal">Harvard College Alumni Interview Portal, Alumni Information record for Richard Hooker; Harvard Degrees field lists a 1975 Harvard credential.</ref>
+<ref name="DailyPress">Jay Reiner, "College of Technology graduates are told to 'grow'," ''The Daily Press'' (Utica edition), May 28, 1979, p. 14; reports that Richard A. Hooker "stood alone to receive the sole bachelor's degree in electrical technology" at the 1979 commencement.</ref>
+<ref name="PatentApplication">{{cite web |title=US20190176860A1 - System, method, and computer software code for distributing and managing data for use by a plurality of subsystems on a vehicle |url=https://patents.google.com/patent/US20190176860A1/en |website=Google Patents |access-date=2026-12-17}}</ref>
+</references>

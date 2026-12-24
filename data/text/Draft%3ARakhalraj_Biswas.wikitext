@@ -1,0 +1,67 @@
+{{COI|date=December 2026}}
+{{AfC submission|d|reason|Procedural decline. As already advised, re-wording LLM generated content is not sufficent, the draft needs to re-written from scratch using your own words. Tendentiously resubmitting without heeding the advice of previous reviews will lead to the draft being outright rejected.|u=PagebayePage|ns=118|decliner=Sulfurboy|declinets=20261207064541|ts=20261207064355}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=PagebayePage|ns=118|decliner=Sulfurboy|declinets=20261207050245|small=yes|ts=20261207033042}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I wrote the current article prose entirely myself in my own words from the cited archival sources. I only used an AI assistant to help format Wikitext templates and citation markup.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:PagebayePage|PagebayePage]] ([[User talk:PagebayePage|talk]]) 06:43, 7 December 2026 (UTC)}}
+
+{{AfC comment|1=We do not allow the usage of AI to generate draft content. Please see [[WP:NOLLM]] . This draft will need to be fully re-written, not merely re-phrased, using your own words and citing sources that you check before it should be submitted again. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 05:02, 7 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Gemini, Chat GPT and Claude to help search Internet Archive URLs, format Wikitext citations, and fix template errors, and I reviewed the cited archival sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:PagebayePage|PagebayePage]] ([[User talk:PagebayePage|talk]]) 03:30, 7 December 2026 (UTC)}}
+
+{{AfC comment|1=PagebayePage <!--Comment automatically added by the Article Wizard--> [[User:PagebayePage|PagebayePage]] ([[User talk:PagebayePage|talk]]) 02:35, 7 December 2026 (UTC)}}
+
+----
+{{Short description|Indian mathematician and educator}}
+{{Draft topics|biography|south-asia}}
+{{AfC topic|bdp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Use Indian English|date=December 2026}}
+{{Use dmy dates|date=December 2026}}
+{{Infobox academic
+| honorific_prefix = [[Rai Bahadur]]
+| name             = Rakhalraj Biswas
+| other_names      = Rakhal Raj Biswas
+| birth_date       = May 1872
+| birth_place      = [[Bengal Presidency]], [[British India]]
+| death_date       = Unknown
+| education        = [[Krishnagar Government College]]<br />[[University of Calcutta]]
+| known_for        = Mathematics education at Krishnagar Government College
+| awards           = Herschel Medal (1892)<br />[[Rai Bahadur]] (1921)
+| discipline       = [[Mathematics]]
+| institutions     = [[Ravenshaw College]]<br />[[Krishnagar Government College]]
+}}
+
+'''Rai Bahadur Rakhalraj Biswas''' (also spelled '''Rakhal Raj Biswas''') was an Indian mathematician and educator, born in May 1872, who served in the Bengal Provincial Educational Service and later the [[Indian Educational Service]].<ref name="HistoryServices1930" /><ref name="CalcuttaGazette1924" /> He taught mathematics at [[Krishnagar Government College]] for over twenty years and also served there as Officiating Principal and Vice-Principal in the 1920s.<ref name="KrishnagarHistory" /><ref name="CalcuttaCalendar1920" /><ref name="IndiaOffice1926" />
+
+== Early life and education ==
+Biswas was born in May 1872 and studied at Krishnagar College, which was affiliated with the [[University of Calcutta]].<ref name="HistoryServices1930" /><ref name="CalcuttaCalendar1917" /> In 1892 he won the Herschel Medal for scoring the highest marks in B.A. Honours Mathematics, and he went on to earn an M.A. in Mathematics from the same university, where he was working as a Mathematics examiner by 1898–99.<ref name="CalcuttaCalendar1917" /><ref name="CalcuttaMinutes1899" />
+
+== Academic career ==
+Biswas entered government service in the [[Bengal Presidency]] on 18 August 1891, holding a non-gazetted post until 1 August 1896.<ref name="HistoryServices1930" /> He later worked as a Lecturer at [[Ravenshaw College]] in [[Cuttack]] and joined Class VIII of the Bengal Provincial Educational Service, before moving to the Mathematics department at [[Krishnagar Government College]], where he taught for over twenty years.<ref name="HistoryServices1930" /><ref name="KrishnagarHistory" /> He also sat on the college's Governing Body alongside the District and Sessions Judge of Nadia, the Principal, and Maharaja Kshaunish Chandra Ray Bahadur of Krishnagar, and received the title of [[Rai Bahadur]] on 15 June 1921 while serving as Professor of Mathematics.<ref name="CalcuttaGazette1917" /><ref name="CalcuttaGazette1921" />
+
+In the 1920s Biswas held senior administrative posts at Krishnagar College and was promoted into the [[Indian Educational Service]].<ref name="IndiaOffice1922" /><ref name="CalcuttaGazette1924" /> The ''Calendar of the University of Calcutta'' for 1920–21 lists him as Professor of Mathematics and Officiating Principal while Principal R. N. Gilchrist was on leave.<ref name="CalcuttaCalendar1920" /> Later, the ''India Office List'' (1922, 1926 and 1927) and ''[[The Calcutta Gazette]]'' (January 1924) show him as Vice-Principal of the college, and institutional histories of Krishnagar College also count him among its principals.<ref name="IndiaOffice1922" /><ref name="CalcuttaGazette1924" /><ref name="IndiaOffice1926" /><ref name="IndiaOffice1927" /><ref name="KrishnagarHistory" />
+
+== Later public life ==
+After leaving Krishnagar College, Biswas continued to live in Krishnagar. In 1933–34, when the colonial government consulted the public on the Hindu Temple Entry Disabilities Removal Bill, he sent a written response from Krishnagar opposing it and calling it a "subversion of the basic principles of Hindu religion."<ref name="Sen2018" /> Historian Dwaipayan Sen cited this response in his 2018 book as an example of upper-caste opposition in colonial Bengal to changing traditional temple-entry rules.<ref name="Sen2018" />
+
+== Legacy ==
+A street in Ward No. 22 (Golapatty) of [[Krishnanagar, Nadia|Krishnanagar]] is named Rakhal Raj Biswas Road, which municipal tender notices also write as Rakhal Raj Biswas Street.<ref name="Municipality" /><ref name="GoogleMaps" />
+
+== References ==
+{{Reflist|refs=
+<ref name="HistoryServices1930">{{cite book |title=History of Services of Gazetted and Other Officers Serving under the Government of Bengal, Part 2 |year=1930 |publisher=Bengal Secretariat Book Depot |location=Calcutta |url=https://archive.org/details/in.ernet.dli.2015.38461}}</ref>
+<ref name="CalcuttaCalendar1917">{{cite book |title=University of Calcutta Calendar (1917) |publisher=University of Calcutta |location=Calcutta |year=1917 |url=https://archive.org/details/in.ernet.dli.2015.41220 |quote=Herschel Medal ... Medallists: 1892 Biswas, Rakhalraj}}</ref>
+<ref name="CalcuttaMinutes1899">{{cite book |title=University of Calcutta: Minutes for the Year 1898–99 |publisher=University of Calcutta |location=Calcutta |year=1899 |page=271 |url=https://archive.org/details/in.ernet.dli.2015.53339}}</ref>
+<ref name="KrishnagarHistory">{{cite book |last1=Talukdar |first1=Tarak Nath |last2=Majumdar |first2=Nirmal Kanti |title=History and Register of Krishnagar College, 1846–1945 |publisher=Superintendent, Government Press |location=Calcutta |year=1946 |url=https://archive.org/details/in.ernet.dli.2015.515363}}</ref>
+<ref name="CalcuttaGazette1917">{{cite journal |title=Governing Body of Krishnagar College |journal=The Calcutta Gazette |date=May 1917 |publisher=Government of Bengal |location=Calcutta |url=https://archive.org/details/dli.bengal.10689.10975 |quote=Krishnagar College: 1. The District and Sessions Judge, Nadia, President ... 3. Maharaja Kshaunish Chandra Ray Bahadur of Krishnagore. 4. Babu Rakhal Raj Biswas, M.A., Professor.}}</ref>
+<ref name="CalcuttaCalendar1920">{{cite book |title=Calendar of University of Calcutta (1920–21) |publisher=University of Calcutta |location=Calcutta |year=1921 |url=https://archive.org/details/in.ernet.dli.2015.49341 |quote=Professor of Mathematics, offg. Principal: Rakhalraj Biswas, M.A.}}</ref>
+<ref name="CalcuttaGazette1921">{{cite journal |title=Honours and Titles: Rai Bahadur |journal=The Calcutta Gazette |issue=Part IA |date=15 June 1921 |page=245 |publisher=Government of Bengal |location=Calcutta |url=https://archive.org/details/in.ernet.dli.2015.68629 |quote=Rakhal Raj Biswas, Professor, Krishnagar College, Bengal.}}</ref>
+<ref name="IndiaOffice1922">{{cite book |title=The India Office List for 1922 |publisher=Harrison and Sons |location=London |year=1922 |url=https://archive.org/details/in.ernet.dli.2015.532963 |quote=Indian Educational Service ... R. R. Biswas, Vice-Principal, Krishnagar College}}</ref>
+<ref name="CalcuttaGazette1924">{{cite journal |title=Education Department Notifications |journal=The Calcutta Gazette |issue=Part I |date=16 January 1924 |publisher=Government of Bengal |location=Calcutta |url=https://archive.org/details/in.ernet.dli.2015.55656 |quote=Rai Rakhal Raj Biswas Bahadur, Vice-Principal, Krishnagar College}}</ref>
+<ref name="IndiaOffice1926">{{cite book |title=The India Office List for 1926 |publisher=Harrison and Sons |location=London |year=1926 |url=https://archive.org/details/in.ernet.dli.2015.532997 |quote=Rakhal Raj Biswas, R. B., Vice-Principal, Krishnagar College}}</ref>
+<ref name="IndiaOffice1927">{{cite book |title=The India Office List for 1927 |publisher=Harrison and Sons |location=London |year=1927 |url=https://archive.org/details/in.ernet.dli.2015.533008 |quote=Indian Educational Service ... Rakhal Raj Biswas, R.B.}}</ref>
+<ref name="Sen2018">{{cite book |last=Sen |first=Dwaipayan |title=The Decline of the Caste Question: Jogendranath Mandal and the Defeat of Dalit Politics in Bengal |chapter=Jogendranath Mandal, the Politics of Caste, and Provincial Autonomy, 1932–1937 |publisher=Cambridge University Press |location=Cambridge |year=2018 |isbn=978-1-108-41776-1 |url=https://www.cambridge.org/core/books/decline-of-the-caste-question/jogendranath-mandal-the-politics-of-caste-and-provincial-autonomy-19321937/E9F63B14CBE22833F35CC9EA5445DE95 |quote=citing Government of India, Home/Political 50/16/33-Poll, Opinions on the Hindu Temple Entry Disabilities Removal Bill, p. 483}}</ref>
+<ref name="Municipality">{{cite web |title=Repairing of Road by Paver Block at Rakhal Raj Biswas Street in Booth No. 9, Ward No. 22 (NIT-16/APAS/2025-26) |publisher=Krishnanagar Municipality (via Tenderkart) |date=18 October 2025 |url=https://tenderkart.in/tender/1502de89-0285-4648-96bb-edf372b549d4 |access-date=7 December 2026}}</ref>
+<ref name="GoogleMaps">{{cite map |publisher=Google |title=Rakhal Raj Biswas Rd, Krishnanagar, West Bengal 741101, India |work=Google Maps |url=https://www.google.com/maps/place/Rakhal+Raj+Biswas+Rd,+Krishnanagar,+West+Bengal+741101,+India/@23.4157905,88.4902177,17z/data=!3m1!4b1!4m6!3m5!1s0x39f920314473d9d5:0xf545935962569a0f!8m2!3d23.4157905!4d88.4927926!16s%2Fg%2F11g18zwc62 |access-date=7 December 2026}}</ref>
+}}

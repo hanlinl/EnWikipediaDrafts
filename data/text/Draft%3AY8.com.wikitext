@@ -1,0 +1,29 @@
+{{AfC submission|d|v|u=Spider-Nga|ns=118|decliner=Timtrent|declinets=20261115155308|reason2=web|ts=20261115125527}} <!-- Do not remove this line! -->
+{{AfC submission|d|web|u=Spider-Nga|ns=2|decliner=Qcne|declinets=20261115115829|small=yes|ts=20261115103948}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: Used Google Translate for translation and Grammarly for grammar check. <!--Comment automatically added by the Submission Wizard--> [[User:Spider-Nga|Spider-Nga]] ([[User talk:Spider-Nga|talk]]) 12:55, 15 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: Used Google Translate for translation and Grammarly for grammar check <!--Comment automatically added by the Submission Wizard--> [[User:Spider-Nga|Spider-Nga]] ([[User talk:Spider-Nga|talk]]) 10:39, 15 November 2026 (UTC)}}
+
+----
+
+{{Short description|Online browser gaming website}}
+{{Draft topics|internet-culture|software|video-games|technology}}
+{{AfC topic|product}}
+
+'''Y8.com''' is an online browser gaming portal best known for hosting a vast collection of classic [[Browser game|Flash games]] during the golden age of browser gaming. Over the years, it expanded into a large social community for online gamers. When [[Adobe Flash Player]], the software that used to run these web games, was officially discontinued in 2020, this platform faced a big technological challenge. To preserve this digital history, players and developers created a community project named Flashpoint that archived these web games. This project successfully saved classic web media, allowing users to safely play legacy games on modern browsers today.
+
+== History ==
+Y8.com is an online browser gaming portal that gained significant popularity during the late 2000s, particularly around 2007-2008, which is considered the golden age of browser gaming.<ref>{{cite web |last=Maala |first=Gracey |date=2021-10-29 |title=Remembering Popular Y8 Games We Used to Play |url=https://gaming.yugatech.com/tag/popular-y8-games/ |access-date=2026-11-15 |website=YugaTech}}</ref> During its early years, the platform became well-known for offering a wide variety of classic web games, focusing on genres such as arcade, puzzle, dress-up, and stickman games. In addition to hosting external titles, the platform also developed its own games and eventually expanded into a large social community for gamers.
+
+== The Flash Crisis (End of Life) ==
+A significant shift in browser gaming occurred when official support and security updates for [[Adobe Flash Player]] were permanently discontinued at the end of 2020. This event, known as the software's End of Life, caused technical challenges for gaming portals like Y8. Following the discontinuation, Adobe advised users to uninstall the Flash application from their systems due to security defects.<ref>{{cite web |title=Adobe Flash Player End of Life |url=https://www.adobe.com/products/flashplayer/end-of-life.html |access-date=2026-11-15 |website=www.adobe.com}}</ref> Consequently, traditional methods of playing interactive web games were disrupted, affecting the accessibility of Y8's extensive legacy game catalog.
+
+== Modern Adaptation & Preservation ==
+To prepare for the shutdown of Flash, Y8 intended to preserve its classic web games by utilizing emulation software. To avoid discarding its old games, the platform decided to use Ruffle, an open-source Emulator.<ref>{{cite web |title=Ruffle - Flash Emulator |url=https://ruffle.rs/ |access-date=2026-11-15 |website=ruffle.rs}}</ref> This method permitted users to run classic Flash content securely on modern web browsers with no need for the original plugin.
+
+== Cultural Impact & Legacy ==
+The discontinuation of Flash inspired the gaming community to preserve legacy web content.<ref>{{cite news |last=Campbell |first=Ian Carlos |date=2020-11-20 |title=The Internet Archive is now preserving Flash games and animations |url=https://www.theverge.com/2020/11/20/21579166/internet-archive-flash-games-animations-emulation-ruffle |access-date=2026-11-15 |work=The Verge}}</ref> Projects such as Flashpoint were established to archive tens of thousands of web games, including many original games on Y8.<ref>{{cite magazine |last=D'Anastasio |first=Cecilia |date=2020-02-06 |title=The Ragtag Squad That Saved 38,000 Flash Games From Oblivion |url=https://www.wired.com/story/flashpoint-archive-flash-games/ |access-date=2026-11-15 |magazine=Wired}}</ref> Through these collaborative efforts, classic web media from the early browser gaming era have been preserved for future accessibility.
+
+== References ==
+<references /><!-- EDIT BELOW THIS LINE -->

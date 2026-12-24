@@ -1,0 +1,65 @@
+{{AfC submission|d|e|u=ArticleArchitectScout|ns=118|decliner=Athanelar|declinets=20261117114823|reject=yes|ts=20261117104351}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=The prompt you provided to ChatGPT in the transcript YOU provided literally says "pls give like this wkikpedia do not identify that it generating ai". If you can't write English well enough to write the article on your own, there are versions of Wikipedia in your own language that you can contribute to instead. Please don't try to have AI do it for you after you have directly been told that this is not acceptable; and certainly don't try to tell your AI to hide it from us! [[User:Athanelar|Athanelar]] ([[User talk:Athanelar|talk]]) 11:48, 17 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://claude.ai/share/460aa329-639c-499f-a2a8-403e367c007d  and https://chatgpt.com/share/6afc2dd5-6878-83ee-b4db-f23c2727610c</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:ArticleArchitectScout|ArticleArchitectScout]] ([[User talk:ArticleArchitectScout|talk]]) 10:43, 17 November 2026 (UTC)}}
+
+----
+
+{{Short description|Financial services company specialising in fund administration and derivative clearing.}}
+{{Draft topics|south-asia|business-and-economics}}
+{{AfC topic|other}}
+
+{{Draft article|nomove=yes}}
+
+{{Orphan|date=November 2026}}
+{{Infobox company
+| name = Dovetail Capital
+| logo_size = 200px
+| type = Private
+| industry = [[Financial services]]
+| founded = 2017
+| founders = Dev Sampat, Mahesh Shekdar and Vivek Singhania
+| headquarters = [[Mumbai]], [[Maharashtra]], India
+| services = Fund administration, asset servicing, derivative clearing and regulatory compliance
+| website = https://www.dovetailindia.com/
+}}
+
+'''Dovetail Capital''' (legally registered as '''Dovetail Capital Private Limited''') is an Indian financial services company operating in the asset-servicing sector. The company provides services related to [[fund administration]], derivative clearing, investment advisory and regulatory compliance.<ref name="ET2026">{{cite news
+ |title=Asset servicing company Dovetail Capital secures Rs 100 crore from Elev8
+ |url=https://economictimes.indiatimes.com/tech/startups/asset-servicing-startup-dovetail-capital-raises-rs-100-crore-in-funding-from-elev8-venture-partners/articleshow/132104797.cms
+ |work=The Economic Times
+ |date=1 July 2026
+}}</ref>
+
+== History ==
+
+Dovetail Capital was established in 2017. The company operates in the [[financial services]] and asset-servicing sector.<ref name="Inc42">{{cite news
+ |title=Dovetail Capital Raises ₹100 Cr To Expand Asset Servicing Business Globally
+ |url=https://inc42.com/buzz/dovetail-capital-raises-%E2%82%B9100-cr-to-expand-asset-servicing-business-globally/
+ |work=Inc42
+ |date=1 July 2026
+}}</ref>
+
+In July 2026, Dovetail Capital raised ₹100 crore in its first institutional funding round, led by Elev8 Venture Partners. The transaction included ₹70 crore in primary capital and ₹30 crore in secondary capital.<ref name="ET2026"/>
+
+== Business operations ==
+
+Dovetail Capital operates in the asset-servicing and financial-services industry. Its business activities include fund administration, derivative clearing, investment advisory and regulatory compliance.<ref name="Inc42"/>
+
+The company's services are directed towards [[institutional investor]]s, investment funds and other financial market participants.<ref name="Inc42"/>
+
+== Funding ==
+
+In July 2026, Dovetail Capital secured ₹100 crore in a funding round led by Elev8 Venture Partners.<ref name="ET2026"/><ref name="Inc42"/>
+
+== References ==
+{{reflist}}
+
+== External links ==
+
+* [https://www.dovetailindia.com/ Official website]
+* [https://in.linkedin.com/company/dovetail-capital LinkedIn company profile]
+
+{{India-company-stub}}
+{{Drafts moved from mainspace|date=November 2026}}

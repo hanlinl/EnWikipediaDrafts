@@ -1,0 +1,278 @@
+{{AfC submission|d|resume|u=Hoverflew0909|ns=118|decliner=Equivalent-Text2598|declinets=20261010173808|ts=20260929161659}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help with formatting using the Wikipedia syntax and copyediting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Hoverflew0909|Hoverflew0909]] ([[User talk:Hoverflew0909|talk]]) 16:16, 29 September 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Hoverflew0909|Hoverflew0909]] ([[User talk:Hoverflew0909|talk]]) 15:57, 29 September 2026 (UTC)}}
+
+----
+
+{{Short description|American cognitive psychologist}}
+{{Draft topics|women|medicine-and-health}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox scientist
+| name             = Nancy J. Cooke
+| fields           = [[Cognitive psychology]], [[Human factors and ergonomics|human factors]], [[Cognitive engineering]], [[Human–AI interaction]]
+| workplaces       = [[Arizona State University]]<br>[[New Mexico State University]]<br>[[Rice University]]
+| alma_mater       = [[George Mason University]] (B.A.)<br>[[New Mexico State University]] (M.A., Ph.D.)
+| known_for        = [[Team#Team cognition|Team cognition]]<br>Interactive Team Cognition<br>Human–AI teaming
+}}
+
+'''Nancy J. Cooke''' is an American cognitive psychologist and [[Human factors and ergonomics|human factors]] researcher known for her work on [[Team#Team cognition|team cognition]], [[cognitive engineering]], and [[human–AI interaction]]. She is Professor Emerita of Human Systems Engineering at [[Arizona State University]] and Senior Scientific Advisor of the university's Center for Human, Artificial Intelligence, and Robot Teaming.<ref name="ASU">{{Cite web
+ |title=Nancy Cooke
+ |url=https://search.asu.edu/profile/559491
+ |website=Arizona State University
+ |access-date=2026-09-29
+}}</ref>
+
+Cooke's research has focused on how knowledge and cognition can be measured in individuals and teams, and how communication and coordination contribute to team performance. This work led to the theory of Interactive Team Cognition, which conceptualizes team cognition as activity that emerges through interaction among team members.<ref name="ITC">{{Cite journal
+ |last1=Cooke
+ |first1=Nancy J.
+ |last2=Gorman
+ |first2=Jamie C.
+ |last3=Myers
+ |first3=Christopher W.
+ |last4=Duran
+ |first4=Jasmine L.
+ |title=Interactive Team Cognition
+ |journal=Cognitive Science
+ |volume=37
+ |issue=2
+ |pages=255–285
+ |year=2013
+ |doi=10.1111/cogs.12009
+}}</ref> Her later research extended this work to teams involving artificial intelligence, autonomous systems, and robots.
+
+Cooke served as president of the [[Human Factors and Ergonomics Society]] in 2016–2017 and as editor-in-chief of its journal, ''[[Human Factors (journal)|Human Factors]]'', from 2005 to 2009. She was the first woman to serve as editor-in-chief of the journal.<ref name="FirstLadies">{{Cite web
+ |last=Durso
+ |first=Francis T.
+ |title=First Ladies of HFES
+ |url=https://www.hfes.org/Portals/0/First%20Ladies%20of%20HFES.pdf?ver=2020-11-09-123830-387
+ |publisher=Human Factors and Ergonomics Society
+ |year=2014
+ |access-date=2026-09-29
+}}</ref><ref name="HFESOfficers">{{Cite web
+ |title=HFES Officers, Editors, and Committee Chairs
+ |url=https://www.hfes.org/About/HFES-Officers-Editors-and-Committee-Chairs
+ |website=Human Factors and Ergonomics Society
+ |access-date=2026-09-29
+}}</ref> She was also the first woman to chair the National Research Council's Board on Human Systems Integration.<ref name="FirstLadies" />
+
+== Education and career ==
+
+Cooke received a B.A. in psychology from [[George Mason University]] in 1981. As an undergraduate, she was interested in both psychology and computer science and sought a field that combined the two, which led her toward engineering psychology and human factors for graduate study.<ref name="Infosys2020">{{Cite web
+ |title=Nancy Cooke on Human Systems Engineering
+ |url=https://www.infosys.com/iki/podcasts/systems-engineering.html
+ |website=Infosys Knowledge Institute
+ |date=2020-07-20
+ |access-date=2026-09-29
+}}</ref> She earned an M.A. in experimental psychology in 1983 and a Ph.D. in cognitive psychology in 1987 from [[New Mexico State University]].<ref name="CV">{{Cite web
+ |title=Curriculum Vitae: Nancy J. Cooke
+ |url=https://search.asu.edu/profile/559491/cv
+ |website=Arizona State University
+ |access-date=2026-09-29
+}}</ref> At New Mexico State, she studied under cognitive psychologist [[Roger W. Schvaneveldt]]. Her graduate research included work on expertise and methods for representing the organization of knowledge using [[Pathfinder network]] techniques.<ref name="Retirement">{{Cite news
+ |title=This ASU professor worked with AI before it was cool
+ |url=https://news.asu.edu/20260619-science-and-technology-asu-professor-worked-ai-it-was-cool
+ |work=ASU News
+ |date=2026-06-19
+ |access-date=2026-09-29
+}}</ref>
+
+After completing her doctorate, Cooke joined the Department of Psychology at [[Rice University]] in 1987. While at Rice, she worked on human factors research related to operation of the [[Canadarm|Space Shuttle robotic arm]].<ref name="Infosys2020" /> She returned to New Mexico State University in 1992, where she became a full professor of psychology in 1999.<ref name="CV" /> Her research during this period increasingly shifted from individual expertise and knowledge representation toward cognition in teams.
+
+Cooke joined [[Arizona State University]] in 2003. She later became a professor of Human Systems Engineering in the [[Ira A. Fulton Schools of Engineering]]. From 2011 to 2020, she served as the founding chair of graduate studies in Human Systems Engineering and helped transition ASU's applied psychology master's program and applied cognitive science doctoral program into Human Systems Engineering programs within the engineering school.<ref>{{Cite news
+ |title=Putting people into the engineering equation
+ |url=https://news.engineering.asu.edu/2020/10/putting-people-into-the-engineering-equation/
+ |work=Full Circle
+ |publisher=Arizona State University
+ |date=2020-10-22
+ |access-date=2026-09-29
+}}</ref> In 2017, Cooke became the founding director of ASU's Center for Human, Artificial Intelligence, and Robot Teaming, an interdisciplinary research center focused on teams composed of humans, artificial intelligence, and robotic systems.<ref name="Retirement" /> She later became the center's Senior Scientific Advisor. Cooke retired from the ASU faculty in 2026 and was named Professor Emerita.<ref name="ASU" />
+
+== Research ==
+
+=== Knowledge elicitation and cognitive engineering ===
+
+Cooke's early research focused on the representation, elicitation, and measurement of human knowledge. This work drew from cognitive psychology and [[knowledge engineering]], including questions about how knowledge held by experts could be represented for use in computer-based systems. In 1994, she published a seminal survey of methods for eliciting knowledge across psychology, cognitive science, artificial intelligence, education, and related fields.<ref>{{Cite journal
+ |last=Cooke
+ |first=Nancy J.
+ |title=Varieties of Knowledge Elicitation Techniques
+ |journal=International Journal of Human-Computer Studies
+ |volume=41
+ |pages=801–849
+ |year=1994
+}}</ref> Questions about how knowledge could be represented and measured later became central to her research on cognition at the level of teams.
+
+=== Team cognition ===
+
+Cooke's shift toward team cognition was partly shaped by research on military decision making. Following the 1988 [[Iran Air Flight 655|USS ''Vincennes'' incident]], the U.S. Navy established the Tactical Decision Making Under Stress research program to study decision making by teams operating under demanding conditions. Cooke, whose research at the time focused on expertise and knowledge elicitation, became involved in this work from a cognitive psychology perspective.<ref name="APS">{{Cite web
+ |last1=Cooke
+ |first1=Nancy J.
+ |last2=Goldstone
+ |first2=Robert L.
+ |last3=Rajaram
+ |first3=Suparna
+ |title=The Outer Workings of Interacting Minds
+ |url=https://www.psychologicalscience.org/publications/observer/outer-workings-interacting-minds.html
+ |website=APS Observer
+ |publisher=Association for Psychological Science
+ |date=2025-02-27
+ |access-date=2026-09-29
+}}</ref> Her subsequent research examined how knowledge is distributed among team members and how team knowledge relates to communication, coordination, and performance. This included a seminal review with [[Industrial and organisational psychologist|industrial and organizational psychologist]] [[Eduardo Salas]] of methods for studying cognition at the team level, which helped establish the measurement of team cognition as a distinct methodological problem.<ref>{{Cite journal
+ |last1=Cooke
+ |first1=Nancy J.
+ |last2=Salas
+ |first2=Eduardo
+ |last3=Cannon-Bowers
+ |first3=Janis A.
+ |last4=Stout
+ |first4=Renée J.
+ |title=Measuring Team Knowledge
+ |journal=Human Factors
+ |volume=42
+ |issue=1
+ |pages=151–173
+ |year=2000
+ |doi=10.1518/001872000779656561
+}}</ref><ref name="Infosys2020" />
+
+Much of Cooke's team research used laboratory simulations of complex work, including aviation and military tasks. These environments allowed researchers to study communication, coordination, adaptation, and performance while maintaining experimental control. Over time, Cooke's work placed increasing emphasis on observing interactions among team members as evidence of cognition occurring at the team level.<ref>{{Cite journal
+ |last1=Cooke
+ |first1=Nancy J.
+ |last2=Gorman
+ |first2=Jamie C.
+ |title=Interaction-Based Measures of Cognitive Systems
+ |journal=Journal of Cognitive Engineering and Decision Making
+ |volume=3
+ |issue=1
+ |pages=27–46
+ |year=2009
+ |doi=10.1518/155534309X433302
+}}</ref> Cooke has also studied how teams adapt when established patterns of coordination are disrupted. This work employed [[dynamical systems theory]] approaches to examine whether training teams under changing or unexpected conditions could improve their ability to reorganize when they later encountered unfamiliar situations.<ref>{{Cite journal
+ |last1=Gorman
+ |first1=Jamie C.
+ |last2=Cooke
+ |first2=Nancy J.
+ |last3=Amazeen
+ |first3=Polemnia G.
+ |title=Training Adaptive Teams
+ |journal=Human Factors
+ |volume=52
+ |issue=2
+ |pages=295–307
+ |year=2010
+ |doi=10.1177/0018720810371689
+}}</ref> For this work, Cooke and colleagues were awarded the Jerome H. Ely ''Human Factors'' Article Award.<ref>{{Cite web
+ |title=Award Recipients
+ |url=https://www.hfes.org/About/Awards-and-Honors/Award-Recipients
+ |website=Human Factors and Ergonomics Society
+ |access-date=2026-09-29
+}}</ref> In 2013, Cooke's work culminated in the Theory of Interactive Team Cognition, introduced in an article in [[Cognitive Science (journal)|''Cognitive Science'']]. ITC theory describes team cognition as activity that emerges through interaction and argues that it should be studied at the level of the team and within the context in which teamwork occurs.<ref name="ITC" /> Inspired by [[ecological psychology]] and [[complex adaptive systems]] science, the theory developed partly from limitations Cooke and her collaborators identified in approaches that characterized team cognition primarily through knowledge measured separately from individual team members.
+
+Cooke's later research extended her work on team cognition to teams with increasingly varied structures, including systems in which humans work with artificial intelligence and robots. This work combined [[ACT-R]] cognitive architecture models and [[Wizard of Oz experiment|Wizard of Oz experimentation]] to examine communication, coordination, adaptation, and trust in mixed human-machine teams. In discussing this research, Cooke has emphasized interdependence and differentiated roles as defining features of human–AI teams, rather than requiring artificial agents to reproduce human capabilities.<ref name="Infosys2020" /> In one line of experiments, she described how limitations in a synthetic teammate's ability to anticipate other team members' information needs eventually affected the communication behavior of the human teammates as well.<ref name="Infosys2020" /> Her research eventually spanned [[Human–AI interaction|human–AI]] and [[human–robot interaction]], applying ideas from human teamwork to systems in which people work interdependently with autonomous technologies. 
+The Center for Human, Artificial Intelligence, and Robot Teaming became an institutional focus for this research at ASU, bringing together work in human factors, psychology, engineering, artificial intelligence, and robotics.<ref name="ASU" />
+
+In 2024, Cooke and colleagues introduced the concept of "teamness" as a way to describe variation in how groups function as teams.<ref name="Teamness">{{Cite journal
+ |last1=Cooke
+ |first1=Nancy J.
+ |last2=Cohen
+ |first2=Myke C.
+ |last3=Fazio
+ |first3=Walter C.
+ |last4=Inderberg
+ |first4=Laura H.
+ |last5=Johnson
+ |first5=Craig J.
+ |last6=Lematta
+ |first6=Glenn J.
+ |last7=Peel
+ |first7=Matthew
+ |last8=Teo
+ |first8=Aaron
+ |title=From Teams to Teamness: Future Directions in the Science of Team Cognition
+ |journal=Human Factors
+ |volume=66
+ |issue=6
+ |pages=1669–1680
+ |year=2024
+ |doi=10.1177/00187208231162449
+}}</ref> The concept was proposed in response to the growing range of systems studied as teams, including distributed and temporary teams and teams containing nonhuman members. It provides a way to describe differences in characteristics such as team composition, roles, authority, shared goals, and interdependence without treating whether a group constitutes a team as a simple categorical distinction.<ref name="Teamness" />
+
+== Professional leadership and service ==
+
+Cooke served as editor-in-chief of ''Human Factors'', the flagship journal of the [[Human Factors and Ergonomics Society]], from 2005 to 2009. She was the first woman to hold the position since the journal was founded in 1958.<ref name="FirstLadies" /> She later served as president of HFES in 2016–2017.<ref name="HFESOfficers" />
+
+Cooke has also held leadership roles with the [[National Academies of Sciences, Engineering, and Medicine]]. She was a member of the National Research Council's Board on Human-Systems Integration from 2007 to 2016 and chaired the board from 2012 to 2016, becoming its first female chair.<ref name="FirstLadies" /><ref>{{Cite web
+ |title=Risk Analysis Methods for Nuclear War and Nuclear Terrorism
+ |url=https://www.nationalacademies.org/projects/DEPS-BMSA-20-01/event/35299
+ |website=National Academies of Sciences, Engineering, and Medicine
+ |access-date=2026-09-29
+}}</ref>
+
+Cooke also chaired the Committee on the Science of Team Science, which produced the 2015 consensus report ''Enhancing the Effectiveness of Team Science''. The report reviewed research on factors that influence scientific collaboration and team effectiveness.<ref>{{Cite book
+ |title=Enhancing the Effectiveness of Team Science
+ |editor1-last=Cooke
+ |editor1-first=Nancy J.
+ |editor2-last=Hilton
+ |editor2-first=Margaret L.
+ |publisher=National Academies Press
+ |year=2015
+ |doi=10.17226/19007
+}}</ref>
+
+She served on the [[United States Air Force Scientific Advisory Board]] from 2008 to 2012.<ref name="CV" /> In 2016, she was designated a National Associate of the National Research Council in recognition of her service to the National Academies.<ref>{{Cite web
+ |title=Workshop on Workforce Development for Intelligence Analysis
+ |url=https://www.nationalacademies.org/our-work/workshop-on-workforce-development-for-intelligence-analysis
+ |website=National Academies of Sciences, Engineering, and Medicine
+ |access-date=2026-09-29
+}}</ref>
+
+== Awards and honors ==
+
+Cooke was elected a Fellow of the [[Human Factors and Ergonomics Society]] in 2000 and a Fellow of the [[American Psychological Association]] in 2009. She was later elected a Fellow of the [[Association for Psychological Science]] and the [[International Ergonomics Association]].<ref name="CV" />
+
+Her HFES honors include the O. Keith Hansen Outreach Award and the Arnold M. Small President's Distinguished Service Award. She received the latter in 2014 and was the second woman to receive the award.<ref name="FirstLadies" /><ref>{{Cite web
+ |title=Award Recipients
+ |url=https://www.hfes.org/About/Awards-and-Honors/Award-Recipients
+ |website=Human Factors and Ergonomics Society
+ |access-date=2026-09-29
+}}</ref> In 2022, Cooke was selected as one of the inaugural participants in the Titans of HFES symposium, which was established to recognize influential researchers and practitioners in human factors and ergonomics.<ref>{{Cite web
+ |title=Titans of HFES Symposium
+ |url=https://learn.hfes.org/products/titans-of-hfes-symposium
+ |website=Human Factors and Ergonomics Society
+ |year=2022
+ |access-date=2026-09-29
+}}</ref>
+
+In 2023, Division 21 of the American Psychological Association awarded Cooke the Franklin V. Taylor Award for Outstanding Contributions in the Field of Applied Experimental/Engineering Psychology.<ref name="CV" />
+
+== Selected works ==
+
+* Cooke, N. J. (1994). "Varieties of Knowledge Elicitation Techniques." ''International Journal of Human-Computer Studies'', 41, 801–849.
+* Cooke, N. J.; Salas, E.; Cannon-Bowers, J. A.; & Stout, R. J. (2000). "Measuring Team Knowledge." ''Human Factors'', 42(1), 151–173. {{doi|10.1518/001872000779656561}}
+* Salas, E.; Cooke, N. J.; & Rosen, M. A. (2008). "On Teams, Teamwork, and Team Performance: Discoveries and Developments." ''Human Factors'', 50(3), 540–547. {{doi|10.1518/001872008X288457}}
+* Cooke, N. J. & Gorman, J. C. (2009). "Interaction-Based Measures of Cognitive Systems." ''Journal of Cognitive Engineering and Decision Making'', 3(1), 27–46. {{doi|10.1518/155534309X433302}}
+* Gorman, J. C.; Cooke, N. J.; & Amazeen, P. G. (2010). "Training Adaptive Teams." ''Human Factors'', 52(2), 295–307. {{doi|10.1177/0018720810371689}}
+* Cooke, N. J.; Gorman, J. C.; Myers, C. W.; & Duran, J. L. (2013). "Interactive Team Cognition." ''Cognitive Science'', 37(2), 255–285. {{doi|10.1111/cogs.12009}}
+* Cooke, N. J. & Hilton, M. L., eds. (2015). ''Enhancing the Effectiveness of Team Science''. Washington, D.C.: National Academies Press. {{doi|10.17226/19007}}
+* McNeese, N. J.; Demir, M.; Cooke, N. J.; & Myers, C. W. (2018). "Teaming With a Synthetic Teammate: Insights into Human-Autonomy Teaming." ''Human Factors'', 60(2). {{doi|10.1177/0018720817743223}}
+* Cooke, N. J.; Cohen, M. C.; Fazio, W. C.; Inderberg, L. H.; Johnson, C. J.; Lematta, G. J.; Peel, M.; & Teo, A. (2024). "From Teams to Teamness: Future Directions in the Science of Team Cognition." ''Human Factors'', 66(6), 1669–1680. {{doi|10.1177/00187208231162449}}
+
+== See also ==
+
+* [[Team]]
+* [[Cognitive engineering]]
+* [[Human–AI interaction]]
+* [[Human–robot interaction]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+
+== External links ==
+
+* [https://search.asu.edu/profile/559491 Nancy J. Cooke profile] at Arizona State University
+* [https://nationalsecurity.asu.edu/expertise/human-artificial-intelligence-and-robot-teaming/ Center for Human, Artificial Intelligence, and Robot Teaming]

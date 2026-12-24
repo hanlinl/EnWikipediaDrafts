@@ -1,0 +1,41 @@
+{{AfC submission|d|ai|u=Susanwelland|ns=118|decliner=Qcne|declinets=20261217141911|ts=20261217141818}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Very obvious AI slop <span style="background:#006888;border-radius:1em;padding:4px">'''[[User:Qcne|<span style="color:#fff">qcne</span>]]''' <small>[[User talk:Qcne|<span style="color:#fff">(talk)</span>]]</small></span> 14:19, 17 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to research Xogogy, find sources, and generate and revise draft text, including its features, AI integration, licensing, and developer background. I work for its developer, GForce Learning, but am contributing personally and am not being paid for these Wikipedia contributions.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Susanwelland|Susanwelland]] ([[User talk:Susanwelland|talk]]) 14:18, 17 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Susanwelland|Susanwelland]] ([[User talk:Susanwelland|talk]]) 14:15, 17 December 2026 (UTC)}}
+
+----
+{{Short description|eLearning Authoring Software}}
+{{Draft topics|computing}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+**Xogogy**
+
+Xogogy is a desktop e-learning authoring application developed by GForce Learning. It supports fixed-layout slides and responsive scrolling pages within a single course. Authoring features include quizzes, object states, layers, timelines, variables and triggers. Courses can be exported using SCORM, xAPI and cmi5. [Source: features](https://xogogy.com/features.html).
+
+According to its developer, Xogogy imports content from Articulate Storyline, Articulate Rise and Adobe Captivate. Each import generates a report identifying content that transferred and elements requiring review. The application also integrates with ReviewMyElearning to collect feedback on courses. [Source: FAQ](https://xogogy.com/faq.html).
+
+**AI integration**
+
+Xogogy connects to external AI assistants through the Model Context Protocol (MCP), using a server running on the user’s computer. Documented connections include Claude, ChatGPT through Codex, Cursor and Visual Studio Code. Connected assistants can inspect course outlines, revise text, add lessons and questions, and create interactions using layers, variables and triggers. [Sources: connection guide](https://xogogy.com/help/create-the-ai-workspace.html), [AI tools](https://xogogy.com/agents/tools.html).
+
+Assistant changes pass through validation checks and are recorded as labeled, undoable operations in the course history. Xogogy does not contain its own AI model; users provide their own assistant and any associated subscription. Although the connection to Xogogy runs locally, the assistant may send course information to its AI provider under that provider’s terms and the user’s settings. [Sources: agent documentation](https://xogogy.com/agents.html), [security documentation](https://xogogy.com/trust/).
+
+**File format and licensing**
+
+Projects are stored locally as folders containing a JSON course file in the documented Common Course Format, associated media and editing history. Published packages include the course player and media and, according to the developer, do not depend on Xogogy’s services to continue playing. [Sources: technical overview](https://xogogy.com/trust/overview.html), [license terms](https://xogogy.com/terms.html).
+
+Xogogy is offered under a perpetual license purchased through a one-time payment. The license covers the purchased major version and updates within that version. [Source: license terms](https://xogogy.com/terms.html).
+
+**Developer and founders’ background**
+
+James Kingsley’s professional profile identifies him as a co-founder of GForce Learning, with responsibilities in AI and product management. His self-reported professional history includes product development at ELB Learning and technology architecture at eLearning Brothers. [Source: professional profile](https://us.bold.pro/my/james-kingsley-241125165156).
+
+The University of Utah’s Lassonde Entrepreneur Institute lists Susan Kingsley among the founders associated with Gforce Learning who completed its Master of Business Creation Online program in summer 2024. A separate university profile identifies her as CEO of ReviewMyElearning and describes the platform’s use in collecting feedback on e-learning content before publication. These sources document roles at GForce Learning and ReviewMyElearning rather than a separate founding team for Xogogy. [Sources: graduate announcement](https://lassonde.utah.edu/19-founders-graduate-from-the-master-of-business-creation-online-in-summer-2024/), [ReviewMyElearning profile](https://lassonde.utah.edu/reviewmyelearning-enhancing-the-quality-of-e-learning-content/).
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

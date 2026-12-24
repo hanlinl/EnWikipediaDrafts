@@ -1,0 +1,48 @@
+{{AfC submission|d|corp|u=Rasoolgho|ns=118|decliner=DoubleGrazing|declinets=20261108072900|ts=20261108072240}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used grammarly to improve my writing.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Rasoolgho|Rasoolgho]] ([[User talk:Rasoolgho|talk]]) 07:22, 8 November 2026 (UTC)}}
+
+----
+
+{{Short description|Trauma Institute of Guilan University of Medical Sciences}}
+{{Draft topics|medicine-and-health}}
+{{AfC topic|other}}
+
+{{Infobox organization
+| name            = Trauma Institute of Guilan University of Medical Sciences
+| native_name     = پژوهشکده تروما دانشگاه علوم پزشکی گیلان
+| native_name_lang = fa
+| parent_organization = [[Guilan University of Medical Sciences]]
+| location        = [[Rasht]], [[Gilan Province|Guilan]], [[Iran]]
+| leader_title    = President
+| leader_name     = Shahrokh Yousefzadeh-Chabok<ref name="visit">{{cite web |title=Deputy for Research and Technology of the Ministry of Health Visits Trauma Institute of Guilan |url=https://en.gums.ac.ir/News-10 |website=Guilan University of Medical Sciences |access-date=8 November 2026}}</ref>
+| website         = {{URL|https://trauma.gums.ac.ir/}}
+}}
+
+The '''Trauma Institute of Guilan University of Medical Sciences''' ({{langx|fa|پژوهشکده تروما دانشگاه علوم پزشکی گیلان}}) is a research institute affiliated with [[Guilan University of Medical Sciences]] in [[Rasht]], [[Gilan Province]], [[Iran]]. It includes four research centers working on trauma, road traffic injuries and related areas of health research.<ref name="centers">{{cite web |title=Research Centers |url=https://en.gums.ac.ir/-Research-Centers |website=Guilan University of Medical Sciences |access-date=8 November 2026}}</ref>
+
+== History ==
+Trauma research at Guilan University of Medical Sciences predates the institute. The Guilan Road Trauma Research Center, which focuses on road traffic injuries and trauma, was founded in 2004. It received preliminary approval from the [[Ministry of Health and Medical Education (Iran)|Ministry of Health and Medical Education]] on 19 February 2011 and final approval on 6 September 2015.<ref name="grtrc">{{cite web |title=Introduction |url=https://en.gums.ac.ir/Introductin |website=Guilan University of Medical Sciences |publisher=Guilan Road Trauma Research Center |access-date=8 November 2026}}</ref>
+
+The president of Guilan University of Medical Sciences has stated that a license for a trauma institute was obtained in Guilan, making it the first province to do so in this field, and that the institute is operating.<ref name="aftab">{{cite news |title=مرگ‌ومیر سالانه ۱۷ هزار نفر در کشور بر اثر ترومای جاده‌ای |url=https://aftabnews.ir/fa/news/848158/ |work=Aftab News |language=fa |access-date=8 November 2026}}</ref>
+
+== Organization ==
+The institute includes the following research centers:<ref name="centers" />
+* Guilan Road Trauma Research Center
+* Social Determinants of Health Research Center
+* Neuroscience Research Center
+* Orthopedic Research Center
+
+== Research ==
+Researchers affiliated with the institute have published studies on subjects including return to work after traumatic spinal injuries and factors contributing to traffic accidents among older people in Guilan.
+
+A 2023 retrospective cohort study in ''[[Scientific Reports]]'' examined factors affecting return to work after traumatic spinal fractures and spinal cord injuries among patients at Poursina Hospital in Guilan.<ref name="sr">{{cite journal |last1=Keihanian |first1=Fateme |last2=Homaie Rad |first2=Enayatollah |last3=Samadi Shal |first3=Simin |last4=Pourreza |first4=Nooshin |last5=Eramsadati |first5=Leila Khoochakinejad |last6=Hosseini Malekroudi |first6=Seyedeh Mitra |last7=Khodadadi-Hassankiadeh |first7=Naema |title=Return to work after traumatic spinal fractures and spinal cord injuries: a retrospective cohort study |journal=[[Scientific Reports]] |date=19 December 2023 |volume=13 |issue=1 |article-number=22573 |doi=10.1038/s41598-023-50033-3 |doi-access=free |pmid=38114786 |pmc=10730843 |bibcode=2023NatSR..1322573K }}</ref>
+
+A 2025 qualitative study, based on interviews with 14 experts, explored factors contributing to traffic accidents among older people in Guilan.<ref name="beat">{{cite journal |last1=Faghirpour |first1=Nima |last2=Homaie Rad |first2=Enayatollah |last3=Kouchakinejad |first3=Leila |last4=Mohtasham-Amiri |first4=Zahra |title=Factors Influencing Traffic Accidents Among the Elderly in Northern Iran: A Qualitative Content Analysis |journal=Bulletin of Emergency & Trauma |year=2025 |volume=13 |issue=2 |pages=90–97 |doi=10.30476/beat.2025.104342.1547 |pmid=40688805 |pmc=12275168 |url=https://beat.sums.ac.ir/article_50956.html}}</ref>
+
+== References ==
+{{reflist}}
+
+[[:Category:Research institutes in Iran]]
+[[:Category:Guilan University of Medical Sciences]]
+[[:Category:Organizations based in Rasht]]

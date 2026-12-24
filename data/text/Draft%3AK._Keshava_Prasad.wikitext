@@ -1,0 +1,45 @@
+{{AfC submission|d|bio|u=Hassanhelp|ns=118|decliner=S0091|declinets=20261208215751|reason2=ai|ts=20261208215604}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI assistant to help format the Wikitext markup, Infobox, and citation templates based on facts I provided and two verified Kannada news sources (Ditta Nudi and Kannada Prabha). I have manually verified all dates, names, and links against the published sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Hassanhelp|Hassanhelp]] ([[User talk:Hassanhelp|talk]]) 21:56, 8 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Hassanhelp|Hassanhelp]] ([[User talk:Hassanhelp|talk]]) 21:54, 8 December 2026 (UTC)}}
+
+----
+{{Short description|Indian Kannada journalist and newspaper editor}}
+{{Draft topics|biography|media|south-asia}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox person
+| name               = K. Keshava Prasad
+| native_name        = ಕೆ. ಕೇಶವ ಪ್ರಸಾದ್
+| native_name_lang   = kn
+
+| birth_date         = <!-- {{Birth date|YYYY|MM|DD}} -->
+| birth_place        = <!-- Hassan, Karnataka, India -->
+
+| death_date         = {{Death date|2026|12|5|df=y}}
+| death_place        = [[Hassan, Karnataka]], India
+| nationality        = Indian
+| occupation         = Journalist, newspaper founder, editor
+| known_for          = Founder and editor of ''Hassan Madhyama''
+| relatives          = K. Sheshadri (brother)
+}}
+
+'''K. Keshava Prasad''' (died 5 December 2026) was an Indian journalist and newspaper editor from [[Hassan, Karnataka|Hassan]], [[Karnataka]].<ref name="DittaNudi">{{cite web |title=ಹಿರಿಯ ಪತ್ರಕರ್ತ ಕೆ. ಕೇಶವ ಪ್ರಸಾದ್ ನಿಧನ |url=https://dittanudi.in |website=Ditta Nudi |language=kn |date=5 December 2026 |access-date=8 December 2026}}</ref> He was best known as the founder and editor of the regional Kannada-language daily newspaper ''Hassan Madhyama'' (ಹಾಸನ ಮಾಧ್ಯಮ), which he led for four decades.<ref name="DittaNudi"/>
+
+== Career ==
+Prasad founded ''Hassan Madhyama'', a regional daily newspaper based in Hassan district, and served as its editor for forty years.<ref name="DittaNudi"/> In addition to his editorial work, he was active in regional journalism administration and served as the General Secretary of the Hassan District Working Journalists' Association.<ref name="DittaNudi"/>
+
+== Personal life and death ==
+Prasad resided in Hassan, opposite the Government Science College, and was the brother of K. Sheshadri.<ref name="DittaNudi"/> He died on 5 December 2026 in Hassan, and his final rites were conducted the following day at the Bittagowdanahalli crematorium.<ref name="DittaNudi"/> On 8 December 2026, the Hassan District Working Journalists' Association held a formal memorial tribute honoring his contributions to journalism and print media.<ref name="KannadaPrabha">{{cite web |title=ಅಗಲಿದ ಪತ್ರಕರ್ತರಾದ ಕೇಶವ ಪ್ರಸಾದ್, ರಮೇಶ್ ರಿಗೆ ಶ್ರದ್ಧಾಂಜಲಿ |url=https://kannadaprabha.in |website=Kannada Prabha |language=kn |date=8 December 2026 |access-date=8 December 2026}}</ref>
+
+== References ==
+{{Reflist}}
+
+{{DEFAULTSORT:Prasad, K. Keshava}}
+[[:Category:2026 deaths]]
+[[:Category:Indian journalists]]
+[[:Category:Kannada-language journalists]]
+[[:Category:Indian newspaper editors]]
+[[:Category:People from Hassan, Karnataka]]

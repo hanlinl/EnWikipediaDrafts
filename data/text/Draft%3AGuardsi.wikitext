@@ -1,0 +1,65 @@
+{{Short description|Information security company based in Brazil}}
+{{Draft topics|internet-culture|software|technology}}
+{{AfC topic|org}}
+{{AfC submission|||ts=20261016173346|u=Dionatan S. Ferreira|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to help draft the text in English and format the citations. I checked each statement against the cited sources before submitting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Dionatan S. Ferreira|Dionatan S. Ferreira]] ([[User talk:Dionatan S. Ferreira|talk]]) 17:33, 16 October 2026 (UTC)}}
+{{AfC submission|T}}
+
+{{Infobox company
+| name                = Guardsi
+| type                = [[Privately held company|Private]]
+| industry            = [[Computer security|Cybersecurity]]<br />[[Information security]]
+| headquarters_location = Minas Gerais, Brazil
+| key_people          = Guilherme Junqueira (CEO)<br />Luiz Paulo Viana (offensive security manager)
+| services            = [[Penetration test|Pentest]], [[Phishing|phishing]], [[Computer security incident management|incident response]], [[Cyber threat intelligence|threat intelligence]], security training and certification
+| brands              = Guardsi Cybersecurity<br />Solyd Offensive Security
+| website             = {{URL|https://guardsi.com.br}}<br />{{URL|https://solyd.com.br}}
+}}
+
+'''Guardsi''' (legally '''Guardsi Tecnologia LTDA''') is an [[information security]] company headquartered in Brazil that operates the brands Guardsi Cybersecurity and Solyd Offensive Security. Under Guardsi Cybersecurity it provides [[penetration test]]ing (pentest) and other offensive security services to companies; under Solyd Offensive Security it offers pentest training and certifications and runs Solyd Hunter, a service that connects certified pentesters with employers.<ref name="guardsi" /><ref name="solyd-termos" /><ref name="solyd" /> Founded in 2015, it won the Cyber Security category of the 2018 Innovation Awards Latam.<ref name="cantarino" />
+
+== History ==
+The company was registered on 25 September 2015.<ref name="serasa">{{cite web |title=Guardsi Tecnologia LTDA – ME |url=https://empresas.serasaexperian.com.br/consulta-gratis/GUARDSI-TECNOLOGIA-LTDA-ME-23353677000109 |website=Serasa Experian |language=pt-BR |access-date=25 September 2026}}</ref>
+
+In July 2018, it was named winner of the Cyber Security category of the Innovation Awards Latam, a competition for Latin American startups organised by the Brazilian firm Cantarino Brasileiro, at a ceremony held in São Paulo on 30 July. According to the organiser, the 2018 edition received more than 800 entries and had 27 finalists across six categories. The organiser described the company at the time as a provider of consulting, training, services and products for IT and security teams; its then executive director, Leandro Rezende, said it focused on small and medium-sized businesses.<ref name="cantarino">{{cite web |title=Quatro startups brasileiras conquistam o Innovation Awards Latam da edição 2018 |trans-title=Four Brazilian startups win the 2018 edition of the Innovation Awards Latam |url=https://cantarinobrasileiro.com.br/quatro-startups-brasileiras-conquistam-o-innovation-awards-latam-da-edicao-2018/ |website=Cantarino Brasileiro |date=31 July 2018 |language=pt-BR |access-date=9 October 2026}}</ref> The award was reported by the local newspaper ''Diário de Uberlândia''.<ref name="diario">{{cite news |last=Malamud |first=Tania |title=Radar Diário |url=https://diariodeuberlandia.com.br/coluna/1927/radar-diario |work=Diário de Uberlândia |date=13 August 2018 |language=pt-BR |access-date=5 August 2026}}</ref>
+
+Guilherme Junqueira, who holds a degree in information systems from the [[Federal University of Uberlândia]],<ref name="solyd">{{cite web |title=Solyd Offensive Security – Aprenda pentest do zero ao profissional |url=https://solyd.com.br/ |website=Solyd |language=pt-BR |access-date=4 December 2026}}</ref> began working at Guardsi in 2015 and took over its leadership in 2021.<ref name="egen">{{cite web |title=EGEN 2026 – Encontro de Gestão e Negócios |url=https://viewcongresso.com.br/evento/encontro-de-gestao-e-negocios-egen-2026/c4b5229c |website=ViewCongresso |publisher=Federal University of Uberlândia |language=pt-BR |access-date=17 December 2026 |quote=Em 2015, fundou a Solyd Offensive Security [...]. No mesmo ano, começou a atuar na Guardsi Cybersecurity, cuja liderança assumiu em 2021.}}</ref> {{As of|2026}}, he is the company's chief executive.<ref name="solyd" />
+
+== Guardsi Cybersecurity ==
+Guardsi Cybersecurity is the brand under which the company sells security services to other companies.<ref name="guardsi">{{cite web |title=Guardsi Cybersecurity – Especialistas em Pentest desde 2015 |url=https://guardsi.com.br/ |website=Guardsi |language=pt-BR |access-date=17 December 2026}}</ref><ref name="solyd" /> Its main service is the pentest, in which a team of [[White hat (computer security)|ethical hackers]] (pentesters) attempts to break into a client's systems in order to find vulnerabilities. An engagement consists of scoping, testing, support for the client's team in fixing the reported flaws, and a retest to validate the fixes. The company states that its methodology is based on [[OWASP]], [[ATT&CK|MITRE ATT&CK]] and the Penetration Testing Execution Standard (PTES).<ref name="guardsi" />
+
+Other services include [[phishing]] tests and security awareness training; "human interface attack" tests, which use [[Social engineering (security)|social engineering]] against customer service channels such as telephone, WhatsApp, chat and e-mail; [[Computer security incident management|incident response]], covering the containment, investigation and mitigation of attacks; [[Cyber threat intelligence|threat intelligence]], based on monitoring of the [[dark web]] and online forums; and [[Red team|red team]] training for companies' security teams.<ref name="guardsi" />
+
+According to the company, its pentesters hold international certifications such as the [[Offensive Security Certified Professional|OSCP]] and the OSWE, or equivalents, and must also pass the SYCP (Solyd Certified Pentester), a practical certification issued by Solyd.<ref name="guardsi" /> Its offensive security team is managed by Luiz Paulo Viana.<ref name="solyd" /> In 2021, TikTok named him one of the five top contributors in the first year of its [[bug bounty program]] on [[HackerOne]].<ref name="tiktok-newsroom">{{cite web |title=Celebrating our 1st year with HackerOne! Congrats to our top 5 contributors |url=https://www.tiktok.com/@tiktoknewsroom/video/7025658215824280837 |website=TikTok |publisher=TikTok Newsroom |access-date=17 December 2026}}</ref><ref name="h1-tiktok">{{cite web |title=TikTok Celebrates One Year of Bug Bounty |url=https://hackerone.com/customer-stories/tiktok-celebrates-one-year-bug-bounty |website=HackerOne |access-date=17 December 2026}}</ref>
+
+== Solyd Offensive Security ==
+Solyd Offensive Security is the brand under which Guardsi provides cybersecurity education and certification services; it is operated by the same legal entity, Guardsi Tecnologia LTDA.<ref name="solyd-termos">{{cite web |title=Termos de uso |trans-title=Terms of use |url=https://solyd.com.br/termos/ |website=Solyd |language=pt-BR |access-date=4 December 2026}}</ref> Solyd was founded by Guilherme Junqueira in 2015.<ref name="egen" />
+
+=== Courses ===
+Solyd's pentest and ethical hacking courses are sold through Solyd One, an online subscription that {{as of|2026|lc=y}} includes 37 courses totalling 633 hours, along with cloud-based practice labs.<ref name="solyd" /><ref name="solyd-termos" /> The courses start with the fundamentals of information security, [[Linux]], [[Python (programming language)|Python]], [[C (programming language)|C]], [[Computer network|networking]], [[cryptography]] and [[electronics]], and cover pentesting of network infrastructure, [[web application]]s, [[Wi-Fi|Wi-Fi networks]], [[Android (operating system)|Android apps]], [[Cloud computing|cloud computing environments]] and Windows [[Active Directory]]. More advanced courses deal with post-exploitation, [[Exploit (computer security)|exploit]] development in [[assembly language]], [[malware]] analysis and development, [[Antivirus software|antivirus]] and [[endpoint detection and response]] (EDR) evasion, hardware hacking and chip attacks such as [[Side-channel attack|side-channel analysis]] and [[fault injection]], phishing and social engineering, bug bounty, and the exploitation of [[large language model]]s.<ref name="solyd" /> Course completion certificates are for non-degree courses (''cursos livres''), which are not regulated by Brazil's [[Ministry of Education (Brazil)|Ministry of Education]].<ref name="solyd" /> Instructors include Guilherme Junqueira and Luiz Paulo Viana, with Júlio Della Flora as a guest instructor. Solyd also sells its courses as corporate training.<ref name="solyd" />
+
+=== Certifications ===
+Solyd also issues practical certifications, granted only to candidates who pass a practical assessment and a technical interview.<ref name="solyd-termos" /> The process consists of an exploitation phase, the delivery of a written report and an interview.<ref name="solyd" /> {{As of|2026}}, five certifications are offered:<ref name="solyd" />
+* Solyd Certified Pentester (SYCP), covering a complete web pentest, with a 72-hour practical exam
+* Solyd Wireless Pentester (SYWP), on attacks against Wi-Fi networks
+* Solyd Hardware Hacker (SYH2), on building hardware hacking devices
+* Solyd App Pentester (SYAP), on testing Android applications
+* Solyd Evasion Specialist (SYES), on post-exploitation and the evasion of security defences
+
+=== Solyd Hunter ===
+Solyd Hunter is a Solyd service that connects companies with pentesters.<ref name="solyd" /> Students who earn a practical certification join a talent pool from which they may be recommended to companies in Brazil looking to hire pentesters.<ref name="solyd" /> According to Solyd's terms of use, participation is optional, and referrals are made to companies that contract the service.<ref name="solyd-termos" />
+
+=== Capture the flag ===
+Solyd runs a [[Capture the flag (cybersecurity)|capture the flag]] (CTF) competition for its students, in which each participant attacks systems and servers in an individual cloud environment.<ref name="solyd" /> The competition was held once a year from 2019 to 2024 and twice a year from 2025, with the tenth edition scheduled for the second half of 2026; the winner of each edition receives R$15,000.<ref name="solyd" /> The first edition, in 2019, was won by Luiz Paulo Viana, now Guardsi's offensive security manager.<ref name="solyd" /> Subscribers can also practise on the challenges of past editions.<ref name="solyd" />
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://guardsi.com.br}}
+* [https://solyd.com.br Solyd Offensive Security]
+
+[[:Category:Companies based in Minas Gerais]]
+[[:Category:Computer security companies]]
+[[:Category:Companies established in 2015]]
+[[:Category:Technology companies of Brazil]]

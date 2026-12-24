@@ -1,0 +1,88 @@
+{{AfC submission|d|ai|u=Swisstruthseeker|ns=118|decliner=Jishara|declinets=20261202004735|ts=20261023144916}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=can't use ai for any of the prose, unfortunately [[User:Jishara|Jishara (please ping upon response)]] ([[User talk:Jishara|talk]]) 00:47, 2 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I no longer have the transcript available. I used an LLM to help format my research into Wikipedia's standard wikitext structure and to refine the encyclopedic tone. I manually gathered the information and verified the citations.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Swisstruthseeker|Swisstruthseeker]] ([[User talk:Swisstruthseeker|talk]]) 14:49, 23 October 2026 (UTC)}}
+
+----
+{{Short description|Swiss blockchain foundation}}
+{{Draft topics|internet-culture|software|computing|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+The '''DFINITY Foundation''' is a [[Non-profit organization|non-profit]] research and development organization based in [[Zurich]], Switzerland, that develops the '''Internet Computer''' (also known as '''ICP'''), a [[blockchain]]-based [[cloud computing]] platform.<ref name="dfinity_about">{{cite web |title=About DFINITY |url=https://dfinity.org/ |access-date=23 October 2026 |publisher=DFINITY Foundation}}</ref> Established in October 2016 by distributed systems researcher Dominic Williams, the foundation operates a large research team dedicated to advanced cryptography and distributed systems.<ref name="williams_icp2">{{cite web |last1=Williams |first1=Dominic |date=3 November 2025 |title=Internet Computer 2.0, DFINITY 2.0 and Caffeine (self-writing apps) |url=https://medium.com/dfinity/internet-computer-2-0-dfnity-2-0-and-caffeine-self-writing-7a793e1b1831 |access-date=23 October 2026 |work=The Internet Computer Review |publisher=Medium}}</ref> The network is managed by an autonomous on-chain governance system known as the Network Nervous System (NNS).<ref name="nns">{{cite web |title=Network Nervous System |url=https://internetcomputer.org/network-nervous-system |access-date=23 October 2026 |publisher=Internet Computer}}</ref> Between 2025 and 2026, the foundation announced a strategic pivot termed "Internet Computer 2.0", shifting its focus toward mainstream cloud computing, "self-writing" applications powered by artificial intelligence, and the deployment of sovereign "cloud engines".<ref name="williams_icp2" />
+
+== History ==
+
+=== Early development and Launch ===
+Around 2014, Dominic Williams began researching how classical distributed computing techniques could be repurposed for blockchain environments. His initial project, named "Pebble," aimed to build a horizontally scalable ledger. However, following early involvement with the [[Ethereum]] project in 2015, Williams pivoted to the concept of a general-purpose "World Computer" that could act as a public cloud computing platform with the unique security benefits of a blockchain.<ref name="williams_icp2" />
+
+The DFINITY Foundation was formally registered in Switzerland in October 2016 to pursue this research as an independent, neutral non-profit organization, drawing comparisons to the structure of [[ICANN]].<ref name="williams_icp2" /> After several years of research and venture capital funding, the Internet Computer mainnet launched publicly in May 2021.<ref name="bloomberg_2021">{{cite news |date=10 May 2021 |title=New Crypto Token ICP Debuts With $36 Billion Valuation |url=https://www.bloomberg.com/news/articles/2021-05-10/new-crypto-token-icp-debuts-with-36-billion-valuation |work=[[Bloomberg News]]}}</ref>
+
+=== Internet Computer 2.0 and DFINITY 2.0 ===
+Following the mainnet launch, the foundation began restructuring its operations. In late 2025, Williams announced "DFINITY 2.0", a reorganization intended to make the foundation operate more like an agile technology venture rather than a pure research institute, while maintaining its non-profit status.<ref name="williams_icp2" /> Concurrently, the foundation introduced "Internet Computer 2.0", a roadmap focused on providing mainstream cloud functionality and competing with traditional cloud providers like Amazon Web Services (AWS).<ref name="aws_killer">{{cite web |date=12 May 2026 |title=Internet Computer Cloud Engines: AWS Killer or Niche Player? |url=https://allincrypto.com/internet-computer-cloud-engines-aws-killer-or-niche-player/ |work=All in Crypto}}</ref>
+
+To drive mass-market adoption, the foundation began incubating and spinning off for-profit ecosystem ventures, such as the AI app-builder Caffeine, while retaining control of the core network protocol within the non-profit foundation.<ref name="williams_icp2" />
+
+== Technology ==
+The Internet Computer is a layer-1 blockchain protocol designed to host and run applications entirely on-chain without reliance on traditional cloud infrastructure. Applications are deployed in [[WebAssembly]] smart contracts known as "canisters". Key technical components include:
+
+* '''Chain Key cryptography''' – A threshold signature scheme that allows the network to operate with a single public key, enabling rapid transaction finality and direct interaction with other blockchains like Bitcoin and Ethereum.<ref name="icp_home">{{cite web |title=Internet Computer – Sovereign agentic infrastructure |url=https://internetcomputer.org/ |access-date=23 October 2026 |publisher=Internet Computer}}</ref>
+* '''Threshold Relay''' – A consensus mechanism enabling rapid smart contract execution.
+* '''Motoko''' – A programming language developed by the foundation specifically optimized for AI authorship and "orthogonal persistence", which collapses the difference between application logic and data storage.<ref name="caffeine_spotlight">{{cite web |title=Caffeine — chat with AI to create apps |url=https://internetcomputer.org/ecosystem-spotlight/caffeine/ |access-date=23 October 2026 |publisher=Internet Computer}}</ref>
+
+=== Network Nervous System (NNS) ===
+The Network Nervous System (NNS) is the autonomous governance system that manages the network's economics, node operations, and protocol upgrades.<ref name="nns" /> Through the NNS, ICP token holders can stake tokens to vote on proposals, while independent node providers are rewarded for hosting the network's subnets. In late 2025, the foundation proposed "deflationary optimizations" to the NNS tokenomics, aiming to reduce inflation from governance staking and node provider rewards to incentivize network usage over passive holding.<ref name="williams_icp2" />
+
+=== Cloud Engines and Open Cloud ===
+A core pillar of the "Internet Computer 2.0" roadmap is the introduction of "cloud engines". These are sovereign, private subnets that enterprises and developers can configure for dedicated compute via an Engine Configurator on the NNS.<ref name="williams_icp2" /> The provisioning and management of these engines are handled via opencloud.org. The architecture allows cloud engines to run across a variety of nodes, including specialized bare metal machines and, in future iterations, virtualized instances on major cloud providers like [[Amazon Web Services|AWS]] and [[Google Cloud Platform|GCP]], while maintaining decentralized fault tolerance.<ref name="opencloud">{{cite web |title=Open Cloud: Sovereign cloud engines on the Internet Computer |url=https://opencloud.org/ |access-date=23 October 2026 |publisher=Open Cloud}}</ref>
+
+== Ecosystem ==
+The DFINITY Foundation and independent developers have built several flagship applications and infrastructure tools that run natively on the Internet Computer:
+
+=== Caffeine ===
+Caffeine is an AI-powered platform that allows users to create full-stack applications and websites using natural language prompts. It operates as a "self-writing" tech stack, where the AI generates backend code in Motoko. The platform includes safety rails to guarantee that application updates cannot result in silent data loss. Caffeine was spun out as an independent, for-profit venture in 2025 to scale its market footprint.<ref name="caffeine_spotlight" /><ref name="williams_icp2" />
+
+=== OpenChat ===
+OpenChat is a decentralized social media and instant messaging service running entirely on-chain. It is governed by a community-run DAO (an SNS) and features built-in crypto payments, allowing users to send tokens like Bitcoin and Ethereum within chats. The platform utilizes [[Internet Identity]] for password-free, privacy-preserving authentication.<ref name="openchat">{{cite web |title=OpenChat – Sovereign social networking |url=https://www.internetcomputer.org/ecosystem-spotlight/open-chat/ |access-date=23 October 2026 |publisher=Internet Computer}}</ref>
+
+=== OISY Wallet ===
+OISY is a sovereign, multi-network wallet that operates directly in a web browser without requiring users to manage private keys or seed phrases. It utilizes threshold cryptography to distribute key shares across independent network nodes, meaning the complete signing key is never assembled in one place. OISY supports native assets across multiple blockchains, including Bitcoin, Ethereum, Solana, and ICP.<ref name="oisy">{{cite web |title=OISY – A sovereign wallet |url=https://www.internetcomputer.org/ecosystem-spotlight/oisy/ |access-date=23 October 2026 |publisher=Internet Computer}}</ref>
+
+=== Internet Identity ===
+Internet Identity (id.ai) is the network's authentication framework. It replaces traditional passwords with cryptographic passkeys and biometrics (such as FaceID or TouchID). To preserve privacy, it generates a unique pseudonym for each application a user logs into, preventing cross-site tracking.<ref name="id_ai">{{cite web |title=Internet Identity |url=https://id.ai/about |access-date=23 October 2026 |publisher=id.ai}}</ref>
+
+=== MULTI/DEX ===
+MULTI/DEX is a decentralized exchange featuring a verifiable on-chain order book and matching engine. The platform's trading engine and documentation were largely authored by AI agents. It features a "play mode" for community testing, with production upgrades planned to be governed entirely by the NNS.<ref name="multidex">{{cite web |title=MULTI/DEX: The revolutionary verifiable order book exchange |url=https://internetcomputer.org/ecosystem-spotlight/multidex/ |access-date=23 October 2026 |publisher=Internet Computer}}</ref>
+
+== Key Personnel ==
+
+* '''Dominic Williams''' – Founder, President, and Chief Scientist of the DFINITY Foundation.
+* '''Jan Camenisch''' – A prominent cryptography researcher who served as the Chief Technology Officer (CTO) of the DFINITY Foundation until October 2025, when he transitioned to Category Labs.<ref name="camenisch_site">{{cite web |title=Jan Camenisch – cryptography, distributed systems |url=https://jan.camenisch.org/ |access-date=23 October 2026}}</ref>
+* '''Jens Groth''' – Principal Researcher at DFINITY, known for his work in zero-knowledge proofs.<ref name="groth_award">{{cite web |date=14 April 2023 |title=Jens Groth Receives the IACR Test-of-Time Award |url=https://medium.com/dfinity/jens-groth-principal-researcher-at-dfinity-receives-the-iacr-test-of-time-award |access-date=23 October 2026 |work=The Internet Computer Review |publisher=Medium}}</ref>
+
+== Partnerships ==
+DFINITY has pursued strategic partnerships to expand the utility of the Internet Computer across enterprise, public sector, and security domains. In February 2025, the foundation partnered with blockchain analytics firm Elliptic to establish security and compliance standards for the ecosystem.<ref name="elliptic">{{cite web |date=11 February 2025 |title=Elliptic and the DFINITY Foundation partner to set new standards |url=https://www.elliptic.co/newsroom/elliptic-and-the-dfinity-foundation-partner-to-set-new-standards-in-blockchain-security-and-compliance-across-the-internet-computer-protocol-ecosystem/ |publisher=Elliptic}}</ref>
+
+In the public sector, DFINITY partnered with the Pakistan Digital Authority in early 2026 to deploy cloud engine technologies for national digital infrastructure.<ref name="pakistan_dfa">{{cite web |date=10 February 2026 |title=Pakistan Digital Authority and DFINITY Partner |url=https://internetcomputer.org/news/media-releases/pakistan-digital-authority-dfinity-partnership-announcement/ |publisher=Internet Computer}}</ref> This was followed by a partnership with the [[United Nations Development Programme]] (UNDP) in August 2026 to pilot decentralized AI and sovereign cloud infrastructure for public service delivery.<ref name="undp">{{cite web |date=25 August 2026 |title=UNDP and DFINITY Foundation collaborate on sovereign cloud infrastructure |url=https://innovation.eurasia.undp.org/undp-dfinity-partnership/ |publisher=UNDP Eurasia}}</ref>
+
+== Reception and Criticism ==
+The Internet Computer has been recognized for its ambitious technical architecture, particularly its Chain Key cryptography and ability to serve web content directly from the blockchain. Supporters view it as a viable alternative to traditional centralized cloud providers, offering tamperproof and unstoppable applications.<ref name="aws_killer" />
+
+However, the project has faced criticism regarding its initial tokenomics and the steep decline in the ICP token's valuation following its 2021 launch.<ref name="coindesk_crash">{{cite news |last1=Kharif |first1=Olga |date=28 May 2021 |title=Internet Computer's ICP Token Crashes 95% From Highs |url=https://www.coindesk.com/internet-computers-icp-token-crashes-95-from-highs |work=[[CoinDesk]]}}</ref> Additionally, the introduction of private "cloud engines" and for-profit ventures has prompted debate within the Web3 community regarding whether the network is drifting from its original ethos as a fully public, decentralized blockchain.<ref name="forum_critique">{{cite web |date=8 May 2026 |title=ICP should go back to cloud providing |url=https://forum.dfinity.org/t/icp-should-go-back-to-cloud-providing/68487 |work=Internet Computer Developer Forum}}</ref> Williams has defended the structure, arguing that non-profit foundations must incubate for-profit ventures to achieve mainstream cloud-scale adoption without ceding control of the core protocol to a centralized corporate entity.<ref name="williams_icp2" />
+
+== See also ==
+
+* [[Blockchain]]
+* [[Decentralized computing]]
+* [[Smart contract]]
+* [[Cloud computing]]
+* [[Web3]]
+
+== External links ==
+
+* {{Official website|https://dfinity.org}}
+* [https://internetcomputer.org Internet Computer website]
+* [https://opencloud.org Open Cloud platform]<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

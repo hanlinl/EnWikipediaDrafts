@@ -1,0 +1,95 @@
+{{AfC submission|||u=Shikatz|ns=118|ts=20261023202132}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Shikatz|ns=118|decliner=Kisseran|declinets=20261023110600|ts=20261023025957}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Further edits made. Everything in the draft is human-written. [[User:Shikatz|Shikatz]] December 15, 2026 }}
+
+{{AfC comment|1=Passes WP:PROF [[User:PK650|PK650]] ([[User talk:PK650|talk]]) 03:17, 3 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The text was carefully proofread, guided, and edited by a human. All statements are supported by citations that were human-provided and verified. AI was used to proofread for grammatical errors.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Shikatz|Shikatz]] ([[User talk:Shikatz|talk]]) 20:21, 23 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Claude was used for drafting and formatting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Shikatz|Shikatz]] ([[User talk:Shikatz|talk]]) 02:59, 23 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Shikatz|Shikatz]] ([[User talk:Shikatz|talk]]) 02:57, 23 October 2026 (UTC)}}
+
+----
+{{Short description|Computer scientist}}
+{{Draft topics|computing}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox scientist
+| name               = Aaron Hertzmann
+| fields             = [[Computer graphics]], [[computer vision]], [[machine learning]], [[visual perception]]
+| workplaces         = [[Adobe Inc.|Adobe Research]]<br />[[University of Toronto]]<br />[[University of Washington]]
+| education          = [[Rice University]] (BA)<br />[[New York University]] (PhD)
+| thesis_title		 = Algorithms for rendering in artistic styles
+| thesis_url		 = https://mrl.cs.nyu.edu/publications/hertzmann-thesis/
+| thesis_year        = 2001
+| doctoral_advisors  = [[Ken Perlin]]<br />[[Denis Zorin]]
+| known_for          = [[Non-photorealistic rendering]]<br />[[Image analogy|Image analogies]]
+| awards             = [[Innovators Under 35|TR100]] (2004)<br />[[Sloan Research Fellowship]] (2006)<br />[[Steacie Prize]] (2010)<br />[[List of fellows of the Association for Computing Machinery|ACM Fellow]] (2018)<br />[[IEEE Fellow]] (2020)<br />[[ACM SIGGRAPH#Computer Graphics Achievement Award|SIGGRAPH Computer Graphics Achievement Award]] (2024)
+| website            = {{URL|https://www.dgp.toronto.edu/~hertzman/}}
+}}
+
+
+'''Aaron Hertzmann''' is a computer scientist who works in [[computer graphics]], [[computer vision]], and [[machine learning]], and on the perception and theory of art. He is a principal scientist at [[Adobe Inc.|Adobe Research]] and was previously a professor of computer science at the [[University of Toronto]].<ref name="cgaa">{{cite web |title=Computer Graphics Achievement Award |url=https://www.siggraph.org/awards/computer-graphics-achievement-award/ |publisher=[[ACM SIGGRAPH]] |archive-url=https://web.archive.org/web/20250114112151/https://www.siggraph.org/awards/computer-graphics-achievement-award/ |archive-date=2025-01-14 |access-date=2026-10-04}}</ref><ref name="siggraph-history">{{cite web |title=Aaron Hertzmann |url=https://history.siggraph.org/person/aaron-hertzmann/ |website=ACM SIGGRAPH History Archive |publisher=[[ACM SIGGRAPH]] |access-date=2026-10-04}}</ref> He has researched [[non-photorealistic rendering]], the [[Image analogy|''Image Analogies'']] method for example-based image editing and stylization, machine-learning models of human motion for [[computer animation|character animation]], and [[computational photography]].<ref name="cgaa" /> He received the 2024 [[ACM SIGGRAPH#Computer Graphics Achievement Award|ACM SIGGRAPH Computer Graphics Achievement Award]] in 2024 and is a Fellow of the [[Association for Computing Machinery]] and of the [[Institute of Electrical and Electronics Engineers]].<ref name="siggraph-2024">{{cite web |title=Announcing ACM SIGGRAPH Award Winners |url=https://www.siggraph.org/news/announcing-acm-siggraph-award-winners-2024/ |publisher=[[ACM SIGGRAPH]] |year=2024 |access-date=2026-10-04}}</ref><ref name="acm-fellow">{{cite web |title=Aaron Hertzmann – ACM Fellows (2018) |url=https://awards.acm.org/award_winners/hertzmann_4551057 |publisher=[[Association for Computing Machinery]] |access-date=2026-10-04}}</ref><ref name="ieee-fellow" />
+
+== Education ==
+Hertzmann received a bachelor's degree in computer science and art and art history from [[Rice University]] in 1996.<ref name="cscan">{{cite web |title=Aaron Hertzmann |url=https://cscan-infocan.ca/aaron-hertzmann/ |publisher=CS-Can/Info-Can |access-date=2026-10-05}}</ref><ref name="siggraph-history" /> He received a PhD in computer science from [[New York University]] in 2001, supervised by [[Ken Perlin]] and [[Denis Zorin]].<ref name="siggraph-history" />
+
+== Career ==
+Hertmann was a postdoctoral researcher in the Graphics and Imaging Laboratory (GRAIL) at the [[University of Washington]] (2001–2002),<ref name="uw-acm">{{cite web |title=Ras Bodik, Alec Wolman, and Aaron Hertzmann recognized as Fellows of the ACM for outstanding contributions to the field of computing |url=https://news.cs.washington.edu/2019/01/08/ras-bodik-alec-wolman-and-aaron-hertzmann-recognized-as-fellows-of-the-acm-for-outstanding-contributions-to-the-field-of-computing/ |publisher=Paul G. Allen School of Computer Science & Engineering, University of Washington |date=2019-01-08 |access-date=2026-10-04}}</ref>. He was a professor at the Department of Computer Science at the University of Toronto from 2003-2013.<ref name="cscan" />. He joined Adobe in 2012 and became a principal scientist in 2016.<ref name="siggraph-history" /> He has held an affiliate faculty appointment at the University of Washington since 2005.<ref name="uw-acm" />
+
+== Research ==
+Hertzmann's thesis research proposed [[non-photorealistic rendering]] (NPR) algorithms for painterly rendering of images and video and for producing line drawings from 3D models.<ref name="siggraph-history" /><ref name="sciencenews-2004">{{cite news |title=Paint by Pixel |url=https://www.sciencenews.org/article/paint-pixel |work=[[Science News]] |date=2004-02-12 |access-date=2026-10-04}}</ref> His 2001 paper ''Image Analogies'', with Charles Jacobs, [[Nuria Oliver]], Brian Curless and [[David Salesin]], described a method for learning an image filters from example images, including learning to stylize images in the style of an example artwork<ref name="image-analogies">{{cite conference |last1=Hertzmann |first1=Aaron |last2=Jacobs |first2=Charles E. |last3=Oliver |first3=Nuria |last4=Curless |first4=Brian |last5=Salesin |first5=David H. |title=Image Analogies |conference=SIGGRAPH 2001 |book-title=Proceedings of the 28th Annual Conference on Computer Graphics and Interactive Techniques |year=2001 |pages=327–340 |doi=10.1145/383259.383295}}</ref><ref name="bbc-2001">{{cite news |title=Computer mimics great masters' style |url=http://news.bbc.co.uk/2/hi/entertainment/1506260.stm |work=[[BBC News]] |date=2001-08-23 |access-date=2026-10-04}}</ref><ref name="tr-2001">{{cite magazine |title=Virtual Virtuosity |url=https://www.technologyreview.com/2001/11/01/235419/virtual-virtuosity/ |magazine=[[MIT Technology Review|Technology Review]] |date=November 2001 |page=20 |access-date=2026-10-04}}</ref><ref name="cgw-2013">{{cite magazine |last=Robertson |first=Barbara |title=Smooth Moves |url=https://www.cgw.com/Publications/CGW/2013/Volume-36-Issue-5-July-August-2013-/Smooth-Moves.aspx |magazine=[[Computer Graphics World]] |volume=36 |issue=5 |date=July–August 2013 |access-date=2026-10-04}}</ref>, and inspired future research on machine learning for image authoring and stylization.<ref name="siggraph-history" />
+
+Hertzmann pioneered the use of machine learning in many others areas of computer graphics, including [[character animation]], [[graphic design]], and [[geometry processing]]<ref name="siggraph-history" /><ref name="tr100">{{cite web |title=Innovators Under 35: 2004 |url=https://www.technologyreview.com/innovators-under-35/2004/ |work=[[MIT Technology Review]] |access-date=2026-10-04}}</ref><ref name="cgw-2000">{{cite magazine |last=Mahoney |first=Diana Phillips |title=A Matter of Style |url=https://www.cgw.com/Publications/CGW/2000/Volume-23-Issue-8-August-2000-/A-Matter-of-Style.aspx |magazine=[[Computer Graphics World]] |volume=23 |issue=8 |date=August 2000 |access-date=2026-10-04}}</ref>  
+He developed physically simulated human motion controllers,<ref name="ns-2010">{{cite magazine |last=Campbell |first=MacGregor |title=Walk like a human |url=https://www.newscientist.com/article/1951291-virtual-walkers-lead-the-way-for-robots/ |magazine=[[New Scientist]] |date=2010-08-07 |pages=18–19 |access-date=2026-10-04}}</ref> that laid groundwork for later uses of [[reinforcement learning]] in physics-based animation.<ref name="siggraph-history" />
+
+Hertzmann has proposed a theory of human visual perception of [[Perspective (graphical)|perspective]] in pictures, to explain phenomena that conventional linear perspective theory does not account for,<ref name="siggraph-history" /><ref name="jov-2024">{{cite journal |last=Hertzmann |first=Aaron |title=Toward a Theory of Perspective Perception in Pictures |journal=Journal of Vision |volume=24 |issue=4 |year=2024}}</ref> and a theory of why people understand realistic line drawings <ref name="perception-2020">{{cite journal |last=Hertzmann |first=Aaron |title=Why Do Line Drawings Work? A Realism Hypothesis |journal=Journal of Vision |volume=49 |issue=4 |year=2020}}</ref>.
+
+He has written on the nature of art made using computers, including computer graphics and [[generative artificial intelligence]], drawing on art history, philosophy, and psychology.<ref name="siggraph-history" /><ref name="can-computers">{{cite journal |last=Hertzmann |first=Aaron |title=Can Computers Create Art? |journal=Arts |volume=7 |issue=2 |page=18 |year=2018 |doi=10.3390/arts7020018 |doi-access=free}}</ref><ref name="science-2023">{{cite journal |last1=Epstein |first1=Ziv |last2=Hertzmann |first2=Aaron |display-authors=etal |title=Art and the science of generative AI |journal=[[Science (journal)|Science]] |year=2023 |doi=10.1126/science.adh4451}}</ref>
+
+He is also a painter.<ref name="sciencenews-2004" /><ref name="cga-2003">{{cite magazine |last=Singh |first=Gary |title=About the Cover: Music to the Eyes |url=https://ieeexplore.ieee.org/document/1210857 |magazine=IEEE Computer Graphics and Applications |volume=23 |issue=4 |date=July–August 2003 |pages=4–5 |doi=10.1109/MCG.2003.1210857}}</ref>
+
+== Awards and honors ==
+* 2004: ''Technology Review'' TR100 list of innovators under 35<ref name="tr100" /><ref name="globe-2004">{{cite news |last=Strauss |first=Stephen |title=Canadian researchers at top of class |url=https://www.theglobeandmail.com/news/national/canadian-researchers-at-top-of-class/article4090903/ |work=[[The Globe and Mail]] |date=2004-09-20 |page=A1}}</ref><ref name="tr100-complete">{{cite news |title=The Complete TR100 |url=https://www.technologyreview.com/2004/10/01/232325/the-complete-tr100/ |work=[[MIT Technology Review]] |date=2004-10-01 |access-date=2026-10-04}}</ref>
+* 2006: [[Sloan Research Fellowship]]<ref name="sloan">{{cite report |title=2006 Annual Report |url=https://sloan.org/storage/app/media/files/annual_reports/2006_annual_report.pdf |publisher=[[Alfred P. Sloan Foundation]] |year=2006 |access-date=2026-10-04}}</ref>
+* 2006: Microsoft Research Faculty Fellowship<ref name="msr-ff">{{cite web |title=Faculty Fellowship – Fellows |url=https://www.microsoft.com/en-us/research/academic-program/faculty-fellowship/fellows/ |publisher=[[Microsoft Research]] |access-date=2026-10-08}}</ref>
+* 2010: [[Steacie Prize]] for Natural Sciences; he was the second computer scientist to receive the prize since its establishment in 1964<ref name="cbc-2010">{{cite news |title=U of T computer prof wins Steacie Prize |url=https://www.cbc.ca/news/science/u-of-t-computer-prof-wins-steacie-prize-1.970486 |work=[[CBC News]] |access-date=2026-10-04}}</ref><ref name="steacie">{{cite web |title=Recipients |url=https://steacieprize.ca/recipients/ |publisher=Steacie Prize for Natural Sciences |access-date=2026-10-04}}</ref>
+* 2018: [[List of fellows of the Association for Computing Machinery|Fellow of the Association for Computing Machinery]], "for contributions to computer graphics, non-photorealistic rendering, computer animation, and machine learning"<ref name="acm-fellow" /><ref name="acm-press">{{cite press release |title=2018 ACM Fellows Honored for Pivotal Achievements that Underpin the Digital Age |url=https://www.acm.org/binaries/content/assets/press-releases/2018/december/fellows-2018.pdf |publisher=[[Association for Computing Machinery]] |date=2018-12-05 |access-date=2026-10-04}}</ref>
+* 2020: [[IEEE Fellow]]<ref name="ieee-fellow">{{cite press release |title=IEEE Computer Society Announces 2020 Fellows |url=https://www.computer.org/press-room/2019-news/ieee-computer-society-announces-2020-fellows |publisher=[[IEEE Computer Society]] |date=2019-12-09 |access-date=2026-10-04}}</ref>
+* 2024: [[ACM SIGGRAPH#Computer Graphics Achievement Award|ACM SIGGRAPH Computer Graphics Achievement Award]], "for his pioneering work in non-photorealistic animation and rendering (NPR), image synthesis, character animation, computational photography and the interplay between computer generated and traditional art"<ref name="siggraph-2024" /><ref name="cgaa" />
+* 2024: ACM SIGGRAPH Academy<ref name="siggraph-academy">{{cite web |title=ACM SIGGRAPH Academy |url=https://www.siggraph.org/awards/acm-siggraph-academy/ |publisher=[[ACM SIGGRAPH]] |access-date=2026-10-04}}</ref>
+
+== Selected publications ==
+* {{cite conference |last=Hertzmann |first=Aaron |title=Painterly Rendering with Curved Brush Strokes of Multiple Sizes |conference=SIGGRAPH 98 |book-title=Proceedings of the 25th Annual Conference on Computer Graphics and Interactive Techniques |year=1998 |pages=453–460 |doi=10.1145/280814.280951}}
+* {{cite conference |last1=Hertzmann |first1=Aaron |last2=Zorin |first2=Denis |title=Illustrating Smooth Surfaces |conference=SIGGRAPH 2000 |book-title=Proceedings of the 27th Annual Conference on Computer Graphics and Interactive Techniques |year=2000 |pages=517–526 |doi=10.1145/344779.345074}}
+* {{cite conference |last1=Brand |first1=Matthew |last2=Hertzmann |first2=Aaron |title=Style Machines |conference=SIGGRAPH 2000 |book-title=Proceedings of the 27th Annual Conference on Computer Graphics and Interactive Techniques |year=2000 |pages=183–192 |doi=10.1145/344779.344865}}
+* {{cite conference |last1=Hertzmann |first1=Aaron |last2=Jacobs |first2=Charles E. |last3=Oliver |first3=Nuria |last4=Curless |first4=Brian |last5=Salesin |first5=David H. |title=Image Analogies |conference=SIGGRAPH 2001 |book-title=Proceedings of the 28th Annual Conference on Computer Graphics and Interactive Techniques |year=2001 |pages=327–340 |doi=10.1145/383259.383295}}
+* {{cite journal |last1=Liu |first1=C. Karen |last2=Hertzmann |first2=Aaron |last3=Popović |first3=Zoran |title=Learning Physics-Based Motion Style with Nonlinear Inverse Optimization |journal=ACM Transactions on Graphics |volume=24 |issue=3 |year=2005 |pages=1071–1081 |doi=10.1145/1186822.1073314}}
+* {{cite journal |last1=Fergus |first1=Rob |last2=Singh |first2=Barun |last3=Hertzmann |first3=Aaron |last4=Roweis |first4=Sam T. |last5=Freeman |first5=William T. |title=Removing Camera Shake from a Single Photograph |journal=ACM Transactions on Graphics |volume=25 |issue=3 |year=2006}}
+* {{cite journal |last=Hertzmann |first=Aaron |title=Can Computers Create Art? |journal=Arts |volume=7 |issue=2 |page=18 |year=2018 |doi=10.3390/arts7020018 |doi-access=free}}
+* {{cite journal |last=Hertzmann |first=Aaron |title=Toward a Theory of Perspective Perception in Pictures |journal=Journal of Vision |volume=24 |issue=4 |year=2024 |url=https://jov.arvojournals.org/article.aspx?articleid=2793609}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://www.dgp.toronto.edu/~hertzman/}}
+* {{Google Scholar id|ZcWO2AEAAAAJ}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Hertzmann, Aaron}}
+[[:Category:Living people]]
+[[:Category:Computer graphics researchers]]
+[[:Category:Fellows of the Association for Computing Machinery]]
+[[:Category:Fellows of the IEEE]]
+[[:Category:Sloan Research Fellows]]
+[[:Category:Rice University alumni]]
+[[:Category:Courant Institute of Mathematical Sciences alumni]]
+[[:Category:Academic staff of the University of Toronto]]
+[[:Category:University of Washington faculty]]
+[[:Category:Adobe Inc. people]]

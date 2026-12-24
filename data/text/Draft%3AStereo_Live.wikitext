@@ -1,0 +1,45 @@
+{{AfC submission|d|nn|u=GeometricAction|ns=118|decliner=Sksatsuma|declinets=20261028154832|ts=20261025013847}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=I think the article does show promise, however I think it leans slightly too close to not enough widespread coverage as all of the sources are local news pages. This isn't an issue of reliability but can be difficult to determine notability with (see [[WP:MILL]]). [[User:Sksatsuma|<span class="tmpl-colored-link mw-no-invert" style="color: teal; text-decoration: inherit;">sk</span>]][[User talk:Sksatsuma|<span class="tmpl-colored-link mw-no-invert" style="color: orange; text-decoration: inherit;">satsuma</span>]] 15:48, 28 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://share.gemini.google/OZibjYq0Zt4E</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:GeometricAction|GeometricAction]] ([[User talk:GeometricAction|talk]]) 01:38, 25 October 2026 (UTC)}}
+
+----
+
+{{Short description|Stereo Live was a popular music venue, know for hosting EDM artists.}}
+{{Draft topics|north-america}}
+{{AfC topic|geo}}
+
+<mapframe latitude="29.756628" longitude="-95.372314" zoom="10" width="231" height="213" text="Stereo live was located West of Downtown Houston.">{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "Point",
+        "coordinates": [ -95.498605, 29.732239 ]
+      }
+    }
+  ]
+}</mapframe>
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''Stereo Live''' was a [[Concert|live music]] venue located at 6400 Richmond Ave in [[Houston]], [[Texas]], [[United States]]. 
+
+== Overview ==
+First opened in 2009, '''Stereo Live''' (formerly the '''Club 6400'''<!-- An article about Club 6400 needs to be created. -->, and '''Planeta Bar-Rio''') first had productions done by and then purchased by [[Electronic dance music|EDM]] promoter '''NightCulture Inc'''<!-- An article about NightCulture Inc needs to be created. --> in May of 2012..<ref>{{Cite web |title=Stereo Live Houston |url=https://community.houstonpress.com/location/stereo-live-houston-6785066 |access-date=2026-10-24 |website=Houston Press |language=en}}</ref> Stereo Live hosted world-class talents such as [[Porter Robinson]], [[Kaskade]], [[Zedd]], [[Avicii]], [[Skrillex]], and [[deadmau5]].<ref>{{Cite web |last=David |first=Jamil |date=2026-05-26 |title=Houston EDM club quietly closed months ago, leaving fans confused |url=https://www.chron.com/culture/article/stereo-live-houston-closed-silo-22266357.php |access-date=2026-10-25 |website=Chron |language=en}}</ref><ref>{{Cite web |title=Concert History of Stereo Live Houston Houston, Texas, United States {{!}} Concert Archives |url=https://www.concertarchives.org/venues/stereo-live-houston |access-date=2026-10-25 |website=www.concertarchives.org}}</ref>
+
+After 17 years of hosting Houston's EDM scene, the venue abruptly closed without warning in February 2026, with its final show closing with [[Sammy Virji]] announcing the final show of Stereo Live's history. No official announcement or reason for the abrupt shutdown was given by the owners or management<ref>{{Cite web |date=2026-05-26 |title=Stereo Live Vanishes Overnight, Leaving Houston EDM Fans In The Lurch |url=https://hoodline.com/2026/05/stereo-live-vanishes-overnight-leaving-houston-edm-fans-in-the-lurch/ |access-date=2026-10-25 |website=Hoodline |language=en}}</ref>
+
+= See also =
+
+* [[Bayou Music Center]]
+* [[POST Houston|713 Music Hall]]
+* [[Warehouse Live]]
+* [[9PM Music Venue]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

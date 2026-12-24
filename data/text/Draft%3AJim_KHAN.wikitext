@@ -1,0 +1,121 @@
+{{AfC submission|d|ai|u=Fasterbetterstronger2026|ns=118|decliner=Helpful Raccoon|declinets=20261003225251|ts=20261003210729}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=It is clear from looking at the draft that your LLM added text that you did not write yourself, which violates [[WP:LLM]]. Please remove all LLM-generated text; ideally you should start over by removing all text from the draft (without removing any review templates). We do not necessarily expect you to write perfect or polished English. If you need general advice or formatting help, see [[Help:Your first article]] and [[Help:Referencing for beginners]]. Note that merely rewording the existing LLM-generated text is unlikely to resolve the problem of LLM usage. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 22:52, 3 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: {{Hidden begin}}nowiki{{Short description|British colorectal surgeon and academic}}
+
+'''Jim Khan''' is a British consultant colorectal surgeon and academic. He is Professor of Surgery at the [[University of Portsmouth]] and a consultant colorectal surgeon at [[Portsmouth Hospitals University NHS Trust]]. His clinical and academic work includes colorectal cancer surgery, laparoscopic surgery, robotic surgery and surgical education.<ref name="ACPGBI-profile">{{cite web |title=Prof Jim Khan |url=https://www.acpgbi.org.uk/patients/surgeons/7be69d91-19e5-44a1-b8ea-159fdb83621c/ |website=Association of Coloproctology of Great Britain and Ireland |access-date=3 October 2026}}</ref> In 2026 he became President of the [[Association of Coloproctology of Great Britain and Ireland]] (ACPGBI).<ref name="ACPGBI-executive">{{cite web |title=Our Executives |url=https://www.acpgbi.org.uk/about/executive/executives.aspx |website=Association of Coloproctology of Great Britain and Ireland |access-date=3 October 2026}}</ref>
+
+==Education and training==
+
+Khan qualified in medicine in 1996 and subsequently specialised in general surgery. He completed specialist registrar training in colorectal surgery in Wessex and became a Fellow of the [[Royal College of Physicians and Surgeons of Glasgow]] in 2002.<ref name="ACPGBI-profile"/>
+
+His specialist colorectal training included the UK National Laparoscopic Fellowship at Colchester, where he undertook advanced laparoscopic pelvic surgery. He subsequently undertook a travelling clinical fellowship at the [[Mayo Clinic]] in Rochester, Minnesota, and further robotic surgery training in South Korea.<ref name="ACPGBI-profile"/>
+
+Khan completed a doctoral degree at the University of Portsmouth. His 2017 doctoral thesis, ''Minimal access surgery in colorectal disease'', examined research into minimally invasive colorectal surgery, including laparoscopic and robotic surgery, surgical outcomes and surgical training.<ref name="Portsmouth-thesis">{{cite web |title=Minimal access surgery in colorectal disease |url=https://researchportal.port.ac.uk/en/studentTheses/minimal-access-surgery-in-colorectal-disease/ |website=University of Portsmouth Research Portal |date=February 2017 |access-date=3 October 2026}}</ref>
+
+==Clinical and academic career==
+
+Khan is a consultant colorectal surgeon at Portsmouth Hospitals University NHS Trust and Professor of Surgery at the University of Portsmouth.<ref name="ACPGBI-executive"/><ref name="Portsmouth-academic">{{cite web |title=Clinical Academic Research Lead Appointments |url=https://www.port.ac.uk/news-events-and-blogs/blogs/research-culture/clinical-academic-research-lead-appointments |website=University of Portsmouth |date=April 2026 |access-date=3 October 2026}}</ref>
+
+His clinical interests include colorectal cancer, laparoscopic surgery, robotic surgery and complex colorectal procedures.<ref name="ACPGBI-profile"/>
+
+Khan has been involved in surgical education and training in minimally invasive colorectal surgery. He has served as a national trainer for laparoscopic colorectal surgery and as a trainer in robotic surgery.<ref name="ACPGBI-profile"/>
+
+A 2024 review co-authored by Khan described the robotic colorectal surgery training programme at Portsmouth Hospitals University NHS Trust. The authors described a stepwise model incorporating theoretical knowledge, observation, simulation, laboratory training, supervised procedures and proctoring.<ref name="robotic-training">{{cite journal |last1=Piozzi |first1=Guglielmo Niccolò |last2=Subramaniam |first2=Selvam |last3=Ronconi Di Giuseppe |first3=Danilo |last4=Duhoky |first4=Rauand |last5=Khan |first5=Jim S. |title=Robotic colorectal surgery training: Portsmouth perspective |journal=Annals of Coloproctology |volume=40 |issue=4 |pages=350–362 |year=2024 |doi=10.3393/ac.2024.00444.0063 |pmc=11375233}}</ref>
+
+==Research==
+
+Khan's doctoral and subsequent research has focused on minimally invasive colorectal surgery, including laparoscopic and robotic approaches to colorectal cancer, surgical outcomes and training.<ref name="Portsmouth-thesis"/>
+
+He has co-authored research on robotic colorectal surgery, including studies of robotic total mesorectal excision and robotic complete mesocolic excision.<ref name="robotic-TME">{{cite web |title=Early experience of undertaking robotic assisted total mesorectal excision in rectal resections, avoiding a diverting stoma: key eHancement of the anastomosis for no stoma technique — A case series |url=https://researchportal.port.ac.uk/en/publications/early-experience-of-undertaking-robotic-assisted-total-mesorectal/ |website=University of Portsmouth Research Portal |access-date=3 October 2026}}</ref>
+
+In 2024, Khan co-authored a review of robotic colorectal surgery training that described the Portsmouth training pathway and its development since 2015.<ref name="robotic-training"/>
+
+In 2025, Khan was a co-author of an Association of Coloproctology of Great Britain and Ireland position statement concerning robotic-assisted colorectal surgical training.<ref name="ACPGBI-training">{{cite journal |last1=Evans |first1=Charles |last2=Shakir |first2=Taner |last3=El-Sayed |first3=Charlotte |last4=Miskovic |first4=Danilo |last5=Khan |first5=Jim |title=ACPGBI position statement on robotic-assisted colorectal surgical training |journal=Colorectal Disease |year=2025 |doi=10.1111/codi.70161}}</ref>
+
+In 2026, Khan was a co-author of an ACPGBI position statement on standard high-quality right hemicolectomy and complete mesocolic excision for right-sided colon cancer.<ref name="ACPGBI-CME">{{cite journal |last1=Mason |first1=J. D. |last2=Khan |first2=J. S. |last3=Ahmed |first3=S. |last4=Coyne |first4=P. |last5=Read |first5=J. W. |last6=Bundred |first6=J. |last7=Buczacki |first7=S. J. A. |last8=Harikrishnan |first8=A. |last9=Cunningham |first9=C. |title=ACPGBI position statement on the role of standard high-quality right hemicolectomy and complete mesocolic excision in right-sided colon cancer |journal=Colorectal Disease |volume=28 |issue=5 |pages=e70495 |year=2026 |doi=10.1111/codi.70495}}</ref>
+
+==ACPGBI presidency==
+
+Khan became President of the Association of Coloproctology of Great Britain and Ireland in 2026. The ACPGBI executive listing for 2026–27 identifies him as President.<ref name="ACPGBI-executive"/>
+
+He had previously served as President-Elect during the preceding 2025–26 term.<ref>{{cite web |title=Executive Members 2025–2026 |url=https://www.acpgbi.org.uk/executive_test.aspx |website=Association of Coloproctology of Great Britain and Ireland |access-date=3 October 2026}}</ref>
+
+In his inaugural message as ACPGBI President, Khan identified research, innovation, education, mentorship, robotic training and international collaboration among the areas he intended to emphasise during his presidency.<ref>{{cite web |title=Message from ACPGBI's President |url=https://www.acpgbi.org.uk/about/message_from_acpgbis_president.aspx |website=Association of Coloproctology of Great Britain and Ireland |access-date=3 October 2026}}</ref>
+
+==Selected publications==
+
+* Piozzi, Guglielmo Niccolò; Subramaniam, Selvam; Ronconi Di Giuseppe, Danilo; Duhoky, Rauand; Khan, Jim S. ''Robotic colorectal surgery training: Portsmouth perspective''. ''Annals of Coloproctology''. 2024;40(4):350–362. doi:10.3393/ac.2024.00444.0063.<ref name="robotic-training"/>
+* Waqas, Ahmad; Mykoniatis, Ioannis; Sidiqi, Najaf; Ahmed, Anwar; Stefan, Samuel; Naqvi, Syed; Harper, Mick; Khan, Jim. ''Early experience of undertaking robotic assisted total mesorectal excision in rectal resections, avoiding a diverting stoma: key eHancement of the anastomosis for no stoma technique — A case series''. ''Surgical Innovation''. 2023.<ref name="robotic-TME"/>
+* Siddiqi, Najaf; Stefan, Samuel; Jootun, Ravish; Mykoniatis, Ioannis; Flashman, Karen; Beable, Richard; David, Gerald; Khan, Jim. ''Robotic Complete Mesocolic Excision (CME) is a safe and feasible option for right colonic cancers: short and midterm results from a single-centre experience''. ''Surgical Endoscopy''. 2021.<ref>{{cite journal |last1=Siddiqi |first1=Najaf |last2=Stefan |first2=Samuel |last3=Jootun |first3=Ravish |last4=Mykoniatis |first4=Ioannis |last5=Flashman |first5=Karen |last6=Beable |first6=Richard |last7=David |first7=Gerald |last8=Khan |first8=Jim |title=Robotic Complete Mesocolic Excision (CME) is a safe and feasible option for right colonic cancers: short and midterm results from a single-centre experience |journal=Surgical Endoscopy |year=2021 |doi=10.1007/s00464-020-08194-z}}</ref>
+
+==References==
+{{reflist}}
+
+==External links==
+
+* [https://www.acpgbi.org.uk/about/executive/executives.aspx ACPGBI Executive Members]
+* [https://researchportal.port.ac.uk/en/studentTheses/minimal-access-surgery-in-colorectal-disease/ University of Portsmouth Research Portal – Minimal access surgery in colorectal disease]
+* [https://www.acpgbi.org.uk/patients/surgeons/7be69d91-19e5-44a1-b8ea-159fdb83621c ACPGBI – Prof Jim Khan]</nowiki>{{hidden end}} <!--Comment automatically added by the Submission Wizard--> [[User:Fasterbetterstronger2026|Fasterbetterstronger2026]] ([[User talk:Fasterbetterstronger2026|talk]]) 21:07, 3 October 2026 (UTC)}}
+
+----
+
+{{Short description|British colorectal surgeon and academic}}
+{{Draft topics|biography|northern-europe|stem}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->'''Jim Khan''' is a British consultant colorectal surgeon and academic. He is Professor of Surgery at the [[University of Portsmouth]] and a consultant colorectal surgeon at [[Portsmouth Hospitals University NHS Trust]]. His clinical and academic work includes colorectal cancer surgery, laparoscopic surgery, robotic surgery and surgical education.<ref name="ACPGBI-profile">{{cite web |title=Prof Jim Khan |url=https://www.acpgbi.org.uk/patients/surgeons/7be69d91-19e5-44a1-b8ea-159fdb83621c/ |access-date=3 October 2026 |website=Association of Coloproctology of Great Britain and Ireland}}</ref> In 2026 he became President of the [[Association of Coloproctology of Great Britain and Ireland]] (ACPGBI).<ref name="ACPGBI-executive">{{cite web |title=Our Executives |url=https://www.acpgbi.org.uk/about/executive/executives.aspx |access-date=3 October 2026 |website=Association of Coloproctology of Great Britain and Ireland}}</ref>
+
+== Education and training ==
+Khan qualified in medicine in 1996 and subsequently specialised in general surgery. He completed specialist registrar training in colorectal surgery in Wessex and became a Fellow of the [[Royal College of Physicians and Surgeons of Glasgow]] in 2002.<ref name="ACPGBI-profile" />
+
+His specialist colorectal training included the UK National Laparoscopic Fellowship at Colchester, where he undertook advanced laparoscopic pelvic surgery. He subsequently undertook a travelling clinical fellowship at the [[Mayo Clinic]] in Rochester, Minnesota, and further robotic surgery training in South Korea.<ref name="ACPGBI-profile" />
+
+Khan completed a doctoral degree at the University of Portsmouth. His 2017 doctoral thesis, ''Minimal access surgery in colorectal disease'', examined research into minimally invasive colorectal surgery, including laparoscopic and robotic surgery, surgical outcomes and surgical training.<ref name="Portsmouth-thesis">{{cite web |date=February 2017 |title=Minimal access surgery in colorectal disease |url=https://researchportal.port.ac.uk/en/studentTheses/minimal-access-surgery-in-colorectal-disease/ |access-date=3 October 2026 |website=University of Portsmouth Research Portal}}</ref>
+
+== Clinical and academic career ==
+Khan is a consultant colorectal surgeon at Portsmouth Hospitals University NHS Trust and Professor of Surgery at the University of Portsmouth.<ref name="ACPGBI-executive" /><ref name="Portsmouth-academic">{{cite web |date=April 2026 |title=Clinical Academic Research Lead Appointments |url=https://www.port.ac.uk/news-events-and-blogs/blogs/research-culture/clinical-academic-research-lead-appointments |access-date=3 October 2026 |website=University of Portsmouth}}</ref>
+
+His clinical interests include colorectal cancer, laparoscopic surgery, robotic surgery and complex colorectal procedures.<ref name="ACPGBI-profile" />
+
+Khan has been involved in surgical education and training in minimally invasive colorectal surgery. He has served as a national trainer for laparoscopic colorectal surgery and as a trainer in robotic surgery.<ref name="ACPGBI-profile" />
+
+A 2024 review co-authored by Khan described the robotic colorectal surgery training programme at Portsmouth Hospitals University NHS Trust. The authors described a stepwise model incorporating theoretical knowledge, observation, simulation, laboratory training, supervised procedures and proctoring.<ref name="robotic-training">{{cite journal |last1=Piozzi |first1=Guglielmo Niccolò |last2=Subramaniam |first2=Selvam |last3=Ronconi Di Giuseppe |first3=Danilo |last4=Duhoky |first4=Rauand |last5=Khan |first5=Jim S. |year=2024 |title=Robotic colorectal surgery training: Portsmouth perspective |journal=Annals of Coloproctology |volume=40 |issue=4 |pages=350–362 |doi=10.3393/ac.2024.00444.0063 |pmc=11375233}}</ref>
+
+== Research ==
+Khan's doctoral and subsequent research has focused on minimally invasive colorectal surgery, including laparoscopic and robotic approaches to colorectal cancer, surgical outcomes and training.<ref name="Portsmouth-thesis" />
+
+He has co-authored research on robotic colorectal surgery, including studies of robotic total mesorectal excision and robotic complete mesocolic excision.<ref name="robotic-TME">{{cite web |title=Early experience of undertaking robotic assisted total mesorectal excision in rectal resections, avoiding a diverting stoma: key eHancement of the anastomosis for no stoma technique — A case series |url=https://researchportal.port.ac.uk/en/publications/early-experience-of-undertaking-robotic-assisted-total-mesorectal/ |access-date=3 October 2026 |website=University of Portsmouth Research Portal}}</ref>
+
+In 2024, Khan co-authored a review of robotic colorectal surgery training that described the Portsmouth training pathway and its development since 2015.<ref name="robotic-training" />
+
+In 2025, Khan was a co-author of an Association of Coloproctology of Great Britain and Ireland position statement concerning robotic-assisted colorectal surgical training.<ref name="ACPGBI-training">{{cite journal |last1=Evans |first1=Charles |last2=Shakir |first2=Taner |last3=El-Sayed |first3=Charlotte |last4=Miskovic |first4=Danilo |last5=Khan |first5=Jim |year=2025 |title=ACPGBI position statement on robotic-assisted colorectal surgical training |journal=Colorectal Disease |doi=10.1111/codi.70161}}</ref>
+
+In 2026, Khan was a co-author of an ACPGBI position statement on standard high-quality right hemicolectomy and complete mesocolic excision for right-sided colon cancer.<ref name="ACPGBI-CME">{{cite journal |last1=Mason |first1=J. D. |last2=Khan |first2=J. S. |last3=Ahmed |first3=S. |last4=Coyne |first4=P. |last5=Read |first5=J. W. |last6=Bundred |first6=J. |last7=Buczacki |first7=S. J. A. |last8=Harikrishnan |first8=A. |last9=Cunningham |first9=C. |year=2026 |title=ACPGBI position statement on the role of standard high-quality right hemicolectomy and complete mesocolic excision in right-sided colon cancer |journal=Colorectal Disease |volume=28 |doi=10.1111/codi.70495}}</ref>
+
+== ACPGBI presidency ==
+Khan became President of the Association of Coloproctology of Great Britain and Ireland in 2026. The ACPGBI executive listing for 2026–27 identifies him as President.<ref name="ACPGBI-executive" />
+
+He had previously served as President-Elect during the preceding 2025–26 term.<ref>{{cite web |title=Executive Members 2025–2026 |url=https://www.acpgbi.org.uk/executive_test.aspx |access-date=3 October 2026 |website=Association of Coloproctology of Great Britain and Ireland}}</ref>
+
+In his inaugural message as ACPGBI President, Khan identified research, innovation, education, mentorship, robotic training and international collaboration among the areas he intended to emphasise during his presidency.<ref>{{cite web |title=Message from ACPGBI's President |url=https://www.acpgbi.org.uk/about/message_from_acpgbis_president.aspx |access-date=3 October 2026 |website=Association of Coloproctology of Great Britain and Ireland}}</ref>
+
+== Selected publications ==
+
+* Piozzi, Guglielmo Niccolò; Subramaniam, Selvam; Ronconi Di Giuseppe, Danilo; Duhoky, Rauand; Khan, Jim S. ''Robotic colorectal surgery training: Portsmouth perspective''. ''Annals of Coloproctology''. 2024;40(4):350–362. doi:10.3393/ac.2024.00444.0063.<ref name="robotic-training" />
+* Waqas, Ahmad; Mykoniatis, Ioannis; Sidiqi, Najaf; Ahmed, Anwar; Naqvi, Syed; Harper, Mick; Khan, Jim. ''Early experience of undertaking robotic assisted total mesorectal excision in rectal resections, avoiding a diverting stoma: key eHancement of the anastomosis for no stoma technique — A case series''. ''Surgical Innovation''. 2023.<ref name="robotic-TME" />
+* Siddiqi, Najaf; Jootun, Ravish; Mykoniatis, Ioannis; Flashman, Karen; Beable, Richard; David, Gerald; Khan, Jim. ''Robotic Complete Mesocolic Excision (CME) is a safe and feasible option for right colonic cancers: short and midterm results from a single-centre experience''. ''Surgical Endoscopy''. 2021.<ref>{{cite journal |last1=Siddiqi |first1=Najaf |last3=Jootun |first3=Ravish |last4=Mykoniatis |first4=Ioannis |last5=Flashman |first5=Karen |last6=Beable |first6=Richard |last7=David |first7=Gerald |last8=Khan |first8=Jim |year=2021 |title=Robotic Complete Mesocolic Excision (CME) is a safe and feasible option for right colonic cancers: short and midterm results from a single-centre experience |journal=Surgical Endoscopy |doi=10.1007/s00464-020-08194-z|last2=Stefan|first2=Samuel}}</ref>
+
+== References ==
+{{reflist}}
+
+== External links ==
+
+* [https://www.acpgbi.org.uk/about/executive/executives.aspx ACPGBI Executive Members]
+* [https://researchportal.port.ac.uk/en/studentTheses/minimal-access-surgery-in-colorectal-disease/ University of Portsmouth Research Portal – Minimal access surgery in colorectal disease]
+* [https://www.acpgbi.org.uk/patients/surgeons/7be69d91-19e5-44a1-b8ea-159fdb83621c ACPGBI – Prof Jim Khan]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

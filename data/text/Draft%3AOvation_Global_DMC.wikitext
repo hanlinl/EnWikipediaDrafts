@@ -1,0 +1,38 @@
+{{AfC submission|d|ai|u=Nnacho|ns=118|decliner=MSK|declinets=20261106173544|ts=20261106153224}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiI used ChatGPT to review an existing draft, revise its opening paragraph, and correct the Wikipedia markup. It helped remove a generic citation and a duplicate References section, and fix the website field in the infobox.
+
+Relevant excerpts from the conversation:
+I used ChatGPT to review an existing draft. It suggested a revised opening paragraph and provided a complete copy of the draft in wikitext, with a duplicate company name, a generic citation, and a duplicate References section removed. It also helped correct the website parameter in the infobox after I checked the preview.
+</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Nnacho|Nnacho]] ([[User talk:Nnacho|talk]]) 15:32, 6 November 2026 (UTC)}}
+
+----
+
+{{Short description|Global destination management company}}
+{{Draft topics|business-and-economics}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Use British English|date=June 2026}}
+
+{{Infobox company
+| name          = Ovation Global DMC
+| industry      = [[Destination management company|Destination management]]; [[MICE (event)|MICE]]
+| website       = {{URL|ovationdmc.com}}
+}}
+
+
+==History==
+The company originated as Ovation Group in [[Republic of Ireland|Ireland]].<ref name="confnews">{{cite news |title=Aoife Delaney steps up, Ovation Group founders to move on from MCI |work=Conference News |date=2013 |url=https://www.conference-news.co.uk/news/aoife-delaney-steps-ovation-group-founders-move-mci/}}</ref><ref name="mc-leave">{{cite news |title=Gilligan, Delaney to Leave Ovation Global DMC |work=Meetings & Conventions |date=2013 |url=https://www.meetings-conventions.com/News/Destination-Management/Gilligan-Delaney-to-Leave-Ovation-Global-DMC}}</ref> In 2007 it was acquired by [[MCI Group]].<ref name="mc-merge">{{cite news |title=Incentive Newsline: Ovation Merges With MCI Group |work=Meetings & Conventions |date=2007 |url=https://www.meetings-conventions.com/News/Incentives/Incentive-Newsline-Ovation-Merges-With-MCI-Group}}</ref> The original founders left the company at the end of 2013 to pursue other roles in the events industry.<ref name="mc-leave" /><ref name="confnews" />
+
+
+==Operations==
+Ovation Global DMC operates through a network of owned offices and strategic partner firms across Europe, the Middle East, Africa, Asia and the Americas.<ref name="skift">{{cite web |title=A Closer Look at 8 Mega-DMCs |work=Skift Meetings |date=2025 |url=https://meetings.skift.com/2025/12/11/a-closer-look-at-8-mega-dmcs/}}</ref>
+
+
+==References==
+{{Reflist|30em}}
+
+[[:Category:Event management companies]]
+[[:Category:Tourism companies of Ireland]]

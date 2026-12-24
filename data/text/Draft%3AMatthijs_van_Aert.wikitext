@@ -1,0 +1,44 @@
+{{AfC submission|d|ai|u=MatthijsvA|ns=118|decliner=Gurkubondinn|declinets=20261004135555|ts=20261004131351}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Gemini to make the text easyer to read</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:MatthijsvA|MatthijsvA]] ([[User talk:MatthijsvA|talk]]) 13:13, 4 October 2026 (UTC)}}
+
+----
+
+{{Short description|Person Belgium}}
+{{Draft topics|technology|sports|biography}}
+{{AfC topic|blp}}
+
+= Matthijs van Aert =
+'''Matthijs van Aert''' (3 december 2010) is een Belgische scholier, maker en programmeur afkomstig uit Kalmthout. Hij staat bekend om zijn brede scala aan technische en sportieve interesses, robotica kyokushin karate en slagwerk
+
+== Biografie en opleiding ==
+Matthijs groeide op in [[Kalmthout]]. Na zijn lagere school startte hij zijn middelbare opleiding aan Gitok Bovenbouw in de richting Natuurwetenschappen, waarna hij doorstroomde naar de studierichting Wetenschappen-Wiskunde. Naast zijn schoolloopbaan is hij actief binnen diverse sport-, muziek- en tech-communities.
+
+== Sport ==
+
+=== Karate ===
+Matthijs begon op jonge leeftijd met '''[[Kyokushin Karate|kyokushin karate]]''' en nam deel aan diverse wedstrijden in zowel ''kumite'' (gevecht) als ''kata'' (schijngevecht).
+
+* '''Successen:''' Hij behaalde onder andere de eerste plaats op de ''Asahi-cup Belgian Championship'', een prestatie waarvoor hij werd gehuldigd tijdens de jaarlijkse Kalmthoutse sportkampioenenhuldiging.
+* '''Wedstrijdervaring:''' Naast zijn overwinningen kende zijn wedstrijdcarrière ook sportieve tegenslagen; zo liep hij tijdens een kumite-toernooi door omstreden beslissingen een podiumplaats mis.
+
+=== Turnen ===
+In zijn kinderjaren was Matthijs daarnaast actief in de gymnastiek. Door een toenemende drukte en de combinatie met zijn vele andere hobby's heeft hij deze sport op latere leeftijd stopgezet.
+
+== Muziek ==
+In 2023 startte Matthijs zijn muzikale opleiding bij '''Muzarto''', waar hij zich toelegde op klassiek slagwerk. Twee jaar later begon hij als gastmuzikant mee te spelen bij het harmonieorkest '''[[Vlijt & Eendracht]]''', waarvan hij inmiddels vast lid is geworden.
+
+== Technische projecten en programmeren ==
+
+=== CoderDojo en Python ===
+Van jongs af aan toonde Matthijs een sterke interesse in technologie. Hij was onder meer een vast lid van '''[[CoderDojo]]''', waar hij zijn eerste programmeerstappen zette.
+
+* '''Scratch:''' Al op jonge leeftijd blonk hij uit in de programmeertaal [[Scratch (programming language)|Scratch]]. Zijn vaardigheid leverde hem destijds een treffende opmerking van zijn leerkracht op: ''"Verdorie, Matthijs. Als ik dit zie, dan moet jij mij bijles komen geven in Scratch."''
+* '''Python:''' Later leerde hij zichzelf volledig zelfstandig de programmeertaal [[Python (programming language)|Python]] aan, een vaardigheid die later ook op school aan bod kwam.
+
+=== Sonja (Spraakassistent) ===
+Een van zijn opvallende softwareprojecten is '''Sonja''', een zelfgebouwde, slimme spraakassistent. Het systeem is opgebouwd rondom een [[ESP32]]-S3 Mini-microcontroller en maakt gebruik van gekoppelde [[API|API's]], een microfoon en een luidspreker om opdrachten uit te voeren.
+
+=== Robotarm en Fusion 360 ===
+Matthijs leerde zichzelf werken met het 3D-ontwerpprogramma ''[[Autodesk Fusion|Autodesk Fusion 360]]''. Hiermee ontwierp en optimaliseerde hij een bestaande ''[[compound gearbox]]'' (reductiekast) om deze een stuk compacter te maken voor de aansturing van vier [[NEMA 17 stepper motor|NEMA 17]] stappenmotoren ten behoeve van een zelfontworpen robotarm, een project dat zich in een doorlopende ontwikkelingsfase bevindt.
+<!-- EDIT BELOW THIS LINE -->

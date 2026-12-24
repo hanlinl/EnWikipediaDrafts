@@ -1,0 +1,69 @@
+{{Short description|Spanish mathematician, director of ICMAT}}
+{{Draft topics|biography|stem}}
+{{AfC topic|blp}}
+{{AfC submission|||ts=20261211100101|u=~2026-64451-96|ns=118}}
+{{AfC submission|d|prof|u=~2026-64451-96|ns=118|decliner=Sulfurboy|declinets=20261210203841|ts=20261210192557}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Ludox737|ns=118|decliner=S0091|declinets=20261210171237|small=yes|ts=20261210170509}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Reviewers - see history for additional comments by submitter. [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 19:29, 10 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used AI to find the references and to correct my broken English</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Ludox737|Ludox737]] ([[User talk:Ludox737|talk]]) 17:05, 10 December 2026 (UTC)}}
+
+----
+
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox scientist
+| name              = Javier Aramayona
+| birth_name        = Javier Aramayona Delgado
+| birth_date        = {{birth year and age|1978}}
+| birth_place       = [[Madrid]], Spain
+| nationality       = Spanish
+| fields            = [[Geometric group theory]], [[low-dimensional topology]]
+| workplaces        = [[Spanish National Research Council]] (CSIC)<br />Director of [[Instituto de Ciencias Matemáticas]] (ICMAT), 2022 - ongoing (2026)
+| alma_mater        = [[Complutense University of Madrid]]<br />[[University of Southampton]] (PhD)
+| thesis_title      = The coarse geometry of Teichmüller space
+| thesis_year       = 2005
+| doctoral_advisor  = [[Brian Bowditch]]
+| website           = {{URL|https://www.javieraramayona.org}}
+| Position          = Director of [[Instituto de Ciencias Matemáticas]] (ICMAT), 2022-ongoing
+}}
+
+'''Javier Aramayona''' is a Spanish [[mathematician]] working in [[geometric group theory]] and [[low-dimensional topology]], with a focus on mapping class groups<ref name="injections2">{{cite journal |last1=Aramayona |first1=J. |last2=Leininger |first2=C. J. |last3=Souto |first3=J. |year=2009 |title=Injections of mapping class groups |journal=Geometry & Topology |volume=13}}</ref> <ref name="homomorphisms2">{{cite journal |last1=Aramayona |first1=J. |last2=Souto |first2=J. |year=2012 |title=Homomorphisms between mapping class groups |journal=Geometry & Topology |volume=16}}</ref> <ref name="pants2">{{cite journal |last1=Aramayona |first1=J. |year=2010 |title=Simplicial embeddings between pants graphs |journal=Geometriae Dedicata |volume=144}}</ref>, significantly those of infinite type. <ref name="cantor2">{{cite journal |last1=Aramayona |first1=J. |last2=Bux |first2=K.-U. |last3=Flechsig |first3=J. |last4=Petrosyan |first4=N. |last5=Wu |first5=X. |year=2024 |title=Asymptotic mapping class groups of Cantor manifolds and their finiteness properties |journal=Revista Matemática Iberoamericana |volume=40 |issue=6 |pages=2003–2072}}</ref> <ref name="houghton2">{{cite journal |last1=Aramayona |first1=J. |last2=Bux |first2=K.-U. |last3=Kim |first3=H. |last4=Leininger |first4=C. J. |year=2024 |title=Surface Houghton groups |journal=Mathematische Annalen |volume=389 |issue=4 |pages=4301–4318}}</ref> He is a researcher at the [[Consejo Superior de Investigaciones Científicas]] (CSIC), and director of the [[Instituto de Ciencias Matemáticas]] (ICMAT) since 2022.<ref name="director2">{{cite web |date=15 November 2022 |title=Javier Aramayona, nuevo director del ICMAT |url=https://www.icmat.es/es/actualidad/np-15-11-22/ |access-date= |publisher=Instituto de Ciencias Matemáticas |language=es}}</ref>
+
+== Education ==
+Aramayona did his undergraduate studies at the [[Universidad Complutense de Madrid]], earning a degree in mathematics in 2001. He went on to pursue a PhD in mathematics at the [[University of Southampton]], which he completed in 2005. His dissertation, ''The coarse geometry of Teichmüller space'', was supervised by [[Brian Bowditch]].<ref name="mgp2">{{cite web |title=Javier Aramayona |url=https://www.mathgenealogy.org/id.php?id=88881 |access-date= |work=[[Mathematics Genealogy Project]]}}</ref>
+
+== Career ==
+He held postdoctoral positions at the [[University of Warwick]], [[Aix-Marseille University]], the [[Simons Laufer Mathematical Sciences Institute|Mathematical Sciences Research Institute]] (MSRI) in Berkeley and the [[University of Illinois Urbana-Champaign]]. Subsequently, he held permanent positions at the [[University of Galway|National University of Ireland, Galway]] (2008-2013), as a lecturer; and at the [[Paul Sabatier University|Université Paul Sabatier]] in Toulouse (2013-2015), as a ''[[Academic ranks in France|maître de conférences]].'' In 2015 he took up a Ramón y Cajal fellowship<ref>{{cite web |date=2014-09-23 |title=Propuesta de Resolución Definitiva de la convocatoria 2013 del Subprograma Ramón y Cajal del Ministerio de Economía y Competitividad |url=https://www.aei.gob.es/sites/default/files/stfls/eSede/Ficheros/2014/PROPUESTA_RESOLUCION_DEFINITIVA_I_RYC_2013.pdf |access-date=2026-12-11 |publisher=Ministerio de Economía y Competitividad |page=4 |language=es |format=PDF}}</ref> at the [[Universidad Autonoma de Madrid]] in 2015. In 2020 he joined the CSIC as ''científico titular'', attached to ICMAT, and in 2026 he was promoted to ''investigador científico''.<ref name="boe-ct2">{{cite web |date=7 July 2020 |title=BOE-A-2020-7393 |url=https://www.boe.es/boe/dias/2020/07/07/pdfs/BOE-A-2020-7393.pdf |access-date= |work=[[Boletín Oficial del Estado]] |language=es}}</ref><ref name="boe-ic2">{{cite web |date=4 June 2026 |title=BOE-A-2026-11963 |url=https://www.boe.es/boe/dias/2026/06/04/pdfs/BOE-A-2026-11963.pdf |access-date= |work=[[Boletín Oficial del Estado]] |language=es}}</ref> At the ICMAT, he has been serving as director since 2022. <ref name="organigrama2">{{cite web |title=Equipo directivo |url=https://www.icmat.es/es/estructura/equipo-directivo/ |access-date= |publisher=Instituto de Ciencias Matemáticas |language=es}}</ref> <ref name="elpais2">{{cite news |date=14 March 2025 |title=El CSIC busca los mayores talentos matemáticos para guiarlos en la búsqueda de la excelencia |url=https://elpais.com/educacion/2025-03-14/el-csic-busca-los-mayores-talentos-matematicos-para-guiarlos-en-la-busqueda-de-la-excelencia.html |access-date= |work=[[El País]] |language=es}}</ref> Since 2024 he has been vice-chair of ERCOM (European Research Centres on Mathematics)<ref>{{cite web |date=2024-09-27 |title=Entrevista con Javier Aramayona, director del ICMAT |url=https://rsme.es/entrevista-con-javier-aramayona-director-del-icmat/ |access-date=2026-12-11 |website=Real Sociedad Matemática Española |language=es}}</ref><ref name="ercom2">{{cite web |title=ERCOM |url=https://ercom.org/index.html |access-date= |publisher=European Research Centres on Mathematics}}</ref><ref name="ercom-icmat2">{{cite web |date=30 August 2024 |title=Javier Aramayona (ICMAT-CSIC), nuevo vicepresidente del ERCOM |url=https://www.icmat.es/es/actualidad/30-08-24/ |access-date= |publisher=Instituto de Ciencias Matemáticas |language=es}}</ref>, and since February 2026 he has been first vice-president of the SOMMa Alliance. <ref>{{cite magazine |date=2026-03-06 |title=Javier Aramayona, nuevo vicepresidente primero de la Alianza SOMMa |url=https://rsme.es/wp-content/uploads/2026/03/Boletin_925.pdf |access-date=2026-12-11 |magazine=Boletín de la Real Sociedad Matemática Española |page=6 |language=es |format=PDF |issue=925}}</ref><ref name="somma2">{{cite web |title=About |url=https://somma.es/about/ |access-date= |publisher=SOMMa Alliance}}</ref><ref name="somma-icmat2">{{cite web |date=3 March 2026 |title=Javier Aramayona, nuevo vicepresidente primero de la Alianza SOMMa |url=https://www.icmat.es/es/actualidad/03-03-26/ |access-date= |publisher=Instituto de Ciencias Matemáticas |language=es}}</ref>
+
+== Selected publications ==
+* {{cite journal |last1=Aramayona |first1=J. |last2=Leininger |first2=C. J. |last3=Souto |first3=J. |year=2009 |title=Injections of mapping class groups |journal=[[Geometry & Topology]] |volume=13 }}
+* {{cite journal |last1=Aramayona |first1=J. |year=2010 |title=Simplicial embeddings between pants graphs |journal=[[Geometriae Dedicata]] |volume=144 }}
+* {{cite journal |last1=Aramayona |first1=J. |last2=Souto |first2=J. |year=2012 |title=Homomorphisms between mapping class groups |journal=[[Geometry & Topology]] |volume=16 }}
+* {{cite journal |last1=Aramayona |first1=J. |last2=Martínez-Pérez |first2=C. |year=2014 |title=The proper geometric dimension of the mapping class group |journal=[[Algebraic & Geometric Topology]] |volume=14 }}
+* {{cite journal |last1=Aramayona |first1=J. |last2=Bux |first2=K.-U. |last3=Flechsig |first3=J. |last4=Petrosyan |first4=N. |last5=Wu |first5=X. |year=2024 |title=Asymptotic mapping class groups of Cantor manifolds and their finiteness properties |journal=[[Revista Matemática Iberoamericana]] |volume=40 |issue=6 |pages=2003–2072 }}
+* {{cite journal |last1=Aramayona |first1=J. |last2=Bux |first2=K.-U. |last3=Kim |first3=H. |last4=Leininger |first4=C. J. |year=2024 |title=Surface Houghton groups |journal=[[Mathematische Annalen]] |volume=389 |issue=4 |pages=4301–4318 }}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+
+== External links ==
+* {{Official website|https://www.javieraramayona.org}}
+* [https://www.icmat.es Instituto de Ciencias Matemáticas (ICMAT)]
+* {{ORCID|0000-0001-6529-3922}}
+* {{MathGenealogy|id=88881}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Aramayona, Javier}}
+[[:Category:1978 births]]
+[[:Category:Living people]]
+[[:Category:Scientists from Madrid]]
+[[:Category:21st-century Spanish mathematicians]]
+[[:Category:Group theorists]]
+[[:Category:Topologists]]
+[[:Category:Complutense University of Madrid alumni]]
+[[:Category:Alumni of the University of Southampton]]

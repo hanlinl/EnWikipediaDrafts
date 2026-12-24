@@ -1,0 +1,69 @@
+{{AfC submission|d|ai|u=StemCellScholar|ns=118|decliner=Jishara|declinets=20260930212552|ts=20260930201211}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=You're clearly notable as a distinguished professor at a notable institution. However, your use of AI appears to have gone beyond the limits - research of sources is fine as long as you verify their content yourself, and citation formatting might be "minor copyediting", which is permitted with human review, but using AI to draft and edit is well beyond the limits of [[WP:NOLLM]]. I'd recommend you remove all AI-written text and write it in your own words based only on the sources before resubmitting. Remember, we don't really mind grammar/spelling/similar mistakes - that can be fixed, and there are people on wikipedia who dedicate most of their time to fixing those errors. We do, however, have a ban on LLM-generated text, even if it's human reviewed. [[User:Jishara|Jishara (please ping upon response)]] ([[User talk:Jishara|talk]]) 21:25, 30 September 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help draft and edit the English text, organize the article, identify potential sources, and format citations in Wikipedia markup. I reviewed the resulting draft and disclosed on the talk page that I am the subject of the article.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:StemCellScholar|StemCellScholar]] ([[User talk:StemCellScholar|talk]]) 20:12, 30 September 2026 (UTC)}}
+
+----
+
+{{Short description|Japanese stem cell biologist and physician-scientist}}
+{{Draft topics|biography|biology}}
+{{AfC topic|blp}}
+
+'''Hiromitsu Nakauchi''' (Japanese: 中内 啓光) is a Japanese physician-scientist and stem cell biologist. He is a professor of genetics at [[Stanford University School of Medicine]] and a distinguished university professor at the [[Institute of Science Tokyo]]. His research has focused on [[hematopoietic stem cell]] biology, regenerative medicine, and the generation of organs from pluripotent stem cells through interspecies [[blastocyst complementation]].<ref name="StanfordBio">{{cite web |title=Hiromitsu (Hiro) Nakauchi |url=https://med.stanford.edu/profiles/hiromitsu-nakauchi |website=Stanford Medicine |publisher=Stanford University |access-date=30 September 2026}}</ref>
+
+== Education and academic career ==
+
+Nakauchi received his M.D. from [[Yokohama City University]] School of Medicine and a Ph.D. in immunology from the [[University of Tokyo]] Graduate School of Medicine. He subsequently conducted postdoctoral research in the laboratory of [[Leonard Herzenberg]] at Stanford University, where he worked on the molecular biology of immune cells.<ref name="StanfordBio"/>
+
+After returning to Japan, Nakauchi worked at [[RIKEN]], where he began research on hematopoietic stem cells. In 1994, he became professor of immunology at the [[University of Tsukuba]]. He moved to the Institute of Medical Science at the University of Tokyo in 2002 as professor of stem cell therapy, and in 2008 became director of its Center for Stem Cell Biology and Regenerative Medicine.<ref name="StanfordBio"/>
+
+In 2014, Nakauchi joined the faculty of Stanford University School of Medicine as professor of genetics. He has also held academic appointments in Japan and is a distinguished university professor at the Institute of Science Tokyo.<ref name="StanfordBio"/>
+
+== Research ==
+
+=== Hematopoietic stem cells ===
+
+A major focus of Nakauchi's research has been the isolation and functional characterization of hematopoietic stem cells (HSCs). In 1996, Nakauchi and colleagues reported in ''[[Science (journal)|Science]]'' that transplantation of a single purified mouse hematopoietic stem cell could produce long-term reconstitution of the lymphohematopoietic system, enabling analysis of the self-renewal and multilineage differentiation of individual HSCs.<ref>{{cite journal |last1=Osawa |first1=Masatake |last2=Hanada |first2=Ken-ichi |last3=Hamada |first3=Hirofumi |last4=Nakauchi |first4=Hiromitsu |title=Long-term lymphohematopoietic reconstitution by a single CD34-low/negative hematopoietic stem cell |journal=Science |volume=273 |issue=5272 |pages=242–245 |year=1996 |doi=10.1126/science.273.5272.242 |pmid=8662508}}</ref>
+
+Nakauchi and collaborators subsequently studied HSC self-renewal, aging, transplantation, and ex vivo expansion. In 2019, they reported a defined, albumin-free culture system that enabled long-term expansion of functional mouse HSCs. HSCs expanded using the system were capable of engrafting in mice without conventional pre-transplantation conditioning.<ref>{{cite journal |last1=Wilkinson |first1=Adam C. |last2=Ishida |first2=Reiko |last3=Kikuchi |first3=Misako |title=Long-term ex vivo haematopoietic-stem-cell expansion allows nonconditioned transplantation |journal=Nature |volume=571 |pages=117–121 |year=2019 |doi=10.1038/s41586-019-1244-x |pmid=31142833}}</ref>
+
+In 2023, Nakauchi and colleagues described a chemically defined culture system for long-term ex vivo expansion of human hematopoietic stem cells in which exogenous cytokines and albumin were replaced by chemical agonists and a synthetic polymer.<ref>{{cite journal |last1=Sakurai |first1=Masatoshi |last2=Ishitsuka |first2=Kantaro |last3=Ito |first3=Ryoji |title=Chemically defined cytokine-free expansion of human haematopoietic stem cells |journal=Nature |volume=615 |pages=127–133 |year=2023 |doi=10.1038/s41586-023-05739-9 |pmid=36813966}}</ref>
+
+His research has also examined alternatives to conventional conditioning for hematopoietic stem-cell transplantation. A 2016 study found that dietary depletion of the amino acid valine depleted hematopoietic stem cells in mice and permitted transplantation without irradiation or chemotherapy<ref>{{cite journal |last1=Taya |first1=Yuki |last2=Ota |first2=Yasunori |last3=Wilkinson |first3=Adam C. |title=Depleting dietary valine permits nonmyeloablative mouse hematopoietic stem cell transplantation |journal=Science |volume=354 |issue=6316 |pages=1152–1155 |year=2016 |doi=10.1126/science.aag3145 |pmid=27934766}}</ref> The research was independently reported by ''Scientific American'', which discussed its potential implications for reducing the toxicity associated with bone-marrow transplantation.<ref>{{cite magazine |last=Weintraub |first=Karen |title=Could Diet Change Help Treat Blood Cancer or Transplant Patients? |magazine=Scientific American |date=20 October 2016 |url=https://www.scientificamerican.com/article/could-diet-change-help-treat-blood-cancer-or-transplant-patients/}}</ref>
+
+=== Interspecies organogenesis ===
+
+Nakauchi has also studied the generation of organs from pluripotent stem cells using blastocyst complementation. In 2010, his group reported in ''[[Cell (journal)|Cell]]'' that rat pluripotent stem cells introduced into genetically modified mouse blastocysts unable to form a pancreas could generate a functional rat pancreas in the resulting mice.<ref>{{cite journal |last1=Kobayashi |first1=Toshihiro |last2=Yamaguchi |first2=Tomoyuki |last3=Hamanaka |first3=Sanae |title=Generation of rat pancreas in mouse by interspecific blastocyst injection of pluripotent stem cells |journal=Cell |volume=142 |issue=5 |pages=787–799 |year=2010 |doi=10.1016/j.cell.2010.07.039 |pmid=20813264}}</ref>
+
+The approach was extended in 2017, when Nakauchi and colleagues generated mouse pancreata in rats. Pancreatic islets isolated from these organs and transplanted into diabetic mice maintained normal blood glucose levels for more than a year.<ref>{{cite journal |last1=Yamaguchi |first1=Tomoyuki |last2=Sato |first2=Hideyuki |last3=Kato-Itoh |first3=Megumi |title=Interspecies organogenesis generates autologous functional islets |journal=Nature |volume=542 |pages=191–196 |year=2017 |doi=10.1038/nature21070 |pmid=28117444}}</ref>
+
+Nakauchi has proposed extending interspecies organogenesis to the generation of human organs in large animals for transplantation. In 2019, following changes to Japanese regulations governing human–animal chimera research, a research program led by Nakauchi became the first to receive approval under the new rules to create animal embryos containing human cells and allow them to develop in surrogate animals.<ref>{{cite magazine |last=Cyranoski |first=David |title=Japan approves first human-animal embryo experiments |magazine=Nature |date=26 July 2019 |url=https://www.nature.com/articles/d41586-019-02275-3}}</ref><ref>{{cite magazine |last=Cyranoski |first=David |title=Japan Approves First Human-Animal Embryo Experiments |magazine=Scientific American |date=12 September 2019 |url=https://www.scientificamerican.com/article/japan-approves-first-human-animal-embryo-experiments/}}</ref>
+
+== References ==
+
+{{Reflist}}
+
+== External links ==
+
+* [https://med.stanford.edu/profiles/hiromitsu-nakauchi Stanford University profile]
+
+* [https://orcid.org/0000-0002-9841-6973 ORCID]
+
+{{Authority control}}
+
+[[:Category:Japanese stem cell researchers]]
+
+[[:Category:Japanese immunologists]]
+
+[[:Category:Stanford University School of Medicine faculty]]
+
+[[:Category:University of Tokyo faculty]]
+
+[[:Category:University of Tsukuba faculty]]
+
+[[:Category:Yokohama City University alumni]]
+
+[[:Category:University of Tokyo alumni]]
+
+[[:Category:Living people]]

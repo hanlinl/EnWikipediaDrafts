@@ -1,0 +1,63 @@
+{{AfC submission|d|nn|u=Fancypantsmain|ns=118|decliner=S0091|declinets=20261221164528|reason2=ai|ts=20261221152106}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In addition to the above, see [[WP:LLMTRANS]] for the guidelines when using AI to translate.  [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 16:45, 21 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>This draft is a translation of the Hebrew Wikipedia article he:תוכנית ארזים. The translation and the wikitext formatting were produced with Claude (Anthropic's AI assistant), which also added the infobox role/garrison fields, the 'Cedars' gloss and the See also section. No shareable transcript link is available.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Fancypantsmain|Fancypantsmain]] ([[User talk:Fancypantsmain|talk]]) 15:21, 21 December 2026 (UTC)}}
+
+----
+{{Short description|Israel Defense Forces academic training and service program}}
+{{Draft topics|west-asia|military-and-warfare}}
+{{AfC topic|other}}
+
+{{Expand Hebrew|topic=mil|תוכנית ארזים|date=December 2026}}
+{{Infobox military unit
+| unit_name = Arazim program
+| native_name = {{lang|he|תוכנית ארזים}}
+| country = {{flag|Israel}}
+| allegiance = {{flagicon image|Flag of the Israel Defense Forces.svg}} [[Israel Defense Forces]]
+| type = IDF excellence program
+| role = Mathematical and technological research
+| garrison = [[Tel Aviv University]]
+}}
+
+The '''Arazim program''' ({{langx|he|תוכנית ארזים}}, {{lit|Cedars}}) is a training and service track of the [[Israel Defense Forces]] (IDF) for recruits who have demonstrated outstanding cognitive ability and leadership potential. Its purpose is to place them in the technological and mathematical research branches of the [[Military Intelligence Directorate (Israel)|Military Intelligence Directorate]] and the [[C4I Corps|C4I and Cyber Defense Directorate]]. Cadets complete a double-major [[bachelor's degree]] in [[mathematics]] and [[computer science]] at [[Tel Aviv University]] in two years, and then serve for about six years in relevant positions in those directorates. Alongside the degree, the program includes the IDF [[Bahad 1|officers' course]] and a professional training course run by the Intelligence Corps or by the Cyber Defense Brigade. Arazim is considered one of the most prestigious programs offered by the IDF.<ref name="aman">{{cite web |url=https://www.aman.idf.il/modiin/Maslul.aspx?catId=60570&docId=77600 |title=שחקים - ארזים |trans-title=Shehakim – Arazim |website=Intelligence Corps |language=he |archive-url=https://web.archive.org/web/20150106052157/https://www.aman.idf.il/modiin/Maslul.aspx?catId=60570&docId=77600 |archive-date=2015-01-06 |access-date=2015-02-05 |url-status=dead}}</ref>
+
+== Training ==
+Most of the training takes place at Tel Aviv University, with the IDF covering the greater part of the [[tuition]] for the academic degree.
+
+Cadets are trained in three areas: academia, intelligence and technology. They study for a bachelor's degree in a combined double-major track at Tel Aviv University and receive personal mentoring throughout the training period, together with academic, professional, personal-development and command enrichment intended to serve them later in their service. Although the degree normally takes three years, Arazim cadets complete its full course load in two.
+
+Cadets who already earned a bachelor's degree while in high school study in '''Arazim 2''': a [[master's degree]] in mathematics or computer science, completed in a single year, in place of the bachelor's degree.<ref name="faq">{{cite web |url=https://araz.im/faq |title=תוכנית ארזים |trans-title=Arazim program |website=Arazim program |language=he |access-date=2023-05-04}}</ref>
+
+Cadets then receive military and intelligence training tailored to their future roles: courses in intelligence disciplines, held during a summer workshop between the two academic years; basic training ([[Tironut|Rifleman 02]]); and the officers' course at [[Bahad 1]], after which they are commissioned with the rank of lieutenant (''[[Israel Defense Forces ranks|segen]]''). Finally, they undergo an intensive professional course lasting between three and six months.
+
+== Service after training ==
+On completing the professional course, graduates are assigned to the various sections of their units. They engage in groundbreaking mathematical and technological research, and in the design and development of computing infrastructure, research infrastructure and advanced cyber systems, using highly classified technologies and capabilities. Small teams, in which Arazim graduates serve alongside graduates of other elite tracks such as Gama and [[Talpiot program|Talpiot]], combined with advanced technology, create a distinctive working environment that encourages continuous learning, teamwork and personal excellence.
+
+After gaining experience, graduates are also expected to form the command and professional backbone of their units. Some graduates who are found suitable may join the instruction staff of the unit and of the program itself.
+
+== Selection and admission ==
+Candidates go through a long and rigorous selection process that includes, among other things, assessments of mathematical ability, interpersonal skills, leadership potential and analytical ability. In the past each corps ran its own selection separately; today the process is mostly joint and begins with the Intelligence Corps' "Shehakim" exams.
+
+In addition to the selection stages, candidates must meet the university's admission requirements, both in their [[Bagrut certificate|matriculation (''bagrut'')]] grades and in the [[Psychometric Entrance Test]].
+
+== See also ==
+* [[Talpiot program]] – IDF program combining academic study in the sciences with service in defense research and development
+* [[Atuda]] – the IDF academic reserve
+* [[Unit 8200]] – signals intelligence unit of the Military Intelligence Directorate
+* [[Havatzalot Program]] – Intelligence Directorate training program for intelligence officers
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [https://araz.im Arazim program website] {{in lang|he}}
+* [https://www.mitgaisim.idf.il/תפקידים/מסלול-ארזים-אמן/ Arazim track – Military Intelligence Directorate], on the IDF recruitment site ''Mitgaisim'' {{in lang|he}}
+* [https://www.mitgaisim.idf.il/תפקידים/מסלול-שחקים-ארזים/ Shehakim – Arazim track], on the IDF recruitment site ''Mitgaisim'' {{in lang|he}}
+
+{{Israel Defense Forces}}
+
+[[:Category:Israel Defense Forces]]
+[[:Category:Military Intelligence Directorate (Israel)]]
+[[:Category:Tel Aviv University]]
+[[:Category:Military education and training in Israel]]

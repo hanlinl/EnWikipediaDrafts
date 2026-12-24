@@ -1,0 +1,86 @@
+{{AfC submission|d|corp|u=Sivarm-raju|ns=118|decliner=Sulfurboy|declinets=20261221101350|ts=20261221092448}} <!-- Do not remove this line! -->
+{{AfC submission|d|adv|u=Sivarm-raju|ns=118|decliner=Theroadislong|declinets=20261212092438|small=yes|ts=20261212080729}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Sivarm-raju|ns=118|decliner=NicheSports|declinets=20261212015229|small=yes|ts=20261211114427}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Sivarm-raju|ns=118|decliner=Sulfurboy|declinets=20261210075917|small=yes|ts=20261210075041}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>remove all the urls which seems to be promotional or related to marketing</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Sivarm-raju|Sivarm-raju]] ([[User talk:Sivarm-raju|talk]]) 09:24, 21 December 2026 (UTC)}}
+
+{{AfC comment|1=We have no interest in what press releases say. [[User:Theroadislong|Theroadislong]] ([[User talk:Theroadislong|talk]]) 09:24, 12 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Deleted the portions which were LLM-generated , Fix all the issue added more citations , reference and rewrite the articles  without AI assistance in own words</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Sivarm-raju|Sivarm-raju]] ([[User talk:Sivarm-raju|talk]]) 08:07, 12 December 2026 (UTC)}}
+
+{{AfC comment|1=I'm a bit confused by this comment [https://en.wikipedia.org/w/index.php?title=Draft%3ASuchi_Semicon&diff=1390910562&oldid=1390910206] because the draft has not been changed at all [https://en.wikipedia.org/w/index.php?title=Draft%3ASuchi_Semicon&diff=1390910562&oldid=1390846206] since the previous reviewer added the AI-generated tag. In any event, this is still mostly AI-generated [[User:NicheSports|NicheSports]] ([[User talk:NicheSports|talk]]) 01:52, 12 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>removed the text and rewrote the draft myself from the sources without AI</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Sivarm-raju|Sivarm-raju]] ([[User talk:Sivarm-raju|talk]]) 11:44, 11 December 2026 (UTC)}}
+
+{{AfC comment|1=I don't perform back to back reviews, but I'd highly recommend moving this out of submitted status as we do not allow LLM usage such as you disclosed. Please see [[WP:NOLLM]] [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 05:28, 11 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (an AI assistant by Anthropic) to review the draft, check each claim against its cited source, suggest neutral rewording, and format the citations. I checked the final text and sources myself before submitting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Sivarm-raju|Sivarm-raju]] ([[User talk:Sivarm-raju|talk]]) 05:19, 11 December 2026 (UTC)}}
+
+----
+{{Short description|Indian semiconductor assembly and test company}}
+{{Draft topics|south-asia|stem}}
+{{AfC topic|org}}
+
+{{AI-generated|date=December 2026}}
+
+{{Use dmy dates|date=December 2026}}
+{{Use Indian English|date=December 2026}}
+{{Infobox company
+| name                = Suchi Semicon Private Limited
+| type                = Private
+| industry            = [[Semiconductor industry|Semiconductors]]
+| founded             = {{Start date and age|2023|07}}
+| founders            = Ashok Mehta<br />Shetal Mehta
+| hq_location_city    = [[Surat]], [[Gujarat]]
+| hq_location_country = India
+| key_people          = Ashok Mehta (chairman)
+| products            = [[Integrated circuit packaging|Semiconductor packaging]] and testing
+| website             = {{URL|https://suchisemicon.com/}}
+}}
+'''Suchi Semicon Private Limited''' is an Indian outsourced semiconductor assembly and test (OSAT) company based in [[Surat]], [[Gujarat]].It was set up in 2023 by the owners of the Surat textile company Suchi Industries,<ref name="inc42" /> and operates an assembly and test plant at [[Palsana]] in [[Surat district]].<ref name="digitimes2024" /><ref name="jetro2025">{{cite web |title=GJ州南部で進む半導体製造事業（インド） |trans-title=Semiconductor manufacturing advancing in southern Gujarat (India) |url=https://www.jetro.go.jp/biz/areareports/2025/2ed07dff204275cc.html |publisher=Japan External Trade Organization (JETRO) |date=9 July 2025 |language=ja |access-date=10 December 2026}}</ref> In May 2026 the [[Union Cabinet]] approved the company's project under the India Semiconductor Mission<ref name="pib2026" />
+
+== History ==
+
+Suchi Semicon was incorporated in July 2023 by Ashok Mehta and Shetal Mehta, owner of the Suchi group, which has been in the textile business in Surat for more than 15 years.<ref name="inc42"/><ref name="jetro2025" /> .It planned to invest about {{INR}} 840 crore (US$100 million),funded mainly by Suchi Industries, with a credit line from [[Punjab National Bank]].<ref name="efy2024" /><ref name="inc42" />
+
+The plant at Palsana, in surat district, was inaugurated on 15 December 2024 at an event attended by Union minister [[C. R. Patil]], and trial production began around the same time.<ref name="digitimes2024" /><ref name="ani2024" /><ref name="efy2024" />
+
+In March 2026, [[ROHM]] said it was considering outsourcing some back-end processes for its power devices and ICs to Suchi Semicon, and had begun technical evaluation toward possible mass-production shipments in 2026.<ref name="rohm2026" /><ref name="et2026" />
+
+On 5 May 2026, the Union Cabinet approved the Surat OSAT facility under the India Semiconductor Mission. The project was costed at {{INR}}868&nbsp;crore with a planned capacity of 1,033.20&nbsp;million chips a year, and the approval brought the number of projects approved under the mission to 12.<ref name="pib2026" /><ref name="bt2026" /> The central government is providing 50 per cent of the project cost as fiscal support.<ref name="bt2026" />
+
+On 17 September 2026, Prime Minister [[Narendra Modi]] virtually inaugurated commercial production at the facility during the opening of Semicon India 2026 in New Delhi.<ref name="nie2026">{{cite news |title=PM Modi inaugurates commercial production at CDIL, Suchi Semicon units |url=https://www.newindianexpress.com/business/2026/Sep/17/pm-modi-inaugurates-commercial-production-at-cdil-suchi-semicon-units-3 |work=The New Indian Express |date=17 September 2026 |access-date=12 December 2026}}</ref><ref name="newsmill2026">{{cite news |author=TNM Bureau |title=Prime Minister Modi inaugurates commercial production at Suchi Semicon OSAT plant in Surat |url=https://thenewsmill.com/2026/09/prime-minister-modi-inaugurates-commercial-production-at-suchi-semicon-osat-plant-in-surat/ |work=The NewsMill |date=18 September 2026 |access-date=12 December 2026}}</ref> At the event, Suchi Semicon handed over its first commercially produced devices to the engineering services firm eInfochips.<ref name="pib2026sep">{{cite press release |title=Prime Minister Shri Narendra Modi Inaugurates SEMICON India 2026 |url=https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2311726&reg=48&lang=2 |publisher=Press Information Bureau, Ministry of Electronics and Information Technology |date=17 September 2026 |access-date=12 December 2026}}</ref><ref name="eetimes2026">{{cite news |last=Razdan |first=Yashasvini |title=SEMICON India 2026: India Starts Packaging Chips as Ecosystem Takes Shape |url=https://www.eetimes.com/semicon-india-2026-india-starts-packaging-chips-as-ecosystem-takes-shape/ |work=EE Times |date=23 September 2026 |access-date=12 December 2026}}</ref>
+
+== Operations ==
+The plant is in Bagumara village, in the Palsana taluka of Surat district.<ref name="digitimes2024" /><ref name="air2024">{{cite news |title=Jal Shakti Minister inaugurates Gujarat's 1st semiconductor assembly & testing plant in Surat |url=https://www.newsonair.gov.in/jal-shakti-minister-inaugurates-gujarats-1st-semiconductor-assembly-testing-plant-in-surat |work=News On AIR |publisher=[[All India Radio]] |date=16 December 2024 |access-date=12 December 2026}}</ref> It makes [[small outline integrated circuit]] (SOIC), [[Flat no-leads package|quad-flat no-leads]] (QFN) and power packages.<ref name="et2026" /><ref name="newsmill2026" />
+
+== See also ==
+* [[Electronics and semiconductor manufacturing industry in India]]
+* [[Integrated circuit packaging]]
+
+== References ==
+{{reflist|refs=
+<ref name="efy2024">{{cite news |last=Mitra |first=Shubha |title=Suchi Semicon Begins Production With $100M Investment Plans |url=https://www.electronicsforyou.biz/industry-buzz/suchi-semicon-begins-production-with-100m-investment-plans/ |work=Electronics For You Business |date=16 December 2024 |access-date=10 December 2026}}</ref>
+
+<ref name="digitimes2024">{{cite news |last=Hsiao |first=Jingyue |title=Suchi Semicon inaugurates Gujarat's first OSAT facility |url=https://www.digitimes.com/news/a20241217VL200/osat-semiconductors-demand-government-chips.html |work=DIGITIMES Asia |date=17 December 2024 |access-date=10 December 2026}}</ref>
+
+<ref name="ani2024">{{cite news |title=Suchi Semicon inaugurates Outsourced Semiconductor Assembly and Testing plant in Surat |url=https://theprint.in/economy/suchi-semicon-inaugurates-outsourced-semiconductor-assembly-and-testing-plant-in-surat/2404417/ |work=ThePrint |agency=ANI |date=15 December 2024 |access-date=10 December 2026}}</ref>
+
+<ref name="inc42">{{cite news |last=Rudra |first=Tapanjana |title=Can Suchi Semicon Build India's First Homegrown OSAT Giant? |url=https://inc42.com/startups/can-suchi-semicon-build-indias-first-homegrown-osat-giant/ |work=Inc42 |date=5 March 2025 |access-date=10 December 2026}}</ref>
+
+<ref name="rohm2026">{{cite press release |title=ROHM and Suchi Semicon Establish a Strategic Semiconductor Manufacturing Partnership in India for Global and Domestic Markets |url=https://www.rohm.com/news-detail?news-title=2026-03-03_news_suchi&defaultGroupId=false |publisher=ROHM Co., Ltd. |date=3 March 2026 |access-date=10 December 2026}}</ref>
+
+<ref name="pib2026">{{cite press release |title=Cabinet approves two more semiconductor manufacturing units with cumulative investment of more than Rs. 3,900 crore |url=https://pib.gov.in/PressReleasePage.aspx?PRID=2258116 |publisher=Press Information Bureau, Government of India |date=5 May 2026 |access-date=10 December 2026}}</ref>
+
+<ref name="bt2026">{{cite news |title=From textiles to chips: Suchi Semicon targets 3 million packaged chips daily after ISM approval |url=https://www.businesstoday.in/technology/story/from-textiles-to-chips-suchi-semicon-targets-3-million-packaged-chips-daily-after-ism-approval-530459-2026-05-08 |work=Business Today |date=8 May 2026 |access-date=10 December 2026}}</ref>
+
+<ref name="et2026">{{cite news |last=Kumar |first=Ashutosh |title=Suchi Semicon begins exports, says global companies show confidence in Indian semicon firms |url=https://electronics.economictimes.indiatimes.com/news/manufacturing/suchi-semicon-begins-exports-to-intl-markets-making-advance-payments-for-tools-ashok-mehta/134700935 |work=ETElectronicsWorld |publisher=The Economic Times |date=6 October 2026 |access-date=10 December 2026}}</ref>
+}}
+
+{{Draft categories|
+[[Category:Semiconductor companies of India]]
+[[Category:Companies based in Surat]]
+[[Category:Indian companies established in 2023]]
+[[Category:Electronics companies established in 2023]]
+}}

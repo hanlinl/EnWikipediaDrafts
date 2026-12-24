@@ -1,0 +1,84 @@
+{{AfC submission|||ts=20261025040357|u=FNPJ|ns=118}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=FNPJ|ns=118|decliner=Quid Est Squid|declinets=20261020182545|reason2=ai|small=yes|ts=20261019235308}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI chatbot (Anthropic’s Claude) to assist with research and to produce the initial wikitext. I supplied the subject, corrected details against the company’s published timeline, and reviewed each statement and citation before publishing. I have not included the chat transcript as it contains unrelated personal material.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:FNPJ|FNPJ]] ([[User talk:FNPJ|talk]]) 23:53, 19 October 2026 (UTC)}}
+
+{{AfC comment|1=Following the 20 October decline, I have rewritten this draft from scratch in my own words, working from independent published sources. All previously used company-published sources, database listings and primary records have been removed, along with the material that depended on them. AI assistance is now limited to wikitext markup and citation formatting; the article text is mine. My conflict-of-interest disclosure remains on my user page. [[User:FNPJ|FNPJ]] ([[User talk:FNPJ|talk]])}}
+
+----
+
+{{Short description|Australian furniture, construction and property company}}
+{{Draft topics|oceania}}
+{{AfC topic|org}}
+
+{{COI|date=October 2026}}
+{{Use Australian English|date=October 2026}}
+{{Use dmy dates|date=October 2026}}
+{{Infobox company
+| name = Schiavello Group
+| type = [[Privately held company|Private]]
+| industry = [[Furniture]] manufacturing, [[Construction]], [[Real estate development|Property development]]
+| founded = {{Start date and age|1966}} in [[Melbourne]], Australia
+| founders = Tony Schiavello<br />Joe Schiavello
+| hq_location_city = [[Tullamarine, Victoria|Tullamarine]], [[Melbourne]]
+| hq_location_country = Australia
+| website = {{URL|schiavello.com}}
+}}
+
+'''Schiavello Group''' is a privately owned Australian company involved in commercial furniture design and manufacturing, interior construction, property development and workplace technology. Founded in [[Melbourne]] in 1966 by brothers Tony and Joe Schiavello, it is based in [[Tullamarine, Victoria|Tullamarine]], Victoria.<ref name="adr50"/><ref name="epping"/><ref name="iota"/>
+
+== History ==
+Tony Schiavello was a furniture maker who migrated to Australia from Italy in the 1950s.<ref name="gettler"/> He established the business with his brother Joe in 1966, initially installing office partitions. The company subsequently developed its own partitioning system and, by 1968, had secured government and commercial fit-out projects.<ref name="adr50"/>
+
+The business expanded into office furniture, developing height-adjustable desks for computer work in the early 1980s. Its later workstation systems included Climate, introduced in 2010, and Krossi, introduced in 2013.<ref name="adr50"/> By 2014, its activities extended across furniture manufacturing, construction and fit-outs for commercial and residential markets.<ref name="gettler"/>
+
+By 2015, the group operated a [[Singapore]] showroom and was expanding its furniture business in [[Southeast Asia]]. Its regional operations focused on furniture, alongside the construction activities that had formed part of its Australian business.<ref name="asianow"/>
+
+== Operations ==
+
+=== Furniture ===
+Schiavello designs and manufactures workplace furniture, including workstations and height-adjustable desks. It has collaborated with Australian designers including Helen Kontouris, [[Joost Bakker]] and Chris Connell.<ref name="adr50"/> Its Southeast Asian furniture business has also supplied products from other manufacturers, including [[Humanscale]] and Tecno.<ref name="asianow"/>
+
+A manufacturing facility opened in Melbourne in 2005 includes facilities for powder coating, joinery and metal processing. In 2017, Schiavello opened a showroom in [[Beijing]].<ref name="beijing"/>
+
+=== Construction ===
+The group's construction activities include commercial interior fit-outs, with work in workplace, healthcare and hospitality settings.<ref name="gettler"/> Schiavello managed interior construction for Melbourne's Garden State Hotel, designed by Technē Architecture + Interior Design. The redevelopment retained parts of the former textile mill while introducing a multi-level hospitality venue around a central beer garden.<ref name="habitus"/> Other projects have included work at [[Crown Melbourne|Crown Casino]].<ref name="epping"/>
+
+=== Property development ===
+Schiavello jointly developed [[Prima Pearl]] in [[Southbank, Victoria|Southbank]] with PDG; Brookfield Multiplex was appointed as builder.<ref name="domain"/> Prima Pearl was designed by Disegno Australia, PDG's architectural subsidiary, as a residential tower with commercial space at ground level.<ref name="domain"/> Its other Melbourne developments include Abode318.<ref name="mcity"/>
+
+Schiavello and developer Nick Saraceno announced the M-City Monash development in [[Clayton, Victoria|Clayton]] in 2017.<ref name="mcity"/> The mixed-use development was designed by Buchan Group and built by [[Multiplex (company)|Multiplex]], with construction beginning in July 2018 and completion reported in July 2020. It includes residential buildings, a hotel, an office tower and a retail centre. Completion reporting described a 250-room hotel, an eight-level office tower and a retail complex incorporating shops, a cinema, a medical centre and childcare facilities.<ref name="mcity"/>
+
+Schiavello was also [[Crown Resorts]]' joint-venture partner in the proposed One Queensbridge tower in Southbank. The proposed tower received planning approval in 2017, conditional on construction starting by March 2019; the project did not proceed within that deadline, and Crown acquired Schiavello's half-interest and associated development assets for approximately A$80&nbsp;million in 2019.<ref name="queensbridge"/> In 2026, Schiavello acquired the [[Bunnings]] warehouse property in [[Epping, Victoria|Epping]] for A$49.5&nbsp;million.<ref name="epping"/>
+
+=== Technology ===
+Nura Space, a workplace-management system, was developed within the group and was being commercialised through a separate company by 2021. Reporting in January that year described a system combining desk-mounted sensors, cloud software and a mobile application for occupancy monitoring and desk booking. Its sensors measured environmental conditions and detected desk occupancy. At the time, Schiavello planned to deploy the system across its Australian offices and market it to other businesses.<ref name="iota"/>
+
+== See also ==
+* [[Prima Pearl]]
+
+== References ==
+{{reflist|refs=
+<ref name="adr50">{{cite web |last=Serisier |first=Gillian |date=21 September 2016 |title=Looking forward: Schiavello celebrates 50 years of creating |work=Australian Design Review |url=https://www.australiandesignreview.com/news/schiavello-celebrates-50-years/ |access-date=25 October 2026}}</ref>
+<ref name="epping">{{cite news |last=Capone |first=Alesha |date=29 January 2026 |title=Epping: Bunnings secured by Schiavello Group in major deal |work=realcommercial.com.au |url=https://www.realcommercial.com.au/news/epping-bunnings-secured-by-schiavello-group-in-major-deal |access-date=25 October 2026}}</ref>
+<ref name="iota">{{cite news |last=Corner |first=Stuart |date=13 January 2021 |title=Nura Space exploits IoT for workspace management |work=IoT Australia |url=https://www.iotaustralia.org.au/2021/01/13/iotnewanz/nura-space-exploits-iot-for-workspace-management/ |access-date=25 October 2026}}</ref>
+<ref name="gettler">{{cite news |last=Gettler |first=Leon |date=7 May 2014 |title=Five families making it work in manufacturing |work=InvestSMART}}</ref>
+<ref name="asianow">{{cite web |last=Seow |first=Janice |date=20 January 2015 |title=Schiavello: Asia Now |work=Indesignlive |url=https://www.indesignlive.com/articles/schiavello-asia-now |access-date=25 October 2026}}</ref>
+<ref name="beijing">{{cite news |date=5 May 2017 |title=Schiavello launches in Beijing |work=Australian Design Review}}</ref>
+<ref name="habitus">{{cite web |last=Gross |first=Rebecca |title=Garden State Hotel: The Place To Be |work=Habitus Living |url=https://www.habitusliving.com/projects/garden-state-hotel |access-date=25 October 2026}}</ref>
+<ref name="domain">{{cite news |last=Hopkins |first=Philip |date=16 August 2012 |title=Apartment tower to rise over Southbank |work=Domain}}</ref>
+<ref name="mcity">{{cite news |last=McKeown |first=Renee |date=29 July 2020 |title=Schiavello Completes $1bn M-City |work=The Urban Developer |url=https://www.theurbandeveloper.com/articles/schiavello-completes-1bn-m-city-monash |access-date=25 October 2026}}</ref>
+<ref name="queensbridge">{{cite news |last=Tabet |first=Ted |date=23 August 2019 |title=Crown Buys Out Schiavello at One Queensbridge |work=The Urban Developer |url=https://www.theurbandeveloper.com/articles/crown-buys-out-schiavello-at-one-queensbridge |access-date=25 October 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://www.schiavello.com}}
+
+{{DEFAULTSORT:Schiavello Group}}
+[[:Category:Furniture companies of Australia]]
+[[:Category:Construction and civil engineering companies of Australia]]
+[[:Category:Real estate companies of Australia]]
+[[:Category:Manufacturing companies based in Melbourne]]
+[[:Category:Australian companies established in 1966]]
+[[:Category:Family-owned companies of Australia]]
+[[:Category:Privately held companies of Australia]]

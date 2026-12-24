@@ -1,0 +1,53 @@
+{{AfC submission|d|v|u=Kuehrt|ns=118|decliner=DoubleGrazing|declinets=20261005105546|reason2=ilc|ts=20261005105303}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Far too much unreferenced content. In articles on living people, every material statement, anything potentially contentious, and all private personal details ''must'' be clearly supported by inline citations to reliable published sources. [[User:DoubleGrazing|DoubleGrazing]] ([[User talk:DoubleGrazing|talk]]) 10:55, 5 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I provided my own accurate biographical and career data, and used an AI assistant to translate the text into English, refine the grammar, and format it into standard Wikipedia infobox and reference syntax.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Kuehrt|Kuehrt]] ([[User talk:Kuehrt|talk]]) 10:53, 5 October 2026 (UTC)}}
+
+----
+
+{{Short description|German physicist and planetary scientist}}
+{{Draft topics|biography|europe|physics|space}}
+{{AfC topic|blp}}
+
+{{Infobox scientist
+| name              = Ekkehard Kührt
+| image             = [[File:Ekkehard Kührt.png|thumb|Ekkehard Kührt, 2014]]
+| image_size        = 220px
+| caption           = 
+| fields            = [[planetary science]], [[solid state physics]], cometary research
+}}
+
+'''Ekkehard Kührt''' is a German physicist and planetary scientist. He is internationally recognized for his long-standing leadership roles at the [[German Aerospace Center]] (DLR) in interplanetary space missions, cometary research, and the technological transfer of space-based optical sensors for terrestrial applications.
+
+== Early life and academic career ==
+Kührt studied physics and received his PhD in solid-state physics in 1982 with ''[[summa cum laude]]'' from the [[Humboldt University of Berlin]].
+
+He worked from 1982 to 1990 as a postdoctoral researcher in extraterrestrial physics at the Institute of Space Research (IKF) of the [[Academy of Sciences of the GDR]] in Berlin. In 1992 he joined the German Aerospace Center (DLR) and completed sabbaticals at the Max Planck Institute in Katlenburg-Lindau (1994) and the [[International Space Science Institute]] (ISSI) in Bern, Switzerland (2009).
+
+From 1997 to 2020, Kührt served as Head of the Department of "Asteroids and Comets" at the DLR Institute of Planetary Research, significantly shaping German and European exploration of small solar system bodies for over two decades. From 2021 to 2023, he worked as an appointed Interdisciplinary Scientist at the International Space Science Institute in Beijing (ISSI-BJ).<ref name="ISSIBJ">{{cite web |title=KUEHRT Ekkehard |url=https://www.issibj.ac.cn/Program/DisciplineScientists/202104/t20210421_267383.html |access-date=29 September 2026 |publisher=International Space Science Institute–Beijing}}</ref>
+
+== Space missions and technology transfer ==
+As part of the international Rosetta mission of the [[European Space Agency]] (ESA), Kührt led the DLR's scientific and instrumental contributions from 2005 to 2019.<ref name="DLRRosetta">{{cite web |title=End of mission for Rosetta |url=https://www.dlr.de/en/latest/news/2016/20160930_end-of-mission-for-rosetta_19539 |access-date=30 September 2026 |publisher=German Aerospace Center}}</ref> Beyond Rosetta, Kührt has been scientifically involved in numerous international space expeditions, including the Soviet Vega and Phobos missions, Deep Impact ([[NASA]]), Hayabusa2 ([[JAXA]]), and [[BepiColombo]] (ESA). 
+
+Kührt directed the DLR technology transfer project Firewatch from 1999.<ref>{{cite web |date=7 July 2015 |title=Space cameras as early warning systems for forest fires |url=https://dlr.de |access-date=30 September 2026 |publisher=German Aerospace Center}}</ref> The system now monitors millions of hectares of forest worldwide and was inducted into the [[Space Technology Hall of Fame]] in 2012.<ref>{{cite web |title=Space Technology Hall of Fame: Firewatch |url=https://spacefoundation.org |access-date=30 September 2026 |publisher=Space Foundation}}</ref>
+
+His academic corpus includes several hundred peer-reviewed scientific publications in international journals.<ref name="GoogleScholar">{{cite web |title=Ekkehard Kührt – Google Scholar Citations |url=https://scholar.google.com/citations?user=fUYdhYQAAAAJ |access-date=30 September 2026 |website=scholar.google.com}}</ref> In 2021, the [[International Astronomical Union]] (IAU) named the [[main-belt asteroid]] '''[[12497 Ekkehard|(12497) Ekkehard]]''' in his honour.<ref name="IAU">{{cite web |date=28 July 2021 |title=WGSBN Bulletin, Volume 1, No. 5 |url=https://www.wgsbn-iau.org/files/Bulletins/V001/WGSBNBull_V001_005.pdf |access-date=30 September 2026 |publisher=International Astronomical Union Working Group for Small Bodies Nomenclature}}</ref>
+
+== Awards and honors ==
+
+* 1983: '''Humboldt Prize''' of the Humboldt University of Berlin
+* 1993: '''Young Scientist Award''' of the German National Academy of Sciences [[Leopoldina]]
+* 2000: '''German-Polish Innovation Prize'''
+* 2003: '''DLR Innovation Prize'''
+* 2008: '''Otto-Lilienthal-Prize/Manfred und Christa Fuchs-Prize''' (with research fellowship for ISSI Bern)
+* 2012: Inducted into the '''Space Technology Hall of Fame''' by the US Space Foundation for the global impact and societal benefit of the Firewatch system
+* 2016: '''Europlanet Prize for Public Engagement with Planetary Science''' for outstanding science communication regarding the Rosetta mission
+* 2021: Naming of main-belt asteroid '''(12497) Ekkehard''' by the International Astronomical Union (IAU)
+
+== External links ==
+
+* {{Google Scholar id|fUYdhYQAAAAJ|Ekkehard Kührt}}
+
+== References ==
+{{Reflist}}

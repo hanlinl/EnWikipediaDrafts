@@ -1,0 +1,29 @@
+{{AfC submission|d|reason|Please wait for the translation review to be completed before submitting for review. |u=Rinjun|ns=118|decliner=Sulfurboy|declinets=20261209234219|ts=20261209233854}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>ChatGPT was used to translate part of the Japanese Wikipedia article (revision 98537927) into English, and to locate and format citations. The source revision is https://ja.wikipedia.org/w/index.php?oldid=98537927 . The draft is tagged for review by a Japanese–English reader before publication in mainspace. The submitting account belongs to Spincoaster's representative director.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Rinjun|Rinjun]] ([[User talk:Rinjun|talk]]) 23:38, 9 December 2026 (UTC)}}
+
+----
+{{Short description|Japanese music media company}}
+{{Draft topics|media}}
+{{AfC topic|org}}
+
+{{LLM-assisted translation|lang=ja|date=December 2026}}
+
+<!-- Partial translation of the Japanese Wikipedia article Spincoaster, revision 98537927. The contributor is Spincoaster's representative director. -->
+'''Spincoaster, Inc.''' (株式会社Spincoaster) is a Japanese music media company based in [[Shibuya]], Tokyo. It develops apps, produces events and videos, and operates music bars.<ref name="company">{{cite web |title=About |url=https://spincoaster.co.jp/about |website=Spincoaster |language=ja}}</ref><ref name="lecture">{{cite web |last=真栄城 |first=潤一 |title=音楽を通じたリアルなコミュニーケーションの「場」をつくる “Music Lane Open Lecture Vol.15” Spincoasterが目指す場所 |url=https://musiclaneokinawa.com/archives/54716 |website=Music Lane Okinawa |date=2024-02-02 |language=ja}}</ref>
+
+== History ==
+The music website ''Spincoaster'' launched in August 2013, and the company was incorporated in July 2014.<ref name="lecture" /> In March 2015, the company opened Spincoaster Music Bar in the Minami-Shinjuku area of Tokyo. The bar played both vinyl records and high-resolution digital audio.<ref>{{cite web |title=ハイレゾ音源とアナログレコードが楽しめる“Spincoaster Music Bar”が3/31代々木にオープン |url=https://www.billboard-japan.com/d_news/detail/26982/2 |website=Billboard Japan |date=2015-03-30 |language=ja}}</ref><ref name="company" />
+
+In October 2016, Spincoaster launched Typica, a music news app.<ref>{{cite web |title=HYPER POP CLUB |url=https://spincoaster.com/hyper-pop-club |website=Spincoaster |date=2016-10-22 |language=ja}}</ref> In July 2018, it launched the Tokyo Sounds video project.<ref>{{cite web |title=SpincoasterがTOKYO SOUNDSで実現させたい次世代の音楽の楽しみ方 |url=https://mag.digle.tokyo/special/youtubespecial/36966 |website=DIGLE Magazine |date=2019-06-24 |language=ja}}</ref><ref name="company" /> In March 2019, it introduced FESPLI, a service for creating music festival apps.<ref>{{cite web |title=“フェスアプリ”海外と日本の大きな違いは？ 開発者2人に聞いてみた |url=https://realsound.jp/tech/2019/08/post-406241.html |website=Real Sound |date=2019-08-23 |language=ja}}</ref>
+
+The company held its first Mind Travel music festival in October 2021.<ref>{{cite web |title=ロッテアライリゾートで初の音楽フェス「MIND TRAVEL」16日（土）、17日（日）開催 |url=https://joetsu.yukiguni.town/event/157633/ |website=上越妙高タウン情報 |date=2021-10-08 |language=ja}}</ref><ref name="lecture" /> In October 2022, it opened its second music bar in [[Ebisu, Shibuya|Ebisu]], Tokyo.<ref>{{cite web |title=Spincoaster Music Bar Ebisu |url=https://www.canoma.jp/works/spincoaster-ebisu |website=Canoma |language=ja}}</ref><ref name="lecture" />
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [https://spincoaster.co.jp/ Corporate website]
+* [https://spincoaster.com/ ''Spincoaster'' music website]
+* [https://fespli.com/ FESPLI]
+* [https://mindtravel.spincoaster.com/en Mind Travel festival]

@@ -1,0 +1,43 @@
+{{AfC submission|d|bio|u=Deepwebsurfer|ns=118|decliner=Sulfurboy|declinets=20261224195006|reason2=ai|ts=20261224191748}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>An AI assistant helped create and submit this draft from wikitext provided for the submission.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Deepwebsurfer|Deepwebsurfer]] ([[User talk:Deepwebsurfer|talk]]) 19:17, 24 December 2026 (UTC)}}
+
+----
+{{Short description|Kenyan entrepreneur}}
+{{Draft topics|biography|africa}}
+{{AfC topic|blp}}
+
+{{Infobox person
+| name = Hilda Moraa
+| nationality = Kenyan
+| alma_mater = [[Strathmore University]]
+| occupation = Entrepreneur
+| known_for = Founder and CEO of Pezesha; co-founder of Weza Tele
+}}
+
+'''Hilda Moraa''' is a Kenyan entrepreneur. She is the founder and chief executive officer of Pezesha, a digital financial infrastructure company that supports working capital and credit scoring for small and medium-sized enterprises (SMEs) in Africa.<ref name="cgap">{{citation |title=Hilda Moraa |publisher=[[CGAP]]}}</ref><ref name="unctad">{{cite web |title=Empowering women leaders for gender equality in the digital economy |url=https://unctad.org/news/empowering-women-leaders-gender-equality-digital-economy |publisher=[[UN Trade and Development]] |date=6 May 2024 |access-date=24 December 2026}}</ref> She previously co-founded Weza Tele, a Kenyan mobile solutions company acquired by AFB in 2015.<ref name="standard">{{cite news |last=Gisesa |first=Nyambega |title=Windfall for 26-year-old woman whose school project became thriving start-up |url=https://www.standardmedia.co.ke/amp/counties/article/2000172144/windfall-for-26-year-old-woman-whose-school-project-became-thriving-start-up |work=[[The Standard (Kenya)|The Standard]] |date=9 August 2015 |access-date=24 December 2026}}</ref>
+
+== Early life and education ==
+Moraa studied business information technology at [[Strathmore University]].<ref name="standard" /> While working as a data analyst, she developed an ordering-solution prototype as her final-year project after researching distribution challenges.<ref name="standard" />
+
+== Career ==
+=== Weza Tele ===
+The project that became Weza Tele won the top prize at the 2011 Mobile BootCamp.<ref name="standard" /> Moraa founded Weza Tele with Sam Kitonyi and Newton Kitonga.<ref name="standard" /> The company provided mobile solutions in supply chain, distribution and financial services, and was incubated at Nailab.<ref name="standard" /><ref name="techcabal">{{cite news |title=Kenya-based FinTech Startup, Weza Tele Joins AFB |url=https://techcabal.com/2015/05/15/kenya-based-fintech-startup-weza-tele-joins-afb/ |work=[[TechCabal]] |date=15 May 2015 |access-date=24 December 2026}}</ref> In 2013, Weza Tele won the IBM Global SmartCamp competition at the Tech4Africa conference.<ref name="standard" />
+
+In May 2015, AFB acquired Weza Tele. TechCabal reported the price as US$1.7 million and described it as reportedly the largest Kenyan startup acquisition at the time;<ref name="techcabal" /> ''The Standard'' estimated the stock-and-cash deal at about KSh100 million.<ref name="standard" /> After the acquisition, Moraa was appointed AFB's country head in Kenya.<ref name="standard" />
+
+=== Pezesha ===
+Moraa started Pezesha in late 2016.<ref name="wallstreet">{{cite news |last=Kimeria |first=Ciku |title=How Pezesha, MarketForce CEOs Made Peace in Liquidation Dispute |url=https://kenyanwallstreet.com/how-pezesha-marketforce-ceos-made-peace-in-liquidation-dispute |work=The Kenyan Wallstreet |access-date=24 December 2026}}</ref> Pezesha connects SMEs to working capital through financial institutions and provides credit-scoring infrastructure.<ref name="cgap" /><ref name="wallstreet" />
+
+In 2023, Pezesha filed a liquidation suit against MarketForce over unpaid debts; the companies reached a settlement in 2024 under which some MarketForce intangible assets were used to settle the debt.<ref name="wallstreet" />
+
+== Recognition ==
+In 2023, Moraa was named in the Bloomberg New Economy Catalysts class.<ref name="bloomberg">{{cite web |title=Bloomberg New Economy Announces 2023 Catalysts |url=https://www.bloombergmedia.com/press/bloomberg-new-economy-announces-2023-catalysts/ |publisher=[[Bloomberg L.P.|Bloomberg]] |date=23 August 2023 |access-date=24 December 2026}}</ref> In 2024, she received the Forbes Woman Africa Technology and Innovation Award.<ref name="cgap" /><ref name="wallstreet" /> She was appointed a UN Trade and Development (UNCTAD) eTrade for Women advocate for English-speaking Africa for the 2024–2025 cohort.<ref name="unctad" />
+
+== References ==
+{{reflist}}
+
+[[:Category:Kenyan businesspeople]]
+[[:Category:Kenyan businesswomen]]
+[[:Category:Strathmore University alumni]]
+[[:Category:Living people]]

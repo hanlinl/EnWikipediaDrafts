@@ -1,0 +1,99 @@
+{{AfC submission|d|ai|u=Albwikidb|ns=118|decliner=Sulfurboy|declinets=20261121011847|ts=20261120233621}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Albwikidb|ns=118|decliner=Beta Beta Beta|declinets=20261118181250|small=yes|ts=20261031162928}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow [[WP:LLM]] usage such as you described. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 01:18, 21 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI assistant (Claude) to help find and check sources, format citations and tidy the wording. I verified the sources myself.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Albwikidb|Albwikidb]] ([[User talk:Albwikidb|talk]]) 23:36, 20 November 2026 (UTC)}}
+
+----
+
+{{Short description|Annual technology festival in Kosovo}}
+{{AfC topic|other}}
+
+{{Draft topics|media}}
+
+<!-- EDIT BELOW THIS LINE -->
+{{Infobox recurring event
+| name         = DokuTech
+| status       = Active
+| genre        = Technology festival and conference
+| frequency    = Annual
+| location     = [[Pristina]] and [[Prizren]]
+| country      = [[Kosovo]]
+| founded      = {{Start date|2014|8}}
+| founders     = Kushtrim Xhakli
+| organizer    = The Foundation House (formerly IPKO Foundation)
+| website      = {{URL|https://www.doku.tech/}}
+}}
+
+'''DokuTech''' (also written '''Doku.Tech''') is an annual technology festival and conference in [[Kosovo]], founded by Kushtrim Xhakli.<ref name="MWCB2015">{{cite web |last=Blanco |first=José Manuel |date=31 March 2015 |title=Entrepreneurship in the Balkans, a region with little-known but big appeal |url=http://mobileworldcapital.com/entrepreneurship-in-the-balkans-a-region-with-little-known-appeal/ |url-status=dead |archive-url=https://web.archive.org/web/20150509084526/http://mobileworldcapital.com/entrepreneurship-in-the-balkans-a-region-with-little-known-appeal/ |archive-date=9 May 2015 |publisher=Mobile World Capital Barcelona}}</ref><ref name="Klan2016">{{cite AV media |date=21 July 2016 |title=Ora 7 – Kushtrim Xhakli, ligjërata e shkencëtares shqiptare Laura Mersini në Prishtinë |trans-title=Ora 7 – Kushtrim Xhakli, Albanian scientist Laura Mersini's lecture in Pristina |medium=Television interview |publisher=[[Klan Kosova]] |language=sq |url=https://www.youtube.com/watch?v=HPiLcz1SUyI |via=YouTube |time=1:01|archive-url=https://web.archive.org/web/20171030053537/http://klankosova.tv:80/ora-7-kushtrim-xhakli-ligjerata-e-shkencetares-shqiptare-laura-mersini-ne-prishtine-klan-kosova/ |archive-date=30 October 2017 |url-status=live}}</ref><ref name="Kurier2019">{{cite news |last=Krause-Sandner |first=Karoline |date=31 July 2019 |title=Die jungen Kosovaren: Zum Bleiben gezwungen |trans-title=Young Kosovars: forced to stay |url=https://kurier.at/politik/ausland/die-jungen-kosovaren-zum-bleiben-gezwungen/400538554 |url-access=subscription |work=[[Kurier]] |language=de}}</ref> It began in 2014 as part of [[Dokufest]], the international documentary and short film festival in [[Prizren]], and has held its main edition in [[Pristina]] since 2017.<ref name="k2-2016">{{cite web |last=Wrate |first=Jonny |title=DOKU:TECH 2016 — 21st century activism |work=Kosovo 2.0 |date=8 August 2016 |url=https://archive.kosovotwopointzero.com/en/dokutech-2016-21st-century-activism/ |access-date=21 November 2026}}</ref><ref name="k2-2017">{{cite web |last=Mehmetaj |first=Valmir |title=DOKU:TECH returns |work=Kosovo 2.0 |date=10 June 2017 |url=https://archive.kosovotwopointzero.com/en/dokutech-returns/ |access-date=21 November 2026}}</ref> Its programme of talks, workshops and a do-it-yourself fair focuses on the social implications of new technology.<ref name="k2-2016" /><ref name="k2-2017" />
+
+== History ==
+DokuTech grew out of a collaboration between the IPKO Foundation in Kosovo and the SHARE Foundation in Serbia, and was organised under the umbrella of Dokufest.<ref name="k2-2016" /> The first edition was held in Prizren in August 2014 and was opened by Xhakli and Vladan Joler, director of the SHARE Foundation.<ref name="doku-2014">{{cite web |title=DOKU:TECH, August 19–22, 2014 |publisher=DOKU.TECH |url=https://doku.tech/2014/ |access-date=21 November 2026}}</ref> Reporting from that year's Dokufest, [[Radio Free Europe/Radio Liberty]] described DokuTech as the largest technology conference in Kosovo.<ref name="RFE2014">{{cite web |date=19 August 2014 |title=Kohë ndryshimesh në "DokuFest" |trans-title=Time of changes at "DokuFest" |url=https://www.evropaelire.org/a/26538435.html |website=[[Radio Free Europe/Radio Liberty|Radio Evropa e Lirë]] |language=sq |access-date=21 November 2026}}</ref>
+
+The 2015 and 2016 editions were also held in Prizren during Dokufest, with a programme of panels, masterclasses and workshops.<ref name="k2-2016" /><ref name="PI2016">{{cite web |last=Bailey |first=Faith |date=7 August 2016 |title=Addie Wagenknecht: Coding is art |url=https://prishtinainsight.com/addie-wagenknecht-coding-is-art-mag/ |website=Prishtina Insight |access-date=21 November 2026}}</ref> A special edition in Pristina in July 2016 featured a lecture by the cosmologist [[Laura Mersini-Houghton]].<ref name="Klan2016" /> In June 2017 the main event moved to Termokiss, a youth-run space in a former district heating building in Pristina,<ref name="k2-2017" /> while talks continued in Prizren during Dokufest that August.<ref name="k2-2017b">{{cite web |last=Wrate |first=Jonny |title=Visions of the future: DokuTech |work=Kosovo 2.0 |date=6 August 2017 |url=https://archive.kosovotwopointzero.com/en/visions-future-dokutech/ |access-date=21 November 2026}}</ref> The 2018 edition focused on women in technology, with speakers including Emily Reid of [[Girls Who Code]] and Alex Qin.<ref name="UNW2018">{{cite web |title=DOKUTECH Conference shines light on women's empowerment through technology |publisher=[[UN Women]] Europe and Central Asia |date=12 June 2018 |url=https://eca.unwomen.org/en/news/stories/2018/06/dokutech-conference-in-kosovo |access-date=21 November 2026}}</ref>
+
+In 2019 the Austrian newspaper ''[[Kurier]]'' described DokuTech as an event bringing people from the technology industry from around the world to Kosovo, at a time when young Kosovars could travel visa-free to few countries; Xhakli told the paper: "The people here cannot leave, so we bring the world to them."<ref name="Kurier2019" />
+
+Speakers over the years have included the science fiction author [[Bruce Sterling]],<ref name="doku-2014" /> the investor [[Esther Dyson]] and the internet activist [[Peter Sunde]],<ref name="doku-2015">{{cite web |title=DOKU:TECH 2015 |publisher=DOKU.TECH |url=http://doku.tech/2015/ |access-date=21 November 2026}}</ref> the Icelandic politician [[Birgitta Jónsdóttir]]<ref name="telegrafi-2017">{{cite web |title=Po vjen konferenca Doku.Tech |work=Telegrafi |date=10 May 2017 |url=https://telegrafi.com/po-vjen-konferenca-doku-tech/ |language=sq |access-date=21 November 2026}}</ref> and the journalist [[Kashmir Hill]].<ref name="ipko-2019a">{{cite web |title=DOKU.TECH 2019: Humanizing the Digital, Digitizing the Human |publisher=IPKO Foundation |date=11 June 2019 |url=https://ipkofoundation.org/activities/doku-tech-2019-humanizing-the-digital-digitizing-the-human/ |access-date=21 November 2026}}</ref>
+
+During the [[COVID-19 pandemic]] the 2020 edition was produced as a television series broadcast on [[Klan Kosova]].<ref name="telegrafi-2020">{{cite web |title=DOKU.TECH shpalos folësit e emisionit të fundit |work=Telegrafi |year=2020 |url=https://telegrafi.com/doku-tech-shpalose-folesit-e-emisionit-te-fundit/ |language=sq |access-date=21 November 2026}}</ref> The festival returned to a live format in 2022.<ref name="Koha2022">{{cite news |title="DokuFesti" mat pulsin e mbijetesës në kohë të turbullta |work=[[Koha Ditore]] |date=6 August 2022 |url=https://www.koha.net/kulture/337866/hapet-dokufesti-do-te-shfaqen-mbi-200-filma/ |language=sq |access-date=21 November 2026}}</ref> The 2023 jubilee edition, held at the [[Palace of Youth and Sports]] in Pristina, opened with an address by [[Mira Murati]], then chief technology officer of [[OpenAI]].<ref name="telegrafi-2023b">{{cite web |title=Mira Murati në Doku.Tech: Inteligjenca Artificiale do të transformojë botën tonë |work=Telegrafi |year=2023 |url=https://telegrafi.com/mira-murati-ne-dokutech-inteligjenca-artificiale-te-transformoje-boten-tone/ |language=sq |access-date=21 November 2026}}</ref> Speakers in 2024 included the cybersecurity researcher [[Mikko Hyppönen]] and [[Ida Tin]], co-founder of Clue.<ref name="telegrafi-2024">{{cite web |title=DOKU.TECH nis dekadën e dhjetë: diskutime për të ardhmen digjitale |work=Telegrafi |date=1 June 2024 |url=https://telegrafi.com/doku-tech-nis-dekaden-e-dhjete-diskutime-per-te-ardhmen-digjitale/ |language=sq |access-date=21 November 2026}}</ref>
+
+The October 2024 and 2025 editions were held at Tech Park Prishtina, and since 2025 the festival has been organised by The Foundation House, the renamed IPKO Foundation.<ref name="telegrafi-2025a">{{cite web |title=DOKU.TECH prezanton programin ekskluziv që sjell në Tech Park me 23 dhe 24 tetor |work=Telegrafi |year=2025 |url=https://telegrafi.com/doku-tech-prezanton-programin-ekskluziv-qe-sjell-ne-tech-park-me-23-dhe-24-tetor/ |language=sq |access-date=21 November 2026}}</ref> In December 2024 a special edition was held in Berlin.<ref name="luma-berlin-2024">{{cite web |title=Doku.Tech in Berlin |publisher=Luma |url=https://lu.ma/3odhy4f8 |access-date=21 November 2026}}</ref> The 13th edition was held on 5–6 November 2026 in Pristina under the theme "The Future is Calling".<ref name="BotaSot2026">{{cite web |date=5 November 2026 |title=Kurti në DOKUTECH: Mbi 2,500 biznese të teknologjisë ofrojnë shërbime në Kosovë dhe jashtë saj |trans-title=Kurti at DOKUTECH: Over 2,500 technology businesses offer services in Kosovo and abroad |url=https://www.botasot.info/teknologji-shkence/2547009/kurti-ne-dokutech-mbi-2-500-biznese-te-teknologjise-ofrojne-sherbime-ne-kosove-dhe-jashte-saj/ |website=[[Bota Sot]] |language=sq |access-date=21 November 2026}}</ref><ref name="EkonomiaOnline2026">{{cite web |date=5 November 2026 |title=DokuTech 13, Kurti: Teknologjia, sektori më dinamik i ekonomisë |trans-title=DokuTech 13, Kurti: Technology, the most dynamic sector of the economy |url=https://ekonomiaonline.com/edicioni-i-13-te-i-doku-tech-kurti-sektori-i-teknologjise-eshte-nder-sektoret-me-dinamik-te-ekonomise/ |website=Ekonomia Online |language=sq |access-date=21 November 2026}}</ref><ref name="korrekt-2026">{{cite web |title=DOKU.TECH 2026 rikthehet më 5–6 nëntor: E ardhmja po thërret! |work=Korrekt Press |date=2 October 2026 |url=https://www.korrektpress.net/doku-tech-2026-rikthehet-me-5-6-nentor-e-ardhmja-po-therret/ |language=sq |access-date=21 November 2026}}</ref>
+
+== Editions ==
+{| class="wikitable"
+! Edition !! Year !! Dates !! Venue !! Theme !! Selected speakers !! Ref.
+|-
+| 1st || 2014 || 19–22 August || Prizren (during Dokufest) || Open, Security, Community, Content || [[Bruce Sterling]], [[Pedro Noel]], Deanna Zandt, Lee Bryant || <ref name="doku-2014" />
+|-
+| 2nd || 2015 || 8–9 August || League of Prizren complex, Prizren || Bringing the Future Closer || [[Esther Dyson]], [[Kentaro Toyama]], [[Yanki Margalit]], [[Peter Sunde]] || <ref name="doku-2015" />
+|-
+| rowspan="2" | 3rd || rowspan="2" | 2016 || 21 July || Pristina || Universe || [[Laura Mersini-Houghton]] || <ref name="Klan2016" />
+|-
+| 6–7 August || League of Prizren complex, Prizren || Reflection || [[Mike Butcher (journalist)|Mike Butcher]], Aral Balkan, [[Addie Wagenknecht]] || <ref name="k2-2016" /><ref name="PI2016" />
+|-
+| 4th || 2017 || 10–11 June || Termokiss, Pristina || Fear, Hope and Everything in Between || [[Birgitta Jónsdóttir]], [[David Batstone]], Matan Berkowitz || <ref name="k2-2017" /><ref name="telegrafi-2017" />
+|-
+| 5th || 2018 || 9–10 June || Termokiss, Pristina || One Person's Craziness Is Another One's Reality || Thomas Madsen-Mygdal, Drena Kusari, Alex Qin ||<ref name="UNW2018" /><ref name="telegrafi-2018b">{{cite web |title=DokuTech prezanton tre folësit e parë të edicionit "Flip the Script" |work=Telegrafi |date=18 May 2018 |url=https://telegrafi.com/dokutech-prezanton-tre-folesit-e-pare-te-edicionit-flip-script/ |language=sq |access-date=21 November 2026}}</ref>
+|-
+| 6th || 2019 || 8–9 June || Termokiss, Pristina || Digitizing the Human, Humanizing the Digital || [[Kashmir Hill]], [[Tariq Krim]], [[Brie Code]], [[Addie Wagenknecht]] || <ref name="ipko-2019a" />
+|-
+| 7th || 2020 || Autumn || Television (Klan Kosova) || Rewind || Yanki Margalit, Peter Sunde, Peter Van Valkenburgh || <ref name="telegrafi-2020" />
+|-
+| 8th || 2021 || From 13 November || Television (RTV Dukagjini) and online || Dare to Be the Change || Liviu Babitz, Rob Flaherty, Naim Hoxha ||<ref name="telegrafi-2021">{{cite web |title=DOKU.TECH prezanton dy folësit e parë të edicionit "Dare to be the Change" |work=Telegrafi |year=2021 |url=https://telegrafi.com/doku-tech-prezanton-dy-folesit-e-pare-te-edicionit-dare-change/ |language=sq |access-date=21 November 2026}}</ref>
+|-
+| 9th || 2022 || 9–12 June || Termokiss, Pristina || My Face Is Not a Barcode || Krenar Komoni, Diana Gehlhaus, Henrik Chulu ||
+|-
+| 10th || 2023 || 27–28 May || Palace of Youth and Sports, Pristina || Bringing the Future Closer, Together || [[Mira Murati]], Pamela Mishkin, Ralph Talmont, Maciej Kuziemski ||<ref name="telegrafi-2023a">{{cite web |title="Doku.Tech": Lista e plotë e folësve të jashtëzakonshëm në këtë edicion |work=Telegrafi |year=2023 |url=https://telegrafi.com/doku-tech-lista-e-plote-e-folesve-te-jashtezakonshem-ne-kete-edicion/ |language=sq |access-date=21 November 2026}}</ref>
+|-
+| rowspan="3" | 11th || rowspan="3" | 2024 || June || Palace of Youth and Sports, Pristina || Fluture || [[Mikko Hyppönen]], [[Ida Tin]], Shkumbin Hamiti || <ref name="telegrafi-2024" />
+|-
+| 23–24 October || Tech Park Prishtina || OctoberTech || Nitasha Sarin, Franziska Hoffmann, Anila Hyka Smørgrav ||<ref name="pm-2024">{{cite web |title=Prime Minister Kurti visited the annual DokuTech conference, which is holding its 11th edition |publisher=Office of the Prime Minister of Kosovo |date=24 October 2024 |url=https://kryeministri.rks-gov.net/?p=259717 |access-date=21 November 2026}}</ref>
+|-
+| 3 December || Betahaus, Berlin || Special Edition || Saruul Krause-Jentsch, Arikia Millikan || <ref name="luma-berlin-2024" />
+|-
+| 12th || 2025 || 22–24 October || Tech Park Prishtina || Bringing the Future Closer, Together || Edi Demaj, Chris Petrillo ([[Wikimedia Foundation]]), Hanan Elmasu || <ref name="telegrafi-2025a" />
+|-
+| 13th || 2026 || 5–6 November || Palace of Youth and Sports, Pristina || The Future is Calling || Naomi Roth, Ilir Sela || <ref name="korrekt-2026" />
+|}
+
+== See also ==
+* [[Information and communications technology in Kosovo]]
+* [[re:publica]]
+* [[Tech Open Air]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://www.doku.tech/}}
+
+{{Draft categories|
+[[Category:Technology conferences]]
+[[Category:Festivals in Kosovo]]
+[[Category:Recurring events established in 2014]]
+[[Category:Culture in Pristina]]
+[[Category:Prizren]]
+[[Category:Science and technology in Kosovo]]
+}}

@@ -1,0 +1,214 @@
+{{AfC submission|d|ai|u=~2026-61511-86|ns=118|decliner=S0091|declinets=20261125160438|ts=20261122121350}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=FILMGATE|ns=118|decliner=Helpful Raccoon|declinets=20261117034153|small=yes|ts=20261116074230}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=This will need to be rewritten without the use of AI.  See [[WP:Your first article]] for guidance.  [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 16:04, 25 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiI used ChatGPT to help draft and organize the article text. The previous submission was declined because of LLM-generated content.
+
+https://chatgpt.com/s/cx_6b02dc1210588191bbd97b7f8cbf05eb</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-61511-86|~2026-61511-86]] ([[User talk:~2026-61511-86|talk]]) 12:13, 22 November 2026 (UTC)}}
+
+{{AfC comment|1=Please ''delete'' (not just rewrite) all text, while keeping the review templates, and start over without an LLM. See [[Help:Your first article]] for general advice. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 03:41, 17 November 2026 (UTC)}}
+
+----
+
+{{Short description|Emirati TV series 2026}}
+{{Draft topics|entertainment|television}}
+{{AfC topic|media}}
+
+{{Infobox television
+| name                 = Fog Island
+| native_name          = جزيرة الضباب
+| genre                = {{Plainlist|
+* [[Mystery fiction|Mystery]]
+* [[Thriller (genre)|Thriller]]
+* [[Science fiction on television|Science fiction]]
+}}
+| director             = [[Mansoor Al Yabhouni Al Dhaheri|Mansoor Al Dhaheri]]
+| starring             = {{Plainlist|
+* Talal Al Balushi
+* [[:ar:إبراهيم الزدجالي|Ibrahim Al Zadjali]]
+* Iman Tarek
+* Yousef Al Kaabi
+* [[:ar:لجين إسماعيل|Lujain Ismail]]
+* [[:ar:رشا بلال|Rasha Bilal]]
+}}
+| country              = [[United Arab Emirates]]
+| language             = [[Arabic]]
+| num_seasons          = 1
+| num_episodes         = 15
+| producer             = [[Mansoor Al Yabhouni Al Dhaheri|Mansoor Al Dhaheri]]
+| location             = {{Plainlist|
+* [[Abu Dhabi]]
+* [[Al Ain]]
+* [[Thailand]]
+}}
+| runtime              = Approximately 40 minutes
+| network              = [[Abu Dhabi Media|ADMN]] on Starzplay
+| first_aired          = {{Start date|2026|11|5}}
+}}
+
+'''''Fog Island'''''  is an Emirati mystery thriller television series  directed by [[Mansoor Al Yabhouni Al Dhaheri|Mansoor Al Dhaheri]]. Produced for [[Abu Dhabi Media|Abu Dhabi Media Network]], the Arabic-language series consists of 15 episodes and premiered on ADMN through Starzplay on 5 November 2026.<ref name="Manara">{{cite web |date=5 November 2026 |title=من إنتاج شبكة أبوظبي للإعلام… «جزيرة الضباب» يأخذ المشاهدين إلى المجهول حصرياً على منصة ADMN على تطبيق ستارزبلاي |url=https://almanara.media/archives/82159 |website=Al Manara |language=ar}}</ref><ref name="Talent">{{cite news |last=Alkhoori |first=Sadeq |date=8 November 2026 |title='Emirati talent can become stars': Local actors look beyond breakout roles to long-term careers |url=https://en.aletihad.ae/news/culture/4704417/-emirati-talent-can-become-stars---local-actors-look-beyond |work=Aletihad}}</ref>
+
+The series follows an expedition stranded on a mysterious island, where its members encounter unexplained phenomena while attempting to survive. Filming took place in the [[United Arab Emirates]] and [[Thailand]].<ref name="Talent" /><ref name="Story">{{cite web |date=10 November 2026 |title=قصة مسلسل جزيرة الضباب.. بعثة علمية تواجه أسرار جزيرة غامضة في دراما إماراتية جديدة |url=https://shbabbek.com/show/287624 |website=Shbabbek |language=ar}}</ref>
+
+== Premise ==
+A scientific expedition sets out to investigate unusual phenomena in the [[Persian Gulf]]. A storm leaves the group stranded on an unfamiliar island, surrounded by fog and obscured by secrets. As the expedition's members search for a way to escape, they face unexplained events and growing uncertainty about the island and one another.<ref name="Story" /><ref name="Manara" />
+
+The story also follows Hareb's search for his daughter, Sarah. The ship ''Al Salam'' and an island where time behaves unusually form part of the unfolding mystery.<ref name="Platform">{{cite web |title=Jazeerat Al-Dabab (Fog Island) |url=https://starzplay.com/en/admn/series/jazeerat-aldabab-fog-island/827712552148 |access-date=16 November 2026 |website=Starzplay}}</ref>
+
+== Cast and characters ==
+{| class="wikitable"
+!Actor
+!Arabic name
+!Character
+!Reference
+|-
+|Talal Al Balushi
+|طلال البلوشي
+|Hareb
+|<ref name="Cast">{{cite web |date=10 November 2026 |title=أبطال مسلسل جزيرة الضباب 2026.. قائمة الفنانين وأدوارهم |url=https://shbabbek.com/show/287625 |website=Shbabbek |language=ar}}</ref>
+|-
+|[[:ar:إبراهيم الزدجالي|Ibrahim Al Zadjali]]
+|إبراهيم الزدجالي
+|Uncle Fadel
+|<ref name="Cast" />
+|-
+|Iman Tarek
+|إيمان طارق
+|Sarah, Hareb's daughter
+|<ref name="Cast" />
+|-
+|Yousef Al Kaabi
+|يوسف الكعبي
+|Abdullah
+|<ref name="Cast" />
+|-
+|[[:ar:رشا بلال|Rasha Bilal]]
+|رشا بلال
+|Noura
+|<ref name="Cast" />
+|-
+|Ibrahim Al Musharakh
+|إبراهيم المشرخ
+|Jassim
+|<ref name="Cast" />
+|-
+|Jean Dahdouh
+|جان دحدوح
+|Murad
+|<ref name="Cast" />
+|-
+|[[:ar:لجين إسماعيل|Lujain Ismail]]
+|لجين إسماعيل
+|Adel
+|<ref name="Roles2">{{cite web |title=مسلسل جزيرة الضباب: القصة والأبطال وعدد الحلقات وأين يُعرض |url=https://aloooytv.com/blog/jazeerat-aldabab-series |access-date=16 November 2026 |website=AlooYTV |language=ar}}</ref>
+|-
+|[[:ar:فاطمة الحوسني|Fatima Al Hosani]]
+|فاطمة الحوسني
+|—
+|<ref name="Cast" />
+|-
+|[[:ar:خالد النعيمي|Khaled Al Nuaimi]]
+|خالد النعيمي
+|Yasser
+|<ref name="Roles2" />
+|-
+|Mohamed Al Kaabi
+|محمد الكعبي
+|Khalid
+|<ref name="Roles2" />
+|-
+|[[:ar:رفيعة الهاجسي|Rafeea Al Hajsi]]
+|رفيعة الهاجسي
+|Suad
+|<ref name="Roles2" />
+|-
+|[[:ar:سلامة المزروعي|Salama Al Mazrouei]]
+|سلامة المزروعي
+|Mariam's mother
+|<ref name="Roles2" />
+|-
+|Shama Ghaith
+|شما غيث
+|Amina
+|<ref name="Roles2" />
+|-
+|Abdullah Al Junaibi
+|عبدالله الجنيبي
+|Nasser
+|<ref name="Roles2" />
+|-
+|[[:ar:حمد الكبيسي|Hamad Al Kubaisi]]
+|حمد الكبيسي
+|Officer Hamad
+|<ref name="Roles2" />
+|-
+|Muna Al Zadjali
+|منى الزدجالي
+|Layla
+|<ref name="LaunchInterview2">{{cite news |date=5 November 2026 |title=إنتاج «أبوظبي للإعلام» ويعرض اليوم على منصة ADMN.. «جزيرة الضباب».. دراما إماراتية تمزج بين الرعب والتشويق |url=https://www.aletihad.ae/news/دنيا/4703805/إنتاج--أبوظبي-للإعلام--ويعرض-اليوم-على-منصة-admn----جزيرة-ال |work=Al Ittihad |language=ar}}</ref>
+|-
+|Ali Saleh (Bin Soweileh)
+|علي صالح (بن صويلح)
+|Issa
+|<ref name="Roles2" />
+|-
+|Reem Al Balushi
+|ريم البلوشي
+|Young Mariam
+|<ref name="Roles2" />
+|-
+|Humaid Al Mezini
+|حميد المزيني
+|Mariam's father
+|<ref name="Roles2" />
+|-
+|Majid Al Mazmi
+|ماجد المزمي
+|Suhail
+|<ref name="Roles2" />
+|}
+
+== Production ==
+
+=== Writing and direction ===
+The series was written by Ahmed Bazour, with dramatic treatment and direction by Mansoor Al Dhaheri.<ref name="Cast" /> Launch coverage described it as an original production of Abu Dhabi Media Network.<ref name="Manara" /> ''Al-Masry Al-Youm'' identified Al Dhaheri as the series' producer and director.<ref name="Masry">{{cite news |date=28 October 2026 |title=أسرار وصراعات في جزيرة غامضة.. «جزيرة الضباب» يجمع نجوم الخليج والوطن العربي في تجربة درامية جديدة |url=https://www.almasryalyoum.com/news/details/4395387 |work=Al-Masry Al-Youm |language=ar}}</ref>
+
+=== Casting ===
+Talal Al Balushi plays Hareb in his first leading television role. In an interview with ''Aletihad'', he discussed the role as an opportunity for Emirati actors to take on larger parts in television productions. Yousef Al Kaabi, who also appears in the series, worked on casting and dialect supervision.<ref name="Talent" />
+
+The cast includes performers from the United Arab Emirates and other Arab countries, including Ibrahim Al Zadjali, Rasha Bilal, Lujain Ismail and Fatima Al Hosani.<ref name="Cast" /><ref name="Manara" />
+
+=== Filming ===
+Filming took place in Abu Dhabi, Al Ain and Thailand.<ref name="Locations">{{cite news |date=4 November 2026 |title=مسلسل «جزيرة الضباب» الإماراتي.. غداً على ADMN |url=https://www.aletihad.ae/news/دنيا/4703558/مسلسل--جزيرة-الضباب--الإماراتي---غدا-على-admn |work=Al Ittihad |language=ar}}</ref> Ibrahim Al Zadjali discussed filming in [[Krabi province|Krabi]], Thailand, and the development of his character, Uncle Fadel, through makeup and collaboration with the director.<ref name="Interview">{{cite web |date=5 November 2026 |title=(إبراهيم الزدجالي): في (جزيرة الضباب) لا تبحثوا عن وسامتي.. فالعم فاضل سيصدمكم! |url=https://shahrayar-stars.com/2026/11/126676/ |website=Shahrayar Stars |language=ar}}</ref>
+
+=== Visual approach ===
+''Emarat Al Youm'' described the series' visual approach as drawing on Hollywood-style suspense, highlighting its [[cinematography]] and [[visual effects]].<ref name="Visuals">{{cite news |date=7 November 2026 |title=«جزيرة الضباب».. تشويق هوليوودي برؤية إماراتية |url=https://www.emaratalyoum.com/life/four-sides/2026-11-07-1.2100042 |work=Emarat Al Youm |language=ar}}</ref>
+
+== Series overview ==
+The first season consists of 15 episodes.<ref name="Khaleej">{{cite news |date=4 November 2026 |title=إنتاج شبكة أبوظبي للإعلام.. «جزيرة الضباب» رحلة درامية إلى المجهول |url=https://www.alkhaleej.ae/node/6312796 |work=Al Khaleej |language=ar}}</ref>
+{| class="wikitable" style="text-align:center"
+!Season
+!Episodes
+!First released
+!Original platform
+|-
+|1
+|15
+|5 November 2026
+|ADMN on Starzplay
+|}
+
+== Broadcast and release ==
+An October 2026 announcement gave 5 November as the series' scheduled release date on Starzplay.<ref name="Alanba">{{cite news |date=29 October 2026 |title=«جزيرة الضباب» 5 نوفمبر على «ستارزبلاي» |url=https://www.alanba.com.kw/1382683 |work=Al-Anba |language=ar}}</ref> The series premiered on ADMN through Starzplay on 5 November 2026.<ref name="Talent" />
+
+Starzplay lists new episodes on Mondays and Thursdays.<ref name="Platform" /> Launch coverage reported that the Arabic-language series was available with English [[subtitles]].<ref name="Manara" />
+
+== References ==
+{{Reflist}}
+
+== External links ==
+
+* [https://thefogislandseries.com/ Official website]
+* [https://starzplay.com/en/admn/series/jazeerat-aldabab-fog-island/827712552148 Fog Island] on Starzplay
+* [[imdbtitle:50731605|Fog Island]] at [[IMDb]]

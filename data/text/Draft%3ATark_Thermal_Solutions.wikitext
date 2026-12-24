@@ -1,0 +1,93 @@
+{{AfC submission|d|ai|u=Vsandar27|ns=118|decliner=Sulfurboy|declinets=20261207214006|ts=20261207213837}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Vsandar27|ns=118|decliner=S0091|declinets=20261207150814|reason2=ai|small=yes|ts=20261207140643}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=As already advised, we do not allow LLM usage such as you disclosed. Please see [[WP:NOLLM]]. This will need to be re-written from scratch using your own words. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 21:40, 7 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used AI as a step-by-step guide on how to publish. I also used it to check for grammatical errors, misspellings, or missing sources. Finally, I checked whether the source links comply with wiki rules. I checked them one by one.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Vsandar27|Vsandar27]] ([[User talk:Vsandar27|talk]]) 21:38, 7 December 2026 (UTC)}}
+
+----
+{{Short description|German manufacturer of thermal management products}}
+{{Draft topics|business-and-economics|stem}}
+{{AfC topic|org}}
+
+{{Use dmy dates|date=December 2026}}
+{{Infobox company
+| name             = Tark Thermal Solutions
+| former_name      = Laird Thermal Systems (2018–2025)
+| type             = [[Privately held company|Private]]
+| industry         = [[Thermal management (electronics)|Thermal management]]
+| predecessor      = Thermal management division of Laird Technologies ([[Laird plc]])
+| founded          = {{start date|2018}}
+| hq_location_city = [[Rosenheim]]
+| hq_location_country = [[Germany]]
+| area_served      = Worldwide
+| key_people       = Max Kley (CEO)
+| products         = [[Thermoelectric cooling|Thermoelectric coolers]] and assemblies, temperature controllers, liquid cooling systems, specialty pumps
+| owner            = Bregal Unternehmerkapital (since 2021)
+| website          = {{URL|https://tark-solutions.com|tark-solutions.com}}
+}}
+
+'''Tark Thermal Solutions''' (rebranded in May 2025 from '''Laird Thermal Systems''') is a German manufacturer of active thermal management solutions, including [[Thermoelectric cooling|thermoelectric coolers]], temperature controllers, liquid cooling systems, and pumps.<ref name="es-rebrand" /> Headquartered in [[Rosenheim]], [[Germany]]<ref name="imprint" /><ref name="bwb2021" />, the company became an independent business in 2018 after [[Advent International]] acquired [[Laird plc]] and separated its thermal management division.<ref name="wsj2021" /><ref name="eepower" /> In July 2021, the company was acquired by the German private equity firm Bregal Unternehmerkapital.<ref name="unquote" /><ref name="eenews2021" /><ref name="bwb2021" /> It operates manufacturing and engineering facilities in Germany, the Czech Republic, Sweden, China, and the United States.<ref name="eenews2021" /><ref name="photonics-rebrand" />
+ 
+== History ==
+Tark Thermal Solutions originated as the thermal management business of Laird Technologies, a subsidiary of the British electronics group [[Laird plc]] that produced [[electromagnetic interference]] (EMI) shielding and thermal management components.<ref name="ed2005" /><ref name="edn2006" />
+ 
+In 2005, Laird Technologies acquired [[New Jersey]]-based Melcor Corporation, a manufacturer of thermoelectric modules and assemblies, and its Chinese subsidiary, Melcor Hua Yua, for US$17.4 million plus US$2.6 million for a minority stake in its Chinese joint venture.<ref name="ed2005" /> In December 2006, Laird Technologies acquired Coollabs AB, which traded as Supercool, a [[Gothenburg]]-based maker of thermoelectric cooler assemblies.<ref name="edn2006" />
+ 
+In 2011, Laird Technologies acquired Klüver Aggregatebau, a German supplier of compressor-based cooling systems for medical imaging equipment.<ref name="eet2011" /> 
+
+In 2013, it acquired Nextreme Thermal Solutions, a US-based manufacturer of thin-film thermoelectric technology.<ref name="rti" /><ref name="gcv" /><ref name="sbj2013" />
+ 
+In 2018, the private equity firm [[Advent International]] acquired Laird plc and split it into separate businesses.<ref name="fw2018" /><ref name="wsj2021" />
+ 
+After divesting Connected Vehicle Solutions to [[Molex]] in December 2018,<ref name="unquote-cvs" /><ref name="eenews2021" /> Advent established the thermal management division, Laird Thermal Systems, as an independent business.<ref name="eepower" /><ref name="ddt" />
+ 
+In July 2021, Advent sold Laird Thermal Systems to Bregal Unternehmerkapital.<ref name="unquote" /><ref name="advent" /><ref name="eenews2021" /><ref name="bwb2021" /> 
+
+In 2024, Laird Thermal Systems acquired Tark, Inc., a supplier of pumps and cooling systems for medical and industrial [[CT scan|CT]] and [[X-ray tube]]s, founded in 1985 and based in [[Dayton, Ohio]].<ref name="mnet-tark" /><ref name="bregal" /><ref name="es-tark" />
+ 
+== Operations ==
+Tark Thermal Solutions supplies thermal management solutions to equipment manufacturers in the medical, analytical, industrial, transportation, data center and telecommunications markets.<ref name="es-rebrand" />
+ 
+The company produces thermoelectric coolers and assemblies, temperature controllers, liquid cooling systems, heat exchangers, and specialty pumps.<ref name="es-rebrand" /> The company operates development and engineering centers in Rosenheim, Gothenburg, Durham, and Shenzhen, with manufacturing facilities in the Czech Republic and China since 2021.<ref name="eenews2021" />
+ 
+== Leadership and rebrand ==
+In April 2025, Max Kley was appointed chief executive officer. Before taking the role, Kley served as CEO of Freudenberg e-Power Systems. <ref name="es-kley" /><ref name="mdd-kley" /> 
+
+On 5 May 2025, the company rebranded as Tark Thermal Solutions, following the expiry of its licence agreement for the Laird name.<ref name="es-rebrand" /><ref name="photonics-rebrand" /> Its product portfolio was unchanged by the rebrand.<ref name="photonics-rebrand" />
+ 
+== References ==
+{{Reflist|refs=
+<ref name="es-rebrand">{{cite news |title=Laird Thermal Systems reveals new identity |url=https://www.electronicspecifier.com/news/laird-thermal-systems-reveals-new-identity/ |work=Electronic Specifier |date=5 May 2025}}</ref>
+<ref name="imprint">{{cite web |title=Imprint |url=https://tark-solutions.com/imprint |website=Tark Thermal Solutions |access-date=7 December 2026}}</ref>
+<ref name="photonics-rebrand">{{cite news |title=Laird Thermal Systems Rebrands as Tark Thermal Solutions |url=https://www.photonics.com/Articles/Laird-Thermal-Systems-Rebrands-as-Tark-Thermal/a70989 |work=Photonics.com |date=6 May 2025}}</ref>
+<ref name="wsj2021">{{cite news |title=Advent Plans Sale of U.K. Electronics Maker Laird Unit |url=https://www.wsj.com/business/deals/advent-plans-sale-of-u-k-electronics-maker-laird-unit-11612961673 |newspaper=The Wall Street Journal |date=10 February 2021 |url-access=subscription |access-date=7 December 2026}}</ref>
+<ref name="eenews2021">{{cite news |last=Flaherty |first=Nick |title=Laird Thermal sold to German private equity fund |url=https://www.eenewseurope.com/en/laird-thermal-sold-to-german-private-equity-fund/ |work=eeNews Europe |date=16 August 2021}}</ref>
+<ref name="bwb2021">{{cite web |title=Bregal Group; Laird Thermal Systems Group |url=https://www.bwb.gv.at/en/merger_control/2021/5590 |publisher=Austrian Federal Competition Authority |year=2021 |access-date=7 December 2026}}</ref>
+<ref name="mnet-tark">{{cite news |title=Laird Thermal Systems Acquires Pump and Cooling Specialist Tark |url=https://www.manufacturing.net/operations/news/22915858/laird-thermal-systems-acquires-pump-and-cooling-specialist-tark |work=Manufacturing.net |year=2024}}</ref>
+<ref name="edn2006">{{cite news |title=Laird acquires two EMI shielding specialists |url=https://www.edn.com/laird-acquires-two-emi-shielding-specialists/ |work=EDN |date=December 2006}}</ref>
+<ref name="ed2005">{{cite news |title=Acquisition Expands Thermal Management Portfolio |url=https://electronicdesign.com/news/article/21188517/acquisition-expands-thermal-management-portfolio |work=Electronic Design |year=2005}}</ref>
+<ref name="eet2011">{{cite news |title=Laird Technologies expands via foreign acquisition |url=https://www.eetimes.com/laird-technologies-expands-via-foreign-acquisition/ |work=EE Times |date=10 March 2011}}</ref>
+<ref name="sbj2013">{{cite news |title=Laird Technologies buys thermoelectric cooling startup |url=https://www.bizjournals.com/stlouis/blog/BizNext/2013/02/laird-technologies-buys-thermoelectric.html |work=St. Louis Business Journal |date=14 February 2013 |access-date=7 December 2026}}</ref>
+<ref name="rti">{{cite press release |title=Nextreme Thermal Solutions acquired by Laird Technologies |url=https://www.rti.org/news/nextreme-thermal-solutions-acquired-laird-technologies |publisher=RTI International |year=2013}}</ref>
+<ref name="gcv">{{cite news |title=Nextreme exits to Laird |url=https://globalventuring.com/blog/2013/02/16/nextreme-exits-to-laird/ |work=Global Corporate Venturing |date=16 February 2013}}</ref>
+<ref name="fw2018">{{cite news |title=Advent to acquire Laird for £1bn |url=https://www.financierworldwide.com/advent-to-acquire-laird-for-1bn |work=Financier Worldwide |date=May 2018}}</ref>
+<ref name="unquote-cvs">{{cite news |title=Advent-backed Laird sells off CVS division |url=https://www.unquote.com/uk/official-record/3011957/advent-backed-laird-sells-off-cvs-division |work=Unquote |year=2018 |url-access=subscription}}</ref>
+<ref name="eepower">{{cite news |title=Laird Thermal Systems Launches New Company with Advent International Investment |url=https://eepower.com/news/laird-thermal-systems-launches-new-company-with-advent-international-investment/ |work=EEPower |date=18 December 2018}}</ref>
+<ref name="ddt">{{cite news |title=Laird Thermal Systems spins off as separate business |url=https://www.designdevelopmenttoday.com/industries/manufacturing/news/21038146/laird-thermal-systems-spins-off-as-separate-business |work=Design & Development Today |date=21 December 2018}}</ref>
+<ref name="unquote">{{cite news |title=Bregal acquires Advent-backed Laird Thermal Systems |url=https://www.unquote.com/dach/official-record/3024597/bregal-acquires-advent-backed-laird-thermal-systems |work=Unquote |date=27 July 2021 |url-access=subscription}}</ref>
+<ref name="advent">{{cite press release |title=Advent International sells Laird Thermal Systems to Bregal Unternehmerkapital |url=https://www.adventinternational.com/?p=16473 |publisher=Advent International |date=23 July 2021}}</ref>
+<ref name="bregal">{{cite press release |title=BU portfolio company Laird Thermal Systems joins forces with American pumps and cooling systems manufacturer Tark Inc |url=https://bregal.com/news/bu-portfolio-company-laird-thermal-systems-joins-forces-with-american-pumps-and-cooling-systems-manufacturer-tark-inc |publisher=Bregal Unternehmerkapital |date=15 April 2024}}</ref>
+<ref name="es-tark">{{cite news |title=Laird Thermal Systems acquires Tark, Inc. |url=https://electronicspecifier.com/latest/laird-thermal-systems-acquires-tark-inc |work=Electronic Specifier |date=25 July 2024}}</ref>
+<ref name="es-kley">{{cite news |title=Laird Thermal Systems announces Max Kley as CEO |url=https://www.electronicspecifier.com/?p=38317 |work=Electronic Specifier |date=April 2025}}</ref>
+<ref name="mdd-kley">{{cite news |title=Laird Thermal Systems Announces Max Kley as New CEO |url=https://www.medicaldesigndevelopment.com/news/news/22939001/laird-thermal-systems-announces-max-kley-as-new-ceo |work=Medical Design & Development |date=18 April 2025}}</ref>
+}}
+ 
+== External links ==
+* {{Official website|https://tark-solutions.com}}
+ 
+[[:Category:Manufacturing companies of Germany]]
+[[:Category:Companies based in Bavaria]]
+[[:Category:Electronics companies established in 2018]]
+[[:Category:German companies established in 2018]]
+[[:Category:Private equity portfolio companies]]

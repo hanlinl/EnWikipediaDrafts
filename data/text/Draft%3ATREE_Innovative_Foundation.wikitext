@@ -1,0 +1,67 @@
+{{AfC submission|d|corp|u=Priya Joshi 07|ns=118|decliner=El Banhara|declinets=20261020160611|ts=20261016074224}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=most of the coverage either comes from the foundation itself, its funders, or interviews with the founder. The Indian Express piece is good, but [[WP:NCORP]] needs some independent sources that discuss the organisation in depth. The Sakal article looks like it may be connected to Sakal's own social foundation, so please check that. Also, whole sections (Education, Environment, Organisation) rely only on the foundation's website; those should be cut down or sourced to independent coverage. If more articles like the Indian Express one appear, please resubmit. [[User:El Banhara|El Banhara]] ([[User talk:El Banhara|talk]]) 16:06, 20 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The draft text was written with the help of Anthropic's Claude AI assistant, working only from the cited sources (news articles, Persistent Foundation annual report and the organisation's website). The submitter reviewed the text and citations. No transcript link is available.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Priya Joshi 07|Priya Joshi 07]] ([[User talk:Priya Joshi 07|talk]]) 07:42, 16 October 2026 (UTC)}}
+
+----
+
+{{Short description|Not-for-profit organisation in Pune, India}}
+{{Draft topics|south-asia}}
+{{AfC topic|org}}
+
+{{Infobox organization
+| name = TREE Innovative Foundation
+| abbreviation = TREEI
+| formation = 2018
+| founder = Tanveer Inamdar
+| type = [[Section 8 company]]
+| headquarters = [[Pune]], [[Maharashtra]], India
+| region_served = Maharashtra
+| key_people = Tanveer Inamdar (managing director)
+| website = {{URL|https://treei.org}}
+}}
+
+'''TREE Innovative Foundation''' ('''TREEI''') is a not-for-profit company based in [[Pune]], [[Maharashtra]], India. It was founded in 2018 by mechanical engineer Tanveer Inamdar.<ref name="tbi2025">{{cite web |last=Gupta |first=Shivani |title=Taking Electricity, Wherever They Go: Engineer's Portable Solar Units Power Huts of Tribal Migrants in Maharashtra |url=https://thebetterindia.com/418417/tanveer-inamdar-treei-foundation-portable-solar-energy-solution-tribal-families/ |work=[[The Better India]] |date=9 April 2025 |access-date=16 October 2026}}</ref> The organisation works in Pune city and [[Pune district]] on clean energy, school education, women's livelihoods and health, nutrition and river restoration.<ref name="about">{{cite web |title=About TREE Innovative Foundation |url=https://treei.org/about/ |publisher=TREE Innovative Foundation |access-date=16 October 2026}}</ref> Its best-known project, Mission Urja, installs solar power systems in tribal hamlets that are not connected to the electricity grid, and since 2025 has installed solar lighting and CCTV cameras at hill forts in the [[Sahyadri]].<ref name="ie2025">{{cite news |last=Nath |first=Dipanita |title=Forgotten Pune forts set to be solar-lit in effort to illuminate history |url=https://indianexpress.com/article/cities/pune/forgotten-pune-forts-solar-lit-illuminate-history-9935137/ |work=[[The Indian Express]] |date=9 April 2025 |access-date=16 October 2026}}</ref>
+
+== History ==
+Inamdar started the organisation in 2018 after working for multinational companies. The name TREE stands for "Technology Reuse Environment Empowerment".<ref name="tbi2025" /><ref name="bc2019">{{cite news |last=Roy |first=Pranita |title=Neer Chakra helps rural women in fetching water |url=https://www.thebridgechronicle.com/pune/neer-chakra-helps-rural-women-fetching-water-39336 |work=The Bridge Chronicle |date=17 August 2019 |access-date=16 October 2026}}</ref> It was formally registered in 2019 and was incorporated as a [[Section 8 company]] under the [[Companies Act, 2013]] in 2023.<ref name="about" /><ref>{{cite web |title=Company master data: TREE Innovative Foundation (CIN U72200PN2023NPL220779) |url=https://www.mca.gov.in/ |publisher=[[Ministry of Corporate Affairs]], Government of India |access-date=16 October 2026}}</ref>
+
+Its first project was the Neer Chakra, a three-wheeled cart for carrying water over hilly ground. The cart holds 80 litres and has a filter and a tap. After a pilot in May 2019, carts were given to 25 families in Zhende Wadi, a village about 30&nbsp;km from Pune, in August 2019.<ref name="bc2019" /> According to Inamdar, the water project showed that many of the same villages had no electricity, which led to Mission Urja in 2022.<ref name="tbi2025" />
+
+The organisation started a school programme, Program Dhruv, in 2020. A river restoration programme and an integrated village development programme followed in 2026.<ref name="about" /><ref name="dhara">{{cite web |title=Program DHARA |url=https://treei.org/program-dhara/ |publisher=TREE Innovative Foundation |access-date=16 October 2026}}</ref>
+
+== Programmes ==
+
+=== Mission Urja ===
+Mission Urja works mainly with the [[Katkari people|Katkari]] community in Haveli, Maval and Mulshi talukas of Pune district.<ref name="urja">{{cite web |title=Mission URJA: Village Edition |url=https://treei.org/program-urja-village/ |publisher=TREE Innovative Foundation |access-date=16 October 2026}}</ref> It uses two types of system: centralised solar installations of 15–20&nbsp;kW that supply huts through individual meters, and portable foldable solar units of about 3&nbsp;kg for migrant families without permanent homes. Small hydroelectric units are used where streams allow.<ref name="tbi2025" />
+
+Each village forms a committee of three men and two women to manage its system. Households pay {{INR}}10–50 a month into the committee's bank account to cover maintenance after the five-year equipment warranty, and local young people are trained to maintain the equipment.<ref name="tbi2025" />
+
+In November 2024 the organisation began a project with [[Netcracker Technology]] and the [[Imerys]] group to supply solar and hydroelectric power to three Katkari villages, starting at Velvani.<ref name="bc2024">{{cite news |last=Urunkar |first=Salil |title=Mission Urja: TREEI Foundation's Green Power Initiative Reaches Underserved Villages |url=https://www.thebridgechronicle.com/news/mission-urja-treei-foundations-green-power-initiative-reaches-underserved-villages |work=The Bridge Chronicle |date=26 November 2024 |access-date=16 October 2026}}</ref> ''The Better India'' reported in October 2025 that the programme had reached 945 households.<ref name="tbi2025b">{{cite web |last=Arora |first=Khushi |title=Diwali Special: How 7 Indians Are Lighting Up Villages Across India With Solar |url=https://thebetterindia.com/changemakers/solar-changemakers-lighting-up-rural-india-sustainable-energy-innovation-impact-10572427 |work=[[The Better India]] |date=20 October 2025 |access-date=16 October 2026}}</ref> The Marathi daily ''[[Sakal]]'' covered the programme in March 2026.<ref>{{cite news |title=Mission Urja Project: दुर्गम आदिवासी पाड्यांत सौरऊर्जेचा उजेड |trans-title=Mission Urja Project: Solar light in remote tribal hamlets |url=https://www.esakal.com/pune/mission-urja-project-illuminating-remote-tribal-hamlets-with-solar-energy-sakal-social-foundation-pjp78 |work=[[Sakal]] |date=28 March 2026 |language=mr |access-date=16 October 2026}}</ref> The organisation reported 41 villages and 1,398 households electrified, with 1,432&nbsp;kW installed, as of 2026.<ref name="programs">{{cite web |title=Our Programs |url=https://treei.org/programs/ |publisher=TREE Innovative Foundation |access-date=16 October 2026}}</ref>
+
+=== Hill forts ===
+In April 2025 the organisation announced plans to light hill forts in Pune district that are not maintained by the state, starting with [[Tikona]] and Ghangad. The plan included solar street lights, floodlights, solar-powered CCTV cameras with footage shared with local police, and mobile charging points for trekkers.<ref name="ie2025" /> The organisation lists Tikona and [[Sudhagad]] as completed, with work under way at about ten other forts.<ref name="fort">{{cite web |title=Mission URJA: Fort Edition |url=https://treei.org/program-urja-fort/ |publisher=TREE Innovative Foundation |access-date=16 October 2026}}</ref> In October 2026 Marathi newspapers reported that solar lighting and eight CCTV cameras had been installed at [[Asheri fort|Asherigad]].<ref>{{cite news |title=अशेरी गडावर सौर दिव्यांचा प्रकाश: सुरक्षेलाही बळकटी; आठ सीसीटीव्ही कॅमेऱ्यांची नजर |trans-title=Solar lights on Asherigad: security strengthened; eight CCTV cameras keep watch |work=[[Sakal]] |date=3 October 2026 |language=mr}}</ref><ref>{{cite news |title=अशेरी गडाच्या संरक्षणासाठी सोलर सीसीटीव्ही आणि एलईडी दिव्यांची सुविधा |trans-title=Solar CCTV and LED lights for the protection of Asherigad |work=[[Dainik Bhaskar]] |date=4 October 2026 |language=mr}}</ref>
+
+=== Education ===
+Program Dhruv, started in 2020, runs life-skills, counselling and career sessions for students in classes 5 to 12. According to the organisation, it works in about 80 government and rural schools in Mulshi, Maval, Purandar and Baramati talukas and in Pune city.<ref name="dhruv">{{cite web |title=Program DHRUV |url=https://treei.org/program-dhruv/ |publisher=TREE Innovative Foundation |access-date=16 October 2026}}</ref>
+
+=== Women's livelihoods and health ===
+Project Eklavya supports women-led small businesses in food processing and crafts. A production unit at Velhe, near Pune, was set up with support from Persistent Foundation; according to Persistent Foundation's 2023–24 annual report, the unit had 55 members and recorded a turnover of {{INR}}18.94 lakh that year.<ref name="pf2024">{{cite report |title=15th Annual Report 2023–24 |publisher=Persistent Foundation |year=2024 |pages=54–55 |url=https://www.persistentfoundation.org/wp-content/uploads/2024/08/persistent-foundation-annual-report-2023-24.pdf |access-date=16 October 2026}}</ref> The same report describes a nutrition project addressing [[anaemia]] among women using locally made food.<ref name="pf2024" /> Project Garima provides counselling and support for women.<ref name="programs" />
+
+=== Environment and village development ===
+Program Dhara works on the [[Mula-Mutha River]] in Pune using interception barriers, aeration, floating wetlands and bank planting. Its first phase, covering four sites in the Pune and [[Pimpri-Chinchwad]] municipal areas, was launched on World Rivers Day, 27 September 2026.<ref name="dhara" /> Program Utthan, started in 2026, combines the organisation's energy, water, education, health and livelihood work in four tribal villages in Mulshi taluka.<ref>{{cite web |title=Program UTTHAN |url=https://treei.org/program-utthan/ |publisher=TREE Innovative Foundation |access-date=16 October 2026}}</ref> Project Sahyog provides relief and other support, such as flood relief and wheelchair distribution.<ref name="programs" />
+
+== Organisation ==
+The organisation is led by Tanveer Inamdar as managing director, with Tamanna Inamdar as co-founder and advisory director. It is registered for [[corporate social responsibility]] funding with the Ministry of Corporate Affairs and under sections 12A and 80G of the [[Income Tax Act, 1961]].<ref name="about" /> Companies that have funded its projects include Netcracker Technology, Imerys and Persistent Foundation.<ref name="bc2024" /><ref name="pf2024" />
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://treei.org}}
+
+{{DEFAULTSORT:Tree Innovative Foundation}}
+[[:Category:Organisations based in Pune]]
+[[:Category:Non-profit organisations based in India]]
+[[:Category:Solar power in India]]

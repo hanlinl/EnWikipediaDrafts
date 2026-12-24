@@ -1,0 +1,83 @@
+{{Short description|Hydrogen fuel cell system developer}}
+{{Draft topics|technology}}
+{{AfC topic|org}}
+{{AfC submission|||ts=20261019135246|u=User980fdgkje9|ns=118}}
+{{AfC submission|d|adv|u=User980fdgkje9|ns=118|decliner=Deb|declinets=20261009173042|ts=20261001134800}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Parts were translated using DeepL. Translated text was assembled using ai chatbot (focussing on wikipedia syntax)</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:User980fdgkje9|User980fdgkje9]] ([[User talk:User980fdgkje9|talk]]) 13:48, 1 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:User980fdgkje9|User980fdgkje9]] ([[User talk:User980fdgkje9|talk]]) 13:44, 1 October 2026 (UTC)}}
+
+----
+
+
+
+{{Infobox company
+| name = zepp.solutions
+| type = [[Privately held company|Private]]
+| industry = [[Hydrogen technologies]], [[Fuel cell]] technology
+| founded = 2017
+| founders = Jan Bot, Jonas Brendelberger, Remco Duba, Joost Kortleve, Kevin Schreiber
+| hq_location_city = [[Delft]]
+| hq_location_country = Netherlands
+| website = {{URL|https://zepp.solutions/}}
+}}
+
+'''zepp.solutions''' is a Dutch technology company based in [[Delft]] that develops and manufactures integrated hydrogen [[fuel cell]] systems. Its systems are used in applications including heavy-duty road transport, construction equipment, shipping, port equipment and stationary power generation.<ref>{{cite web |title=Zepp.solutions |url=https://www.change.inc/bedrijven/zepp-solutions |access-date=1 October 2026 |website=Change Inc. |language=nl}}</ref>
+
+The company was founded in 2017 by Jan Bot, Jonas Brendelberger, Remco Duba, Joost Kortleve and Kevin Schreiber. Before founding the company, the five founders had been involved with the [[Forze|Forze Hydrogen Racing]] team at [[Delft University of Technology]], where they worked on hydrogen-electric racing cars and fuel cell systems.<ref>{{cite web |author=John van Ginkel |date=August 2020 |title=Zepp.solutions: We bouwen een optimaal systeem op, vanaf de kale brandstofcel |url=https://linkmagazine.nl/zepp-solutions-we-bouwen-een-optimaal-systeem-op-vanaf-de-kale-brandstofcel/ |website=Link Magazine |language=nl}}</ref><ref>{{cite web |title=Zepp.solutions |url=https://www.rdmrotterdam.nl/havenmakers/zepp-solutions |access-date=1 October 2026 |website=RDM Rotterdam |language=nl}}</ref><ref>{{cite web |author=Ellen Lengkeek |date=9 April 2025 |title=Changemaker Jan Bot (Zepp.solutions) ontwikkelt waterstof-brandstofcelsystemen |url=https://www.change.inc/mobiliteit/changemaker-jan-bot-zepp-solutions-ontwikkelt-waterstof-brandstofcelsystemen-er-komt-een-enorme-markt-op-ons-af-41633 |access-date=1 October 2026 |website=Change Inc. |language=nl}}</ref>
+
+== History ==
+
+=== Founding and early projects ===
+From 2012, the future founders of zepp.solutions were part of the technical team of Forze Hydrogen Racing. They established zepp.solutions in March 2017 at the Buccaneer Delft innovation centre.<ref>{{cite web |title=Zepp.solutions |url=https://www.rdmrotterdam.nl/havenmakers/zepp-solutions |access-date=1 October 2026 |website=RDM Rotterdam |language=nl}}</ref>
+
+One of the company's first projects was the development of a hydrogen-electric yard tractor with [[Terberg Group|Terberg]]. Zepp.solutions developed the fuel cell system and parts of the powertrain. In October 2020, United Waalhaven Terminals began field testing the YT203-H2 at the [[Port of Rotterdam]].<ref>{{cite web |date=29 October 2020 |title=Containertrekker op waterstof in haven Rotterdam |url=https://www.change.inc/energie/containertrekker-op-waterstof-in-haven-rotterdam-34977 |access-date=1 October 2026 |website=Change Inc. |language=nl}}</ref>
+
+Zepp.solutions also participated in the SWIM consortium to develop a hydrogen-electric water taxi for Rotterdam. The company supplied the fuel cell system for the twelve-passenger MSTX 22. <ref>{{cite web |date=5 April 2022 |title=Nederlanders bouwen eerste watertaxi op groene waterstof: "Dit is slechts het begin" |url=https://www.change.inc/mobiliteit/nederlanders-bouwen-eerste-watertaxi-op-groene-waterstof-dit-is-slechts-het-begin-38017 |access-date=1 October 2026 |website=Change Inc. |language=nl}}</ref><ref>{{cite web |date=20 April 2023 |title=Becoming Europe's hydrogen hub: one of Rotterdam's ambitions |url=https://www.portofrotterdam.com/en/news-and-press-releases/becoming-europes-hydrogen-hub-one-of-rotterdams-ambitions |access-date=1 October 2026 |website=Port of Rotterdam}}</ref>
+
+The company supplied a fuel cell module for ''Ab Initio'', a training vessel operated by the Rotterdam-based [[STC Group]]. The vessel entered service in 2022.<ref>{{cite web |date=14 July 2022 |title=New Dutch training vessel Ab Initio is ready for the future |url=https://swzmaritime.nl/news/2022/07/14/new-dutch-training-vessel-ab-initio-is-ready-for-the-future/ |access-date=1 October 2026 |website=SWZ Maritime}}</ref>
+
+=== Heavy-duty fuel cell systems and vehicles ===
+In September 2022, zepp.solutions presented the X150 at [[IAA Transportation]] in Hanover. The modular fuel cell system was developed for heavy-duty applications.<ref>{{cite web |author=Carrie Hampel |date=6 October 2022 |title=Zepp reveals H2 solution for heavy-duty applications |url=https://www.electrive.com/2022/10/06/zepp-reveals-h2-solution-for-heavy-duty-applications/ |access-date=1 October 2026 |website=electrive}}</ref>
+
+In early 2023, two [[Liebherr]] 916 Litronic excavators operated by Dutch contractor Jos Scholman were presented after being converted by Terberg Techniek from diesel to hydrogen-electric drivetrains. The machines used Y50 fuel cell systems and hydrogen storage systems supplied by zepp.solutions.<ref>{{cite web |author=Chris Randall |date=3 January 2023 |title=zepp.solutions converts two diesel excavators to hydrogen |url=https://www.electrive.com/2023/01/03/zepp-solutions-converts-two-diesel-excavators-to-hydrogen/ |access-date=1 October 2026 |website=electrive}}</ref>
+
+In September 2024, zepp.solutions presented '''Europa''', a hydrogen-electric tractor unit for heavy-duty road transport, at [[IAA Transportation]] in Hanover. <ref>{{cite web |author=Stef van Boekel |date=17 September 2024 |title=Delftse waterstof-elektrische vrachtwagen met rijbereik van 700 km gepresenteerd |url=https://tw.nl/delftse-waterstof-elektrische-vrachtwagen-met-rijbereik-van-700-km-gepresenteerd/ |access-date=1 October 2026 |website=TW |language=nl}}</ref> The truck was developed as part of the DREAMH2AUL project, which included logistics company Vos Transport Group.<ref>{{cite web |title=Duurzame innovatie op de Internationale Transportbeurs IAA |url=https://vostransportgroup.com/nieuws/duurzame-innovatie-op-de-internationale-transportbeurs-iaa/ |access-date=1 October 2026 |website=Vos Transport Group |language=nl}}</ref> In 2026, Vos Transport Group began using a Europa truck in its regular logistics operations.<ref>{{cite web |date=18 June 2026 |title=Deze vrachtwagens zie je bijna nooit op de weg in Nederland: ‘Alles is er duur aan’ |url=https://www.destentor.nl/deventer/deze-vrachtwagens-zie-je-bijna-nooit-op-de-weg-in-nederland-alles-is-er-duur-aan~a130d02d/ |access-date=1 October 2026 |website=De Stentor |language=nl}}</ref>
+
+=== Production and financing ===
+In 2023, zepp.solutions was awarded approximately €1.98 million from the European [[Just Transition Fund]] for the development of production facilities in the Rotterdam region. The project was intended to increase production capacity for its fuel cell systems.<ref>{{cite web |author=Chris Randall |date=29 August 2023 |title=zepp.solutions to build fuel cell plant near Rotterdam |url=https://www.electrive.com/2023/08/29/zepp-solutions-to-build-fuel-cell-plant-near-rotterdam/ |access-date=1 October 2026 |website=electrive}}</ref>
+
+In May 2024, the company raised €3 million in external capital from the Rotterdam Energy Transition Fund and a private investor. It was the company's first external equity investment.<ref>{{cite web |title=zepp.solutions - Challenger50 van 2024 |url=https://mtsprout.nl/ranking/challenger50-van-2024/bedrijf/zepp-solutions |website=MT/Sprout |date=2024 |language=nl}}</ref><ref>{{cite web |author=Team IO |date=7 May 2024 |title=€3 miljoen voor Nederlandse brandstofcelintegrator zepp.solutions |url=https://innovationorigins.com/nl/e3-miljoen-voor-nederlandse-brandstofcelintegrator-zepp-solutions/ |access-date=1 October 2026 |website=Innovation Origins |language=nl}}</ref>
+
+In June 2024, zepp.solutions received the Nieuwe Heldenprijs, an entrepreneurship award for young companies in the Rotterdam metropolitan region. <ref>{{cite web |author=Redactie Engineersonline |date=5 June 2024 |title=Nieuwe Heldenprijs naar ontwikkelaar van waterstof-brandstofcelsystemen Zepp.solutions |url=https://www.engineersonline.nl/nieuwe-heldenprijs-naar-ontwikkelaar-van-waterstof-brandstofcelsystemen-zepp-solutions/ |access-date=1 October 2026 |website=Engineers Online |language=nl}}</ref>
+
+=== Aviation, maritime and stationary power applications ===
+In 2024, a hydrogen-powered ground power unit was tested at [[Amsterdam Airport Schiphol]]. The unit was developed by zepp.solutions and Austrian manufacturer Dynell as part of the European TULIPS project.<ref>{{cite web |date=5 August 2024 |title=Primeur op Schiphol: luchthaven test eerste GPU op waterstof |url=https://nieuws.schiphol.nl/primeur-op-schiphol-luchthaven-test-eerste-gpu-op-waterstof/ |access-date=1 October 2026 |website=Schiphol |language=nl}}</ref>
+
+In December 2024, the [[Netherlands Aerospace Centre]] (NLR) entered into an agreement with zepp.solutions to develop a fuel cell system for a modified [[Pipistrel Velis Electro]]. <ref>{{cite web |date=17 December 2024 |title=NLR en zepp.solutions slaan handen ineen om op vloeibaar waterstof te vliegen |url=https://www.nlr.org/nl/newsroom/nieuws/nlr-en-zepp-solutions-slaan-handen-ineen-om-op-vloeibaar-waterstof-te-vliegen/ |access-date=1 October 2026 |website=Netherlands Aerospace Centre |language=nl}}</ref>
+
+In 2025, zepp.solutions was selected to supply fuel cell systems for NERA-H2, a project to introduce hydrogen-electric propulsion to river cruise vessels. <ref>{{cite web |author=Chris Randall |date=25 February 2025 |title=zepp.solutions to supply fuel cells for river cruise ship hydrogen project |url=https://www.electrive.com/2025/02/25/zepp-solutions-to-supply-fuel-cells-for-river-cruise-ship-hydrogen-project/ |access-date=1 October 2026 |website=electrive}}</ref>
+
+In 2025, the company introduced a range of containerised hydrogen-electric generator sets under the '''zepp.generator''' name. <ref>{{cite web |author=Beth Anton |date=4 November 2025 |title=Zepp.Solutions Launches High-Power Generator Series |url=https://www.renewableenergymagazine.com/hydrogen/zepp-solutions-launches-hhghpower-generator-series-20251104 |access-date=1 October 2026 |website=Renewable Energy Magazine}}</ref>
+
+One of the first operational applications was a hydrogen generator set supplied to Dutch hydraulic engineering contractor Van den Herik-Sliedrecht. The generator is used to charge the batteries of the electric wire crane vessel ''Prins ZEs'', formerly ''Prins 6''. In 2025, the Dutch infrastructure agency [[Rijkswaterstaat]] described ''Prins ZEs'' as the Netherlands' first fully emission-free wire crane vessel.<ref>{{cite web |title=Duurzame oplossingen in de praktijk: emissieloze schepen varen uit |url=https://www.rijkswaterstaat.nl/nieuws/archief/2025/10/duurzame-oplossingen-in-de-praktijk-emissieloze-schepen-varen-uit |access-date=1 October 2026 |website=Rijkswaterstaat |language=nl}}</ref><ref>{{cite web |date=10 November 2025 |title=Elektrisch baggeren dankzij nieuw ontwikkeld compact waterstof aggregaat |url=https://www.bouwmachines.nl/64430/elektrisch-baggeren-dankzij-nieuw-ontwikkeld-compact-waterstof-aggregaat |access-date=1 October 2026 |website=BouwMachines |language=nl}}</ref>
+
+
+
+== Technology ==
+Zepp.solutions develops modular [[proton-exchange membrane fuel cell]] systems, including the Y50 and X150, for use in vehicles and stationary applications.<ref>{{cite web |author=Carrie Hampel |date=6 October 2022 |title=Zepp reveals H2 solution for heavy-duty applications |url=https://www.electrive.com/2022/10/06/zepp-reveals-h2-solution-for-heavy-duty-applications/ |access-date=1 October 2026 |website=electrive}}</ref> The company has also developed the hydrogen-electric Europa truck and containerised generator sets.<ref>{{cite web |author=Stef van Boekel |date=17 September 2024 |title=Delftse waterstof-elektrische vrachtwagen met rijbereik van 700 km gepresenteerd |url=https://tw.nl/delftse-waterstof-elektrische-vrachtwagen-met-rijbereik-van-700-km-gepresenteerd/ |access-date=1 October 2026 |website=TW |language=nl}}</ref><ref>{{cite web |author=Beth Anton |date=4 November 2025 |title=Zepp.Solutions Launches High-Power Generator Series |url=https://www.renewableenergymagazine.com/hydrogen/zepp-solutions-launches-hhghpower-generator-series-20251104 |access-date=1 October 2026 |website=Renewable Energy Magazine}}</ref>
+
+== See also ==
+
+* [[Fuel cell]]
+* [[Hydrogen economy]]
+* [[Forze]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+
+* {{Official website|https://zepp.solutions/}}
+<!-- Important, do not remove anything above this line before article has been created. -->

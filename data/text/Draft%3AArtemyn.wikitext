@@ -1,0 +1,44 @@
+{{AfC submission|d|ai|u=~2026-60730-19|ns=118|decliner=Helpful Raccoon|declinets=20261116230523|reason2=corp|ts=20261116152004}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=No sources that count towards Wikipedia's notability criteria; coverage based on company announcements is not independent. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 23:05, 16 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used an AI assistant to help format MediaWiki markup (infobox and {{Cite web}} templates), check neutrality guidelines (WP:NPOV / WP:NCORP), and structure the draft based on independent secondary sources I gathered and verified.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-60730-19|~2026-60730-19]] ([[User talk:~2026-60730-19|talk]]) 15:20, 16 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[Special:Contributions/~2026-60730-19|~2026-60730-19]] ([[User talk:~2026-60730-19|talk]]) 15:16, 16 November 2026 (UTC)}}
+
+----
+
+{{Short description|Industrial minerals company}}
+{{Draft topics|business-and-economics|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->{{Infobox company
+| name = Artemyn
+| type = Private
+| industry = Industrial minerals
+| founded = {{Start date|2024|07|08}}
+| headquarters = [[Paris]], France
+| key_people = {{Plainlist|
+* [[Michael Flacks]] (Chairman)
+* Nilesh Shah (CEO)<ref name="FIEPA2026">{{Cite web |url=https://www.fiepa.org.br/post/minera%C3%A7%C3%A3o-avan%C3%A7a-em-esg-com-destaque-para-opera%C3%A7%C3%B5es-no-par%C3%A1 |title=Mineração avança em ESG com destaque para operações no Pará |website=Federação das Indústrias do Estado do Pará (FIEPA) |language=pt |date=2026-07-29 |access-date=2026-11-16}}</ref>
+}}
+| parent = Flacks Group
+| products = [[Kaolin]], [[calcium carbonate]], [[talc]], [[magnesium hydroxide]]
+| num_employees = {{circa|1,000}} (2024)<ref name="IM2024" />
+| website = {{URL|https://www.artemyn.com}}
+}}
+
+'''Artemyn''' is an industrial minerals company that extracts and processes minerals including [[kaolin]], [[calcium carbonate]], [[talc]], and [[magnesium hydroxide]] for the paper, packaging, paints, ceramics, and construction industries.<ref name="IM2024">{{Cite web |url=https://im-mining.com/2024/07/10/flacks-group-acquires-industrial-minerals-company-artemyn/ |title=Flacks Group acquires industrial minerals company Artemyn |website=International Mining |date=2024-07-10 |access-date=2026-11-16}}</ref><ref name="GMR2024">{{Cite web |url=https://www.globalminingreview.com/mining/10072024/flacks-group-acquires-artemyn/ |title=Flacks Group acquires Artemyn |website=Global Mining Review |date=2024-07-10 |access-date=2026-11-16}}</ref> Formed in July 2024 following the acquisition of [[Imerys]]'s paper-serving mineral assets by the private investment firm Flacks Group, the company employs approximately 1,000 people and operates 24 production facilities across the Americas, Asia, and Europe.<ref name="IM2024" /><ref name="GMR2024" />
+
+== History ==
+In 2023, French multinational [[Imerys]] initiated the divestment of its business division serving the paper and packaging sectors.<ref name="IM2024" /><ref name="PrintInd2024">{{Cite web |url=https://www.printindustry.news/story/46486/imerys-exits-the-paper-market |title=Imerys exits the paper market |website=Print Industry News |access-date=2026-11-16}}</ref> In April 2024, Imerys entered into an agreement to sell those mining and processing operations across Europe, Asia, and the Americas to Flacks Group.<ref name="IM2024" /><ref name="GMR2024" /> The transaction closed in July 2024, establishing the divested business as a standalone company operating under the name Artemyn.<ref name="IM2024" /><ref name="PrintInd2024" /><ref name="GMR2024" />
+
+Following the acquisition, Artemyn and Flacks Group became involved in a commercial dispute with Imerys subsidiary Mircal regarding post-closing payments and obligations tied to the Securities Purchase Agreement.<ref name="SDNY2025">{{Cite web |url=https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2025cv00622/635418/45/ |title=Mircal v. Flacks, No. 1:2025cv00622 |website=Justia Law |date=2025-08-14 |access-date=2026-11-16}}</ref>
+
+== Operations ==
+Artemyn operates mining sites and processing facilities across Europe, North America, South America, and Asia.<ref name="IM2024" /> Its products—kaolin, ground and precipitated calcium carbonate, talc, and magnesium hydroxide—are supplied as raw materials and functional fillers for paper, packaging, coatings, polymers, and ceramics manufacturing.<ref name="IM2024" /><ref name="GMR2024" /> In November 2025, the company expanded into the electrical wire and cable sector, supplying metakaolins and calcined kaolins for cable insulation applications.<ref name="WireCable2025">{{Cite web |url=https://www.wirecable.in/artemyn-enters-wire-and-cable-domain/ |title=Artemyn Enters Wire and Cable Domain with MetaKaolins & Calcined Kaolins |website=Wire & Cable India |date=2025-11-14 |access-date=2026-11-16}}</ref>
+
+In Brazil, the company operates kaolin extraction and processing facilities in the state of [[Pará]], including operations in [[Ipixuna do Pará|Ipixuna]] and port logistics infrastructure at the Port of Vila do Conde in [[Barcarena, Pará|Barcarena]].<ref name="G1Port2025">{{Cite web |url=https://g1.globo.com/pa/para/noticia/2025/09/19/embarcacao-bate-em-estrutura-de-graos-na-area-portuaria-no-para.ghtml |title=Balsa bate em estrutura de grãos no Porto Vila do Conde, Pará |website=G1 |language=pt |date=2025-09-19 |access-date=2026-11-16}}</ref> In April 2025, indigenous demonstrators occupied the headquarters of the State Secretariat for the Environment and Sustainability (SEMAS) in [[Belém]], Pará, raising environmental concerns regarding kaolin mining operations in the region.<ref name="G1Protest2025">{{Cite web |url=https://g1.globo.com/pa/para/noticia/2025/04/29/indigenas-ocupam-sede-da-secretaria-de-meio-ambiente-em-belem-contra-atuacao-de-mineradora.ghtml |title=Indígenas ocupam sede da Secretaria de Meio Ambiente em Belém contra atuação de mineradora |website=G1 |language=pt |date=2025-04-29 |access-date=2026-11-16}}</ref> Later that year, in September 2025, Artemyn partnered with Brazilian bioenergy company ComBio in Barcarena to use discarded açaí seeds as biomass fuel for its kaolin processing operations.<ref name="Exame2025">{{Cite web |url=https://exame.com/esg/em-barcarena-parceria-transforma-caroco-de-acai-em-energia-limpa-para-abastecer-industria/ |title=Em Barcarena, parceria transforma caroço de açaí em energia limpa para abastecer indústria |website=Exame |language=pt |date=2025-09-18 |access-date=2026-11-16}}</ref> In November 2026, the company implemented remote monitoring automation along its 338-kilometer kaolin pipeline in Pará, reducing inspection vehicle fuel consumption by 61.5 percent.<ref name="MineralPuerto2026">{{Cite web |url=https://mineralapuerto.com/mineral-a-puerto/artemyn-automatiza-mineroducto-de-caolin-y-reduce-615-de-combustible/ |title=Artemyn automatiza mineroducto de caolín y reduce 61,5% de combustible |website=Mineral a Puerto |language=es |date=2026-11-04 |access-date=2026-11-16}}</ref><ref name="BrasilMineral2026">{{Cite web |url=https://brasilmineral.com.br/noticias/operacao-remota-para-transporte-de-caulim-da-artemyn-e-reconhecida |title=Operação remota para transporte de caulim da Artemyn é reconhecida |website=Brasil Mineral |language=pt |date=2026-11-03 |access-date=2026-11-16}}</ref>
+
+== References ==
+{{Reflist}}

@@ -1,0 +1,44 @@
+{{AfC submission|d|v|u=Blessilius9|ns=118|decliner=DoubleGrazing|declinets=20261216063542|reason2=corp|ts=20261216062519}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Blessilius9|ns=118|decliner=Kisseran|declinets=20261118104618|small=yes|ts=20261118073248}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://claude.ai/chat/7b1c5342-d51d-451c-9a93-29302f778f2b?artifact=989a21ea-814f-465f-9f7c-17d521a84232</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Blessilius9|Blessilius9]] ([[User talk:Blessilius9|talk]]) 07:32, 18 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Blessilius9|Blessilius9]] ([[User talk:Blessilius9|talk]]) 06:25, 18 November 2026 (UTC)}}
+
+----
+{{Short description|Tanzanian information technology company}}
+{{Draft topics|internet-culture|software|business-and-economics|technology}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name                = YanaCorp Company Limited
+| industry            = [[Information technology]]
+| founded             = 2023
+| founder             = Nuru Lema
+| hq_location_city    = [[Dar es Salaam]]
+| hq_location_country = [[Tanzania]]
+| area_served         = Tanzania
+| website             = {{URL|https://yana.africa/}}
+}}
+
+'''YanaCorp Company Limited''' is a Tanzanian [[information technology]] company headquartered in [[Dar es Salaam]], with an additional office in [[Zanzibar]]. Founded in 2023 by chief executive officer Nuru Lema, the company develops enterprise and educational software and provides web hosting, cybersecurity, and IT infrastructure services.<ref name="site">{{cite web |url=https://yana.africa/ |title=YanaCorp |website=yana.africa |access-date=2026-11-18}}</ref><ref name="linkedin">{{cite web |url=https://tz.linkedin.com/company/yanacorp |title=YanaCorp |website=LinkedIn |access-date=2026-11-18}}</ref><ref name="dailynews">{{cite news |title=Young Tanzanian woman behind popular education app |url=https://dailynews.co.tz/young-tanzanian-woman-behind-popular-education-app/ |work=[[Daily News (Tanzania)|Daily News]] |access-date=2026-11-18}}</ref>
+
+==History==
+YanaCorp was established in 2023 by Nuru Lema.<ref name="linkedin"/><ref name="gmt">{{cite web |url=https://gracamacheltrust.org/uncategorized/mastering-self-advocacy-and-closing-thesalelessons-in-confidence-community-and-courage/ |title=Mastering Self-Advocacy and Closing the Sale |publisher=Graça Machel Trust |access-date=2026-11-18}}</ref>{{fv}} The company received early support for its educational technology work through the [[Mastercard Foundation]] EdTech Fellowship and grant funding for its school management platform.<ref name="dailynews"/><ref name="gmt"/> In December 2025, Lema represented the company at Tanzania's national technology startup week in Dar es Salaam.<ref name="shangwe">{{cite web |url=https://fullshangweblog.co.tz/2025/12/03/dkt-mwigulu-afunga-wiki-ya-kampuni-changayakiteknolojia/ |title=Technology startup event |website=Full Shangwe |date=3 December 2025 |access-date=2026-11-18}}</ref>{{fv}}
+
+In September 2026, YanaCorp applied to the [[Tanzania Communications Regulatory Authority]] (TCRA) for a cybersecurity services licence under the country's Converged Licensing Framework.<ref name="tcra">{{cite web |url=https://tcra.go.tz/news/public-notice/mamlaka-document-1 |title=Public notice |publisher=Tanzania Communications Regulatory Authority |date=15 September 2026 |access-date=2026-11-18}}</ref>{{fv}}
+
+==Products and services==
+YanaCorp's flagship education product is ShuleApp, a school administration platform launched commercially in 2024 for private schools in Tanzania. The software manages student records, examination results, fee tracking, and parent communication.<ref name="dailynews"/><ref name="site"/>
+
+Outside of education, the company offers domain registration, web hosting, managed cybersecurity, and business software, including customer relationship management (CRM), point-of-sale (POS), human resources, hospital management, legal practice, and unified communications systems.<ref name="site"/>
+
+==References==
+{{Reflist}}
+
+==External links==
+* {{Official website|https://yana.africa/}}
+
+[[:Category:Software companies of Tanzania]]
+[[:Category:Companies based in Dar es Salaam]]
+[[:Category:Technology companies established in 2023]]

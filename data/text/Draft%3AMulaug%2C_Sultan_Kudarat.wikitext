@@ -1,0 +1,79 @@
+{{AfC submission|d|ai|u=Minwrite|ns=118|decliner=Sulfurboy|declinets=20261121064858|ts=20261120084034}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI assistant to help format the wikitext, fix citation templates, and refine the English phrasing based on the sources I gathered and verified myself.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Minwrite|Minwrite]] ([[User talk:Minwrite|talk]]) 08:40, 20 November 2026 (UTC)}}
+
+----
+
+{{Short description|Barangay in Maguindanao del Norte, Philippines}}
+{{Draft topics|southeast-asia}}
+{{AfC topic|geo}}
+
+{{Draft article|nomove=yes}}
+{{Infobox settlement
+| name                    = Mulaug
+| official_name           = Barangay Mulaug
+| settlement_type         = [[Barangay]]
+| mapframe                = yes
+| mapframe-zoom           = 13
+| mapframe-width          = 250
+| mapframe-height         = 200
+| mapframe-caption        = Location of Mulaug in Sultan Kudarat, Maguindanao del Norte
+| pushpin_map             = Mindanao#Philippines
+| pushpin_label_position  = right
+| pushpin_map_caption     = Location within Mindanao and the Philippines
+| coordinates             = {{coord|7.2541|N|124.2434|E|region:PH-MGN_type:city(1563)|display=inline,title}}
+| subdivision_type        = Country
+| subdivision_name        = {{PHI}}
+| subdivision_type1       = [[Regions of the Philippines|Region]]
+| subdivision_name1       = [[Bangsamoro]]
+| subdivision_type2       = [[Provinces of the Philippines|Province]]
+| subdivision_name2       = [[Maguindanao del Norte]]
+| subdivision_type3       = [[Municipalities of the Philippines|Municipality]]
+| subdivision_name3       = [[Sultan Kudarat, Maguindanao del Norte|Sultan Kudarat]]
+| area_total_km2          = 1.39
+| elevation_m             = 11
+| population_as_of        = 2024
+| population_total        = 1563
+| population_density_km2  = auto
+| postal_code_type        = ZIP code
+| postal_code             = 9605<ref name="zipcode">{{Cite web |title=Mulaug, Maguindanao – ZIP Code 9605 |url=https://www.philippineszipcode.com/maguindanao-sultan-kudarat-mulaug-9605.html |website=Philippines ZIP Code |access-date=November 20, 2026}}</ref>
+| timezone                = [[Philippine Standard Time|PST]]
+| utc_offset              = +8
+}}
+
+'''Mulaug''' is a rural [[barangay]] in the municipality of [[Sultan Kudarat, Maguindanao del Norte|Sultan Kudarat]], [[Maguindanao del Norte]], [[Philippines]].<ref name="scene">{{Cite web |title=Mulaug, Sultan Kudarat, Maguindanao del Norte |url=https://scene.ph/atlas/maguindanao-del-norte/sultan-kudarat/mulaug |website=Scene.ph Atlas |date=November 16, 2026 |access-date=November 20, 2026}}</ref> In the 2024 census, it had a population of 1,563 people in 671 households.<ref name="scene" />
+
+== Geography ==
+Mulaug is situated on the island of [[Mindanao]] at approximately {{coord|7.2541|N|124.2434|E|display=inline}}, about {{convert|5.1|km|mi|abbr=on}} west of the Sultan Kudarat municipal hall.<ref name="scene" /><ref name="zenodo">{{Cite web |title=Geographic and Demographic Profile of Barangay Mulaug, Sultan Kudarat, Maguindanao del Norte (1990–2020) |url=https://zenodo.org/records/24358298 |website=Zenodo |access-date=November 20, 2026}}</ref> The barangay covers an approximate land area of {{convert|1.39|km2|sqmi|abbr=on}} and has an average elevation of about {{convert|11|m|ft|abbr=on}} above sea level.<ref name="scene" />
+
+It shares borders with Senditan to the northeast, Gang to the east, Banubo to the south, and Kalanganan I in [[Cotabato City]] to the west.<ref name="scene" /> Its postal code is 9605.<ref name="zipcode" />
+
+== Demographics ==
+Mulaug ranks 32nd in population among the 39 barangays of Sultan Kudarat.<ref name="scene" /> According to census records, its population rose from 829 in 1990 to 1,212 in 2010, declined to 833 in 2015, and grew to 1,084 in 2020 before reaching 1,563 in 2024.<ref name="scene" /><ref name="zenodo" />
+
+{| class="wikitable" style="text-align:right;"
+|+ Population history of Mulaug<ref name="scene" /><ref name="zenodo" />
+! Year !! Population !! Households
+|-
+| 1990 || 829 || —
+|-
+| 2010 || 1,212 || —
+|-
+| 2015 || 833 || 154
+|-
+| 2020 || 1,084 || —
+|-
+| 2024 || 1,563 || 671
+|}
+
+In the 2015 census, Mulaug recorded 154 households, an average household size of 5.41 members, and a median age of 22 years.<ref name="zenodo" />
+
+== References ==
+{{Reflist}}
+
+{{Draft categories|
+[[Category:Barangays of Maguindanao del Norte]]
+[[Category:Sultan Kudarat, Maguindanao del Norte]]
+}}
+
+{{Drafts moved from mainspace|date=November 2026}}

@@ -1,0 +1,62 @@
+{{AfC submission|d|corp|u=Guneet.singh29|ns=118|decliner=Thilio|declinets=20261026131445|ts=20261026114750}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The initial draft was generated using ChatGPT (https://chatgpt.com/share/6adf3cf5-45b8-83ee-912a-8f0e110b2589). Following the decline, I used Google Gemini to rewrite the draft (https://share.gemini.google/5NyObpcoyM5V). Gemini was used strictly to remove the initial AI's promotional language, format the infobox code, and ensure the tone fully complies with Wikipedia's Neutral Point of View (NPOV) guidelines without fabricating facts.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Guneet.singh29|Guneet.singh29]] ([[User talk:Guneet.singh29|talk]]) 11:47, 26 October 2026 (UTC)}}
+
+----
+
+{{Short description|Indian foodservice and facilities company}}
+{{Draft topics|south-asia|business-and-economics}}
+{{AfC topic|org}}
+
+{{Draft article|nomove=yes}}
+{{Infobox company
+| name = Compass Group India
+| logo = 
+| type = Subsidiary
+| industry = Food services and facilities management
+| founded = 2008
+| key_people = Rahul Shinde (Managing Director)
+| parent = [[Compass Group plc]]
+| headquarters = Gurugram, Haryana, India
+}}{{Infobox company
+| name = Compass Group India
+| type = Subsidiary
+| industry = Food services and facilities management
+| founded = 2008
+| key_people = Rahul Shinde (Managing Director)
+| parent = [[Compass Group plc]]
+| headquarters = Gurugram, Haryana, India
+}}
+'''Compass Group India''' is the Indian subsidiary of [[Compass Group plc]], a British multinational contract foodservice and facilities management company. Headquartered in Gurugram, it provides catering and workplace management services to corporate offices, manufacturing facilities, healthcare institutions, and educational campuses in India.<ref name="BusinessIndia2">{{cite news |date=7 October 2023 |title=Compass Group India serves the right menu |work=Business India}}</ref>
+
+== History ==
+Compass Group initially entered the Indian market in 1996 through a joint venture with Radhakrishna Hospitality Services. The joint venture dissolved in 2008, and Compass Group subsequently acquired local food and support services businesses to re-establish independent operations.<ref name="BusinessIndia2" />
+
+In September 2020, the company acquired a majority stake in [[SmartQ]], an Indian food technology company focusing on digital cafeteria systems.<ref name="SmartQInc422">{{cite news |date=20 March 2021 |title=Indian Foodtech Startup SmartQ Acquired By UK-Based Compass Group |url=https://inc42.com/buzz/indian-foodtech-startup-smartq-acquired-ny-uk-based-compass-group/ |work=Inc42}}</ref>
+
+In March 2022, the company launched Saarthi-FX, a digital workplace platform designed to manage asset compliance, facility maintenance, and workplace ticketing.<ref name="Saarthi2">{{cite news |date=25 November 2025 |title=Compass Group India Revolutionizes Workplace Management with AI-Powered Saarthi-FX |url=https://xcan.it/2025/11/25/compass-group-india-revolutionizes-workplace-management-with-ai-powered-saarthi-fx-3/ |work=Xcan.it}}</ref>{{fv}}
+
+In August 2024, Compass Group India acquired a 70 percent stake in ICS Foods Private Limited, a Delhi-based catering company specializing in the manufacturing sector.<ref name="ICSVerdict">{{cite news |date=8 August 2024 |title=Compass Group India acquires 70% stake in ICS Foods |url=https://www.verdictfoodservice.com/news/compass-india-ics-foods/ |work=Verdict Food Service}}</ref>
+
+Rahul Shinde was appointed Managing Director in June 2026.<ref name="Rahul2">{{cite news |date=16 June 2026 |title=Compass India appoints Rahul Shinde as Managing Director |url=https://www.peoplematters.in/news/appointments/compass-india-appoints-rahul-shinde-as-managing-director-50324 |work=People Matters}}</ref>
+
+== Operations ==
+Compass Group India operates across two primary segments: contract catering and facilities management. Its foodservice activities cover workplace dining, while facilities management involves the operation and maintenance of corporate and industrial sites.<ref name="BusinessIndia2" />
+
+As of early 2026, industry reports indicated the company operated across 1,100 to 1,200 sites in India, employing approximately 45,000 frontline staff. This included managing cafeterias for over 120 Global Capability Centres (GCCs).<ref name="TechCircle2">{{cite news |date=25 February 2026 |title=From cleaning robots to smart kitchens: How Compass Group India embeds AI across operations |url=https://www.techcircle.in/2026/02/25/from-cleaning-bots-to-smart-kitchens-compass-group-india-embeds-ai-across-300-gcc-sites |work=TechCircle}}</ref> The company also operates a healthcare division under the [[Medirest]] brand and manages retail micro-markets in cities such as Bengaluru and Hyderabad.<ref name="BS20262">{{cite news |date=1 January 2026 |title=Food services provider Compass India looks to tap into travel retail |url=https://www.business-standard.com/companies/news/food-services-provider-compass-india-looks-to-tap-into-travel-retail-126010100453_1.html |work=Business Standard}}</ref><ref name="Medirest2">{{cite news |date=17 October 2024 |title=Compass Group India addresses nutrition for patients and staff in hospitals through Medirest Platform |url=https://health.economictimes.indiatimes.com/news/industry/compass-group-india-addresses-nutrition-for-patients-and-staff-in-hospitals-through-medirest-platform/114337913 |work=ETHealthWorld}}</ref>{{fv}}
+
+== Technology ==
+The company utilises automated systems for facilities operations, energy monitoring, and food ordering. In 2026, Compass Group India integrated autonomous cleaning robots, camera-based workplace safety systems, and digital kiosks across its managed sites.<ref name="TechCircle2" /><ref name="BSRobotics2">{{cite news |date=2 June 2026 |title=From BPO to robo-BPO: Why robotics labs may need Indian homes, factories |url=https://www.business-standard.com/industry/news/india-physical-ai-robotics-data-outsourcing-real-world-training-126060200580_1.html |work=Business Standard}}</ref>
+
+== See also ==
+
+* [[Compass Group plc]]
+* [[Contract catering]]
+* [[Facilities management]]
+
+== References ==
+{{reflist}}
+
+== External links ==
+
+* [https://compass-group.co.in/ Compass Group India]

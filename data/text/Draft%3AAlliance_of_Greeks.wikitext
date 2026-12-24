@@ -1,0 +1,62 @@
+{{AfC submission|d|e|u=Greeceball Animations|ns=118|decliner=S0091|declinets=20261223153750|reject=yes|ts=20261218134018}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=NationalistGuy67|ns=118|decliner=Sulfurboy|declinets=20261101074744|small=yes|ts=20261101074552}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Socking.  [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 15:37, 23 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Gemini to translate it from Greek Wikipedia</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:NationalistGuy67|NationalistGuy67]] ([[User talk:NationalistGuy67|talk]]) 07:45, 1 November 2026 (UTC)}}
+
+----
+{{Short description|A political party}}
+{{Draft topics|southern-europe}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox political party
+| name = Alliance of Greeks
+| native_name = Συμμαχία Ελλήνων
+| native_name_lang = el
+| color_code = #1c2971
+| logo = [[File:Συμμαχια 1920 silver (cropped).png|230px]]
+| leader1_title = Secretary
+| leader1_name = Giannis Dimitrokallis
+| founder = Giannis Dimitrokallis 
+| founded = 14 September 2025
+| split_from = [[Spartans (Greek political party)|Spartans]]
+| headquarters = Griva Digeni 2, [[Agios Dimitrios]], Attica
+| ideology = [[Greek nationalism]]<br>[[National conservatism]]<br>[[Opposition to immigration]]
+| political_position = [[Far-right politics|Far-right]]
+| colors = {{color box|#1c2971}} Blue
+| seats1_title = [[Hellenic Parliament]]
+| seats1 = {{Infobox political party/seats|3|300|hex=#1C2971}}{{efn|Not an official parliamentary group}}
+| seats2_title = [[European Parliament]]
+| seats2 = {{Infobox political party/seats|0|21|hex=#1C2971}}
+| country = Greece
+| website = {{URL|https://symmaxia.net/}}
+}}
+
+The '''Alliance of Greeks''' ({{lang|el|Συμμαχία Ελλήνων}}, ''Symmaxia Ellinon'') is a [[nationalist]] [[political party]] in [[Greece]]. It was founded in 2024 by [[Independent politician|independent]] [[Member of Parliament|MPs]] as "Alliance of Independent MPs" before it became a party. The party's secretary is [[Giannis Dimitrokallis]].<ref>{{Cite web|url=https://www.kathimerini.gr/politics/564472093/sti-symmachia-ellinon-parapempei-enopsei-kalpis-o-kasidiaris/|title=Στη Συμμαχία Ελλήνων παραπέμπει ενόψει κάλπης ο Κασιδιάρης|last=Antoniou|first=Dora|date=2026-09-22|website=Kathimerini|language=greek|accessdate=2026-09-22}}</ref>
+
+== History ==
+Giannis Dimitrokallis begun establishing the party in 2025. [[Giorgos Manousos (politician)|Giorgos Manousos]] and [[Dionysis Valtogiannis]] joined later.<ref>{{Cite web|url=https://www.kathimerini.gr/politics/564459922/neos-politikos-foreas-me-fonto-ton-kasidiari-oi-kiniseis-dimitrokalli-kai-i-symmachia-ellinon/|title=Νέος πολιτικός φορέας με φόντο τον Κασιδιάρη – Οι κινήσεις Δημητροκάλλη και η «Συμμαχία Ελλήνων»|last=Souliotis|first=Giannis|date=2026-09-15|website=Kathimerini|language=greek|accessdate=2026-09-22}}</ref> They were elected in the [[June 2023 Greek parliamentary election]] with the [[Spartans_(Greek_political_party)|Spartans]] party before leaving the party and becoming independents.<ref>{{Cite web|url=https://www.kathimerini.gr/politics/564471121/me-spartiatiki-vitrina-to-neo-komma-kasidiari/|title=Με «Σπαρτιατική» βιτρίνα το νέο κόμμα Κασιδιάρη|last=Koukoumakas|first=Kostas|date=2026-09-21|website=Kathimerini|language=greek|accessdate=2026-09-22}}</ref>
+
+On 21 September 2026, [[Ilias Kasidiaris]] announced his support for the party with a video on [[YouTube]], a few days after his release from prison, without specifying if he would run with the party in the next elections.<ref>{{Cite web|url=https://www.protothema.gr/politics/article/1882006/o-kasidiaris-anakoinose-oti-stirizei-ti-summahia-ellinon-ti-eipe-gia-to-an-tha-einai-upopsifios/|title=Ο Κασιδιάρης ανακοίνωσε ότι στηρίζει τη «Συμμαχία Ελλήνων», τι είπε για το αν θα είναι υποψήφιος|website=ProtoThema|language=greek|accessdate=2026-09-21}}</ref>
+
+== Elected representatives ==
+=== Hellenic Parliament ===
+* '''[[East Attica (constituency)|East Attica]]''': Giannis Dimitrokallis
+* '''[[Athens B2|Athens B2]]''': Giorgos Manousos
+* '''[[Aetolia-Acarnania (constituency)|Aetolia-Acarnania]]''': Dionysis Valtogiannis
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+{{Political parties in Greece}}
+
+[[:Category:Political parties established in 2025]]
+[[:Category:National conservative parties in Greece]]
+[[:Category:Nationalist parties in Greece]]
+[[:Category:Far-right political parties in Greece]]

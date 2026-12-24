@@ -1,0 +1,86 @@
+{{AfC submission|d|nn|u=Nelsonsuarezlarre|ns=118|decliner=Theroadislong|declinets=20261222171353|reason2=ai|ts=20261222151027}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Press releases cannot be used to establish notability. [[User:Theroadislong|Theroadislong]] ([[User talk:Theroadislong|talk]]) 17:14, 22 December 2026 (UTC)}}
+
+{{AfC comment|1=AI garbage. [[User:Theroadislong|Theroadislong]] ([[User talk:Theroadislong|talk]]) 17:13, 22 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>AI was used to clean up citations and pull from our PR website for citations</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Nelsonsuarezlarre|Nelsonsuarezlarre]] ([[User talk:Nelsonsuarezlarre|talk]]) 15:10, 22 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Nelsonsuarezlarre|Nelsonsuarezlarre]] ([[User talk:Nelsonsuarezlarre|talk]]) 16:32, 21 December 2026 (UTC)}}
+
+----
+{{Short description|American financial crime compliance software company}}
+{{Draft topics|media|business-and-economics|technology}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = Sigma360
+| logo = 
+| former_name = Sigma Ratings
+| type = [[Privately held company|Private]]
+| industry = [[Financial technology]]
+| founded = {{start date|2017}}
+| founder = Stuart Jones Jr.<br />Gabrielle Haddad
+| key_people = Stuart Jones Jr. (CEO)
+| products = Financial crime risk screening software
+| website = {{URL|https://www.sigma360.com}}
+| hq_location_city = [[New York City]]
+| hq_location_country = U.S.
+}}<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''Sigma360''' (formerly '''Sigma Ratings''') is a [[New York City]] financial technology company that builds software for [[Money laundering|anti-money laundering]] and [[financial crime]] compliance. Banks and other firms use it for [[Economic sanctions|sanctions]] and watchlist screening, adverse media checks, [[know your customer]] reviews, and counterparty risk scoring.<ref name="aml2026" /><ref name="rebrand2023" />
+
+Stuart Jones Jr., a former [[United States Department of the Treasury|U.S. Treasury]] official, and Gabrielle Haddad, a lawyer, started the company. It came out in 2018 as a rating agency for emerging-market banks on financial crime exposure,<ref name="ft2018" /><ref name="euromoney2018" /> then changed its name to Sigma360 in 2023 as it moved toward risk management software.<ref name="rebrand20232" />
+
+== History ==
+
+=== Sigma Ratings (2017–2023) ===
+Before starting the firm, Jones helped set up the [[National Counterterrorism Center]], worked as a Treasury financial attaché in Afghanistan and the Middle East, and spent five years at [[Ernst & Young|EY]] advising emerging-market banks on money laundering and cybercrime.<ref name="euromoney20182" /> Haddad worked as a mergers and acquisitions lawyer in New York. They met in the [[MIT Sloan School of Management|MIT Sloan]] Fellows program.<ref name="euromoney20182" />
+
+Sigma Ratings appeared in July 2018 as a conduct and financial crime rating agency. Jones called it the first "business integrity rating agency".<ref name="ft20182" /><ref name="gf2018" /> At the end of that month it was still in beta, with a broader release set for autumn.<ref name="euromoney20182" /> Its software used [[artificial intelligence]] to turn public records into a score from 0 to 100, mapped to a AAA to C scale like [[Credit rating|credit ratings]].<ref name="ft20182" /> Banks could also pay for a deeper review based on internal controls.<ref name="gf2018" /> The first batch covered roughly 500 financial groups in 16 emerging markets, starting with smaller regional lenders that rely on [[Correspondent account|correspondent banking]] links to global banks.<ref name="ft20182" /><ref name="euromoney20182" />
+
+In July 2018, the company reported a $2.4 million seed round with [[Techstars]] and [[Barclays]] through its fintech accelerator.<ref name="euromoney20182" /><ref name="ft20182" /> A Barclays executive told the ''[[Financial Times]]'' the goal was to become the "S&P of anti-money laundering".<ref name="ft20182" /> That same year, Haddad testified before the [[United States House Committee on Financial Services|House Financial Services Committee]] as an expert witness on counterparty risk.<ref name="ft20182" />
+
+In October 2020, [[Fitch Group]] invested through Fitch Ventures alongside FinTech Collective, Contour Ventures, and Barclays.<ref name="fitch2020" /> In January 2021, the ''Financial Times'' reported that [[Fitch Ratings]] used the firm's software to review banks' non-financial risks, pulling from more than 30,000 news outlets and 1,000 other databases such as corporate registries to flag leadership turnover and sudden moves into new markets.<ref name="ft2021" /><ref name="rbi2021" />
+
+In September 2022, Sigma Ratings raised an undisclosed Series A led by Mosaik Partners, joined by FinTech Collective, Contour Ventures, and AngelList Ventures.<ref name="finsmes2022" />
+
+=== Sigma360 (2023–present) ===
+In September 2023, the company rebranded as Sigma360 and rolled out a risk decisioning platform for KYC, counterparty, third-party, and [[supply chain]] checks via a web app and [[API|APIs]].<ref name="rebrand20233" />
+
+In March 2026, Sigma360 raised $17.3 million in a Series B led by Moderne Ventures, with Vocap Partners, [[Orrick, Herrington & Sutcliffe|Orrick]], Contour Ventures, and Mosaik Partners.<ref name="axios2026" /><ref name="aml20262" /> Management said the money would go toward risk data, AI automation, and overseas sales, and reported reaching profitability in 2025.<ref name="aml20262" /> In July 2026, it announced [[ISO/IEC 27001]] certification for information security management.<ref name="iso2026" />
+
+== Products ==
+The platform pairs risk data and screening tools with AI automation for sanctions and watchlist checks, real-time transaction screening introduced in September 2025, adverse media monitoring, ongoing KYC, and network risk scoring.<ref name="aml20263" /><ref name="chartis2026" /><ref name="txn2025" /><ref name="entityrisk2024" /><ref name="rebrand20234" /> Since 2025, Sigma360 has added AI agents for alert triage, adverse media ranking, and enhanced due diligence reports, with analysts keeping final sign-off, alongside HyperScan, a free web-search screening tool released in January 2025.<ref name="matchagent" /><ref name="amagent2026" /><ref name="edd2026" /><ref name="hyperscan2025" />
+
+== Recognition ==
+In 2025, [[Chartis Research]] named Sigma360 a category leader in its RiskTech Quadrant reports for name and transaction screening and for adverse media monitoring.<ref name="chartis20262" /> In Chartis's 2026 Financial Crime and Compliance50 report, company press releases cited category awards for adverse media solutions and data, though no independent source verified the 28th-place overall figure.<ref name="fcc50" />
+
+== Analysis ==
+In a 2020 ''Journal of Money Laundering Control'' paper, Daniel Cash weighed whether Sigma Ratings could adapt the credit rating model to anti-money laundering. He saw a viable niche that could ease compliance work, while warning that issuer-paid ratings and past agency failures could bring conflicts of interest and systemic risk.<ref name="cash2020" />
+
+== References ==
+{{Reflist|refs=<ref name="ft2018">{{cite news |last=Jenkins |first=Patrick |title=World's first 'integrity rating' agency launched |work=[[Financial Times]] |date=2018-07-01 |url=https://entrepreneurship.mit.edu/news/worlds-first-integrity-rating-agency-launched |via=Martin Trust Center for MIT Entrepreneurship |access-date=2026-12-07}}</ref>
+<ref name="euromoney2018">{{cite news |last=Fitzgeorge-Parker |first=Lucy |title=New rating agency ranks EM banks by financial crime risk |work=[[Euromoney]] |date=2018-07-30 |url=https://www.euromoney.com/article/b199687fhdbjk5/new-rating-agency-ranks-em-banks-by-financial-crime-risk |access-date=2026-12-07}}</ref>
+<ref name="gf2018">{{cite magazine |last=Snesareva |first=Aleksandra |title=AI-Driven Ratings Start-Up Brings Transparency To Banks |magazine=[[Global Finance (magazine)|Global Finance]] |date=2018-07-17 |url=https://gfmag.com/economics-policy-regulation/ai-driven-ratings-start-brings-transparency-banks/ |access-date=2026-12-07}}</ref>
+<ref name="fitch2020">{{cite press release |title=Sigma Ratings Announces Fitch Group as Investor to Drive Expansion of Its Risk Intelligence Platform |publisher=Sigma Ratings |via=PR Newswire |date=2020-10-29 |url=https://www.prnewswire.com/news-releases/sigma-ratings-announces-fitch-group-as-investor-to-drive-expansion-of-its-risk-intelligence-platform-301162847.html |access-date=2026-12-07}}</ref>
+<ref name="rbi2021">{{cite news |last=Mehta |first=Zubin |title=Fitch Ratings invests in French AI startup to better detect bank fraud |work=Retail Banker International |date=2021-01-19 |url=https://www.retailbankerinternational.com/news/fitch-ratings-invests-in-french-ai-startup-to-better-detect-bank-fraud/ |access-date=2026-12-21}}</ref>
+<ref name="ft2021">{{cite news |title=Fitch invests in AI start-up to better detect bank misconduct |work=[[The Irish Times]] |agency=[[Financial Times]] |date=2021-01-18 |url=https://www.irishtimes.com/business/financial-services/fitch-invests-in-ai-start-up-to-better-detect-bank-misconduct-1.4461209 |access-date=2026-12-21}}</ref>
+<ref name="finsmes2022">{{cite news |title=Sigma Ratings Raises Series A Funding |work=FinSMEs |date=2022-09-12 |url=https://www.finsmes.com/?p=238848 |access-date=2026-12-07}}</ref>
+<ref name="rebrand2023">{{cite press release |title=Sigma Ratings Rebrands as Sigma360, Launching the Definitive Enterprise Risk Decisioning Software Platform |publisher=Sigma360 |via=PR Newswire |date=2023-09-06 |url=https://www.prnewswire.com/news-releases/sigma-ratings-rebrands-as-sigma360-launching-the-definitive-enterprise-risk-decisioning-software-platform-301919175.html |access-date=2026-12-07}}</ref>
+<ref name="entityrisk2024">{{cite press release |title=Sigma360 Unveils Entity Risk: Representing A Major Efficiency Upgrade in Adverse Media Screening |publisher=Sigma360 |via=PR Newswire |date=2024-10-03 |url=https://www.prnewswire.com/news-releases/sigma360-unveils-entity-risk-representing-a-major-efficiency-upgrade-in-adverse-media-screening-302265785.html |access-date=2026-12-07}}</ref>
+<ref name="hyperscan2025">{{cite press release |title=Sigma360 Introduces HyperScan: Free AI-Powered Risk Screening for Compliance Professionals |publisher=Sigma360 |via=PR Newswire |date=2025-01-30 |url=https://www.prnewswire.com/news-releases/sigma360-introduces-hyperscan-free-ai-powered-risk-screening-for-compliance-professionals-302364089.html |access-date=2026-12-07}}</ref>
+<ref name="hns2025">{{cite web |title=Sigma360 AI Investigator Agent reduces manual reviews |work=[[Help Net Security]] |date=2025-07-10 |url=https://www.helpnetsecurity.com/2025/07/10/sigma360-ai-investigator-agent/ |access-date=2026-12-07}}</ref>
+<ref name="investigator2025">{{cite press release |title=Sigma360 Launches AI Agent for Compliance, Automating Risk Alert Clearing to Slash Manual Reviews by 90% |publisher=Sigma360 |via=PR Newswire |date=2025-07-10 |url=https://www.prnewswire.com/news-releases/sigma360-launches-ai-agent-for-compliance-automating-risk-alert-clearing-to-slash-manual-reviews-by-90-302502348.html |access-date=2026-12-07}}</ref>
+<ref name="txn2025">{{cite press release |title=Sigma360 Unveils Real-Time Transaction Screening for High-Volume Payments with Unprecedented Accuracy |publisher=Sigma360 |via=PR Newswire |date=2025-09-24 |url=https://www.prnewswire.com/news-releases/sigma360-unveils-real-time-transaction-screening-for-high-volume-payments-with-unprecedented-accuracy-302565845.html |access-date=2026-12-07}}</ref>
+<ref name="matchagent">{{cite web |title=Match Agent |publisher=Sigma360 |url=https://www.sigma360.com/solutions/match-agent/ |access-date=2026-12-07}}</ref>
+<ref name="amagent2026">{{cite press release |title=Sigma360 Launches Adverse Media Agent with News Prioritization, Reducing 95% of Irrelevant Noise |publisher=Sigma360 |via=PR Newswire |date=2026-05-20 |url=https://www.prnewswire.com/news-releases/sigma360-launches-adverse-media-agent-with-news-prioritization-reducing-95-of-irrelevant-noise-302777068.html |access-date=2026-12-07}}</ref>
+<ref name="chartis2026">{{cite web |title=Vendor Spotlight: Sigma360 - Watchlist and Adverse Media Monitoring Solutions, 2025 |publisher=Chartis Research |date=2026-01-06 |url=https://www.chartis-research.com/node/7947445 |access-date=2026-12-07}}</ref>
+<ref name="fcc50">{{cite press release |title=Sigma360 Awarded Top Adverse Media Solution and Top Adverse Media Data Ranking For Second Consecutive Year in Chartis Financial Crime and Compliance50, 2026 Report |publisher=Sigma360 |via=The AI Journal |date=2026-03-25 |url=https://aijourn.com/?p=509046 |access-date=2026-12-07}}</ref>
+<ref name="aml2026">{{cite news |last=O'Donoghue |first=Paul |title=Sigma360 raises $17m to scale AI-powered financial crime prevention tech |work=AML Intelligence |date=2026-03 |url=https://www.amlintelligence.com/2026/03/news-sigma360-raises-17m-to-scale-ai-powered-financial-crime-prevention-tech/ |access-date=2026-12-07}}</ref>
+<ref name="iso2026">{{cite press release |title=Sigma360 Earns ISO/IEC 27001:2022 Certification for Information Security Management |publisher=Sigma360 |via=PR Newswire |date=2026-07-22 |url=https://www.prnewswire.com/news-releases/sigma360-earns-isoiec-270012022-certification-for-information-security-management-302831551.html |access-date=2026-12-07}}</ref>
+<ref name="cash2020">{{cite journal |last=Cash |first=Daniel |title=Sigma ratings: adapting the credit rating agency model for the anti-money laundering world |journal=Journal of Money Laundering Control |volume=23 |issue=1 |pages=1–10 |date=2020 |doi=10.1108/JMLC-06-2019-0046 |url=https://publications.aston.ac.uk/id/eprint/39271/1/Sigma_Ratings.pdf |access-date=2026-12-21}}</ref>
+<ref name="axios2026">{{cite news |title=Sigma360 raises $17.3M for AI compliance |work=[[Axios (website)|Axios]] |date=2026-03-10 |url=https://www.axios.com/pro/fintech-deals/2026/03/10/sigma360-17-3m-ai-compliance |access-date=2026-12-21}}</ref>}}
+
+== External links ==
+- {{Official website|https://www.sigma360.com}}

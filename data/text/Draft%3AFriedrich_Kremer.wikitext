@@ -1,0 +1,56 @@
+{{AI-generated|date=November 2026}}
+{{AfC submission|d|ai|u=Webster-net|ns=118|decliner=Sulfurboy|declinets=20261128103721|ts=20261113175655}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI assistant to prepare an initial English draft from biographical material provided by Friedrich Kremer, to help find and check sources, and to format the references and wikitext. Professor Kremer and I reviewed the draft for factual accuracy. I revised the text before submission.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Webster-net|Webster-net]] ([[User talk:Webster-net|talk]]) 17:56, 13 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Webster-net|Webster-net]] ([[User talk:Webster-net|talk]]) 17:51, 13 November 2026 (UTC)}}
+
+----
+
+{{Short description|German experimental physicist}}
+{{Draft topics|biography|chemistry|physics}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox scientist
+| name              = Friedrich Kremer
+| birth_date        = 1949
+| fields            = [[Experimental physics]], [[polymer physics]], [[dielectric spectroscopy]]
+| workplaces        = [[Leipzig University]]<br>[[Max Planck Institute for Polymer Research]]<br>[[Max Planck Institute for Solid State Research]]
+| education         = [[LMU Munich]]<br>[[University of Freiburg]]
+| known_for         = [[Dielectric spectroscopy|Broadband dielectric spectroscopy]]
+| awards            = Karl Heinz Beckurts Prize (2005)<br>Whitehead Memorial Lecture (2009)<br>Wolfgang Ostwald Prize (2011)
+}}
+
+'''Friedrich Kremer''' (born 1949)<ref name="Leipzig2009">{{cite press release |last=Adams |first=Bärbel |title=Ehrung für Leipziger Physiker |publisher=Universität Leipzig |via=Informationsdienst Wissenschaft |date=20 November 2009 |url=https://idw-online.de/de/news345117 |language=de}}</ref> is a German experimental physicist with a research focus on [[dielectric spectroscopy|broadband dielectric spectroscopy]], [[polymer physics]] and the molecular dynamics of [[soft matter]].<ref name="Hiziroglu2010">{{cite journal |last=Hiziroglu |first=Huseyin |title=Conference report: 2009 IEEE Conference on Electrical Insulation and Dielectric Phenomena (CEIDP) |journal=IEEE Electrical Insulation Magazine |date=January–February 2010 |volume=26 |issue=1 |pages=36–39 |doi=10.1109/MEI.2010.5383928}}</ref> He held a chair in molecular physics at [[Leipzig University]] and is a professor emeritus there.<ref name="Emeritus">{{cite journal |last1=Anton |first1=A. M. |last2=Zhuravlev |first2=E. |last3=Kossack |first3=W. |display-authors=etal |title=Fingerprints of homogeneous nucleation and crystal growth in polyamide 66 as studied by combined infrared spectroscopy and fast scanning chip calorimetry |journal=Colloid and Polymer Science |year=2020 |volume=298 |page=706 |doi=10.1007/s00396-020-04666-9 |url=https://eprints.whiterose.ac.uk/id/eprint/163186/1/Anton2020_Article_FingerprintsOfHomogeneousNucle.pdf#page=11}}</ref>
+
+== Education and career ==
+Kremer studied physics at [[LMU Munich]], where he obtained his diploma in theoretical molecular physics. He subsequently completed his PhD in biological cybernetics at the [[University of Freiburg]].<ref name="Leipzig2009" />
+
+After completing his doctorate, Kremer worked at the [[Max Planck Institute for Solid State Research]] in Stuttgart, where he developed spectroscopic methods for measurements in the millimetre-wave and far-infrared ranges. Later, he became a senior research scientist at the [[Max Planck Institute for Polymer Research]] in [[Mainz]].<ref name="Hiziroglu2010" /> In 1993, he was appointed to a chair in molecular physics at Leipzig University.<ref name="Leipzig2009" /> From 1997 to 2008, he headed the university's Institute for Experimental Physics I.<ref name="GeyerMichel2023">{{cite book |last1=Geyer |first1=Bodo |last2=Michel |first2=Dieter |title=Geschichte der Physik an der Universität Leipzig |volume=2 |publisher=S. Hirzel |location=Stuttgart |year=2023 |at=p. 494, table 14.8b |doi=10.3813/9783777634500 |doi-access=free |url=https://biblioscout.net/de/content/10.3813/9783777634500.pdf#page=1097 |isbn=978-3-7776-3450-0 |language=de}}</ref> He later became professor emeritus and remains affiliated with the Peter Debye Institute for Soft Matter Physics at Leipzig University.<ref name="DFG">{{cite web |title=Professor Dr. Friedrich Kremer |url=https://gepris.dfg.de/gepris/person/1377251 |website=GEPRIS |publisher=German Research Foundation |language=de |access-date=5 November 2026}}</ref>
+
+== Research and professional activities ==
+Kremer's work focuses on broadband dielectric spectroscopy and its application to polymers, glass-forming materials and other forms of soft matter.<ref name="DFG" /> His research areas also include time-resolved [[Fourier-transform infrared spectroscopy]] and experiments with [[optical tweezers]].<ref name="Springer2014" />
+
+At the Max Planck Institute for Polymer Research, he developed automated measurement systems for dielectric spectroscopy covering a broad frequency range.<ref name="Hiziroglu2010" /> According to the Karl Heinz Beckurts Foundation, his measurement systems and sensors enabled new applications of dielectric spectroscopy and were brought to market readiness by a commercial manufacturer.<ref name="Beckurts">{{cite web |title=Karl Heinz Beckurts-Preis 2005 |url=https://beckurts-stiftung.de/karl-heinz-beckurts-preis-2005/ |publisher=Karl Heinz Beckurts Stiftung |date=5 December 2005 |language=de}}</ref>
+
+Kremer served as editor-in-chief of the journal ''[[Colloid and Polymer Science]]'' for more than 20 years. He later became its chief advisory editor. In 2014, the journal published a special issue in his honour.<ref name="SpecialIssue">{{cite journal |last1=Schönhals |first1=Andreas |last2=Papadakis |first2=Christine M. |title=Special issue in honor of Friedrich Kremer |journal=Colloid and Polymer Science |date=August 2014 |volume=292 |issue=8 |pages=1735–1736 |doi=10.1007/s00396-014-3292-y}}</ref> Kremer was also one of the founders of the International Dielectric Society and established the Springer book series ''Advances in Dielectrics'', for which he served as editor.<ref name="Springer2014">{{cite web |title=Dynamics in Geometrical Confinement |url=https://link.springer.com/book/10.1007/978-3-319-06100-9 |publisher=Springer Nature |year=2014 |access-date=5 November 2026}}</ref>
+
+== Awards and honours ==
+In 2005, Kremer received the Karl Heinz Beckurts Prize for his work on polymers and on the development and application of equipment for dielectric spectroscopy.<ref name="Beckurts" /> In 2009, he was selected to deliver the Whitehead Memorial Lecture at the IEEE Conference on Electrical Insulation and Dielectric Phenomena. His lecture was entitled "Broadband Dielectric Spectroscopy in Nano-(Bio)-Physics".<ref name="Hiziroglu2010" /> In 2011, the German Colloid Society awarded him the Wolfgang Ostwald Prize, which honours "the lifetime scientific achievements of outstanding specialists" in the field of pure or applied colloid science.<ref name="Ostwald">{{cite web |title=Ostwald Prize |url=https://kolloid-gesellschaft.de/en/awards/ostwald-award/ |publisher=Kolloid-Gesellschaft |access-date=5 November 2026}}</ref>
+
+== Selected books ==
+* {{cite book |editor-last1=Fröhlich |editor-first1=Herbert |editor-last2=Kremer |editor-first2=Friedrich |title=Coherent Excitations in Biological Systems |publisher=Springer |year=1983 |doi=10.1007/978-3-642-69186-7 |isbn=978-3-540-12540-2}}
+* {{cite book |editor-last1=Kremer |editor-first1=Friedrich |editor-last2=Schönhals |editor-first2=Andreas |title=Broadband Dielectric Spectroscopy |publisher=Springer |year=2002 |doi=10.1007/978-3-642-56120-7 |isbn=978-3-540-43407-8}}
+* {{cite book |editor-last1=Khokhlov |editor-first1=Alexei R. |editor-last2=Kremer |editor-first2=Friedrich |title=Polymer Science: A Comprehensive Reference |volume=1: Basic Concepts and Polymer Properties |url=https://shop.elsevier.com/books/polymer-science-a-comprehensive-reference/moeller/978-0-444-53349-4 |publisher=Elsevier |year=2012 |isbn=978-0-444-53349-4}}
+* {{cite book |editor-last=Kremer |editor-first=Friedrich |title=Dynamics in Geometrical Confinement |publisher=Springer |year=2014 |doi=10.1007/978-3-319-06100-9 |isbn=978-3-319-06099-6}}
+* {{cite book |last1=Schenk |first1=Wolfgang |last2=Kremer |first2=Friedrich |last3=Beddies |first3=Gunter |last4=Franke |first4=Thomas |last5=Galvosas |first5=Petrik |last6=Rieger |first6=Peter |title=Physikalisches Praktikum |edition=14 |publisher=Springer Spektrum |year=2013 |doi=10.1007/978-3-658-00666-2 |isbn=978-3-658-00665-5 |language=de}}
+* {{cite book |editor-last1=Kremer |editor-first1=Friedrich |editor-last2=Loidl |editor-first2=Alois |title=The Scaling of Relaxation Processes |publisher=Springer |year=2018 |doi=10.1007/978-3-319-72706-6 |isbn=978-3-319-72705-9}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://orcid.org/0000-0002-9743-9938 ORCID record]
+
+{{Authority control}}

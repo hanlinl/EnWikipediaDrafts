@@ -1,0 +1,75 @@
+{{AfC submission|d|film|u=MickeyBrad|ns=118|decliner=Silvers Rayleigh|declinets=20261116204410|ts=20261116152807}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to produce an initial outline, the infobox and the reference formatting, based on the two cited reviews. I then rewrote the prose sections and the plot in my own words and checked each claim against the sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:MickeyBrad|MickeyBrad]] ([[User talk:MickeyBrad|talk]]) 15:28, 16 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:MickeyBrad|MickeyBrad]] ([[User talk:MickeyBrad|talk]]) 15:26, 16 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:MickeyBrad|MickeyBrad]] ([[User talk:MickeyBrad|talk]]) 15:26, 16 November 2026 (UTC)}}
+
+----
+
+{{Short description|2026 Kenyan short film}}
+{{Draft topics|films|africa}}
+{{AfC topic|media}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Use dmy dates|date=November 2026}}
+{{Infobox film
+| name           = Little High
+| director       = Allan Bosire
+| writer         = {{ubl|Allan Bosire|Saumu Kombo}}
+| producer       = Brian Obigwa
+| starring       = {{ubl|Fridah Mumbe|Bilhah Muthui|Mugambi Ikiara|Dominic Musyoka}}
+| cinematography = Viboks Omondi
+| music          = {{ubl|Tevin Mulwa|Ibrahim Sidede}}
+| studio         = Synscope Media
+| distributor    = YouTube
+| released       = 2026
+| runtime        = 29 minutes<ref name="bd" />
+| country        = Kenya
+| language       = {{ubl|English|Swahili|Sheng}}
+}}
+
+'''''Little High''''' is a 2026 Kenyan [[black comedy|dark comedy]] [[short film]] directed by Allan Bosire, who wrote the screenplay with Saumu Kombo.<ref name="bd" /> Brian Obigwa produced it for Synscope Media, a production company based in Nairobi. Fridah Mumbe and Bilhah Muthui play two friends who try to buy [[cannabis]] to cheer themselves up after separate breakups, and spend the rest of the afternoon getting into trouble across [[Nairobi]].<ref name="uncut" /><ref name="bd" /> The film was released on [[YouTube]] and is free to watch.<ref name="uncut" />
+
+== Plot ==
+Zuri and Ciku, best friends, are both having trouble with their relationships, so they decide to buy cannabis to lift their moods. The purchase goes wrong: they knock out the dealer, Kamau, and drive off towards the [[Ngong Hills]] with him in the car. A police officer stops them on the way, and he turns out to spend his time filming videos for [[TikTok]].
+
+== Cast ==
+* Fridah Mumbe as Ciku
+* Bilhah Muthui as Zuri
+* Mugambi Ikiara as Kamau
+* Dominic Musyoka as the police officer
+
+== Production ==
+''Little High'' was produced by Brian Obigwa under Synscope Media, a Nairobi-based production company.<ref name="uncut" /> Viboks Omondi was the cinematographer and Lawrence Odiwa did the colour grading. Tevin Mulwa handled sound design and the final mix, and composed the score with Ibrahim Sidede. The soundtrack also uses two existing songs, "Nipende Tena" by Mango and "Cheza na ID" by Retro Perky.<ref name="uncut" />
+
+Shooting took place on location in and around Nairobi. The dialogue moves between languages and leans on local slang.<ref name="uncut" />
+
+== Release ==
+The film came out on YouTube in 2026 and runs for 29 minutes.<ref name="youtube" /><ref name="bd" />
+
+== Reception ==
+Stanslaus Manthi reviewed the film for ''[[Business Daily Africa|Business Daily]]'' in a round-up of Kenyan short films on YouTube. He liked that the story gets out of a single location, that costume is used to tell the two leads apart, and the performances; he also singled out an early action sequence in a car park and the composition of the aerial shots. The opening minutes, he wrote, are weighed down by exposition, and he found the editing conventional. He thought the two friends would have worked better with opposite problems rather than similar ones, and argued that the film's push for comedy undercuts its tension, citing the TikTok joke that introduces the police officer. Even so, he called it an enjoyable and well-directed short.<ref name="bd" />
+
+Uncut Media's review was positive. It picked out the rapport between Mumbe and Muthui, dialogue that sounds like the way young people in Nairobi actually speak, and the daylight photography, and said the running time was right for the material.<ref name="uncut" />
+
+== References ==
+{{Reflist|refs=
+<ref name="bd">{{cite news |last=Manthi |first=Stanslaus |title=Relationship themes, generic story telling and an opportunity |url=https://www.businessdailyafrica.com/bd/lifestyle/art/relationship-themes-generic-story-telling-and-opportunity-5656142 |work=Business Daily |publisher=Nation Media Group |date=2 November 2026 |access-date=16 November 2026 |url-access=subscription}}</ref>
+<ref name="uncut">{{cite web |title='Little High' Finds Comedy and Heartbreak in One Nairobi Afternoon |url=https://uncutmedia.live/2026/10/31/little-high-finds-comedy-and-heartbreak-in-one-nairobi-afternoon/ |website=Uncut Media Kenya |date=31 October 2026 |access-date=16 November 2026}}</ref>
+<ref name="youtube">{{cite AV media |title=Little High |url=https://www.youtube.com/watch?v=vBJeQ0Opvi8 |publisher=Synscope Media |via=YouTube |access-date=16 November 2026}}</ref>
+}}
+
+== External links ==
+* {{IMDb title|43537182}}
+* {{YouTube|vBJeQ0Opvi8|''Little High''}}
+
+[[:Category:2026 short films]]
+[[:Category:2026 black comedy films]]
+[[:Category:Kenyan short films]]
+[[:Category:Kenyan comedy films]]
+[[:Category:Films set in Nairobi]]
+[[:Category:Films shot in Kenya]]

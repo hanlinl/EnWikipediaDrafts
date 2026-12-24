@@ -1,0 +1,44 @@
+{{AfC submission|d|n|u=Yabgunizampasha|ns=118|decliner=Helpful Raccoon|declinets=20261031060825|reject=yes|ts=20261031035119}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Wikipedia only accepts articles about topics that have been covered in reliable sources such as [[The New York Times]]. (directory entries don't count) [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 06:08, 31 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help with the initial structure and formatting of the draft, including the infobox, section headings, and Wikipedia citation syntax. I also used it for English-language editing and clarification of Wikipedia's submission process. I reviewed and edited the content myself. AI-generated text was used as drafting assistance, not as a substitute for independent research or source verification.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Yabgunizampasha|Yabgunizampasha]] ([[User talk:Yabgunizampasha|talk]]) 03:51, 31 October 2026 (UTC)}}
+
+----
+
+{{Short description|Artillery simulation video game}}
+{{Draft topics|internet-culture|video-games}}
+{{AfC topic|product}}
+
+{{Italic title}}
+
+{{Infobox video game
+| title = Paladin HC
+| image =
+| developer = Fahrettin's House
+| publisher = Fahrettin's House
+| platforms = Microsoft Windows
+| genre = Artillery simulation
+| released = March 5, 2027
+}}
+
+'''''Paladin HC''''' is an upcoming artillery simulation video game developed and published by independent studio Fahrettin's House.
+
+== Gameplay ==
+
+The game focuses on operating a self-propelled howitzer. Its gameplay involves artillery firing calculations, ammunition management, resource management and coordination with allied units.
+
+== Development ==
+
+''Paladin HC'' is developed by Fahrettin's House, an independent game development studio. The game is being developed for Microsoft Windows and is distributed through Steam.<ref>{{cite web |title=Paladin HC |url=https://steamdb.info/app/5295290/info/ |website=SteamDB |access-date=31 October 2026}}</ref>
+
+The development roadmap includes a public playtest, a demo and a full release scheduled for March 5, 2027.
+
+== References ==
+
+{{Reflist}}
+
+== External links ==
+
+* [https://store.steampowered.com/app/5295290/Paladin_HC/ Paladin HC on Steam]
+* [https://www.oyungunlugu.com/oyunlar/paladin-hc Paladin HC on Oyun Günlüğü]

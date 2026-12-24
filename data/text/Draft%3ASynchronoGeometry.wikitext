@@ -1,0 +1,42 @@
+{{AfC submission|d|n|u=Saadat1349|ns=118|decliner=Kisseran|declinets=20261023211606|reject=yes|ts=20261023200059}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI tool (Claude) to translate the original Persian text into English and format it for Wikipedia. No AI was used to generate the theoretical content itself.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Saadat1349|Saadat1349]] ([[User talk:Saadat1349|talk]]) 20:00, 23 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Saadat1349|Saadat1349]] ([[User talk:Saadat1349|talk]]) 19:55, 23 October 2026 (UTC)}}
+
+----
+
+{{Short description|Theoretical framework in geometry}}
+{{Draft topics|stem}}
+{{AfC topic|stem}}
+
+SynchronoGeometry is a novel theoretical framework in geometry and the philosophy of time, introduced by Saadat Samadi, an independent researcher, in 2025. The theory defines time not as an external dimension, but as an intrinsic, rhythmic, and local property at every point in space.
+
+== Definition of the Theory ==
+In SynchronoGeometry, every point on a spatial manifold has its own specific temporal frequency. This perspective causes geometric structures such as geodesic paths, surfaces, and triangles to change dynamically and in a time-dependent manner. Unlike classical geometries such as Riemannian or pseudo-Riemannian geometry, this theory enables the modeling of non-causal relations and meaningful synchronies.<ref>{{Cite web |title=Saadat SAMADI {{!}} Master of Science {{!}} Research profile |url=https://www.researchgate.net/profile/Saadat-Samadi |access-date=2026-10-23 |website=ResearchGate |language=en}}</ref>
+
+== Difference from Classical Geometries ==
+In traditional geometries, time is considered an external and universal parameter. However, in SynchronoGeometry, time is defined intrinsically and locally at every point in space, which leads to structures that deform in response to temporal rhythms.
+
+== Applications ==
+SynchronoGeometry may find application in the following areas:
+
+* '''Theoretical physics:''' Redefining spacetime structures in quantum models
+* '''Cognitive science:''' Modeling temporal rhythms in neural networks
+* '''Philosophy of science:''' Understanding meaningful synchronies in human systems
+* '''Interactive media design:''' Spatial structures with local temporal responses
+
+== References ==
+
+* Samadi, Saadat. "SynchronoGeometry: A Novel Framework in Differential Geometry." ResearchGate, July 2025. DOI: 10.13140/RG.2.2.11938.95686.
+* Frankel, Theodore. ''The Geometry of Physics: An Introduction to Differential Geometry''. Cambridge University Press, 2011.
+* Spivak, Michael. ''A Comprehensive Introduction to Differential Geometry'' (Volumes 1–5). Publish or Perish, 1970–1999.
+* do Carmo, Manfredo. ''Differential Geometry of Curves and Surfaces''. Prentice Hall, 1976.
+* Carroll, Sean. ''Spacetime and Geometry: An Introduction to General Relativity''. Addison-Wesley, 2004.
+* Misner, Charles W., Thorne, Kip S., and Wheeler, John A. ''Gravitation''. W. H. Freeman, 1973.
+* Needham, Tristan. ''Visual Differential Geometry and Forms''. Princeton University Press, 2021.
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

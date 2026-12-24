@@ -1,0 +1,77 @@
+{{AfC submission|d|corp|u=Shakaruz|ns=118|decliner=Sulfurboy|declinets=20261218051020|ts=20261218050059}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I wrote the article text myself. I used  ChatGPT to suggest the topic, find sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Shakaruz|Shakaruz]] ([[User talk:Shakaruz|talk]]) 05:00, 18 December 2026 (UTC)}}
+
+----
+{{Short description|American health insurance company}}
+{{Draft topics|internet-culture|software|north-america|business-and-economics|medicine-and-health}}
+{{AfC topic|org}}
+
+{{Use dmy dates|date=December 2026}}
+{{Infobox company
+| name               = Devoted Health
+| type               = [[Privately held company|Private]]
+| industry           = [[Health insurance]], [[health care]]
+| founded            = {{start date and age|2017}}
+| founders           = {{ubl|[[Todd Park]]|Ed Park}}
+| hq_location_city   = [[Waltham, Massachusetts]]
+| hq_location_country = United States
+| key_people         = {{ubl|Ed Park (CEO)|Todd Park (executive chairman)}}
+| products           = [[Medicare Advantage]] plans
+| website            = {{URL|devoted.com}}
+}}
+'''Devoted Health''' is a private healthcare delivery and health insurance company based in [[Waltham, Massachusetts]]. Established in 2017 by brothers Ed and [[Todd Park]], Devoted Health offers [[Medicare Advantage]] plans across the United States to eligible individuals and seniors through both insurance and their proprietary technology platform alongside an in-house medical group.<ref name="bi2018" /><ref name="techcrunch2018" />
+
+== History ==
+Devoted Health was established in 2017 by Ed and Todd Park.<ref name="mobihealth2018" /> Todd Park previously co-founded [[Castlight Health]] and [[Athenahealth]], where Ed Park was a founding engineer and later chief technology officer and chief operating officer.<ref name="techcrunch2018" /><ref name="mobihealth2018" /> Furthermore, Todd Park was also [[Barack Obama]]'s [[Chief Technology Officer of the United States|Chief Technology Officer for the United States]].<ref name="techcrunch2018" /> When Devoted Health was first established, it sought to both offer insurance and directly deliver healthcare within the Medicare Advantage space, focusing on serving seniors through both services.<ref name="bi2018" />
+
+In 2019, Devoted Health released its first Medicare Advantage plans.<ref name="healthexec2018" /> Over the next few years, the company grew from serving a regional population to reaching 29 states around early 2026. In January of 2026, Devoted Health announced that they had approximately 466,000 members.<ref name="bi2026" /> In September of 2026, Devoted Health announced they had about 538,000 members and sought to enter 34 states.<ref name="beckers-g" /><ref name="beckers-2027" />
+
+== Operations and business model ==
+Devoted Health utilizes a vertically integrated Medicare Advantage model. This means that the organization receives monthly payments from the [[Centers for Medicare & Medicaid Services]] (CMS) based on each member enrolled. Additionally, they are responsible for paying for the healthcare needs of each member as they assume this risk.<ref name="bi2026" /> Overall, Devoted Health offers one combined plan that includes Medicare Parts A, B, and D (often with additional benefits like over-the-counter expenses, vision, and dental coverage).
+
+Ultimately, three main aspects exist within Devoted Health:
+
+Devoted Medical consists of an in-house, employed medical group that offers home visits, virtual healthcare, and annual health checks.<ref name="devoted-medical" /><ref name="devoted-series-e" />
+
+Member Guides are customer service professionals who help members get appointments, handle bills, and connect them to community services.<ref name="devoted-series-e" />
+
+Orinoco utilizes artificial intelligence and proprietary technology to combine everything from compliance reporting to electronic health records, claims handling, and care management.<ref name="devoted-series-e" /><ref name="bi2026" />
+
+== Funding and valuation ==
+Overall, Devoted Health had garnered about $2 billion total by late 2021 through multiple funding rounds using both private equity and venture capital.<ref name="mobihealth2021" /> Some of their initial funders were [[Venrock]], Oak HC/FT, F-Prime Capital, and [[Andreessen Horowitz]].<ref name="healthexec2018" /><ref name="mobihealth2018" /> In October of 2021, after completing their Series D funding round, they were valued at about $12.7 billion.<ref name="medcity2021" /><ref name="mobihealth2021" />
+
+After further Series E and Series F additions (including their Series F-Prime round in January of 2026 that valued the company at $16 billion), in October of 2026 Devoted Health completed their $555 million Series G round (led by [[Temasek Holdings]] and [[Advent International]]) that reportedly valued the company at $25 billion.<ref name="bi2026" /><ref name="beckers-g" /><ref name="fenwick" />
+
+== Governance ==
+Beyond the original founders, other individuals on Devoted Health's board have included well-known individuals from American politics and the healthcare industry, such as [[Kathleen Sebelius]] (former U.S. Secretary of Health and Human Services)<ref name="kff-sebelius" /> and [[Bill Frist]] (former U.S. Senate Majority Leader).<ref name="techcrunch2018" />
+
+== Criticism and industry context ==
+Like other Medicare Advantage insurers, Devoted Health operates in a sector that has been criticized by researchers, legislators, and other government officials. Overall, those who critique Medicare Advantage specifically have stated that the organizations typically over-earn by what is known as "[[upcoding]]" (the more aggressive reporting of the health conditions of members to allow themselves to receive more money from CMS based on their risks).<ref name="kff-coding" /> Furthermore, people have also stated that many of these companies use [[prior authorization]] that can limit or delay people's access to healthcare.<ref name="kff-pa" />
+
+== References ==
+{{reflist|refs=
+<ref name="bi2018">{{cite news |title='Now we can sprint': A startup founded by 2 brothers just raised $300 million to reinvent how we care for elderly Americans |url=https://www.businessinsider.in/now-we-can-sprint-a-startup-founded-by-2-brothers-just-raised-300-million-to-reinvent-how-we-care-for-elderly-americans/amp_articleshow/66250137.cms |work=[[Business Insider]] |date=October 2018 |access-date=17 December 2026}}</ref>
+<ref name="techcrunch2018">{{cite news |title=With $300M in new funding, Devoted Health launches its Medicare Advantage plan in Florida |url=https://techcrunch.com/2018/10/16/with-300m-in-new-funding-devoted-health-launches-its-medicare-advantage-plan-in-florida/ |work=[[TechCrunch]] |date=16 October 2018 |access-date=17 December 2026}}</ref>
+<ref name="mobihealth2018">{{cite news |title=Athenahealth alums' tech-enabled 'payvidor' startup Devoted lands $300M Series B |url=https://www.mobihealthnews.com/news/athenahealth-alums-tech-enabled-payvidor-startup-devoted-lands-300m-series-b |work=MobiHealthNews |date=October 2018 |access-date=17 December 2026}}</ref>
+<ref name="healthexec2018">{{cite news |title=New Medicare Advantage plan launches with $300M in funding |url=https://healthexec.com/topics/healthcare-policy/new-ma-plan-launches-300m-funding |work=HealthExec |date=October 2018 |access-date=17 December 2026}}</ref>
+<ref name="medcity2021">{{cite news |title=Devoted Health raises $1.1B, sending valuation soaring past $12B |url=https://medcitynews.com/2021/10/devoted-health-raises-1-1b-sending-valuation-soaring-past-12b/ |work=MedCity News |date=October 2021 |access-date=17 December 2026}}</ref>
+<ref name="mobihealth2021">{{cite news |last=Hackett |first=Mallory |title=Medicare Advantage startup Devoted Health rakes in $1.15 billion in Series D funding |url=https://www.mobihealthnews.com/news/medicare-advantage-startup-devoted-health-rakes-115-billion-series-d-funding |work=MobiHealthNews |date=October 2021 |access-date=17 December 2026}}</ref>
+<ref name="bi2026">{{cite news |title=Devoted Health is raising a new round of funding at a $25 billion valuation |url=https://www.businessinsider.com/healthcare-startup-devoted-health-could-be-valued-at-25-billion-2026-8 |work=[[Business Insider]] |date=21 August 2026 |access-date=17 December 2026}}</ref>
+<ref name="beckers-g">{{cite news |title=Devoted Health closes $1.2B financing deal amid expansion push |url=https://www.beckerspayer.com/?p=29196 |work=Becker's Payer Issues |date=October 2026 |access-date=17 December 2026}}</ref>
+<ref name="beckers-2027">{{cite news |title=Medicare Advantage looks stable for 2027. Underneath, it's shifting |url=https://www.beckerspayer.com/payer/medicare-advantage/medicare-advantage-looks-stable-for-2027-underneath-its-shifting/ |work=Becker's Payer Issues |year=2026 |access-date=17 December 2026}}</ref>
+<ref name="fenwick">{{cite web |title=Fenwick Represents Devoted Health in $550M Series G Funding |url=https://www.fenwick.com/insights/experience/fenwick-represents-devoted-health-550m-series-g-funding |publisher=Fenwick & West |access-date=17 December 2026}}</ref>
+<ref name="devoted-medical">{{cite web |title=About Devoted Medical |url=https://www.devoted.com/medical/about-devoted-medical |publisher=Devoted Health |access-date=17 December 2026}}</ref>
+<ref name="devoted-series-e">{{cite web |title=Devoted Health Series E |url=https://devoted.com/resources/devoted-health-series-e/ |publisher=Devoted Health |access-date=17 December 2026}}</ref>
+<ref name="kff-sebelius">{{cite web |title=Kathleen Sebelius |url=https://www.kff.org/person/kathleen-sebelius/ |publisher=KFF |access-date=17 December 2026}}</ref>
+<ref name="kff-coding">{{cite web |title=Decoding Medicare Advantage Coding Intensity |url=https://www.kff.org/medicare/decoding-medicare-advantage-coding-intensity/ |publisher=KFF |date=1 July 2026 |access-date=17 December 2026}}</ref>
+<ref name="kff-pa">{{cite web |title=Medicare Advantage Insurers Made Nearly 53 Million Prior Authorization Determinations in 2024 |url=https://www.kff.org/medicare/issue-brief/medicare-advantage-insurers-made-nearly-53-million-prior-authorization-determinations-in-2024/ |publisher=KFF |access-date=17 December 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://www.devoted.com}}
+
+[[:Category:Health insurance companies of the United States]]
+[[:Category:Companies based in Waltham, Massachusetts]]
+[[:Category:American companies established in 2017]]
+[[:Category:Medicare and Medicaid (United States)]]

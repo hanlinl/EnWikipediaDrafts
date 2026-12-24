@@ -1,0 +1,87 @@
+{{AfC submission|d|ai|u=Jblshiekh|ns=118|decliner=MSK|declinets=20261102223724|ts=20261102060503}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The facts, sources and corrections in this draft come from me: I supplied my own sourced biography document, corrected credits and dates, and reviewed every claim against the cited sources. I used an AI assistant (Claude) to help with the English wording and the wiki formatting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Jblshiekh|Jblshiekh]] ([[User talk:Jblshiekh|talk]]) 06:05, 2 November 2026 (UTC)}}
+
+----
+
+{{Short description|Syrian film and television director}}
+{{Draft topics|media|west-asia}}
+{{AfC topic|blp}}
+
+{{Infobox person
+| name          = Yaman Antabli
+| native_name   = {{lang|ar|يمان عنتابلي}}
+| nationality   = Syrian
+| occupation    = Director, screenwriter, producer
+| years_active  = 2016–present
+| known_for     = ''[[More Than a Day]]'' (2026)
+}}
+
+'''Yaman Antabli''' ({{langx|ar|يمان عنتابلي}}) is a Syrian film and television director and screenwriter, and the founder of the production company Darmisk.<ref name="interview" /> He began his career with short films made in [[Turkey]] about Syrian life, and later created, wrote and directed the miniseries ''[[More Than a Day]]'' (2026), which won a Silver award at the [[Telly Awards]].<ref name="enab" /><ref name="telly" />
+
+== Career ==
+=== Short films ===
+Antabli began making films in Turkey after seeking asylum there, alongside work in advertising. Through his company Darmisk he directed several short films, including ''Zaatar'', ''Makhtom'' (''Sealed'') and ''For Absurdism, Oh Vanguards''.<ref name="zamanalwasl" />
+
+In 2019 he directed the short drama ''For Absurdism, Oh Vanguards'', about childhood under [[Ba'athist Syria|Ba'athist rule]]: a group of pupils accidentally break a portrait of the head of state while playing football, and the game turns into a session of abuse. Antabli described the film as "the story of his childhood and the childhoods of 20 million Syrians". Press coverage compared its title to [[Omar Amiralay]]'s documentary ''[[A Flood in Baath Country]]''; the film was subtitled into five languages.<ref name="zamanalwasl" />
+
+=== Television ===
+In 2025, following the [[fall of the Assad regime]], Antabli shot his first project inside Syria, the miniseries ''More Than a Day'' (''Yom w Shway''), starring [[Yara Sabri]] and Jamal Al Ali.<ref name="interview" /> He created, wrote and directed the series, with Huthaifa Najm and Mwafak Zaidan taking part in its writers' workshop, and began it as a self-financed production before [[Alaraby Plus]] acquired its broadcast rights.<ref name="alkadri" /> The five-episode series concluded in February 2026,<ref name="enab" /> and won a Silver award in the Series – Drama (Online) category at the 2026 Telly Awards.<ref name="telly" /><ref name="sana" /> It also won second prize in the social drama category of the parallel television competition at the 26th [[Arab Radio and Television Festival]] in Tunis.<ref name="fuchsia" />
+
+== Style ==
+[[Enab Baladi]] wrote that Antabli "avoids direct rhetoric and prefers to leave space open for the viewer's interpretation".<ref name="enab" /> Critic Abdulnasir Alkadri linked his visual approach to [[Cinema of Iran|Iranian]] and European art cinema.<ref name="alkadri" /> Antabli has said he hopes to contribute to an independent Syrian cinema in the tradition of Omar Amiralay and [[Mohammad Malas]].<ref name="zamanalwasl" />
+
+== Filmography ==
+=== Short films ===
+{| class="wikitable"
+! Year !! Title !! Credited as
+|-
+| 2016 || ''Sahwa'' || Director, writer
+|-
+| 2017 || ''Zaatar'' || Director, writer
+|-
+| 2017 || ''The Way Starts Here'' || Director, writer
+|-
+| 2018 || ''Makhtom'' || Director, writer
+|-
+| 2019 || ''For Absurdism, Oh Vanguards'' || Director, writer
+|}
+
+=== Television ===
+{| class="wikitable"
+! Year !! Title !! Credited as !! Notes
+|-
+| 2026 || ''[[More Than a Day]]'' || Creator, writer, director || Miniseries, 5 episodes; [[Alaraby Plus]]
+|}
+
+== Awards ==
+{| class="wikitable"
+! Year !! Award !! Category !! Work !! Result
+|-
+| 2026 || [[Telly Awards]] || Series – Drama (Online) || ''More Than a Day'' || {{won|Silver}}<ref name="telly" />
+|-
+| 2026 || [[Arab Radio and Television Festival]] || Parallel competition – Social drama series || ''More Than a Day'' || {{won|Second prize}}<ref name="fuchsia" />
+|}
+
+== References ==
+{{reflist|refs=
+<ref name="zamanalwasl">{{cite web |url=https://syrianobserver.com/?p=52439 |title=Short Film Illustrates Syrian Childhood Under Ba'ath Party |work=The Syrian Observer |others=Originally published by Zaman Al Wasl |date=21 August 2019 |access-date=1 November 2026}}</ref>
+<ref name="interview">{{cite web |url=https://www.syria.tv/يوم-وشوي-مسلسل-سوري-من-بطولة-يارا-صبري-يعرض-ست-وجهات-نظر-تلتقي-في-قصة-واحدة |title="يوم وشوي": مسلسل سوري من بطولة يارا صبري يعرض ست وجهات نظر تلتقي في قصة واحدة |trans-title="More Than a Day": a Syrian series starring Yara Sabri presents six perspectives converging in one story |last=Alkadri |first=Abdulnasir |work=[[Syria TV]] |date=4 September 2025 |access-date=1 November 2026 |language=ar}}</ref>
+<ref name="alkadri">{{cite web |url=https://www.syria.tv/يوم-وشوي-الذي-فتح-الجرح-وبدأ-زمناً-جديداً-في-الدراما-السورية |title="يوم وشوي" الذي فتح الجرح وبدأ زمناً جديداً في الدراما السورية |trans-title="More Than a Day", which opened the wound and began a new era in Syrian drama |last=Alkadri |first=Abdulnasir |work=[[Syria TV]] |date=13 February 2026 |access-date=1 November 2026 |language=ar}}</ref>
+<ref name="enab">{{cite web |url=https://www.enabbaladi.net/796689/ |title=دراما "يوم وشوي".. توثيق يوم واحد يختصر سنوات الوجع |trans-title=The drama "More Than a Day": documenting one day that sums up years of pain |work=[[Enab Baladi]] |date=22 February 2026 |access-date=1 November 2026 |language=ar}}</ref>
+<ref name="telly">{{cite web |url=https://www.tellyawards.com/winners/2026/online/series-drama/more-than-a-day/364078/ |title=Silver Winner – Series – Drama (Online) |publisher=The Telly Awards |year=2026 |access-date=1 November 2026}}</ref>
+<ref name="fuchsia">{{cite web |url=https://www.foochia.com/cinema-media/q9wr7sg |title=جوائز عربية وحفل أوركسترالي في ختام المهرجان العربي للإذاعة والتلفزيون |trans-title=Arab awards and an orchestral concert close the Arab Radio and Television Festival |last=Hamza |first=Reem |work=Fuchsia |date=25 September 2026 |access-date=2 November 2026 |language=ar}}</ref>
+<ref name="sana">{{cite web |url=https://sana.sy/en/culture-and-arts/2318132/ |title=Syrian short series "More Than a Day" wins international Telly Award |publisher=[[Syrian Arab News Agency]] |date=20 May 2026 |access-date=2 November 2026}}</ref>
+}}
+
+== External links ==
+* {{IMDb name|11277927|Yaman Antabli}}
+* [https://elcinema.com/person/2340987/ Yaman Antabli] at [[ElCinema]]
+
+{{Authority control}}
+
+[[:Category:Living people]]
+[[:Category:Syrian film directors]]
+[[:Category:Syrian television directors]]
+[[:Category:Syrian screenwriters]]
+[[:Category:Syrian expatriates in Turkey]]

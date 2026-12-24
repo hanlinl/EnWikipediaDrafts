@@ -1,0 +1,88 @@
+{{AfC submission|d|reason|Multiple [[WP:AISIGNS]] indicate that you are using AI for more than basic grammar checks and translation. Please see [[WP:NOLLM]]. Do not continue using an LLM, do not continue attempting to humanize LLM generated content. Doing so will lead to this draft being outright rejected. Issuing AI usage warning on talk page. |u=Ahlam Musa|ns=118|decliner=Sulfurboy|declinets=20261215194125|ts=20261215193532}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Ahlam Musa|ns=118|decliner=Sulfurboy|declinets=20261215190419|small=yes|ts=20261215185251}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I do not have a chat transcript to share. Any AI-assisted tool was used only for basic language checking/translation support, while the draft content and bibliographic details were compiled, checked, and rewritten in my own words from published sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Ahlam Musa|Ahlam Musa]] ([[User talk:Ahlam Musa|talk]]) 19:35, 15 December 2026 (UTC)}}
+
+----
+{{Short description|Sudanese researcher and policy consultant}}
+{{Draft topics|biography|africa}}
+{{AfC topic|blp}}
+
+{{AI-generated|date=December 2026}}
+
+{{Use dmy dates|date=December 2026}}
+
+{{Infobox person
+| name = Gussai H. Sheikheldin
+| image = Gussai-H-Sheikheldin.jpg
+| caption = Gussai H. Sheikheldin
+| birth_date = 1982
+| birth_place = [[Sudan]]
+| education = {{plainlist|
+* B.Sc. in Manufacturing Engineering Technology (2006)
+* M.Eng. in Engineering and Public Policy ([[McMaster University]], 2008)
+* Ph.D. in Development Studies ([[University of Guelph]], 2017)
+}}
+| occupation = {{hlist|Researcher|policy consultant|author}}
+| years_active = 2008–present
+| known_for = Industrial and innovation policy; Director General of the Industrial Research and Consultancy Centre (2020–2021)
+| notable_works = {{plainlist|
+* ''Liberation and Technology'' (2018)
+* ''Governance of Development'' (2020)
+* ''Pursuing Africa'' (2020)
+* ''The Fifth Estate: Towards Technology Localization'' (2021)
+* ''Building Science Systems in Africa'' (2021)
+}}
+| website = {{URL|https://suraadiq.com/}}
+}}
+
+'''Gussai H. Sheikheldin''' (born 1982 in [[Sudan]]) is a Sudanese researcher, author, and policy consultant working on science, technology and innovation policy, industrial policy, and development governance.<ref name="diis-bio">{{cite web |url=https://www.diis.dk/sites/diis.dk/files/media/document/gussai-h-sheikheldin-bio.pdf |title=Gussai H. Sheikheldin Bio |publisher=[[Danish Institute for International Studies]] (DIIS) |access-date=14 December 2026 |archive-url=https://web.archive.org/web/20220208085804/https://www.diis.dk/sites/diis.dk/files/media/document/gussai-h-sheikheldin-bio.pdf |archive-date=8 February 2022}}</ref> He has been a Research Fellow at the Science, Technology and Innovation Policy Research Organization (STIPRO) in Tanzania since 2017 and served as Director General of Sudan's Industrial Research and Consultancy Centre (IRCC) from 2020 to 2021.<ref name="suna-2020">{{cite news |title=Appointment of Director General of the National Centre for Industrial Research and Consultancy |newspaper=[[Sudan News Agency]] (SUNA) |language=ar |date=19 March 2020 |url=https://www.sudanakhbar.com/704080 |access-date=14 December 2026 |archive-url=https://web.archive.org/web/20240305114934/https://www.sudanakhbar.com/704080 |archive-date=5 March 2024}}</ref><ref name="african-arguments">{{cite web |url=https://africanarguments.org/author/gussai-sheikheldin/ |title=Gussai Sheikheldin, Author at African Arguments |website=[[African Arguments]] |date=4 June 2021 |access-date=14 December 2026 |archive-url=https://web.archive.org/web/20251021105051/https://africanarguments.org/author/gussai-sheikheldin/ |archive-date=21 October 2025}}</ref>
+
+== Early life and education ==
+He was born in Sudan in 1982.<ref name="diis-bio" /> He earned a B.Sc. in Manufacturing Engineering Technology in 2006 and an M.Eng. in Engineering and Public Policy from [[McMaster University]] in 2008.<ref name="abc-bio">{{cite web |url=https://africanbookscollective.com/contributor/gussai-h-sheikheldin/ |title=Gussai H. Sheikheldin |publisher=[[African Books Collective]] |access-date=14 December 2026 |archive-url=https://web.archive.org/web/20251017120635/https://africanbookscollective.com/contributor/gussai-h-sheikheldin/ |archive-date=17 October 2025}}</ref> In 2017, he received a Ph.D. in Development Studies from the [[University of Guelph]].<ref name="abc-bio" /><ref name="alrakoba-2020">{{cite news |title=Madani calls on the Industrial Research and Consultancy Centre to develop a strategy for advancing the industrial sector |newspaper=Al-Rakoba |language=ar |date=24 July 2020 |url=https://www.alrakoba.net/31423897/ |access-date=14 December 2026}}</ref>
+
+== Career and policy work ==
+Sheikheldin joined STIPRO in Dar es Salaam as a Research Fellow in 2017, taking part in research and training on industrial policy, innovation, and technology localization in East Africa.<ref name="african-arguments" /><ref name="abc-bio" /> In March 2020, he was appointed Director General of the Industrial Research and Consultancy Centre in Sudan, holding the post until 2021.<ref name="suna-2020" /><ref name="alrakoba-2020" /> He also contributed to the 2021 ''[[UNESCO Science Report]]'' on Southern Africa and wrote policy work on Sudan's democratic transition and development governance for International IDEA.<ref name="diis-bio" /><ref name="idea-2024">{{cite web |url=https://www.idea.int/sites/default/files/2024-12/governing-development-for-sudans-democratic-transformation-ar.pdf |title=Governing Development for Sudan's Democratic Transformation |publisher=[[International Institute for Democracy and Electoral Assistance]] |language=ar |date=December 2024 |access-date=14 December 2026 |archive-url=https://web.archive.org/web/20260214044810/https://www.idea.int/sites/default/files/2024-12/governing-development-for-sudans-democratic-transformation-ar.pdf |archive-date=14 February 2026}}</ref>
+
+== Research themes ==
+His work looks at technology localization and "technological autonomy" in developing economies, as well as industrial policy, renewable energy, and the history and political economy of liberation movements and Pan-Africanism.<ref name="tanzania-zamani">{{cite journal |last=Edward |first=Frank |title=Liberation and Technology: Development Possibilities in Pursuing Technological Autonomy by Gussai Sheikheldin |journal=Tanzania Zamani |volume=12 |issue=2 |year=2020 |pages=181–185 |doi=10.56279/TZA20211227 |issn=0856-6518}}</ref><ref name="abc-bio" />
+
+== Selected works ==
+=== Books ===
+* ''Liberation and Technology: Development Possibilities in Pursuing Technological Autonomy'' (2018, Dar es Salaam: Mkuki na Nyota Publishers)<ref>{{cite book |last=Sheikheldin |first=Gussai H. |title=Liberation and Technology: Development Possibilities in Pursuing Technological Autonomy |publisher=Mkuki na Nyota Publishers |location=[[Dar es Salaam]] |year=2018 |pages=202 |isbn=978-9987-08-329-9 |url=https://books.google.com/books?id=_KJQDwAAQBAJ}}</ref>
+* ''Governance of Development: Issues and Theses'' (2020, Khartoum: Khartoum Press and Publishing Corporation, in Arabic)
+* ''Pursuing Africa: An Introduction to the History and Prospects of the Pan-African Movement'' (2020, Juba: Rafiki Publishing, in Arabic)<ref>{{cite book |last=Hamrour |first=Gussai |title=Pursuing Africa: An Introduction to the History and Prospects of the Pan-African Movement |publisher=Rafiki Publishing |location=[[Juba]] |language=ar |year=2020 |isbn=978-977-85711-6-5}}</ref>
+* ''The Fifth Estate: Towards Technology Localization'' (2021, Khartoum: [[University of Khartoum]] Press, in Arabic)
+* ''Building Science Systems in Africa: Conceptual Foundations and Empirical Considerations'', co-edited with Rebecca Hanlin and Aschalew D. Tigabu (2021, Mkuki na Nyota Publishers)
+
+=== Selected articles and papers ===
+* "Why Do We Need Industrial Policies?", ''Al-Khartoum Al-Jadeeda'', Issue 177 (October 2020), pp. 36–40 (in Arabic)<ref name="khartoum-mag">{{cite journal |last=Hamrour |first=Gussai |title=Why Do We Need Industrial Policies? |journal=Al-Khartoum Al-Jadeeda |language=ar |issue=177 |date=October 2020 |pages=36–40}}</ref>
+* "Technological Change and Techno-Social Systems: Re-Examining Sustainable Development and Digitalisation in Africa", with Helen Hambly, ''Science, Technology and Society'', Vol. 29, No. 4 (2024), pp. 573–594<ref>{{cite journal |last1=Sheikheldin |first1=Gussai H. |last2=Hambly |first2=Helen |title=Technological Change and Techno-Social Systems: Re-Examining Sustainable Development and Digitalisation in Africa |journal=Science, Technology and Society |volume=29 |issue=4 |year=2024 |pages=573–594 |doi=10.1177/09717218241281826}}</ref>
+* "Research and Technology Organizations as Super Intermediaries: A Conceptual Framework for Policy and a Case Study from Tanzania", ''[[Frontiers in Research Metrics and Analytics]]'', Vol. 6 (2021)<ref>{{cite journal |last=Sheikheldin |first=Gussai H. |title=Research and Technology Organizations as Super Intermediaries: A Conceptual Framework for Policy and a Case Study from Tanzania |journal=[[Frontiers in Research Metrics and Analytics]] |volume=6 |year=2021 |article-number=691247 |doi=10.3389/frma.2021.691247 |doi-access=free |pmid=34222773 |pmc=8245844 }}</ref>
+* "Engineering education, development and growth in Africa", with B. Nyichomba, ''Scientific African'', Vol. 6 (2019)<ref>{{cite journal |last1=Sheikheldin |first1=G. H. |last2=Nyichomba |first2=B. |title=Engineering education, development and growth in Africa |journal=Scientific African |volume=6 |year=2019 |article-number=e00200 |doi=10.1016/j.sciaf.2019.e00200 |bibcode=2019SciAf...600200S }}</ref>
+
+== Reception and independent coverage ==
+Frank Edward of the University of Dar es Salaam reviewed ''Liberation and Technology'' in ''Tanzania Zamani'' (2020), examining its argument on technological autonomy alongside work by Samir Amin and James C. Scott.<ref name="tanzania-zamani" /> In January 2021, ''Ultra Sudan'' reported on the print and digital release of ''Governance of Development'' in Sudan.<ref name="ultrasawt-2021">{{cite news |title=Publication of 'Governance of Development' by Gussai Hamrour, with a free digital edition |newspaper=Ultra Sudan |language=ar |date=3 January 2021 |url=https://ultrasudan.ultrasawt.com/ |archive-url=https://web.archive.org/web/20251017075027/https://ultrasudan.ultrasawt.com/%D8%B5%D8%AF%D9%88%D8%B1-%D9%83%D8%AA%D8%A7%D8%A8-%D8%AD%D9%88%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D9%84%D9%82%D8%B5%D9%8A-%D9%87%D9%85%D8%B1%D9%88%D8%B1-%D9%88%D9%86%D8%B3%D8%AE%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9/%D8%A7%D9%84%D8%AA%D8%B1%D8%A7-%D8%B5%D9%88%D8%AA/%D8%AB%D9%82%D8%A7%D9%81%D8%A9-%D9%88%D9%81%D9%86%D9%88%D9%86 |archive-date=17 October 2025 |access-date=14 December 2026}}</ref>
+
+== See also ==
+* [[Science, technology and innovation policy]]
+* [[Industrial policy]]
+* [[Sustainable development]]
+* [[Technological sovereignty]]
+* [[Development studies]]
+* [[Political economy of development]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://suraadiq.com/}}
+* [https://scholar.google.com/citations?user=Jb7vEPAAAAAJ&hl=en Gussai H. Sheikheldin] publications indexed by [[Google Scholar]]
+
+[[:Category:1982 births]]
+[[:Category:Living people]]
+[[:Category:Sudanese academics]]
+[[:Category:Sudanese engineers]]
+[[:Category:Sudanese writers]]
+[[:Category:McMaster University alumni]]
+[[:Category:University of Guelph alumni]]

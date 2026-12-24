@@ -1,0 +1,73 @@
+{{AfC submission|d|ai|u=Karaiman|ns=118|decliner=Kisseran|declinets=20261216194822|ts=20261216151530}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The draft was written by Claude (Anthropic AI) from the cited sources, at the account holder's request.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Karaiman|Karaiman]] ([[User talk:Karaiman|talk]]) 15:15, 16 December 2026 (UTC)}}
+
+----
+{{Short description|Romanian online interlinear Bible}}
+{{Draft topics|europe}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove this line before article has been created. -->
+{{Infobox website
+| name             = Biblia interliniară
+| url              = {{URL|https://www.biblia-interliniara.ro}}
+| type             = Online [[interlinear Bible]], Bible study tool
+| language         = Romanian (interface); [[Ancient Greek]], [[Biblical Hebrew|Hebrew]] (texts); glosses also in German, French and Russian
+| author           = Deacon Șerban Rebegea
+| launch_date      = 2026
+| commercial       = No
+| registration     = Not required
+| current_status   = Active, in development
+}}
+
+'''Biblia interliniară''' ({{lit|Interlinear Bible}}; also known as '''Biblia Ortodoxă Interliniară''', "Orthodox Interlinear Bible") is a free, Romanian-language website for studying the [[Bible]] in its original languages, available at ''biblia-interliniara.ro''. It presents the [[Koine Greek|Greek]] text of the [[New Testament]], the Hebrew [[Masoretic Text]] and the [[Septuagint]] for the [[Old Testament]], aligned word by word with the Romanian [[Bible translations into Romanian|Orthodox Synodal Bible]], together with transliteration, lexical glosses, morphological analysis and [[Strong's Concordance|Strong's numbers]].<ref name="mitropolia">{{Cite web |url=https://mitropolia-ro.de/biblia-interliniara-un-proiect-digital-dedicat-aprofundarii-sfintei-scripturi/ |title=Biblia interliniară – un proiect digital dedicat aprofundării Sfintei Scripturi |trans-title=The Interlinear Bible – a digital project dedicated to the deeper study of Holy Scripture |website=Romanian Orthodox Metropolis of Germany, Central and Northern Europe |date=3 December 2026 |language=ro |access-date=16 December 2026}}</ref><ref name="basilica">{{Cite web |url=https://basilica.ro/diacon-roman-dezvoltat-platforma-gratuita-studierea-bibliei-limbile-originale/ |title=Un diacon român a dezvoltat o platformă gratuită pentru studierea Bibliei în limbile originale |trans-title=A Romanian deacon has developed a free platform for studying the Bible in the original languages |website=Basilica.ro |date=4 December 2026 |language=ro |access-date=16 December 2026}}</ref>
+
+The project was initiated and developed by Deacon Șerban Rebegea, a theologian and engineer serving at the Romanian Orthodox parish of "Saint Archdeacon Lawrence and Saint Paraskevi" in [[Wuppertal]], Germany, part of the [[Romanian Orthodox Metropolis of Germany, Central and Northern Europe]].<ref name="mitropolia" /><ref name="basilica" />
+
+== History ==
+The platform was presented to the public in early December 2026 in an article published on the website of the Romanian Orthodox Metropolis of Germany, Central and Northern Europe (3 December 2026)<ref name="mitropolia" /> and picked up by Basilica.ro, the news agency of the [[Romanian Orthodox Church|Romanian Patriarchate]] (4 December 2026).<ref name="basilica" /> Basilica also published the story in English.<ref name="basilica-en">{{Cite web |url=https://basilica.ro/en/romanian-orthodox-deacon-free-interlinear-bible-platform/ |title=Romanian Orthodox deacon in Germany develops free platform for studying Bible in its original languages |website=Basilica.ro |access-date=16 December 2026}}</ref>
+
+According to these sources, the platform is "in a continuous process of development", with its content and features being expanded, and is intended both for users in Romania and the [[Romanian diaspora|diaspora]] and for an international audience interested in biblical research.<ref name="mitropolia" /><ref name="basilica" />
+
+== Content and textual sources ==
+The website states its textual sources in a dedicated section ("About the edition and methodology"):<ref name="methodology">{{Cite web |url=https://www.biblia-interliniara.ro/ |title=Despre ediție și metodologie |trans-title=About the edition and methodology |website=Biblia interliniară |language=ro |access-date=16 December 2026}}</ref><ref name="sources">{{Cite web |url=https://www.biblia-interliniara.ro/SURSE_SI_LICENTE.md |title=Surse și licențe |trans-title=Sources and licenses |website=Biblia interliniară |language=ro |access-date=16 December 2026}}</ref>
+
+* '''New Testament (Greek):''' the ''Robinson–Pierpont Byzantine Textform 2018'', an edition of the [[Byzantine text-type|Byzantine]] (Majority) text, with Strong's numbers and Robinson morphological codes. The four verses absent from the main body of this edition (Luke 17:36; Acts 8:37; 15:34; 24:7) are explicitly marked rather than filled in from other editions.
+* '''Old Testament (Hebrew):''' the [[Leningrad Codex|Westminster Leningrad Codex]], as processed by the ''Open Scriptures Hebrew Bible'' (OSHB), with lemmas, Strong's numbers and OSHB morphology.
+* '''Septuagint:''' the 1935 edition by [[Alfred Rahlfs]], integrated as a separate textual witness with its own versification. Where the Septuagint and the Masoretic Text do not align structurally, the application does not force an artificial correspondence but offers a separate LXX navigator; verses where the two texts differ significantly (for example [[Isaiah 7:14]]) are flagged separately.
+* '''Romanian text:''' the Orthodox Synodal Bible, included locally as the base edition. Up to three parallel translations, loaded from external sources, can be displayed.
+
+The site states that Strong's dictionary is used "as a historical index and starting point, not as an absolute modern semantic authority", and for the Septuagint morphology it recommends checking against a critical edition before academic citation.<ref name="methodology" /> The French, Russian and German glosses are based on ''StepGloss'' (from the [[STEP Bible]] project, licensed CC BY 4.0) and on Strong's 1890 dictionary (public domain); the most frequent entries are checked by hand, while the rest are machine-translated.<ref name="methodology" />
+
+== Features ==
+Each verse is displayed with the Romanian text on top and the original text below, word by word, in Greek or Hebrew word order (Hebrew from right to left). Under each original word the user can display the lexical gloss, transliteration, Strong's number and morphological code.<ref name="guide">{{Cite web |url=https://www.biblia-interliniara.ro/ghid.html |title=Cum se folosește Biblia interliniară |trans-title=How to use the Interlinear Bible |website=Biblia interliniară |language=ro |access-date=16 December 2026}}</ref> Other features described in the site's guide include:<ref name="guide" />
+* a word-study panel (meaning, grammatical form, frequency and concordance) and a verse-study view;
+* search across the whole Bible, including by Strong's number and by grammatical form;
+* optional display of Masoretic vowels and accents in the Hebrew text;
+* the daily readings (Epistle and Gospel), the Psalter and reading plans;
+* biblical maps and geographic routes shown directly in the text, and references to the [[Church Fathers]] who commented on each book;
+* shareable verse cards, a projection mode, Markdown export and print layout;
+* notes, bookmarks and history saved locally in the browser.
+
+The platform is free, requires no account and runs directly in the browser on computers and mobile phones, without installing an app.<ref name="mitropolia" /><ref name="basilica" /> The code, design and original editorial material are copyrighted, with non-commercial use and private printing permitted with attribution.<ref name="methodology" />
+
+== Orientation and reception ==
+The presentations published by church bodies stress that the platform does not aim to replace established translations of Holy Scripture or patristic interpretation, but is intended as a "complementary tool for biblical research" for clergy, theologians, students and believers.<ref name="mitropolia" /> Father Alexandru Nan of [[Munich]] welcomed the initiative, saying that "our Church greatly needs people who excel in other fields as well".<ref name="basilica" />
+
+== See also ==
+* [[Interlinear gloss]]
+* [[Bible translations into Romanian]]
+* [[Septuagint]]
+* [[Masoretic Text]]
+* [[Strong's Concordance]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://www.biblia-interliniara.ro}}
+
+[[:Category:Bible websites]]
+[[:Category:Romanian websites]]
+[[:Category:Romanian Orthodox Church]]
+[[:Category:Internet properties established in 2026]]

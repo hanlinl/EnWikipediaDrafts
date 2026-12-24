@@ -1,0 +1,117 @@
+{{AfC submission|d|ai|u=PKeditor1|ns=118|decliner=Gurkubondinn|declinets=20261118101212|ts=20261118071415}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic), an AI assistant, to convert my draft into wikitext (infobox, headings, citation templates and categories), suggest more neutral wording, find additional independent sources (RNZ and Bay of Plenty Times) and draft the short Network changes and immunisation paragraphs from those sources. I supplied the original content and reviewed the draft. I am a paid editor employed by the subject organisation, as disclosed on my user page.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:PKeditor1|PKeditor1]] ([[User talk:PKeditor1|talk]]) 07:14, 18 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:PKeditor1|PKeditor1]] ([[User talk:PKeditor1|talk]]) 07:03, 18 November 2026 (UTC)}}
+
+----
+
+{{Short description|New Zealand primary health organisation}}
+{{Draft topics|oceania}}
+{{AfC topic|org}}
+
+{{Use New Zealand English|date=November 2026}}
+{{Use dmy dates|date=November 2026}}
+{{Infobox organization
+| name             = Western Bay of Plenty Primary Health Organisation
+| abbreviation     = WBOPPHO
+| type             = [[Primary health organisation]]; registered charity
+| registration_id  = CC30518
+| founded          = {{Start date and age|2003|10|16|df=yes}}
+| predecessor      = PrimeHealth Limited
+| headquarters     = [[Tauranga]], New Zealand
+| region_served    = [[Bay of Plenty Region|Bay of Plenty]], New Zealand
+| owner            = [[Ngāi Te Rangi]], [[Ngāti Ranginui]] and Western Bay of Plenty Primary Care Providers Incorporated
+| website          = {{URL|https://wboppho.org.nz}}
+}}
+
+The '''Western Bay of Plenty Primary Health Organisation''' ('''WBOPPHO''') is a non-profit [[primary health organisation]] based in [[Tauranga]], New Zealand. Established in 2003, it supports and coordinates primary health care services across the [[Bay of Plenty Region|Bay of Plenty]], working with general practices, [[iwi]] health providers and community organisations from [[Katikati]] to [[Whakatāne]].<ref name="whoweare" /><ref name="charities" />
+
+WBOPPHO is jointly owned by [[Ngāi Te Rangi]] and [[Ngāti Ranginui]] iwi interests and Western Bay of Plenty Primary Care Providers Incorporated, which represents local general practices. Its governance structure is based on equal partnership between iwi and health care providers.<ref name="whoweare" />
+
+The organisation receives funding from [[Te Whatu Ora|Health New Zealand – Te Whatu Ora]] and other funders to plan, fund and coordinate primary and community health services. Its activities include supporting general practice, improving access to care and coordinating regional health programmes.<ref name="whoweare" />
+
+== History ==
+=== Establishment ===
+The origins of WBOPPHO date to the development of locally coordinated primary health care services in the 1990s. PrimeHealth Limited, established in June 1994 by two Tauranga [[general practitioner]]s, was a predecessor organisation that brought general practices together to coordinate services and funding arrangements.<ref name="whoweare" />
+
+During this period, relationships developed between local general practitioners and [[Tauranga Moana]] iwi. These relationships became the foundation for the organisation's later governance structure.<ref name="whoweare" />
+
+On 16 October 2003, representatives of PrimeHealth and local iwi met at [[Hairini]] [[Marae]] in Tauranga as part of the establishment of WBOPPHO, following the introduction of New Zealand's primary health organisation framework.<ref name="whoweare" />
+
+The new organisation was formed as a joint venture between Ngāi Te Rangi, Ngāti Ranginui and Western Bay of Plenty Primary Care Providers Incorporated. Its structure provided for shared governance between iwi and health care providers, rather than a solely advisory role for [[Māori people|Māori]] representatives.<ref name="whoweare" /><ref name="sunlive2020" />
+
+=== Development ===
+Following its establishment, WBOPPHO expanded its involvement in primary health care planning, service coordination and population health programmes.<ref name="whoweare" />
+
+In the early 2010s, the organisation worked with general practice teams to increase [[cardiovascular disease]] risk assessments. A 2013 report in ''Nursing Review'' documented an improvement in assessment coverage from approximately 30 per cent of eligible patients to 75.6 per cent by the end of 2012, following the introduction of clinical coordination, staff training and electronic decision-support tools.<ref name="nursingreview" />
+
+The organisation has also funded and supported iwi-led health programmes. These include Ngāti Ranginui's Mauri Ora programme, which has received WBOPPHO funding since 2016 and uses whānau-centred approaches to health education, prevention and wellbeing.<ref name="sunlive2021" />
+
+WBOPPHO marked 20 years of operation in October 2023.<ref name="whoweare" />
+
+In March 2026, [[RNZ]] reported that over about 18 months WBOPPHO had lifted immunisation rates for Māori children under two in its care from 58 per cent to 70 per cent, and for all children under two from 78 per cent to 83 per cent. The organisation attributed the increase to night and mobile clinics, home visits by outreach vaccinators and a flexible, personalised approach.<ref name="rnz2026" />
+
+== Governance and organisation ==
+WBOPPHO operates as a 50/50 joint venture between two Tauranga Moana iwi, Ngāi Te Rangi and Ngāti Ranginui, and Western Bay of Plenty Primary Care Providers Incorporated.<ref name="whoweare" /> As of March 2026, its network included 23 general practices.<ref name="rnz2026" />
+
+The iwi partners collectively hold half of the organisation's ownership and governance representation, while the provider organisation holds the other half. The arrangement provides a framework for shared decision-making between Māori and general practice representatives.<ref name="whoweare" /><ref name="sunlive2020" />
+
+The organisation's approach to governance and health service planning incorporates [[Treaty of Waitangi|Te Tiriti o Waitangi]] and a focus on addressing differences in health access and outcomes, particularly for Māori.<ref name="whoweare" /><ref name="hrd" />
+
+WBOPPHO is a registered charity in New Zealand (registration number CC30518).<ref name="charities" />
+
+== Primary health care activities ==
+WBOPPHO supports primary and community health services through funding, coordination, service delivery arrangements and partnerships with local providers.<ref name="whoweare" />
+
+Its work includes primary mental health and wellbeing services, outreach immunisation, school-based health services, long-term condition management and preventive health programmes. The organisation also works with general practice teams on clinical education, referral pathways, access to specialist services and health system coordination.<ref name="whoweare" />
+
+=== Mental health and wellbeing ===
+WBOPPHO coordinates BeingWell, a primary mental health and wellbeing service operating through general practices and community settings across the Bay of Plenty.<ref name="sunlive2025" />
+
+The service brings together health improvement practitioners, health coaches, social workers and counselling support. It provides assistance with mental health concerns, emotional wellbeing and challenges affecting people's health and daily lives.<ref name="sunlive2025" />
+
+In 2025, WBOPPHO introduced an online self-referral option for BeingWell, allowing people to access support without first attending a GP appointment.<ref name="sunlive2025" />
+
+According to figures reported in 2026, BeingWell supported 8,820 people during 2025 across 34 general practices, with more than 83 per cent of people seen within one week.<ref name="sunlive2026" />
+
+In 2026, BeingWell was named one of two finalists for Best Mental Health Programme at the New Zealand Primary Healthcare Awards {{!}} He Tohu Mauri Ora.<ref name="sunlive2026" /><ref name="nzpha" />
+
+=== Rural and island health services ===
+WBOPPHO is a partner in Tāpiri Mai, a community-designed [[telehealth]] programme developed with Te Awanui Hauora and Ngāti Kahu Hauora to improve access to health care for residents of [[Matakana Island|Matakana]] and [[Mōtītī Island]]s.<ref name="1news" /><ref name="ehealth" />
+
+The programme combines locally provided nursing support with digital technology to connect residents with general practitioners and other health professionals. It was developed in response to the difficulties of travelling from the islands to mainland health services, including transport costs and limited internet connectivity.<ref name="1news" /><ref name="ehealth" />
+
+In May 2025, the programme was featured by [[1News]] following its presentation at an international integrated care conference in [[Lisbon]], Portugal.<ref name="1news" />
+
+== Recognition ==
+In August 2024, WBOPPHO received the Supreme Award at the Diversity Awards NZ, organised by Diversity Works New Zealand. It also received the Medium–Large Organisation award in the Ngā Āhuatanga o te Tiriti category.<ref name="hrd" />
+
+The awards recognised its joint governance arrangement between iwi and general practice providers and its approach to incorporating Te Tiriti o Waitangi into governance and service delivery.<ref name="hrd" />
+
+== References ==
+{{Reflist|refs=
+<ref name="whoweare">{{cite web |title=Who we are |url=https://wboppho.org.nz/who-we-are/ |website=Western Bay of Plenty Primary Health Organisation |access-date=18 November 2026}}</ref>
+<ref name="charities">{{cite web |title=Western Bay of Plenty Primary Health Organisation Limited (CC30518) |url=https://register.charities.govt.nz/Charity/CC30518 |website=Charities Register |publisher=Charities Services |access-date=18 November 2026}}</ref>
+<ref name="sunlive2020">{{cite news |title=Whānau inclusion key to improving Māori health |url=https://www.sunlive.co.nz/news/234432-whanau-inclusion-key-to-improving-maori-health.html |work=SunLive |date=14 February 2020 |access-date=18 November 2026}}</ref>
+<ref name="nursingreview">{{cite magazine |last=Cassie |first=Fiona |title=Getting the heart tick |url=https://www.nursingreview.co.nz/issue/july-2013-vol-13-5/getting-the-heart-tick/ |magazine=Nursing Review |date=1 July 2013 |access-date=18 November 2026}}</ref>
+<ref name="sunlive2021">{{cite news |title=Iwi programme improving access to healthcare |url=https://www.sunlive.co.nz/news/272743-iwi-programme-improving-access-to-healthcare.html |work=SunLive |date=16 July 2021 |access-date=18 November 2026}}</ref>
+<ref name="sunlive2025">{{cite news |title=New Western BoP online mental health referral |url=https://www.sunlive.co.nz/news/370125-new-western-bop-online-mental-health-app.html |work=SunLive |date=15 August 2025 |access-date=18 November 2026}}</ref>
+<ref name="sunlive2026">{{cite news |title=Bay of Plenty wellbeing service up for top honour |url=https://www.sunlive.co.nz/news/383153-bay-of-plenty-wellbeing-service-up-for-top-honour.html |work=SunLive |date=15 July 2026 |access-date=18 November 2026}}</ref>
+<ref name="1news">{{cite news |last=Rudd |first=Jordyn |title=Telehealth services boosted for BOP island |url=https://www.1news.co.nz/2025/05/24/game-changer-telehealth-services-boosted-for-remote-bop-island/ |work=[[1News]] |date=24 May 2025 |access-date=18 November 2026}}</ref>
+<ref name="ehealth">{{cite news |last=McBeth |first=Rebecca |title=Telehealth transforms healthcare access for rural island communities |work=eHealthNews.nz |date=6 July 2025}}</ref>
+<ref name="hrd">{{cite news |last=Tilo |first=Dexter |title=Western Bay of Plenty health organisation takes top diversity prize |url=https://www.hcamag.com/nz/specialisation/diversity-inclusion/western-bay-of-plenty-health-organisation-takes-top-diversity-prize/503535 |work=Human Resources Director |date=30 August 2024 |access-date=18 November 2026}}</ref>
+<ref name="rnz2026">{{cite news |last=Quinn |first=Rowan |title=Western Bay of Plenty sees boost in childhood vaccination rates |url=https://www.rnz.co.nz/news/health/589848/western-bay-of-plenty-sees-boost-in-childhood-vaccination-rates |work=[[RNZ]] |date=17 March 2026 |access-date=18 November 2026}}</ref>
+<ref name="nzpha">{{cite web |title=2026 finalists |url=https://www.nzphawards.co.nz/winners/2026-finalists |website=New Zealand Primary Healthcare Awards |access-date=18 November 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://wboppho.org.nz}}
+
+{{Draft categories|
+[[Category:Medical and health organisations based in New Zealand]]
+[[Category:Organisations based in Tauranga]]
+[[Category:2003 establishments in New Zealand]]
+[[Category:Charities based in New Zealand]]
+[[Category:Māori organisations]]
+}}

@@ -1,0 +1,46 @@
+{{AfC submission|d|n|u=SpobertoEatsHotDogs|ns=118|decliner=Taking Out The Trash|declinets=20261001194646|reject=yes|ts=20261001182248}} <!-- Do not remove this line! -->
+{{AfC submission|d|v|u=SpobertoEatsHotDogs|ns=118|decliner=Kisseran|declinets=20261001115708|small=yes|ts=20261001044822}} <!-- Do not remove this line! -->
+{{AfC submission|d|v|u=SpobertoEatsHotDogs|ns=118|decliner=Zalaraz|declinets=20261001022332|small=yes|ts=20261001003758}} <!-- Do not remove this line! -->
+{{AfC submission|d|v|u=SpobertoEatsHotDogs|ns=118|decliner=AriuCH|declinets=20261001002601|small=yes|ts=20261001001533}} <!-- Do not remove this line! -->
+{{AfC submission|d|v|u=SpobertoEatsHotDogs|ns=118|decliner=Balabush|declinets=20260930183934|small=yes|ts=20260930173932}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=That's enough. Repeatedly resubmitted without fixing the referencing issues. If no additional references exist this topic does not merit its own article at this time. [[User:Taking Out The Trash|Taking Out The Trash]] ([[User talk:Taking Out The Trash|talk]]) 19:46, 1 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>"I used google translate for some parts of the information" (Please accept my page is my first wikipedia page)</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:SpobertoEatsHotDogs|SpobertoEatsHotDogs]] ([[User talk:SpobertoEatsHotDogs|talk]]) 18:22, 1 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:SpobertoEatsHotDogs|SpobertoEatsHotDogs]] ([[User talk:SpobertoEatsHotDogs|talk]]) 17:37, 30 September 2026 (UTC)}}
+
+----
+
+{{Short description|This is my first wikipedia page about a recent announced galaxy on september 13 2026}}
+{{Draft topics|space}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox globular cluster|name=Fornax-7|image=Fornax-7 Euclid.png|caption=The fornax-7 Dwarf Photographied|constellation=[[Fornax]]|epoch=[[J2000.0]]|distance=~9,100 [[light-year|ly]] (from Fornax Dwarf)|mass=~170 [[Solar mass|M<sub>☉</sub>]]|age=~10 billion years}}
+
+'''Fornax-7''' is an ultra-faint stellar system on the constellation [[Fornax]] announced on September 13 of 2026, The galaxy was discovered using data from the [[Euclid (space telescope)|Euclid Space Telescope]]; measuring 11.4 parsecs (around 37 light-years) in size, it could be the first known instance of a satellite galaxy orbiting another satellite galaxy. Its stellar population consists entirely of extremely metal-poor stars, with a total mass of 170 solar masses. This galaxy is located 145 kiloparsecs (473,000 light-years) from [[Earth]] and lies 1.1 degrees from the dense center of the Fornax dwarf galaxy, raising the question of whether it is in orbit or if this is merely an illusion created by the Euclid telescope.<ref>{{Cite web |last=Saifollahi |first=T. |last2=Lançon |first2=A. |last3=Ferguson |first3=A. M. N. |last4=Boldrini |first4=P. |last5=Gatto |first5=M. |last6=Howell |first6=J. M. |last7=Martin |first7=N. F. |last8=Robin |first8=A. C. |last9=Annibali |first9=F. |date=2026-09-13 |title=Euclid: Data Release 1 (DR1) -- Fornax-7, an ultra-faint companion to the Fornax dwarf spheroidal galaxy? A remote star cluster or dwarf satellite of the Fornax dSph |url=https://arxiv.org/abs/2609.14535v1 |access-date=2026-10-03 |website=arXiv.org |language=en |doi=10.48550/arXiv.2609.14535}}</ref>
+
+== Nomenclature ==
+Its name comes from the [[Fornax Dwarf|host galaxy]] located in the constellation [[Fornax]], and the "-7" indicates that it is the seventh compact stellar object orbiting around Fornax Spheroidal Dwarf Galaxy
+
+== Discovery and characteristics ==
+Fornax-7 was found by The team, led by Teymoor Saifollahi of the Observatory of Strasbourg, serendipitously spotted a tiny, extremely faint stellar system detecting ultra-faint overdensity of ancient stars, the primary detection comes from the [[Euclid (space telescope)|Euclid Space Telescope]]: Euclid Data Release 1 (DR1), Fornax-7 holds only a tiny handful of stars pushing the absolute lower physical limit of stellar systems, his host proximity distance to the Dwarf Host Galaxy is 2.8 kpc (around 9,100 light-years) within the outer halo, including is a probably satellite galaxy of a another satellite galaxy is Fornax-7 is significantly larger on volume than [[Ursa Major III|Ursa Major III (UNIONS 1)]] but its smaller than his Host Galaxy, Fornax-7 contains only roughly 100 to 200 individual stars in total and only directed identified 6 [[Red giant|Red Giants]]
+
+== Astronomical nature ==
+The exact nature of Fornax-7 is still under scientific debate proponents Fornax-7 is an ultra-faint dwarf galaxy that survives the powerful gravitational tidal forces of the nearby Fornax Dwarf Spheroidal galaxy or remotes Fornax-7 is a open globular cluster with no dark matter located in its outer halo of the Host Galaxy 
+
+== See also ==
+
+* [[Fornax Dwarf]]
+* [[Euclid (spacecraft)]]
+* [[Subsatellite|Moonmoon]] (Also know as "subsatellite" a hypothetical type of natural satellite orbiting another bigger natural satellite as same Fornax-7 but in planets)
+
+== References ==
+{{Reflist}}
+https://arxiv.org/html/2609.14535v1 https://phys.org/news/2026-09-tiny-stellar-satellite.html 
+
+[[:Category:Galaxies discovered in 2026]]
+[[:Category:Fornax]]
+[[:Category:Open clusters]]

@@ -1,0 +1,52 @@
+{{Short description|Military Infantry Mobility Vehicle }}
+{{Draft topics|south-asia|military-and-warfare}}
+{{AfC topic|other}}
+{{AfC submission|||ts=20261210103112|u=4-RAZOR 01|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Have not used AI</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:4-RAZOR 01|4-RΔ𝚉🌑R-01𝕏 ]] ([[User talk:4-RAZOR 01|talk]]) 10:31, 10 December 2026 (UTC)}}
+{{AfC submission|t||ts=20261207104931|u=Badrinarayan konar|ns=118|demo=}}
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox weapon
+| name               = Quick Reaction Fighting Vehicle
+| image              = TATA QRFV.jpg
+| caption            = 
+| origin             = India
+| type               = [[Infantry mobility vehicle]]
+| service            = 2022–present
+| used_by            = [[Indian Army]]
+| designer           = 
+| manufacturer       = [[Tata Advanced Systems]]
+| crew               = Up to 14
+| payload            = 
+| armour             = 
+| primary_armament   = 
+| engine             = Turbodiesel engine (approx. 240–242 hp)
+| suspension         = 
+}}
+
+The '''Quick Reaction Fighting Vehicle''' ('''QRFV''') is a [[4×4]] medium [[infantry mobility vehicle]] or [[mine-resistant ambush protected vehicle]] manufactured by [[Tata Advanced Systems Limited]] in India. It entered in service with the [[Indian Army]] in 2022.<ref>{{Cite web |title=OMPONG188: Platform Slot Gacor Demo & Akun Demo Slot Bisa Jackpot Tanpa Modal 2027 |url=https://www.transducers2025.org/contact.html |access-date=2026-12-07 |website=OMPONG188 |language=id-ID}}</ref><ref>{{Cite web |last=office_zzam |date=2022-07-29 |title=Indian Army receives Tata QRFV Quick Reaction Fighting Vehicles |url=https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2022/https%3A%2F%2Fwww.armyrecognition.com%2Farchives%2Farchives-land-defense%2Fland-defense-2022%2Findian-army-receives-tata-qrfv-quick-reaction-fighting-vehicles |access-date=2026-12-07 |website=Army Recognition |language=en-gb}}</ref>
+== History ==
+The Quick Reaction Fighting Vehicle (QRFV) is a result of the earlier works of [[Tata Motors]] on wheeled protected mobility platforms, most notably its 4×4 Mine Protected Vehicle (MPV) family. Following the consolidation of the group's defence and aerospace portfolio under [[Tata Advanced Systems Limited]] (TASL), the platform was refined into the QRFV-M (Quick Reaction Fighting Vehicle – Medium) to satisfy [[Indian Army]] requirements for an indigenously built, mine-resistant troop carrier suited for rapid deployment across varied terrain.<ref>{{Cite web |date=2022-08-02 |title=What is Quick Reaction Fighting Vehicle (QRFV)? Know its features & interesting facts |url=https://www.jagranjosh.com/general-knowledge/what-is-quick-reaction-fighting-vehicle-1659425900-1 |access-date=2026-12-07 |website=Jagran Josh |language=en}}</ref> The vehicle is a 4x4 light armoured personnel carrier that has also been optimised for carrying of ammunition, and control-and-command equipment. The units are to be deployed on the Sino-Indian border at the [[Line of Actual Control]] (LAC). The vehicle has a V-shaped hull and has been designed to provide ballistic shield protection above of [[NIJ armor standard|NIJ Level III]] and Blast protection until [[STANAG 4569]] Level 4, along with a reinforced flooring for additional protection from mine-blasts. The vehicle has two side doors, two roof hatches and a rear door for rapid deployment of troops and weapons.<ref>{{Cite web |last=Kajal |first=Kapil |date=2022-09-14 |title=Indian Army enhances mobility capabilities along northern borders |url=https://www.janes.com/defence-intelligence-insights/defence-news/land/indian-army-enhances-mobility-capabilities-along-northern-borders |access-date=2026-12-10 |website=Janes |language=en}}</ref>
+
+As part of India's push for defence indigenisation, the [[Ministry of Defence (India)|Ministry of Defence]] placed an initial order for the QRFV-M to modernize infantry mobility. The programme culminated in a formal handover ceremony in Pune on 12 April 2022, when [[General (India)|General]] [[Manoj Mukund Naravane]], the then [[Chief of the Army Staff (India)|Chief of the Army Staff]]. inducted the first batch of vehicles into the Indian Army, with TASL completing the remaining deliveries under the contract later that year.<ref>{{Cite web |date=2022-04-12 |title=Indian Army Inducts Indigenously Developed Quick Reaction Fighting Vehicle |url=https://defensemirror.com/news/31778/Indian_Army_Inducts_Indigenously_Developed_Quick_Reaction_Fighting_Vehicle |access-date=2026-12-07 |website=defensemirror.com}}</ref> Additional units were delivered in July 2022.<ref name="Saballa2022-1">{{Cite web |last=Saballa |first=Joe |date=2022-07-28 |title=Tata Delivers Quick Reaction Fighting Vehicles to Indian Army |url=https://thedefensepost.com/2022/07/28/tata-fighting-vehicles-indian-army/ |access-date=2026-12-07 |website=The Defense Post |language=en-US}}</ref><ref>{{Cite web |date=2023-12-27 |title=TATA Quick Reaction Fighting Vehicle (QRFV) |url=https://indiandefenseanalysis.com/2023/12/27/tata-quick-reaction-fighting-vehicle-qrfv/ |access-date=2026-12-07 |website=Indian Defense Analysis |language=en-GB}}</ref>
+
+== Operators ==<!--READ FIRST: This section is for cited entries only. Please do not add entries into this list without a citation from a reliable source. All entries without a citation will be removed. Thank you.-->
+
+* {{Flag|India}}
+** {{Army|India}}<ref name="Saballa2022-1" />
+
+== See also ==
+
+* [[List of equipment of the Indian Army]]
+* [[Casspir]]
+* [[Kalyani M4]]
+* [[Ordnance Factory Board Mine Protected Vehicle|Aditya Mine Protected Vehicle]]
+* [[Mahindra Marksman]]
+* [[Tata LPTA|TATA LPTA]]
+* [[DRDO WhAP]]
+* [[Vikram VT21]]
+* [[BMP-2]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

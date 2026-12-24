@@ -1,0 +1,87 @@
+{{Short description|Irish financial technology company}}
+{{Draft topics|northern-europe|business-and-economics|stem}}
+{{AfC topic|org}}
+{{AfC submission|||ts=20261030174511|u=Dubnf|ns=118}}
+{{AfC submission|d|ai|u=Dubnf|ns=118|decliner=Quid Est Squid|declinets=20261028172651|ts=20261028153438}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Use of an LLM for anything more than very basic copyediting is against Wikipedia policy. This includes use of an LLM for wording. [[User:Quid Est Squid|Quid Est Squid]] ([[User talk:Quid Est Squid|talk]]) 17:26, 28 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (an AI assistant) to help structure and word the draft, check it against Wikipedia's guidelines, and search for sources. I found and supplied most of the sources myself, read each one, and checked that every sentence matches its cited source. The chat transcript is not shared because it contains confidential internal company information unrelated to the draft. I am employed by NoFrixion and have disclosed this on my user page.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Dubnf|Dubnf]] ([[User talk:Dubnf|talk]]) 15:34, 28 October 2026 (UTC)}}
+
+----
+{{advert}}
+{{Infobox company
+| name = NoFrixion Limited
+| type = [[Privately held company|Private]]
+| industry = [[Financial technology]]
+| founded = 2021
+| founders = Feargal Brady, Aaron Clauson
+| hq_location_city = [[Dublin]]
+| hq_location_country = Ireland
+| key_people = Feargal Brady (CEO)<br />Michael Culligan (Director of Strategy and Head of Compliance)
+| products = NoFrixion platform and API
+| num_employees = 20<ref name="sbp2024">{{cite web|url = https://www.businesspost.ie/news/nofrixion-ready-to-scale-up-after-fintech-gains-triple-crown-of-authorisations/ | website = businesspost.ie | title = NoFrixion ready to scale up after fintech gains 'triple crown' of authorisations | date = 5 January 2024 | accessdate = 1 November 2026 }}</ref>
+| num_employees_year  = 2024
+| website = {{URL|https://www.nofrixion.com}}
+}}
+
+'''NoFrixion''' is an Irish [[financial technology]] company based in [[Dublin]]. Founded in 2021 by Feargal Brady and Aaron Clauson,<ref name="bp2022" /> it is authorised by the [[Central Bank of Ireland]] as an [[electronic money institution]],<ref name="cbi" /> and it offers businesses payment accounts for sending, receiving and reconciling payments accessed via a web portal and an [[API]].<ref name="bp2024" /><ref name="bpconnected2024" /> As of October 2022, the company had 17 employees,<ref name="sbp">{{cite web| url = https://www.businesspost.ie/property/auctioneera-partnership-with-nofrixion-to-save-firm-cash/| work = businesspost.ie | title = Auctioneera partnership with NoFrixion to save firm cash | date = 28 October 2022 | quote = It currently employs 17 people in Dublin and expects to grow its headcount to 30 staff by next year }}</ref><ref>{{cite press release |url = https://ffnews.com/news/irish-digital-payments-provider-nofrixion-partners-with-auctioneera | via = ffnews.com | title = Irish Digital Payments Provider NoFrixion Partners with Auctioneera | date = October 2022 | quote = Established in 2021, NoFrixion [..] currently employs seventeen people }}</ref> and had grown to 20 employees by early 2024.<ref name="sbp2024"/>
+
+== History ==
+=== Founding (2021) ===
+Feargal Brady and Aaron Clauson, who had previously co-founded the cloud telephony company [[BlueFace|Blueface]], which [[Comcast]] purchased in 2020, founded NoFrixion in 2021.<ref name="bp2024" /> Brady said that the founders' frustration with the time and manual work involved in business banking while running Blueface gave them the idea for the company.<ref name="bp2024" /> The company began operating in June 2021, initially funded by the founders and [[Enterprise Ireland]].<ref name="bp2022" />
+
+=== Funding (2022) ===
+With participation from Furthr VC and ongoing support from Enterprise Ireland, NoFrixion raised €3.6 million in seed money in a round led by Delta Partners and Middlegame Ventures in October 2022.<ref name="siliconrepublic2022" /> The business, which had 17 staff in October 2022,<ref name="businessplus2022" /> stated that it would grow its engineering and sales teams with the funds.<ref name="siliconrepublic2022" />
+
+=== Regulatory authorisations (2023) ===
+On 31 May 2023, the Central Bank of Ireland registered NoFrixion as a virtual asset service provider (VASP), and on 25 July 2023, it authorised NoFrixion as an electronic money institution, enabling it to offer payment services within the European Economic Area.<ref name="fintechireland2023" /><ref name="siliconrepublic2023" /><ref name="rte2023" />
+
+With a score of 86.0 on its B Impact Assessment, NoFrixion was certified as a B Corp by B Lab in November 2023.<ref name="finextra" /> According to the Business Post, NoFrixion was the first Irish fintech to have both virtual asset and electronic money authorisations in addition to B Corp certification, which Brady described as a "triple crown".<ref name="bp2024" />
+
+== Products ==
+NoFrixion's primary offering, originally introduced as MoneyMoov and now known as the NoFrixion platform, provides companies with payment accounts that can be managed via a web portal or directly integrated into a business's software, such as [[enterprise resource planning]] systems, through an [[API]].<ref name="fintechglobal2022" /><ref name="nofrixionabout" /><ref name="wired2023" /> This API supports card payments and bank transfers, including [[Single Euro Payments Area|SEPA]] and [[Faster Payment System (United Kingdom)|Faster Payments]].<ref name="fintechglobal2022" /><ref name="fintechireland2023" /> The platform supports multiple currencies and is available in various versions, ranging from a no-code solution to a fully integrated option.<ref name="bp2024" />
+
+=== Customers and markets ===
+NoFrixion first focused on businesses that had an annual turnover of up to €100 million and handled a lot of payments.<ref name="bp2022" /> By October 2022 the company had clients in Ireland, the United Kingdom, Belgium and Portugal, as well as deals with several big systems integrators,<ref name="indo2022" /> and by 2023 it had more clients in Spain.<ref name="indo2023" />
+
+Early clients included the Portuguese internet company Lazer Telecom and the Irish real estate company Auctioneera.<ref name="rte2022" /><ref name="businessplus2022" /> In December 2024, the [[Law Society of Ireland]] began taking payments for practising certificate renewals through NoFrixion.<ref name="gazette2025" /> This project won "Finance Project of the Year" at the 2025 Irish Accountancy Awards.<ref name="gazette2025" />
+
+== Leadership ==
+Brady is the CEO of the business. After earning an MBA in Paris, he co-founded Blueface and VentureWave Capital, an investing firm.<ref name="irishtimes2013" /><ref name="bp2024" /> The chief technology officer, Clauson, spent more than 20 years as a systems developer, including at [[Intel]].<ref name="bp2024" /> Michael Culligan, the company's director of strategy and head of compliance,<ref name="nofrixionabout" /><ref name="bpawards2024" /> was previously the CEO of Dublin BIC, a start-up support organisation that changed its name to Furthr in 2022,<ref name="rte2022furthr" /> and the national director of the Halo Business Angels Network.<ref name="siliconrepublic2015" /> The head of finance, Brian Quigley, has worked in finance at [[Google]], [[Meta Platforms|Facebook]], [[Stripe, Inc.|Stripe]], and TrueLayer.<ref name="accountancyireland" /> Chief risk officer Kam Toor and head of product Andrés González are other members of the leadership group.<ref name="nofrixionabout" />
+
+== Awards ==
+NoFrixion has won the following awards at the National Fintech Awards, organised by the ''Business Post'', and at the FS Awards, hosted by ''Business & Finance'':
+* 2023 – National Fintech Awards: Best Digital Banking Solution<ref name="bpawards2023" />
+* 2024 – National Fintech Awards: Emerging Fintech Company of the Year<ref name="bpawards2024" />
+* 2025 – National Fintech Awards: Best Payment Solution of the Year<ref name="bpawards2025" />
+* 2026 – FS Awards: Fintech Innovation Award<ref name="fsawards2026" />
+
+== References ==
+{{Reflist|refs=
+<ref name="bp2024">{{cite news |title=NoFrixion ready to scale up after fintech gains 'triple crown' of authorisations |url=https://www.businesspost.ie/news/nofrixion-ready-to-scale-up-after-fintech-gains-triple-crown-of-authorisations/ |work=Business Post |date=5 January 2024 |access-date=28 October 2026}}</ref>
+<ref name="bp2022">{{cite news |last=Allen |first=Lorcan |title=NoFrixion to double workforce as instant payments rollout begins |url=https://www.businesspost.ie/news/nofrixion-to-double-workforce-as-instant-payments-rollout-begins/ |work=Business Post |date=3 April 2022 |access-date=28 October 2026}}</ref>
+<ref name="indo2023">{{cite news |last=O'Donoghue |first=Paul |title=Europe beckons for Irish fintech NoFrixion after Central Bank clearance |url=https://www.independent.ie/business/irish-business/europe-beckons-for-irish-fintech-nofrixion-after-central-bank-clearance/a/135153702.html |work=Irish Independent |date=28 September 2023 |access-date=28 October 2026}}</ref>
+<ref name="siliconrepublic2022">{{cite news |title=Dublin fintech NoFrixion raises €3.6m to grow its payments business |url=https://www.siliconrepublic.com/start-ups/nofrixion-funding-dublin-ireland-instant-payments-fintech |work=Silicon Republic |date=3 October 2022 |access-date=28 October 2026}}</ref>
+<ref name="fintechglobal2022">{{cite news |title=Irish PayTech NoFrixion snaps up €3.6m |url=https://fintech.global/2022/10/03/irish-paytech-nofrixion-snaps-up-e3-6m/ |work=FinTech Global |date=3 October 2022 |access-date=28 October 2026}}</ref>
+<ref name="siliconrepublic2023">{{cite news |title=Dublin fintech NoFrixion bags EMI status from Central Bank |url=https://www.siliconrepublic.com/start-ups/nofrixion-electronic-money-institution-emi-status-central-bank-ireland |work=Silicon Republic |date=27 September 2023 |access-date=28 October 2026}}</ref>
+<ref name="rte2023">{{cite news |title=NoFrixion secures key authorisation from Central Bank |url=https://www.rte.ie/news/business/2023/0927/1407559-nofrixion-gets-central-bank-approval/ |publisher=RTÉ News |date=27 September 2023 |access-date=28 October 2026}}</ref>
+<ref name="cbi">{{cite web |title=NoFrixion Limited – Register entry |url=https://registers.centralbank.ie/FirmDataPage.aspx?firmReferenceNumber=C458163 |publisher=Central Bank of Ireland |access-date=28 October 2026}}</ref>
+<ref name="finextra">{{cite web |title=10 B Corp certified financial institutions |url=https://www.finextra.com/the-long-read/1217/10-b-corp-certified-financial-institutions |work=Finextra |access-date=28 October 2026}}</ref>
+<ref name="rte2022">{{cite news |title=Portugal's Lazer Telecom partners with Dublin's NoFrixion |url=https://www.rte.ie/news/business/2022/1107/1333692-portugals-lazer-telecom-partners-with-nofrixion/ |publisher=RTÉ News |date=7 November 2022 |access-date=28 October 2026}}</ref>
+<ref name="businessplus2022">{{cite news |last=Morahan |first=George |title=Auctioneera partners with NoFrixion for payments processing |url=https://businessplus.ie/news/auctioneera-nofrixion/ |work=Business Plus |date=24 October 2022 |access-date=28 October 2026}}</ref>
+<ref name="gazette2025">{{cite web |title=Awards double for Law Society finance team |url=https://lawsociety.ie/gazette/top-stories/2025/may/awards-double-for-law-society-finance-team |work=Law Society Gazette |date=May 2025 |access-date=28 October 2026}}</ref>
+<ref name="accountancyireland">{{cite magazine |last=McCall |first=Barry |title='You have to get comfortable with ambiguity in the start-up world' |url=https://www.accountancyireland.ie/2025/12/04/you-have-to-get-comfortable-with-ambiguity-in-the-start-up-world/content.html |magazine=Accountancy Ireland |date=4 December 2025 |access-date=28 October 2026}}</ref>
+<ref name="bpawards2023">{{cite news |title=A testament to the strength of Irish Fintech |url=https://www.businesspost.ie/commercial-reports/a-testament-to-the-strength-of-irish-fintech/ |work=Business Post |date=September 2023 |access-date=28 October 2026}}</ref>
+<ref name="bpawards2024">{{cite news |title=Recognising the achievements within the Irish fintech industry |url=https://www.businesspost.ie/commercial-reports/recognising-the-achievements-within-the-irish-fintech-industry/ |work=Business Post |date=5 October 2024 |access-date=28 October 2026}}</ref>
+<ref name="bpawards2025">{{cite news |title=National Fintech Awards shine a light on pioneers and innovators |url=https://www.businesspost.ie/commercial-reports/national-fintech-awards-shine-a-light-on-pioneers-and-innovators/ |work=Business Post |date=October 2025 |access-date=28 October 2026}}</ref>
+<ref name="fsawards2026">{{cite news |title=CalQRisk wins coveted Grand Prix Award at the 2026 FS Awards |url=https://businessandfinance.com/news/calqrisk-wins-coveted-grand-prix-award-at-the-2026-fs-awards/ |work=Business & Finance |date=October 2026 |access-date=28 October 2026}}</ref>
+<ref name="irishtimes2013">{{cite news |title=Wild Geese: Feargal Brady, co-founder, Blueface |url=https://www.irishtimes.com/business/wild-geese-feargal-brady-co-founder-blueface-1.1665792 |work=The Irish Times |date=24 January 2014 |access-date=28 October 2026}}</ref>
+<ref name="siliconrepublic2015">{{cite news |title=Start-up advice: Michael Culligan, HBAN |url=https://www.siliconrepublic.com/start-ups/start-up-advice-michael-culligan-hban |work=Silicon Republic |date=9 October 2015 |access-date=28 October 2026}}</ref>
+<ref name="rte2022furthr">{{cite news |title=Dublin BIC rebrands as Furthr |url=https://www.rte.ie/news/business/2022/0701/1307866-dublin-bic-rebrands-as-furthr/ |publisher=RTÉ News |date=1 July 2022 |access-date=28 October 2026}}</ref>
+<ref name="nofrixionabout">{{cite web |title=About NoFrixion |url=https://www.nofrixion.com/about-us |publisher=NoFrixion |access-date=28 October 2026}}</ref>
+<ref name="fintechireland2023">{{cite web |last=O'Neill |first=Susan |title=Fintech Leaders Series – Q&A with Feargal Brady, CEO & Co-Founder, NoFrixion |url=https://fintechireland.com/news-insights/fintech-leaders-series-qa-with-feargal-brady-ceo-co-founder-nofixion |publisher=Fintech Ireland |date=3 August 2023 |access-date=28 October 2026}}</ref>
+<ref name="wired2023">{{cite magazine |title=The Hottest Startups in Dublin |url=https://www.wired.com/story/hottest-startups-dublin-2023/ |magazine=Wired |date=19 December 2023 |access-date=28 October 2026}}</ref>
+<ref name="indo2022">{{cite news |last=Gordon |first=Caoimhe |title=Irish fintech NoFrixion raises €3.6m as start-up plans to grow team |url=https://www.independent.ie/business/irish-business/irish-fintech-nofrixion-raises-3.6m-as-start-up-plans-to-grow-team/a/133526138.html |work=Irish Independent |date=3 October 2022 |access-date=28 October 2026}}</ref>
+<ref name="bpconnected2024">{{cite news |last=Keane |first=Jonathan |title=Fintechs come out fighting with plans to help more underserved businesses |url=https://www.businesspost.ie/article/fintechs-come-out-fighting-with-plans-to-help-more-underserved-businesses/ |work=Business Post |date=24 January 2024 |access-date=3 November 2026}}</ref>
+}}

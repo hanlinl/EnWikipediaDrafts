@@ -1,0 +1,51 @@
+{{AfC submission|d|ai|u=Mehar Mohyuddin|ns=118|decliner=Gurkubondinn|declinets=20261224181035|ts=20261224144400}} <!-- Do not remove this line! -->
+{{AfC submission|d|nn|u=Mehar Mohyuddin|ns=118|decliner=Stuartyeates|declinets=20261219002848|small=yes|ts=20261218130818}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>An AI assistant helped the account owner check the supplied sources, shorten and neutralise the draft text, format citations, and resubmit the draft. The paid/COI disclosure is on Draft talk:JumpServer.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Mehar Mohyuddin|Mehar Mohyuddin]] ([[User talk:Mehar Mohyuddin|talk]]) 14:44, 24 December 2026 (UTC)}}
+
+{{AfC comment|1=These sources don't look reliable to me. [[User:Stuartyeates|Stuartyeates]] ([[User talk:Stuartyeates|talk]]) 00:28, 19 December 2026 (UTC)}}
+
+----
+{{Short description|Privileged access management software}}
+{{AI-generated|reason=[[Special:Diff/1393141371]]|date=December 2026}}
+{{Draft topics|internet-culture|software|computing|technology}}
+{{AfC topic|product}}
+
+{{Infobox software
+| name = JumpServer
+| developer = FIT2CLOUD
+| released = {{Start date and age|2014|07|04}}
+| license = [[GNU General Public License|GPL-3.0]] (Community Edition)
+| website = {{URL|https://www.jumpserver.com}}
+| repo = {{URL|https://github.com/jumpserver/jumpserver}}
+}}
+
+'''JumpServer''' is open-source [[privileged access management]] (PAM) software that acts as a [[bastion host]] for access to servers, databases and other systems. It is developed by FIT2CLOUD.<ref name="starwind">{{cite web |last=Seget |first=Vladan |title=JumpServer: Open-Source Bastion Host and Privileged Access Management for Modern Infrastructure |url=https://www.starwindsoftware.com/blog/jumpserver-open-source-pam-bastion-host/ |website=StarWind Software |date=21 October 2026 |access-date=24 December 2026}}</ref><ref name="avlab">{{cite web |last=Giza |first=Michał |title=Kontrola dostępu i nagrywanie działań użytkowników – rozwiązanie JumpServer |trans-title=Access control and recording of user activities – the JumpServer solution |url=https://avlab.pl/kontrola-dostepu-i-nagrywanie-dzialan-uzytkownikow-rozwiazanie-jumpserver/ |website=AVLab.pl |language=pl |date=10 March 2026 |access-date=24 December 2026}}</ref>
+
+== History ==
+The project began in 2014 and its code was published on [[GitHub]] on 4 July 2014.<ref name="github">{{cite web |title=jumpserver/jumpserver |url=https://github.com/jumpserver/jumpserver |website=GitHub |access-date=24 December 2026}}</ref> It joined FIT2CLOUD in November 2017.<ref name="about">{{cite web |title=About JumpServer |url=https://www.jumpserver.com/about |website=JumpServer |access-date=24 December 2026}}</ref>
+
+== Function ==
+JumpServer is installed on an organisation's own server and provides a single point through which administrators connect to authorised systems, including by [[Secure Shell|SSH]] and [[Remote Desktop Protocol|RDP]]. It supports role-based permissions, multi-factor authentication, session recording and logs of commands entered during sessions.<ref name="starwind"/><ref name="avlab"/> The Community Edition is released under version 3 of the [[GNU General Public License]]; a paid Enterprise edition is also offered.<ref name="starwind"/>
+
+== Independent coverage ==
+JumpServer has been the subject of academic work. A 2023 article in the Chinese journal ''Modern Information Technology'' described research on, and implementation of, a bastion host system based on JumpServer.<ref name="cao">{{cite journal |author=曹园青 |title=Research and Implementation of JumpServer-based Bastion Host System |journal=Modern Information Technology |language=zh |date=2023 |volume=7 |issue=21 |pages=76–79, 4 |issn=2096-4706 |doi=10.19850/j.cnki.2096-4706.2023.21.018 |url=https://opaj.napstic.cn/periodicalArticle/0120231201017998 |access-date=24 December 2026}}</ref> A master's dissertation hosted by the University of Padua examined JumpServer as the basis for a PAM platform, restructured its deployment and tested its authentication, access control and auditing functions.<ref name="thesis">{{cite thesis |last=Novais da Silva |first=João Manuel |title=Design and Implementation of a Privileged Access Management (PAM) Platform Using a Secure Jump Server |type=Master dissertation |publisher=University of Padua |url=https://thesis.unipd.it/retrieve/70f22338-64d5-46e8-b6b6-cda736cd4ecb/Novais%20Da%20Silva_Joao.pdf |access-date=24 December 2026}}</ref>
+
+In a hands-on test, the Polish security site AVLab.pl found that JumpServer provided access control, session recording and audit logs, but noted limits including the absence of full [[SSH File Transfer Protocol|SFTP]] support in the tested edition and the need to secure the JumpServer host itself.<ref name="avlab"/> StarWind Software's review described its authentication, authorisation and auditing features and noted that documentation could be stronger for non-Chinese speakers.<ref name="starwind"/>
+
+== See also ==
+* [[Bastion host]]
+* [[Jump server]]
+* [[Privileged access management]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://www.jumpserver.com}}
+* [https://github.com/jumpserver/jumpserver JumpServer on GitHub]
+
+[[:Category:Free security software]]
+[[:Category:Free software programmed in Python]]
+[[:Category:2014 software]]
+[[:Category:Software using the GNU General Public License]]

@@ -1,0 +1,81 @@
+{{AfC submission|d|ai|u=Durianthetimetraveller|ns=118|decliner=Sulfurboy|declinets=20261119074312|ts=20261119074133}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Perplexity for source curation.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Durianthetimetraveller|Durianthetimetraveller]] ([[User talk:Durianthetimetraveller|talk]]) 07:41, 19 November 2026 (UTC)}}
+
+----
+
+{{Short description|British non-profit immunology research organisation}}
+{{Draft topics|northern-europe|business-and-economics|stem}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Use British English|date=November 2026}}
+{{Use dmy dates|date=November 2026}}
+{{Infobox organization
+| name            = OpenImmune Foundation
+| logo            =
+| formation       = {{Start date and age|2026|09|16|df=yes}}
+| founder         = [[Thomas Fleming (entrepreneur)|Thomas Fleming]]
+| type            = Non-profit [[focused research organization]]; [[Company limited by guarantee|private company limited by guarantee]]
+| registration_id = 17462515 ([[Companies House]])
+| headquarters    = 125 Wood Street, [[City of London|London]] EC2V 7AW, England
+| location        = United Kingdom
+| fields          = [[Immunology]], [[immunogenicity]], [[artificial intelligence]], [[open data]]
+| leader_title    = Founder and Chief Executive
+| leader_name     = Thomas Fleming
+| leader_title2   = Chief Scientific Officer
+| leader_name2    = Timothy Hickling
+| leader_title3   = Chief Partnerships Officer
+| leader_name3    = Trevor Howe
+| board_of_directors = Thomas Fleming, Timothy Hickling, Trevor Howe
+| website         = {{URL|openimmune.ai}}
+}}
+
+The '''OpenImmune Foundation''' (also written '''OpenImmune''') is a British [[non-profit organization|non-profit]] research organisation established in 2026 to build open datasets and predictive models of the [[immunogenicity]] of [[biopharmaceutical|biologic medicines]].<ref name="openimmune-site" /><ref name="sovereignai2026" /> It describes itself as a UK-led [[focused research organization]] (FRO) and is incorporated as a [[company limited by guarantee]]; it was founded by [[Thomas Fleming (entrepreneur)|Thomas Fleming]], its chief executive.<ref name="openimmune-about" /><ref name="ch-overview" /><ref name="sovereignai2026" /> In November 2026 the UK Government's Sovereign AI unit announced £5 million of funding for the foundation, through its Strategic Assets Programme, to build an open dataset for predicting immune reactions to biologic medicines.<ref name="sovereignai2026" />
+
+== Background ==
+Biologic medicines can provoke the immune system against themselves, which can stop the drug from working, and the foundation describes the prediction of this response as a major unsolved problem in medicine.<ref name="openimmune-site" /> Its stated approach is to build a multimodal dataset of the immune response, intended to predict whether a given protein sequence will trigger a reaction in a patient, and to release the outputs openly under [[FAIR data]] principles as a public good. Its stated long-term goal is an open, general model that predicts a biologic's immunogenicity from its sequence.<ref name="openimmune-site" />
+
+== History ==
+The OpenImmune Foundation was incorporated at [[Companies House]] on 16 September 2026 as a private company limited by guarantee without share capital, with a registered office in the [[City of London]].<ref name="ch-overview" /><ref name="openimmune-site" /> Its first directors were Fleming, Timothy Paul Hickling and Trevor Howe.<ref name="ch-officers" /> The foundation published its website in September 2026.<ref name="openimmune-site" />
+
+In November 2026 Sovereign AI, a UK Government unit, announced £5 million of non-equity funding for OpenImmune through its Strategic Assets Programme.<ref name="sovereignai2026" /> The money is to support an open dataset, models, benchmarks and code that link the molecular sequences of biologic drugs, such as antibody-based medicines, with experimental measurements of the immune responses they trigger, with computational modelling added. The resources are to be hosted in the UK and made freely available to companies and researchers in the UK and elsewhere, with no preferential access.<ref name="sovereignai2026" /> The announcement described the award as the first part of the funding for the programme and said that OpenImmune was seeking philanthropic partners to complete the work.<ref name="sovereignai2026" /> In it, Fleming, named as the foundation's founder and chief executive, described immunogenicity as "one of the largest unsolved problems in medicine".<ref name="sovereignai2026" />
+<!-- CV-only, not yet independently published; do not enable without a published source:
+* The £5m award anchoring a c.£15m Phase I programme with philanthropic and matched funding; £150m industry-funded Phase II planned.
+* Governance: Trevor Howe as Chair of the Governance and Funding Board.
+* NIHR BioResource and EMBL-EBI as advisory collaborators.
+* Observer MoUs with AstraZeneca, Johnson & Johnson, Moderna, Novartis, Novo Nordisk, Pfizer, Roche, LifeArc and Isomorphic Labs (the Sovereign AI announcement names only Boltz, Illumina, IMU Biosciences, Latent Labs, Antiverse and Serova Bio); engagement with ARIA on innate immunity.
+* The OpenImmune launch event at the Royal Academy of Engineering on 30 March 2026 (currently evidenced only by LinkedIn posts).
+* Fleming's September 2026 move from Arctoris to lead the foundation (currently evidenced only by a newsletter).
+* Stated long-term mission: "to decipher immune homeostasis". -->
+
+== Organisation ==
+The foundation is a not-for-profit company limited by guarantee registered in England and Wales, with its registered office at 125 Wood Street in the City of London.<ref name="ch-overview" /><ref name="openimmune-about" /> It describes itself as a UK-led focused research organisation with a single defined scientific goal, funded through government and philanthropy. It contracts specialist partners to carry out the work, holds the results itself and releases them openly.<ref name="openimmune-about" /><ref name="openimmune-site" />
+
+Fleming is founder, director and chief executive. Tim Hickling is chief scientific officer and a director, and Trevor Howe is chief partnerships officer and a director.<ref name="ch-officers" /><ref name="openimmune-about" /> The foundation also lists Oxana Polyakova (scientific coordination), Chris Thorpe (computational immunology), Anthony Bradley (data strategy), Garry Pairaudeau (scientific strategy) and [[Charlotte Deane]] (structural informatics) as members of its team.<ref name="openimmune-about" />
+
+The foundation contracts delivery partners to carry out the work: Arctoris, DaltonTx, RepertoireBio, the Oxford Protein Informatics Group and the Fernandes Laboratory, the last two being groups at the University of Oxford. Boltz, Illumina, IMU Biosciences, Latent Labs, Antiverse and Serova Bio are named as observers who advise on the science with no financial commitment and no preferential access to the outputs.<ref name="sovereignai2026" />
+
+== See also ==
+* [[Focused research organization]]
+* [[Immunogenicity]]
+* [[Open science]]
+* [[Arctoris]]
+* [[Sovereign AI Fund]]
+
+== References ==
+{{reflist|refs=
+<ref name="sovereignai2026">{{cite web |title=Sovereign AI supports OpenImmune to build an open dataset for predicting immune reactions to medicines |url=https://www.sovereignai.gov.uk/post/sovereign-ai-supports-openimmune-to-build-an-open-dataset-for-predicting-immune-reactions-to-medicines |website=Sovereign AI |publisher=UK Government |date=November 2026 |access-date=19 November 2026}} <!-- Funder's own announcement: reliable for the award, not independent coverage. --></ref>
+<ref name="ch-overview">{{cite web |title=OPENIMMUNE FOUNDATION – Overview |url=https://find-and-update.company-information.service.gov.uk/company/17462515 |website=[[Companies House]] |access-date=19 November 2026}}</ref>
+<ref name="ch-officers">{{cite web |title=OPENIMMUNE FOUNDATION – Officers |url=https://find-and-update.company-information.service.gov.uk/company/17462515/officers |website=[[Companies House]] |access-date=19 November 2026}}</ref>
+<ref name="openimmune-site">{{cite web |title=OpenImmune: predicting the immune response to medicines, openly |url=https://openimmune.ai/ |website=OpenImmune Foundation |date=19 September 2026 |access-date=19 November 2026}} <!-- Organisation's own site; primary source, used per WP:ABOUTSELF. --></ref>
+<ref name="openimmune-about">{{cite web |title=About OpenImmune |url=https://openimmune.ai/about.html |website=OpenImmune Foundation |date=19 September 2026 |access-date=19 November 2026}} <!-- Organisation's own site; primary source, used per WP:ABOUTSELF. --></ref>
+}}
+
+[[:Category:Research institutes established in 2026]]
+[[:Category:2026 establishments in England]]
+[[:Category:Non-profit organisations based in London]]
+[[:Category:Immunology organizations]]
+[[:Category:Open science]]
+[[:Category:Companies limited by guarantee of the United Kingdom]]
+[[:Category:Focused research organizations]]

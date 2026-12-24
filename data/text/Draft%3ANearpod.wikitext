@@ -1,0 +1,44 @@
+{{Short description|Educational technology company}}
+{{Draft topics|education|technology}}
+{{AfC topic|other}}
+{{AfC submission|||ts=20261022141009|u=BarbaraCamjalli|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (an AI assistant) to find independent sources, format the citations and wikitext (infobox, references, categories), and review my draft for promotional tone and errors. I wrote the article text myself. Note: an earlier version of this article, deleted under G11, was largely written by AI.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:BarbaraCamjalli|BarbaraCamjalli]] ([[User talk:BarbaraCamjalli|talk]]) 14:10, 22 October 2026 (UTC)}}
+{{AfC submission|t||ts=20261022132955|u=BarbaraCamjalli|ns=118|demo=}}
+{{Infobox company
+| name = Nearpod
+| type = [[Subsidiary]]
+| industry = [[Educational technology]]
+| founded = {{start date|2012}}
+| founders = Guido Kovalskys<br />Felipe Sommer<br />Emiliano Abramzon
+| parent = [[Renaissance Learning]] (2021–present)
+| website = {{URL|https://nearpod.com}}
+}}
+
+'''Nearpod''' is an educational technology company that develops software for interactive lessons and classroom instruction.<ref name="techcrunch2021">{{cite news |title=Miami edtech startup Nearpod acquired by Renaissance |url=https://techcrunch.com/2021/02/19/miami-edtech-startup-nearpod-acquired-by-renaissance/ |work=[[TechCrunch]] |date=February 19, 2021 |access-date=October 22, 2026}}</ref> It became part of [[Renaissance Learning]] in 2021, following its acquisition by the company.<ref name="edsurge2021">{{cite news |title=Renaissance Learning to Acquire Nearpod in Blockbuster $650M All-Cash Deal |url=https://www.edsurge.com/news/2021-02-19-renaissance-learning-to-acquire-nearpod-in-blockbuster-650m-all-cash-deal |work=[[EdSurge]] |date=February 19, 2021 |access-date=October 22, 2026}}</ref>
+
+== History ==
+Nearpod was founded in 2012 by Argentine entrepreneurs Guido Kovalskys, Felipe Sommer, and Emiliano Abramzon. The platform was designed to help teachers deliver lessons and include interactive activities in their classes.<ref name="techcrunch2021" /><ref name="journey">{{cite web |title=The Nearpod Journey Continues |url=https://nearpod.com/blog/the-nearpod-journey-continues |publisher=Nearpod |date=March 1, 2017 |access-date=October 22, 2026}}</ref>
+
+In 2016, the company raised $9.2 million in a Series A funding round led by Reach Capital.<ref name="edweek2017">{{cite news |title=K-12 Dealmaking: Nearpod Raises $21 Million; Barnes & Noble Education Acquires MBS |url=https://marketbrief.edweek.org/marketplace-k-12/k-12-dealmaking-nearpod-raises-21-million-barnes-noble-education-acquires-mbs/ |work=Education Week Market Brief |year=2017 |access-date=October 22, 2026}}</ref>
+
+Nearpod later added virtual reality (VR) content, including virtual field trips that teachers could use as part of their lessons.<ref name="xconomy2017">{{cite news |last=Tansey |first=Bernadette |title=Nearpod, A Pioneer of VR in Edtech, Raises $21M |url=https://legacy.xconomy.com/?p=341123 |work=[[Xconomy]] |date=March 2017 |access-date=October 22, 2026}}</ref><ref name="uploadvr">{{cite news |title=Nearpod Raises $21 Million To Further Virtual Reality Education |url=https://uploadvr.com/nearpod-raises-21-million-virtual-reality-education/ |work=UploadVR |year=2017 |access-date=October 22, 2026}}</ref>
+
+In 2017, Nearpod raised $21 million in a Series B round led by Insight Venture Partners, bringing its total funding to approximately $30.2 million.<ref name="xconomy2017" /><ref name="edweek2017" />
+
+Pep Carrera became CEO in early 2020. During the COVID-19 pandemic, schools increasingly relied on online learning tools, and Nearpod expanded its international operations. The company also integrated its platform with Zoom to support interactive lessons during remote instruction.<ref name="techcrunch2021" /><ref name="edweek2020">{{cite news |title=How One Ed. Company Is Growing Internationally, Despite COVID's Disruption |url=https://marketbrief.edweek.org/strategy-operations/how-one-ed-company-is-growing-internationally-despite-covids-disruption/2020/12 |work=Education Week Market Brief |date=December 2020 |access-date=October 22, 2026}}</ref>
+
+In February 2021, Renaissance Learning announced that it would acquire Nearpod in an all-cash deal valued at approximately $650 million.<ref name="edsurge2021" /><ref name="techcrunch2021" />
+
+== Research ==
+Nearpod has been studied as a tool for classroom instruction in higher education. A 2020 paper published in ''Accounting Education'' examined its use in undergraduate financial accounting classes, focusing on student attendance and engagement.<ref name="shehata2020">{{cite journal |last1=Shehata |first1=Nermeen |last2=Mitry |first2=Caroline |last3=Shawki |first3=Maha |last4=El-Helaly |first4=Moataz |title=Incorporating Nearpod in undergraduate financial accounting classes to boost student attendance and engagement |journal=Accounting Education |year=2020 |doi=10.1080/09639284.2019.1704806 |ssrn=3764528 }}</ref> A 2024 study published in Celtic: A Journal of Culture, English Language Teaching, Literature and Linguistics, involving 74 foreign-language students, found that Nearpod increased overall student engagement, although no significant improvement was observed in cognitive engagement.<ref name="celtic2024">{{cite journal |last1=Metaria |last2=Muniroh |first2=Siti |last3=Zubaidi |first3=Nanang |title=Enhancing Students' Engagement in FLSP Class: The Impact of Nearpod |journal=Celtic: A Journal of Culture, English Language Teaching, Literature and Linguistics |volume=11 |issue=1 |pages=39–55 |date=June 2024 |doi=10.22219/celtic.v11i1.33329}}</ref>
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://nearpod.com}}
+
+{{Draft categories|
+[[Category:Educational technology companies of the United States]]
+[[Category:Companies established in 2012]]
+}}

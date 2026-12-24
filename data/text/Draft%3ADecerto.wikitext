@@ -1,0 +1,39 @@
+{{AfC submission|d|corp|u=DominikaSchi|ns=118|decliner=S0091|declinets=20261206165219|reason2=ai|ts=20261125123335}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to search for sources. I then checked every statement against the cited sources myself. I am a paid editor for Decerto (disclosed on my user page).</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:DominikaSchi|DominikaSchi]] ([[User talk:DominikaSchi|talk]]) 12:33, 25 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:DominikaSchi|DominikaSchi]] ([[User talk:DominikaSchi|talk]]) 12:25, 25 November 2026 (UTC)}}
+
+----
+{{Short description|Insurance software company}}
+{{Draft topics|europe|business-and-economics|stem}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+'''Decerto''' is a Polish software company headquartered in [[Warsaw]]. It develops software for insurance companies.<ref name="krs" />
+
+== History ==
+Decerto was registered as a limited liability company (''spółka z ograniczoną odpowiedzialnością'') in 2006.<ref name="krs" />
+
+In April 2024, Decerto and Send Technology Solutions, a British company, announced a partnership to provide Send's Underwriting Workbench platform to commercial and specialty insurers in Europe and North America. Before the announcement, Decerto had worked with Send on delivering the platform to a managing general underwriter based in the United States.<ref name="gu-send" />
+
+In July 2026, ''Intelligent Insurer'' reported that Decerto had expanded its Claims AI platform for property and casualty insurers in the United States.<ref name="ii" />
+
+== Products ==
+Higson is a business rules engine used to configure insurance products and pricing. It has been developed since 2016. According to ''Gazeta Ubezpieczeniowa'', its users include Allianz, Warta, InterRisk, TUW and Nationale-Nederlanden. Version 4.3 was released in July 2026.<ref name="gu-celent" />
+
+Agent Portal is a system for automating the work of insurance agents.<ref name="gu-eita" /> Claims AI is used in insurance claims processing.<ref name="ii" />
+
+== Recognition ==
+At the European Insurance Technology Awards 2024, Decerto received three awards: Best Software Provider (Digital Front End) for Agent Portal, Best Software Provider (Digital Back End) for Higson, and Most Agile Technology Provider.<ref name="gu-eita" />
+
+In November 2026, Higson was one of 19 platforms included in the Celent report ''Standalone Rating Engines: Global Edition'', in which it was classified as a "Noteworthy Solution". Other vendors covered in the report included Guidewire, Duck Creek and Earnix. Decerto was the only Polish company included.<ref name="gu-celent" />
+
+== References ==
+{{reflist|refs=
+<ref name="krs">{{cite web |url=https://rejestr.io/krs/263421 |title=Decerto sp. z o.o. (KRS 0000263421) |website=Rejestr.io |language=pl |access-date=2026-11-25}}</ref>
+<ref name="gu-send">{{cite web |url=https://gu.com.pl/decerto-dostarczy-rozwiazania-informatyczne-na-amerykanski-rynek-ubezpieczeniowy/ |title=Decerto dostarczy rozwiązania informatyczne na amerykański rynek ubezpieczeniowy |trans-title=Decerto to deliver IT solutions to the US insurance market |website=Gazeta Ubezpieczeniowa |language=pl |date=2024-04-09 |access-date=2026-11-25}}</ref>
+<ref name="gu-eita">{{cite web |url=https://gu.com.pl/rozwiazania-decerto-docenione-w-european-insurance-technology-awards-2024/ |title=Rozwiązania Decerto docenione w European Insurance Technology Awards 2024 |trans-title=Decerto solutions recognised at the European Insurance Technology Awards 2024 |website=Gazeta Ubezpieczeniowa |language=pl |date=2024-11-18 |access-date=2026-11-25}}</ref>
+<ref name="gu-celent">{{cite web |url=https://gu.com.pl/polski-higson-w-globalnym-zestawieniu-systemow-taryfikacyjnych-celent/ |title=Polski Higson w globalnym zestawieniu systemów taryfikacyjnych Celent |trans-title=Polish Higson included in Celent's global review of rating engines |website=Gazeta Ubezpieczeniowa |language=pl |date=2026-11-23 |access-date=2026-11-25}}</ref>
+<ref name="ii">{{cite web |url=https://www.intelligentinsurer.com/decerto-expands-claims-ai-platform-for-us-pandc-carriers-with-audit-ready-automation |title=Decerto expands claims AI platform for US P&C carriers with audit-ready automation |website=Intelligent Insurer |date=2026-07-07 |access-date=2026-11-25 |url-access=subscription}}</ref>
+}}

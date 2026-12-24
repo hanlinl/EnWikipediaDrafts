@@ -1,0 +1,96 @@
+{{AfC submission|||u=Cpmq|ns=118|ts=20261126191159}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to, explain scientific terminology and format Wikipedia templates. I consulted the original scientific publications and edited the article myself.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Cpmq|Cpmq]] ([[User talk:Cpmq|talk]]) 19:11, 26 November 2026 (UTC)}}
+
+----
+{{Short description|Extinct genus of Carboniferous lycopsids}}
+{{AI-generated|date=November 2026}}
+{{Draft topics|biology|earth-and-environment}}
+{{AfC topic|stem}}
+
+{{Taxobox
+| name = ''Oxroadia''
+| fossil_range = {{Fossil range|Tournaisian|Visean|[[Mississippian|Early Carboniferous]]}}
+| image = Oxroadia gracilis whole-plant reconstruction by Julianne Kiely.png
+| image_caption = Life reconstruction of ''Oxroadia gracilis''. Illustration by Julianne Kiely (Wyman et al., 2026)
+| regnum = [[Plantae]]
+| divisio = [[Lycopodiophyta]]
+| classis = [[Lycopodiopsida]]
+| ordo = [[Isoetales]]
+| genus = †''Oxroadia''
+| genus_authority = Alvin, 1965
+| type_species = †''Oxroadia gracilis''
+| type_species_authority = Alvin, 1965
+| subdivision_ranks = Species
+| subdivision = * † ''Oxroadia gracilis''<br><small>Alvin, 1965</small>
+* † ''Oxroadia conferta''<br><small>Bateman, 1992</small>
+| image2 = Juvenile Oxroadia life reconstruction by Julianne Kiely.png
+| image2_caption = Juvenile ''Oxroadia'' sp. Reconstruction by Julianne Kiely (Wyman et al., 2026).
+}}
+'''''Oxroadia''''' is an extinct genus of [[Lycopodiopsida|lycopsids]], a group of [[Vascular plant|vascular plants]] that includes modern [[Lycopodiopsida|clubmosses]], [[Selaginella|spikemosses]] and [[Isoetes|quillworts]]. It lived during the [[Tournaisian]] and [[Viséan]] stages of the Early [[Carboniferous]], approximately 350-330 million years ago, and is known from fossils found in [[Scotland]] and northern [[England]].<ref name="Long1986-1">{{Cite journal |last=Long |first=Albert G. |date=1986 |title=Observations on the Lower Carboniferous Lycopod Oxroadia gracilis Alvin |url=https://www.cambridge.org/core/product/identifier/S0263593300010786/type/journal_article |journal=Transactions of the Royal Society of Edinburgh: Earth Sciences |language=en |volume=77 |issue=2 |pages=127–142 |doi=10.1017/S0263593300010786 |issn=0263-5933}}</ref> Unlike the giant tree-like lycopsids that later dominated Carboniferous wetlands, ''Oxroadia'' was a relatively small, branching plant with a sprawling growth habit and a specialised rooting system.<ref name="Journal-1">{{Cite journal |last=Bateman |first=Richard M. |date=1992 |title=Morphometric reconstruction, palaeobiology and phylogeny of Oxroadia gracilis Alvin emend. and O. conferta sp. nov.: Anatomically preserved rhizomorphic lycopsids from the Dinantian of Oxroad Bay, SE Scotland |url=https://www.researchgate.net/publication/356188967_Morphometric_reconstruction_palaeobiology_and_phylogeny_of_Oxroadia_gracilis_Alvin_emend_and_O_conferta_sp_nov_anatomically-preserved_rhizomorphic_lycopsids_from_the_Dinantian_of_Oxroad_Bay_SE_Scotlan |journal=Palaeontographica Abteilung B |volume=228 |pages=29-103}}</ref>
+
+Two species have been described: ''[[Oxroadia gracilis]]'' (''gracilis'' meaning "slender" in [[Latin]]) and ''[[Oxroadia conferta]]'' (''conferta'' meaning "densely packed" in Latin). Exceptionally preserved fossils have allowed researchers to reconstruct much of the plant's anatomy, including its leaves, reproductive cones, and underground structures.<ref name="Journal-1" /> The fossils provide evidence for understanding the evolution of the distinctive rooting systems found in ancient lycopsids and their living relatives.<ref name="WymanBatemanDolanWestermann2026-1">{{Cite journal |last=Wyman |first=Jeremy |last2=Bateman |first2=Richard M |last3=Dolan |first3=Liam |last4=Westermann |first4=Jennifer L |last5=Hetherington |first5=Alexander J |date=2026 |title=Comparative rhizotaxy of fossil and living isoetalean rhizomorphs reveals development through rootlet intercalation within a triangular lattice |url=https://academic.oup.com/aob/article/137/6/1709/8307104 |journal=Annals of Botany |language=en |volume=137 |issue=6 |pages=1709–1725 |doi=10.1093/aob/mcaf277 |issn=1095-8290 |pmc=13274994 |pmid=41169022}}</ref>
+
+== Discovery and naming ==
+[[File:Oxroad Bay - geograph.org.uk - 6675592.jpg|left|thumb|''Oxroad Bay, East Lothian, Scotland, the locality after which Oxroadia was named.''|301x301px]]
+The original fossil material of ''Oxroadia'' was collected in 1964 during a field excursion associated with the [[International Botanical Congress]]. It was found in a loose block of rock on the shore of Oxroad Bay, [[East Lothian]], Scotland.<ref>{{Cite journal |last=Bateman |first=Richard M. |last2=Rothwell |first2=Gar W. |date=1990 |title=A reappraisal of the Dinantian floras at Oxroad Bay, East Lothian, Scotland. 1. Floristics and the development of whole-plant concepts |url=https://www.cambridge.org/core/product/identifier/S0263593300005198/type/journal_article |journal=Transactions of the Royal Society of Edinburgh: Earth Sciences |language=en |volume=81 |issue=2 |pages=127–159 |doi=10.1017/S0263593300005198 |issn=0263-5933}}</ref> In 1965, botanist K. L. Alvin described the fossil as a new genus and species, ''Oxroadia gracilis'', naming the genus after the locality where it was discovered.<ref>{{Cite journal |last=Alvin |first=K. L. |date=1965 |title=A new fertile lycopod from the Lower Carboniferous of Scotland |url=https://palass.circle-interactive.co.uk/product/1861 |journal=Palaeontology |volume=8 |issue=2 |pages=281-293}}</ref> Later discoveries gradually revealed more of the plant's anatomy. In 1971, Albert G. Long  described fossils from Berwickshire in which branching stems resembling ''Oxroadia'' were connected to specialized rooting structures. He tenatively assigned these remains to ''O. gracilis''.<ref name="Long1971-1">{{Cite journal |last=Long |first=Albert G. |date=1971 |title=XIII.—A new interpretation of Lepidodendron calamopsoides Long and Oxroadia gracilis Alvin |url=https://www.cambridge.org/core/product/identifier/S0080456800014836/type/journal_article |journal=Transactions of the Royal Society of Edinburgh |language=en |volume=68 |issue=13 |pages=491–506 |doi=10.1017/S0080456800014836 |issn=0080-4568}}</ref> Further research during the 1980s expanded knowledge of the plant's anatomy, particulary its unusual rooting system.<ref name="Long1986-1" /> In 1992, [[Richard Bateman (botanist)|Richard M. Bateman]] published a detailed reconstruction of ''Oxroadia'' and described a second species, ''Oxroadia conferta''.<ref name="Journal-1" />
+
+== Description ==
+''Oxroadia'' was a relatively small plant with branching [[Plant stem|stems]] covered in narrow, spirally arranged leaves. The leaves were approximately 6-12 mm long and curved backwards, giving the branches a distinctive appearance. Unlike the towering lycopsid trees of later Carboniferous forests, ''Oxroadia'' is reconstructed as a low-growing, scrambling plant.<ref name="Journal-1" />
+
+[[File:Oxroadia rooting system reconstruction by Julianne Kiely.png|thumb|Reconstruction of the specialised rooting system of ''Oxroadia'', showing the central rhizomorph and its branching rootlets. Illustration by Julianne Kiely (Wyman et al., 2026).|left|301x301px]]
+One of the plant's most distinctive features was its specialised rooting system. ''Oxroadia'' possessed a rooting structure called a rhizomorph, from which numerous smaller roots known as rootlets, extended. One exceptionally preserved specimen of ''Oxroadia gracilis'' contained 12 root-bearing branches and 72 roots. This fossil provided unusually detailed evidence of  the plant's underground anatomy.<ref name="Long1986-1" /><ref name="WymanBatemanDolanWestermann2026-1" /><ref name="Long1971-1" />
+
+''Oxroadia'' reproduced using [[Spore|spores]] rather than [[Seed|seeds]]. Its reproductive structures formed cones called [[Strobilus|strobili]], which contained both small [[Microspore|microspores]] and larger [[Megaspore|megaspores]].<ref name="Journal-1" /> Although individual cones and other plant structures have been preserved, their arrangement on the complete plant is partly based on scientific reconstruction. The two recognised species, ''O. gracilis'' and ''O. conferta'', differed in their overall form and reproductive features. ''Oxroadia conferta'' was generally smaller and more compact than ''Oxroadia gracilis'', and the two species also differed in reproductive anatomy.<ref name="Journal-1" />
+
+== Classification ==
+''Oxroadia'' belongs to the rhizomorphic lycopsids, a group of plants characterised by specialised rooting structures. It has been considered closely related to ''Paurodendron'', another small, extinct lycopsid. Both genera have been placed near the base of the evolutionary lineage that includes the giant, tree-like lycopsids of later Carboniferous forests. However, their precise evolutionary relationships remain uncertain.<ref name="Journal-1" />
+
+Microscopic studies of ''Oxroadia gracilis'' have provided additional clues about its evolutionary relationships. In 2019, Wilson A. Taylor identified a distinctive multilayered structure in the walls of both small and large spores.<ref name="Taylor2019-1">{{Cite journal |last=Taylor |first=Wilson A. |date=2019 |title=Spore Wall Ultrastructure in the Tournaisian Lycopsid Oxroadia gracilis |url=https://www.journals.uchicago.edu/doi/10.1086/702942 |journal=International Journal of Plant Sciences |language=en |volume=180 |issue=6 |pages=571–577 |doi=10.1086/702942 |issn=1058-5893}}</ref> Similar structures occur in some other lycopsids, including living relatives. These findings may help clarify the evolutionary position of ''Oxroadia'', although the significance of these shared features is still debated.<ref name="Taylor2019-1" />
+
+=== Taxonomic history ===
+The systematic placement of ''Oxroadia'' has varied between studies, reflecting different approaches to classification. Bateman (1992) proposed expanding the order [[Lepidodendrales]] to include ''Oxroadia'' and the closely related genus ''Paurodendron''. Other classifications have placed these genera within [[Isoetales]]. More recently, Wyman et al. (2026) treated ''Oxroadia'' as an early-diverging member of Isoetales. These different classifications reflect ongoing questions about the evolutionary relationships of early rhizomorphic lycopsids. <ref name="Journal-1" /><ref name="WymanBatemanDolanWestermann2026-1" />
+
+=== Phylogenetic relationships ===
+The simplified [[cladogram]] below shows the evolutionary position of ''Oxroadia'' among vascular plants. It places the genus within Isoetales in the broad sense. The relationships between ''Oxroadia'', ''Paurodendron'' and living quillworts are shown as unresolved because their precise evolutionary relationships remain uncertain. The diagram does not reproduce the results of a single published analysis.<ref name="Journal-1" /><ref name="WymanBatemanDolanWestermann2026-1" />
+
+{{clade
+|style=font-size:90%;line-height:130%;
+|label1=[[Vascular plant|Vascular plants]]
+|1={{clade
+ |1=[[Euphyllophyte|Euphyllophytes]] (ferns, horsetails and seed plants)
+ |label2=[[Lycopodiopsida|Lycophytes (lycopsids)]]
+ |2={{clade
+  |1=[[Lycopodiales|Clubmosses]]
+  |2={{clade
+   |1=[[Selaginellales|Spikemosses]]
+   |label2=[[Isoetales]]
+   |2={{clade
+    |1=[[Isoetes|Quillworts]]
+    |2=† ''Paurodendron''
+    |3=† '''''Oxroadia'''''
+   }}
+  }}
+ }}
+}}
+}}
+
+'''Recognized species of ''Oxroadia'':'''
+* ''Oxroadia gracilis'' Alvin, 1965 (type species)
+* ''Oxroadia conferta'' Bateman, 1992
+== Palaeobiology ==
+The growth of ''Oxroadia'' appears to have followed two main stages. According to Bateman's 1992 reconstruction, the plant first developed its main stem and underground rooting system, followed by a repeatedly branching crown that produced reproductive cones. An exceptionally preserved fossil interpreted as an [[Plant embryonic development|embryo]] of ''Oxroadia gracilis'' provided evidence of early development in an extinct lycopsid. Bateman (1992) proposed that the young plant developed in two opposite directions, with the stem growing upwards and the rooting system developing downwards. This is known as bipolar development.<ref name="Journal-1" />[[File:Oxroadia gracilis rooting system 3D reconstruction (Wyman et al. 2026).png|thumb|413x413px|Three-dimensional reconstruction of the rooting system of ''Oxroadia gracilis''. Green shows the outer cortex, red the rhizomorph vascular tissue, and blue the rootlet vascular tissue (Wyman et al., 2026).]]
+More recent research has provided new insights into the formation of the rooting system. Using 3D reconstructions of ''Oxroadia'' fossils and comparisons with living quillworts, Wyman et al. (2026) found that the rootlets followed a regular triangular pattern. They proposed that new rootlets developed between existing ones as the plant grew. These findings challenge the traditional interpretation of the rhizomorph as a modified [[Shoot (botany)|shoot]], offering new insights into the evolution of specialised rooting systems in ancient plants.<ref name="WymanBatemanDolanWestermann2026-1" />
+
+== Palaeoecology ==
+''Oxroadia'' grew in a changing Early Carboniferous landscape shaped by volcanic activity and sediment deposition. At Oxroad Bay in southeastern Scotland, [[volcanic ash]] and sediment flows affected the local environment, influencing the plant communities preserved in the fossil record.<ref name="BatemanScott1990-1">{{Cite journal |last=Bateman |first=Richard M. |last2=Scott |first2=Andrew C. |date=1990 |title=A reappraisal of the Dinantian floras at Oxroad Bay, East Lothian, Scotland. 2. Volcanicity, palaeoenvironments and palaeoecology |url=https://www.cambridge.org/core/product/identifier/S0263593300005228/type/journal_article |journal=Transactions of the Royal Society of Edinburgh: Earth Sciences |language=en |volume=81 |issue=3 |pages=161–194 |doi=10.1017/S0263593300005228 |issn=0263-5933}}</ref> The two species occurred in different fossil-bearing layers: ''O. conferta'' was associated with a diverse range of plants, whereas ''O. gracilis'' dominated some fossil plant assemblages.<ref name="BatemanScott1990-1" /> Fossils from the Kingswood Limestone in [[Fife]], Scotland, suggest that ''Oxroadia'' grew near an ancient [[volcanic crater lake]]. While [[Wildfire|wildfires]] burned other plants in the surrounding landscape, ''Oxroadia'' growing close to the lake appear not to have been burned.<ref>{{Cite journal |last=Scott |first=Andrew C. |date=2024 |title=Carboniferous wildfire revisited: Wildfire, post-fire erosion and deposition in a Mississippian crater lake |url=https://linkinghub.elsevier.com/retrieve/pii/S0016787824000300 |journal=Proceedings of the Geologists' Association |language=en |volume=135 |issue=4 |pages=416–437 |doi=10.1016/j.pgeola.2024.06.002}}</ref>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://datashare.ed.ac.uk/items/f1b18716-597e-40ab-bd41-e4cd1d32ab6d Supplementary research data for Wyman et al. (2026) - University of Edinburgh]
+* [https://palaeoflora.blogspot.com/p/ab.html Palaeoflora - palaeobotany and palaeoart blog by Julianne Kiely]
+{{Commons category|Oxroadia}}
+
+{{Lycopodiopsida Genera|state=collapsed}}

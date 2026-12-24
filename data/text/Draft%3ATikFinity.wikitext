@@ -1,0 +1,66 @@
+{{AfC submission|d|nn|u=Kaffeeundkipferl|ns=118|decliner=Sulfurboy|declinets=20261127064224|ts=20261126122050}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Kaffeeundkipferl|ns=118|decliner=Jishara|declinets=20261125194337|small=yes|ts=20261125131911}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>In preparing this draft, I disclose that AI assistance was used as follows: I wrote the article text myself in German and translated it into English using Claude, word for word, and reviewed the translation. An AI assistant (Claude) helped me find and check sources, pointed out which facts the sources cover, corrected spelling and grammar, and formatted the infobox and references. An earlier AI-written draft was discarded before submission: at first I did not know that articles may not be written with AI. When Claude showed me the guideline, I rewrote the article in my own words, and Claude only corrected details. For the resubmission, I found the additional articles myself and gave them to Claude. Claude suggested which sentences each source supports and added the references after I approved them. The article text was not changed.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Kaffeeundkipferl|Kaffeeundkipferl]] ([[User talk:Kaffeeundkipferl|talk]]) 12:20, 26 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I wrote the article text myself in German and translated it into English using Claude, word for word, and reviewed the translation. An AI assistant (Claude) helped me find and check sources, pointed out which facts the sources cover, corrected spelling and grammar, and formatted the infobox and references. An earlier AI-written draft was discarded before submission: at first I did not know that articles may not be written with AI. When Claude showed me the guideline, I rewrote the article in my own words, and Claude only corrected details.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Kaffeeundkipferl|Kaffeeundkipferl]] ([[User talk:Kaffeeundkipferl|talk]]) 13:19, 25 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Kaffeeundkipferl|Kaffeeundkipferl]] ([[User talk:Kaffeeundkipferl|talk]]) 11:46, 25 November 2026 (UTC)}}
+
+----
+
+{{Short description|Streaming tool for TikTok LIVE}}
+{{Draft topics|internet-culture|software|technology}}
+{{AfC topic|product}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox software
+| name                   = TikFinity
+| developer              = STV Live GmbH
+| operating system       = [[Microsoft Windows|Windows]], [[Android (operating system)|Android]], [[iOS]]
+| platform               = Web browser
+| genre                  = [[Live streaming|Livestreaming]] software
+| license                = [[Freemium]]
+| website                = {{URL|https://tikfinity.com}}
+}}
+
+'''TikFinity''' is a streaming tool for streamers who stream on [[TikTok]] LIVE. It is a tool that works within a browser as well as via a desktop app.<ref name="official" /><ref name="pi2026" /><ref name="wt2026" /> An app is also available for smartphones ([[Android (operating system)|Android]] and [[iOS]]).<ref name="play" /><ref name="appstore" /> TikFinity can be used for free, or more features can be unlocked with the paid subscription TikFinity Pro.<ref name="tt2026" /><ref name="pi2026" /><ref name="wt2026" /> The tools are operated by STV Live GmbH, a company based in [[Schmelz]], Germany.<ref name="tt2026" />
+
+== Functions ==
+The streaming tool connects to TikTok LIVE and uses alerts, overlays and other features to create ways to interact with the stream. Viewers send gifts and hearts, comment on the stream, and TikFinity responds with tools that have been set up in advance.<ref name="wt2026" /> Among other things, gifts can be used to influence a game through keyboard commands that have previously been linked to gifts.<ref name="tt2026" /><ref name="pi2026" />
+
+On TikTok, gifts and the coins associated with them are the platform's currency. Users buy coins to exchange them for gifts, which they can then send to the creators of their choice. These gifts are turned into diamonds on the creator's end, and these can be paid out with real money.<ref name="tiktokvi" />
+
+With TikFinity, these gifts can be linked to various actions. Among other things, creators can link them to key bindings. This allows viewers to directly influence games such as ''[[Grand Theft Auto V|GTA V]]'', ''[[Minecraft]]'' or ''[[Roblox]]''.<ref name="tt2026" /><ref name="pi2026" />
+
+TikTok itself has its own broadcasting tool called TikTok LIVE Studio, which is also compatible with TikFinity.<ref name="tt2026" /><ref name="official" /> However, according to the operator, TikFinity operates independently of TikTok.<ref name="tt2026" /><ref name="pi2026" />
+
+== History ==
+TikFinity started as a small side project by a single German developer. In 2025, TikFinity was taken over by StreamTV founders Thomas Rafelsberger and Lukas Hoffmann and has since been developed further with a team.<ref name="tt2026" /><ref name="rb2020" /><ref name="mb2021" /> StreamTV's brands include OWN3D and OWN3D Pro, which offer designs and tools for streamers on [[Twitch (service)|Twitch]], [[YouTube]] and [[Kick (service)|Kick]].<ref name="bk2024" /><ref name="own3dpro" /><ref name="rb2017" /><ref name="mb2021" /> The original developer stayed with the project and works on TikFinity together with the team.<ref name="tt2026" />
+
+The platform was rebuilt under the new team, and version 2.0 was gradually rolled out to users starting in August 2026.<ref name="tt2026" />
+
+According to the operator, 2.9 million creators had registered by September 2026, with the largest user groups in Indonesia, Thailand, Brazil and Mexico.<ref name="tt2026" />
+
+== References ==
+{{Reflist|refs=
+<ref name="tt2026">{{cite web |last=Steinschaden |first=Jakob |title=StreamTV: Austrian Start-Up Bets on TikTok After a Failed Investment |url=https://www.trendingtopics.eu/streamtv-tikfinity-tiktok-live-en/ |website=Trending Topics |date=30 September 2026 |access-date=25 November 2026}}</ref>
+<ref name="pi2026">{{cite web |last=Berman |first=Marc |title=Talking to an Empty Room? TikFinity's Answer to Every Streamer's First Problem |url=https://programminginsider.com/talking-to-an-empty-room-tikfinitys-answer-to-every-streamers-first-problem/ |website=Programming Insider |date=30 October 2026 |access-date=26 November 2026}}</ref>
+<ref name="wt2026">{{cite web |title=Wenn die Zuschauer den Stream steuern: Wie TikFinity zum Standard-Setup vieler TikTok-LIVE-Creator wurde |trans-title=When viewers control the stream: How TikFinity became the standard setup for many TikTok LIVE creators |url=https://www.wintotal.de/wenn-die-zuschauer-den-stream-steuern-wie-tikfinity-zum-standard-setup-vieler-tiktok-live-creator-wurde/ |website=WinTotal.de |date=11 September 2026 |language=de |access-date=26 November 2026}}</ref>
+<ref name="rb2017">{{cite web |last=Amon |first=Alexander |title="Pimp my Stream": Neue Streamer-Plattform OWN3D.TV aus Österreich |trans-title="Pimp my Stream": New streamer platform OWN3D.TV from Austria |url=https://www.redbull.com/at-de/own3d-tv-startet-durch |website=Red Bull |date=21 December 2017 |language=de |access-date=26 November 2026}}</ref>
+<ref name="rb2020">{{cite interview |last=Rafelsberger |first=Thomas |interviewer=Stephan Pollin |title=own3d.tv CEO Thomas Rafelsberger im Interview |trans-title=own3d.tv CEO Thomas Rafelsberger interviewed |url=https://www.redbull.com/at-de/interview-thomas-rafelsberger-own3d-tv |website=Red Bull |date=4 June 2020 |language=de |access-date=26 November 2026}}</ref>
+<ref name="mb2021">{{cite news |last=Kaiser |first=Sandra |title=Gaming-Startup OWN3D media GmbH launcht STREAM.TV |trans-title=Gaming start-up OWN3D media GmbH launches STREAM.TV |url=https://www.meinbezirk.at/steyr-steyr-land/c-wirtschaft/gaming-startup-own3d-media-gmbh-launcht-streamtv_a4604414 |work=MeinBezirk.at |date=29 April 2021 |language=de |access-date=26 November 2026}}</ref>
+<ref name="bk2024">{{cite web |last=Nikolic |first=Momcilo |title="Rollercoaster": Wie ein Steyrer Startup nach Kapitalausfall die Profitabilität zurückholte |url=https://brutkasten.com/artikel/rollercoaster-wie-ein-steyrer-startup-nach-kapitalausfall-die-profitabilitaet-zurueckholte |website=brutkasten |date=18 January 2024 |language=de |access-date=25 November 2026}}</ref>
+<ref name="own3dpro">{{cite web |title=OWN3D.PRO Streaming Tool |url=https://www.own3d.pro/en |website=OWN3D Pro |access-date=25 November 2026}}</ref>
+<ref name="tiktokvi">{{cite web |title=Virtual Items Policy |url=https://www.tiktok.com/legal/page/global/virtual-items/en |website=TikTok |access-date=25 November 2026}}</ref>
+<ref name="official">{{cite web |title=TikFinity: Free Alerts, TTS, and Overlays for TikTok LIVE |url=https://tikfinity.com/ |website=TikFinity |access-date=25 November 2026}}</ref>
+<ref name="play">{{cite web |title=TikFinity Mobile – Alerts & TTS |url=https://play.google.com/store/apps/details?id=com.streamtv.tikstream |website=Google Play |access-date=25 November 2026}}</ref>
+<ref name="appstore">{{cite web |title=TikFinity Mobile – Alerts & TTS |url=https://apps.apple.com/us/app/tikfinity-mobile-alerts-tts/id6578448936 |website=App Store |access-date=25 November 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://tikfinity.com}}
+
+[[:Category:Live streaming software]]
+[[:Category:TikTok]]

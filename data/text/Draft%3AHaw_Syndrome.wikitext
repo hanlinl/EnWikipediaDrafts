@@ -1,0 +1,106 @@
+{{AfC submission|d|ai|u=Dyslesia|ns=118|decliner=CF-501 Falcon|declinets=20261216225518|ts=20261216210855}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=It appears that AI has done a lot more than just check grammar. Please rewrite the actual text. Other than it  appears to meet [[WP:GNG|the general notability criteria]]. [[User:CF-501 Falcon|'''''CF-501''''']] ([[User talk:CF-501 Falcon|talk]] · [[Special:Contributions/CF-501_Falcon|contribs]]) 22:55, 16 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ai to check my grammar mistakes</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Dyslesia|Dyslesia]] ([[User talk:Dyslesia|talk]]) 21:08, 16 December 2026 (UTC)}}
+
+----
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox medical condition
+| name = Haws Syndrome
+| image = [[File:Mitti with haws syndrome.jpg|thumb|Bilateral nictitating membrane protrusion in haws syndrome]]
+| specialty = Veterinary
+| symptoms = Bilateral protrusion of the third eyelids, mild upper eyelid drooping (ptosis), concurrent or recent diarrhea
+| onset = Young cats (mean age ~18 months; generally under 3 years)
+| duration = 2–8 weeks (mean ~5–6 weeks; range 12–95 days)
+| causes = Idiopathic; strongly associated with gastrointestinal enteritis, Giardia, cestodes (tapeworms), and viral enteric pathogens
+| diagnosis = Ophthalmic examination,fecal analysis
+| treatment = deworming, antiprotozoals, or gastrointestinal diet
+| prognosis = Excellent (spontaneous recovery; occasional recurrence)
+}}
+
+Haws syndrome (also commonly written as Haw's syndrome and medically known as bilateral nictitating membrane protrusion or bilateral third eyelid prolapse) is a [[Benign tumor|benign]], painless [[Neuro-ophthalmology|neuro-ophthalmic]] condition in domestic [[Cat|cats]], characterized by the abrupt, simultaneous elevation of the third eyelids ([[Nictitating membrane|nictitating membranes]]) in both [[Eye|eyes]].<ref name="auto">{{Cite web |last=Cats.com |last2=MRCVS |first2=Dr Nat Scroggie |date=2023-09-28 |title=Haw’s Syndrome in Cats: Causes, Symptoms & Treatment |url=https://cats.com/haws-syndrome-in-cats |access-date=2026-12-16 |website=Cats.com |language=en-US}}</ref> In contrast to primary ocular diseases, the eyeballs themselves stay structurally normal and show no pain or inflammation.<ref name="auto"/> 
+
+This condition is observed mainly in [[Kitten|juvenile]] and [[Cat|young adult cats]] aged less than three years, and it is often preceded by or accompanied by [[Gastrointestinal disease|gastrointestinal disorders]], including [[diarrhea]] or [[Intestinal parasite infection|intestinal parasitism]].<ref name="auto1">{{Cite web |last=Paz |first=Dr Carolina |date=2025-10-16 |title=Haws syndrome in cats {{!}} Health A-Z |url=https://www.joiipetcare.com/blogs/health-conditions/haws-syndrome-in-cats |access-date=2026-12-16 |website=Joii Pet Shop |language=en}}</ref> Despite the fact that its precise [[pathogenesis]] is still not fully elucidated, [[Veterinary medicine|veterinary]] evidence indicates a transient [[Postganglionic nerve fibers|postganglionic]] ocular sympathetic [[Peripheral neuropathy|neuropathy]], which may be triggered through the [[gut–brain axis]] subsequent to enteric infection or [[Microbiome dysbiosis|microbiota dysbiosis]].<ref name="auto2">{{Cite journal |last=Fruchter |first=Bar |last2=Kuzi |first2=Sharon |last3=Pe'er |first3=Oren |last4=Ofri |first4=Ron |last5=Sebbag |first5=Lionel |date=2024-11-16 |title=Clinicopathological findings in cats with haws syndrome |url=https://pubmed.ncbi.nlm.nih.gov/39267365 |journal=The Veterinary Record |language=eng |volume=195 |issue=10 |pages=e4646 |doi=10.1002/vetr.4646 |issn=2042-7670 |pmid=39267365}}</ref> Haws syndrome is self-limiting, resolving spontaneously in most cases within two to eight weeks, and it does not result in permanent visual impairment.<ref name="auto1"/>
+
+== Etymology ==
+The name of the disorder derives from "haw", a term used in [[anatomy]] and traditional veterinary practice to denote the third eyelid, or [[nictitating membrane]] (palpebra tertia). Given that the condition involves both eyes at the same time, that is, both haws, the [[Veterinary ophthalmologist|veterinary ophthalmology]] [[Medical literature|literature]] observes that haws syndrome (in the plural, with no apostrophe) constitutes the designation that is anatomically precise, rather than an [[Eponym|eponymous]] possessive form. Nonetheless, the [[spelling]] Haw's syndrome continues to be widely used in [[Medicine|clinical practice]] and in literature on [[Veterinary medicine|pet health]].<ref name="FruchterKuziPeerOfri2024-1">{{Cite journal |last=Fruchter |first=Bar |last2=Kuzi |first2=Sharon |last3=Pe'er |first3=Oren |last4=Ofri |first4=Ron |last5=Sebbag |first5=Lionel |date=2024-09-12 |title=Clinicopathological findings in cats with haws syndrome |url=https://www.researchgate.net/publication/384031211_Clinicopathological_findings_in_cats_with_haws_syndrome#:~:text=Domestic%20Shorthair%20cat%20diagnosed%20with%20haws%20syndrome,,1%25%20phenylephrine,%20third%20eyelid%20protrusion%20and%20ptosis. |journal=Veterinary Record |volume=195 |doi=10.1002/vetr.4646}}</ref>
+
+== Signs and symptoms ==
+The main clinical feature of haws syndrome is the sudden, bilateral protrusion of pale pink or whitish [[Nictitating membrane|nictitating membranes]], which emerge from the medial corner of each eye and extend across its surface. <ref name="FruchterKuziPeerOfri2024-1"/>
+
+'''Key clinical characteristics include variable [[Cornea|corneal coverage]]''': protrusion may be mild, covering up to 20% of the cornea, moderate, or severe, obscuring 30% to 50% or more, the extent of elevation may also fluctuate from day to day. <ref name="FruchterKuziPeerOfri2024-1"/>
+
+'''Bilateral ptosis''': slight drooping of both [[Eyelid|upper eyelids]] commonly occurs alongside elevation of the [[Nictitating membrane|third eyelids]], giving the [[cat]] a sleepy or squinting appearance. <ref name="FruchterKuziPeerOfri2024-1" />
+
+'''No ocular pain or primary eye lesions''': affected cats do not exhibit pain-related [[Squint|squinting]], excessive [[Tears|tearing]], purulent discharge, conjunctival redness, or corneal cloudiness. [[Visual acuity]] remains intact, although extensive membrane coverage may physically obstruct the visual field. <ref name="FruchterKuziPeerOfri2024-1" />
+
+'''Symmetric, normal pupils''': In contrast to [[Horner's syndrome|Horner’s syndrome]], Haw’s syndrome causes neither [[Iris sphincter muscle|pupillary constriction]] nor [[Anisocoria|unequal pupil sizes (anisocoria)]].<ref name="FruchterKuziPeerOfri2024-1" />
+
+'''Gastrointestinal findings''': About 40% to 60% of affected [[Cat|cats]] have concurrent or recent (within 1 to 3 weeks) soft stools or watery, mucus-containing [[diarrhea]]. Otherwise, most cats remain [[Cat behavior|bright]], alert, well hydrated, and normothermic, and have a normal appetite.<ref name="FruchterKuziPeerOfri2024-1" />
+
+== Causes ==
+There is currently no known single causative agent, and many cases are still [[Idiopathic disease|idiopathic]]. However, [[Clinical trial|clinical]] and [[Epidemiology|epidemiological]] evidence implicates Haws syndrome in [[Inflammatory disease|inflammatory]] or [[Gastrointestinal disease|infectious gastrointestinal disturbances]].<ref name="auto2"/>
+
+The intestinal cestodes ([[Eucestoda|tapeworms]] like [[Dipylidium|Dipylidium caninum]]) and [[Protozoa|protozoan]] [[Giardia|Giardia duodenalis]] are frequent [[Intestinal parasite infection|intestinal parasites]] found in the [[feces]] of afflicted [[Cat|cats]].<ref name="auto2"/>
+
+Viral and [[Bacteria|bacterial]] agents: Outbreaks have historically been linked to feline [[torovirus]]-like agents and bacterial enteric [[dysbiosis]].<ref name="auto3">{{Cite journal |last=Fruchter |first=Bar |last2=Kuzi |first2=Sharon |last3=Soueid |first3=Yamit |last4=Pe'er |first4=Oren |last5=Ofri |first5=Ron |last6=Sebbag |first6=Lionel |date=2026-03 |title=Management of Haws Syndrome in Cats With Gastrointestinal Diet: A Case Series |url=https://pmc.ncbi.nlm.nih.gov/articles/PMC12966629/ |journal=Veterinary Ophthalmology |language=eng |volume=29 |issue=2 |pages=e70097 |doi=10.1111/vop.70097 |issn=1463-5224 |pmc=12966629 |pmid=41152147}}</ref>
+
+Household transmission patterns: Documented cluster cases, resident [[Cat|cats]] in multi-cat households developing bilateral third eyelid protrusion within 4 to 11 days of introducing a newly adopted [[kitten]] with [[diarrhea]] and haws syndrome, support a contagious [[Gastrointestinal disease|gastrointestinal]] trigger.<ref name="auto2"/>
+
+== Pathophysiology ==
+In [[Cat|cats]], [[nictitating membrane]] retraction and [[Eyelid|upper eyelid]] elevation depend on tonic stimulation of orbital and periorbital smooth muscle by [[Postganglionic nerve fibers|postganglionic sympathetic fibers]] from the cranial cervical [[ganglion]].<ref name="auto4">{{Cite journal |last=Paton |first=W. D. |last2=Thompson |first2=J. W. |date=1970-03 |title=The roles of striated and smooth muscle in the movement of the cat's nictitating membrane |url=https://pmc.ncbi.nlm.nih.gov/articles/PMC1348676/ |journal=The Journal of Physiology |language=eng |volume=206 |issue=3 |pages=731–746 |doi=10.1113/jphysiol.1970.sp009041 |issn=0022-3751 |pmc=1348676 |pmid=5498516}}</ref>
+
+Haws syndrome is a localized, reversible sympathetic neuropathy of the eye. Reduced sympathetic tone to the [[Nictitating membrane|third eyelid]] and [[Eyelid|upper eyelid]] smooth muscle ([[Müller's muscle]]) produces passive nictitating membrane [[prolapse]] and [[Ptosis (eyelid)|mild ptosis]]. Importantly, [[Postganglionic nerve fibers|postganglionic sympathetic fibers]] supplying the [[iris dilator muscle]] remain intact, which explains the preservation of normal [[Pupillary response|pupillary diameter]] and [[Pupillary light reflex|light reflexes]].<ref name="auto4"/>
+
+In about 40% to 70% of clinical cases, Haw's syndrome occurs concurrently with or shortly after acute [[Gastrointestinal disease|gastrointestinal upset]] (e.g., [[diarrhea]]), typically linked to [[Intestinal parasite infection|intestinal parasites]] ([[Giardia]], [[Eucestoda|tapeworms]]), [[Enterovirus|enteric viruses]] (e.g., feline [[Torovirus|torovirus-like agents]]), [[Bacteria|bacterial enteritis]], or [[Food intolerance|dietary intolerance]]. <ref name="auto2"/>
+
+Two mechanisms may explain how [[Geopathology|gut pathology]] disrupts [[Eye movement|ocular sympathetic nerves]].<ref name="auto2"/>
+
+[[Gut–brain axis|'''Gut–Brain Axis Dysregulation''']]: Intestinal inflammation and [[Dysbiosis|microbiome dysbiosis]] may alter [[short-chain fatty acid]] [[Metabolite|metabolites]] and [[Neuroimmune system|neuro-immune]] [[Signal|signaling]], reducing [[Sympathetic nervous system|sympathetic]] outflow to the orbit.<ref name="auto3"/>
+
+'''Transient Ganglionitis or Receptor Dysfunction''': Immune activation or circulating [[Enterotoxin|enteric toxins]] may produce mild, reversible inflammation in the cranial cervical [[ganglion]] or transiently desensitize [[Postganglionic nerve fibers|postganglionic nerve terminals]].<ref>{{Cite journal |last=Fruchter |first=Bar |last2=Kuzi |first2=Sharon |last3=Pe'er |first3=Oren |last4=Ofri |first4=Ron |last5=Sebbag |first5=Lionel |date=2024-09-12 |title=Clinicopathological findings in cats with haws syndrome |url=https://www.researchgate.net/publication/384031211_Clinicopathological_findings_in_cats_with_haws_syndrome#:~:text=Furthermore,%20a%20potential%20gastrointesti-%20nal%20pathogen%20may,hypersensitivity%20of%20the%20postganglionic.%20sympathetic%20receptor%20sites. |journal=Veterinary Record |volume=195 |doi=10.1002/vetr.4646}}</ref>
+
+== Diagnosis ==
+Haws syndrome is [[Diagnosis|diagnosed]] primarily by exclusion of other conditions based on clinical findings, with [[Neuro-ophthalmology|neuro-ophthalmic]] and [[Pharmacology|pharmacological]] testing providing supportive evidence. <ref name="auto1"/>
+
+Ophthalmic and [[Neuro-ophthalmology|neuro-ophthalmic]] evaluation comprises assessment of [[Pupillary response|pupillary symmetry]] and [[Pupillary light reflex|light reflexes]], a [[Schirmer's test|Schirmer tear test]] for [[Lacrimal gland|aqueous tear production]], [[Fluorescein (medical use)|fluorescein dye]] application to exclude [[Corneal ulcer|corneal ulceration]], and [[Ocular tonometry|tonometry]] to measure [[intraocular pressure]] and rule out [[uveitis]] or [[glaucoma]]. In haws syndrome, intraocular parameters remain normal.<ref name="auto1"/>
+
+'''[[Feces|Fecal]] testing and baseline laboratory work''': fecal flotation, direct smears, and antigen or PCR panels are recommended to screen for [[Giardia]], [[Parasitic worm|helminths]], and [[Gastroenteritis|enteric pathogens]]. [[Complete blood count|Complete blood counts]], serum biochemistry, and [[Feline leukemia virus|feline leukemia virus (FeLV)]] / [[Feline immunodeficiency virus|feline immunodeficiency virus (FIV)]] testing are generally unremarkable and serve to exclude [[Systemic disease|systemic illness]].<ref name="auto1"/>
+
+== Management ==
+Because feline Haws syndrome is non-painful and [[Self-limiting (biology)|self-limiting]], direct medical or surgical intervention targeting the [[Nictitating membrane|nictitating membranes]] is not indicated. Clinical management centers on supportive care and addressing any concurrent [[gastrointestinal pathology]].<ref name="auto3"/>
+
+'''[[Antiparasitic|Antiparasitic therapy]]''': When [[Giardia]] infection or intestinal helminthiasis is suspected or confirmed, clinicians commonly prescribe broad-spectrum [[Anthelmintic|anthelmintics]] (targeting cestodes and nematodes) or targeted [[Antiprotozoal|antiprotozoal agents]] such as [[fenbendazole]] or [[metronidazole]].<ref name="auto3"/>
+
+'''Gastrointestinal dietary management''': Implementing a highly digestible, [[Prebiotic (nutrition)|prebiotic]]-enriched gastrointestinal diet aids in resolving [[diarrhea]] and restoring [[enteric]] [[microbiota]] [[homeostasis]]. Clinical case series indicate that correcting [[Dysbiosis|gastrointestinal dysbiosis]] may hasten the resolution of ocular signs.<ref name="auto2"/>
+
+'''Environmental hygiene''': In multi-cat environments, prompt fecal removal, routine [[litter box]] disinfection, and regular laundering of bedding reduce the risk of horizontal transmission of enteric parasites and [[Pathogen|pathogens]].<ref name="auto2"/>
+
+=== Prevention ===
+The exact cause of Haw’s syndrome remains unknown, making prevention difficult. However, it is known to occur most often in [[Cat|cats]] with [[Gastrointestinal disease|inflammatory gastrointestinal disease]], which frequently causes [[diarrhea]]. Thus, the best prevention is protecting your cat from conditions that can upset their gut.<ref name="auto"/>
+
+'''[[Deworming|Worming]]''': Keep your cat’s worming medication current<ref name="auto"/>
+
+'''[[Feline vaccination|Vaccinations]]''': Follow your [[Veterinarian|vet]]’s advice on recommended vaccinations<ref name="auto"/>
+
+'''[[Cat food|Food]]''': Provide a consistent, high-quality diet, keeping food fresh and not left out too long, especially wet food<ref name="auto"/>
+
+== Prognosis and epidemiology ==
+Haws syndrome has an excellent [[prognosis]]. Clinical studies show most [[Cat|cats]] resolve spontaneously within 2 to 8 weeks, with reported mean recovery times of about 37 to 47 days (range 12 to 95 days).<ref>{{Cite web |last=Kim |first=Jessica |date=2023-11-28 |title=Haws Syndrome in Cats: Causes, Signs, & Possible Treatments |url=https://articles.hepper.com/haws-syndrome-in-cats/ |access-date=2026-12-16 |website=Hepper Pet Resources |language=en-US}}</ref>
+
+It occurs mainly in [[Cat|cats]] under three years old (mean age roughly 17 to 18 months in published cohorts), with no established [[Cat breed|breed]] or sex predilection. Most cats recover permanently without sequelae, but recurrence has been documented in about one-third of cats several months after initial recovery, and transient re-elevation during [[Acute stress reaction|acute stress]] has occasionally been reported. [[Veterinary medicine|Veterinary]] re-evaluation is advised if [[Nictitating membrane|third eyelid protrusion]] persists past 8 to 12 weeks or if ocular pain, [[Rheum|discharge]], or [[Systemic disease|systemic illness]] appears.<ref name="auto1"/>
+
+== See also ==
+
+* '''[[Cat health]]'''
+* '''[[Horner's syndrome]]'''
+* '''[[Gut–brain axis]]'''
+
+== References ==
+<references />
+[[:Category:Cat health]]
+[[:Category:Cat diseases]]
+[[:Category:Syndromes in cats]]

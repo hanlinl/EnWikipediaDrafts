@@ -1,0 +1,46 @@
+{{AfC submission|d|prof|u=Davidjpetersen|ns=118|decliner=Sulfurboy|declinets=20261119051946|ts=20261119051500}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I wrote the text but occasionally consulted Claude, like a thesaurus, for help refining phrasing. I would have it generate options and then rewrite the text myself. I also used it like a search engine to find links to reviews of John Turner's major works, which I then checked for accuracy.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Davidjpetersen|Davidjpetersen]] ([[User talk:Davidjpetersen|talk]]) 05:15, 19 November 2026 (UTC)}}
+
+----
+
+{{Short description|American historian of religion}}
+{{Draft topics|biography|north-america}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox academic
+| name = John G. Turner
+| occupation = Historian, professor|
+| education = [[University of Notre Dame]] (PhD, 2006)<br />[[Louisville Presbyterian Theological Seminary]] (MDiv, 2002)<br />[[University of Notre Dame]] (MA, 2000)
+| institutions = [[George Mason University]]
+| notable_works = ''Joseph Smith: The Rise and Fall of an American Prophet'' (2025)<br />''They Knew They Were Pilgrims: Plymouth Colony and the Contest for American Liberty'' (2020)<br />''The Mormon Jesus: A Biography'' (2016)<br />''Brigham Young: Pioneer Prophet'' (2012)<br />''Bill Bright and Campus Crusade for Christ: The Renewal of Evangelicalism in Postwar America'' (2008)
+}}
+
+'''John G. Turner''' is a professor of religious studies and history at [[George Mason University]] <ref name=“gmu”> {{cite web |title=John Turner |url= https://religiousstudies.gmu.edu/people/jturne17 |publisher=George Mason University Department of History and Art History |access-date=2026-11-18}} </ref>, where he has taught since 2012. His research focuses on the [[history of religion in the United States]], particularly the [[Latter Day Saint movement]], [[Evangelicalism in the United States|American evangelicalism]], and colonial New England<ref name="Religious_Studies-1">{{Cite web |title=Religious Studies {{!}} Faculty and Staff: John Turner |url=https://religiousstudies.gmu.edu/people/jturne17 |access-date=2026-11-19 |website=Religious Studies |language=en|publisher=George Mason University}}</ref>.  
+
+== Education and Career ==
+After earning a BA from [[Middlebury College]] in 1996, Turner received a [[Fulbright Program|Fulbright]] grant to study at the [[Leipzig University|University of Leipzig]]. He then completed a master's degree in American history at the [[University of Notre Dame]] (2000), a [[Master of Divinity]] at [[Louisville Presbyterian Theological Seminary]] (2002), and a PhD in American history at Notre Dame (2006).<ref name="Religious_Studies-1" />
+
+He taught at the [[University of South Alabama]] prior to joining the faculty at [[George Mason University]] in 2012.<ref name="Religious_Studies-1" />
+
+== Awards ==
+Turner received the Evans Biography Award<ref>{{Cite web |last=University |first=Utah State |title=Evans Award Winners {{!}} Mountain West Center |url=https://www.usu.edu/mountainwest/evans-awards/winners |access-date=2026-11-19 |website=www.usu.edu |language=en}}</ref> from [[Utah State University|Utah State University's]] Mountain West Center for Regional Studies and the Alma Blair Best Biography Award<ref>{{Cite web |title=JWHA Awards {{!}} JWHA.info |url=https://www.jwha.info/events/annual-conference/past-award-winners/ |archive-url=http://web.archive.org/web/20260516144216/https://www.jwha.info/events/annual-conference/past-award-winners/ |archive-date=2026-05-16 |access-date=2026-11-19 |website=www.jwha.info |language=en-US}}</ref> from the [[John Whitmer Historical Association]] his 2025 book, ''Joseph Smith: The Rise and Fall of an American Prophet''.  
+
+== Works ==
+
+=== Books ===
+* {{cite book |last=Turner |first=John G. |title=Bill Bright and Campus Crusade for Christ: The Renewal of Evangelicalism in Postwar America |url=https://uncpress.org/book/9780807858738/bill-bright-and-campus-crusade-for-christ |location=Chapel Hill |publisher=University of North Carolina Press |date=2008 |isbn=978-0-8078-3185-4}}
+* {{cite book |last=Turner |first=John G. |title=Brigham Young: Pioneer Prophet |url= https://www.hup.harvard.edu/books/9780674416857 |location=Cambridge, Massachusetts |publisher=Belknap Press of Harvard University Press |date=2012 |isbn=978-0-674-04967-3}}
+* {{cite book |last=Turner |first=John G. |title=The Mormon Jesus: A Biography |url= https://www.hup.harvard.edu/books/9780674737433 |location=Cambridge, Massachusetts |publisher=Belknap Press of Harvard University Press |date=2016 |isbn=978-0-674-73743-3}}
+* {{cite book |last=Turner |first=John G. |title=They Knew They Were Pilgrims: Plymouth Colony and the Contest for American Liberty |url=https://yalebooks.yale.edu/book/9780300225501/they-knew-they-were-pilgrims|location=New Haven |publisher=Yale University Press |date=2020 |isbn=978-0-300-22550-1}}
+* {{cite book |last=Turner |first=John G. |title=Joseph Smith: The Rise and Fall of an American Prophet |url=https://yalebooks.yale.edu/book/9780300255164/joseph-smith/ |location=New Haven |publisher=Yale University Press |date=2025 |isbn=978-0-300-25516-4}}
+=== Edited volumes ===
+* {{cite book |editor1-last=Mason |editor1-first=Patrick Q. |editor2-last=Turner |editor2-first=John G. |title=Out of Obscurity: Mormonism since 1945 |url= https://global.oup.com/academic/product/out-of-obscurity-9780199358229?cc=us&lang=en& |location=New York |publisher=Oxford University Press |date=2016 |isbn=978-0-19-935821-2}}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+[[:Category:Mormonism]]
+[[:Category:Mormon studies scholars]]

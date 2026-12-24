@@ -1,0 +1,29 @@
+{{AfC submission|d|v|u=Healthcare12321|ns=118|decliner=Dan arndt|declinets=20261108115003|reason2=corp|ts=20261108081442}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Healthcare12321|ns=118|decliner=DoubleGrazing|declinets=20261105151731|small=yes|ts=20261105144636}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Fails [[WP:NCOMPANY]], requires significant coverage in multiple <u>independent</u> secondary sources. [[User:Dan arndt|Dan arndt]] ([[User talk:Dan arndt|talk]]) 11:50, 8 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>ChatGPT helped draft, rephrase and format the text, search for sources, and improve citations. The revision removes a duplicate References section and adds the PharmaBoardroom article “Four Key Trends in Saudi Pharma Distribution” (9 November 2021). The earlier concern about substantial independent coverage remains unresolved.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Healthcare12321|Healthcare12321]] ([[User talk:Healthcare12321|talk]]) 08:14, 8 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Healthcare12321|Healthcare12321]] ([[User talk:Healthcare12321|talk]]) 14:07, 5 November 2026 (UTC)}}
+
+----
+
+{{Short description|Saudi pharmaceutical distributor}}
+{{Draft topics|business-and-economics|stem}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''Abdulrehman Algosaibi G.T.C.''' is a Saudi company headquartered in Riyadh that distributes pharmaceutical products, medical and scientific equipment, dental supplies, and veterinary products.<ref name="company">{{cite web |title=Abdulrehman Algosaibi G.T.C. |url=https://aralgosaibico.com/?lang=en |website=Abdulrehman Algosaibi G.T.C.}}</ref>
+
+== History ==
+The company states that it was founded in 1944. It began distributing pharmaceutical products in 1945 and expanded into medical and scientific equipment in 1955.<ref name="company" />
+
+== Operations ==
+In a 2021 interview with PharmaBoardroom, the company's general manager said its services included pharmaceutical sourcing, wholesale distribution, sales support, and third-party logistics. He also discussed the company's cold-chain capabilities and its distribution network serving hospitals, clinics, and community pharmacies across Saudi Arabia.<ref>{{cite web |title=Khaled Harb – General Manager, Abdulrehman Algosaibi, Saudi Arabia |url=https://pharmaboardroom.com/interviews/khaled-harb-general-manager-abdulrehman-algosaibi-saudi-arabia/ |website=PharmaBoardroom |date=2021-11-04}}</ref>
+
+A November 2021 PharmaBoardroom article described the company’s distribution models as including sales support, promotion, authorised distribution, and third-party logistics.<ref>{{cite web |last=Holguin Garcia |first=Mauricio |title=Four Key Trends in Saudi Pharma Distribution |url=https://pharmaboardroom.com/articles/four-key-trends-in-saudi-pharma-distribution/ |website=PharmaBoardroom |date=2021-11-09}}</ref>
+
+== References ==
+{{reflist}}

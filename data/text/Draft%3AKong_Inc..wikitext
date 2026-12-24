@@ -1,0 +1,51 @@
+{{AfC submission|d|e|u=Zaidm3|ns=118|decliner=Sulfurboy|declinets=20261118052341|reject=yes|ts=20261118052231}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Zaidm3|ns=118|decliner=Sulfurboy|declinets=20261117075811|small=yes|ts=20261117050408}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Repeated LLM submissions [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 05:23, 18 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>ChatGPT was used to convert an existing human-written manuscript into Wikipedia markup, including infobox and citation formatting. The original article text was written without AI assistance. I subsequently reviewed and manually edited the draft.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Zaidm3|Zaidm3]] ([[User talk:Zaidm3|talk]]) 05:22, 18 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>N/A</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Zaidm3|Zaidm3]] ([[User talk:Zaidm3|talk]]) 05:04, 17 November 2026 (UTC)}}
+
+----
+
+{{Draft topics|internet-culture|video-games|stem}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox company
+| name = Kong Inc.
+| type = Private
+| founded = 2017
+| hq_location_city = San Francisco
+| founders = Augusto Marietti (CEO)<br />Marco Palladino (CTO)<br />Michele Zonca
+| industry = SaaS<br />Open-source software<br />Cloud services
+| website = {{URL|https://konghq.com}}
+}}
+
+'''Kong Inc.''' is an American software company based in San Francisco. It develops software for API management and AI governance, including API and AI gateways. The company started as Mashape, an API marketplace founded in 2009, and changed its name to Kong in 2017.<ref name="Dossetti_2014-1">{{Cite web |last=Dossetti {{!}} |first=Krista |date=2014-01-24 |title=Italian Entrepreneurs Build API Hit in San Francisco {{!}} L’Italo-Americano – Italian American bilingual news source |url=https://italoamericano.org/mashape/ |access-date=2026-11-29 |website=L'Italo-Americano – Italian American bilingual news source |language=en-US}}</ref><ref name="Cardoza2017-1">{{Cite web |last=Cardoza |first=Christina |date=2017-10-16 |title=Mashape rebrands as Kong to move away from monolithic applications |url=https://sdtimes.com/apis/mashape-rebrands-kong-move-away-monolithic-applications/ |access-date=2026-11-29 |website=SD Times |language=en-US}}</ref>
+
+== History ==
+
+Mashape was founded by Augusto Marietti, Marco Palladino and Michele Zonca in 2009. The founders moved from Italy to Silicon Valley after having trouble finding investors in Italy.<ref name="Dossetti_2014-1" /><ref>{{Cite web |last=roxannevarza |date=2011-01-12 |title=The Italian entrepreneur who moved his team and got funded in 19 days |url=https://techcrunch.com/2011/01/12/the-italian-entrepreneur-who-moved-his-team-and-got-funded-in-19-days/ |access-date=2026-11-29 |website=TechCrunch |language=en-US}}</ref>
+
+The company was incorporated in 2010. In 2011, it raised $1.5 million from a group of investors that included Jeff Bezos.<ref>{{Cite web |last=Empson |first=Rip |date=2011-09-08 |title=Mashape Turns Down Acquisition Offers; Raises Seed Round From Big Name Investors |url=https://techcrunch.com/2011/09/08/mashape-turns-down-acquisition-offers-raises-seed-round-from-big-name-investors/ |access-date=2026-11-29 |website=TechCrunch |language=en-US}}</ref><ref>{{Cite news |last=Bonzio |first=Roberto |title=Bezos and Schmidt among investors betting $1.5M on young Italians of Mashape |url=https://www.forbes.com/sites/robertobonzio/2011/09/08/bezos-and-schmidt-among-investors-betting-1-5m-on-young-italians-of-mashape/ |access-date=2026-11-29 |work=Forbes |language=en}}</ref>
+
+Mashape raised another $6.5 million in 2013 but struggled to make money from its API marketplace. In April 2015, the company made its own API gateway available as open-source software and named it Kong.<ref name="ComputerWeekly.com-1">{{Cite web |title=How Kong is driving the future of APIs {{!}} Computer Weekly |url=https://www.computerweekly.com/news/366616380/How-Kong-is-driving-the-future-of-APIs |access-date=2026-11-29 |website=ComputerWeekly.com |language=en}}</ref><ref>{{Cite web |last=Loizos |first=Connie |date=2017-03-23 |title=Years after crashing on Travis Kalanick's couch, this founder has raised $18M for his startup, Mashape |url=https://techcrunch.com/2017/03/23/years-after-crashing-on-travis-kalanicks-couch-this-italian-founder-just-raised-18-million-for-his-startup/ |access-date=2026-11-29 |website=TechCrunch |language=en-US}}</ref><ref>{{Cite web |last=Wolpe |first=Toby |date=2015-04-28 |title=Kong goes open source: Mashape dubs it the first microservices management layer |url=https://www.zdnet.com/article/kong-goes-open-source-mashape-dubs-it-the-first-microservices-management-layer/ |access-date=2026-11-29 |language=en-US}}</ref>
+
+In 2017, Mashape sold its marketplace to RapidAPI. The company changed its name to Kong Inc. and focused on building API management software.<ref name="Cardoza2017-1" /><ref>{{Cite web |last=Preimesberger |first=Chris |date=2017-05-25 |title=RapidAPI, Mashape Join for Huge API Marketplace |url=https://www.eweek.com/development/rapidapi-buys-mashape-hub-to-create-world-s-largest-api-marketplace/ |access-date=2026-11-29 |website=eWeek |language=en-US}}</ref>
+
+Kong bought Insomnia, an API development and testing tool, in 2019. It also released Kuma, an open-source service mesh, which became part of the Cloud Native Computing Foundation in 2020.<ref>{{Cite news |last= |first= |title=The Digital Economy Is The API Economy – And Kong Is King |url=https://www.forbes.com/sites/truebridge/2020/02/18/the-digital-economy-is-the-api-economy--and-kong-is-king/ |access-date=2026-11-29 |work=Forbes |language=en}}</ref><ref>{{Cite web |date=2020-06-30 |title=Kuma 0.6.0 Released With Hybrid Universal Support for Service Mesh and CNCF Donation |url=https://kuma.io/blog/2020/kuma-0-6-0/ |access-date=2026-11-29 |website=Kuma |language=en-US}}</ref>
+
+In 2021, Kong raised $100 million at a valuation of $1.4 billion. The company also launched Kong Konnect that year.<ref>{{Cite news |title=Kong Secures $1.4 Billion Valuation to Build Connection for Apps |url=https://www.bloomberg.com/news/articles/2021-02-08/kong-secures-1-4-billion-valuation-to-build-connection-for-apps |archive-url=http://web.archive.org/web/20210214042339/https://www.bloomberg.com/news/articles/2021-02-08/kong-secures-1-4-billion-valuation-to-build-connection-for-apps |archive-date=2021-02-14 |access-date=2026-11-29 |work=Bloomberg.com |language=en}}</ref><ref>{{Cite web |last=Lewkowicz |first=Jakub |date=2021-05-11 |title=Service connectivity platform Kong Konnect enters GA with multi-geo support |url=https://sdtimes.com/api/service-connectivity-platform-kong-konnect-enters-ga-with-multi-geo-support/ |access-date=2026-11-29 |website=SD Times |language=en-US}}</ref>
+
+Kong introduced its AI Gateway in June 2024. In November, it raised another $175 million at a valuation of $2 billion.<ref>{{Cite web |last=Nuñez |first=Michael |date=2024-06-17 |title=Kong launches AI-native API gateway |url=https://venturebeat.com/business/exclusive-kong-launches-ai-gateway-to-help-enterprises-govern-and-scale-generative-ai |access-date=2026-11-29 |website=Venturebeat |language=en}}</ref><ref>{{Cite web |last=Wheatley |first=Mike |date=2024-11-19 |title=API management company Kong raises $175M to provide connectivity for next-generation AI |url=https://siliconangle.com/2024/11/19/api-management-company-kong-raises-175m-provide-connectivity-next-generation-ai/ |access-date=2026-11-29 |website=SiliconANGLE |language=en-US}}</ref>[
+
+In September 2025, Kong bought OpenMeter, a company that builds software for tracking usage and billing.<ref>{{Cite web |last=Vizard |first=Mike |date=2025-09-03 |title=Kong Acquires OpenMeter for API Metering and Billing |url=https://devops.com/kong-acquires-openmeter-for-api-metering-and-billing |access-date=2026-11-29 |website=DevOps.com |language=en}}</ref>
+
+== Products ==
+Kong develops both open-source and commercial software. Its products include Kong Gateway, Kong Konnect, Kong AI Gateway, Insomnia and Kong Mesh.<ref name="ComputerWeekly.com-1" />
+
+== References ==
+{{reflist}}

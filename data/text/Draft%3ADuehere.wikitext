@@ -1,0 +1,72 @@
+{{AfC submission|d|web|u=~2026-59117-98|ns=118|decliner=Mcmatter|declinets=20261107030003|ts=20261107005659}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>ai was used to FORMAT the table. no data inputted was altered by it</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-59117-98|~2026-59117-98]] ([[User talk:~2026-59117-98|talk]]) 00:56, 7 November 2026 (UTC)}}
+
+----
+
+{{Short description|live transit tracker}}
+{{Draft topics|north-america|transportation}}
+{{AfC topic|org}}
+
+'''duehere''' is a free, web-based real-time public transit tracker covering transit services in the [[Salt Lake City]], [[Denver]], [[Boston]] and [[Seattle]] regions of the US.<ref name="llms">{{cite web |title=duehere |url=https://duehere.com/llms.txt |access-date=2026-11-06 |website=duehere}}</ref> It grew out of '''UTA Tracker'''.<ref name="about">{{cite web |title=About duehere |url=https://duehere.com/about/ |access-date=2026-11-06 |website=duehere}}</ref> The site shows a live map of vehicles, real-time arrivals at stops and stations, how late each vehicle is running, service alerts, timetables and a door-to-door trip planner. duehere is not affiliated with any of the agencies it covers. It uses their official public [[GTFS]] schedules and, where an agency offers one, its GTFS Realtime feed.<ref name="about" /><ref>{{cite web |title=GTFS Realtime Overview |url=https://gtfs.org/documentation/realtime/reference/ |access-date=2026-11-06 |website=gtfs.org}}</ref>
+{| class="wikitable sortable"
+|+Agencies covered by duehere
+!Region
+!Agency
+!Area served
+|-
+| rowspan="4" |[[Salt Lake City]], [[Utah]]
+|[[Utah Transit Authority]] (UTA)
+|[[Wasatch Front]]
+|-
+|[[High Valley Transit]]
+|[[Park City, Utah|Park City]] and [[Summit County, Utah|Summit County]]
+|-
+|[[Park City Transit]]
+|Park City
+|-
+|[[Zion National Park]] Shuttle{{efn|Shows the published schedule only, without live vehicle positions.<ref name="about"/>}}
+|[[Zion Canyon]] and [[Springdale, Utah|Springdale]]
+|-
+| rowspan="2" |[[Denver]], [[Colorado]]
+|[[Regional Transportation District]] (RTD)
+|[[Denver metropolitan area]]
+|-
+|Steamboat Springs Transit
+|[[Steamboat Springs, Colorado|Steamboat Springs]]
+|-
+| rowspan="4" |[[Boston]], [[Massachusetts]]
+|[[Massachusetts Bay Transportation Authority]] (MBTA)
+|[[Greater Boston]]
+|-
+|[[Cape Cod Regional Transit Authority]]
+|[[Cape Cod]]
+|-
+|[[Martha's Vineyard Transit Authority]]
+|[[Martha's Vineyard]]
+|-
+|[[Nantucket Regional Transit Authority]] (The WAVE)
+|[[Nantucket]]
+|-
+| rowspan="5" |[[Seattle]], [[Washington (state)|Washington]]
+|[[King County Metro]]
+|Seattle and [[King County, Washington|King County]]
+|-
+|[[Sound Transit]]
+|[[Puget Sound region]]
+|-
+|[[Community Transit]]
+|[[Snohomish County, Washington|Snohomish County]]
+|-
+|[[Everett Transit]]
+|[[Everett, Washington|Everett]]
+|-
+|[[Intercity Transit]]
+|[[Olympia, Washington|Olympia]] and [[Thurston County, Washington|Thurston County]]
+|}
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{reflist}}<!-- Important, do not remove anything above this line before article has been created. -->

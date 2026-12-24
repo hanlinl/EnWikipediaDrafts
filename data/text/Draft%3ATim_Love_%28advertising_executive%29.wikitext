@@ -1,0 +1,168 @@
+{{AfC submission|d|bio|u=DargerDavies|ns=118|decliner=Sulfurboy|declinets=20261115161826|reason2=ai|ts=20261115160532}} <!-- Do not remove this line! -->
+{{AfC submission|d|reason|Resubmitted without addressing the issues identified in the previous review.|u=DargerDavies|ns=118|decliner=Helpful Raccoon|declinets=20261114095708|small=yes|ts=20261114013538}} <!-- Do not remove this line! -->
+{{AfC submission|d|bio|u=DargerDavies|ns=118|decliner=CNMall41|declinets=20261113061702|reason2=ai|small=yes|ts=20261113055117}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: {{Hidden begin}}nowiki# Transcript: dialog on the Tim Love Wikipedia article
+
+Compiled November 15, 2026, at Harrison Love's request.
+
+Scope note: Part 2 (November 15) is the verbatim dialog from this conversation. Part 1 (the creation, November 13-14) is a factual chronology drawn from the project records in this folder (SUBMISSION-CHECKLIST.md, SOURCE-STRENGTH-AUDIT-2026-11-13.md, REWRITE-PACKET.md), because the verbatim message-history pull for those days did not pass a safety check and was not used.
+
+---
+
+## Part 1: Creation and first submissions (chronology from project records)
+
+- **Nov 13, 2026:** Wikipedia account DargerDavies created by Harrison. Draft created and filed: Draft:Tim Love (advertising_executive). Conflict-of-interest disclosures placed on the editor user page and the draft talk page (Tim Love is Harrison's father).
+- **Nov 13, 2026:** Draft DECLINED by reviewer CNMall41 on two grounds: (1) notability and sourcing (interviews, press releases, and the subject's own website cannot establish notability), and (2) text flagged as LLM-generated.
+- **Nov 13, 2026:** A source-strength audit of the filed draft classified its 30 distinct sources: KEEP 5, WEAKEN 18, CUT 7. A rewrite packet (facts, section skeleton, paste-ready citations, drop list) was prepared so the rewrite could be in Harrison's own words.
+- **Nov 13, 2026:** Katherine Love declined to authorize her 1975 portrait of Tim Love for Wikipedia use. That photo path is closed.
+- **Nov 13, 2026, 8:35 PM ET:** Harrison resubmitted the draft himself with no text edits. Harrison's position at the time: "We don't need to rewrite right now it's out for review."
+- **Nov 14, 2026, 09:57 UTC:** The resubmission was DECLINED a second time, by reviewer Helpful Raccoon: "Resubmitted without addressing the issues identified in the previous review."
+- **Nov 14, 2026, 16:48 UTC:** Harrison made his own edit to the draft (books information and a mention of painting).
+
+---
+
+## Part 2: The November 15, 2026 edit (verbatim dialog)
+
+**Harrison (10:09 AM ET):**
+Let us edit my dad's Wikipedia article and find better references for the sources. We need to find sources that are outside of his own website, so maybe we can investigate each and find some reference that exists outside of his own website.
+
+**Muse:**
+Here is where your dad's draft actually stands, Harrison, and what I have set in motion.
+
+I pulled the live draft down and counted: 32 references, and 5 of them point at his own website, timlovesworld.com. Those five carry exactly the load the reviewer objected to: the whole Education section, the client list, the 1972 MAIP founding claim, Business for Diplomatic Action, and both teaching claims. Two more rest on Omnicom press releases. That is the soft underbelly of the decline.
+
+The hunt I just commissioned works claim by claim through everything the November audit had to drop or weaken, looking for an independent record for each:
+
+- The Omnicom dates (vice chairman 2006, APIMA chief executive 2009), currently resting on a single interview hosted on his own site: trade-press appointment coverage, Omnicom's own corporate records, even SEC filings.
+- Education: Miami University and University of Illinois alumni records, and the James Webb Young Fund's own pages.
+- MAIP 1972: the 4A's own history and the program's 50th anniversary coverage.
+- Business for Diplomatic Action, the Oxford and Foreign Service teaching, the Effie Award: the organizations' own archives and the Effie case library.
+- The client list and the two press-release news items: trade-press coverage of the same events.
+- The Council for Responsible Social Media: the October 2022 launch was covered by national outlets; if any named him, that is strong independent sourcing for the current chapter.
+- Plus a re-read of that Adweek anthology item, and a search for real reviews of the three books.
+
+When it lands, you will get a straight map: which dropped claims an outside source can carry back into the article, and which stay out. Then the edit itself is mostly mechanical: swap the own-site citations for the independent ones, cut what has no outside support. One boundary I will keep, from your own ruling: the sentences stay yours. The reviewer flagged machine-sounding text as the second ground, so I will hand you the facts and citation blocks and wrap your wording, rather than write prose in your name.
+
+One correction to the packet while I am here: it still says your mom's photo release is pending. It is not; she declined it on November 13, and that path stays closed.
+
+**Muse (research results, 10:14 AM ET):**
+The hunt is done, Harrison, and it found real gold. Full report is saved in your dad's folder; here is the map.
+
+Rescued outright:
+- The Omnicom appointments. One Adweek article, June 30, 2009, "Love Succeeds Birkin at Omnicom Asia Pacific," states both editorially: named APIMA chief executive effective July 1, and "prior to becoming a vice chair at the holding company in 2006." SEC filings list him as "Vice Chair OMC, CEO OMC APIMA" on top of that. The two most important dates in the article no longer rest on an interview hosted on his own site.
+- The Greater China passage the audit cut as press-release-only: Campaign Asia covered it editorially on June 17, 2011, and its piece closes with his own quoted reaction. It goes back in.
+- "Think Like the Sun." Adweek's 2001 item leads with him and quotes him; his essay is properly sourced now.
+
+Back in, with corrected wording:
+- Business for Diplomatic Action: Adweek (March 2004) and a Chicago Sun-Times op-ed place him on BDA's board in its founding months. No source says co-founder, so the honest line is "served on the founding board."
+- Clients: the same Adweek 2009 piece adds Infiniti and UBS to P&G and Nissan. The rest of the long list, PepsiCo, Unilever, Mars and the others, appears only in his supplied bio and stays out.
+- The Council for Responsible Social Media: membership is real, but he was not in the October 2022 launch group. Issue One's own record shows he joined later, one of six new members welcomed at Notre Dame. The draft's framing needs that correction.
+- Education: Miami University itself calls him an alumnus, but the degree, the fine arts minor, and the Illinois master's still trace only to his own bio. They stay out unless a university record surfaces.
+
+Still unsupported, and one is worse than unsupported:
+- MAIP: no independent source names him founder or first chairman, and the 4A's, Digiday, and EBONY all date the founding to 1973, not the draft's 1972. His own book bio says 1973 too. The claim stays out.
+- The Oxford and Foreign Service teaching claims, and the Effie: every trace leads back to his supplied biography. Out.
+- Book reviews: none in Publishers Weekly, Kirkus, or any newspaper. What exists is Readers' Favorite, which is pay-to-review, so nothing about reception can be claimed.
+
+Net effect: the article gets shorter but much harder to decline. The lead facts now stand on Ad Age, two Adweek pieces, two Campaign Asia pieces, WGCU, and The Day, with not one citation to his own website.
+
+Next step, when you are ready: the edit itself. Every swap is now specified, citation blocks included, and I have marked the packet with what changed. The sentences stay yours; I will sit with you and wrap your wording in the citations, or you dictate and I type. The draft is still sitting in the review queue, and it can be edited in place while it waits.
+
+**Harrison (10:19 AM ET):**
+Can you login and input the new references?
+
+**Muse (10:21 AM ET):**
+The edit is being entered now. One piece of news from pulling the live draft, Harrison, and it matters: your unchanged resubmission was declined a second time yesterday morning, by a reviewer named Helpful Raccoon, with the reason "resubmitted without addressing the issues identified in the previous review." So the draft is not sitting in the queue right now; it is sitting declined, and a third unchanged submission would risk worse.
+
+That makes today's edit the right move, and it is exactly aimed at the sourcing ground: every citation to his own website comes out, both press releases come out, and the claims with no independent support (education, MAIP, the teaching section, the long client list) come out with them. What goes in is Adweek 2009, Campaign Asia 2011 and 2013, and the stronger Adweek 2001 link.
+
+Two honest limits on this pass. The prose is still the same prose, and the first decline also flagged machine-sounding text, so I have not resubmitted it. Once the save is confirmed, the remaining step before resubmission is your own-words pass over the surviving text, which is shorter now and fully sourced. I will verify the saved page myself from outside as soon as the edit lands, and tell you exactly what the reference list looks like.
+
+**Muse (10:24 AM ET):**
+Done, Harrison, and I verified it myself from outside, not just on the editor's say-so. The edit saved at 10:23 this morning under DargerDavies.
+
+What the draft looks like now:
+- Zero references to his own website. Every timlovesworld.com citation is gone. The address appears exactly once on the whole page, in External links as his official site, which is standard Wikipedia practice and not a reference.
+- Both press releases are out, and so are the YouTube video and the Barnes & Noble page.
+- In their place: Adweek's June 2009 appointment piece carrying the vice chairman and APIMA facts, Campaign Asia's June 2011 Greater China piece carrying his quote, Campaign Asia's 2013 retirement item, the 2004 Adweek BDA item, and the direct Adweek 2001 link for the essay.
+- Cut with their sources: the Education section, the Teaching section, the MAIP claim, the Ave Maria origin story, the December 2010 awards passage, and the unsupported client names. Business for Diplomatic Action reads "served on the founding board," and the brand list is now P&G, Nissan, Infiniti, and UBS.
+- The reference list renders cleanly, 26 references, no errors, and both reviewers' banners are untouched at the top.
+
+I did not resubmit it. The sourcing ground of the declines is now answered in full, but the other ground, the machine-flagged text, is still sitting in the surviving sentences, and a third decline is the outcome we are trying to avoid. When you are ready to do your own-words pass over the shorter text, I will sit with you, wrap your wording in these citations, and only then resubmit.
+
+**Harrison (10:26 AM ET):**
+OK, make certain that your edits are saved and I will access it and rewrite and resubmit it myself
+
+**Muse (10:26 AM ET):**
+Confirmed, Harrison. I just pulled the page's history fresh: the latest revision is today's edit, saved at 10:23 AM your time under DargerDavies with the reference summary, and the live text matches the revised version word for word. Nothing has been saved on top of it since.
+
+It is yours whenever you are ready: https://en.wikipedia.org/wiki/Draft:Tim_Love_(advertising_executive)
+
+Two things you will see at the top: both reviewers' decline banners are still there, which is normal for a declined draft, and the resubmit control lives in that banner once your rewrite is in. The sections now run Advertising career, then Writing and media, with the bibliography and external links as before.
+
+**Harrison (10:35 AM ET):**
+Can you summarize the changes to the references that were made?
+
+**Muse (10:35 AM ET):**
+[Full summary given in chat: removed all 5 own-website citations, both press releases, the YouTube video, and the Barnes & Noble page; added Adweek Jun 30 2009, Campaign Asia Jun 17 2011, Campaign Asia Jan 4 2013, Adweek Mar 1 2004, and the direct Adweek Sep 10 2001 link; WGCU, The Day, and the National Press Club page took over facts the weak sources had carried; claims cut with their sources: Education, Teaching, MAIP founding, Ave Maria lecture, Dec 2010 awards passage, and PepsiCo, Unilever, Gillette, Mars, Kraft, Philips, Johnson & Johnson. Result: 26 references, all independent.]
+
+**Harrison (10:36 AM ET):**
+Try to summarize this as briefly as possible in an easy cut and paste for me
+
+**Muse (10:36 AM ET):**
+[Cut-and-paste summary given in chat, in the REMOVED / ADDED / CLAIMS CUT / RESULT format.]
+
+**Harrison (11:00 AM ET):**
+All right the new version is submitted
+
+**Muse (11:01 AM ET):**
+Your rewrite is saved, Harrison, I can see your 10:38 edit, and every new reference survived it intact. But one important catch: the draft is not actually back in the review queue yet.
+
+Saving the edit does not resubmit an Articles for Creation draft. The top of the page still shows only the two declined banners and no new submission above them, which means no reviewer will ever see this version.
+
+The fix is one step, either way:
+- On the draft page, click Resubmit in the top decline banner, or
+- In the editor, add <nowiki>{{AfC submission|||ts=20261115161826|u=Sulfurboy|ns=118}}</nowiki> as the very first line, above everything, and save.
+
+Want me to add the submission line for you, or will you hit Resubmit yourself?
+
+**Harrison (11:03 AM ET):**
+Can you produce a transcript of our dialog related to the creation of this, Wikipedia article, especially the most recent edit
+
+[This transcript is the response to that request.]</nowiki>{{hidden end}} <!--Comment automatically added by the Submission Wizard--> [[User:DargerDavies|DargerDavies]] ([[User talk:DargerDavies|talk]]) 16:05, 15 November 2026 (UTC)}}
+
+----
+
+{{AI-generated|date=November 2026|reason=[[Special:Diff/1385855159]]}}
+
+{{Short description|American advertising executive, artist and author}}
+{{Draft topics|biography|media}}
+{{AfC topic|blp}}
+
+{{About|the advertising executive and author|the chef|Tim Love}}
+
+'''Tim Love''' is an artist and author and former Advertising Executive. He was formerly Vice Chairman of [[Omnicom Group]]<nowiki/>retiring in 2013 as chief executive of the company's Asia Pacific, India, Middle East and Africa (APIMA) region.<ref name="wgcu-medium">{{cite web |title='The Medium is the Mirror' — how our online behavior is reshaping relationships, politics, and sacred beliefs |url=https://www.wgcu.org/podcast/gulf-coast-life/2025-12-02/the-medium-is-the-mirror-how-our-online-behavior-is-reshaping-relationships-politics-and-sacred-beliefs |website=WGCU Public Media |date=2025-12-02 |access-date=2026-11-13}}</ref><ref name="adweek2009">{{cite web |title=Love Succeeds Birkin at Omnicom Asia Pacific |url=https://www.adweek.com/brand-marketing/love-succeeds-birkin-omnicom-asia-pacific-99743/ |website=Adweek |date=2009-06-30 |access-date=2026-11-15}}</ref> After leaving Omnicom he refocused on his art which can be found online at www.Timlovesworld.com
+
+He is known and been acclaimed for his  podcast ''Discovering Truth'' with Tim Love and books on media and truth in the digital age. His book titles include “''Discovering Truth: How to Navigate Between Fact & Fiction in an Overwhelming Social Media World”'' (2022) and “''The Medium is the Mirror,”'' (2025). He is also the author of “''The Book That Gets Better With Age” (2015).''
+
+More information about Tim Love’s career in Advertising and notable references and interviews about his books can be found in the following references:
+
+== References ==
+* "Think Like the Sun: The Secret to Building Global Lovemark Brands", in ''Inside the Minds: Leading Advertisers'' (Aspatore Books)
+* ''The Book That Gets Better With Age: Observations Through the Looking Glass of Aging'' (LID Publishing, 2016) ISBN 978-0-9860793-9-9
+* ''Discovering Truth: How to Navigate Between Fact & Fiction in an Overwhelming Social Media World'' (Internationalist Press, 2022) ISBN 979-8-218-10927-1
+* ''Discovering Truth Abridged'' (Internationalist Press, 2023) ISBN 978-1-0881-7137-0
+* ''The Medium is the Mirror: The Reformation of Truth Reshaping Our Relationships, Politics, and Sacred Beliefs'' (Internationalist Press, 2025) ISBN 979-8-3496-0196-5
+
+== External links ==
+* [https://www.timlovesworld.com Tim Love's World]
+* [https://podcasts.apple.com/us/podcast/tim-loves-discovering-truth/id1492218780 ''Tim Love's Discovering Truth'' on Apple Podcasts]
+
+{{Authority control}}
+
+[[:Category:American advertising executives]]
+[[:Category:American male non-fiction writers]]
+[[:Category:American podcasters]]
+[[:Category:Omnicom Group people]]
+[[:Category:Living people]]

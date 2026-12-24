@@ -1,0 +1,91 @@
+{{AfC submission|d|prof|u=Oclusionoral|ns=118|reviewer=Suitskvarts|reviewts=20261126001947|decliner=Suitskvarts|declinets=20261126003002|ts=20261001114935}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (an AI assistant by Anthropic) to help search for sources and to draft the text. I am the subject's son and have a declared COI (see my user page). The content is based on the cited published sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Oclusionoral|Oclusionoral]] ([[User talk:Oclusionoral|talk]]) 11:49, 1 October 2026 (UTC)}}
+
+----
+
+{{Short description|Chilean dentist and academic}}
+{{Draft topics|biography|stem}}
+{{AfC topic|blp}}
+
+{{Use dmy dates|date=October 2026}}
+{{Infobox academic
+| name          = Arturo E. Manns Freese
+| education     = [[University of Chile]]<br>[[University of Tübingen]]
+| workplaces    = [[University of the Andes, Chile]]<br>[[University of Chile]]
+| discipline    = Oral physiology, dental occlusion, temporomandibular disorders
+| notable_works = ''Sistema estomatognático''; ''Manual práctico de oclusión dentaria''
+}}
+
+'''Arturo Ernesto Manns Freese''' is a Chilean dentist and academic specialising in oral physiology, dental occlusion and temporomandibular disorders (TMD). He is a full professor at the Faculty of Dentistry of the [[University of the Andes, Chile]], and the author of Spanish-language textbooks on the stomatognathic system and dental occlusion.<ref name="uandes-inv" /><ref name="amolca" />
+
+== Education ==
+Manns graduated in dentistry from the [[University of Chile]], where he also completed a specialty in oral rehabilitation with a focus on prosthodontics.<ref name="uandes-inv" /> He earned a doctorate in dentistry at the [[University of Tübingen]] in Germany, and undertook postgraduate studies there in occlusion and temporomandibular disorders and in oral implantology.<ref name="uandes-inv" />
+
+== Academic career ==
+Manns's 1979 paper on masseter muscle activity lists an affiliation with the Faculty of Medicine of the University of Chile.<ref name="pascal1979" /> According to his publisher's author biography, he has been a full professor in the faculties of medicine and dentistry at the University of Chile, and a visiting professor at the [[University of Concepción]] (Chile) and the [[National University of San Marcos]] (Peru).<ref name="amolca" />
+
+At the [[University of the Andes, Chile]] he holds the rank of ''Titular Ordinario'' (full professor) since 2012 and teaches oral physiology and occlusion.<ref name="uandes-pers" /> He is also a faculty member of the university's specialty programme in temporomandibular disorders and orofacial pain.<ref name="uandes-inv" />
+
+== Research ==
+Manns's research has focused on the function of the masticatory system, including electromyographic (EMG) activity of the masseter and temporalis muscles, bite force and the vertical dimension of occlusion. An early study with Rodolfo Miralles and Carlos Palazzi examined EMG activity, bite force and masseter elongation at different vertical dimensions.<ref name="manns1979" /> A 1983 clinical study with Miralles, Hugo Santander and José Valdivia used occlusal splints built at three vertical heights in 75 patients to examine the role of vertical dimension in bruxism and myofascial pain–dysfunction syndrome.<ref name="manns1983" /> That study has been cited in later reviews, including a 2015 literature review in the ''Journal of Oral Rehabilitation'' and a 2021 consensus statement in the ''Journal of Prosthodontics'' on occlusal vertical dimension.<ref name="morenohay2015" /><ref name="goldstein2021" /> As of October 2026, the Scopus-derived metrics on his University of the Andes research profile list 1,105 citations and an ''h''-index of 16.<ref name="uandes-inv" /> Google Scholar lists the 1979 and 1983 studies as cited 318 and 176 times respectively,<ref name="scholar" /> and lists a 2012 review article on the stomatognathic system, co-written with Morris Mizraji and Romina Bianchi, as cited 42 times.<ref name="mizraji2012" /><ref name="scholar2" />
+
+At the University of the Andes his work includes studies on bite-force measurement,<ref name="serra2013" /> the influence of tongue position on masticatory muscle activity,<ref name="valdes2013" /><ref name="valdes2014" /> clinical and electromyographic rest vertical dimension in people with different facial patterns<ref name="manns2018" /> and bite force across deciduous, mixed and permanent dentition.<ref name="manns2022" />
+
+== Books ==
+* {{cite book |last=Manns Freese |first=Arturo |last2=Díaz |first2=Gabriela |title=Sistema estomatognático |publisher=Universidad de Chile, Facultad de Odontología |year=1983 |page=251 |language=es}}<ref name="gb1983" />
+* {{cite book |last=Manns Freese |first=Arturo |title=Sistema estomatognático: bases biológicas y correlaciones clínicas |edition=1st |publisher=Ripano |place=Madrid |year=2011 |isbn=978-8493828745 |language=es}}<ref name="amazon2011" />
+* {{cite book |last=Manns Freese |first=Arturo |title=Sistema estomatognático: fundamentos clínicos de fisiología y patología funcional |edition=2nd |publisher=Amolca |place=Caracas |year=2013 |isbn=978-958-8760-75-9 |language=es}} The second edition has 23 contributors and was presented at the University of the Andes.<ref name="uandes-book" /><ref name="uandes-news" /><ref name="savalnet" />
+* {{cite book |last=Manns Freese |first=Arturo |last2=Biotti Picand |first2=Jorge L. |title=Manual práctico de oclusión |edition=1st |publisher=Claus von Plate |place=Santiago |year=1999 |language=es}}<ref name="uchile1999" />
+* {{cite book |last=Manns Freese |first=Arturo |last2=Biotti Picand |first2=Jorge |title=Manual práctico de oclusión dentaria |edition=2nd |publisher=Amolca |year=2006 |isbn=978-9806574564 |language=es}}<ref name="gb2006" />
+* {{cite book |last=Biotti Picand |first=Jorge |last2=Manns Freese |first2=Arturo |last3=González Cereceda |first3=Carolina |last4=Loeff Mirelmann |first4=Nicole |title=Glosario de oclusión dentaria y trastornos temporomandibulares |publisher=Amolca |isbn=978-980-6574-42-7 |language=es}}<ref name="tutl" />
+
+== Selected publications ==
+* {{cite journal |last1=Manns |first1=A. |last2=Miralles |first2=R. |last3=Palazzi |first3=C. |year=1979 |title=EMG, bite force, and elongation of the masseter muscle under isometric voluntary contractions and variations of vertical dimension |journal=Journal of Prosthetic Dentistry |volume=42 |issue=6 |pages=674–682 |doi=10.1016/0022-3913(79)90200-2}}
+* {{cite journal |last1=Manns |first1=A. |last2=Miralles |first2=R. |last3=Santander |first3=H. |last4=Valdivia |first4=J. |date=November 1983 |title=Influence of the vertical dimension in the treatment of myofascial pain-dysfunction syndrome |journal=Journal of Prosthetic Dentistry |volume=50 |issue=5 |pages=700–709 |doi=10.1016/0022-3913(83)90213-5 |pmid=6580439}}
+* {{cite journal |last1=Serra |first1=C. M. |last2=Manns |first2=A. E. |year=2013 |title=Bite force measurements with hard and soft bite surfaces |journal=Journal of Oral Rehabilitation |volume=40 |issue=8 |pages=563–568 |doi=10.1111/joor.12068}}
+* {{cite journal |last1=Valdés |first1=C. |last2=Gutiérrez |first2=M. |last3=Falace |first3=D. |last4=Astaburuaga |first4=F. |last5=Manns |first5=A. |year=2013 |title=The effect of tongue position and resulting vertical dimension on masticatory muscle activity: a cross-sectional study |journal=Journal of Oral Rehabilitation |volume=40 |issue=9 |pages=650–656 |doi=10.1111/joor.12080}}
+* {{cite journal |last1=Valdés |first1=C. |last2=Astaburuaga |first2=F. |last3=Falace |first3=D. |last4=Ramírez |first4=V. |last5=Manns |first5=A. |year=2014 |title=Effect of tongue position on masseter and temporalis electromyographic activity during swallowing and maximal voluntary clenching: a cross-sectional study |journal=Journal of Oral Rehabilitation |volume=41 |issue=12 |pages=881–889 |doi=10.1111/joor.12210}}
+* {{cite journal |last1=Manns |first1=Arturo |last2=Valdivieso |first2=Catalina |last3=Rojas |first3=Victor |last4=Valdés |first4=Constanza |last5=Ramírez |first5=Valeria |date=October 2018 |title=Comparison of clinical and electromyographic rest vertical dimensions in dolichofacial and brachyfacial young adults: a cross-sectional study |journal=Journal of Prosthetic Dentistry |volume=120 |issue=4 |pages=513–519 |doi=10.1016/j.prosdent.2017.11.017 |pmid=29627207}}
+* {{cite journal |last1=Manns |first1=Arturo |last2=Rojas |first2=Víctor |last3=Van Diest |first3=Nicolás |last4=Rojas |first4=Daniela |last5=Sampaio |first5=Camila S. |date=July 2022 |title=Comparative study of molar and incisor bite forces regarding deciduous, mixed, and definitive dentition |journal=Cranio |volume=40 |issue=4 |pages=373–380 |doi=10.1080/08869634.2020.1732569 |pmid=32114958}}
+
+== Recognition ==
+Manns received the ''Premio Nacional de Odontología Alfonso Leng'' with a mention in clinical studies in 1990.<ref name="uandes-inv" /> The prize is associated with the University of Chile's Academy of Studies named after [[Alfonso Leng]], the first dean of its dental faculty, which awards an annual prize for the best research work.<ref name="leng-academia" />
+
+In November 2024 the Chilean Society of Temporomandibular Disorders and Orofacial Pain (TTM y DOF) thanked him for his participation in a student competition in oral physiology and occlusion, noting that several generations of specialists had trained using his books and publications.<ref name="ttmdof" />
+
+== References ==
+{{reflist|refs=
+<ref name="uandes-inv">{{cite web |title=Arturo Ernesto Manns Freese, PhD |url=https://investigadores.uandes.cl/es/persons/arturo-ernesto-manns-freese/ |website=Investigadores, Universidad de los Andes |access-date=1 October 2026 |language=es}}</ref>
+<ref name="uandes-pers">{{cite web |title=Arturo Manns Freese |url=https://www.uandes.cl/personas/arturo-manns-freese/ |website=Universidad de los Andes |access-date=1 October 2026 |language=es}}</ref>
+<ref name="amolca">{{cite web |title=Arturo E. Manns Freese |url=https://amolca.com/autor/arturo-e-manns-freese |publisher=Amolca |access-date=1 October 2026 |language=es}}</ref>
+<ref name="pascal1979">{{cite web |title=EMG, bite force, and elongation of the masseter muscle under isometric voluntary contractions and variations of vertical dimension |url=https://pascal-francis.inist.fr/vibad/index.php?action=getRecordDetail&idt=PASCAL8050177114 |website=Pascal and Francis Bibliographic Databases |publisher=INIST-CNRS |access-date=1 October 2026}}</ref>
+<ref name="uandes-book">{{cite web |title=Sistema Estomatognático. Fundamentos Clínicos de Fisiología y Patología Funcional |url=https://investigadores.uandes.cl/en/publications/sistema-estomatogn%C3%A1tico-fundamentos-cl%C3%ADnicos-de-fisiolog%C3%ADa-y-pato/ |website=Investigadores, Universidad de los Andes |access-date=1 October 2026 |language=es}}</ref>
+<ref name="uandes-news">{{cite web |title=Dr. Arturo Manns presentó nuevo libro sobre el sistema estomatognático |url=http://noticias.uandes.cl/noticias/dr.-arturo-manns-presento-nuevo-libro-sobre-el-sistema-estomatognatico.html |website=Noticias Uandes |access-date=1 October 2026 |language=es}}</ref>
+<ref name="savalnet">{{cite web |title=Dr. Arturo Manns presenta texto sobre sistema estomatognático |url=https://www.savalnet.cl/mundo-medico/noticias/dr-arturo-manns-presenta-texto-sobre-sistema-estomatognatico.html |website=SAVALnet |access-date=1 October 2026 |language=es}}</ref>
+<ref name="gb1983">{{cite web |title=Sistema estomatognatico |url=https://books.google.com/books/about/Sistema_estomatognatico.html?id=hR_TOwAACAAJ |website=Google Books |access-date=1 October 2026}}</ref>
+<ref name="gb2006">{{cite web |title=Manual práctico de oclusión dentaria |url=https://books.google.com/books/about/Manual_pr%C3%A1ctico_de_oclusi%C3%B3n_dentaria.html?id=xbIwGQAACAAJ |website=Google Books |access-date=1 October 2026}}</ref>
+<ref name="amazon2011">{{cite web |title=Sistema estomatognatico: bases biologicas y correlaciones clinicas |url=https://www.amazon.es/Sistema-estomatognatico-biologicas-correlaciones-clinicas/dp/8493828742 |website=Amazon.es |access-date=1 October 2026 |language=es}}</ref>
+<ref name="uchile1999">{{cite web |title=Manual práctico de oclusión |url=https://bibliotecadigital.uchile.cl/discovery/fulldisplay?vid=56UDC_INST:56UDC_INST&tab=Everything&docid=alma991006518679703936&lang=es&context=L |website=Biblioteca Digital, Universidad de Chile |access-date=1 October 2026 |language=es}}</ref>
+<ref name="tutl">{{cite web |title=Manns Freese Arturo, Biotti Picand Jorge |url=https://www.todostuslibros.com/autor/manns-freese-arturo-biotti-picand-jorge |website=Todostuslibros |access-date=1 October 2026 |language=es}}</ref>
+<ref name="manns1979">{{cite journal |last1=Manns |first1=A. |last2=Miralles |first2=R. |last3=Palazzi |first3=C. |year=1979 |title=EMG, bite force, and elongation of the masseter muscle under isometric voluntary contractions and variations of vertical dimension |journal=Journal of Prosthetic Dentistry |volume=42 |issue=6 |pages=674–682 |doi=10.1016/0022-3913(79)90200-2}}</ref>
+<ref name="manns1983">{{cite journal |last1=Manns |first1=A. |last2=Miralles |first2=R. |last3=Santander |first3=H. |last4=Valdivia |first4=J. |date=November 1983 |title=Influence of the vertical dimension in the treatment of myofascial pain-dysfunction syndrome |journal=Journal of Prosthetic Dentistry |volume=50 |issue=5 |pages=700–709 |doi=10.1016/0022-3913(83)90213-5 |pmid=6580439}}</ref>
+<ref name="morenohay2015">{{cite journal |last1=Moreno-Hay |year=2015 |display-authors=etal |title=Does altering the occlusal vertical dimension produce temporomandibular disorders? A literature review |journal=Journal of Oral Rehabilitation |doi=10.1111/joor.12326}}</ref>
+<ref name="goldstein2021">{{cite journal |last1=Goldstein |year=2021 |display-authors=etal |title=Occlusal vertical dimension: best evidence consensus statement |journal=Journal of Prosthodontics |doi=10.1111/jopr.13315}}</ref>
+<ref name="scholar">{{cite web |title=Google Scholar search: author "A Manns", "vertical dimension", "bite force" |url=https://scholar.google.com/scholar?q=author%3A%22A+Manns%22+vertical+dimension+bite+force |website=Google Scholar |access-date=1 October 2026}}</ref>
+<ref name="mizraji2012">{{cite journal |last1=Mizraji |first1=Morris |last2=Bianchi |first2=Romina |last3=Manns Freese |first3=Arturo |year=2012 |title=Sistema estomatognático |journal=Actas Odontológicas |volume=9 |issue=2 |pages=35–47 |url=https://hdl.handle.net/20.500.12008/37263 |language=es}}</ref>
+<ref name="scholar2">{{cite web |title=Google Scholar search: "Sistema estomatognático" Manns |url=https://scholar.google.com/scholar?q=%22Sistema+estomatogn%C3%A1tico%22+Manns |website=Google Scholar |access-date=1 October 2026}}</ref>
+<ref name="serra2013">{{cite journal |last1=Serra |first1=C. M. |last2=Manns |first2=A. E. |year=2013 |title=Bite force measurements with hard and soft bite surfaces |journal=Journal of Oral Rehabilitation |volume=40 |issue=8 |pages=563–568 |doi=10.1111/joor.12068}}</ref>
+<ref name="valdes2013">{{cite journal |last1=Valdés |first1=C. |display-authors=etal |year=2013 |title=The effect of tongue position and resulting vertical dimension on masticatory muscle activity: a cross-sectional study |journal=Journal of Oral Rehabilitation |volume=40 |issue=9 |pages=650–656 |doi=10.1111/joor.12080}}</ref>
+<ref name="valdes2014">{{cite journal |last1=Valdés |first1=C. |display-authors=etal |year=2014 |title=Effect of tongue position on masseter and temporalis electromyographic activity during swallowing and maximal voluntary clenching: a cross-sectional study |journal=Journal of Oral Rehabilitation |volume=41 |issue=12 |pages=881–889 |doi=10.1111/joor.12210}}</ref>
+<ref name="manns2018">{{cite journal |last1=Manns |first1=Arturo |display-authors=etal |date=October 2018 |title=Comparison of clinical and electromyographic rest vertical dimensions in dolichofacial and brachyfacial young adults: a cross-sectional study |journal=Journal of Prosthetic Dentistry |volume=120 |issue=4 |pages=513–519 |doi=10.1016/j.prosdent.2017.11.017 |pmid=29627207}}</ref>
+<ref name="manns2022">{{cite journal |last1=Manns |first1=Arturo |display-authors=etal |date=July 2022 |title=Comparative study of molar and incisor bite forces regarding deciduous, mixed, and definitive dentition |journal=Cranio |volume=40 |issue=4 |pages=373–380 |doi=10.1080/08869634.2020.1732569 |pmid=32114958}}</ref>
+<ref name="leng-academia">{{cite journal |title=Historia de la Facultad de Odontología: Academia de Estudios Odontológicos Prof. Dr. Alfonso Leng |journal=Anales de la Universidad de Chile |series=Sexta serie |issue=12 |date=October 2000 |url=https://anales.uchile.cl/index.php/ANUC/article/download/2521/2429/9236 |language=es}}</ref>
+<ref name="ttmdof">{{cite web |title=Tercera versión de las Olimpíadas en Fisiología Oral, Oclusión y Trastornos Temporomandibulares |url=https://www.ttmdof.cl/noticia/tercera-version-de-las-olimpiadas-en-fisiologia-oral-oclusion-y-trastornos-temporomandibulares |publisher=Sociedad de Trastornos Temporomandibulares y Dolor Orofacial |access-date=1 October 2026 |language=es}}</ref>
+}}
+
+{{DEFAULTSORT:Manns Freese, Arturo}}
+[[:Category:Living people]]
+[[:Category:University of Chile alumni]]
+[[:Category:University of Tübingen alumni]]
+[[:Category:Academic staff of the University of the Andes, Chile]]

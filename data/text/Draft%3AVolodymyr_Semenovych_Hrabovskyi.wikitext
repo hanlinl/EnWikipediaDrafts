@@ -1,0 +1,52 @@
+{{AfC submission|d|reason|Please wait for the LLM translation to be reviewed before submitting. |u=Davidfed|ns=118|decliner=Sulfurboy|declinets=20261121075303|ts=20261118205343}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Utilized duck.ai with GPT-6 Luna to translate the Ukrainian wikipedia page (https://uk.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%B1%D0%BE%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%A1%D0%B5%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2%D0%B8%D1%87) to English for the purpose of adding it to the English wikipedia.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Davidfed|Davidfed]] ([[User talk:Davidfed|talk]]) 20:53, 18 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Davidfed|Davidfed]] ([[User talk:Davidfed|talk]]) 20:35, 18 November 2026 (UTC)}}
+
+----
+
+{{Short description|Ukrainian musicologist and educator}}
+{{Draft topics|biography|media|eastern-europe}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{LLM-assisted translation|lang=uk}}
+
+{{Infobox person
+| name = Volodymyr Hrabovskyi
+| native_name = Володимир Семенович Грабовський
+| native_name_lang = uk
+| birth_date = {{birth date|1943|11|21}}<ref name="Golynska2024" />
+| birth_place = Kosiv, Ukrainian SSR, Soviet Union
+| occupation = Musicologist, music educator
+| alma_mater = Lviv State Conservatory
+}}
+
+'''Volodymyr Hrabovskyi''' (Ukrainian: Володимир Семенович Грабовський; born November 21, 1943) is a Ukrainian musicologist, music educator, and cultural figure. He has headed the Drohobych organization of the National Union of Composers of Ukraine since it was established in 1997.<ref name="Golynska2024">{{cite web |last=Golynska |first=Olha |title=До 80-річчя від дня народження Володимира Грабовського |trans-title=On the 80th anniversary of Volodymyr Hrabovskyi's birth |url=http://mus.art.co.ua/do-80-richchia-vid-dnia-narodzhennia-volodymyra-hrabovskoho/ |website=Музика |date=February 8, 2024 |language=uk}}</ref><ref name="Filonenko">{{cite web |last=Filonenko |first=L. P. |title=Грабовський Володимир Семенович |trans-title=Hrabovskyi Volodymyr Semenovych |url=https://esu.com.ua/article-26772 |website=Encyclopedia of Modern Ukraine |date=December 2006 |language=uk}}</ref><ref name="NSCU">{{cite web |title=ГРАБОВСЬКИЙ Володимир Семенович |trans-title=Hrabovskyi Volodymyr Semenovych |url=https://composersukraine.org/index.php?id=469 |website=National Union of Composers of Ukraine |language=uk}}</ref>
+
+== Biography ==
+Hrabovskyi was born in Kosiv, in what was then Stanislaviv Oblast. He studied at the Kalush Music School and the Ivano-Frankivsk Music School from 1961 to 1965, then entered the history and theory faculty of the Lviv State Conservatory in 1965. He graduated in 1971; his teachers included Oleksandra Tsalai-Yakymenko and Stanislav Liudkevych.<ref name="Golynska2024" /><ref name="Filonenko" />
+
+From 1964 to 1966, he worked as an accompanist with the Ivano-Frankivsk Philharmonic. He taught at the Kalush Children's Music School from 1966 to 1969. Beginning in 1969, he taught music theory at the Drohobych Music School; from 1973 to 1992, he was the school's deputy director.<ref name="Filonenko" /><ref name="College">{{cite web |title=Служіння музиці. Творчий портрет Володимира Грабовського |trans-title=Serving music: A creative portrait of Volodymyr Hrabovskyi |url=https://ddmu.org.ua/pl/news/sluzhinnya-muzytsi-tvorchyy-portret-volodymyra-hrabovskoho |website=Drohobych Music Professional College named after Vasyl Barvinsky |language=uk}}</ref>
+
+In 1992, he co-founded the Boykivshchyna scholarly and cultural society. In 1993, he initiated the Ukrainian music festival “Strings of Our Soul” in Drohobych. In 1997, he founded the Drohobych organization of the National Union of Composers of Ukraine and became its chair. He has also been involved in cultural organizations and musical events in the Drohobych area.<ref name="Filonenko" /><ref name="Golynska2024" /><ref name="NSCU" />
+
+== Work ==
+Hrabovskyi has written on music, culture, and education, and has edited books, teaching materials, and music collections. His work includes publications about composer Vasyl Barvinsky and music editions of works by Bohdana Filts. He has also written articles about Ukrainian cultural and musical figures for the ''Encyclopedia of Modern Ukraine'' and the ''Ukrainian Music Encyclopedia''.<ref name="Filonenko" /><ref name="NSCU" />
+
+== Selected publications ==
+* “Revived Pages of Music” (1992)
+* “Spiritual Revival of Drohobych” (1992)
+* “Musical Pages from the History of Boykivshchyna” (1996)
+* ''Vasyl Barvinsky: Articles and Materials'' (2000)
+* “The Cosmogony of Ukrainian Singing” (2003)
+* “The Composer as an Organizer of Musical Life” (2003)
+* “Artists of Drohobych” (2004)
+* ''Vasyl Barvinsky: From His Musical and Literary Legacy'' (2004)
+* “Conscience of the Intelligentsia” (2005)
+* ''Conscience of the Intelligentsia'' (book, 2018)<ref name="Filonenko" /><ref name="College" />
+
+== References ==
+{{reflist}}

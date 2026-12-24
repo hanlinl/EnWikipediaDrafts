@@ -1,0 +1,43 @@
+{{AfC submission|d|nn|u=MatthewOnBoard|ns=118|decliner=Avgeekamfot|declinets=20261209194855|ts=20261209104020}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I wrote the initial draft and used ChatGPT for wording suggestions, help finding possible references, and help formatting the ship infobox.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:MatthewOnBoard|MatthewOnBoard]] ([[User talk:MatthewOnBoard|talk]]) 10:40, 9 December 2026 (UTC)}}
+
+----
+{{Short description|Hotel Barge in France}}
+{{Draft topics|europe|transportation}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox ship
+| section1 = {{Infobox ship/career
+ | name = ''Panache''
+ | renamed = ''Padova'', ''Sunrise'', ''Marjorie II'' (former names).<ref name="PanacheRegister">{{cite web |title=Padova (BBS004466a) |url=https://www.binnenvaarterfgoed.be/bbs1/be_schip.php?BID=BBS004466a |website=Belgische Binnenvaart Schepen |language=nl}}</ref>
+ | builder = Michot Frères, [[Thuin]], Belgium<ref name="PanacheHistory">{{cite web |title=Spotlight on Panache |url=https://www.europeanwaterways.com/blog/hotel-barge-panache/ |website=European Waterways}}</ref>
+ | completed = 1959<ref name="PanacheRegister" />
+ | operator = [[European Waterways]]<ref name="PanacheReview">{{cite web |last=Williamson |first=Jeannine |title=Panache Review |url=https://www.cruisecritic.com/cruise/go-barging/panache |website=Cruise Critic}}</ref>
+ | route = Dutch waterways and the [[Canal de la Marne au Rhin]], France<ref name="PanacheBrochure">{{cite web |title=European Waterways 2027/28 Brochure |url=https://embed-rech-01.dialog.cm/europeanwaterways/docs/european_waterways_2027_28_brochure_ |publisher=European Waterways |pages=76–81}}</ref>
+ | refit = 1998 (converted to a hotel barge); 2012 (refitted and renamed ''Panache'')<ref name="PanacheHistory" />
+ }}
+| section2 = {{Infobox ship/characteristics
+ | type = [[Hotel barge]], originally a freight barge<ref name="PanacheHistory" />
+ | length = About 39 m<ref name="PanacheRegister" />
+ | beam = 5.05 m (as ''Padova'')<ref name="PanacheRegister" />
+ | capacity = 12 passengers<ref name="PanacheBrochure" />
+ | crew = 6<ref name="PanacheBrochure" />
+ }}
+}}
+'''''Panache''''' is a [[Belgium|Belgian]]-built freight [[Péniche (barge)|barge]] converted into a [[hotel barge]]. Built in 1959 at [[Thuin]] as ''Padova'', she later carried freight as ''Sunrise'' and entered [[Passenger ship|passenger service]] as ''Marjorie II''. In 2012, [[European Waterways]] had the barge refitted and renamed her ''Panache''. She operates seasonal cruises in the [[Netherlands]] and in [[Alsace]] and [[Lorraine]], France <ref name="binnenvaarterfgoed.be-1">{{Cite web |title=Belgische Binnenvaart Schepen Databank |url=https://binnenvaarterfgoed.be/bbs1/index.php |access-date=2026-12-09 |website=binnenvaarterfgoed.be}}</ref><ref name="Sparkes2025-1">{{Cite web |last=Sparkes |first=Maryanne |date=2025-01-16 |title=Spotlight on Panache: for lovers of unique culture, cuisine and wines |url=https://www.europeanwaterways.com/blog/hotel-barge-panache/ |access-date=2026-12-09 |website=European Waterways |language=en-GB}}</ref><ref name="www.cruisecritic.com-1">{{Cite web |title=Panache Cruise Ship {{!}} Editor's Review |url=https://www.cruisecritic.com/cruise/go-barging/panache |access-date=2026-12-09 |website=www.cruisecritic.com |language=en}}</ref>.
+
+== History ==
+The barge was built by Michot Frères at Thuin, Belgium, in 1959 as Padova. She measured 38.90 metres long with a beam of 5.05 metres <ref name="binnenvaarterfgoed.be-1" />. According to European Waterways, she changed ownership in 1993 and was renamed ''Sunrise''. She continued to carry freight, including grain and sand, on the [[Inland navigation|inland waterways]] of [[List of canals in Belgium|Belgium]] and [[List of canals in France|northern France]] <ref name="Sparkes2025-1" />.
+
+European Waterways dates her retirement from freight service and conversion into a hotel barge to 1998. Under Ronny and Damienne Muyshondt, she was renamed ''Marjorie II'' and operated alongside their three-masted sailing vessel ''Marjorie''. As ''Marjorie II'', she carried passengers on the waterways of Belgium and the Netherlands <ref name="binnenvaarterfgoed.be-1" /><ref name="Sparkes2025-1" />.
+
+European Waterways acquired the vessel in 2012. Following a refit in the Netherlands, she was renamed ''Panache'' <ref name="Sparkes2025-1" /><ref>{{Cite web |title=European Waterways "Panache" Luxury Hotel Barge "Says It with Flowers" on Inaugural Spring Cruises in Holland |url=https://www.pr.com/press-release/383266 |access-date=2026-12-09 |website=PR.com |language=en}}</ref>. 
+
+== Passenger Service ==
+''Panache'' accommodates 12 passengers in six en-suite cabins and has a crew of six <ref>{{Cite web |title=Panache |url=https://www.europeanwaterways.com/fleet/panache/ |access-date=2026-12-09 |website=European Waterways |language=en-GB}}</ref>. She cruises the Dutch waterways in spring, and operates in Alsace and Lorraine later in the year. Her French itineraries include the [[Marne–Rhine Canal|Canal de la Marne au Rhin]] and the [[Saint-Louis-Arzviller inclined plane|Saint-Louis–Arzviller boat lift]] <ref name="www.cruisecritic.com-1" />. She also operates [[Christmas market]] cruises in Alsace <ref>{{Cite web |date=2025-12-11 |title=Believe It or Not, the Best Way to Experience France’s Iconic Christmas Markets Is by a Hotel Barge |url=https://www.veranda.com/travel/a69674560/european-waterways-panache-cruise-review/ |access-date=2026-12-09 |website=Veranda |language=en-US}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

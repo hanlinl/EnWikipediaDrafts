@@ -1,0 +1,86 @@
+{{AfC submission|d|nn|u=Grienauer|ns=118|decliner=DoubleGrazing|declinets=20261012061109|ts=20261011220934}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used AI to cleaned my writing style and asked also "help me to finetune the wikipedia article which I prepared here in md and convert it to a proper wikipedia format"</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Grienauer|Grienauer]] ([[User talk:Grienauer|talk]]) 22:09, 11 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Grienauer|Grienauer]] ([[User talk:Grienauer|talk]]) 22:06, 11 October 2026 (UTC)}}
+
+----
+
+{{Short description|Open-source Drupal distribution for local government websites}}
+{{Draft topics|internet-culture|business-and-economics|stem}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox software
+| name                 = LocalGov Drupal
+| developer            = Open Digital Cooperative and member councils
+| programming language = [[PHP]]
+| platform             = [[Drupal]]
+| genre                = [[Content management system]]
+| license              = [[GNU General Public License|GPL-2.0-or-later]]
+| website              = {{URL|https://localgovdrupal.org}}
+}}
+
+'''LocalGov Drupal''' is a free and open-source [[Drupal]] distribution for building
+the public-facing websites of local government bodies. It is developed collaboratively
+by councils and suppliers, and is used mainly in the [[United Kingdom]] and
+[[Republic of Ireland|Ireland]].<ref name="dorg">{{cite web |url=https://www.drupal.org/localgov-drupal |title=LocalGov Drupal |website=Drupal.org |access-date=2026-10-11}}</ref>
+Since 2023 the project has been run by the Open Digital Cooperative, a not-for-profit
+cooperative.<ref name="ukauth">{{cite web |url=https://www.ukauthority.com/articles/localgov-drupal-becomes-open-digital-cooperative |title=LocalGov Drupal becomes Open Digital Cooperative |last=Say |first=Mark |website=UKAuthority |date=5 January 2023 |access-date=2026-10-11}}</ref>
+In 2026 it was recognised as a [[digital public good]].<ref name="dpg">{{cite web |url=https://www.digitalpublicgoods.net/r/localgov-drupal |title=LocalGov Drupal |website=Digital Public Goods Registry |publisher=Digital Public Goods Alliance |access-date=2026-10-11}}</ref>
+
+== History ==
+LocalGov Drupal began as a collaboration between a small number of English councils
+and grew with grant funding from the [[Ministry of Housing, Communities and Local Government]]'s
+Local Digital Fund.<ref name="dt">{{cite web |url=https://www.thedroptimes.com/node/14796 |title=LocalGov Drupal |website=The DropTimes |access-date=2026-10-11}}</ref>
+A 2021 case study by the [[Georgetown University]] Beeck Center reported that 16 councils
+had joined the project as members.<ref name="beeck">{{cite web |url=https://beeckcenter.georgetown.edu/wp-content/uploads/2021/10/LocalGov-Drupal-Case-Study.pdf |title=Sharing Software Throughout the UK: A Case Study of LocalGov Drupal |publisher=Beeck Center for Social Impact + Innovation, Georgetown University |date=October 2021 |access-date=2026-10-11}}</ref>
+
+== Open Digital Cooperative ==
+When government funding ended in late 2022, the project needed a sustainable model.
+In January 2023 the team formed the Open Digital Cooperative, a not-for-profit
+cooperative that runs and develops LocalGov Drupal. It is financed through a membership
+model in which councils and suppliers pay a subscription, while the product kept the
+LocalGov Drupal name. At that point, 33 councils were reported to be using the
+platform.<ref name="ukauth" /><ref name="oecd">{{cite web |url=https://oecd-opsi.org/?p=43819 |title=LocalGov Drupal (LGD) |publisher=OECD Observatory of Public Sector Innovation |access-date=2026-10-11}}</ref>
+The cooperative states that its aim is for public sector digital services to be
+accessible, evidence-based and open source.<ref name="ukauth" />
+
+== Adoption ==
+According to the project, more than 150 live websites were using LocalGov Drupal or its
+microsites product in 2026.<ref name="dpg" />
+
+=== Ireland ===
+In Ireland, the platform was introduced by the Drupal agency Annertech. Because Irish
+public sector websites are legally required to offer content in both Irish and English,
+work in Ireland led to the development of multilingual features, first used for
+[[Tipperary County Council]].<ref name="annertech">{{cite web |url=https://www.annertech.com/blog/beyond-translation-how-multilingual-localgov-drupal-can-work-everyone |title=Beyond translation: How a multilingual LocalGov Drupal can work for everyone |publisher=Annertech |access-date=2026-10-11}}</ref>
+
+=== Other countries ===
+Localised versions for other countries have been developed as add-on modules to the
+main distribution. A French-language version, presented at the Drupal4Gov conference
+in January 2026, adapts the platform for local authorities in [[France]].<ref name="d4g">{{cite web |url=https://pretalx.com/drupal4gov2026/talk/QZRZVS/ |title=Bring LocalGov Drupal to the French market |website=Drupal4Gov 2026 |date=29 January 2026 |access-date=2026-10-11}}</ref><ref name="fr">{{cite web |url=https://www.drupal.org/project/localgov_france |title=LocalGov France |website=Drupal.org |access-date=2026-10-11}}</ref>
+A German-language version based on the French module was created for municipalities
+in [[Austria]].<ref name="at">{{cite web |url=https://www.drupal.org/project/localgov_austria |title=LocalGov Austria |website=Drupal.org |access-date=2026-10-11}}</ref>
+
+== Recognition ==
+In September 2026, LocalGov Drupal was recognised as a [[digital public good]] by the
+[[Digital Public Goods Alliance]], after a review against the Digital Public Goods
+Standard.<ref name="dpg" />
+
+== See also ==
+* [[Drupal]]
+* [[Digital public good]]
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://localgovdrupal.org}}
+* [https://www.drupal.org/project/localgov LocalGov Drupal] on Drupal.org
+* {{Wikidata property link|Q141700222}}
+
+[[:Category:Drupal]]
+[[:Category:Free content management systems]]
+[[:Category:E-government]]

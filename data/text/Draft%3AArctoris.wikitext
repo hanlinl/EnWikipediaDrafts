@@ -1,0 +1,49 @@
+{{AfC submission|d|corp|u=Durianthetimetraveller|ns=118|decliner=Stuartyeates|declinets=20261108085003|ts=20261108023708}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Start by stripping out all the primary sources and passing mentions, and the content sourced to them, and see what's left. [[User:Stuartyeates|Stuartyeates]] ([[User talk:Stuartyeates|talk]]) 08:50, 8 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Perplexity search to locate and verify high quality independent resources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Durianthetimetraveller|Durianthetimetraveller]] ([[User talk:Durianthetimetraveller|talk]]) 02:37, 8 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Durianthetimetraveller|Durianthetimetraveller]] ([[User talk:Durianthetimetraveller|talk]]) 02:33, 8 November 2026 (UTC)}}
+
+----
+
+{{Short description|British drug discovery automation company}}
+{{Use British English|date=November 2026}}
+{{Use dmy dates|date=November 2026}}
+{{Infobox company
+| name             = Arctoris Ltd
+| type             = [[Private company limited by shares|Private limited company]]
+| industry         = [[Biotechnology]], [[Drug discovery]], [[Laboratory automation]]
+| founded          = {{Start date and age|2016|02|04|df=yes}} in [[Oxford]], England
+| hq_location_city = [[Milton Park]], [[Abingdon-on-Thames|Abingdon]], Oxfordshire
+| hq_location_country = England
+| products         = Ulysses automated laboratory platform
+| website          = {{URL|arctoris.com}}
+}}
+
+'''Arctoris Ltd''' is a British [[drug discovery]] services company founded in [[Oxford]] in 2016 and based at [[Milton Park]], Oxfordshire. It operates a robotic laboratory platform called '''Ulysses''' that runs biochemistry, biophysics and cell biology experiments for pharmaceutical and biotechnology clients.<ref name="about" />
+
+== History ==
+Arctoris was incorporated on 4 February 2016, with Martin-Immanuel Bittner, Thomas Fleming and Kilian Dinkelaker as its first directors.<ref name="ch-officers" /> The company was initially focused on cancer research. According to a 2019 profile in ''Labiotech.eu'', it let academic groups and biotechnology companies order cell-based and molecular biology experiments online for execution in a robotic facility, and by January 2019 it had built its first fully automated workstation and was earning revenue from a small group of early-adopter clients.<ref name="labiotech2019" />
+
+In September 2024 Arctoris acquired a majority of [[Eli Lilly and Company|Eli Lilly]]'s Life Sciences Studio, a remotely operated robotic laboratory in [[San Diego]] that Lilly had set up as part of a $90 million investment in 2017, and moved its automation platform to Oxford.<ref name="fierce2024lilly" />
+
+== References ==
+{{reflist|refs=
+<ref name="about">{{cite web |title=About us |url=https://www.arctoris.com/about-us/ |website=Arctoris |access-date=8 November 2026}}</ref>
+<ref name="ch-officers">{{cite web |title=ARCTORIS LTD – Officers |url=https://find-and-update.company-information.service.gov.uk/company/09987028/officers |website=[[Companies House]] |access-date=8 November 2026}}</ref>
+<ref name="labiotech2019">{{cite news |last=Smith |first=Jonathan |title=This Company Automates Cancer Research from Bench to Bar Charts |url=https://www.labiotech.eu/startup-scout/arctoris-automate-cancer-research/ |work=Labiotech.eu |date=11 January 2019 |access-date=8 November 2026}}</ref>
+<ref name="fierce2024lilly">{{cite news |last=Incorvaia |first=Darren |title=Eli Lilly sells Life Sciences Studio lab to Arctoris, moving automation platform from San Diego to Oxford |url=https://www.fiercebiotech.com/cro/eli-lilly-sells-science-studio-lab-arctoris-moving-automation-platform-san-diego-oxford |work=[[Fierce Biotech]] |date=13 September 2024 |access-date=8 November 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://www.arctoris.com}}
+
+[[:Category:Companies based in Oxfordshire]]
+[[:Category:Biotechnology companies established in 2016]]
+[[:Category:Biotechnology companies of the United Kingdom]]
+[[:Category:Contract research organizations]]
+[[:Category:Laboratory automation]]
+[[:Category:2016 establishments in England]]
+[[:Category:Drug discovery]]

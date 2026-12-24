@@ -1,0 +1,250 @@
+{{AfC submission|d|ai|u=VianVinod|ns=118|decliner=Sulfurboy|declinets=20261031160511|ts=20261031113908}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Asked Gemini to do deep research, which then read close to 200 websites to create the content and pasted the code</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:VianVinod|VianVinod]] ([[User talk:VianVinod|talk]]) 11:39, 31 October 2026 (UTC)}}
+
+----
+
+{{Short description|Indian solar-electric boat manufacturer and marine technology company}}
+{{Draft topics|south-asia|transportation|engineering}}
+{{AfC topic|other}}
+
+{{Multiple issues|
+{{Notability|1=Companies|date=October 2026}}
+{{Undisclosed paid|date=October 2026}}
+{{AI-generated|date=October 2026}}
+}}
+{{Use Indian English|date=October 2026}}
+{{Use dmy dates|date=October 2026}}
+
+{{Infobox company
+| name               = Navalt Solar & Electric Boats
+| logo               = <!-- Upload logo to Wikimedia Commons and insert filename here -->
+| image              = Aditya_Solar_Ferry_Vaikom.jpg
+| image_caption      = ''[[Aditya (boat)|Aditya]]'', India's first solar-electric ferry, built by Navalt in 2017
+| trade_name         = Navalt Group
+| native_name        = 
+| type       = [[Private limited company]]
+| industry           = [[Shipbuilding]], [[Marine propulsion|Electric marine propulsion]], [[Maritime software]]
+| predecessor        = Navgathi Marine Design & Constructions Pvt. Ltd. (2008)
+| founded            = {{Start date and age|2013|10|24}}
+| founder            = Sandith Arumughan Thandasherry
+| hq_location_city   = Kerala Technology Innovation Zone, [[Kalamassery]], [[Kochi]], [[Kerala]]
+| hq_location_country= India
+| area_served        = India (12 states), Canada, Cyprus, Israel, Maldives, Seychelles, UAE
+| key_people         = * Sandith Thandasherry (Founder & [[CEO]])
+* Nishu Kurup ([[Chief technology officer|CTO]])
+* Remitha K. Madhu (Director)
+* Somanadhan K. ([[Chief financial officer|CFO]])
+* Ashish Agarwal (Director)
+| products           = * Solar-electric ferries, [[Roll-on/roll-off|Ro-Ro]] vessels, hydrofoils, and leisure boats
+* Unmanned surface vessels (USVs) & defence workboats
+* Electric marine propulsion (*MAKO*) & steering (*ORCA*)
+* Marine battery systems (*RAY*, *STING*, *MANTA*)
+* Maritime performance analytics (*Oceanix*)
+| divisions          = * '''Navalt''' (Shipbuilding)
+* '''Greenship''' (Electric propulsion & energy storage)
+* '''Oceanix''' (Fleet performance analytics)
+* '''Ocealt''' (Offshore engineering & digital twins)
+| num_employees      = 150+ (2026)
+| parent             = Navalt Green Mobility Pvt. Ltd.
+| website            = {{URL|https://www.navaltboats.com}}
+}}
+
+'''Navalt''' is an Indian eco-marine tech conglomerate headquartered in [[Kochi]], [[Kerala]]. Founded by naval architect Sandith Thandasherry, the company designs and manufactures solar-electric passenger ferries, [[hydrofoil]] craft, [[roll-on/roll-off]] (Ro-Ro) carriers, commercial fishing boats, defence workboats, and [[unmanned surface vehicle|unmanned surface vessels]] (USVs).<ref name="IIMB2026">{{cite report |last1=Saju |first1=Shiril |last2=Verma |first2=Nishant Kumar |date=19 May 2026 |title=Navalt: Scaling Solar-electric Boatbuilding Through Supply Chain Strategy |publisher=Harvard Business Publishing / Indian Institute of Management Bangalore |id=IM155B-PDF-ENG}}</ref>
+
+Best known for building ''[[Aditya (boat)|Aditya]]''—India's first solar-powered ferry, commissioned in January 2017—Navalt has more than 87 projects out of which 46 are deployed across 12 Indian states and exported to markets including [[Canada]], [[Cyprus]], [[Israel]], and the [[Seychelles]].<ref name="IIMB2026" /> Alongside turnkey shipbuilding at its shipyard in Panavally, [[Alappuzha]], the group operates four integrated technology brands: '''Navalt''' (vessel design and construction), '''Greenship''' (in-house electric propulsion, battery packs, and steering systems), '''Oceanix''' (cloud-based fleet analytics monitoring over 1,100 commercial ships globally), and '''Ocealt''' (offshore engineering and physics-based [[digital twin]]s).<ref name="IIMB2026" />
+
+Navalt is the recipient of two [[Gustave Trouvé Awards]]—winning "World's Best Electric Ferry" for ''Aditya'' in 2020 and "World's Best Electric Workboat" for its solar fishing boat ''SRAV'' in 2022—as well as the 2023 [[Berlin]] Startup Energy Transition (SET) Award in the mobility and transportation category.<ref name="SET2023">{{cite web |title=Start Up Energy Transition Award Winners 2023 |url=https://www.startup-energy-transition.com/ |publisher=German Energy Agency (dena) & World Energy Council |access-date=31 October 2026}}</ref>
+
+== History ==
+=== Early years and Indo-French joint venture (2008–2015) ===
+Navalt's engineering origins began in January 2008 when Sandith Thandasherry—a [[Naval architecture|naval architecture]] graduate of the [[IIT Madras|Indian Institute of Technology (IIT) Madras]] and an [[INSEAD]] alumnus who had previously worked in South Korea—founded '''Navgathi Marine Design & Constructions Private Limited''' in [[Kochi]]. In 2009, Navgathi built ''Sunrider'', a 10-passenger solar-electric boat that entered the ''[[Limca Book of Records]]'' as India's fastest solar boat. In 2012, the firm retrofitted a petrol boat into a solar-powered fishing prototype, followed by the construction of the compact ''CIFT Sun Boat'' in 2015 for the [[Central Institute of Fisheries Technology]].
+
+To transition from experimental prototypes to commercial zero-emission public ferries, Navgathi formed an Indo-French joint venture on 24 October 2013 with French clean-energy firms Alternatives Energies (AltEn) and EVE System, incorporating '''Navalt Solar & Electric Boats Private Limited''' (a portmanteau of "Navigation by Alternative Energy").<ref name="IIMB2026" />
+
+=== Commissioning of ''Aditya'' and domestic expansion (2016–2022) ===
+In 2016, Navalt constructed ''[[Aditya (boat)|Aditya]]'' for the [[Kerala State Water Transport Department]] (SWTD). Surveyed by the [[Indian Register of Shipping]] (IRS), the 75-passenger solar-electric catamaran was inaugurated on 12 January 2017 on the 2.5-kilometre Vaikom–Thavanakkadavu route across [[Vembanad|Vembanad Lake]], shortly after Navalt won the Prime Minister's National Contest on Social Innovation.<ref name="RINA2017">{{cite journal |title=Significant Small Ships of 2017: Aditya |journal=The Naval Architect |publisher=Royal Institution of Naval Architects (RINA) |year=2018}}</ref> ''Aditya'' reduced daily fuel operating costs by over 97% compared to conventional diesel ferries and recovered its capital cost within three years. In 2019, the [[Solar Impulse Foundation]] awarded Navalt its "Efficient Solution" label.
+
+In August 2021, supported by the [[Shell Foundation]], Navalt developed ''SRAV'', India's first sea-going solar-electric fishing vessel, which won the 2022 Gustave Trouvé Award for the World's Best Electric Workboat.
+
+=== Vertical integration and global scaling (2023–present) ===
+To scale production across state water transport authorities, tourism boards, and international buyers, the group incorporated '''Navalt Green Mobility Private Limited''' in August 2023 and standardized its modular powertrain components under the '''Greenship''' brand.<ref name="IIMB2026" /> In December 2023, Navalt launched two flagship vessels: ''Barracuda'' (''Saur Shakthi''), a 12.5-knot rough-sea solar-electric workboat co-developed with defence shipbuilder [[Mazagon Dock Shipbuilders|Mazagon Dock Shipbuilders Limited]] (MDL), and ''Indra'', a 100-passenger double-deck solar-electric cruise catamaran operating in Kochi.<ref name="MDL2023">{{cite news |title=Mazagon Dock and Navalt launch India's fastest solar-electric boat Barracuda |work=The Hindu |date=14 December 2023}}</ref>
+
+In 2025, Navalt secured institutional private equity investment from BanyanTree to expand its manufacturing line, automated battery assembly, and export operations. Between 2025 and 2026, the company expanded into the [[United Arab Emirates]] through a partnership with Gulfiniti, partnered with Spain's Foilchemy on high-speed hydrofoil ferries, and established an Indo-Cyprus joint development program with the Cyprus Marine and Maritime Institute (CMMI) to build solar passenger craft and high-speed unmanned surface vessels.<ref name="IIMB2026" /> In June 2026, Navalt unveiled its [[ClassNK]] type-approved ''STING'' [[Lithium titanate battery|Lithium Titanate Oxide]] (LTO) fast-charging marine battery pack, and by October 2026, it had commissioned five ''Aditya''-class solar ferries at Vaikom, making it India's first fully solar-electric ferry terminal.
+
+== Corporate structure and technology ecosystem ==
+Headquartered at the Kerala Technology Innovation Zone (KTIZ) in [[Kalamassery]], Kochi, with shipbuilding facilities in Panavally & Pattanakad, [[Alappuzha]], Navalt employs over 150 naval architects, marine engineers, and technicians. The group's operations are structured across four synergistic divisions:<ref name="IIMB2026" />
+
+* '''Navalt (Shipbuilding & Turnkey Vessels):''' Undertakes naval architecture, composite ([[Fiberglass|FRP]]) and aluminium hull fabrication, system integration, and lifecycle operation and maintenance (O&M) for passenger ferries, Ro-Ro vessels, hydrofoils, cruise boats, fishing craft, and defence vessels built to [[International Association of Classification Societies]] (IACS), [[DNV]], [[ClassNK]], and [[Indian Register of Shipping]] (IRS) standards.
+* '''Greenship (Propulsion, Energy Storage & Steering):''' Develops and manufactures in-house marine electrification hardware for both Navalt vessels and third-party shipyards. Its portfolio includes the '''RAY''' marine battery family—featuring the ClassNK-approved '''STING''' LTO battery system (capable of 4C rapid charging in 12 minutes and over 20,000 cycles), the DNV-approved '''MANTA''' [[Lithium iron phosphate battery|LFP]] battery bank, and the compact '''TORPEDO''' battery—alongside the '''MAKO''' continuous S1-duty electric motor line and the '''ORCA''' drive-by-wire electric steering system. '''ORCA''' is India's '''First and only IRS Type Approved''' Electric Steering System.
+* '''Oceanix (Maritime Performance Analytics):''' Oceanix provides cloud-based [[Software as a service|SaaS]] telemetry, route and trim optimization, hull fouling diagnostics, and emissions compliance (IMO DCS, CII, and EU MRV) for commercial merchant fleets. By 2026, Oceanix monitored roughly 1,100 ships globally—including 750 container vessels for [[Mediterranean Shipping Company]] (MSC)—and over 2,000 vessels cumulatively, making it the '''World's Largest Performance Analytics Platform''' for Container Ships.
+* '''Ocealt (Offshore Engineering & Digital Twins):''' Provides advanced naval architecture, nonlinear [[finite element analysis]] (FEA), coupled aero-hydro-servo-elastic simulation, and first-principles physics-based [[digital twin]]s for the marine, offshore oil and gas, floating offshore wind, and deep-sea mining sectors.
+
+=== Greenship ''MAKO'' electric propulsion series ===
+Designed for continuous S1 marine duty cycles with IP68 stormproof ingress protection ("Tri-Seal"), air cooling, and integrated smart throttle controls, the ''MAKO'' propulsion family spans 3.5&nbsp;kW to 421&nbsp;kW across 48–750&nbsp;VDC architectures:
+
+{| class="wikitable" style="width:100%; text-align:left;"
+|+ Summary of Greenship ''MAKO'' Electric Marine Propulsion Lines
+|-
+! Series !! Configuration !! Models !! Rated Power Range !! Rated Voltage !! Primary Vessel Applications
+|-
+| '''MAKO Fury''' || 360° steerable azimuth pod || Fury 5, 10, 20, 40, 60 || 3.5&nbsp;kW – 55&nbsp;kW || 48–560&nbsp;VDC || Tourist cruises, water taxis, yachts, fishing boats
+|-
+| '''MAKO Rage''' || Electric outboard motor || Rage 5, 10, 20, 40, 60 || 3.5&nbsp;kW – 55&nbsp;kW || 48–560&nbsp;VDC || Small leisure craft, patrol boats, retrofits
+|-
+| '''MAKO Storm''' || High-speed inboard motor || Storm 20, 50, 120 || 18.3&nbsp;kW – 120&nbsp;kW (140&nbsp;kW peak) || 100–430&nbsp;VDC || High-speed ferries, displacement catamarans
+|-
+| '''MAKO Titan''' || Heavy-duty electric thruster || Titan 60, 100, 400 || 54.9&nbsp;kW – 421&nbsp;kW || 560&nbsp;VDC || 300-pax sea ferries, Ro-Ro vessels, harbour tugs
+|}
+
+== Environmental impact and cumulative fleet savings ==
+
+* '''Total Vessels Contracted/Built:''' 87 boats (46 active in operation, 341 under construction) as of Oct 31, 2026.
+* '''Cumulative Fleet Service:''' 162+ operational boat-years (42,598+ boat-days)
+* '''Passengers Transported:''' ~8 million passengers
+* '''Total Distance Covered:''' 2+ million kilometres
+* '''Fossil Fuel Saved:''' ~1.6 million litres
+* '''Direct Fuel Cost Savings:''' ₹37 crore+ (approx. US$4.4 million)
+* '''CO<sub>2</sub> Emissions Eliminated:''' ~3700 tonnes of CO<sub>2</sub>
+* '''Carbon Sequestration Equivalent:''' 180k+ trees
+
+Every solar-electric and hybrid vessel deployed by Navalt transmits operational telemetry to calculate real-time energy consumption, fossil fuel displacement, and avoided greenhouse gas emissions across urban and rural waterways. Rather than relying solely on grid charging, Navalt's solar-electric catamarans generate up to 50%–73% of their daytime propulsion energy directly from roof-mounted solar photovoltaic arrays, substantially reducing operational expenditure (OPEX) and extending battery cycle life.<ref name="IIMB2026" />
+
+Across the entire active fleet of 46 operating solar-electric vessels tracked through October 2026 (representing 162 cumulative boat-years of service, with an additional41 vessels under construction), Navalt's boats have transported '''~8 million passengers''' across more than '''2million kilometres''' of waterways.<ref name="IIMB2026" /> In total, the fleet has eliminated the consumption of close to '''1.6 million litres''' of marine fuel, generating over '''₹37 crore''' in cumulative fuel savings for public and private fleet operators while preventing close to '''3,700 tonnes of carbon dioxide (CO<sub>2</sub>)''' emissions, '''13 tonnes of [[sulfur oxide]]s (SO<sub>x</sub>)''', '''59 tonnes of [[nitrogen oxide]]s (NO<sub>x</sub>)''', and '''1.6 tonnes of [[particulate matter]] (PM)'''—an environmental impact equivalent to planting '''181,444 mature trees'''.
+
+== Vessel portfolio and specifications ==
+Navalt manufactures over 20 standardized electric and solar-electric vessel variants across five commercial and strategic categories: Hydrofoil Boats, Passenger Transportation & Ro-Ro, Luxury Tourism & Leisure Cruising, Defence & Security Workboats, and Commercial Fishing.<ref name="IIMB2026" />
+
+{{Pie chart
+| thumb = right
+| caption = Breakdown of 85 Navalt vessels by primary application (2026)
+| label1 = Tourism & Cruise | value1 = 62 | color1 = #1b9e77
+| label2 = Passenger Ferry | value2 = 22 | color2 = #2b5c8f
+| label3 = Fishing | value3 = 8 | color3 = #e66101
+| label4 = Ro-Ro Carrier | value4 = 3 | color4 = #00a9e0
+| label5 = Autonomous (ASV/USV) | value5 = 3 | color5 = #7570b3
+| label6 = Defence / Workboat | value6 = 2 | color6 = #e6ab02
+}}
+
+=== Complete vessel model catalog (interactive table) ===
+{| class="wikitable sortable mw-collapsible" style="width:100%; font-size:95%;"
+|+ Navalt Standardized Vessel Platforms and Technical Specifications (Click ''[Collapse/Expand]'' or sort column headers)
+|-
+! Model
+! Category
+! Capacity
+! Dimensions (L × B)
+! Max Motor Power
+! Max Battery
+! Solar Array
+! Max Speed
+! Notable Highlights & Deployments
+|-
+| '''Orion''' || Hydrofoil Ferry || Up to 150 PAX || 36.5 × 12.0 m || Up to 80 kW pods (+ 2 × 2,400 hp hybrid) || 100 kWh (LFP) || — || 30 kn (Hybrid) / 7 kn (Electric) || Foil-assisted catamaran developed with Foilchemy (Spain); 20% lower energy use.
+|-
+| '''Helios''' || Hydrofoil Boat || Up to 50 PAX || 16.0 × 5.5 m || 2 × 300 kW || Up to 800 kWh (LFP/LTO) || 10 kW || Up to 35 kn || All-electric active hydrofoil; 50% lower energy use; operates in 2 m waves.
+|-
+| '''Kraken''' || Solar-Electric Ro-Ro || 20 Cars or 4 Trailers || 47.0 × 10.0 m || Up to 2 × 200 kW || Up to 300 kWh || 35 kW || Up to 10 kn || Double-ended Roll-on/Roll-off vehicle and container carrier being built for Kerala SWTD.
+|-
+| '''Titan''' || Sea-Going Ferry || Up to 300 PAX || 40.0 × 12.0 m || 2 × 750 kW || Up to 1,000 kWh || 35 kW || 20 kn (Elec) / 25 kn (Hyb) || High-capacity open-ocean passenger ferry rated for Sea State 6 (4 m waves).
+|-
+| '''Zayle''' || Double-Deck Cruiser || Up to 150 PAX || 27.0 × 8.6 m || Up to 2 × 500 kW || Up to 1,000 kWh || 30 kW || 15 kn (Elec) / 25 kn (Hyb) || Large air-conditioned double-decker solar-electric luxury river cruiser.
+|-
+| '''Indra''' || Double-Deck Ferry || Up to 100 PAX || 25.0 × 6.0–7.0 m || Up to 2 × 500 kW || Up to 1,000 kWh || 25 kW || 15 kn (Elec) / 25 kn (Hyb) || India's largest solar-electric tourist cruise ferry; deployed in Alappuzha backwaters.
+|-
+| '''Supernova''' || Passenger Ferry || Up to 75 PAX || 21.0 × 7.0 m || Up to 2 × 500 kW || Up to 1,000 kWh || 20 kW || 15 kn (Elec) / 25 kn (Hyb) || Next-generation air-conditioned commuter catamaran ferry.
+|-
+| '''Apollo''' || Sea-Going Ferry || 75–100 PAX || 26.7 × 7.0 m || Up to 2 × 500 kW || Up to 1,000 kWh || 25 kW || 15 kn (Elec) / 25 kn (Hyb) || Sea State 6 inter-island ferry.
+|-
+| '''Aditya''' (V1 & V2) || Inland Solar Ferry || Up to 75 PAX || 20.0–21.0 × 7.0 m || Up to 2 × 150 kW || Up to 500 kWh || 20 kW || Up to 12 kn || India's first solar ferry (2017); won 2020 Gustave Trouvé Award; 15 units ordered/built.
+|-
+| '''Sirius''' || Double-Deck Ferry || Up to 50 PAX || 16.0 × 5.5 m || Up to 2 × 150 kW || Up to 500 kWh || 10 kW || Up to 12 kn || 100% electric double-decker sightseeing and commuter vessel.
+|-
+| '''Dhruva''' || Compact Ferry || Up to 30 PAX || 14.0 × 4.5 m || Up to 2 × 150 kW || Up to 500 kWh || 10 kW || Up to 12 kn || Compact inland waterway commuter ferry.
+|-
+| '''Marlin''' || Commuter / Leisure || Up to 10–17 PAX || 12.0 × 4.5 m || Up to 2 × 150 kW || Up to 400 kWh || Solar roof || Up to 15 kn || Configurable in Family Leisure and Passenger Water Taxi editions.
+|-
+| '''Limo''' || Luxury Catamaran || 15–24 PAX || 12.0 × 3.6 m || Up to 2 × 100 kW || Up to 300 kWh || 3–5 kW || Up to 15 kn || Air-conditioned luxury solar yacht; deployed in Canada, Varanasi, and Thrissur.
+|-
+| '''Marsel''' || Group Tourism Boat || 24–30 PAX || 10.0 × 3.5 m || Up to 2 × 100 kW || Up to 300 kWh || 3 kW || Up to 15 kn || Deployed in Chandigarh (Sukhna Lake), Ayodhya (UPNEDA), Pench Tiger Reserve, and Kerala.
+|-
+| '''Avalon''' || Semi-Luxury Cruise || Up to 15 PAX || 9.0 × 3.3 m || Up to 2 × 100 kW || Up to 200 kWh || 3 kW || Up to 15 kn || DNV and IRS class-approved calm-water resort cruiser; deployed in Kerala and MP.
+|-
+| '''Destiny''' || Eco-Tourism Boat || 12–20 PAX || 10.0 × 3.5 m || Up to 2 × 50 kW || Up to 150 kWh || 3 kW || Up to 12 kn || Deployed across Chilika Lake (Odisha), Sundarbans (WB), Satpura (MP), and Punjab.
+|-
+| '''Shesha''' || Personal Watercraft || Up to 8 PAX || 7.5 × 2.6 m || Up to 150 kW || Up to 150 kWh || — || Up to 15 kn || High-speed personal electric luxury runabout.
+|-
+| '''Estirar''' || Monohull Cruiser || Up to 10 PAX || 7.6 × 2.2 m || Up to 50 kW || Up to 100 kWh || Solar canopy || Up to 12 kn || Sleek solar-electric monohull; exported to the University of Seychelles.
+|-
+| '''Barracuda''' || Defence Workboat || Up to 12–20 PAX || 14.0 × 4.4 m || Up to 2 × 150 kW || Up to 300 kWh || 6 kW || 15 kn (Elec) / 25 kn (Hyb) || Co-developed with Mazagon Dock (MDL) as ''Saur Shakthi''; operates in 2–4 m waves.
+|-
+| '''Drona''' || Defence Monohull || Up to 30 PAX || 11.0 × 3.3 m || Up to 2 × 150 kW || Up to 300 kWh || Solar aux || Up to 15 kn || All-electric sea-going defence workboat rated for Sea State 6 (4 m waves); built under iDEX.
+|-
+| '''Bumblebee''' || Patrol Workboat || Up to 12 PAX || 16.0 × 5.2 m || Up to 2 × 500 kW || Up to 500 kWh || Solar + Wind || 15 kn (Elec) / 25 kn (Hyb) || Tri-energy (solar, wind, electric) defence patrol vessel rated for Sea State 6.
+|-
+| '''USV 1190''' || Unmanned Surface Vessel || Unmanned (ISR) || 11.9 m class || Dual Waterjet || Mission-adaptive || — || > 40 kn (120 hr / 1,440 NM) || Indo-Cyprus joint program with CMMI; features NAUTONOMY Owl Pilot, C2, and EW suite.
+|-
+| '''USV 540''' || Tactical Interceptor USV || Unmanned || 5.4 m class || Outboard / Waterjet || Mission-adaptive || — || > 60 kn (30 hr / 1,050 NM) || Indo-Cyprus joint program with CMMI; high-speed autonomous littoral interceptor.
+|-
+| '''SRAV''' || Solar Fishing Boat || Up to 5 Crew + 2 T || 10.0 × 3.6 m || Up to 2 × 20 kW || Up to 80 kWh || 2 kW || 10 kn (Elec) / 15 kn (Hyb) || World's first sea-going solar fishing boat; won 2022 Gustave Trouvé Award.
+|}
+
+== Geographic footprint ==
+{{Bar box
+| float = right
+| width = 340px
+| title = Fleet Distribution by Location (87 Vessels, 2026)
+| titlebar = #003366
+| left1 = '''Country / Indian State'''
+| right1 = '''Vessels'''
+| bars =
+{{bar pixel|Kerala (India)|#1b9e77|52}}
+{{bar pixel|Uttar Pradesh (India)|#2b5c8f|5}}
+{{bar pixel|Odisha (India)|#2b5c8f|5}}
+{{bar pixel|Maharashtra (India)|#2b5c8f|5}}
+{{bar pixel|Punjab / Chandigarh (India)|#2b5c8f|4}}
+{{bar pixel|Tripura (India)|#2b5c8f|3}}
+{{bar pixel|Madhya Pradesh (India)|#2b5c8f|2}}
+{{bar pixel|Other Indian States (5)|#2b5c8f|5}}
+{{bar pixel|Israel (Export)|#e66101|2}}
+{{bar pixel|Cyprus (Export / JDP)|#e66101|2}}
+{{bar pixel|Canada (Export)|#e66101|1}}
+{{bar pixel|Seychelles (Export)|#e66101|1}}
+| 
+}}
+
+By 2026, Navalt's vessels and propulsion systems are being built/operated across 12 states in India and six international markets:
+* '''India (81+ vessels):''' Deployments span [[Kerala]] (52 vessels, including [[Vaikom]], [[Kochi]], [[Alappuzha]], [[Kozhikode]], [[Kannur]], [[Thrissur]], [[Varkala]], and [[Thiruvananthapuram]]), [[Uttar Pradesh]] ([[Varanasi]] and [[Ayodhya]]), [[Odisha]] ([[Chilika Lake]], Balugaon, Satapada, and Chandabali), [[Maharashtra]] ([[Mumbai]] Harbour and [[Pench Tiger Reserve]], [[Nagpur]]), [[Punjab, India|Punjab]] and [[Chandigarh]] ([[Sukhna Lake]] and [[Bathinda]]), [[Tripura]], [[Madhya Pradesh]] ([[Satpura Tiger Reserve]] and [[Narwar]]), [[West Bengal]] ([[Sundarbans]] / [[Durgapur]]), [[Karnataka]] ([[Kabini]]), [[Tamil Nadu]] ([[Chidambaram]] / [[Annamalai University]]), [[Himachal Pradesh]], and [[Goa]].
+* '''International markets:''' Export deployments and joint development programs include [[Halifax Harbour]] in [[Canada]], the [[Sea of Galilee]] in [[Israel]], [[Limassol]] in [[Cyprus]] (in partnership with the Cyprus Marine and Maritime Institute), the [[University of Seychelles]] in the [[Seychelles]], and commercial representation in the [[United Arab Emirates]] (with Gulfiniti).
+
+== Awards and recognition ==
+* '''2011:''' ''[[Limca Book of Records]]'' – Fastest solar boat built in India (''Sunrider'').
+* '''2017:''' Prime Minister's National Contest on Social Innovation – Winner.
+* '''2017:''' [[Royal Institution of Naval Architects]] (RINA, UK) – ''Significant Small Ships of 2017'' (''Aditya'').<ref name="RINA2017" />
+* '''2019:''' [[Solar Impulse Foundation]] (Switzerland) – Awarded the "Solar Impulse Efficient Solution" label for advancing UN Sustainable Development Goals 6, 7, 9, 11, and 12.
+* '''2020:''' [[Gustave Trouvé Awards]] (International) – 1st Place, "World's Best Electric Ferry for Paying Passengers" (''Aditya'').
+* '''2021:''' [[The Indus Entrepreneurs|TiE]] Sustainability Summit – Social Enterprise of the Year; Solar Energy Society of India (SESI) Inventor Award.
+* '''2022:''' [[Gustave Trouvé Awards]] (International) – 1st Place, "World's Best Electric Workboat" (''SRAV'' solar fishing boat); Green Talks Fellowship Award.
+* '''2023:''' Start Up Energy Transition (SET) Award (Berlin, Germany) – 1st Place, "World's Best Startup in the Mobility & Transportation Sector" (awarded by the German Energy Agency and World Energy Council).<ref name="SET2023" />
+* '''2025:''' Green Talks – Life Below Water Guardian Award.
+* '''2026:''' Featured as a [[Harvard Business Publishing]] & [[IIM Bangalore]] operations management case study (*"Navalt: Scaling Solar-electric Boatbuilding Through Supply Chain Strategy"*).<ref name="IIMB2026" />
+
+== See also ==
+* [[Aditya (boat)]]
+* [[Kerala State Water Transport Department]]
+* [[Electric boat]]
+* [[Renewable energy in India]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://www.navaltboats.com}}
+* [https://oceanix.cloud Oceanix Maritime Performance Analytics]
+* [https://ocealt.com Ocealt Offshore Engineering]
+
+[[:Category:Shipbuilding companies of India]]
+[[:Category:Companies based in Kochi]]
+[[:Category:Electric vehicle manufacturers of India]]
+[[:Category:Solar-powered boats]]
+[[:Category:Indian companies established in 2013]]

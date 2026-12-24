@@ -1,0 +1,172 @@
+{{AfC submission|d|ai|u=AngarosGamer|ns=118|decliner=Helpful Raccoon|declinets=20261006021218|reason2=corp|ts=20261005101419}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Largely sourced to press releases and routine reporting [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 02:12, 6 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>AI was used to format the document, retrieve information from the internet on the subject matter, and resolve Wikipedia link warnings when drafting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:AngarosGamer|AngarosGamer]] ([[User talk:AngarosGamer|talk]]) 10:14, 5 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:AngarosGamer|AngarosGamer]] ([[User talk:AngarosGamer|talk]]) 10:10, 5 October 2026 (UTC)}}
+
+----
+
+{{Short description|American distributed cloud computing company}}
+{{Multiple issues|
+{{Promotional|date=October 2026}}
+{{Overly detailed|date=October 2026}}
+}}
+{{Draft topics|internet-culture|software|business-and-economics|computing|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox company
+| name             = Salad Technologies, Inc.
+| logo             =
+| trade_name       = Salad, SaladCloud
+| type             = [[Privately held company|Private]]
+| industry         = [[Cloud computing]], [[Distributed computing]]
+| founded          = {{Start date and age|2018|03|27}}
+| founder          = Bob Miles
+| hq_location_city = [[Salt Lake City]], [[Utah]]
+| hq_location_country = United States
+| area_served      = Worldwide
+| key_people       = Bob Miles ([[Chief executive officer|CEO]])<br />Kyle Dodson ([[Chief technology officer|CTO]])
+| products         = Salad desktop application, Salad Container Engine, Salad Gateway Service, Transcription API
+| website          = {{URL|https://salad.com}}
+}}
+
+'''Salad Technologies, Inc.''' (trading as '''Salad''' and '''SaladCloud''') is an American [[distributed computing|distributed]] [[cloud computing]] company registered in [[Salt Lake City]], Utah.<ref name="company" /><ref name="cbi" /> The company operates a two-sided network in which owners of consumer PCs, whom Salad calls "Chefs", install a desktop application that rents out their idle [[graphics processing unit|GPU]], CPU and bandwidth in exchange for redeemable rewards, while businesses deploy [[OS-level virtualization|containerised]] workloads onto that hardware through the SaladCloud platform.<ref name="company" /><ref name="sdx" /> Founded in 2018 by Bob Miles, Salad began as a [[cryptocurrency]]-mining rewards application for PC gamers and pivoted in 2022–2023 towards running [[Artificial intelligence|AI]] inference, rendering and other GPU workloads for enterprise customers.<ref name="seriesa" /><ref name="sce-pr" /><ref name="toms" /> By 2026 the company stated that more than 450,000 GPUs in over 190 countries had contributed compute to its network, and it had announced integrations with the decentralised compute protocols [[Golem (cryptocurrency)|Golem Network]] and [[Render (cryptocurrency)|Render Network]].<ref name="company" /><ref name="ccn-golem" /><ref name="rnp-approved" />
+
+== History ==
+
+=== Founding and cryptocurrency mining (2018–2021) ===
+Salad Technologies was incorporated on 27 March 2018 in Salt Lake City with seed investment from Kickstart Seed Fund and Royal Street Ventures.<ref name="company" /> Its founder and chief executive, Bob Miles, is an Australian who relocated to Utah to start the company.<ref name="dcn" /> The company's first product was a [[Microsoft Windows|Windows]] desktop application, also called Salad, aimed at PC gamers. When a machine was idle, the application selected the most profitable cryptocurrency to mine on its GPU, among them [[Ethereum]], [[Ethereum Classic]], Ravencoin, Grin, [[Monero]], Vertcoin and Bitcoin Gold, and credited the user with a "Salad Balance" that could be redeemed in an in-app storefront for [[Steam (service)|Steam]] games, [[Discord]] Nitro, gift cards and [[downloadable content]].<ref name="dallas" /> Salad described the model as "computesharing" and called its users "Chefs" and its community the "Salad Kitchen".<ref name="seriesa" /><ref name="techradar" />
+
+In May 2021 ''[[Tom's Hardware]]'' and ''[[TechRadar]]'' reported that Salad, then with more than 250,000 enrolled users and a claimed peak of over 30 [[FLOPS|petaFLOPS]], said its aggregate processing power exceeded that of the world's ninth-fastest [[supercomputer]] and that it had distributed about US$500,000 in rewards over the preceding three months.<ref name="toms" /><ref name="techradar" /> ''Tom's Hardware'' estimated that users received roughly one sixth of the mining revenue their hardware generated, and Miles said the company intended to expand "beyond blockchain mining" into AI, rendering and medical-research workloads.<ref name="toms" /> In September 2021 Salad entered a multi-year partnership with Esposure, a Dallas-based [[esports]] education company.<ref name="dallas" />
+
+=== Series A and pivot to cloud computing (2022–2023) ===
+In April 2022 Salad announced a US$17 million [[Series A round]] co-led by Left Lane Capital and Origin Ventures, with participation from Kickstart Seed Fund, Royal Street Ventures and Carthona Capital. At the time the company reported one million downloads, nearly 900,000 registered users, about 30,000 daily active nodes in 188 countries and roughly 8,000 cumulative years of processing uptime, most of it spent mining Ethereum. [[Parsec (software)|Parsec]] co-founder Benjy Boxer joined the board, and the company said it planned to grow from 20 to 70 employees to build out its SaladCloud enterprise platform.<ref name="seriesa" /><ref name="dcn" />
+
+Ethereum's September 2022 transition to [[proof of stake]] ended GPU mining on that network, which had been the application's principal workload.<ref name="seriesa" /> Four months later, in January 2023, Salad launched the Salad Container Engine, described in its announcement as the "world's first fully managed container service on crowdsourced infrastructure", allowing developers to deploy [[Docker (software)|Docker]] containers across tens of thousands of gaming PCs through a web portal.<ref name="sce-pr" /> ''SDxCentral'' reported that the platform ran containers inside [[Windows Subsystem for Linux]] virtual machines on participants' computers and targeted workloads such as AI inference, rendering, simulation and [[web scraping]].<ref name="sdx" />
+
+=== Growth as a GPU cloud (2024–2025) ===
+In May 2024 Salad published a case study with the image-generation platform [[Civitai]], which it said was serving more than 10 million images per day on over 600 consumer GPUs through SaladCloud.<ref name="civitai" /> In September 2024 the company cut its GPU prices, listing an [[GeForce 40 series|RTX 4090]] at US$0.18 per hour and an RTX 3090 at US$0.10 per hour, and said more than 450,000 GPUs had contributed to the network across 190 countries.<ref name="pricedrop" /> In February 2025 Salad said it was the first cloud provider to offer Nvidia's [[GeForce 50 series|RTX 5090 and 5080]] GPUs,<ref name="blog5090" /> and in March 2025 it launched a Transcription API.<ref name="transcription-pr" />
+
+=== Decentralised-infrastructure integrations (2026) ===
+On 13 January 2026 Salad and Golem Network, a decentralised computing protocol launched on Ethereum in 2016, announced a partnership to test running Salad's customer workloads, payments and rewards on Golem's infrastructure.<ref name="ccn-golem" /><ref name="hackernoon-golem" /><ref name="theblock" /> On 20 March 2026 Salad published a proposal (RNP-023) to become an exclusive subnet of the Render Network, migrating its payments and Chef rewards to the RENDER token rather than launching a token of its own.<ref name="blog-render-proposal" /><ref name="bankless" /> The proposal, co-authored with the Render Foundation, stated that Salad had about 60,000 daily active GPUs across more than 180 countries and set out three milestones: RENDER rewards for Chefs, RENDER payments by customers, and full migration to Render's burn-and-mint model.<ref name="rnp023" /> The Render community approved the proposal on 7 April 2026,<ref name="rnp-approved" /> and Salad reported in July 2026 that the first two milestones were live, with the full migration due within a year of approval.<ref name="blog-milestones" /><ref name="rnp023" />
+
+== Products and services ==
+
+=== Salad desktop application ===
+The Salad application for Windows is the supply side of the network. Users ("Chefs") choose which resources to share and the application runs workloads when the machine is idle. Workloads fall into three categories: blockchain mining, containerised compute jobs and bandwidth sharing.<ref name="bandwidth" /> Earnings accrue to a Salad Balance that can be redeemed in the Salad Storefront for games, subscriptions, gift cards and other items, or, since the 2026 Render Network integration, taken as RENDER tokens withdrawn to a self-custody wallet.<ref name="dallas" /><ref name="rnp-approved" /> Because the application bundles publicly available mining libraries, [[antivirus software]] frequently flags it; Salad describes these detections as [[false positive]]s and publishes whitelisting guides.<ref name="virus" />
+
+=== SaladCloud ===
+SaladCloud is the demand-side platform through which businesses rent the network's hardware, billed per second of runtime.<ref name="company" /> Its main components are:
+
+* '''Salad Container Engine (SCE)''' – a managed [[container orchestration]] service launched in 2023. Developers define a container group, hardware requirements and replica count, and Salad schedules the containers across nodes. Images can be pulled from [[Docker, Inc.|Docker Hub]] or private registries, and the service exposes a web portal, a [[REST]] API and a [[Kubernetes]] Virtual Kubelet integration.<ref name="sdx" /><ref name="sce-pr" /><ref name="company" />
+* '''Salad Gateway Service (SGS)''' – a [[proxy server|proxy]] service that routes customer traffic through the residential [[IP address]]es of participating nodes, with location-based targeting, sticky sessions and load balancing. Salad's documentation names [[Virtual private network|VPN]] operators and other customers needing distributed residential IP infrastructure as the target market.<ref name="sgs-docs" /> On the Chef side this is presented as "bandwidth sharing", which Salad says is used to deliver video content for streaming platforms over anonymised connections.<ref name="bandwidth" />
+* '''Transcription API''' – launched in March 2025, a [[speech recognition|speech-to-text]] service that Salad said achieved a 95.1% word accuracy rate in English at US$0.16 per audio hour, with translation and summarisation features in seven languages.<ref name="transcription-pr" />
+* '''AI Gateway''', '''Private AI Cloud''' and '''Salad Dedicated''' – respectively an [[OpenAI]]-compatible [[large language model|LLM]] endpoint, a private deployment option, and reserved [[bare-metal server|bare-metal]] or [[virtual machine]] capacity, listed on the company website alongside pre-built "Recipes" for popular open models.<ref name="company" /><ref name="homepage" />
+
+Pricing is organised in priority tiers from "Batch" to "High", with lower tiers offering cheaper but more interruptible capacity.<ref name="pricedrop" /> The company also markets "Decentralization-as-a-Service" for [[Web3]] projects wishing to run geographically distributed validator or infrastructure nodes.<ref name="cbi" />
+
+== Technology and network ==
+Unlike conventional cloud providers, SaladCloud runs on hardware it does not own: primarily consumer gaming PCs with [[Nvidia]] [[GeForce]] GPUs, supplemented by datacenter GPUs contributed by partners.<ref name="transcription-pr" /><ref name="pricedrop" /> On Windows hosts, workloads run inside a [[Linux]] virtual machine under Windows Subsystem for Linux that executes Salad's own Linux build, which also tracks resource consumption, node health and fraudulent behaviour.<ref name="sdx" /> Because any individual node may go offline when its owner starts using the machine, the platform is designed around redundancy and replica scheduling rather than guaranteed uptime for a single node, and Salad positions it for batch and inference workloads rather than latency-sensitive or stateful services.<ref name="sdx" />
+
+The company has reported its scale using several measures. Cumulatively, it says more than 450,000 GPUs have contributed compute since 2018 and that nodes have been active in over 190 countries.<ref name="company" /><ref name="pricedrop" /> Figures for concurrent activity have been reported on differing bases: about 30,000 daily active nodes in April 2022,<ref name="seriesa" /> more than 60,000 GPUs in 2025 and in the March 2026 Render Network proposal,<ref name="rnp023" /><ref name="hackernoon-sogni" /> and "16,000+" daily active GPUs on the company's website in October 2026.<ref name="homepage" /> Salad's cost advantage comes from paying consumer hardware owners in rewards at rates well below datacenter GPU pricing; the company has claimed savings of up to 90% against [[hyperscale computing|hyperscalers]].<ref name="pricedrop" /><ref name="homepage" />
+
+Salad has published benchmarks comparing consumer GPUs with datacenter accelerators for inference. In its Civitai case study it reported an RTX 3060 on SaladCloud generating about 5,244 [[Stable Diffusion]] images per US dollar against about 300 per dollar on an [[Amazon Web Services|AWS]] [[Nvidia A100|A100]] instance.<ref name="civitai" /> In an earlier announcement it claimed ten times more [[BERT (language model)|BERT]] inferences per dollar than AWS.<ref name="sce-pr" />
+
+=== Security ===
+Salad states that each workload runs in an [[Open Container Initiative|OCI]]-compatible container inside a Linux virtual machine partitioned from the host by a [[hypervisor]], that container images, environment variables and traffic are encrypted in transit and at rest, and that nodes are admitted to workloads according to a trust rating, with host-intrusion detection terminating an environment if the host owner attempts to access it.<ref name="security" /> The company holds a [[System and Organization Controls|SOC 2]] Type I attestation audited by Prescient Assurance and publishes its reports through a trust centre.<ref name="security" />
+
+== Business model and customers ==
+Salad earns the difference between what customers pay for compute, bandwidth or API usage and what it pays out to Chefs. In the mining era the margin was taken on mining proceeds; ''Tom's Hardware'' estimated in 2021 that roughly one sixth of mining revenue flowed back to users.<ref name="toms" /> Since the pivot, revenue comes from per-second billing of SaladCloud services.<ref name="company" /> The company stated that it had paid out more than US$7 million to GPU owners.<ref name="company" /> Salad has not published revenue figures; the Render Network proposal projected about US$4.3 million of on-network revenue in the first year after integration.<ref name="rnp023" />
+
+Under the 2026 Render Network integration, customer payments and Chef rewards are to settle in RENDER tokens. RNP-023 specifies that for Container Engine revenue 60% is burned, 35% goes to Salad as operator and 5% to the Render Foundation, with a 35/60/5 split for Gateway Service revenue. The Render Foundation agreed to provide Salad a warrant for one million RENDER and a US$1 million [[Simple agreement for future equity|SAFE]] investment at a US$90 million valuation cap.<ref name="rnp023" />
+
+Publicly named customers include Civitai (AI image generation),<ref name="civitai" /> Sogni (AI art generation, which reported growing from 3,500 to more than 340,000 users in 90 days on SaladCloud),<ref name="sogni" /> Undetectable.ai (LLM inference),<ref name="hackernoon-golem" /> Klyne (AI drug discovery), Blend, Pareto and Datasembly.<ref name="homepage" /> Salad has described its customer base as ranging from AI start-ups to [[Fortune 500]] companies.<ref name="hackernoon-golem" />
+
+=== Chef rewards ===
+Participants are paid in Salad Balance, a US-dollar-denominated credit, with earning rates that vary by GPU model and priority tier and that the company adjusts periodically; in September 2026 it raised rates for RTX 5090 and 4090 cards while lowering them for fifteen other GPU classes.<ref name="blog-rates" /> Balance is redeemed through the Salad Storefront or, since 2026, converted to RENDER.<ref name="rnp-approved" /> The company has run seasonal bonus programmes and charitable-giving options for Chefs.<ref name="dallas" />
+
+== Reception ==
+Coverage of Salad's early mining product was mixed. ''Tom's Hardware''{{'}}s 2021 report on the company's supercomputer-scale claims noted reader scepticism about the share of mining proceeds returned to users and about electricity costs borne by participants.<ref name="toms" /> On the consumer-review site [[Trustpilot]], Salad holds a rating of about 4.2 out of 5 from more than 2,600 reviews; reviewers commonly praise the ease of setup and the choice of rewards, while the most frequent complaints concern low earnings relative to electricity costs, fees, storefront markups and difficulties withdrawing balances.<ref name="trustpilot" /> Antivirus false positives triggered by the bundled mining libraries have been a recurring support issue.<ref name="virus" />
+
+The residential-proxy nature of the Salad Gateway Service places the company in a product category, residential IP networks, that is often scrutinised because end users' connections carry third-party traffic; Salad's documentation discloses that bandwidth sharing may consume ISP data allowances and can lead to participants' IP addresses being temporarily blocked by streaming services.<ref name="bandwidth" />
+
+As a cloud provider, Salad has been covered mainly through its pricing. ''SDxCentral'' described the Container Engine in 2023 as a decentralised alternative to hyperscaler compute at "a fraction" of the cost,<ref name="sdx" /> and trade and cryptocurrency press reported on the 2026 Golem and Render Network integrations as a test of whether a Web2 GPU marketplace could move onto decentralised payment rails.<ref name="ccn-golem" /><ref name="bankless" /> The model has inherent limits: consumer GPUs have less memory and no high-speed interconnect, so the network is marketed for inference, rendering and batch jobs rather than for training large models, and node churn makes it less suited to latency-sensitive services.<ref name="sdx" />
+
+== Corporate affairs ==
+Salad Technologies, Inc. is a privately held company registered in Salt Lake City, Utah.<ref name="cbi" /> It has no central office; the company describes itself as remote-first and "built by a distributed team".<ref name="company" /><ref name="homepage" /> Press releases have carried Salt Lake City datelines in 2023 and 2025 and an [[Austin, Texas]] dateline in 2024.<ref name="sce-pr" /><ref name="transcription-pr" /><ref name="pricedrop" />
+
+Bob Miles is the founder and chief executive officer,<ref name="seriesa" /> and Kyle Dodson is chief technology officer.<ref name="ccn-golem" /> The company said in 2022 that it employed about 20 people and intended to grow to 70.<ref name="seriesa" />
+
+=== Funding ===
+{| class="wikitable"
+! Date !! Round !! Amount !! Investors
+|-
+| 2018 || Seed || Undisclosed || Kickstart Seed Fund, Royal Street Ventures<ref name="company" />
+|-
+| April 2022 || Series A || US$17 million || Left Lane Capital and Origin Ventures (co-leads); Kickstart Seed Fund, Royal Street Ventures, Carthona Capital<ref name="seriesa" />
+|-
+| {{circa|2024}} || Debt || US$7.28 million || Undisclosed<ref name="cbi" />
+|-
+| 2026 || SAFE and warrant || US$1 million SAFE (US$90 million cap) and 1 million RENDER warrant || Render Foundation, under RNP-023<ref name="rnp023" />
+|}
+
+CB Insights lists total funding of about US$27.5 million.<ref name="cbi" /> Parsec co-founder Benjy Boxer joined the board of directors in 2022.<ref name="seriesa" />
+
+== See also ==
+* [[Volunteer computing]]
+* [[BOINC]]
+* [[Golem (cryptocurrency)]]
+* [[Render (cryptocurrency)]]
+
+== References ==
+{{reflist|refs=
+<ref name="company">{{cite web |title=Company |url=https://salad.com/company |website=Salad Technologies |access-date=5 October 2026}}</ref>
+<ref name="seriesa">{{cite press release |title=Salad Raises $17 Million Series A Funding Round to Pioneer Affordable Decentralized Cloud Computing Services |url=https://efactory.missouristate.edu/blog/2022/04/20/salad-funding-round/ |publisher=Salad Technologies, republished by Missouri State University eFactory |date=20 April 2022 |access-date=5 October 2026}}</ref>
+<ref name="sdx">{{cite web |title=Salad Decentralizes HPC Networks |url=https://www.sdxcentral.com/analysis/salad-decentralizes-hpc-networks/ |website=SDxCentral |date=27 January 2023 |access-date=5 October 2026}}</ref>
+<ref name="sce-pr">{{cite press release |title=Salad Launches World's First Fully Managed Container Service on Crowdsourced Infrastructure |url=https://www.newswire.com/news/salad-launches-worlds-first-fully-managed-container-service-on-21933183 |publisher=Salad Technologies via Newswire |location=Salt Lake City |date=19 January 2023 |access-date=5 October 2026}}</ref>
+<ref name="toms">{{cite news |last=Klotz |first=Aaron |title=Salad Builds Mining Supercomputer by Using Gamers' PCs |url=https://www.tomshardware.com/news/salad-9th-fastest-supercomputer |work=Tom's Hardware |date=6 May 2021 |access-date=5 October 2026}}</ref>
+<ref name="dallas">{{cite news |title=Dallas' Esposure Teams Up with Cryptomining Startup Salad to Help Gamers Earn Rewards By Computesharing |url=https://dallasinnovates.com/dallas-esposure-teams-up-with-cryptomining-firm-salad-to-help-gamers-earn-rewards-by-computesharing/ |work=Dallas Innovates |date=29 September 2021 |access-date=5 October 2026}}</ref>
+<ref name="civitai">{{cite web |title=Civitai powers 10 Million AI images per day with Salad's distributed cloud |url=https://blog.salad.com/civitai-salad/ |website=SaladCloud Blog |publisher=Salad Technologies |date=16 May 2024 |access-date=5 October 2026}}</ref>
+<ref name="sogni">{{cite web |title=How Sogni Leveraged Salad's Distributed GPU Network |url=https://blog.salad.com/sogni-salad-gpu-scaling-340k-users/ |website=SaladCloud Blog |publisher=Salad Technologies |date=19 June 2025 |access-date=5 October 2026}}</ref>
+<ref name="transcription-pr">{{cite press release |title=Salad Disrupts AI Transcription Market: Highest Accuracy at the Lowest Cost |url=https://www.globenewswire.com/news-release/2025/03/31/3052420/0/en/Salad-Disrupts-AI-Transcription-Market-Highest-Accuracy-at-the-Lowest-Cost.html |publisher=Salad Technologies via GlobeNewswire |location=Salt Lake City |date=31 March 2025 |access-date=5 October 2026}}</ref>
+<ref name="pricedrop">{{cite press release |title=Salad Drops GPU Prices to Reclaim Title of Lowest-Priced GPU Cloud |url=https://finance.yahoo.com/news/salad-drops-gpu-prices-reclaim-143000652.html |publisher=Salad Technologies via Yahoo Finance |location=Austin, Texas |date=20 September 2024 |access-date=5 October 2026}}</ref>
+<ref name="ccn-golem">{{cite news |title=Salad.com and Golem Network Partner To Bridge Web2 and Decentralized Computing |url=https://tech.yahoo.com/computing/articles/salad-com-golem-network-partner-130215849.html |work=CCN |via=Yahoo Tech |date=13 January 2026 |access-date=5 October 2026}}</ref>
+<ref name="hackernoon-golem">{{cite web |last=Pandey |first=Ishan |title=How Golem Network Could Transform Salad's $200M GPU Cloud Business Model |url=https://hackernoon.com/how-golem-network-could-transform-salads-$200m-gpu-cloud-business-model |website=HackerNoon |date=13 January 2026 |access-date=5 October 2026}}</ref>
+<ref name="blog-render-proposal">{{cite web |title=Salad Proposes Integration with the Render Network |url=https://blog.salad.com/salad-integration-render-network/ |website=SaladCloud Blog |publisher=Salad Technologies |date=20 March 2026 |access-date=5 October 2026}}</ref>
+<ref name="rnp-approved">{{cite web |title=RNP-023 Approved: Salad Is Joining the Render Network |url=https://blog.salad.com/salad-joins-render-network/ |website=SaladCloud Blog |publisher=Salad Technologies |date=7 April 2026 |access-date=5 October 2026}}</ref>
+<ref name="rnp023">{{cite web |author=Salad Technologies |author2=Render Foundation |title=RNP-023: Proposal for the Salad Network to migrate to RENDER |url=https://github.com/rendernetwork/RNPs/blob/main/RNP-023.md |website=Render Network Proposals |via=GitHub |date=26 March 2026 |access-date=5 October 2026}}</ref>
+<ref name="bankless">{{cite news |title=Render Coin Eyes Breakout as Salad GPU Subnet Vote Looms |url=https://www.banklesstimes.com/articles/2026/03/21/render-coin-eyes-breakout-as-salad-gpu-subnet-vote-looms/ |work=BanklessTimes |date=21 March 2026 |access-date=5 October 2026}}</ref>
+<ref name="sgs-docs">{{cite web |title=Salad Gateway Service – Introduction |url=https://docs.salad.com/products/sgs/introduction |website=SaladCloud Documentation |publisher=Salad Technologies |access-date=5 October 2026}}</ref>
+<ref name="bandwidth">{{cite web |title=What is Bandwidth sharing? |url=https://support.salad.com/article/253-what-is-bandwidth-sharing |website=Salad Support |publisher=Salad Technologies |access-date=5 October 2026}}</ref>
+<ref name="virus">{{cite web |title=Is Salad a virus? |url=https://support.salad.com/article/205-is-salad-a-virus |website=Salad Support |publisher=Salad Technologies |access-date=5 October 2026}}</ref>
+<ref name="trustpilot">{{cite web |title=Salad reviews |url=https://www.trustpilot.com/review/salad.com |website=Trustpilot |access-date=5 October 2026}}</ref>
+<ref name="cbi">{{cite web |title=Salad Technologies |url=https://www.cbinsights.com/company/salad-technologies |website=CB Insights |access-date=5 October 2026}}</ref>
+<ref name="blog5090">{{cite web |title=SaladCloud becomes the first to offer NVIDIA RTX 5090/5080s |url=https://blog.salad.com/ |website=SaladCloud Blog |publisher=Salad Technologies |date=28 February 2025 |access-date=5 October 2026}}</ref>
+<ref name="homepage">{{cite web |title=Salad — Orchestration for distributed infrastructure and the world's idle GPUs |url=https://salad.com/ |website=Salad Technologies |access-date=5 October 2026}}</ref>
+<ref name="blog-milestones">{{cite web |title=Salad x Render Network: Milestones 1 and 2 Are Live |url=https://blog.salad.com/salad-x-render-network-milestones-1-and-2-are-live/ |website=SaladCloud Blog |publisher=Salad Technologies |date=3 July 2026 |access-date=5 October 2026}}</ref>
+<ref name="blog-rates">{{cite web |title=Earning Rate Changes: September 12 |url=https://blog.salad.com/ |website=SaladCloud Blog |publisher=Salad Technologies |date=4 September 2026 |access-date=5 October 2026}}</ref>
+<ref name="dcn">{{cite web |title=Episode 140: Bob Miles, Co-Founder, Salad Technologies, Salt Lake City, Utah |url=https://www.disruptiveceonation.com/episode-140-bob-miles-co-founder-salad-technologies-salt-lake-city-utah/ |website=Disruptive CEO Nation |type=Podcast show notes |date=13 April 2022 |access-date=5 October 2026}}</ref>
+<ref name="techradar">{{cite news |last=Sharma |first=Mayank |title=PC gamers invited to build the world's largest supercomputer |url=https://www.techradar.com/news/pc-gamers-invited-to-build-the-worlds-largest-supercomputer |work=TechRadar |date=6 May 2021 |access-date=5 October 2026}}</ref>
+<ref name="theblock">{{cite press release |title=Salad.com and Golem Network Partner to Integrate Web2 Workloads with Decentralized Infrastructure |url=https://www.theblock.co/post/385378/salad-com-and-golem-network-partner-to-integrate-web2-workloads-with-decentralized-infrastructure |publisher=Golem Network and Salad Technologies via Chainwire |via=The Block |location=Zug, Switzerland |date=13 January 2026 |access-date=5 October 2026}}</ref>
+<ref name="security">{{cite web |title=Security |url=https://salad.com/security/ |website=Salad Technologies |access-date=5 October 2026}} See also {{cite web |title=Salad Trust Center |url=https://trust.salad.com/ |access-date=5 October 2026}}</ref>
+<ref name="hackernoon-sogni">{{cite web |last=Pandey |first=Ishan |title=How to Earn $350 a Month From Your GPU With Sogni and Salad |url=https://hackernoon.com/how-to-earn-$350-a-month-from-your-gpu-with-sogni-and-salad |website=HackerNoon |date=29 April 2025 |access-date=5 October 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://salad.com}}
+* [https://blog.salad.com SaladCloud Blog]
+* [https://docs.salad.com SaladCloud Documentation]
+
+[[:Category:Cloud computing providers]]
+[[:Category:Distributed computing projects]]
+[[:Category:Companies based in Salt Lake City]]
+[[:Category:American companies established in 2018]]
+[[:Category:Technology companies established in 2018]]
+[[:Category:Privately held companies based in Utah]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

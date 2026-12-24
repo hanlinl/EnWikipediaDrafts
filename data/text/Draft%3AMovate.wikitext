@@ -1,0 +1,83 @@
+{{AfC submission|d|ai|u=Gourav Kumar Raut|ns=118|decliner=Sulfurboy|declinets=20261223211334|reason2=corp|ts=20261223210918}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Gourav Kumar Raut|ns=118|decliner=ChrysGalley|declinets=20261223191902|small=yes|ts=20261223182300}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (an AI assistant) to write the first draft and to find sources. I then edited the wording, corrected errors, added sources, and checked every statement against the cited references myself. Since the last review, I added independent coverage from The Economic Times (2016 and 2018) and have asked the previous reviewer for guidance on my talk page.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Gourav Kumar Raut|Gourav Kumar Raut]] ([[User talk:Gourav Kumar Raut|talk]]) 21:09, 23 December 2026 (UTC)}}
+
+{{AfC comment|1=This lacks corporate depth, according to the guideline: [[WP:NCORP]]. In particular look at the examples of [[WP:ORGTRIV]] and the list of sources used in this draft - they are overwhelmingly M&A, funding and similar routine business dealings, and not so much independent sourcing on the internal corporate structure of the company. Relatively few companies are able to get through this hurdle. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 19:19, 23 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (an AI assistant) to write the first draft and to find sources. I then edited the wording, corrected errors, added sources, and checked every statement against the cited references myself.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Gourav Kumar Raut|Gourav Kumar Raut]] ([[User talk:Gourav Kumar Raut|talk]]) 18:23, 23 December 2026 (UTC)}}
+
+----
+{{Short description|American IT and customer experience services company}}
+{{Draft topics|software|business-and-economics|technology}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = Movate
+| former_name = CSS Corp
+| type = [[Privately held company|Private]]
+| industry = [[Information technology]] services, [[customer experience]] services
+| founded = {{start date|1996}}
+| key_people = Sunil Mittal (CEO)
+| owner = [[Capital Square Partners]] (controlling stake)
+| website = {{URL|https://www.movate.com}}
+}}
+
+'''Movate''' (formerly '''CSS Corp''') is an American information technology and [[customer experience]] (CX) services company headquartered in [[Plano, Texas]]. It was founded in 1996. Movate provides technical support, IT infrastructure, digital engineering and outsourced customer support services, with major delivery operations in the United States, India and the Philippines.<ref name="mergr-prescience" /><ref name="ps2013" /> It was known as CSS Corp until September 2022, when it adopted the Movate name.<ref name="peoplematters2022" /> A controlling stake in the company is held by [[Singapore]]-based private equity firm [[Capital Square Partners]].<ref name="peoplematters2022" />
+
+== History ==
+=== CSS Corp (1996–2022) ===
+The company was founded in 1996 as CSS Corp, a technology support services firm based in [[Silicon Valley]].<ref name="law360" /> In June 2013, Swiss investment firm [[Partners Group]] acquired a majority stake in CSS Corp in a transaction valued at US$270 million.<ref name="law360" /><ref name="ps2013" /> At the time, the company had service delivery centres in 13 locations, including India, the United States, the Philippines, Poland, Mauritius, Costa Rica and China, and offered technical support, cloud enablement and remote infrastructure management services.<ref name="ps2013" /><ref name="middlemarket2013" />
+
+The 2013 deal was the biggest private equity buyout India's IT outsourcing industry had seen, according to AVCJ, and it gave SAIF Partners, Goldman Sachs and Sierra Ventures their exit.<ref name="avcj2013" /> Capital Square Partners invested in the 2013 deal too, alongside Partners Group.<ref name="bs2014" />
+
+In 2016, ''[[The Economic Times]]'' reported that Partners Group had begun talks to sell CSS Corp at a valuation of $400–450 million, with [[Infosys]] and [[Tata Consultancy Services]] among the companies approached and Avendus Capital managing the process.<ref name="et2016" />
+In 2018, ''[[The Economic Times]]'' published a feature examining the company's business turnaround.<ref name="et2018" />
+
+In February 2021, Capital Square Partners acquired a controlling stake in CSS Corp, with the American customer experience company [[Startek]] taking an indirect interest of about 26%.<ref name="startek2021" /><ref name="spglobal2021" />
+
+In March 2022, CSS Corp acquired the OnDemand business unit of San Francisco-based Directly, including its "GigCX" services platform, which provided customer support through a network of freelance experts.<ref name="middlemarket2022" /><ref name="bowen" /> At the time of that acquisition, CSS Corp was a portfolio company of Capital Square Partners.<ref name="bowen" />
+
+=== Movate (2022–present) ===
+On 21 September 2022, CSS Corp announced that it had rebranded as Movate, a name formed by combining the words "momentum" and "innovate".<ref name="peoplematters2022" /><ref name="kmworld" />
+
+Movate bought TSD Global in October 2023. TSD handles outsourced sales and customer support, and it had more than 1,000 people across the United States, the Philippines and South Africa.<ref name="dallas2023" /><ref name="cliffordchance" />
+
+In 2025, the company made two further acquisitions: Prescience Decision Solutions, a [[Bangalore]]-based data science and artificial intelligence firm, in May,<ref name="canlawyer" /> and Solomo, a [[Fort Worth, Texas|Fort Worth]]-based [[Salesforce]] and AI consulting firm specialising in healthcare, in December.<ref name="dallas2025" />
+
+== Operations ==
+Movate's services include technical and customer support, cloud enablement and remote infrastructure management.<ref name="ps2013" /> Through the Directly OnDemand acquisition, it also operates a freelance "gig expert" support model.<ref name="middlemarket2022" />
+
+== Ownership ==
+Partners Group acquired a majority stake in CSS Corp in 2013.<ref name="law360" /> Capital Square Partners acquired a controlling stake in February 2021.<ref name="startek2021" />
+
+== References ==
+{{reflist|refs=
+<ref name="law360">{{cite news |last=Weinmann |first=Karlee |title=Partners Group Spends $270M For Big Stake In IT Servicer |url=https://www.law360.com/articles/452806 |work=[[Law360]] |date=25 June 2013 |access-date=20 December 2026}}</ref>
+<ref name="ps2013">{{cite web |last=McCann |first=Bailey |title=Sector Focus: Partners Group Takes Controlling Stake In CSS Corp for $270m – Eyes Emerging Markets |url=https://www.opalesque.com/private-equity-strategies/69/sector-focus-partners-group-takes-controlling-stake-in.html |work=Private Equity Strategies |publisher=Opalesque |date=23 July 2013 |access-date=20 December 2026}}</ref>
+<ref name="middlemarket2013">{{cite web |title=Partners Group buys stake in CSS |url=https://www.themiddlemarket.com/news/partners-group-buys-stake-in-css |work=The Middle Market |date=June 2013 |access-date=20 December 2026}}</ref>
+<ref name="middlemarket2022">{{cite web |title=CSS purchases Directly's OnDemand business |url=https://www.themiddlemarket.com/latest-news/css-purchases-directlys-ondemand-business |work=The Middle Market |date=March 2022 |access-date=20 December 2026}}</ref>
+<ref name="bowen">{{cite web |title=Directly OnDemand Business Acquired by CSS Corp |url=https://boweninc.com/transaction/directly-ondemand/ |publisher=Bowen |date=30 March 2022 |access-date=20 December 2026}}</ref>
+<ref name="peoplematters2022">{{cite news |last=Sharma |first=Mamta |title=CSS Corp rebrands to Movate to signal its transformation |url=https://www.peoplematters.in/news/technology/css-corp-rebrands-to-movate-to-signal-its-transformation-35359 |work=People Matters |date=21 September 2022 |access-date=20 December 2026}}</ref>
+<ref name="kmworld">{{cite web |title=CSS Corp rebrands as Movate to reflect its commitment to innovation |url=https://www.kmworld.com/Articles/News/News/CSS-Corp-rebrands-as-Movate-to-reflect-its-commitment-to-innovation-155198.aspx |work=KMWorld |date=September 2022 |access-date=20 December 2026}}</ref>
+<ref name="dallas2023">{{cite news |title=Plano-Based Movate Acquires TSD Global, Increasing Philippines Imprint and Expanding into South Africa |url=https://dallasinnovates.com/plano-based-movate-acquires-tsd-global-increasing-philippines-imprint-and-expanding-into-south-africa/ |work=Dallas Innovates |date=5 October 2023 |access-date=20 December 2026}}</ref>
+<ref name="cliffordchance">{{cite web |title=Clifford Chance advises Capital Square Partners and Movate on acquisition of TSD Global |url=https://www.cliffordchance.com/news/news/2023/10/clifford-chance-advises-capital-square-partners-and-movate-on-acquisition-of-tsd-global.html |publisher=[[Clifford Chance]] |date=12 October 2023 |access-date=20 December 2026}}</ref>
+<ref name="canlawyer">{{cite web |title=Movate acquires Prescience |url=https://www.canadianlawyermag.com/cl-plus/deals/2998 |work=Canadian Lawyer |date=May 2025 |access-date=20 December 2026}}</ref>
+<ref name="dallas2025">{{cite news |title=Plano-Based Movate Acquires Fort Worth's Solomo to Boost Salesforce and AI Healthcare Capabilities |url=https://dallasinnovates.com/plano-based-movate-acquires-fort-worths-solomo-to-boost-salesforce-and-ai-healthcare-capabilities/ |work=Dallas Innovates |date=December 2025 |access-date=20 December 2026}}</ref>
+<ref name="mergr-prescience">{{cite web |title=Movate Acquires Prescience |url=https://mergr.com/transaction/movate-acquires-prescience |publisher=Mergr |access-date=20 December 2026}}</ref>
+<ref name="avcj2013">{{cite news |title=Partners Group buys majority stake in India's CSS Corp – Update |url=https://www.avcj.com/avcj/news/56226/partners-group-buys-majority-stake-in-india-s-css-corp-update |work=AVCJ |date=June 2013 |access-date=23 December 2026}}</ref>
+<ref name="bs2014">{{cite news |title=Capital Square Partners to raise its first PE fund |url=https://www.business-standard.com/article/companies/capital-square-partners-to-raise-its-first-pe-fund-114040700742_1.html |work=[[Business Standard]] |date=7 April 2014 |access-date=23 December 2026}}</ref>
+<ref name="spglobal2021">{{cite news |title=Startek makes minority investment in IT services provider CSS |url=https://www.spglobal.com/marketintelligence/en/news-insights/latest-news-headlines/startek-makes-minority-investment-in-it-services-provider-css-62879221 |work=S&P Global Market Intelligence |date=25 February 2021 |access-date=23 December 2026}}</ref>
+<ref name="startek2021">{{cite web |title=Startek, Inc. Form 10-Q, quarter ended 30 September 2021 – Note: CSS Corp LP |url=https://www.sec.gov/Archives/edgar/data/1031029/000143774921024914/R21.htm |publisher=U.S. Securities and Exchange Commission |date=2021 |access-date=23 December 2026}}</ref>
+<ref name="et2016">{{cite news |title=Swiss PE fund Partners Group in talks with Infosys, TCS to sell CSS Corp at a valuation of $400-450 million |url=https://economictimes.indiatimes.com/tech/ites/swiss-pe-fund-partners-group-in-talks-with-infosys-tcs-to-sell-css-corp-at-a-valuation-of-400-450-million/articleshow/51705874.cms |work=[[The Economic Times]] |date=April 2016 |access-date=24 December 2026}}</ref>
+<ref name="et2018">{{cite news |title=Revealed: The secret behind CSS Corp's turnaround |url=https://economictimes.indiatimes.com/tech/ites/revealed-the-secret-behind-css-corps-turnaround/articleshow/62695462.cms |work=[[The Economic Times]] |date=2018 |access-date=24 December 2026 |url-access=subscription}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://www.movate.com}}
+
+[[:Category:Information technology companies of the United States]]
+[[:Category:Companies based in Plano, Texas]]
+[[:Category:Technology companies established in 1996]]
+[[:Category:Outsourcing companies]]
+[[:Category:Customer experience]]

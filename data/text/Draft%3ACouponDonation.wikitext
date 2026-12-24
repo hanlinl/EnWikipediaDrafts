@@ -1,0 +1,57 @@
+{{AfC submission|d|corp|u=Marssales|ns=118|decliner=EndTheWikiEditor|declinets=20261115025801|ts=20261108142217}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Marssales|ns=118|decliner=Kisseran|declinets=20261107191018|small=yes|ts=20261107180910}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Marssales|ns=118|decliner=DoubleGrazing|declinets=20261107140452|small=yes|ts=20261107140328}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://share.google/aimode/QqXd1RBXvN3hRvqhN</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Marssales|Marssales]] ([[User talk:Marssales|talk]]) 14:03, 7 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Marssales|Marssales]] ([[User talk:Marssales|talk]]) 19:40, 6 November 2026 (UTC)}}
+
+----
+
+{{Short description|Digital charitable giving platform}}
+{{Draft topics|software|business-and-economics|technology}}
+{{AfC topic|other}}
+
+{{Infobox company
+| name               = CouponDonation
+
+| type               = Private
+| industry           = [[Financial technology]], [[Philanthropy]]
+| founded            = December 19, 2025
+
+| founder          = {{Plainlist|
+* Harshit Agrawal
+}}
+| products           = Smart Vouchers, ESG impact-tracking dashboards
+
+| website          = {{URL|https://coupondonation.com/}}
+}}
+
+'''CouponDonation''' is a [[financial technology]] and [[philanthropy|philanthropic]] infrastructure platform founded by Harshit Agrawalc.<ref name="EntrepreneurStories" /><ref name="HindustanWires" /> Designed to provide verifiable tracking for charitable donations, the platform converts donated funds into digital vouchers restricted to pre-approved essential goods and verified retail partners.<ref name="EntrepreneurStories" /><ref name="HindustanWires" />
+
+== History ==
+CouponDonation was established following six years of research and structural analysis of the philanthropic sector by its founder, cybersecurity architect Harshit Agrawal.<ref name="EntrepreneurStories" /><ref name="HindustanWires" /> Applying principles from [[zero trust security model|zero-trust security architecture]], he sought to address opacity and fund misallocation in traditional charitable giving and [[crowdfunding]] platforms.<ref name="EntrepreneurStories" /><ref name="HindustanWires" />
+
+== Platform and technology ==
+Rather than transferring cash directly to beneficiaries or intermediary organizations, CouponDonation utilizes API-locked "Smart Vouchers".<ref name="EntrepreneurStories" /><ref name="HindustanWires" /> Functioning similarly to programmable [[Electronic Benefit Transfer]] (EBT) instruments, each voucher is restricted to specific [[Stock keeping unit|Stock Keeping Units]] (SKUs) representing essential items such as groceries, medicine, hygiene products, and school supplies.<ref name="EntrepreneurStories" /><ref name="HindustanWires" />
+
+The transaction workflow operates in four stages:<ref name="EntrepreneurStories" />
+* '''Pledge:''' A donor contributes funds to a specific cause or beneficiary.<ref name="EntrepreneurStories" />
+* '''Minting:''' The platform converts the pledged amount into a SKU-restricted digital voucher.
+* '''Redemption:''' The beneficiary redeems the voucher at a participating retailer's [[point of sale]] system (such as [[Walmart]] or [[DoorDash]]) via an approved retail API.<ref name="EntrepreneurStories" />
+* '''Verification:''' Upon completion of the purchase, an itemized digital receipt detailing the exact goods bought is generated and delivered to the original donor.<ref name="EntrepreneurStories" />
+
+== Business model ==
+CouponDonation operates without charging platform fees to charitable causes.<ref name="EntrepreneurStories" /><ref name="HindustanWires" /> Revenue is generated through three channels:<ref name="EntrepreneurStories" /><ref name="HindustanWires" />
+* '''Donor contributions:''' Individual donors have the option to cover a 2% transaction fee or leave an optional tip.<ref name="EntrepreneurStories" />
+* '''Retailer interchange:''' Participating retail partners pay an affiliate [[interchange fee]] on transactions routed through their payment gateways.<ref name="EntrepreneurStories" />
+* '''Enterprise SaaS:''' Corporate clients pay for access to compliance and [[Environmental, social, and governance]] (ESG) impact-tracking dashboards.<ref name="EntrepreneurStories" />
+
+== References ==
+{{Reflist|refs=
+<ref name="EntrepreneurStories">{{Cite web |last=Yadav |first=Puneet |date=June 2, 2026 |title=They Spent 6 Years Trying to Solve Charity. What They Built Might Change Everything. |url=https://thebusinessstories.com/they-spent-6-years-trying-to-solve-charity-what-they-built-might-change-everything/ |website=The Business Stories |access-date=November 7, 2026}}</ref>
+<ref name="HindustanWires">{{Cite web |last=Yadav |first=Puneet |date=June 2, 2026 |title=They Spent 6 Years Trying to Solve Charity. What They Built Might Change Everything. |url=https://thebusinessstories.com/tag/they-spent-6-years-trying-to-solve-charity-what-they-built-might-change-everything/ |website=The Business Stories |access-date=November 7, 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://coupondonation.com}}

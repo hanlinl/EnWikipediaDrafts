@@ -1,0 +1,58 @@
+{{AfC submission|d|nn|ns=118|u=Applmw prince|decliner=Stuartyeates|declinets=20261205101410|ts=20261204232838}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Applmw prince|ns=118|decliner=BlueStaticHorse|declinets=20261204223708|small=yes|ts=20261204222821}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=AI or incompetance aside, I note that the ''subject'' is notable as it passes [[WP:NSPECIES]]. If I have time later today, I'll try to save this. - [[WP:SOLIDARITY|In solidarity]], [[User:UtherSRG|UtherSRG]] [[User_talk:UtherSRG|(talk)]] 16:32, 5 December 2026 (UTC)}}
+
+{{AfC comment|1=Internal issues suggest AI (or maybe incompetence issues). [[User:Stuartyeates|Stuartyeates]] ([[User talk:Stuartyeates|talk]]) 10:14, 5 December 2026 (UTC)}}
+
+{{AfC comment|1=I've resubmitted this to let someone else review it. [[User:BlueStaticHorse|<span style="color:#f75ced">BlueStaticHorse</span>]] ([[User talk:BlueStaticHorse|talk]]) - <i>[[WP:WWUS|in solidarity]]</i> 23:28, 4 December 2026 (UTC)}}
+
+{{AfC comment|1=This appears to be AI-generated, in the article, a comment says <nowiki><!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. --></nowiki>, which is similar to other AI-generated comments. [[User:BlueStaticHorse|<span style="color:#f75ced">BlueStaticHorse</span>]] ([[User talk:BlueStaticHorse|talk]]) - <i>[[WP:WWUS|in solidarity]]</i> 22:37, 4 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Grammarly to help improve with grammar and clarity. I reviewed the content, incorporated feedback from my professor, and used the cited primary research papers to support the scientific information.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Applmw prince|Applmw prince]] ([[User talk:Applmw prince|talk]]) 22:28, 4 December 2026 (UTC)}}
+
+----
+{{Short description|Species of protosteloid amoeba}}
+{{Draft topics|biology}}
+{{AfC topic|stem}}
+
+== <!-- Important, do not remove anything above this line before article has been created. --> '''Introduction''' ==
+''Nannostelium ampullaceum'' is a species that is recently discovered of protosteloid amoeba that belongs to the order Cavosteliida, class Variosea, within the phylum Amoebozoa.<ref name="IwamotoNakayama2024-1">{{Cite journal |last1=Iwamoto |first1=Yoshiaki |last2=Nakayama |first2=Takeshi |date=August 2024 |title=Nannostelium ampullaceum gen. et sp. nov., a tiny new member of the protosteloid amoeba of the Cavosteliida (Variosea, Amoebozoa) |url=https://linkinghub.elsevier.com/retrieve/pii/S1434461024000385 |journal=Protist |volume=175 |issue=4 |article-number=126046 |doi=10.1016/j.protis.2024.126046 |pmid=38810418 |issn=1434-4610}}</ref>
+
+Protosteloid amoebae are amoebozoans that produce a simple reproductive structure, or sporocarp, consisting of a stalk and typically a single spore. This form occurs in several amoebozoan lineages and does not, by itself, define one evolutionary group; most known protosteloid lineages are placed within Variosea.<ref name="ShadwickSpiegelShadwickBrown2009-1">{{Cite journal |last1=Shadwick |first1=Lora L. |last2=Spiegel |first2=Frederick W. |last3=Shadwick |first3=John D. L. |last4=Brown |first4=Matthew W. |last5=Silberman |first5=Jeffrey D. |date=2009-08-25 |title=Eumycetozoa = Amoebozoa?: SSUrDNA Phylogeny of Protosteloid Slime Molds and Its Significance for the Amoebozoan Supergroup |journal=PLOS ONE |language=en |publisher=Public Library of Science |volume=4 |issue=8 |article-number=e6754 |doi=10.1371/journal.pone.0006754 |doi-access=free |pmid=19707546 |pmc=2727795 |bibcode=2009PLoSO...4.6754S |issn=1932-6203}}</ref>
+
+''Nannostelium ampullaceum'' was described by Iwamoto and Nakayama (2024)<ref name="IwamotoNakayama2024-1" /> from strain YIP-63, isolated from the fruiting body of a jelly fungus, ''Auricularia sp.'', in Japan. The species is distinguished by its unusually small amoeboid cells and sporocarps compared with other described protosteloid amoebae. Analysis of the 18S rRNA gene placed the strain in Cavosteliida, within Variosea. During sporocarp formation, the organism produces a short, slender stalk supporting a single spherical, non-deciduous spore<ref name="IwamotoNakayama2024-1" />
+
+== '''Ecology''' ==
+''Nannostelium ampullaceum'' is a recently described protosteloid amoeba whose natural habitat and geographic distribution are still not well understood. ''Nannostelium ampullaceum'' is known from a single strain, YIP-63, isolated from a spoiled fruiting body of the jelly fungus ''Auricularia sp.'' The fungus had been collected from a broad-leaved tree stump on the University of Tsukuba campus in Ibaraki, Japan, on 3 March 2021. Thus, its confirmed record is from this one locality and substrate; its wider geographic range and whether it commonly occurs in fungal fruiting bodies are unknown.<ref name="IwamotoNakayama2024-1" />. In culture, ''N. ampullaceum'' was reported to feed on bacteria, and it did not grow when offered commercial dry yeast. Although it was isolated from a fungal fruiting body, its ecological relationship with ''Auricularia'' has not been established <ref name="IwamotoNakayama2024-1" />
+
+== '''Morphology''' ==
+''Nannostelium ampullaceum'' was able to be distinguished from other Cavosteliida by its very small, stalked sporocarp and its unusually tiny amoeboid cells. Its sporocarp consists of a single spherical, non-deciduous spore supported by a short, slender stalk. According to Iwamoto and Nakayama (2024)<ref name="IwamotoNakayama2024-1" />, during its feeding stage, also known as the trophic stage, the amoeba can appear either rounded or branched. The branched forms have thin, thread-like projections called filose pseudopodia, which extend from the cell. The spore is about 5.7 ± 1.0 µm in diameter, and the stalk is about 3.8 ± 1.1 µm long. A conspicuous shoulder occurs roughly halfway along the stalk, from which it narrows toward the tip. A basal sheath and a hollow area near the stalk base were also observed. Sporocarps occur singly or scattered rather than in dense, evenly spaced groups.
+
+The trophic amoebae are round to ellipsoidal or branched and extend several thin, threadlike filose pseudopodia. Round cells measure approximately 8.6 × 5.4 µm; branched cells are larger, averaging about 14.0 × 8.8 µm.<ref name="IwamotoNakayama2024-1" />
+
+The species also forms smooth-walled, spherical, uninucleate cysts about 8.8 µm in diameter. The combination of the tiny sporocarp, shouldered stalk, small amoebae, and observed life-cycle features distinguishes ''N. ampullaceum'' from the previously described genera of Cavosteliida.<ref name="IwamotoNakayama2024-1" />
+
+== '''Behavior and Life Cycle''' ==
+Its feeding (trophic) amoebae move by extending a clear, less granular region of the cell's hyaloplasm toward the front. The extension can be gradual or sudden, bleb-like. After sudden extension, a clear boundary can appear between the hyaloplasm and the more granular granuloplasm.<ref name="IwamotoNakayama2024-1" />
+
+During its life cycle, ''Nannostelium ampullaceum'' showed the ability to produce a reproductive structure called a sporocarp. Under observation, sporocarp formation was rapid, taking about  10–15 minutes. They did not clearly observe the prespore cell or the full sequence by which the amoeba develops into the sporocarp, so that transition remains incompletely described. The spore remains attached to the stalk rather than separating from it at maturity. They also reported that they did not observe a flagellate stage or a multinucleate plasmodium.<ref name="IwamotoNakayama2024-1" />
+
+Although it has been observed that N. ampullaceum is capable of producing sporocarps, there is limited information regarding what environmental conditions stimulate sporocarp development. Sporocarp formation may be induced by drying, but the specific conditions that stimulate this were not determined. It was noticed that sporocarp formation occurred when culture plates were examined with their lids open. The organism was cultured with bacteria as food at 20°C. Further studies are required to understand what effect these factors may have.<ref name="IwamotoNakayama2024-1" />
+
+== '''Taxonomic History''' ==
+Historically, the identification of protosteloid amoebae was based on the morphology of their stalked fruiting structures. Recent molecular studies, however, revealed that these species are phylogenetically separate <ref name="ShadwickSpiegelShadwickBrown2009-1" />. Nannostelium ampullaceum was initially described by Iwamoto and Nakayama (2024)<ref name="IwamotoNakayama2024-1" />, based on morphology and sequence analysis of 18S rRNA of strain YIP-63. Results of sequence analysis placed the strain in the Cavosteliida of the class Variosea. Based on these analyses, the researchers created the genus Nannostelium and placed N. ampullaceum in it as the type species. No prior scientific names have been assigned to this species, as it was only described in 2024.
+{{Taxobox
+| name = Nannostelium ampullaceum
+| phylum = Amoebozoa
+| classis = Variosea
+| ordo = Cavosteliida
+| genus = Nannostelium
+| genus_authority = Iwamoto & Nakayama, 2024
+| species = N. ampullaceum
+| type_species_authority = Iwamoto & Nakayama, 2024
+}}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

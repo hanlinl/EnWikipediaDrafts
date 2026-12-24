@@ -1,0 +1,47 @@
+{{AfC submission|d|nn|u=Sanezoric|ns=118|decliner=ChrysGalley|declinets=20261121131009|ts=20261121130719}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=You need independent reliable sources giving significant coverage to demonstrate notability. All the sources here are to yourself, which is never going to work. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 13:10, 21 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I provided information about Beansider in Serbian and used ChatGPT to generate the initial English draft in MediaWiki wikitext. I then reviewed and edited the draft, adding the homepage screenshot, founding date, and language information.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Sanezoric|Sanezoric]] ([[User talk:Sanezoric|talk]]) 13:07, 21 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Sanezoric|Sanezoric]] ([[User talk:Sanezoric|talk]]) 13:01, 21 November 2026 (UTC)}}
+
+----
+
+{{Short description|Online directory of coffee venues}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox website
+ | name = Beansider
+ | website_type = Online directory
+ | language_count = 22
+ | founder = Savo Zorić
+ | website = {{URL|https://beansider.com/}}
+ | founded = 5 May 2026
+ | screenshot = Beansider homepage screenshot.png
+ | screenshot_alt = The Beansider homepage showing a search field and a coffee cup illustration
+ | caption = The Beansider homepage in November 2026
+}}
+
+'''Beansider''' is an online directory of cafés and other venues that serve coffee. It was founded in Serbia by Savo Zorić.<ref name="about">{{cite web |url=https://beansider.com/about/ |title=About Beansider |website=Beansider |access-date=21 November 2026}}</ref> The site groups venue profiles by city and country and lets visitors browse them on an interactive map.<ref name="map">{{cite web |url=https://beansider.com/discover/ |title=Global Coffee Map: Cafés & Cities |website=Beansider |access-date=21 November 2026}}</ref>
+
+== Directory and map ==
+The directory lists [[Specialty coffee|specialty coffee shops]], neighbourhood cafés, roasteries, bakeries and restaurants. As of November 2026, its discovery page linked to country pages for [[Bosnia and Herzegovina]], [[Croatia]], [[Montenegro]], [[North Macedonia]], [[Serbia]] and [[Slovenia]]. The interactive map credits OpenFreeMap, OpenMapTiles and [[OpenStreetMap]] contributors.<ref name="map" />
+
+Destination pages group the venues listed in an area. The Sarajevo page, for example, shows separate counts for specialty coffee shops and places marked as suitable for laptop use. It also offers filters for venue type, setting and atmosphere.<ref>{{cite web |url=https://beansider.com/location/sarajevo/ |title=Where to Drink the Best Coffee in Sarajevo |website=Beansider |access-date=21 November 2026}}</ref>
+
+The site interface is available in 22 languages: Arabic, Bosnian, Croatian, Dutch, English, French, German, Greek, Hindi, Hungarian, Italian, Japanese, Korean, Polish, Portuguese, Romanian, Russian, Serbian (Latin script), Simplified Chinese, Slovenian, Spanish and Turkish.<ref name="homepage">{{cite web |url=https://beansider.com/ |title=Beansider |website=Beansider |access-date=21 November 2026}}</ref>
+
+== Venue profiles ==
+Profiles can include a street address, photographs, opening hours and a description of the venue and its surroundings. When the information is available, a profile may also identify the espresso served, its roaster or brand, the equipment used and the price of a single espresso.<ref name="about" /><ref name="map" />
+
+== Editorial process ==
+According to the site's editorial statement, Beansider records the identity of a venue's espresso when it can establish the details and leaves unknown information out of the profile.<ref>{{cite web |url=https://beansider.com/manifesto/ |title=The Beansider Manifesto |website=Beansider |access-date=21 November 2026}}</ref> Visitors and venue owners can suggest additions or send corrections for review. The site uses a dated ''Beansider Verified'' badge to indicate that its team checked the details of a listing.<ref name="homepage" />
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://beansider.com/ Official website]

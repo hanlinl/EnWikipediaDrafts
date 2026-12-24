@@ -1,0 +1,279 @@
+{{AfC submission|||ts=20261214095155|u=Suraj-masineni|ns=118}}
+{{AfC submission|d|ai|u=Suraj-masineni|ns=118|decliner=Sulfurboy|declinets=20261210100717|ts=20261210100350}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow AI usage such as you disclosed and is present in this draft. Please see [[WP:NOLLM]] . This draft will need to be fully re-written, not merely re-phrased, using your own words and citing sources that you check before it should be submitted again. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 10:07, 10 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to help research sources and draft the wikitext. It found and checked the cited sources, reviewed the draft against WP:V, WP:NPOV, WP:RS and WP:MOS, and suggested wording. I have read each cited source myself and confirmed that every statement in the draft is supported by its citation. Transcript available on request.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Suraj-masineni|Suraj-masineni]] ([[User talk:Suraj-masineni|talk]]) 10:03, 10 December 2026 (UTC)}}
+{{Short description|Solar photovoltaic power project in Gujarat, India}}
+{{Use dmy dates}}
+{{Use Indian English}}
+{{Infobox power station
+| name = Kawas Solar Power Project
+{{Location map
+ | India Gujarat
+ | width = 230
+ | float = center
+ | lat = 21.1750
+ | long = 72.6840
+ | label = Kawas
+ | position = middle
+ | mark = Red pog.svg
+ | marksize = 6
+ | caption = Location in Gujarat
+}}
+| country = India
+| location = Near Hazira, Surat district, Gujarat
+| coordinates = {{coord|21.1750|72.6840|display=inline,title}}
+| mapframe = no
+| status = O
+| owner = [[NTPC Limited]]
+| commissioned = 15 August 2022
+| cost = ₹261.80 crore (original approved cost)
+| solar_type = PV
+| ps_electrical_capacity = 56 MW
+| website = {{URL|https://ntpc.co.in/}}
+}}
+
+
+
+The '''Kawas Solar Power Project''' in India is a 56-megawatt facility using [[Photovoltaics|photovoltaic panels]] to produce electricity. It sits near [[Hazira]], in [[Gujarat]], as part of NTPC's Kawas gas-fired power station, and [[NTPC Limited]] owns it. The project combines ground-mounted panels and [[Floating solar|floating solar installations]], which use land and water surfaces. The project was fully commissioned on 15 August 2022.<ref name="PV2022">{{cite web
+ |last=Gupta
+ |first=Uma
+ |title=NTPC's 56 MW Kawas solar project now fully operational
+ |url=https://www.pv-magazine-india.com/2022/08/16/ntpcs-56-mw-kawas-solar-project-now-fully-operational/
+ |website=pv magazine India
+ |date=16 August 2022
+}}</ref><ref name="NTPCCommissioning">{{cite web
+ |title=Announcement 2022–23
+ |url=https://ntpc.co.in/investors/announcement/2022-23
+ |publisher=NTPC Limited
+}}</ref>
+
+The project details, as listed with the Global Carbon Council, show that it has 31 MW of solar power on the ground and 25 MW of solar power on water, with a total direct current module capacity of 80.27 MWp.<ref name="GCC">{{cite web
+ |title=56 MW Kawas Solar PV Project – Project 1779
+ |url=https://projects.globalcarboncouncil.com/project/1779
+ |publisher=Global Carbon Council
+}}</ref> This project was developed under the [[Ministry of New and Renewable Energy]]'s Central Public Sector Undertaking Scheme, Phase II. [[Vikram Solar]] was in charge of engineering, buying equipment, and building the project.<ref name="PVJune2022">{{cite web
+ |last=Gupta
+ |first=Uma
+ |title=NTPC now operating 35 MW portion of 56 MW Kawas solar project
+ |url=https://www.pv-magazine-india.com/2022/06/15/ntpc-now-operating-35-mw-portion-of-56-mw-kawas-solar-project/
+ |website=pv magazine India
+ |date=15 June 2022
+}}</ref>
+
+The project generates electricity that is sold to power distribution companies in [[Telangana]] under a 25-year agreement.<ref name="TSERC">{{cite report
+ |title=Order in O.P. No. 46 of 2022 – Power Usage Agreements
+ |url=https://tgerc.telangana.gov.in/file_upload/uploads/Orders/Commission%20Orders/2022/Order%20in%20OPNo46of2022_PUAsR2.pdf
+ |publisher=Telangana State Electricity Regulatory Commission
+ |year=2022
+}}</ref>
+
+== History and development ==
+
+=== Background ===
+
+NTPC set up a 1 MW floating solar project at the Kawas power station before starting the larger 56 MW solar project. The smaller project was a demonstration project to assess floating solar technology. The 1 MW installation was separate from the 25 MW floating solar section added later to the Kawas Solar Power Project.<ref name="PilotTender">{{cite web
+ |title=Contract for floater replacement work in 1 MW floating solar plant at NTPC Kawas
+ |url=https://eprocurentpc.nic.in/nicgep/app?component=%24DirectLink_0&page=ViewTenderDetails&service=direct&sp=Sq92VEuctTrbJdACvVC4RgA%3D%3D
+ |publisher=NTPC Limited
+ |id=2026_NTPC_106431_1
+}}</ref>
+
+=== Planning and development ===
+
+The Kawas Solar Power Project came from a wider government plan to expand solar energy. It was part of the Central Public Sector Undertaking Scheme Phase II, with guidelines issued by the Ministry of New and Renewable Energy on 5 March 2019. The scheme helps government-owned power companies build grid-connected solar projects using solar cells and modules made in India. Government funding, provided through viability gap funding, is meant to make the projects more financially viable.<ref name="CPSUTender">{{cite web
+ |title=Invitation for bids for grid-connected solar PV projects under CPSU Scheme Phase II
+ |url=https://ntpctender.ntpc.co.in/uploads/job_30573.html
+ |publisher=NTPC Limited
+ |date=3 December 2019
+}}</ref>{{citation needed|reason=Original MNRE scheme guidelines dated 5 March 2019 required.}}
+
+In August 2019, the [[Solar Energy Corporation of India]], known as SECI, opened a tender to select companies to build 1,500 megawatts of solar power. It was the second tranche of the government scheme to expand solar power in India. A few months later, on 8 November 2019, an online auction was held in which companies bid for solar power capacity. NTPC received an allocation of 923 megawatts under the scheme.<ref name="SECIAuction">{{cite report
+ |title=Result of selection of solar PV projects under CPSU Scheme Phase II, Tranche II
+ |url=https://www.seci.co.in/web-data/docs/CPSU%20Ph-II%20Tranche-II%20result%20website%20upload.pdf
+ |publisher=Solar Energy Corporation of India
+ |year=2019
+}}</ref>
+
+NTPC received the official letter of award on 25 November 2019.{{citation needed|reason=Original letter of award or relevant CERC order required.}}
+
+The [[Ministry of Statistics and Programme Implementation]] keeps track of government projects, and its records list August 2020 as the approval or commencement entry for the 56 MW Kawas solar project. The original approved cost of the project was ₹261.80 crore.<ref name="MoSPI">{{cite report
+ |title=Central Sector Projects Flash Report
+ |url=https://www.uatipm.mospi.gov.in/Content/ArchiveReport/flash/2021-22/FR_june_2021.pdf
+ |publisher=Ministry of Statistics and Programme Implementation
+ |date=June 2021
+}}</ref>
+
+=== Construction ===
+
+The project was built at the NTPC Kawas gas-based power station. Vikram Solar handled the engineering, procurement, and construction of the solar installations on the ground and on water.<ref name="PVJune2022"/>
+
+The project had to comply with the rules of the CPSU Scheme, which stipulated that the solar photovoltaic cells and modules must be manufactured in India.<ref name="CPSUTender"/><ref name="PVJune2022"/>
+
+== Commissioning ==
+
+The Kawas Solar Power Project was commissioned in three phases between May and August 2022.<ref name="NTPCCommissioning"/>
+
+The first 20 MW of capacity commenced commercial operation on 14 May 2022. Then, in June 2022, 15 MW more was added. This raised the total operational capacity to 35 megawatts.<ref name="PVJune2022"/><ref name="NTPCCommissioning"/>
+
+The remaining 21 MW went into operation on 15 August 2022. NTPC announced the commissioning of the entire 56 MW project on 16 August 2022.<ref name="NTPCCommissioning"/><ref name="PV2022"/>
+
+{| class="wikitable"
+|+ Commissioning stages<ref name="NTPCCommissioning"/>
+! scope="col" | Commissioning date
+! scope="col" | Additional capacity
+! scope="col" | Cumulative capacity
+|-
+| 14 May 2022
+| 20 MW
+| 20 MW
+|-
+| 15 June 2022
+| 15 MW
+| 35 MW
+|-
+| 15 August 2022
+| 21 MW
+| 56 MW
+|}
+
+== Technical specifications ==
+
+The Kawas Solar Power Project has an AC capacity of 56 MW and is powered by solar panels both on land and water.<ref name="PV2022"/>
+
+The Global Carbon Council has a record of the project stating that the solar installation on the ground has a capacity of 31 MW AC, and the installation on water has a capacity of 25 MW AC. The panels have direct current module capacities of 46.5 MWp and 33.77 MWp, respectively, before conversion to alternating current.<ref name="GCC"/>
+
+{| class="wikitable"
+|+ Technical specifications<ref name="GCC"/>
+! scope="col" | Component
+! scope="col" | AC capacity
+! scope="col" | DC module capacity
+|-
+| Ground-mounted solar array
+| 31 MW
+| 46.5 MWp
+|-
+| Floating solar installation
+| 25 MW
+| 33.77 MWp
+|-
+! scope="row" | Total
+! 56 MW
+! 80.27 MWp
+|}
+
+In August 2022, ''pv magazine India'' reported that the project consisted of 33 MW of solar capacity on the ground and 23 MW of solar capacity on water.<ref name="PV2022"/>
+
+However, the Global Carbon Council's subsequent project documents identified the capacity as 31 MW on the ground and 25 MW on water.<ref name="GCC"/>
+
+=== Ground-mounted installation ===
+
+The ground-mounted installation is made up of solar panels set up on land inside the Kawas power station. The Global Carbon Council project documents state that it has a capacity of 31 MW of AC power and 46.5 MWp of DC module capacity.<ref name="GCC"/>
+
+=== Floating solar installation ===
+
+The floating solar installation consists of photovoltaic panels mounted on floating platforms on a reservoir within the power station premises.<ref name="GCC"/>
+
+The installation has a capacity of 25 MW of AC power and 33.77 MWp of DC module capacity, as stated in the project documents filed with the Global Carbon Council.<ref name="GCC"/>
+
+When it commenced operation in August 2022, NTPC described it as the third-largest floating solar power project in India, after its installations at [[NTPC Ramagundam Floating Solar Power Plant|Ramagundam]] and [[Kayamkulam]].<ref name="PIB">{{cite press release
+ |title=NTPC augments its solar footprint and achieves 69454 MW of installed capacity
+ |url=https://www.pib.gov.in/PressReleasePage.aspx?PRID=1852613&lang=2&reg=48
+ |publisher=Press Information Bureau, Government of India
+ |date=17 August 2022
+}}</ref>
+
+== Power generation and distribution ==
+
+=== Electricity generation ===
+
+Vikram Solar stated in its annual report for 2022–23 that the Kawas Solar Power Project was expected to generate about 137 million kilowatt-hours of electricity each year.<ref name="VikramAnnual">{{cite report
+ |title=Annual Report 2022–23
+ |url=https://drive.altiusinvestech.com/docs/AnnualReports/Vikram%20Solar/Vikram-Solar-Annual-Report-2022-23.pdf
+ |publisher=Vikram Solar Limited
+ |year=2023
+}}</ref>
+
+The project report submitted to the Global Carbon Council estimated that the project would generate 1,307,455 megawatt-hours of electricity over ten years.<ref name="GCC"/>
+
+These figures represent estimated electricity generation rather than actual annual electricity production.
+
+=== Power Usage Agreement ===
+
+The Kawas Solar Power Project generates electricity that is sold to electricity distribution companies in Telangana. This is based on an agreement between the distribution companies and NTPC Limited.<ref name="TSERC"/>
+
+According to an order issued by the Telangana State Electricity Regulatory Commission, the entire 56 MW capacity of the project was contracted at a tariff of ₹2.69 per kilowatt-hour.<ref name="TSERC"/>
+
+The Power Usage Agreement was signed on 26 November 2020, and a supplementary agreement was signed on 30 December 2020. The agreement is valid for 25 years from the date of declaration of commercial operation.<ref name="TSERC"/>
+
+=== Grid connection ===
+
+The project is connected to the grid through the existing electrical infrastructure of NTPC Kawas.
+
+The Central Transmission Utility of India has records that identify the Kawas solar project as an electricity injection point in the grid. The records also state that the Southern Power Distribution Company of Telangana Limited has long-term transmission access for 39.5 MW.<ref name="CTUILWR">{{cite report
+ |title=Minutes of the 64th Western Region Connectivity and LTA Meeting
+ |url=https://www.ctuil.in/uploads/ists_consultation_meeting/minutes/16742196967764th%2520WR%2520Connectivity%2520and%2520LTA%2520minutes_final.pdf
+ |publisher=Central Transmission Utility of India Limited
+ |date=28 October 2021
+}}</ref><ref name="CTUILSR">{{cite report
+ |title=Minutes of the 59th Southern Region Connectivity and LTA Meeting
+ |url=https://ctuil.in/uploads/ists_consultation_meeting/minutes/167454079558Minutes_59th%20SR%20Connectivity%20and%20LTA%20Meeting%20held%20on%2028102021.pdf
+ |publisher=Central Transmission Utility of India Limited
+ |date=28 October 2021
+}}</ref>
+
+== Environmental impact ==
+
+=== Carbon emission reduction ===
+
+The Kawas Solar Power Project is registered with the Global Carbon Council under project number 1779 and submission reference S01161.<ref name="GCC"/>
+
+The project employs the ACM0002 methodology, version 21.0, which determines the estimated reduction in [[Greenhouse gas emissions|greenhouse gas emissions]] when electricity is produced from renewable sources such as solar or wind power and is fed into the power grid.<ref name="GCC"/>
+
+According to the Global Carbon Council project documentation, the installation is estimated to reduce greenhouse gas emissions by approximately 1,222,728 tonnes of [[Carbon dioxide equivalent|carbon dioxide equivalent]] (CO₂e) over ten years. This corresponds to an estimated annual average reduction of 122,272 tonnes of carbon dioxide equivalent.<ref name="GCC"/>
+
+The carbon-crediting period starts on 15 August 2022 and ends on 14 August 2032. These figures represent projected emission reductions based on the applicable carbon-accounting methodology.<ref name="GCC"/>
+
+=== Carbon-credit registration ===
+
+The project was submitted to the Global Carbon Council on 16 February 2024. A public verification report was dated 20 March 2026. The project was officially registered on 22 April 2026.<ref name="GCC"/>
+
+== Operation and maintenance ==
+
+In May 2025, NTPC floated a two-year tender for the operation and maintenance of solar power systems at Kawas. The tender covered ground-mounted and floating solar installations with a combined capacity of 56.3 MW.<ref name="Mercom2025">{{cite web
+ |last=Mathew
+ |first=Melvin
+ |title=NTPC Floats O&M Tender for 56 MW Solar Project in Gujarat
+ |url=https://www.mercomindia.com/ntpc-floats-om-tender-for-56-mw-solar-project-in-gujarat
+ |website=Mercom India
+ |date=26 May 2025
+}}</ref>
+
+== Awards and recognition ==
+
+According to NTPC, the 25 MW floating solar portion of the Kawas Solar Power Project received the Project Excellence Award 2023 on 21 August 2023.<ref name="NTPCAward">{{cite web
+ |title=NTPC Bags National Project Excellence Award 2023 for Kawas Floating Solar
+ |url=https://ntpc.co.in/awards/performance-awards/ntpc-bags-national-project-excellence-award-2023-kawas-floating-solar
+ |publisher=NTPC Limited
+}}</ref>
+
+The award was presented by Project Management Associates (PMA) at the Project Managers Global Summit. The award recognised the floating solar component rather than the entire 56 MW solar project.<ref name="NTPCAward"/>
+
+== See also ==
+
+* [[NTPC Kawas]]
+* [[NTPC Limited]]
+* [[Solar power in India]]
+* [[Floating solar]]
+* [[Photovoltaic power station]]
+* [[NTPC Ramagundam Floating Solar Power Plant]]
+
+== References ==
+
+{{Reflist}}
+
+== External links ==
+
+* [https://ntpc.co.in/ NTPC Limited – Official website]
+* [https://projects.globalcarboncouncil.com/project/1779 Global Carbon Council – 56 MW Kawas Solar PV Project registration]

@@ -1,0 +1,57 @@
+{{AfC submission|d|ai|u=WinterMute62|ns=118|decliner=S0091|declinets=20261207201125|ts=20261207195543}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I provided all verified primary and secondary sources and facts directly, and used an AI assistant solely to help format the Wikitext markup, infobox, and citation templates according to Wikipedia style guidelines; I personally reviewed and verified every claim and citation.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:WinterMute62|WinterMute62]] ([[User talk:WinterMute62|talk]]) 19:55, 7 December 2026 (UTC)}}
+
+----
+{{Short description|UK educational multimedia project}}
+{{Draft topics|media|technology}}
+{{AfC topic|product}}
+
+{{Draft article|subject=computing|name=Renaissance Project (educational technology)}}
+{{Infobox software
+| name             = Renaissance Project
+
+| developer        = [[Anglia Ruskin University|Anglia Polytechnic]]<br />[[Coventry University|Coventry Polytechnic]]<br />[[King's College London]]<br />[[University of Cambridge]]<br />[[Keele University|University of Keele]]
+| publisher        = Xploratorium, Anglia Polytechnic / Capedia
+
+| released         = {{Start date|1989|10}}
+| discontinued     = 1991
+
+| operating system = [[Classic Mac OS|Apple Macintosh]] (System 6.0.7 or later)
+| platform         = [[HyperCard]], [[MacroMind Director]], [[CD-ROM]]
+
+| genre            = [[Educational technology|Educational multimedia]]
+| license          = Academic distribution
+}}
+
+The '''Renaissance Project''' (also known as the '''Renaissance Initiative''') was a United Kingdom higher-education [[multimedia]] research and development programme launched in October 1989 with £500,000 in funding from [[Apple Inc.|Apple Computer]] UK.<ref name="Guardian1990">{{cite news |last=Neesham |first=Claire |title=Apple is funding a project to show how multimedia technology can aid education |newspaper=[[The Guardian]] |location=Manchester |date=1 November 1990 |page=31}}</ref> Coordinated by [[Stephen Heppell]] at Anglia Higher Education College (later Anglia Polytechnic and [[Anglia Ruskin University]]) alongside Apple UK's Sue Clacher, the consortium brought together academic teams across five British institutions to explore interactive [[CD-ROM]] and [[HyperCard]] courseware for university and school teaching.<ref name="Guardian1990" /><ref name="Harding1995">{{cite journal |last1=Harding |first1=R. D. |last2=Quinney |first2=D. A. |title=The mathematics experience within the Renaissance Project |journal=[[Computers & Education]] |year=1995 |publisher=Elsevier |doi=10.1016/0360-1315(95)93984-3}}</ref>
+
+== Background and consortium ==
+Apple Computer UK provided £500,000 in initial funding to test how personal computers, optical storage, and non-linear [[hypermedia]] could support higher education.<ref name="Guardian1990" /><ref name="Harding1995" /> The name ''Renaissance'' was chosen by the project leads to reflect a perceived rebirth of interactive learning tools.<ref name="Guardian1990" />
+
+During its first year (1989–1990), the consortium was divided into four subject-area development teams:<ref name="Guardian1990" />
+* '''Coventry Polytechnic''' (led by Graham Howard) – developed an interactive multimedia exploration of [[William Shakespeare]]'s play ''[[Twelfth Night]]''.<ref name="Guardian1990" />
+* '''[[University of Cambridge]] and [[Keele University|University of Keele]]''' (led by Robert Harding and Douglas Quinney) – produced interactive [[calculus]] and dynamic systems modules.<ref name="Guardian1990" /><ref name="Harding1995" />
+* '''[[King's College London]]''' (led by David Riley and David Riddle) – investigated ecological modelling and the dynamics of the Amazon rainforest.<ref name="Guardian1990" />
+* '''Anglia Higher Education College''' (led by Stephen Heppell and Sue Clacher) – created video-based discussion resources for trainee teachers.<ref name="Guardian1990" />
+
+In its second year, the project expanded with European funding to develop shared user-interface conventions and multi-language cultural resource discs supporting five European languages.<ref name="Guardian1990" />
+
+== Coventry Polytechnic's ''Twelfth Night'' CD-ROM ==
+The team at Coventry Polytechnic (which became [[Coventry University]] in 1992), led by Graham Howard, produced an interactive CD-ROM titled '''''Shakespeare's Twelfth Night or What You Will'''''.<ref name="Guardian1990" /> Published in 1991 by the Xploratorium at Anglia Polytechnic under the Renaissance Initiative banner—and later distributed through Capedia at Anglia Polytechnic University—the production combined digitized sound, voice, video, custom fonts, and annotated play text.<ref name="Guardian1990" /><ref name="Williams1994">{{cite journal |last1=Williams |first1=D. M. |last2=Campbell |first2=J. A. |title=Construction of a visual (video-supported active learning) resource |journal=[[Computers & Education]] |year=1994 |publisher=Elsevier |doi=10.1016/0360-1315(94)90077-9}}</ref>
+
+== Technical architecture ==
+First-year Renaissance Project productions were authored on [[Apple Macintosh]] computers (such as the [[Macintosh II]] with 32-Bit QuickDraw and 256-colour displays) using [[HyperCard]] (versions 2.0/2.1), [[HyperTalk]], and [[MacroMind Director]] (via MacroMind Player) to integrate audio, still graphics, and early digital video on CD-ROM.<ref name="Guardian1990" /><ref name="Harding1995" /> Alongside the subject discs, the consortium compiled its reusable HyperTalk routines and interface utilities into a software toolkit sold to educators for £10 to encourage wider academic hypermedia authoring.<ref name="Guardian1990" />
+
+== See also ==
+* [[HyperCard]]
+* [[Art of memory]]
+* [[Digital humanities]]
+
+== References ==
+{{Reflist}}
+
+[[:Category:Educational technology]]
+[[:Category:HyperCard]]
+[[:Category:1989 in computing]]
+[[:Category:Coventry University]]

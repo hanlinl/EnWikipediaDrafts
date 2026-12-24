@@ -1,0 +1,36 @@
+{{AfC submission|d|prof|u=SciWriteDendro|ns=118|decliner=Sulfurboy|declinets=20261122230504|ts=20261122210948}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>ChatGPT used to pull together references and format correctly</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:SciWriteDendro|SciWriteDendro]] ([[User talk:SciWriteDendro|talk]]) 21:09, 22 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:SciWriteDendro|SciWriteDendro]] ([[User talk:SciWriteDendro|talk]]) 21:07, 22 November 2026 (UTC)}}
+
+----
+
+{{Short description|Dendrochronologist and Geoarchaeologist}}
+{{Draft topics|women|stem}}
+{{AfC topic|blp}}
+
+'''Charlotte L. Pearson''' is a British geoarchaeologist and dendrochronologist whose work examines radiocarbon dating, ancient Mediterranean chronology and the use of tree rings to study historical environmental events. She is an associate professor at the [[University of Arizona]]'s Laboratory of Tree-Ring Research and director of its Tree Ring Innovations in Mass Spectrometry for Earth Systems (TIME) Lab.<ref name="LTRR">{{cite web |title=Charlotte Pearson |url=https://ltrr.arizona.edu/person/charlotte-pearson |access-date=2026-11-22 |website=Laboratory of Tree-Ring Research |publisher=University of Arizona}}</ref><ref name="TIME">{{cite web |title=Personnel |url=https://timelab.arizona.edu/personnel/ |access-date=2026-11-22 |website=TIME Lab |publisher=University of Arizona}}</ref> Her studies have addressed dating uncertainties surrounding the Bronze Age eruption of [[Thera]], on present-day [[Santorini]].<ref name="NewYorker">{{cite magazine |date=2020-01-13 |title=The Past and the Future of the Earth's Oldest Trees |url=https://www.newyorker.com/magazine/2020/01/20/the-past-and-the-future-of-the-earths-oldest-trees |access-date=2026-11-22 |magazine=The New Yorker}}</ref>
+
+== Education and career ==
+Pearson studied environment and archaeology at the University of Wales, Lampeter, and completed a master's degree in geoarchaeology and a doctorate in archaeological science at the [[University of Reading]].<ref name="EAA">{{cite web |year=2024 |title=Programme: Another radiocarbon revolution? Uses of single tree-ring 14C in improving radiocarbon calibration and anchoring chronological frameworks |url=https://www.e-a-a.org/EAA2024/EAA2024/Programme.aspx?Program=7 |access-date=2026-11-22 |website=European Association of Archaeologists}}</ref> She subsequently conducted research at [[Cornell University]]'s tree-ring laboratory before joining the University of Arizona in 2013. She became an associate professor in 2021.<ref name="LTRR" />
+At Arizona, Pearson directs the TIME Lab, which uses mass spectrometry and tree-ring samples for high-resolution radiocarbon and stable-isotope analysis.<ref name="TIME" /><ref name="LabNews">{{cite web |title=University of Arizona opens groundbreaking TIME Lab to link past and present |date=24 September 2025 |url=https://science.arizona.edu/news/university-arizona-opens-groundbreaking-time-lab-link-past-and-present |access-date=2026-11-22 |publisher=University of Arizona College of Science}}</ref>
+
+== Research ==
+Pearson's research investigates how annual tree-ring records and radiocarbon measurements can refine archaeological and environmental chronologies. Working with Matthew Salzer and colleagues, she helped develop annually resolved radiocarbon records for the second millennium BCE, with applications to a longstanding debate over when the Thera eruption occurred.<ref name="NewYorker" /><ref name="Smithsonian">{{cite magazine |last=Wu |first=Katherine J. |date=2020-04-06 |title=Ancient Volcanic Eruption Dated Through Rings of Dead Trees |url=https://www.smithsonianmag.com/smart-news/ancient-volcanic-eruption-dated-through-rings-dead-trees-180974603/ |access-date=2026-11-22 |magazine=Smithsonian Magazine}}</ref> Research reported in 2020 used a combination of tree-ring and radiocarbon evidence to anchor an ancient Anatolian tree-ring sequence to calendar years; the work provided evidence relevant to dating the eruption, but did not settle its date definitively.<ref name="Smithsonian" />
+
+Pearson has also participated in the international effort to refine radiocarbon calibration curves, including [[IntCal20]]. The updated curve improves the interpretation of radiocarbon measurements, while the calibration of the period of the Thera eruption remains difficult because of features of the radiocarbon record.<ref name="SciAm">{{cite magazine |year=2020 |title=Long-Awaited Update Arrives for Radiocarbon Dating |url=https://www.scientificamerican.com/article/long-awaited-update-arrives-for-radiocarbon-dating/ |access-date=2026-11-22 |magazine=Scientific American}}</ref>
+
+== Selected publications ==
+
+* Pearson, C. L., et al. (2018). "Annual radiocarbon record indicates 16th century BCE date for the Thera eruption." ''[[Science Advances]]'' 4 (8): eaar8241. {{doi|10.1126/sciadv.aar8241|doi-access=free}}.
+* Pearson, C. L., et al. (2020). "Securing timelines in the ancient Mediterranean using multiproxy annual tree-ring data." ''[[Proceedings of the National Academy of Sciences]]'' 117 (16): 8410–8415. {{doi|10.1073/pnas.1917445117}}.
+* Pearson, C. L., Sbonias, K., Tzachili, I., and Heaton, T. J. (2023). "Olive shrub buried on Therasia supports a mid-16th century BCE date for the Thera eruption." ''[[Scientific Reports]]'' 13: 6994. {{doi|10.1038/s41598-023-33696-w|doi-access=free}}.
+
+== External links ==
+
+* [https://ltrr.arizona.edu/person/charlotte-pearson University of Arizona faculty profile]
+* [https://timelab.arizona.edu/ TIME Lab]
+
+== References ==
+{{reflist}}

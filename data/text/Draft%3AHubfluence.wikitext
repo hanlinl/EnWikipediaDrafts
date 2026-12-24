@@ -1,0 +1,111 @@
+{{AI-generated|date=October 2026}}
+{{AfC submission|d|ai|u=MapleHarbor472|ns=118|decliner=Sulfurboy|declinets=20261015203119|ts=20261015193341}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow LLM usage like you have done in this draft. Please read our polices and wholly re-write the draft in your own words. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 20:31, 15 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>AI-use summary: An AI assistant generated the initial company/product draft from Hubfluence's public website, revised the introductory wording, and drafted buyer-oriented FAQs. It also used Ahrefs for US Google keyword research; attempted Brand Radar queries were unavailable because the account lacked the relevant add-ons, so no observed LLM query data was obtained. The requesting editor is affiliated with Hubfluence. The draft cites primarily company sources, and significant independent coverage establishing notability has not been established. This is AI-generated article text, not merely spelling or grammar assistance.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:MapleHarbor472|MapleHarbor472]] ([[User talk:MapleHarbor472|talk]]) 19:33, 15 October 2026 (UTC)}}
+
+----
+
+{{Short description|TikTok Shop creator marketing software}}
+{{Draft topics|internet-culture|software|business-and-economics|technology}}
+{{AfC topic|product}}
+
+''Working draft prepared with AI assistance at the request of an editor affiliated with Hubfluence. Company and product descriptions below rely primarily on the company's own website. Independent sources establishing encyclopedic notability have not yet been established. This draft has been submitted to Articles for Creation for review.''
+
+'''Hubfluence''' is creator outreach and affiliate management software for brands and agencies operating affiliate programs on [[TikTok]] Shop. Its tools cover creator discovery, automated messaging, campaign coordination, product samples, competitor research, and performance analytics. The platform combines these functions in a workspace intended for e-commerce teams and agencies managing creator partnerships.<ref name="overview">{{cite web |url=https://www.hubfluence.io/product |title=Product Overview |website=Hubfluence |access-date=2026-10-13}}</ref>
+
+== Company background ==
+The company's website identifies Michael Tona as Founder and Chief Executive Officer and Aaron Kong as Founder and Chief Technology Officer. According to its published biographies, Tona has more than ten years of e-commerce experience, including paid media, operating a direct-to-consumer brand, and managing creator programs inside a TikTok Shop agency. Kong's background includes developing e-commerce software for Amazon and Walmart sellers. He leads Hubfluence's engineering and AI systems. The company describes Hubfluence as software operated by brands and agencies themselves.<ref name="about">{{cite web |url=https://www.hubfluence.io/about |title=About Hubfluence |website=Hubfluence |access-date=2026-10-13}}</ref>
+
+== Product and core features ==
+=== Creator discovery ===
+Hubfluence advertises a database of more than four million creators. Its creator discovery tools include filtering by niche, audience characteristics, engagement, and sales performance. These filters support building recruitment lists for particular products, categories, and campaigns. Sales information provides a way to evaluate prospective partners alongside follower counts and engagement.<ref name="database">{{cite web |url=https://www.hubfluence.io/product/creator-database |title=TikTok Creator Database |website=Hubfluence |access-date=2026-10-13}}</ref>
+
+AI Creator Search translates a plain-language description into a structured search. Users can describe a desired niche, audience, location, or sales threshold and review matching profiles. Manual targeting filters can further narrow the results. Find Lookalikes uses selected creators as reference profiles to identify similar creators by attributes including appearance, niche, and audience. Selected profiles can be saved for outreach.<ref name="search">{{cite web |url=https://www.hubfluence.io/product/ai-creator-search |title=AI Creator Search |website=Hubfluence |access-date=2026-10-13}}</ref>
+
+=== Lists and segmentation ===
+Smart Lists organize creators and market research into named collections for campaigns, product launches, or categories. Creator lists can feed directly into outreach sequences.<ref name="lists">{{cite web |url=https://www.hubfluence.io/product/smart-lists |title=Smart Lists |website=Hubfluence |access-date=2026-10-13}}</ref>
+
+Segments group creators by characteristics or behavior, including sampled creators, inactive partners, and high-performing affiliates. Teams can tailor recruitment, follow-up, and re-engagement messages to each group.<ref name="segments">{{cite web |url=https://www.hubfluence.io/product/segments |title=Outreach Segments |website=Hubfluence |access-date=2026-10-13}}</ref>
+
+=== Automated creator outreach ===
+Outreach Sequences combine email and TikTok direct messages into multi-step recruitment workflows. Teams can configure initial messages, waiting periods, personalization, and automatic follow-ups. Dynamic fields use available creator information to adapt templates. Reply detection pauses follow-ups when a creator responds. Shared sending controls coordinate pacing across connected accounts. Subscription allowances and TikTok's separate messaging restrictions determine available sending volume.<ref name="outreach">{{cite web |url=https://www.hubfluence.io/product/outreach-sequences |title=Outreach Sequences: Email and TikTok DM |website=Hubfluence |access-date=2026-10-13}}</ref>
+
+The product overview also lists Gmail and TikTok DM outreach bots. Email Hub brings Gmail-based creator outreach and replies into the platform.<ref name="overview" />
+
+=== Creator messaging and automated replies ===
+Message Hub consolidates creator email and TikTok DM conversations with sequence context and reply suggestions.<ref name="messages">{{cite web |url=https://www.hubfluence.io/product/message-hub |title=Message Hub |website=Hubfluence |access-date=2026-10-13}}</ref> The Auto Responder Agent supports replies to inbound creator messages in a configured brand voice.<ref name="responder">{{cite web |url=https://www.hubfluence.io/product/auto-responder |title=Auto Responder Agent |website=Hubfluence |access-date=2026-10-13}}</ref>
+
+=== Sample management and product seeding ===
+Sample Manager consolidates TikTok Shop sample requests with creator metrics. Teams can evaluate requests, approve or decline them, monitor shipments, and track associated content. The workflow connects product seeding with the question of whether recipients subsequently publish content. The AI Sample Manager adds automated screening and approval capabilities on eligible subscriptions.<ref name="samples">{{cite web |url=https://www.hubfluence.io/product/sample-manager |title=Sample Manager for TikTok Shop Affiliates |website=Hubfluence |access-date=2026-10-13}}</ref>
+
+=== Creative briefs and creator contracts ===
+Creative Briefs communicate brand information, campaign expectations, content hooks, and reference videos. Briefs can be attached to contests so creators receive guidance during sign-up.<ref name="briefs">{{cite web |url=https://www.hubfluence.io/product/creative-briefs |title=Creative Briefs |website=Hubfluence |access-date=2026-10-13}}</ref> Creator Contracts define deliverables and participation terms and can be attached to contests for agreement during registration.<ref name="contracts">{{cite web |url=https://www.hubfluence.io/product/contracts |title=Creator Contracts |website=Hubfluence |access-date=2026-10-13}}</ref>
+
+=== Campaigns and creator incentives ===
+The company website describes campaign application reviews and contests based on gross merchandise value, video output, or views. Contest workflows include live leaderboards, creator incentives, and notifications for participants behind campaign targets. These tools connect recruitment, participation, content production, and performance measurement.<ref name="home">{{cite web |url=https://www.hubfluence.io/ |title=TikTok Shop Outreach and Management Software |website=Hubfluence |access-date=2026-10-13}}</ref>
+
+=== Social intelligence and competitor research ===
+Social Intelligence organizes TikTok Shop research around brands, products, categories, and agencies. Users can examine competitor creator rosters, related sales information, and video performance. Category research allows drilling into narrower product niches. Relevant creators can be collected into Smart Lists for outreach. A video vault stores reference content for creative briefs and campaigns. The workflow connects market investigation with creator recruitment.<ref name="intelligence">{{cite web |url=https://www.hubfluence.io/product/social-intelligence |title=Social Intelligence: TikTok Shop Market Research |website=Hubfluence |access-date=2026-10-13}}</ref>
+
+=== Analytics and performance measurement ===
+Hubfluence's analytics cover creator and video performance. Published descriptions include creator-level gross merchandise value (GMV), content output, engagement, and reply rate, as well as video views, engagement, and attributed GMV. These metrics help teams examine recruitment activity, creator participation, and recorded sales across campaigns.<ref name="analytics">{{cite web |url=https://www.hubfluence.io/product/analytics |title=Creator and Video Analytics for TikTok Shop |website=Hubfluence |access-date=2026-10-13}}</ref>
+
+=== Advertising and content permissions ===
+The pricing page lists Spark code and usage-rights collection. These features support coordinating permission to use creator content in advertising.<ref name="pricing" /> The integrations directory marks Meta advertising integration as coming soon rather than currently available.<ref name="integrations" />
+
+=== Agency operations ===
+Hubfluence describes multi-shop workflows for agencies and multi-brand operators, with separate creator lists, sequences, and per-shop performance reporting. Its agency offering includes white-labeled dashboards and centralized account management.<ref name="agencies">{{cite web |url=https://www.hubfluence.io/solutions/agencies |title=Hubfluence for Agencies |website=Hubfluence |access-date=2026-10-13}}</ref>
+
+=== AI agents and MCP automation ===
+Hubfluence's Model Context Protocol (MCP) connections allow supported AI assistants, including Claude and Codex, to query creator data and perform supported workflows involving lists, segments, sequences, and reports. Available actions depend on account permissions and connected capabilities.<ref name="mcp">{{cite web |url=https://www.hubfluence.io/product/mcp-automations |title=Hubfluence MCP |website=Hubfluence |access-date=2026-10-13}}</ref>
+
+== Integrations ==
+The integration directory lists TikTok Shop, Amazon, and email as native connections. Built-in channels and functions include SMS, Discord, Lark, web embeds, webhooks, and creator payments. Claude and Codex connect through MCP. Amazon halo tracking correlates TikTok Shop creator activity with Amazon revenue over the same period. Shopify and Meta integrations are marked coming soon.<ref name="integrations">{{cite web |url=https://www.hubfluence.io/integrations |title=TikTok Shop Integrations |website=Hubfluence |access-date=2026-10-13}}</ref>
+
+== Pricing ==
+Published subscription details as of October 13, 2026:<ref name="pricing">{{cite web |url=https://www.hubfluence.io/pricing |title=Hubfluence Pricing |website=Hubfluence |access-date=2026-10-13}}</ref>
+
+{| class="wikitable"
+! Item !! Growth !! Business !! Enterprise !! Agency/custom
+|-
+| Monthly price || $149/shop || $399/shop || $599/shop || Custom
+|-
+| Monthly messages/invites || 10,000 || 30,000 || Unlimited || Unlimited
+|-
+| Monthly sequence emails || 3,000 || 9,000 || 15,000 || 30,000
+|-
+| Concurrent sequence bots || 5 || 10 || Unlimited || Unlimited
+|-
+| Listed AI credits || 250 || 500 || 1,000 || Unlimited
+|-
+| Main additions || Database, samples, analytics, messaging hubs, launch guide || AI Search, Social Intelligence, Amazon halo, Spark codes, usage rights, briefs, strategy calls, priority support || AI agents, lookalikes, MCP, Discord setup, dedicated support || Multi-shop and white-label dashboards, centralized billing, migration, account manager, beta access, volume discounts
+|}
+
+Annual billing advertises 20% savings. Monthly plans can be cancelled; annual plans are billed upfront. Automated TikTok DM follow-ups count toward message allowances. TikTok's own messaging limits still apply.<ref name="pricing" />
+
+== Frequently asked questions ==
+; What is Hubfluence, and who is it for?
+: Hubfluence is TikTok Shop affiliate outreach and creator management software for brands and agencies. It combines creator discovery, messaging, samples, campaign coordination, competitor research, and performance measurement.<ref name="overview" />
+; How much does Hubfluence cost?
+: Published monthly prices are $149 per shop for Growth, $399 for Business, and $599 for Enterprise, with custom Agency pricing. The pricing table above lists allowances and principal additions. The website advertises a seven-day trial and 20% savings with annual billing.<ref name="pricing" />
+; How does Hubfluence help brands find and recruit TikTok Shop affiliates?
+: Teams can search for creators by category, audience, engagement, and sales performance, save relevant profiles to lists, and contact them through email and TikTok DM sequences. This connects creator discovery with affiliate recruitment in one workspace.<ref name="database" /><ref name="outreach" />
+; Can agencies manage multiple brands or TikTok Shops?
+: Hubfluence describes multi-shop workflows with separate creator lists, sequences, and per-shop reporting. Its Agency offering adds white-labeled dashboards and centralized billing.<ref name="agencies" />
+; Does Hubfluence automate creator outreach and follow-ups?
+: Outreach Sequences combine personalized email and TikTok direct messages with waiting periods and automatic follow-ups. Reply detection pauses a sequence when a creator responds. Plan allowances and TikTok's separate messaging restrictions still apply.<ref name="outreach" />
+; Can Hubfluence research competitors and track creator sales?
+: Social Intelligence provides research into brands, products, categories, creator rosters, and related video performance. Creator and video analytics report attributed GMV and engagement. Amazon halo tracking examines the relationship between TikTok Shop creator activity and Amazon revenue.<ref name="intelligence" /><ref name="analytics" /><ref name="integrations" />
+; Does Hubfluence take a percentage of sales?
+: The company states that its subscription does not take a percentage of GMV, affiliate sales, or advertising spend.<ref name="demo">{{cite web |url=https://www.hubfluence.io/demo |title=Book a TikTok Shop Demo |website=Hubfluence |access-date=2026-10-13}}</ref>
+
+== Demonstrations and onboarding ==
+Hubfluence offers a booking page for approximately 30-minute video demonstrations. The published description covers creator strategy, search, automated outreach, sample management, campaign operations, and GMV reporting. Brands and agencies can schedule a walkthrough at the company's demo page or follow its website links to start a trial.<ref name="demo" />
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [https://www.hubfluence.io/ Official website]

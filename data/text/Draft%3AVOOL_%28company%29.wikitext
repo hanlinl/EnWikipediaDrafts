@@ -1,0 +1,75 @@
+{{AfC submission|d|corp|u=Technician69|ns=118|decliner=S0091|declinets=20261203205820|reason2=ai|ts=20261203145614}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used claude to review spelling and sentences build.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Technician69|Technician69]] ([[User talk:Technician69|talk]]) 14:56, 3 December 2026 (UTC)}}
+
+----
+{{Short description|Estonian electric vehicle charging company}}
+{{Draft topics|northern-europe|business-and-economics|stem}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = VOOL
+| native_name = MultiCharge OÜ
+| native_name_lang = et
+| image = VOOL team, Tallinn.jpg
+| image_caption = The VOOL team at the company's office in Tallinn
+| industry = [[Charging station|Electric vehicle charging]]
+| founded = 2018
+| founders = {{plainlist|
+* Juhan Härm
+* Sander Vahtras
+* Hindrik Kilter
+}}
+| hq_location_city = [[Tallinn]]
+| hq_location_country = Estonia
+| key_people = Juhan Härm (CEO)
+| owner = [[Ehrnrooth family]] (majority, since 2026)<ref name="aripaev2026" />
+| products = VOOL Charger, VOOL LMC, VOOL App, VOOL Portal
+| revenue = €2.7 million
+| revenue_year = 2024
+| num_employees = 44
+| num_employees_year = 2023
+| website = {{URL|https://www.vool.com}}
+}}
+
+'''VOOL''' (legally '''MultiCharge OÜ''') is an Estonian technology company in [[Tallinn]] that designs and manufactures [[electric vehicle]] (EV) charging systems, including chargers, load management controllers and charging software, all developed in-house. It was founded in 2018 by Juhan Härm, Sander Vahtras and Hindrik Kilter.<ref name="techeu2023oct" /><ref name="vestbee2024" /> The name ''vool'' is Estonian for "flow" or "current".<ref name="voolstory" />
+
+== History ==
+[[File:CEO Juhan Härm with VOOL charger.jpg|thumb|Juhan Härm, co-founder and CEO, with a VOOL charger]]
+VOOL was founded in 2018 by Juhan Härm ([[chief executive officer]]), Sander Vahtras (chief product officer) and Hindrik Kilter ([[chief technology officer]]). The idea came from Härm's work at an [[electricity distribution]] company.<ref name="techeu2023oct" />
+
+In 2022 the company received a €1.8 million grant from the [[European Innovation Council]] Accelerator.<ref name="siliconcanals" /> In February 2023 it raised €1.7 million in a [[seed money|seed round]] led by Specialist VC,.<ref name="techeu2023feb" /> In September 2023 it raised a further €1.3 million, bringing its total funding to €4.8 million.<ref name="siliconcanals" /><ref name="eustartups2023" /> At that time it had 44 employees.<ref name="tnw2023" />
+
+In May 2025 VOOL reported revenue of €2.7 million for 2024.<ref name="voolblog2025" /> In October 2026 the Finnish [[Ehrnrooth family|Ehrnrooth]] business family acquired a majority stake in VOOL.<ref name="aripaev2026" />
+
+VOOL's main markets are the Baltic states, Poland, Switzerland, Finland, Sweden and Portugal.<ref name="vestbee2024" /><ref name="vool2024" /> The company focuses on small and medium-sized enterprises (SMEs) that want to manage their EV charging and billing cost-efficiently from a single platform.
+
+== Products ==
+* '''VOOL Charger''' – AC [[charging station|charger]] rated up to 22&nbsp;kW (32&nbsp;A) for single- to three-phase charging, with a fixed 6.5&nbsp;m [[Type 2 connector|Type 2]] cable, 4G, Wi-Fi and Ethernet connectivity, and an [[IP code|IP55]]/IK10-rated enclosure.<ref name="datasheet" />
+* '''VOOL LMC''' (Load Management Controller) – installed in the building's electrical cabinet, it limits charging current to the available grid capacity and selects the phase each charger uses.<ref name="lmcpage" /> One controller manages up to 64 charge points and supports the [[Open Charge Point Protocol]] (OCPP) 1.6 and 2.0.<ref name="onninen" /><ref name="lmcdata" />
+* '''VOOL App''' and '''VOOL Portal''' – a mobile app for drivers and a web portal for businesses that manage chargers.<ref name="tnw2023" />
+
+== References ==
+{{Reflist|refs=
+<ref name="techeu2023oct">{{cite web |title=How VOOL is solving the last-mile energy grid problem for electric vehicles |url=https://tech.eu/2023/10/27/how-vool-is-solving-the-last-mile-energy-grid-problem-for-electric-vehicles/ |website=Tech.eu |date=27 October 2023 |access-date=3 December 2026}}</ref>
+<ref name="vestbee2024">{{cite web |title=Estonian EV charging startup VOOL raises €300k from Alexela |url=https://www.vestbee.com/insights/articles/estonian-vool-raises-300k |website=Vestbee |date=9 May 2024 |access-date=3 December 2026}}</ref>
+<ref name="voolstory">{{cite web |title=Powering Change with Purpose |url=https://www.vool.com/about-us/our-story-new/ |publisher=VOOL |access-date=3 December 2026}}</ref>
+<ref name="techeu2023feb">{{cite web |title=Estonia's VOOL hooks up another €1.7 million for EV charging fleet |url=https://tech.eu/2023/02/02/estonian-ev-charging-vool-recharges/ |website=Tech.eu |date=2 February 2023 |access-date=3 December 2026}}</ref>
+<ref name="siliconcanals">{{cite web |title=Estonia-based VOOL bags €1.3M to expand production of 'efficient' EV chargers |url=https://siliconcanals.com/vool-bags-1-3m/ |website=Silicon Canals |date=September 2023 |access-date=3 December 2026}}</ref>
+<ref name="eustartups2023">{{cite web |title=Tallinn-based EV charging startup VOOL snaps €2,92 million to turbocharge serial production |url=https://www.eu-startups.com/2023/09/tallinn-based-ev-charging-startup-vool-snaps-e292-million-to-turbocharge-serial-production/ |website=EU-Startups |date=7 September 2023 |access-date=3 December 2026}}</ref>
+<ref name="tnw2023">{{cite web |title=EV charging startup VOOL bags €2.9M to scale production, optimise grid usage |url=https://thenextweb.com/news/ev-charging-startup-vool-funding-scale-production-optimise-grid-usage |website=The Next Web |date=7 September 2023 |access-date=3 December 2026}}</ref>
+<ref name="voolblog2025">{{cite web |title=Fuel for the future: VOOL raises €1.5M to accelerate growth |url=https://www.vool.com/resources/blog/Fuel-for-the-future/ |publisher=VOOL |date=27 May 2025 |access-date=3 December 2026}}</ref>
+<ref name="datasheet">{{cite web |title=Elektriauto laadija andmeleht – VOOL |url=https://alexela.ee/sites/default/files/documents/2024-11/Vool_info.pdf |publisher=Alexela |year=2024 |language=et |access-date=3 December 2026}}</ref>
+<ref name="lmcpage">{{cite web |title=VOOL LMC |url=https://www.vool.com/products/vool-lmc |publisher=VOOL |access-date=3 December 2026}}</ref>
+<ref name="onninen">{{cite web |title=VOOL LMC 100A |url=https://www.onninen.fi/en/vool-smart-sensor-vool-lmc-100a/p/DCM631 |publisher=Onninen |access-date=3 December 2026}}</ref>
+<ref name="aripaev2026">{{cite news |title=Raskustega võidelnud idufirma suuromanikuks sai jõukas Soome äriperekond |url=https://www.aripaev.ee/uudised/2026/10/12/raskustega-voidelnud-idufirma-suuromanikuks-sai-joukas-soome-ariperekond |work=Äripäev |date=12 October 2026 |language=et |url-access=subscription |access-date=3 December 2026}}</ref>
+<ref name="vool2024">{{cite web |title=VOOL's Electrifying 2024: A Year of Innovation and Expansion! |url=https://www.vool.com/resources/blog/looking-back-at-2024/ |publisher=VOOL |access-date=3 December 2026}}</ref>
+<ref name="lmcdata">{{cite web |title=Technical data – LMC |url=https://support.vool.com/en/articles/8305096-technical-data-lmc |publisher=VOOL |access-date=3 December 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://www.vool.com}}
+
+[[:Category:Technology companies of Estonia]]
+[[:Category:Companies based in Tallinn]]
+[[:Category:Technology companies established in 2018]]

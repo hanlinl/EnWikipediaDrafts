@@ -1,0 +1,67 @@
+{{AfC submission|d|ai|u=Abbeycx|ns=118|decliner=ChrysGalley|declinets=20261111103530|reason2=corp|ts=20261111102214}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We can't accept AI assisted drafts, but thank you for disclosing that. It's just a firm ban. Also, and probably more fundamentally, you will need to meet [[WP:NCORP]] and that is not demonstrated here, the sources are not sufficient for any draft, and way short on the very demanding NCORP requirement to show corporate depth. It is highly unlikely this company can meet that requirement. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 10:35, 11 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://claude.ai/share/96d7303e-c43e-47d0-95d0-3ed086f271e6</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Abbeycx|Abbeycx]] ([[User talk:Abbeycx|talk]]) 10:22, 11 November 2026 (UTC)}}
+
+----
+
+{{Short description|Philippine construction company}}
+{{Draft topics|southeast-asia|business-and-economics|stem}}
+{{AfC topic|org}}
+
+{{subst:AfC submission/coilpaid}}
+{{Infobox company
+| name           = Actuate Builders Inc.
+| type           = [[Privately held company|Private]]
+| industry       = [[Construction]]
+| founded        = 2010
+| hq_location    = Bonifacio High Street, [[Bonifacio Global City]], [[Taguig]]
+| hq_location_country = Philippines
+| area_served    = Philippines
+| key_people     = Miguel Garcia (Chairman and CEO)
+| services       = Design and build, office fit-out, structural and civil works, joinery, property technology, consulting
+| website        = {{URL|abi-ph.com}}
+}}
+
+'''Actuate Builders Inc.''' ('''ABI''') is a Philippine general construction company that provides design-and-build, office fit-out, structural and civil works, and joinery services. Founded in 2010 as an interior fit-out contractor for [[business process outsourcing]] (BPO) companies, it later expanded into general contracting and property technology. The company is headquartered in [[Bonifacio Global City]], [[Taguig]].<ref name="home" /><ref name="about" />
+
+== History ==
+Actuate Builders Inc. was founded in 2010. Its early work consisted of electrical and mechanical works for office fit-out projects, mainly for BPO clients.<ref name="about" /> In 2011 the company set up a joinery division to produce custom furniture and cabinetry.<ref name="about" />
+
+By 2012 ABI had become a full-service general contractor covering civil, mechanical, electrical, sanitary and fire protection works.<ref name="about" /> Around 2014 it began training staff and hiring for larger building types, including hospitals, condominiums, offices and hotels. It took on structural projects from 2015.<ref name="about" />
+
+In 2020, during the [[COVID-19 pandemic in the Philippines|COVID-19 pandemic]], the company built [[Biosafety level|Biosafety Level 2]] PCR testing laboratories.<ref name="about" /> It later added property technology services, which it describes as using artificial intelligence, data analytics and [[Internet of things]] systems in buildings.<ref name="about" />
+
+== Services ==
+ABI operates as a design-and-build contractor, handling projects from architectural design through construction.<ref name="home" /><ref name="services" /> Its listed service lines are:<ref name="services" />
+* Structural and civil works for developers, local government units and hospitals.
+* Office fit-out, mainly for BPO companies, shared service centres, clinics and retail tenants.
+* Property technology, the integration of building systems for efficiency and security.
+* Joinery, custom furniture and cabinetry for fit-out and residential projects.
+* ABI Smart Spaces, smart building systems offered under an operating expense (OPEX) model.
+* Consulting for foreign companies setting up operations in the Philippines, including BPO site selection and regulatory compliance.
+
+== Notable projects ==
+ABI was the construction company for Uma Nota Manila, a 650-square-metre Japanese-Brazilian restaurant that opened in March 2024. The interior, designed by Dubai-based The Odd Duck Design, won the Interior Design Renovation category at the 2024 LIV Hospitality Design Awards.<ref name="liv" />
+
+The company's portfolio lists office fit-outs for Alternergy, a Philippine renewable energy developer; Etiqa, an insurance provider; and AFNI, a customer engagement company.<ref name="works" />
+
+== Licensing ==
+ABI states that it holds a Triple A (AAA) licence from the [[Philippine Contractors Accreditation Board]] (PCAB) for architectural, electrical, mechanical and fire protection works.<ref name="about" />
+
+== References ==
+{{reflist|refs=
+<ref name="home">{{cite web |url=https://abi-ph.com/ |title=Your Trusted Construction Firm in the Philippines |publisher=Actuate Builders Inc. |access-date=11 November 2026}}</ref>
+<ref name="about">{{cite web |url=https://abi-ph.com/about-us/|title=About ABI |publisher=Actuate Builders Inc. |access-date=11 November 2026}}</ref>
+<ref name="services">{{cite web |url=https://abi-ph.com/services/|title=Our Services |publisher=Actuate Builders Inc. |access-date=11 November 2026}}</ref>
+<ref name="works">{{cite web |url=https://abi-ph.com/our-works/ |title=Our Works |publisher=Actuate Builders Inc. |access-date=11 November 2026}}</ref>
+<ref name="liv">{{cite web |url=https://livawards.com/winner/special/2024/1641/0/|title=Uma Nota |publisher=LIV Hospitality Design Awards |year=2024 |access-date=11 November 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://abi-ph.com/}}
+
+[[:Category:Construction and civil engineering companies of the Philippines]]
+[[:Category:Companies based in Taguig]]
+[[:Category:Construction and civil engineering companies established in 2010]]

@@ -1,0 +1,73 @@
+{{AfC submission|d|ai|u=SHARFRS1|ns=118|decliner=Sulfurboy|declinets=20261127064129|ts=20261126124033}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiAI used for translation, referencing, fixing errors
+https://gemini.google.com/app/bb0be267bd5d0100?is_sa=1&is_sa=1&android-min-version=301356232&ios-min-version=322.0&campaign_id=bkws&utm_source=sem&utm_source=google&utm_medium=paid-media&utm_medium=cpc&utm_campaign=bkws&utm_campaign=2024ptBR_gemfeb&pt=9008&mt=8&ct=p-growth-sem-bkws&gclsrc=aw.ds&gad_source=1&gad_campaignid=20437330524&gbraid=0AAAAApk5BhmpGXatGfWG_HPkxQ_IDOEfZ&gclid=Cj0KCQjw0Y3HBhCxARIsAN7931VyeXhDfU1b9682h9xb6et-0hWa6C1fyRL8iFj8T2t-qPcUWGPygbEaAipgEALw_wcB&pli=1</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:SHARFRS1|SHARFRS1]] ([[User talk:SHARFRS1|talk]]) 12:40, 26 November 2026 (UTC)}}
+
+----
+
+{{Short description|American cruciform tail retarding device for low-altitude aircraft bombs}}
+{{Draft topics|military-and-warfare|transportation|engineering}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Use dmy dates|date=November 2026}}
+
+A '''Snakeye''' is an American [[tail retarding device]] (TRD) fitted to conventional [[general-purpose bomb]]s—specifically the [[Mark 81]], [[Mark 82]], [[Mark 83]], and [[M117 bomb|M117]]—to slow their rate of descent during low-altitude and dive-bombing attacks.<ref name="Hewson2003">{{cite book |last=Hewson |first=Robert |title=Jane's Air-Launched Weapons 2003 |location=Coulsdon |publisher=Jane's Information Group |year=2003 |pages=555–557 |isbn=0-7106-0866-7}}</ref><ref name="NWC6979">{{cite techreport |title=Design and Development History of U.S. Aircraft Bombs With Applications for Development of Advanced Bomb Systems |number=NWC TP 6979, Vol. 1 |institution=Naval Weapons Center |location=China Lake, California |year=1990}}</ref> Using four spring-loaded, cruciform-deploying aerodynamic braking fins, the assembly increases drag immediately after release so that the attacking aircraft can clear the blast and fragmentation radius before detonation.<ref name="Hewson2003" /><ref name="NAVEDTRA14313">{{cite manual |title=Aviation Ordnanceman: Aircraft Bombs, Fuzes, and Associated Components |series=NAVEDTRA 14313 |publisher=United States Navy / Bureau of Naval Weapons |chapter=Chapter 1: Aircraft Bombs}}</ref>
+
+[[File:Mk. 81, Mk. 82 Bombs freigestellt.jpg|thumb|A [[Mark 82]] bomb fitted with a Mk 15 Snakeye cruciform retarding tail assembly]]
+[[File:A-4M Skyhawks of VMA-331 drop bombs 1978.jpg|thumb|[[Douglas A-4 Skyhawk|A-4M Skyhawk]] aircraft of [[VMA-331]] releasing Mark 82 Snakeye bombs in 1978]]
+[[File:330-PSA-29-65 (USN 1108876) (22324473193).jpg|thumb|Mark 82 Snakeye bombs descending toward a target during testing]]
+
+== Development ==
+Development of the Snakeye retarding tail mechanism began in 1960 as a joint effort by the United States Navy's [[Bureau of Naval Weapons]] (BuWeps), the [[Naval Ordnance Test Station]] (later [[Naval Air Weapons Station China Lake]]), and the [[Douglas Aircraft Company]].<ref name="NWC6979" /><ref name="Hewson2003" /> The programme sought to enable high-speed, low-level delivery of [[Mark 80 series]] bombs without exposing the releasing aircraft to fragments from its own ordnance.<ref name="NWC6979" />
+
+Early drop trials revealed aerodynamic instability and excessive [[circular error probable|dispersion]] after fin deployment.<ref name="NWC6979" /> Following structural and aerodynamic refinements, service evaluation began in 1963.<ref name="NWC6979" /> Production variants of the Snakeye tail assembly were delivered between 1964 and 1967 to the [[United States Navy]], [[United States Marine Corps]], and [[United States Air Force]], and were subsequently exported to allied air arms.<ref name="Hewson2003" /><ref name="Flack2005">{{cite book |last=Flack |first=Jeremy |title=Lenk- und Abwurfwaffen der NATO-Luftwaffen |location=Stuttgart |publisher=Motorbuch Verlag |year=2005 |page=80 |isbn=978-3-613-02525-7 |language=de}}</ref>
+
+== Design and operation ==
+The Snakeye tail assembly replaces the standard conical low-drag fin unit at the rear of a free-fall bomb.<ref name="NAVEDTRA14313" /> It incorporates four spring-actuated metal drag plates hinged to open outward in a cruciform pattern upon release.<ref name="Hewson2003" /><ref name="ADA014735">{{cite techreport |title=Wind Tunnel Tests of Three Candidate MK 82 Snakeye Bomb Replacement Configurations |number=ADA014735 |institution=Defense Technical Information Center / Naval Surface Weapons Center |year=1975}}</ref>
+
+When deployed in the high-drag configuration, the opened fins sharply decelerate the bomb and steepen its impact trajectory.<ref name="Hewson2003" /> In addition to providing safe aircraft separation at release altitudes as low as {{convert|35|m|ft|0}} and airspeeds up to {{convert|1019|km/h|kn|0}}, the steeper impact angle and lower terminal velocity reduce the likelihood of the bomb ricocheting off hard ground or water surfaces.<ref name="Hewson2003" /> For medium- or high-altitude delivery, the pilot can select an unretarded mode prior to release via a cockpit arming switch, keeping the fins locked closed so the weapon falls along a conventional low-drag ballistic trajectory.<ref name="Hewson2003" /><ref name="NAVEDTRA14313" />
+
+{| class="wikitable"
+|+ Snakeye tail retarding assemblies by bomb type
+|-
+! Bomb model
+! [[Mark 81]]
+! [[Mark 82]]
+! [[Mark 83]]
+! [[M117 bomb|M117]]
+|-
+| '''Tail retarding device'''
+| Mark 14
+| Mark 15 / BSU-86
+| MAU-91
+| MAU-91
+|}
+
+== Operational history and replacement ==
+Snakeye-equipped bombs saw extensive combat use with United States forces during the [[Vietnam War]], where low-level strike missions against heavily defended targets required retarded delivery.<ref name="NWC6979" /><ref name="Hewson2003" /> Exported Snakeye kits were also employed by foreign operators, notably during the [[Falklands War]] in 1982: on 21 May 1982, [[Douglas A-4 Skyhawk|A-4Q]] [[fighter aircraft|fighter]]-bombers of the [[Argentine Naval Aviation]]'s 3rd Fighter and Attack Squadron (''3ª Escuadrilla Aeronaval de Caza y Ataque'') used Snakeye-retarded Mark 82 bombs in low-altitude attacks against the Royal Navy [[Type 21 frigate|Type 21]] [[frigate]] {{HMS|Ardent|F184|6}} in [[Falkland Sound]], scoring multiple hits that contributed to the ship's sinking.<ref name="Hewson2003" /><ref name="Burden1986">{{cite book |last1=Burden |first1=Rodney A. |last2=Draper |first2=Michael I. |last3=Rough |first3=Douglas A. |last4=Smith |first4=Colin R. |last5=Wilton |first5=David |title=Falklands: The Air War |location=Twickenham |publisher=British Aviation Research Group |year=1986 |pages=108–111 |isbn=0-906339-05-7}}</ref><ref name="Chant2001">{{cite book |last=Chant |first=Christopher |title=Air War in the Falklands 1982 |location=Oxford |publisher=Osprey Publishing |year=2001 |pages=59–61 |isbn=1-84176-293-8}}</ref>
+
+During the 1990s, United States military services phased out mechanical cruciform Snakeye assemblies in favour of [[ballute]]-type Air Inflatable Retarders (AIR), such as the BSU-49/B (for the Mark 82), BSU-85/B (for the Mark 83), and BSU-50/B (for the [[Mark 84]]), which permit release at supersonic speeds up to [[Mach number|Mach]] 1.25.<ref name="Hewson2003" /><ref name="Flack2005" /> Outside the United States, Snakeye tail assemblies remained in inventory with several air forces.<ref name="Hewson2003" />
+
+== See also ==
+* [[Tail retarding device]]
+* [[Ballute]]
+* [[Mark 82 bomb]]
+* [[Air inflatable retarder]]
+
+== References ==
+{{Reflist}}
+
+== Further reading ==
+* {{cite book |last=Burden |first=Rodney A. |last2=Draper |first2=Michael I. |last3=Rough |first3=Douglas A. |last4=Smith |first4=Colin R. |last5=Wilton |first5=David |title=Falklands: The Air War |location=Twickenham |publisher=British Aviation Research Group |year=1986 |isbn=0-906339-05-7}}
+* {{cite book |last=Chant |first=Christopher |title=Air War in the Falklands 1982 |location=Oxford |publisher=Osprey Publishing |year=2001 |isbn=1-84176-293-8}}
+* {{cite book |last=Flack |first=Jeremy |title=Lenk- und Abwurfwaffen der NATO-Luftwaffen |location=Stuttgart |publisher=Motorbuch Verlag |year=2005 |isbn=978-3-613-02525-7 |language=de}}
+* {{cite book |last=Hewson |first=Robert |title=Jane's Air-Launched Weapons 2003 |location=Coulsdon |publisher=Jane's Information Group |year=2003 |isbn=0-7106-0866-7}}
+
+[[:Category:Aerial bombs]]
+[[:Category:Aerial bombs of the United States]]
+[[:Category:Cold War weapons of the United States]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

@@ -1,0 +1,25 @@
+{{AfC submission|d|nn|u=Ziemowit Ostrowski|ns=118|decliner=Significa liberdade|declinets=20261123142506|ts=20261113090734}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>During the preparation of this work, the author used a generative AI tool solely to improve readability, check grammar, and refine phrasing. All scientific content, definitions, and conclusions were conceived, verified, and edited by the author, who take full responsibility for the final text.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Ziemowit Ostrowski|Ziemowit Ostrowski]] ([[User talk:Ziemowit Ostrowski|talk]]) 09:07, 13 November 2026 (UTC)}}
+
+----
+
+{{Short description|Software medical device }}
+{{Draft topics|computing}}
+{{AfC topic|stem}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''Medical Device Software (MDSW)''' is [[medical software]] intended to perform one or more medical purposes — such as diagnosis, prediction, prevention, monitoring or treatment planning. 
+
+The MDSW term is defined under the [[EU MDR]] and encompasses both standalone applications — wchich can run via a [[Software as a service|SaaS]] or as a [[On-premises software|on-prem]] setups — and software that drives or influences a hardware medical device<ref>{{webarchive |url=https://web.archive.org/web/20261030101911/https://health.ec.europa.eu/system/files/2021-03/md_mdcg_2021_mdsw_en_0.pdf |title=Is your software a Medical Device? |date=October 30, 2026}}</ref>. 
+
+== See also ==
+
+* [[Software as a Medical Device]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+[[:Category:Medical software]]
+[[:Category:Medical devices]]

@@ -1,0 +1,76 @@
+{{AfC submission|d|ai|u=Rose Hanah|ns=118|decliner=Helpful Raccoon|declinets=20261009023312|reason2=bio|ts=20261008215614}} <!-- Do not remove this line! -->
+{{AfC submission|d|v|u=Rose Hanah|ns=118|decliner=S0091|declinets=20261008203818|reason2=ai|small=yes|ts=20261008203356}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=No indication of meeting Wikipedia's inclusion criteria. Note: You are only allowed to use LLMs for translation if you are translating from a pre-existing Wikipedia article in another language. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 02:33, 9 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help organise research, understand Wikipedia formatting, translate some of my own Malay writing into English, and format citations. Earlier in the drafting process, ChatGPT also generated some working text, which I later revised and replaced with wording based on my own writing and the cited sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Rose Hanah|Rose Hanah]] ([[User talk:Rose Hanah|talk]]) 21:56, 8 October 2026 (UTC)}}
+
+{{AfC comment|1=This will need to be rewritten.  See [[WP:Your first article]]. [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 20:38, 8 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help organise research, format citations, understand Wikipedia formatting, and generate some working draft text. I reviewed and edited the material against the cited sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Rose Hanah|Rose Hanah]] ([[User talk:Rose Hanah|talk]]) 20:33, 8 October 2026 (UTC)}}
+
+----
+
+{{Short description|Malaysian Creative Entrepreneur}}
+{{Draft topics|asia}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+<!-- Opening paragraph to be written here, using the published sources. -->
+<!-- Opening paragraph to be written here, using the published sources. -->
+[[File:Farid Zulkepli 2026.jpg|thumb|Farid Zulkepli, Malaysian creative director and entrepreneur.]]
+
+[[File:Flytone team.jpg|thumb|Farid Zulkepli and his staff at MAREC'17 Exhibition]]
+
+Farid Zulkepli is a Malaysian creative entrepreneur involved in creative technology, film, events and arts and cultural development.<ref name="MalayMailKepak">{{cite news
+ |author=Arif Zikri
+ |title=‘Kepak Kepuk’, an AI-made song inspired by traditional Malay rhythms, strikes a chord on Facebook
+ |work=Malay Mail
+ |date=5 November 2025
+ |url=https://www.malaymail.com/news/showbiz/2025/11/05/kepak-kepuk-an-ai-made-song-inspired-by-traditional-malay-rhythms-strikes-a-chord-on-facebook/197285
+}}</ref><ref name="Sinar2025">{{cite news
+ |author=Aisyah Basaruddin
+ |title=BudayaVerse 2025 dilancar, satukan seni budaya dan teknologi
+ |work=Sinar Harian
+ |date=17 September 2025
+ |language=ms
+ |url=https://www.sinarharian.com.my/article/748330/berita/nasional/budayaverse-2025-dilancar-satukan-seni-budaya-dan-teknologi
+}}</ref>
+
+=== CRESDO and BudayaVerse ===
+
+[[File:Farid Zulkepli portrait.jpg|thumb|Farid Zulkepli]]
+
+The idea for BudayaVerse was initiated by Farid.<ref name="TMR2026">{{cite news
+ |author=Akmar Annuar
+ |title=BudayaVerse links culture, smart city era
+ |work=The Malaysian Reserve
+ |date=6 January 2026
+ |url=https://themalaysianreserve.com/2026/01/06/budayaverse-links-culture-smart-city-era/
+}}</ref>
+
+BudayaVerse is a cultural technology expo that brings together arts and culture with digital technology, including smart tourism and smart city concepts.<ref name="TMR2026" /><ref name="Sinar2025" />
+
+Farid is an ASWARA alumnus and one of the founders of the Creative & Cultural Strategic Development Organisation (CRESDO).<ref name="TMR2026" />
+
+In September 2025, he was identified as vice-chairman of CRESDO.<ref name="Sinar2025" />
+
+=== AIGC filmmaking ===
+
+[[File:FINAS Visit.jpg|thumb|Datuk Azmir Saifuddin Mutalib, Chief Executive Officer of FINAS (left), and Farid Zulkepli (right)]]
+
+Farid was also involved in the production of the AIGC film ''S.I.A.G.A 786: Black Ops'', developed together with Amrulqays and Gohead Gaucho. ''Utusan Sarawak'' described the production as a 50-minute film.<ref name="SIAGA2026">{{cite news
+ |author=Earl Anek
+ |title=Eksklusif: Dari robot arnab ke filem AI 50 minit, kisah di sebalik S.I.A.G.A 786: Black Ops
+ |work=Utusan Sarawak
+ |date=14 June 2026
+ |language=ms
+ |url=https://utusansarawak.com.my/eksklusif-dari-robot-arnab-ke-filem-ai-50-minit-kisah-di-sebalik-s-i-a-g-a-786-black-ops/
+}}</ref>
+
+=== Music and artificial intelligence ===
+
+Farid also explored the use of artificial intelligence in a traditional Malay-style song titled ''Kepak Kepuk''. He wrote the song structure and lyrics, while the melodies and vocals were generated using Suno AI.<ref name="MalayMailKepak" />
+
+== References ==
+{{reflist}}

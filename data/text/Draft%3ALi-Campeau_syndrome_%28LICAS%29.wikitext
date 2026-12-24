@@ -1,0 +1,56 @@
+{{AfC submission|d|ai|u=ContribToWiki|ns=118|decliner=Ozzie10aaaa|declinets=20261026193536|ts=20261007154759}} <!-- Do not remove this line! -->
+
+- comment: have reviewed the text and removed a few sentences which didn't sound natural. Also removed the history section since it did not add much.
+
+{{AfC comment|1=notable, not too happy about LLM use [[User:Ozzie10aaaa|Ozzie10aaaa]] ([[User talk:Ozzie10aaaa|talk]]) 18:42, 23 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://chatgpt.com/s/t_6ac6698ccb748191947735850b7e13d4</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:ContribToWiki|ContribToWiki]] ([[User talk:ContribToWiki|talk]]) 15:47, 7 October 2026 (UTC)}}
+
+----
+
+{{Draft topics|medicine-and-health}}
+{{AfC topic|stem}}
+
+<!-- Suggested page title: Li–Campeau syndrome --> <!-- Unpublished draft based on user-supplied OMIM entry 619189 and verified bibliographic sources. -->{{Infobox medical condition
+| name = Li–Campeau syndrome
+| synonyms = LICAS
+| specialty = [[Medical genetics]], [[neurology]]
+| symptoms = Developmental delay, intellectual disability, variable congenital anomalies
+| causes = Biallelic pathogenic variants in ''UBR7''
+}}'''Li–Campeau syndrome''' ('''LICAS''') is a rare [[autosomal recessive]] [[neurodevelopmental disorder]] caused by pathogenic variants in both copies of the ''UBR7'' gene. Reported features include [[developmental delay]], [[intellectual disability]], distinctive facial features, [[hypothyroidism]], and variable heart and genital abnormalities.<ref name="MedGen">{{cite web |title=Li-Campeau syndrome (Concept ID: C5543068) |url=https://www.ncbi.nlm.nih.gov/medgen/1788485 |access-date=2026-10-06 |website=MedGen |publisher=National Center for Biotechnology Information}}</ref><ref name="Edizadeh2023">{{cite journal |last1=Edizadeh |first1=Masoud |last2=Kaymakcalan |first2=Hande |last3=Farajzadeh Valilou |first3=Saeed |last4=Şahin |first4=Yavuz |year=2023 |title=Eighth case of Li-Campeau syndrome in a Turkish patient caused by a novel pathogenic variant in UBR7 and expanding the phenotype |journal=American Journal of Medical Genetics Part A |volume=191 |issue=5 |pages=1465–1469 |doi=10.1002/ajmg.a.63146 |pmid=36757286}}</ref>
+
+== Signs and symptoms ==
+In the original report, seven children from six unrelated families were evaluated between the ages of two and ten years. All had global developmental delay and intellectual disability. Low [[muscle tone]] was common, and some children had no speech. Six had [[seizures]] beginning in infancy or early childhood.<ref name="OMIM">{{cite web |title=Li-Campeau syndrome; LICAS |url=https://www.omim.org/entry/619189 |website=Online Mendelian Inheritance in Man |publisher=Johns Hopkins University |id=619189}}</ref>
+
+Other findings in that series included [[cardiac]] abnormalities in five children, [[hypothyroidism]] in four, and short stature in five. All six boys had [[genital]] abnormalities, predominantly undescended [[testes]]; one also had a small [[penis]]. Two siblings had microcephaly.<ref name="OMIM" />
+
+Facial features include [[Ptosis (eyelid)|drooping upper eyelids]], widely spaced eyes, a prominent forehead, thick eyebrows, low-set ears, and a long philtrum. [[Strabismus]], epicanthal folds, downward-slanting eyelid openings, and a high-arched [[palate]] have also been described. Less common findings include [[scoliosis]], increased body hair, underdeveloped kneecaps, long fingers, a single transverse palmar crease, and [[gastrointestinal]] dysmotility.<ref name="OMIM" />
+
+Cardiac findings include [[atrial]] and [[ventricular]] septal defects, [[patent ductus arteriosus]], and [[patent foramen ovale]]. Brain imaging was performed in four children in the initial cohort. Reported abnormalities included enlarged [[ventricles]], cortical atrophy, a thin [[corpus callosum]], delayed myelination, and nonspecific [[white matter]] changes.<ref name="OMIM" />
+
+== Genetics ==
+The condition is caused by homozygous or [[Compound heterozygosity|compound heterozygous]] pathogenic variants in ''UBR7'', located on chromosome 14q32.12. The variants identified in the original families segregated with the disorder in a pattern consistent with autosomal recessive inheritance.<ref name="OMIM" />
+
+Reported variants included [[frameshift]], [[nonsense]], splice-site, and [[missense]] variants, as well as an intragenic deletion. The investigators predicted a [[loss-of-function]] mechanism. Cells obtained from three patients showed loss of UBR7 protein, consistent with this hypothesis.<ref name="OMIM" />
+
+In an independent case reported in 2023, an affected child had a [[homozygous]] splice-site variant, while each parent carried one copy. The investigators predicted that the variant would impair UBR7 function.<ref name="Edizadeh2023" />
+
+== Diagnosis ==
+In the original cohort, the genetic findings were identified through [[exome]] or [[genome sequencing]].<ref name="OMIM" /> In the 2023 case report, exome sequencing identified the ''UBR7'' variant, and [[Sanger sequencing]] confirmed its presence in the child and carrier status in the parents.<ref name="Edizadeh2023" />
+
+==Research==
+Experiments involving the ''[[Caenorhabditis elegans]]'' counterpart of ''UBR7'' identified developmental defects and altered Notch signaling in germline stem cells, suggesting a role for the protein in developmental signaling.<ref name="OMIM" />
+
+In 2023, researchers generated an [[induced pluripotent stem cell]] line from blood cells of a seven-year-old boy with the syndrome. The patient carried two different ''UBR7'' variants.<ref name="Li2023">{{cite journal |last1=Li |first1=Benchang |last2=Zhou |first2=Yafei |last3=Che |first3=Fengyu |display-authors=etal |year=2023 |title=Establishment of a novel human induced pluripotent stem cell line (SIPDi001-A) with compound heterozygous mutations in the UBR7 gene from a Li-Campeau syndrome patient |journal=Stem Cell Research |volume=71 |pages=103165 |doi=10.1016/j.scr.2023.103165 |pmid=37478672}}</ref> This line can thus be used by other researchers to understand consequences on cell differentiation and function.<!-- Important, do not remove anything above this line before article has been created. -->
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+
+== External links ==
+
+* [https://www.omim.org/entry/619189 Li–Campeau syndrome] in [[Online Mendelian Inheritance in Man]] (OMIM 619189)<!-- Suggested categories, to activate if the draft is accepted into article space:
+[[:Category:Autosomal recessive disorders]]
+[[:Category:Genetic syndromes]]
+[[:Category:Neurodevelopmental disorders]]
+-->

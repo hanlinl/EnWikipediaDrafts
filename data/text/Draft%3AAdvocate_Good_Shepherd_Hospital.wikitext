@@ -1,0 +1,96 @@
+{{Draft topics|medicine-and-health}}
+{{AfC topic|org}}
+{{AfC submission|||ts=20261209022509|u=Illinois73738|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Gemini used for wiki formatting. Didn't know I needed the transcript, I dont let it save anything</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Illinois73738|Illinois73738]] ([[User talk:Illinois73738|talk]]) 02:25, 9 December 2026 (UTC)}}
+{{AfC submission|t||ts=20261209015720|u=Illinois73738|ns=118|demo=}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+
+{{Use American English}} {{Use mdy dates}}{{Infobox hospital
+| name = Advocate Good Shepherd Hospital
+| image = 
+| caption = 
+| location = 450 West Highway 22, [[Barrington, Illinois|Barrington]]
+| state = Illinois
+| country = United States
+| funding = Non-profit
+| type = General
+| emergency = [[Trauma center|Level II trauma center]]
+| beds = 176
+| founded = 1979
+| website = {{URL|https://www.advocatehealth.com/gshp}}
+| org/group = [[Advocate Health Care]]
+}}'''Advocate Good Shepherd Hospital''' is a nonprofit community hospital near [[Lake Barrington, Illinois]], United States, with a Barrington mailing address. Opened in 1979, it is part of [[Advocate Health Care]]. The hospital had 176 authorized beds in 2024 and is designated as a Level II trauma center.<ref name="IDPH">{{cite web |title=Advocate Good Shepherd Hospital |url=https://healthcarereportcard.illinois.gov/hospital/101286 |publisher=Illinois Department of Public Health}}</ref><ref name="Beds">{{cite web |title=Staffing – Authorized Beds |url=https://healthcarereportcard.illinois.gov/hospital/101286/staffing/authorized-beds |publisher=Illinois Department of Public Health}}</ref><ref name="Expansion2013">{{cite news |date=May 7, 2013 |title=Good Shepherd Hospital plans $247 million modernization |url=https://www.dailyherald.com/20130507/news/good-shepherd-hospital-plans-247-million-modernization/ |work=Daily Herald}}</ref>
+
+== History ==
+
+=== Establishment and expansion ===
+In 1973, the [[Quaker Oats Company]] donated property formerly used for agricultural research for the development of Good Shepherd Hospital. The hospital opened in 1979. An outpatient pavilion opened in 2001, followed by a cardiac care center in 2005 and a replacement emergency department in 2007.<ref name="Library">{{cite web |title=Barrington timeline 1950–1999 |url=https://www.balibrary.org/local-history/343-timeline3 |publisher=Barrington Area Library}}</ref><ref name="Expansion2013" />
+
+=== Campus modernization ===
+A $247 million redevelopment of the hospital began in 2013 and was completed in December 2017. The project included {{convert|230000|sqft|m2}} of additional floor space and renovations to {{convert|150000|sqft|m2}} of existing facilities.<ref name="Modernization">{{cite news |date=December 14, 2017 |title=Good Shepherd's $247 million makeover complete |url=https://www.dailyherald.com/20171214/news/good-shepherds-247-million-makeover-complete/ |work=Daily Herald}}</ref><ref>{{cite web |date=December 14, 2017 |title=Advocate Good Shepherd completes $247M renovation, expansion project |url=https://www.beckershospitalreview.com/capital/advocate-good-shepherd-completes-247m-renovation-expansion-project/ |work=Becker's Hospital Review}}</ref>
+
+The redevelopment provided private rooms for all inpatients, expanded intensive care and surgical facilities, and added space for cardiac procedures, breast care and rehabilitation. It also incorporated [[green roof]] technology.<ref name="Modernization" />
+
+== Cardiovascular care ==
+The Kocourek Family Cardiac Care Center houses the hospital's Advocate Heart Institute services. These include [[interventional cardiology]], [[cardiac electrophysiology]], minimally invasive cardiac surgery and [[coronary artery bypass surgery]]. The hospital uses a care model in which cardiac surgery patients can remain in one room during successive phases of recovery.<ref name="HeartInstitute">{{cite web |title=Advocate Heart Institute at Advocate Good Shepherd |url=https://www.advocatehealth.com/gshp/health-services/advocate-heart-institute |publisher=Advocate Health Care}}</ref>
+
+=== National cardiovascular rankings ===
+The hospital appeared on the annual 50 Top Cardiovascular Hospitals list published by ''[[Fortune (magazine)|Fortune]]'' in collaboration with PINC AI and Premier in 2023, 2024 and 2025. Its community hospital rankings were as follows:
+{| class="wikitable"
+!Year
+!Community hospital ranking
+|-
+|2023
+|9th<ref name="Fortune2023">{{cite web |date=March 15, 2023 |title=The Fortune/PINC AI 50 Top Cardiovascular Hospitals 2023 |url=https://fortune.com/2023/03/15/50-top-cardiovascular-hospitals-2023-pinc-ai/ |work=Fortune}}</ref>
+|-
+|2024
+|9th<ref name="Fortune2024">{{cite web |date=February 15, 2024 |title=The Fortune/PINC AI 50 Top Cardiovascular Hospitals 2024 |url=https://fortune.com/article/50-top-cardiovascular-hospitals-2024-pinc-ai/ |work=Fortune}}</ref>
+|-
+|2025
+|10th<ref name="Fortune2025">{{cite web |date=February 4, 2025 |title=Premier's 50 Top Cardiovascular Hospitals 2025 |url=https://fortune.com/article/premier-50-top-cardiovascular-hospitals-2025/ |work=Fortune}}</ref>
+|}
+The 2025 edition was the hospital's fifth appearance on the list. It received five stars in the study's heart failure and heart attack categories.<ref name="Fortune2025" />
+
+=== Cardiovascular awards and accreditations ===
+Advocate Health Care lists the following distinctions received by the hospital's cardiac and intensive care programs, without specifying the award dates:<ref name="HeartInstitute" />
+
+* Three-star cardiac surgery quality rating from the [[Society of Thoracic Surgeons]].
+* Mission: Lifeline Receiving Center Gold Plus recognition from the [[American Heart Association]].
+* Get With The Guidelines–Stroke Gold Plus recognition from the American Heart Association.
+* Atrial fibrillation accreditation from the Society of Cardiovascular Patient Care.
+* Gold Beacon Award for Excellence from the American Association of Critical-Care Nurses for intensive care.
+
+== Facilities and services ==
+The [[Illinois Department of Public Health]] lists the hospital as a Level II trauma center and a primary stroke center. Its emergency department is approved for pediatric emergency care. The hospital also has a Perinatal II+ designation and operates a special care nursery.<ref name="IDPH" />
+
+In addition to cardiac services, the campus includes facilities for surgery, diagnostic imaging, breast care, endoscopy and rehabilitation.<ref name="Modernization" />
+
+== Awards and recognition ==
+The Illinois Department of Public Health lists the hospital as a recipient of [[Magnet Recognition Program|Magnet recognition]] and a silver-level recognition in its Antimicrobial Stewardship Honor Roll.<ref name="IDPH" />
+
+== Community involvement ==
+
+=== Art in the Barn ===
+''Art in the Barn'' is a juried art exhibition held on the hospital grounds. Established in 1974, before the hospital opened, the event serves as a fundraiser. It uses preserved agricultural buildings associated with the former Quaker Oats research farm.<ref>{{cite news |date=September 24, 2019 |title=Barrington's Art in the Barn marks 45 years of benefiting Advocate Good Shepherd Hospital |url=https://www.dailyherald.com/20190924/lifestyle/barringtons-art-in-the-barn-marks-45-years-of-benefiting-advocate-good-shepherd-hospital/ |work=Daily Herald}}</ref><ref>{{cite news |date=September 23, 2023 |title=Historic buildings a perfect setting for fine art at Art in the Barn in Barrington |url=https://www.dailyherald.com/20230923/news/historic-buildings-a-perfect-setting-for-fine-art-at-art-in-the-barn-in-barrington/ |work=Daily Herald}}</ref>
+
+== See also ==
+
+* [[Advocate Sherman Hospital]]
+* [[Advocate Good Samaritan Hospital]]
+* [[Advocate Lutheran General Hospital]]
+* [[List of hospitals in Illinois]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+
+* [https://www.advocatehealth.com/gshp Official website]
+* [https://healthcarereportcard.illinois.gov/hospital/101286 Illinois Hospital Report Card]
+
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

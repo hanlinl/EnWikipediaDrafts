@@ -1,0 +1,133 @@
+{{AfC submission|d|n|u=VidzWiki|ns=118|decliner=Helpful Raccoon|declinets=20261115110701|reject=yes|ts=20261114035608}} <!-- Do not remove this line! -->
+{{AfC submission|d|bio|u=VidzWiki|ns=118|decliner=Silvers Rayleigh|declinets=20261113051237|small=yes|ts=20261113031532}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=VidzWiki|ns=118|decliner=Kisseran|declinets=20261112182827|small=yes|ts=20261112181632}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Grammarly to rectify little grammatical mistakes.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:VidzWiki|VidzWiki]] ([[User talk:VidzWiki|talk]]) 03:56, 14 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Grammarly to rectify little grammar mistakes.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:VidzWiki|VidzWiki]] ([[User talk:VidzWiki|talk]]) 03:15, 13 November 2026 (UTC)}}
+
+----
+
+{{Draft topics|technology}}
+{{AfC topic|blp}}
+
+<nowiki>{{subst:submit}}</nowiki>
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox person
+| honorific_prefix   = 
+| name               = Siddhesh Dongare
+| honorific_suffix   = 
+| image              =
+| image_upright      = 
+| landscape          = <!-- yes, if wide image, otherwise leave blank -->
+| alt                = <!-- descriptive text for use by speech synthesis (text-to-speech) software -->
+| caption            = 
+| native_name        = 
+| native_name_lang   = 
+| pronunciation      = 
+| birth_name         = <!-- only use if different from name -->
+| birth_date         = 1987
+| birth_place        = Mumbai, [[India]]
+| baptised           = <!-- will not display if birth_date is entered -->
+| disappeared_date   = <!-- {{Disappeared date and age|YYYY|MM|DD|YYYY|MM|DD}} (disappeared date then birth date) -->
+| disappeared_place  = 
+| disappeared_status = 
+| death_date         = <!-- {{Death date and age|YYYY|MM|DD|YYYY|MM|DD}} (enter DEATH date then BIRTH date (e.g., ...|1967|8|31|1908|2|28}} use both this parameter and |birth_date to display the person's date of birth, date of death, and age at death) -->
+| death_place        = 
+| death_cause        = <!-- should only be included when the cause of death has significance for the subject's notability -->
+| body_discovered    = 
+| resting_place      = 
+| resting_place_coordinates = <!-- {{coord|LAT|LONG|type:landmark|display=inline}} -->
+| burial_place       = <!-- may be used instead of resting_place and resting_place_coordinates (displays "Burial place" as label) -->
+| burial_coordinates = <!-- {{coord|LAT|LONG|type:landmark|display=inline}} -->
+| monuments          = 
+| other_names        = 
+| siglum             = 
+| citizenship        = India
+| education          = {{ubl|MIT School of Distance Education (MITSDE)|Mumbai University}}
+| occupation         = {{ubl|Technical Product Manager|Agility and Technology Consultant|Book Author}}
+| years_active       = 
+| era                = 
+| employer           = 
+| organization       = {{ubl|MasterCard Open Finance}}
+| agent              = <!-- discouraged in most cases, specifically when promotional, and requiring a reliable source -->
+| known_for          = 
+| notable_works      = <!-- produces label "Notable work"; may be overridden by |credits=, which produces label "Notable credit(s)"; or by |works=, which produces label "Works"; or by |label_name=, which produces label "Label(s)" -->
+| style              = 
+| height             = 6 ft
+| television         = 
+| title              = <!-- formal/awarded/job title. The parameter |office=may be used as an alternative when the label is better rendered as "Office" (e.g. public office or appointments) -->
+| term               = 
+| predecessor        = 
+| successor          = 
+| party              = 
+| otherparty         = 
+| movement           = 
+| opponents          = 
+| boards             = 
+| criminal_charges   = <!-- criminality parameters should be supported with citations from reliable sources -->
+| criminal_penalty   = 
+| criminal_status    = 
+| spouse             = <!-- use article title or common name -->
+| partner            = <!-- (unmarried long-term partner) -->
+| children           = 
+| parents            = <!-- overrides mother and father parameters -->
+| mother             = Seema Dongare
+| father             = Suryakant Dongare
+| relatives          = Swapnil Dongare
+| family             = 
+| callsign           = <!-- amateur radio, use if relevant -->
+| awards             = 
+| website            = {{ubl|{{URL|https://shiftlifeperspective.com}}|{{URL|https://agilityconsultant.org}}|{{URL|https://siddheshdongare.com}}}}
+| module             = 
+| module2            = 
+| module3            = 
+| module4            = 
+| module5            = 
+| module6            = 
+| signature          = 
+| signature_type     = 
+| signature_size     = 
+| signature_alt      = 
+| footnotes          = 
+}}
+'''Siddhesh Suryakant Dongare''' (born 1987) is an Indian [[technical product manager]], inventor and author. With over 15 years of professional experience, he has established expertise in data driven program, product, and project management, stakeholder management, strategic leadership, and go to market strategy. He works in Mastercard’s open finance business, where his roles have involved product development relating to transaction categorization, entity identification and data enrichment.<ref>{{Cite web |title=Goodreads |url=https://www.goodreads.com/author/show/47377765.Siddhesh_Suryakant_Dongare}}</ref>
+
+He is named on a published US patent application concerning the AIP-DM data-mining process and as a co-inventor on a US patent granted in 2026 for banking transaction analysis.<ref>{{Cite web |title=Computer-implemented methods, systems comprising computer-readable media, and electronic devices for bank operations transaction analysis |url=https://patents.justia.com/patent/12775801}}</ref>He has written two books, including "Shape Your Life by Changing Perspective" and "The Unknown Face Above Us".<ref>{{Cite web |title=Shape your life by changing perspective |url=https://shiftlifeperspective.com/}}</ref>
+
+==Awards and Recognitions==
+In 2026 he was among the recipients of Analytics India Magazine’s 40 Under 40 AI Builders Awards.<ref>{{Cite web |title=AIM 40 Under 40 AI Builders Awards 2026”. Analytics India Magazine, official 2026 winners announcement. |url=https://www.linkedin.com/posts/analytics-india-magazine_mlds2026-agenticai-aibuilder-activity-7443322307206582272-NxJI |website=linkedin.com}}</ref>
+
+He has also been identified as a recipient of the Industrial Innovation Award at the 6th IEOM India International Conference in November 2026.<ref>{{Cite web |title=Awards {{!}} India 2026”. IEOM Society International, conference awards programme. Lists the Industrial Innovation Award category, but does not name recipients. |url=https://ieomsociety.org/india2026/awards/ |website=ieomsociety.org}}</ref>
+
+==Bibliography==
+* Shape Your Life by Changing Perspective (November 2023)<ref>{{Cite web |date=2023 |title=Shape Your Life by Changing Perspective: A Transformative Journey of Self-Discovery" |url=https://thedainikbharat.com/shape-your-life-by-changing-perspective-a-transformative-journey-of-self-discovery/ |website=Dainik Bharat}}</ref>
+* The Unknown Face Above Us: A Timely Reminder of Human Intelligence in the Age of AI (November 2025)<ref>{{Cite web |date=2025 |title=Face Above Us: Reminder Intelligence (Book)" Authored by Siddhesh Dongare |url=https://www.amazon.com/Face-Above-Us-Reminder-Intelligence/dp/B0G1C27B9P |website=amazon.com}}</ref>
+
+==Patents==
+He is named as an inventor on several patent records assigned to [[Mastercard|Mastercard International Incorporated]].
+
+* ''Agile iteration for data mining using artificial intelligence.'' US20230385825A1, published November 30, 2023. Dongare is the named inventor.<ref>{{Cite web |title=Agile iteration for data mining using artificial intelligence" |url=https://patents.google.com/patent/US20230385825A1 |website=patents.google.com}}</ref>
+* ''Artificial intelligence engine for transaction categorization and classification.'' US20230385700A1, published November 30, 2023. Dongare is one of seven named inventors.<ref>{{Cite web |title=Artificial intelligence engine for transaction categorization and classification" |url=https://patents.google.com/patent/US20230385700A1 |website=patents.google.com}}</ref>
+* ''Artificial intelligence engine for entity resolution and standardization.'' US20230385701A1, published November 30, 2023. Dongare is one of eight named inventors.<ref>{{Cite web |title=Artificial intelligence engine for entity resolution and standardization" |url=https://patents.google.com/patent/US20230385701A1 |website=patents.google.com}}</ref>
+* ''Computer-implemented methods, systems comprising computer-readable media, and electronic devices for bank operations transaction analysis.'' US Patent 12,775,801, granted October 27, 2026. Dongare and Nick Baguley are the named inventors.<ref>{{Cite web |title=Computer-implemented methods, systems comprising computer-readable media, and electronic devices for bank operations transaction analysis” |url=https://patents.google.com/patent/US20260119794A1/en |website=patents.google.com}}</ref>
+
+==References==
+{{reflist}}
+
+==Personal Links==
+* [https://shiftlifeperspective.com/ Official Book Website] 
+* {{LinkedIn URL|https://www.linkedin.com/in/agile-practitioner-coach/|Siddhesh Dongare}} 
+* {{Instagram|dongare_siddhesh|Siddhesh Dongare}} 
+* [https://www.youtube.com/@shiftlifeperspective Siddhesh Dongare on YouTube] 
+* [https://www.goodreads.com/book/show/203772483-shape-your-life-by-changing-perspective Siddhesh Dongare on Goodreads]
+* [https://medium.com/@shiftlifeperspective/about Siddhesh Dongare on Medium]
+
+[[:Category:1987 births]]
+[[:Category:Indian computer scientists]]
+[[:Category:Indian management consultants]]
+[[:Category:Indian inventors]]
+[[:Category:University of Mumbai alumni]]
+
+{{reflist}}

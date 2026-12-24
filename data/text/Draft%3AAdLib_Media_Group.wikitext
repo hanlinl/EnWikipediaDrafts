@@ -1,0 +1,49 @@
+{{AfC submission|d|ai|u=MikeHauptman|ns=118|decliner=Gurkubondinn|declinets=20261209185517|reason2=adv|ts=20261209163110}} <!-- Do not remove this line! -->
+{{AfC submission|d|adv|u=MikeHauptman|ns=118|decliner=RangersRus|declinets=20261130211348|small=yes|ts=20261130205636}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic, Claude Opus 5.5) to research and compile published sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:MikeHauptman|MikeHauptman]] ([[User talk:MikeHauptman|talk]]) 16:31, 9 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic, Claude Opus 5.5) to find and organize published coverage of AdLib, to judge which sources are independent, and to format citation templates. I wrote the article text myself and checked each claim against its cited source. The chat also contains confidential company information unrelated to the article, so I have described my use instead of sharing it; I can provide relevant excerpts on request.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:MikeHauptman|MikeHauptman]] ([[User talk:MikeHauptman|talk]]) 20:56, 30 November 2026 (UTC)}}
+
+----
+{{Short description|American advertising technology company}}
+{{Draft topics|internet-culture|software|business-and-economics|technology}}
+{{AfC topic|other}}
+
+{{Distinguish|Ad Lib, Inc.}}
+{{Infobox company
+| name = AdLib Media Group
+| trade_name = AdLib
+| type = [[Privately held company|Private]]
+| industry = Advertising technology
+| founder = Mike Hauptman
+| hq_location_country = United States
+| key_people = Mike Hauptman (CEO)<br />Dan Bougourd (CTO)
+| website = {{URL|https://getadlib.com}}
+}}
+
+'''AdLib Media Group''', commonly known as '''AdLib''', is an American company that develops software for buying [[programmatic advertising]] across multiple [[demand-side platform]]s (DSPs).<ref name="adx2024"/><ref name="mediapost2024"/> The company was founded by Mike Hauptman, a former employee of the DSP [[MediaMath]].<ref name="adx2024"/><ref name="mediapost2024"/>
+
+== History ==
+Hauptman joined MediaMath in 2010. Dan Bougourd, who later became AdLib's chief technology officer, joined MediaMath about a year later.<ref name="mediapost2024"/><ref name="admonsters2023"/> In 2015, the two proposed to MediaMath's management a programmatic buying service for mid-sized agencies that would run on MediaMath's technology, and MediaMath provided seed funding.<ref name="mediapost2024"/> Hauptman left MediaMath in 2018 to run AdLib full time as chief executive officer.<ref name="mediapost2024"/> Its initial product was a self-service interface built on MediaMath's DSP.<ref name="adx2024"/>
+
+MediaMath filed for bankruptcy on June 30, 2023, and shut down its platform. At the time, all of AdLib's media buying ran through MediaMath's DSP.<ref name="adxbankruptcy"/><ref name="adx2024"/> In the following months, AdLib integrated with other DSPs, including Adform, [[Criteo]], Google's Display & Video 360, Beeswax, Moloco and Kayzen.<ref name="adx2024"/> In November 2023, it added support for buying advertising on [[YouTube]] and [[YouTube TV]].<ref name="nexttv2023"/>
+
+In February 2024, AdLib reintegrated with MediaMath's technology, which had been acquired by Infillion.<ref name="adx2024"/><ref name="mediapost2024"/> MediaPost reported in April 2024 that approximately 50 mid-sized agencies used the platform.<ref name="mediapost2024"/> In August 2024, AdLib licensed Jounce Media's list of made-for-advertising websites and began excluding those sites from campaigns by default.<ref name="adxjounce"/>
+
+According to the company, its platform connects to more than 20 DSPs and retail media networks, including [[Amazon Ads|Amazon]], Google's Display & Video 360, [[Yahoo]], [[Magnite]], Moloco, Liftoff, Vistar Media and [[Broadsign]].<ref name="adx2025"/><ref name="adlibsite"/>
+
+== References ==
+{{Reflist|refs=
+<ref name="adx2024">{{cite news |last=Schiff |first=Allison |title=AdLib Is Reintegrating With MediaMath (By Infillion This Time) |work=AdExchanger |date=February 15, 2024 |url=https://www.adexchanger.com/online-advertising/mediamaths-new-owner-is-on-a-mission-to-resign-former-partners/}}</ref>
+<ref name="mediapost2024">{{cite news |last=McClellan |first=Steve |title=On The Precipice: AdLib's Pivot From MediaMath Spinoff To DSP Aggregator |work=MediaPost |date=April 16, 2024 |url=https://www.mediapost.com/publications/article/395294/on-the-precipice-adlibs-pivot-from-mediamath-spi.html}}</ref>
+<ref name="admonsters2023">{{cite web |last=Stulz |first=Susie |title=Making Programmatic Easier for All with a Meta DSP |work=AdMonsters |date=November 10, 2023 |url=https://www.admonsters.com/making-programmatic-easier-for-all-with-a-meta-dsp/}}</ref>
+<ref name="adxbankruptcy">{{cite news |title=MediaMath To File For Bankruptcy After Acquisition Talks Fall Apart |work=AdExchanger |date=June 30, 2023 |url=https://www.adexchanger.com/online-advertising/mediamath-files-for-bankruptcy-after-acquisition-talks-fall-apart/}}</ref>
+<ref name="nexttv2023">{{cite news |title=Self-Serve Programmatic Platform AdLib Adds YouTube, YouTube TV To Arsenal |work=Next TV |date=November 29, 2023 |url=https://www.nexttv.com/news/self-serve-programmatic-platform-adlib-adds-youtube-youtube-tv-to-arsenal}}</ref>
+<ref name="adxjounce">{{cite news |last=Vargas |first=Anthony |title=Jounce Partners With Self-Serve Buying Platform AdLib To Block MFA By Default |work=AdExchanger |date=August 14, 2024 |url=https://www.adexchanger.com/technology/jounce-partners-with-self-serve-buying-platform-adlib-to-block-mfa-by-default/}}</ref>
+<ref name="adx2025">{{cite news |last=Gerber |first=Joanna |title=Advertisers Need Easy Access To DSPs, But AI Is Changing What That Access Looks Like |work=AdExchanger |date=October 1, 2025 |url=https://www.adexchanger.com/marketers/advertisers-need-easy-access-to-dsps-but-ai-is-changing-what-that-access-looks-like/}}</ref>
+<ref name="adlibsite">{{cite web |title=AdLib Media Group |publisher=AdLib Media Group |url=https://getadlib.com/ |access-date=December 9, 2026}}</ref>
+}}
+
+[[:Category:Online advertising]]
+[[:Category:Privately held companies of the United States]]

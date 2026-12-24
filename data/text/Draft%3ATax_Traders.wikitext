@@ -1,0 +1,48 @@
+{{AI-generated|date=December 2026}}
+{{AfC submission|d|ai|u=Hoheria1|ns=118|decliner=Sulfurboy|declinets=20261214231208|ts=20261214231118}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow AI usage such as you disclosed and is present in this draft. Please see [[WP:NOLLM]] . [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 23:12, 14 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude for formatting. I gave Claude my plain-text draft and numbered reference list, and it turned them into wikitext: citation templates (cite news, cite web and cite press release) with named references for sources used more than once, section headings, a company infobox, access dates, wikilinks to existing articles, and categories.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Hoheria1|Hoheria1]] ([[User talk:Hoheria1|talk]]) 23:11, 14 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Hoheria1|Hoheria1]] ([[User talk:Hoheria1|talk]]) 22:40, 14 December 2026 (UTC)}}
+
+----{{Infobox company
+| name = Tax Traders
+| former_name = The New Zealand Tax Trading Company Limited
+| type = [[Privately held company|Private]]
+| industry = Financial services
+| founded = 11 October 2011 in [[Auckland]], New Zealand
+| founder = Nicola Taylor, Josh Taylor
+| num_employees = 40 (2026)
+| website = https://home.taxtraders.co.nz/
+}}
+'''Tax Traders Limited''' is a registered intermediary with [[Inland Revenue Department (New Zealand)|Inland Revenue]] that is based in Auckland and offers [[tax pooling]] services across New Zealand (1). In 2012, Tax Traders began trading by offering its software platform designed for accountants to give taxpayers more flexibility when it comes to their provisional tax obligations (2)(3).
+
+== History ==
+In October 2011, Tax Traders was incorporated under the name The New Zealand Tax Trading Company Limited (4). The company changed its name to Tax Traders Limited in November 2015 (4).
+
+In 2022 Tax Traders established the Cultivate Technology Scholarship to support school leavers facing barriers to tertiary study in science and technology fields, with the aim of increasing diversity in the technology sector (5).
+
+In March 2024, fund manager [https://simplicity.kiwi/ Simplicity] took an 18.8 percent stake in Tax Traders and its related startup company Taxi for an undisclosed price (6)(7). Taxi provides funding for businesses that choose to borrow against their provisional tax deposits. It operates on the same provisional tax framework as Tax Traders (7).
+
+In June 2025, Tax Traders offered a tax pool note issue which would allow [[KiwiSaver]] funds and financial institutions to invest with their short-term cash (8). This new financial product was created as a three-month zero coupon note, rated Prime-1 (sf) by Moody’s (8). According to the company, Tax Traders Sovereign Investment Trust issues the notes, [[Westpac New Zealand|Westpac]] acts as a placement agent and provides liquidity support while New Zealand Guardian Trust acts as a trustee (9).
+
+== Operations ==
+The [[tax pooling]] framework which was introduced in New Zealand during 2003 enables taxpayers to deposit and manage their provisional tax obligations with a registered intermediary’s tax pool such as Tax Traders (2)(8). Tax Traders deposits the payments and informs [[Inland Revenue Department (New Zealand)|Inland Revenue]] where to transfer them (10). Under this framework, underpayments by some taxpayers can be offset by amounts transferred from the account, which keep their original deposit date (10), reducing the interest [[Inland Revenue Department (New Zealand)|Inland Revenue]] charges on underpaid tax (8)(11). The interest the underpaying taxpayer pays, via Tax Traders, is lower than the interest [[Inland Revenue Department (New Zealand)|Inland Revenue]] charges on underpaid tax and higher than the interest it pays on overpaid tax (8).
+
+In 2026 the company had 40 employees (12).
+
+== Certifications ==
+In March 2022, Tax Traders was certified as a [[B Corporation (certification)|B Corporation]] (13). The company also completed its ISO/IEC 27001:2022 certification in 2025 for information security management from [[BSI Group|BSI]] (14).
+
+== Awards ==
+In 2016, Tax Traders was ranked 25<sup>th</sup> in the Deloitte Fast 50 (15). Tax Traders and Taxi was ranked first in Australasia and tied for tenth in the global top 100 during 2025 for the Inspiring Workplaces Awards (17)(18). Tax Traders and Taxi were also included in the global top 100 during 2026 (21). In 2026, Tax Traders were awarded the Corporate ESG Award from INFINZ (19). In 2024 and 2026, Tax Traders and Taxi were awarded as the overall winners for Best Places to Work, an award that evaluates the company’s employees and workplace culture (16)(20)(22)(23). 
+
+== References ==
+
+== External links ==
+* {{official website|https://www.taxtraders.co.nz}}
+
+{{Draft categories|[[Category:Financial services companies of New Zealand]]
+}}

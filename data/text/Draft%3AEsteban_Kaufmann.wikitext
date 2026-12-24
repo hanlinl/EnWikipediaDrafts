@@ -1,0 +1,96 @@
+{{Short description|Mexican organic chemist involved in development of first oral contraceptive pill}}
+{{Draft topics|biography|chemistry}}
+{{AfC topic|bdp}}
+{{AfC submission|||ts=20261221214223|u=Tokaji46|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Gemini to do deep research on what was already written in the lierature and identify the most important patents, references, and links between scientific advances and scientists</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Tokaji46|Tokaji46]] ([[User talk:Tokaji46|talk]]) 21:42, 21 December 2026 (UTC)}}
+{{AfC submission|t||ts=20261221212745|u=Tokaji46|ns=118|demo=}}{{AFC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Tokaji46|Tokaji46]] ([[User talk:Tokaji46|talk]]) 21:27, 21 December 2026 (UTC)}}
+
+----
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Draft article}}
+{{Infobox scientist
+| name             = Esteban Kaufmann
+| image            = 
+| alt              = 
+| caption          = 
+| birth_date       = {{Birth date|1916|8|28}}
+| birth_place      = Szeged, Csongrád, [[Hungary]]
+| death_date       = {{Death date and age|1986|6|24|1916|8|28}}
+| death_place      = [[Mexico City]], Mexico
+| citizenship      = Mexican
+| field            = [[Organic chemistry]]
+| workplaces       = Laboratorios Vieta-Plasencia<br>[[Syntex|Syntex S.A.]]
+| education        = [[ETH Zurich|Eidgenössische Technische Hochschule (ETH Zurich)]]
+| doctoral_advisor = [[Leopold Ružička]]
+| known_for        = Synthesis of steroid hormones<br>Development of oral contraceptives<br>Application of [[lithium aluminium hydride]] in steroid chemistry
+}}
+
+'''Esteban Kaufmann''' (August 28, 1916 – June 24, 1986; also known in scientific literature as '''Stephen Kaufmann''', '''István Kaufmann''', or '''St. Kaufmann''') was a Hungarian-born Mexican [[organic chemistry|organic chemist]] who played a pivotal role in the mid-20th-century [[steroid]] revolution. Alongside [[George Rosenkranz]] and [[Carl Djerassi]], Kaufmann helped transform the Mexican pharmaceutical company [[Syntex]] into a global leader by developing scalable laboratory methods to synthesize steroid hormones—including [[testosterone]], [[progesterone]], and [[cortisone]]—from plant sources.<ref>{{cite book |last1=Djerassi |first1=Carl |title=Steroids Made it Possible |date=1990 |publisher=American Chemical Society |isbn=978-0841217737 |page=45}}</ref> 
+
+== Early life and education ==
+Born in Szeged, [[Hungary]], Kaufmann left his home country during the political turmoil and rise of fascism in Europe during the 1930s. He relocated to Switzerland to complete his doctoral studies in organic chemistry at the [[ETH Zurich|Eidgenössische Technische Hochschule (ETH)]] in [[Zurich]].<ref>{{cite journal |last1=Kaufmann |first1=St. |last2=Ruzicka |first2=L. |year=1940 |title=Ueber das 6-Aethyl-reten |journal=Helvetica Chimica Acta |volume=23 |issue=1 |pages=288}}</ref> At ETH Zurich, Kaufmann conducted his Ph.D. research under the supervision of [[Leopold Ružička]], who was awarded the [[Nobel Prize in Chemistry]] in 1939. It was during this period that Kaufmann forged a lifelong professional partnership with fellow Hungarian emigrant chemist George Rosenkranz. 
+
+Following the outbreak of [[World War II]] and the expansion of Nazi Germany, Kaufmann and Rosenkranz were forced to flee Europe. They traveled as refugees through occupied France and Spain before successfully securing passage to [[Havana]], Cuba.<ref>{{cite web |last1=Rosenkranz |first1=George |title=Oral history interview with George Rosenkranz |url=https://digital.sciencehistory.org/works/ft848s00m |website=Science History Institute |date=May 17, 1997 |access-date=October 24, 2023}}</ref>
+
+== Career ==
+=== Refuge in Cuba (Laboratorios Vieta-Plasencia) ===
+In the early 1940s, Kaufmann and Rosenkranz found sanctuary and employment in Havana at ''Laboratorios Vieta-Plasencia''. With Rosenkranz appointed as the director of research, Kaufmann served as a senior researcher, helping to lead a team of local university students. 
+
+During his time at the Cuban laboratory, Kaufmann directly supervised the early undergraduate research of [[Ernest Eliel]], a fellow refugee who would later become one of the most influential stereochemists of the 20th century.<ref>{{cite journal |last1=Seeman |first1=Jeffrey I. |title=Ernest Ludwig Eliel: 1921-2008 |journal=Biographical Memoirs of the National Academy of Sciences |year=2014 |url=http://www.nasonline.org/publications/biographical-memoirs/memoir-pdfs/eliel-ernest.pdf |page=4}}</ref> At Vieta-Plasencia, Kaufmann and his colleagues first attempted to synthesize commercially viable steroids using sarsaparilla root and other native Cuban plants. Though these initial pharmacological efforts yielded limited commercial success, they laid the technical groundwork for the team's later breakthroughs in Mexico.<ref>{{cite web |last1=Rosenkranz |first1=George |title=Oral history interview with George Rosenkranz |url=https://digital.sciencehistory.org/works/ft848s00m |website=Science History Institute |date=May 17, 1997}}</ref>
+
+=== The Syntex Revolution (Mexico) ===
+In the mid-1940s, the American chemist [[Russell Marker]] demonstrated via the [[Marker degradation]] that [[diosgenin]], a compound found abundantly in Mexican yams (''[[Dioscorea mexicana|cabeza de negro]]''), could be efficiently degraded into progesterone. Following Marker's abrupt departure from Syntex, the company's founders recruited Rosenkranz to rebuild their chemical synthesis operations. Kaufmann quickly relocated to [[Mexico City]] to join him.
+
+At Syntex S.A., Kaufmann became a core member of a historic team of immigrant and local Mexican chemists, which included Jesus Romo, [[Luis E. Miramontes]], [[Carl Djerassi]], [[Gilbert Stork]], and [[Franz Sondheimer]].<ref>{{cite journal |last1=Kaufmann |first1=S. |last2=Pataki |first2=J. |last3=Rosenkranz |first3=G. |last4=Romo |first4=J. |last5=Djerassi |first5=C. |year=1950 |title=Steroidal Sapogenins. IV. The Conversion of Diosgenin to Progesterone |journal=Journal of the American Chemical Society |volume=72 |issue=10 |pages=4531–4532 |doi=10.1021/ja01166a053}}</ref> Working in initially rudimentary conditions, Kaufmann was instrumental in developing the precise laboratory protocols that allowed Syntex to synthesize complex hormones on an industrial scale. This work effectively broke the monopoly previously held by European pharmaceutical companies, drastically lowering the global price of steroid hormones.<ref>{{cite journal |last1=Soto |first1=C. |title=El origen de Syntex, una enseñanza histórica en el desarrollo de la industria farmacéutica |journal=Revista de la Sociedad Química de México |year=2001 |volume=45 |issue=2 |pages=82-89}}</ref>
+
+== Scientific contributions ==
+Kaufmann's most notable technical contributions at Syntex involved the development of novel reduction techniques and the synthesis of intermediate compounds crucial for the mass production of hormones:
+
+* '''Lithium Aluminium Hydride Reductions:''' Kaufmann and Rosenkranz pioneered the use of [[lithium aluminium hydride]] (LiAlH<sub>4</sub>) for the selective reduction of specific steroid compounds. They successfully applied this technique to produce 11-hydroxy steroids, which were vital intermediates in the race to synthesize cortisone.<ref>{{cite book |last1=Djerassi |first1=Carl |title=The Pill, Pygmy Chimps, and Degas' Horse |year=1992 |publisher=Basic Books |isbn=978-0465057597}}</ref>
+* '''Synthesis of Testosterone:''' Working in collaboration with Rosenkranz and Jesus Romo, Kaufmann developed a novel and highly efficient process to synthesize testosterone and its acyl esters from Δ<sup>4</sup>-androstenedione. This process, which involved reacting 3-enol thioethers with lithium aluminum hydride under anhydrous conditions, was patented by Syntex in 1952.<ref>{{cite patent |country=US |number=2609378 |status=patent |title=Process for producing testosterone |gdate=1952-09-02 |invent1=Rosenkranz, George |invent2=Kaufmann, Stephen |invent3=Romo, Jesus |assign1=Syntex SA}}</ref>
+* '''Thio-enol Ethers:''' Kaufmann co-authored foundational research on the behavior of 3-thio-enol ethers of Δ<sup>4</sup>-3-keto steroids. These compounds served as highly effective protective intermediates, shielding reactive sites on the steroid molecule during complex, multi-step synthetic pathways.<ref>{{cite journal |last1=Rosenkranz |first1=G. |last2=Kaufmann |first2=St. |last3=Romo |first3=J. |year=1949 |title=Steroids. I. 3-Thio-enol Ethers of Δ4-3-Keto Steroids |journal=Journal of the American Chemical Society |volume=71 |issue=11 |pages=3689–3690 |doi=10.1021/ja01179a040}}</ref>
+* '''Steroidal Sapogenins:''' Before Syntex could synthesize final hormone therapies, Kaufmann and Rosenkranz had to master the chemical structure of the raw plant materials extracted from Mexican yams. Kaufmann led foundational research mapping the transformation of plant sapogenins—specifically kryptogenin—into diosgenin, which served as the base chemical building block for the company's entire production line.<ref>{{cite journal |last1=Kaufmann |first1=S. |last2=Rosenkranz |first2=G. |year=1948 |title=Steroidal Sapogenins; Transformation of Kryptogenin into Diosgenin and Pseudodiosgenin |journal=Journal of the American Chemical Society |volume=70 |issue=10 |pages=3502–3505 |doi=10.1021/ja01190a508}}</ref>
+* '''Natural Estrogens:''' In 1950, Kaufmann, along with Djerassi, Rosenkranz, and Romo, published a landmark paper in ''Nature'' detailing a new method for the bromination of ketosteroids. This allowed for the partial synthesis of the female reproductive hormones oestradiol, oestrone, and equilenin, drastically expanding Syntex's capabilities beyond testosterone and progesterone.<ref>{{cite journal |last1=Rosenkranz |first1=G. |last2=Djerassi |first2=C. |last3=Kaufmann |first3=S. |last4=Pataki |first4=J. |last5=Romo |first5=J. |year=1950 |title=Bromination of certain ketosteroids and a partial synthesis of oestradiol, oestrone and equilenin |journal=Nature |volume=165 |issue=4203 |pages=814–815 |doi=10.1038/165814b0}}</ref>
+
+== Legacy ==
+Kaufmann's foundational work in scalable steroid synthesis, bromination reactions, and estrone-to-estradiol conversions directly supported Syntex's subsequent breakthroughs, including the October 1951 synthesis of [[Norethisterone|norethindrone]] by [[Luis E. Miramontes]], [[Carl Djerassi]], and [[George Rosenkranz]]-the active progestin used in the first [[combined oral contraceptive pill]].<ref>{{cite book |last1=Djerassi |first1=Carl |title=Steroids Made it Possible |date=1990 |publisher=American Chemical Society |isbn=978-0841217737 |page=45}}</ref> By engineering the chemical pathways that allowed cheap, abundant plant matter to be transformed into high-value steroid intermediates, Kaufmann contributed significantly to making hormone therapies, oral contraceptives, and anti-inflammatory drugs accessible globally.<ref>{{cite journal |last1=Soto |first1=C. |title=El origen de Syntex, una enseñanza histórica en el desarrollo de la industria farmacéutica |journal=Revista de la Sociedad Química de México |year=2001 |volume=45 |issue=2 |pages=82-89}}</ref>
+
+== Selected publications ==
+* Kaufmann, S., Rosenkranz, G., & Lopez, J. (1946). ''Halogenated Derivatives of Methyleugenol. II. 6-Bromomethyleugenol Glycol and 6-Bromohomoveratraldehyde.'' Journal of the American Chemical Society, 68(12), 2733.
+* Kaufmann, S., & Rosenkranz, G. (1948). ''Steroidal Sapogenins; Transformation of Kryptogenin into Diosgenin and Pseudodiosgenin.'' Journal of the American Chemical Society, 70(10), 3502-3505.
+* Rosenkranz, G., Djerassi, C., Kaufmann, S., Pataki, J., & Romo, J. (1950). ''Bromination of certain ketosteroids and a partial synthesis of oestradiol, oestrone and equilenin.'' Nature, 165(4203), 814-815.
+* Kaufmann, S., Pataki, J., Rosenkranz, G., Romo, J., & Djerassi, C. (1950). ''Steroidal Sapogenins. IV. The Conversion of Diosgenin to Progesterone.'' Journal of the American Chemical Society, 72(10), 4531-4532.
+* Rosenkranz, G., Pataki, J., Kaufmann, S., Berlin, J., & Djerassi, C. (1950). ''Steroids. V. The Synthesis of Adrenal Corticosteroids and Analogs from Allopregnan-3β-o1-20-one.'' Journal of the American Chemical Society, 72(9), 4081–4085.
+* Kaufmann, St. (1951). ''Steroids. XVI. Beckmann Rearrangement of 17-Ketosteroid Oximes.'' Journal of the American Chemical Society, 73(4), 1779–1780.
+* Eliel, E. L., McBride, R. T., & Kaufmann, S. (1953). ''Abnormal Chichibabin Reactions. The Condensation of Phenylacetaldehyde and Homoveratric Aldehyde with Ammonia.'' Journal of the American Chemical Society, 75(17), 4291–4296.
+
+== Selected patents ==
+* {{cite patent |country=US |number=2555344 |status=patent |title=Reduction of estrone esters to alpha estradiol |gdate=1951-06-05 |invent1=Rosenkranz, George |invent2=Kaufmann, Stephen}}
+* {{cite patent |country=US |number=2588294 |status=patent |title=Process for the production of 17-hydroxysteroids |gdate=1952-03-04 |invent1=Rosenkranz, George |invent2=Kaufmann, Stephen |invent3=Romo, Jesus}}
+* {{cite patent |country=US |number=2596562 |status=patent |title=Cyclopentanophenanthrene derivatives and process for the production thereof |gdate=1952-05-13 |invent1=Rosenkranz, George |invent2=Kaufmann, Stephen |invent3=Romo, Jesus}}
+* {{cite patent |country=US |number=2609378 |status=patent |title=Process for producing testosterone |gdate=1952-09-02 |invent1=Rosenkranz, George |invent2=Kaufmann, Stephen |invent3=Romo, Jesus}}
+* {{cite patent |country=US |number=2773074 |status=patent |title=Process for the production of allopregnane-3beta, 11beta, 17alpha, 20beta, 21-pentols |gdate=1956-12-04 |invent1=Djerassi, Carl |invent2=Rosenkranz, George |invent3=Pataki, John |invent4=Kaufmann, Stephen}}
+
+== See also ==
+* [[Marker degradation]]
+* [[Dioscorea mexicana]]
+* [[Luis E. Miramontes]]
+* [[Combined oral contraceptive pill]]
+* [[Russell Marker]]
+
+== References ==
+{{Reflist}}
+
+{{DEFAULTSORT:Kaufmann, Esteban}}
+[[:Category:1916 births]]
+[[:Category:1986 deaths]]
+[[:Category:People from Szeged]]
+[[:Category:Hungarian chemists]]
+[[:Category:20th-century Hungarian chemists]]
+[[:Category:Mexican chemists]]
+[[:Category:20th-century Mexican scientists]]
+[[:Category:Mexican biochemists]]
+[[:Category:Hungarian emigrants to Cuba]]
+[[:Category:Hungarian emigrants to Mexico]]
+[[:Category:ETH Zurich alumni]]
+[[:Category:Syntex]]

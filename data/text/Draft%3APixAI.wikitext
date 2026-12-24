@@ -1,0 +1,156 @@
+{{Short description|Generative AI image service}}
+{{AI-generated|draft|certain=yes|reason=see the page history for starters + [[Special:Diff/1392672522]] + [[Special:Diff/1391090298]]|date=November 2026}}
+{{Draft topics|media|stem}}
+{{AfC topic|product}}
+{{AfC submission|||ts=20261221115835|u=Sasakisaku1|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: {{Hidden begin}}<nowiki>I used ChatGPT in preparing Draft:PixAI. Some earlier descriptions of that assistance as copyediting alone were incomplete. ChatGPT helped select and summarize source material, rephrased some passages and captions, formatted references, and applied edits through my browser. The earlier draft also drew on an AI-assisted Japanese article. ChatGPT prepared this note and compiled the excerpts below.
+
+Following the 27 November and 12 December declines, I shortened the draft and supplied replacement English for the passages identified below. On 21 December, I supplied new wording about model access, creator credits, the Jashin-chan animation, the Zundamon event and the Kyoto teacher’s comments. ChatGPT checked those passages and applied them with citations. The two latest edits are linked below.
+
+For the 19 November sourcing concern, please consider the Trisakti study (reference 12), which examines PixAI in a character-design task, and Saezhu’s paper (reference 10), which discusses PixAI within a broader comparison. The marketplace survey and event reports support narrower claims. I would appreciate guidance on whether the coverage is sufficient and which passages, if any, still raise authorship concerns.
+
+Revision record
+The links show changes saved on Wikipedia. The accompanying messages show what text the editor gave ChatGPT. Neither establishes the independent origin of every sentence.
+
+Initial integration — https://en.wikipedia.org/wiki/Special:Diff/1386578788
+Earlier AI-assisted office wording — https://en.wikipedia.org/wiki/Special:Diff/1389690602
+Lead opening — https://en.wikipedia.org/wiki/Special:Diff/1389692389
+Lead follow-up — https://en.wikipedia.org/wiki/Special:Diff/1389683373
+Tsubaki.3 — https://en.wikipedia.org/wiki/Special:Diff/1389689639
+Tokyo Game Show — https://en.wikipedia.org/wiki/Special:Diff/1389689158
+Nikkei — https://en.wikipedia.org/wiki/Special:Diff/1389688179
+Student presentations — https://en.wikipedia.org/wiki/Special:Diff/1389707507
+Replacement of the office sentence — https://en.wikipedia.org/wiki/Special:Diff/1391089912
+Shortened draft after the December decline, including condensed teacher remarks — https://en.wikipedia.org/wiki/Special:Diff/1391099563
+Four passages added. ChatGPT added wording about platform scope, enrolment and scenery — https://en.wikipedia.org/wiki/Special:Diff/1392664684
+AI tag restored before the next two edits — https://en.wikipedia.org/wiki/Special:Diff/1392666617
+21 December, Operations and Collaborations, excerpts 1–4. The final sentence about availability was retained — https://en.wikipedia.org/wiki/Special:Diff/1392668575
+21 December, Events, excerpt 5. Replaced one sentence with two and corrected 意義 to 意味 in the source title — https://en.wikipedia.org/wiki/Special:Diff/1392670068
+
+Selected ChatGPT prompts
+Verbatim editor messages from the recent revisions. These are excerpts, not the full conversation. Notes following each quote summarize the assistant’s role. The editor had previously received source extracts, Chinese summaries, factual checklists and existing wording from ChatGPT.
+
+1. Model marketplace (reference 6)
+“As of November 2023, PixAI users could upload and query models but could not query them via an API. The only monetisation option PixAI offered developers was platform credits. 帮我核对事实和脚注，先别改稿或提审。”
+The editor asked for verification only at this stage. ChatGPT compared the text with Table 1 and advised retaining pages 351–352 for the paragraph.
+
+2. Creator credits (reference 7)
+“Creators earned credits when others generated images with LoRAs in the rewards program. On 16 July 2026, PixAI removed the cumulative cap of 200,000 credits per LoRA and made participation opt-in for new LoRAs. 帮我核对事实和脚注，先别改稿或提审。”
+ChatGPT suggested “newly published LoRAs” as a clarification. The saved revision retained the editor’s “new LoRAs”.
+
+3. Opening animation (reference 16)
+“For the opening animation, images of Jashin-chan and scenery in Yunomae were generated with Tsubaki.3 and then animated using PixAI’s image-to-video feature. 帮我核对事实和 AI Watch 的脚注，先别改稿或提审。”
+ChatGPT checked AI Watch and the company announcement. The description of the scenery also appeared in earlier AI-assisted wording.
+
+4. Birthday event (references 17 and 18)
+“The model was released as part of “PixAI × ずんだもん誕生祭”, which ran from 21 November to 11 December 2026. The project said the model would remain available after the event. 帮我核对事实和两条脚注，先别改稿或提审。”
+ChatGPT checked the dates and the statement about continued availability. The editor then requested that the four passages be saved.
+“那你把我重写的这四处替换到英文草稿里，按刚才核对的位置保留脚注，别影响其他段落。同意英文维基使用条款及 CC BY-SA 4.0／GFDL 授权，保存后整体检查一下，先别重新提审。”
+
+5. Kyoto interview (reference 15)
+“那你把 Otaku Soken 报道里高橋功采访对应的日语原文发给我，我对照着自己重写这句，先别改稿或重新提审。”
+ChatGPT supplied Japanese excerpts and a Chinese summary. The editor then sent the following text for verification.
+“Takahashi, who organized the session, said the school was grappling with how to use and teach AI. He hoped students would use it well but worried they might take shortcuts on reports and project proposals. 帮我核对事实和 kyoto 脚注，先别改稿或提审。”
+ChatGPT flagged an error in the Japanese headline. The editor separately requested the save.
+“那你把我重写的这两句替换到英文草稿京都讲座段落里，句末复用 kyoto 脚注，顺便把报道标题的「意義」修正为「意味」。同意英文维基使用条款及 CC BY-SA 4.0／GFDL 授权，保存后整体检查一下，先别重新提审。”</nowiki>{{hidden end}} <!--Comment automatically added by the Submission Wizard--> [[User:Sasakisaku1|Sasakisaku1]] ([[User talk:Sasakisaku1|talk]]) 11:58, 21 December 2026 (UTC)}}
+{{AfC submission|d|ai|u=Sasakisaku1|ns=118|decliner=Sulfurboy|declinets=20261212081100|ts=20261212080906}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Sasakisaku1|ns=118|decliner=Gurkubondinn|declinets=20261127092356|reason2=reason|details2=The English Wikipedia does not accept AI-generated material.|small=yes|ts=20261119082617}} <!-- Do not remove this line! -->
+{{AfC submission|d|nn|u=Sasakisaku1|ns=118|decliner=HitroMilanese|declinets=20261119070330|small=yes|ts=20261119065251}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: {{Hidden begin}}nowikiThank you for reviewing Draft:PixAI. I would appreciate a new review of the revised draft in light of the two declines.
+
+27 November — AI assistance. I supplied independently written English for the revised lead, Tsubaki.3 description, Tokyo Game Show account, StellaBirthday and Zundamon passages, the Nikkei summary, and the Kyoto student presentation sentence. ChatGPT helped check sources and facts, format citations and wikitext, compare revisions, and edit some wording. In Operations, ChatGPT initially rephrased the office sentence. I subsequently wrote its replacement, which is now in the draft. The earlier disclosures and reviewer comments remain visible.
+Zundamon and figure caption: https://en.wikipedia.org/w/index.php?title=Draft:PixAI&diff=prev&oldid=1389679581
+Main revision comparison: https://en.wikipedia.org/w/index.php?title=Draft:PixAI&diff=1389701060&oldid=1389683373
+Kyoto sentence: https://en.wikipedia.org/w/index.php?title=Draft:PixAI&diff=prev&oldid=1389707507
+Office-sentence replacement: https://en.wikipedia.org/w/index.php?title=Draft:PixAI&diff=prev&oldid=1391089912
+
+19 November — independent coverage. KAI-YOU reports on the Zundamon model collaboration, including the official character materials and rights holder’s supervision (https://kai-you.net/article/97231). Otaku Soken reports from the Kyoto workshop, including the Mio.2 demonstration, student use of Tsubaki.3, and student presentations (https://0115765.com/archives/212993). Nikkei Asia includes PixAI in an investigation of images posted on three platforms; its sample figures cover all three combined (https://asia.nikkei.com/static/vdata/infographics/ai-anime/). ITmedia NEWS devotes a subsection of its Tokyo Game Show coverage to PixAI’s exhibit, including the business interface and prints distributed at the booth (https://www.itmedia.co.jp/news/article/2609/19/2000001639/). I would appreciate your assessment of whether this coverage supports a standalone article.
+
+Appendix — selected prompts and saved changes. The Chinese prompts are quoted as written, followed by English translations.
+
+1. Tsubaki.3
+“Tsubaki.3 supports text-to-image generation and three image-conditioned tasks: local editing, reference generation, and reference editing. Tsubaki.3 Flash is a distilled version of the full model. 帮我核对事实和技术报告脚注，先别改稿或提审。”
+[Please check the facts and the technical report footnote. Do not edit the draft or submit it for review yet.]
+ChatGPT checked the two sentences against the technical report. They were later inserted verbatim with the existing citation. https://en.wikipedia.org/w/index.php?title=Draft:PixAI&diff=prev&oldid=1389689639
+
+2. Operations
+“According to Metanomaly, PixAI launched in October 2022. Its website lists Metanomaly K.K. in Japan, Metanomaly Pte. Ltd. in Singapore, and Mewtant Inc. in the United States as its offices. 帮我核对事实和两条脚注，先别改稿或提审。”
+[Please check the facts and the two footnotes. Do not edit the draft or submit it for review yet.]
+ChatGPT flagged the ambiguous “Its” and rephrased the office sentence after I asked for clarification. That earlier version is recorded at https://en.wikipedia.org/w/index.php?title=Draft:PixAI&diff=prev&oldid=1389690602.
+I subsequently supplied the replacement now in the draft: “Metanomaly's corporate website lists offices in Japan (Metanomaly K.K.), Singapore (Metanomaly Pte. Ltd.), and the United States (Mewtant Inc.).” https://en.wikipedia.org/w/index.php?title=Draft:PixAI&diff=prev&oldid=1391089912
+
+3. Kyoto workshop
+“Several students presented their work toward the end of the session. 帮我核对这句和 Otaku Soken 的脚注，其他两句先不补，先别改稿或重新提审。”
+[Please check this sentence and the Otaku Soken footnote. Do not add the other two sentences yet, and do not edit the draft or resubmit it for review yet.]
+ChatGPT checked the sentence against Otaku Soken and later inserted it verbatim with the existing citation. https://en.wikipedia.org/w/index.php?title=Draft:PixAI&diff=prev&oldid=1389707507
+
+ChatGPT helped prepare this note. ChatGPT and Grok Bot helped compile the appendix, which I reviewed.</nowiki>{{hidden end}} <!--Comment automatically added by the Submission Wizard--> [[User:Sasakisaku1|Sasakisaku1]] ([[User talk:Sasakisaku1|talk]]) 08:09, 12 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The English prose was supplied by the submitting editor, who confirmed personal authorship. ChatGPT was used to check sources, attach citations, convert Markdown to wikitext, and identify unsupported or outdated material for removal. No new English article prose was generated. The supplied text draws on Japanese Wikipedia, whose source article had AI assistance; attribution is retained. Since the first review, citations were added to a 2024 Trisakti University design-journal study, a 2026 IEEE IRASET paper, and Nikkei Asia’s 6 June 2024 investigation. The IRASET discussion relies on the same 2024 study and is not a new independent PixAI experiment. The Nikkei investigation covers three platforms, including PixAI. Original reviewer comments and the earlier AI disclosure remain in the draft.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Sasakisaku1|Sasakisaku1]] ([[User talk:Sasakisaku1|talk]]) 08:26, 19 November 2026 (UTC)}}
+
+{{AfC comment|1=Additional references in [[WP:IRS|independent and reliable sources]] are essential to demonstrate notability per [[WP:GNG]]. [[User:HitroMilanese|<b style="color:Green; font-family:Times New Roman">Hitro</b>]][[User Talk:HitroMilanese|<b style="color:#FF00FF; font-family:courier; font-size:small"> talk</b>]] 07:03, 19 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The English prose was supplied by the submitting editor, who confirmed personal authorship. ChatGPT was used to check sources, attach citations, convert Markdown to wikitext, and identify unsupported or outdated material and malformed galleries for removal. No new English article prose was generated for this submission. The supplied text draws on Japanese Wikipedia, whose source article had AI assistance. Translation attribution is preserved in the edit summary and source comment.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Sasakisaku1|Sasakisaku1]] ([[User talk:Sasakisaku1|talk]]) 06:52, 19 November 2026 (UTC)}}
+
+----
+
+
+{{AI-generated|reason=see the page history for starters|date=November 2026}}
+
+<!-- Human-authored text supplied by the editor. Based on Japanese Wikipedia PixAI; attribution and author history: https://ja.wikipedia.org/w/index.php?title=PixAI&oldid=111823621 . Citation and formatting assistance used. -->
+
+'''PixAI''' is a generative AI service for creating images,<ref name="waves2025">{{cite web |author1=Rita Liao |author2=Yunan Zhang |title=Quietly massive: the big AI apps Silicon Valley isn’t talking about |website=Reading the Waves |date=2025-07-15 |url=https://readingwaves.substack.com/p/quietly-massive-the-big-ai-apps-silicon |access-date=2026-11-19}}</ref> developed and operated by Mewtant Inc. and Metanomaly K.K.<ref name="about">{{cite web |url=https://pixai.art/ja/about |title=PixAIについて |website=PixAI |language=ja |access-date=2026-11-19}}</ref> PixAI focuses on generating anime-, manga-, and illustration-style images.<ref name="docs">{{cite web |url=https://docs.pixai.art/docs/introduction |title=Introduction to PixAI |website=PixAI Docs |access-date=2026-11-19}}</ref>
+
+== Operations ==
+
+According to Metanomaly, PixAI launched in October 2022.<ref name="launch">{{cite press release |url=https://prtimes.jp/main/html/rd/p/000000055.000173726.html |title=AI創作プラットフォーム「PixAI」、グローバル登録ユーザー数が1,500万人を突破 |publisher=Metanomaly株式会社 |via=PR TIMES |date=2026-06-04 |language=ja |access-date=2026-11-19}}</ref>
+
+Metanomaly's corporate website lists offices in Japan (Metanomaly K.K.), Singapore (Metanomaly Pte. Ltd.), and the United States (Mewtant Inc.).<ref name="company">{{cite web |url=https://metanomaly.co.jp/ |title=Metanomaly株式会社 |website=Metanomaly株式会社 |language=ja |access-date=2026-11-19}}</ref>
+
+Gorwa and Veale classified PixAI as an image-generation model marketplace for amateur users. As of November 2023, PixAI users could upload and query models but could not query them via an API. The only monetisation option PixAI offered developers was platform credits.<ref name="gorwa2024">{{cite journal |last1=Gorwa |first1=Robert |last2=Veale |first2=Michael |title=Moderating model marketplaces: platform governance puzzles for AI intermediaries |journal=Law, Innovation and Technology |year=2024 |volume=16 |issue=2 |pages=341–391 |doi=10.1080/17579961.2024.2388914}}</ref>{{rp|351–352}}
+
+Creators earned credits when others generated images with LoRAs in the rewards program. On 16 July 2026, PixAI removed the cumulative cap of 200,000 credits per LoRA and made participation opt-in for new LoRAs.<ref name="kaiyou-lora2026">{{cite news |author=KAI-YOU編集部_情報社会部門 |title=画像生成AIサービス「PixAI」追加学習モデル“LoRA”作者へのクレジット還元制度を実現 |url=https://kai-you.net/article/95978 |work=KAI-YOU |date=2026-07-16 |language=ja}}</ref>
+
+A World Bank working paper by Yan Liu, Jingyun Huang and He Wang, published in October 2025, used Semrush web traffic data to study 60 generative AI tools. The study estimated that PixAI received about 5.0 million visits in April 2024 and about 6.4 million in April 2025.<ref name="worldbank2025">{{cite report |last1=Liu |first1=Yan |last2=Huang |first2=Jingyun |last3=Wang |first3=He |title=Who on Earth Is Using Generative AI? Global Trends and Shifts in 2025 |series=Policy Research Working Paper 11231 |publisher=World Bank |date=October 2025 |url=https://documents1.worldbank.org/curated/en/099856110152535288/pdf/IDU-42736e6b-48fb-45e6-8638-cec68a650f40.pdf}}</ref>{{rp|11}} These figures are estimated monthly visits, not counts of unique users.<ref name="worldbank2025" />{{rp|8}}
+
+According to Sensor Tower estimates, PixAI's mobile in-app purchase revenue grew 434% year over year in 2025, and its cumulative mobile in-app purchase revenue exceeded US$10 million as of April 2026; these figures are estimated gross in-app purchases on the App Store and Google Play before platform fees, and exclude payments made on PixAI's website, advertising revenue, and third-party Android stores.<ref name="sensortower2026">{{cite report |author=Sensor Tower |title=State of AI Apps 2026: APAC Edition |year=2026 |publisher=Sensor Tower |url=https://downloads.ctfassets.net/vfkpgemp7ek3/35NLGxvOeLXt2VsTioZYeI/ac2308896bdd5470bef84d68e81e53b6/_EN__State_of_AI_Apps_2026_Report.pdf |format=PDF |access-date=2026-11-20 |language=en}}</ref>{{rp|7, 50}}
+
+== Features ==
+
+In a 2025 paper, Tanakit Saezhu described how PixAI used Stable Diffusion to generate images from text prompts, with or without reference images. The paper also discussed the use of LoRA to fine-tune base models.<ref name="saezhu2025">{{cite journal |last=Saezhu |first=Tanakit |title=The Influence of Generative Artificial Intelligence on Intellectual Property Regime: The Comparative Studies |journal=Nitiparitat Journal |date=2025-05-01 |volume=5 |issue=2 |pages=43–71 |url=https://so06.tci-thaijo.org/index.php/NitiPariJ/article/view/281761}}</ref>{{rp|55, 57, 60}}
+
+=== Tsubaki.3 ===
+
+Tsubaki.3 supports text-to-image generation and three image-conditioned tasks: local editing, reference generation, and reference editing. Tsubaki.3 Flash is a distilled version of the full model.<ref name="report">{{cite web |url=https://pixai.art/ja/tsubaki-3/report |title=Tsubaki.3 Technical Report |website=PixAI |access-date=2026-11-19}}</ref>
+
+== Research ==
+
+In a 2024 practice-based study, researchers at Trisakti University used PixAI with the community model CartoonArcadia to design a character for 2D animation.<ref name="trisakti2024">{{cite journal |last1=Prihartanto |first1=Tommy Hari |last2=Halimawan |first2=Januar Ivan |author3=Akkapurlaura |date=25 November 2024 |title=PixAI: Aplikasi Berbasis Generative AI sebagai Alat untuk Desain Karakter yang Efisien |journal=Jurnal Seni dan Reka Rancang: Jurnal Ilmiah Magister Desain |volume=7 |issue=3 |pages=463–472 |doi=10.25105/jsrr.v7i3.21673 |url=https://e-journal.trisakti.ac.id/index.php/jsrr/article/view/21673 |language=id}}</ref>{{rp|467–469}} The researchers supplied a hand-drawn sketch as a base image and used selected outputs as references for later iterations.<ref name="trisakti2024" />{{rp|469–470}} They concluded that the tool had potential as a design aid, while acknowledging limitations such as details that still did not match the requirements.<ref name="trisakti2024" />{{rp|472}}
+
+== Media coverage ==
+In 2024, Nikkei searched PixAI, Civitai and SeaArt for characters from 13 anime titles. Of over 90,000 results across the three sites, it selected about 2,500 resembling official images for closer analysis.<ref name="nikkei2024">{{cite news |author1=Hirofumi Yamamoto |author2=Akinobu Iwasawa |author3=Toru Yamada |author4=Sotaro Sakai |author5=Ryohei Senzaki |author6=Marina Nakagawa |author7=Hiroyuki Miyashita |author8=Kazuhiro Kida |author9=Ken Kobayashi |title=AI anime flood - An infringement investigation of 90,000 images |work=Nikkei Asia |date=2024-06-06 |url=https://asia.nikkei.com/static/vdata/infographics/ai-anime/ |access-date=2026-11-19}}</ref>
+
+== Events ==
+
+Metanomaly exhibited PixAI at Tokyo Game Show 2026. Visitors could try its interface for businesses, and the booth handed out prints of images generated with the consumer version.<ref name="itmedia">{{cite news |url=https://www.itmedia.co.jp/news/article/2609/19/2000001639/ |title=東京ゲームショウと生成AI ゲームの祭典で商談見込むベンダーたち |author=吉川大貴 |work=ITmedia NEWS |date=2026-09-19 |language=ja |access-date=2026-11-19}}</ref>
+
+[[File:PixAI booth at Tokyo Game Show 2026.jpg|thumb|center|upright=1.3|alt=PixAI booth at Tokyo Game Show 2026|PixAI booth at Tokyo Game Show 2026.<ref name="itmedia" />]]
+
+On 6 November 2026, two employees of Mewtant Inc., which the report identifies as PixAI's operator, gave a special lecture and hands-on session at Kyoto Computer Gakuin as part of the school's festival. About 50 people attended.<ref name="kyoto">{{cite news |url=https://0115765.com/archives/212993 |title=専門学校で“AIイラスト生成”の特別講座「相談相手」の意味を実践通じ学ぶ 教員からは現場の課題も |author=澤田智子 |work=オタク総研 |date=2026-11-09 |language=ja |access-date=2026-11-19}}</ref> According to ''Otaku Soken'', the instructors demonstrated Mio.2 by generating images from a conversational description and then refining them with further instructions. Students then generated images with Tsubaki.3 on their own computers.<ref name="kyoto" /> Several students presented their work toward the end of the session.<ref name="kyoto" />
+
+Takahashi, who organized the session, said the school was grappling with how to use and teach AI. He hoped students would use it well but worried they might take shortcuts on reports and project proposals.<ref name="kyoto" />
+
+== Collaborations ==
+
+On 6 November 2026, Metanomaly released a beta version of an interactive chat experience in collaboration with the anime ''Dropkick on My Devil!'' For the opening animation, images of Jashin-chan and scenery in Yunomae were generated with Tsubaki.3 and then animated using PixAI’s image-to-video feature.<ref name="aiwatch-jashin2026">{{cite news |author=吹越友一 |title=邪神ちゃんと自由に話せる、PixAI×「邪神ちゃんドロップキック」コラボ |url=https://ai.watch.impress.co.jp/docs/news/2154317.html |work=AI Watch |publisher=Impress Corporation |date=2026-11-06 |language=ja}}</ref>
+
+On 21 November 2026, PixAI released the official collaboration model "ずん子・ずんだもん達", covering Zundamon, Tohoku Zunko, Tohoku Kiritan and Tohoku Itako.<ref name="kaiyou-zundamon2026">{{cite news |author=米村智水 |title=ずんだもん、公式の画像生成AI用「LoRA」を公開 権利元が語る“絵師に迷惑をかけない”試み |url=https://kai-you.net/article/97231 |work=KAI-YOU |date=24 November 2026 |access-date=27 November 2026 |language=ja}}</ref><ref name="zunko-pixai2026">{{cite web |title=【コラボ】PixAI × ずんだもん誕生祭 創作コンテスト開催中！ |url=https://zunko.jp/news/sem5b0z3m8s.html |website=東北ずん子・ずんだもんPJ 公式サイト |date=24 November 2026 |access-date=5 December 2026 |language=ja}}</ref> The Tohoku Zunko & Zundamon Project supplied the official character assets, and the rights holder supervised development.<ref name="kaiyou-zundamon2026" /> The model was released as part of “PixAI × ずんだもん誕生祭”, which ran from 21 November to 11 December 2026.<ref name="kaiyou-zundamon2026" /><ref name="zunko-pixai2026" /> The project said the model would remain available after the event.<ref name="zunko-pixai2026" />
+
+== References ==
+{{reflist}}
+
+== External links ==
+
+* [https://pixai.art/ Official website]
+* [https://metanomaly.co.jp/ Metanomaly K.K.]

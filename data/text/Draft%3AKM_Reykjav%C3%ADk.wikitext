@@ -1,0 +1,71 @@
+{{Draft topics|northern-europe}}
+{{AfC topic|org}}
+{{AfC submission|||ts=20261022153940|u=Sigurson80|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Google Gemini to assist with draft creation and formatting.
+How AI was used:
+
+Translating, structuring, and formatting public source information into Wikipedia's markup standard (Wikitext syntax).
+
+Building and aligning the Infobox football club template.
+
+Formatting reference citations (<ref> tags) and ensuring independent secondary news sources were properly attached to factual claims.
+
+Drafting neutral, encyclopedic text based on verified media articles (UEFA, KSÍ, Diario AS, Morgunblaðið, Vísir, etc.).
+
+All facts, club details, dates, and references were reviewed and verified manually against independent published sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Sigurson80|Sigurson80]] ([[User talk:Sigurson80|talk]]) 15:39, 22 October 2026 (UTC)}}
+{{AfC submission|t||ts=20261022152453|u=Sigurson80|ns=118|demo=}}
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox football club
+| clubname   = KM Reykjavík
+| image      = 
+| image_size = 200px
+| caption    = Official club crest
+| fullname   = Knattspyrnufélagið Miðbær
+| nickname   = KM Reykjavík, KM
+| founded    = 2013 (FC Iberia)<br>2018 (KM Reykjavík)
+| ground     = Fagrilundur (Kópavogur)
+| capacity   = 
+| location   = [[Reykjavík]], [[Iceland]]
+| chairman   = Joaquín Linares Córdoba
+| league     = [[Icelandic Futsal League|Íslandsmót í futsal]]<br>[[:is:5. deild karla í knattspyrnu|5. deild karla]] (11-a-side)
+| season     = 2025–26
+| position   = '''1st (Champions)''' (Futsal)
+| pattern_b1 = 
+| body1      = 000080
+| pattern_la1= 
+| leftarm1   = 000080
+| pattern_ra1= 
+| rightarm1  = 000080
+| shorts1    = 000080
+| socks1     = 000080
+| pattern_b2 = 
+| body2      = FF0000
+| pattern_la2= 
+| leftarm2   = FF0000
+| pattern_ra2= 
+| rightarm2  = FF0000
+| shorts2    = FF0000
+| socks2     = FF0000
+}}
+
+'''Knattspyrnufélagið Miðbær''' (commonly known as '''KM Reykjavík''' or simply '''KM''') is an Icelandic football and futsal club based in [[Reykjavík]]. The club's futsal team competes in the [[Icelandic Futsal League|Íslandsmót í futsal]], the top tier of futsal in [[Iceland]], while its 11-a-side football team competes in [[:is:5. deild karla í knattspyrnu|5. deild karla]], the sixth tier of the Icelandic football league system.<ref name="uefa">{{cite web |author=UEFA.com |title=KM Reykjavík - UEFA Futsal Champions League profile |url=https://es.uefa.com/uefafutsalchampionsleague/clubs/2614496--reykjavik/ |access-date=2026-10-22}}</ref><ref name="transfermarkt">{{cite web |title=KM Reykjavík – Club profile |url=https://www.transfermarkt.com/km-reykjavik/datenfakten/verein/73070 |publisher=[[Transfermarkt]] |access-date=2026-10-22}}</ref>
+
+The club is known for its community-driven model and integration initiatives for foreign residents and refugees.<ref name="as">{{cite news |author=Diario AS |title=KM Reykjavik: el sueño islandés de la Champions habla español |url=https://as.com/masdeporte/polideportivo/km-reykjavik-el-sueno-islandes-de-la-champions-habla-espanol-f202608-n/ |access-date=2026-10-22 |language=es}}</ref><ref name="srnexus">{{cite web |title=SR Financial y KM Reykjavík: una historia de visión, crecimiento y largo plazo |url=https://srnexusgroup.com/sr-financial-y-km-reykjavik-una-historia-de-vision-crecimiento-y-largo-plazo/ |publisher=SR Nexus Group |access-date=2026-10-22 |language=es}}</ref> In 2026, KM Reykjavík won its first national futsal title, qualifying to represent Iceland in the [[UEFA Futsal Champions League]].<ref name="ksi-champions">{{cite web |author=KSÍ |title=KM Íslandsmeistarar í futsal karla 2026 |url=https://www.ksi.is/um-ksi/frettir/motamal/km-islandsmeistarar-i-futsal-karla-2026/ |access-date=2026-10-22 |language=is}}</ref><ref name="mbl">{{cite news |author=Morgunblaðið |title=Íslenskt lið í Meistaradeildinni |url=https://www.mbl.is/sport/efstadeild/2026/08/23/islenskt_lid_i_meistaradeildinni/ |access-date=2026-10-22 |language=is}}</ref>
+
+== History ==
+
+=== Early years (2013–2018) ===
+The club was originally established in 2013 under the name ''FC Iberia'' by Spanish expatriate Joaquín Linares Córdoba.<ref name="as" /><ref name="sport">{{cite news |last=EFE |title=El milagro español del Reykjavík |url=https://www.sport.es/es/noticias/futbol-sala/milagro-espanol-reykjavik-club-islandes-133606193 |work=[[Sport (newspaper)|Sport]] |date=24 August 2026 |access-date=2026-10-22 |language=es}}</ref> Initially formed as a recreational team primarily for Spanish-speaking immigrants, the organization expanded over time.
+
+=== KM Reykjavík (2018–present) ===
+It was in 2018 when it officially restructured into ''Knattspyrnufélagið Miðbær'' (KM Reykjavík), co-founded by Joaquín Linares Córdoba and Alexandre Fernàndez Massot, opening its doors to players of diverse nationalities and entering the lower divisions of outdoor football organized by the [[Football Association of Iceland]] (KSÍ).<ref name="3cat">{{cite news |title=Entrenar un equip de quarta divisió islandesa com a passatemps |url=https://www.3cat.cat/3cat/entrenar-un-equip-de-quarta-divisio-islandesa-com-a-passatemps-material-inedit/video/5930512/ |work=[[3Cat]] |access-date=2026-10-22 |language=ca}}</ref>
+
+Alongside its sporting activities, KM Reykjavík focused heavily on social integration through sports for immigrants and asylum seekers.<ref name="dazn">{{cite news |title=El milagro español del Reykjavík, el club islandés de fútbol sala que jugará la Champions |url=https://www.dazn.com/es-ES/news/f%C3%BAtbol/el-milagro-espa%C3%B1ol-del-reykjav%C3%ADk-el-club-island%C3%A9s-de-f%C3%BAtbol-sala-que-jugar%C3%A1-la-champions/ |work=[[DAZN]] |date=24 August 2026 |access-date=2026-10-22 |language=es}}</ref><ref name="tyc">{{cite news |title=El milagro español del Reykjavík: el club islandés de fútbol sala que jugará la Champions |url=https://www.tycsports.com/polideportivo/el-milagro-espanol-del-reykjavik-el-club-islandes-de-futbol-sala-que-jugara-la-champions-id756819.html |work=[[TyC Sports]] |date=24 August 2026 |access-date=2026-10-22 |language=es}}</ref> In recognition of this social impact, founder and chairman Joaquín Linares was awarded the "Grasrótarpersóna KSÍ" (Grassroots Person of the Year) by the Icelandic Football Association in 2023.<ref name="ksi-grasrot">{{cite web |author=KSÍ |title=Grasrótarpersóna KSÍ 2023 er Joaquín Linares Córdoba |url=https://www.ksi.is/um-ksi/frettir/arsthing/grasrotarpersona-ksi-2023-er-joaquin-linares-cordoba/ |access-date=2026-10-22 |language=is}}</ref><ref name="dv">{{cite news |title=Joaquín Linares Córdoba heiðraður af KSÍ |url=https://dv.is/sport/2024/02/23/joaquin-linares-cordoba-heidradur-af-ksi |work=[[DV (newspaper)|DV]] |date=23 February 2024 |access-date=2026-10-22 |language=is}}</ref><ref name="umsk">{{cite web |author=UMSK |title=Hvatningarverðlaun UMSK |url=https://umsk.is/hvatningaverdlaun-umsk/ |access-date=2026-10-22 |language=is}}</ref>
+
+=== Futsal success and European debut (2023–present) ===
+In 2023, the club established an official men's '''futsal section'''.<ref name="dn">{{cite news |title=Futsal. Portugueses levam clube ao título de futsal na Islândia |url=https://www.dn.pt/desporto/futsal-portugueses-levam-clube-ao-ttulo-de-futsal-na-islndia |work=[[Diário de Notícias]] |date=2026 |access-date=2026-10-22 |language=pt}}</ref> In the 2025–26 season, KM Reykjavík achieved a milestone by winning the Icelandic futsal national championship (''Íslandsmeistarar í futsal''), securing the club's first major national trophy.<ref name="ksi-champions" /><ref name="visir">{{cite web |author=Vísir |title=Miðþær Reykjavíkur er Íslandsmeistari |url=https://www.visir.is/g/20262827939d/midbaer-reykjavikur-er-islandsmeistari |access-date=2026-10-22 |language=is}}</ref><ref name="fotbolti-1">{{cite news |title=Futsal: Húsfyllir þegar KM stöðvaði sigurgöngu Ísbjarnarins |url=https://fotbolti.net/news/12-01-2026/futsal-husfyllir-thegar-km-stodvadi-sigurgongu-isbjarnarins |work=Fótbolti.net |date=12 January 2026 |access-date=2026-10-22 |language=is}}</ref>
+
+By winning the league title, KM Reykjavík qualified for the preliminary round of the [[2026–27 UEFA Futsal Champions League]], playing its group-stage matches in [[Yerevan]], [[Armenia]], in August 2026.<ref name="as" /><ref name="uefa" /><ref name="fotbolti-2">{{cite news |title=Miðbær spilar sinn fyrsta leik í Jerevan |url=https://fotbolti.net/news/26-08-2026/midbaer-spilar-sinn-fyrsta-leik-i-jerevan |work=Fótbolti.net |date=26 August 2026 |access-date=2026-10-22 |language=is}}</ref><ref name="fotbolti-3">{{cite news |title=Íslandsmeistararnir fengu 13-1 skell í fyrsta leik |url=https://www.fotbolti.net/news/26-08-2026/islandsmeistararnir-fengu-13-1-skell-i-fyrsta-leik |work=Fótbolti.net |date=26 August 2026 |access-date=2026-10-22 |language=is}}</ref>
+
+== References ==
+{{Reflist}}

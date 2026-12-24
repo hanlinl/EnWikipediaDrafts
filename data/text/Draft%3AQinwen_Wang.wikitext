@@ -1,0 +1,56 @@
+{{Multiple issues|
+{{Paid contributions|date=December 2026}}
+{{Unreliable sources|date=December 2026}}
+}}
+{{AfC submission|d|ai|ns=118|decliner=Theroadislong|declinets=20261211085429|ts=20261211085429}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Melida666|ns=118|decliner=Theroadislong|declinets=20261211085429|small=yes|ts=20261211083922}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Thank you for the AI declaration, but using AI is not actually allowed per [[WP:NOLLM]]. There is an exception for translations, but only if there is an identical entry on another Wikipedia site such as Vernacular Chinese or Cantonese. If there is then the five rules of [[WP:LLMT]] also need to be followed. Moreover the sources here also need to be improved. Forbes is not considered a reliable source, and other sources are interviews. Now that may be OK for verification, but for notability we need three examples of the [[WP:GOLDENRULE]] - truly independent and with significant coverage.
+I have also moved this draft into the usual draft area and naming convention, your sandbox is less than ideal for this sort of draft. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 08:59, 11 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used an AI assistant to translate Chinese source materials into English, edit for neutral encyclopedic tone, and format Wikitext citations. All factual claims and references were manually verified against the cited sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Melida666|Melida666]] ([[User talk:Melida666|talk]]) 08:39, 11 December 2026 (UTC)}}
+
+----
+{{Short description|Chinese art curator and investor}}
+{{Draft topics|biography|asia}}
+{{AfC topic|blp}}
+
+{{Infobox person
+| name               = Qinwen Wang
+| native_name        = 王琴文
+| native_name_lang   = zh
+| occupation         = {{hlist|Art curator|exhibition producer|investor|technology executive}}
+| known_for          = Co-producing ''Virtual Niche'' (2021); Web3 Foundation China community lead; co-founding Atelier Changphel
+| awards             = ''Forbes China'' 30 Under 30 (2021)
+| website            = {{URL|https://www.qinwenwang.com/}}
+}}
+
+'''Qinwen Wang''' ({{zh|s=王琴文}}) is a Chinese contemporary art curator, exhibition producer, angel investor, and technology executive. She served as the China community lead for the Swiss-based [[Web3 Foundation]] and as a council member of the [[Polkadot (cryptocurrency)|Polkadot]] network.<ref name="technode2021">{{cite web |last=Gkritsi |first=Eliza |title=World's first 'major' NFT exhibition to open Friday: producer Q&A |url=https://technode.com/2021/03/25/worlds-first-major-nft-exhibition-to-open-friday-producer-qa/ |website=TechNode |date=25 March 2021 |access-date=11 December 2026}}</ref><ref name="thepaper2020">{{cite web |title=西岸艺博会论坛聚焦科技与艺术融合 |url=https://www.thepaper.cn/newsDetail_forward_9987837 |website=The Paper |language=zh |date=15 November 2020 |access-date=11 December 2026}}</ref>
+
+In 2021, Wang co-produced ''Virtual Niche'', an institutional [[non-fungible token]] (NFT) art exhibition at [[UCCA Center for Contemporary Art|UCCA Lab]] in Beijing, and was named to the ''[[Forbes China]]'' 30 Under 30 list in the fashion, art, and lifestyle category.<ref name="whitewall2021">{{cite web |title=Qinwen Wang Frames Crypto Art Within An Art and Tech Context |url=https://whitewall.art/art/qinwen-wang-frames-crypto-art-within-an-art-and-tech-context/ |website=Whitewall |date=18 August 2021 |access-date=11 December 2026}}</ref><ref name="forbes2021">{{cite web |title=2021福布斯中国30 Under 30榜单 |trans-title=2021 Forbes China 30 Under 30 List |url=https://www.forbeschina.com/lists/1773 |website=Forbes China |language=zh |date=16 September 2021 |access-date=11 December 2026}}</ref> She is also a co-founder of Atelier Changphel, a contemporary Tibetan rug art brand.<ref name="adchina2023">{{cite web |title=山赴：传统藏毯工艺的当代艺术转化 |url=https://www.adstyle.com.cn/art/news_1744ccd3d8b0c4b2.html |website=Architectural Digest China |language=zh |date=26 June 2023 |access-date=11 December 2026}}</ref>
+
+== Early career ==
+Between 2012 and 2014, Wang worked as an illustrator for the bilingual cultural book series ''Français illustré'' (《图说法语》), published by Donghua University Press.<ref name="donghua2016">{{cite book |title=图说法国谚语 |trans-title=Illustrated French Proverbs |publisher=Donghua University Press |year=2016 |isbn=978-7-5669-0930-5 |language=zh}}</ref> Prior to entering the blockchain sector, she worked in venture capital at Kuan Capital, focusing on cross-border co-innovation and the commercialization of Israeli technology in China.<ref name="larryslist2021">{{cite web |title=Digital Art Collector Summit – Speakers |url=https://www.larryslist.com/thedigitalcollectorsummit |website=Larry's List |access-date=11 December 2026}}</ref>
+
+== Career ==
+
+=== Technology and Web3 ===
+In 2019, Wang joined the Swiss-based Web3 Foundation as its China community lead, overseeing ecosystem development, developer education initiatives such as Web3.0 Bootcamp, and cross-industry outreach.<ref name="larryslist2021" /><ref name="technode2021" /> She also served as a council member of the Polkadot Network during its early governance phase.<ref name="technode2021" />
+
+<!-- === PHASE 2 EXPANSION: UNCOMMENT AFTER INDEPENDENT SECONDARY PRESS IS PUBLISHED ===
+In 2025, Wang completed the Chinese translation of Gavin Wood's ''JAM Gray Paper'' and spoke at Web3 Summit 2025 in Berlin on [[RISC-V]], open technical specifications, and digital sovereignty. She subsequently founded Aurophoenix (Beijing Longhuang Technology), focusing on digital financial infrastructure and cross-border interoperability. In 2026, she led the research and compilation of ''The Principia of Sovereign Digital Interoperability: The Polycentric Framework for Sovereign-Verifiable Settlement Interface'', examining sovereign-verifiable settlement mechanisms across jurisdictions.
+=== END PHASE 2 EXPANSION === -->
+
+=== Venture capital and investments ===
+Alongside her operational roles, Wang has participated as an early-stage investor in digital art and Web3 infrastructure projects.<ref name="swissnex2021">{{cite web |title=Art-Collecting in the Digital World: A Roundtable Discussion on NFTs |url=https://swissnex.org/china/event/art-collecting-in-the-digital-world-a-roundtable-discussion-on-nfts/ |website=Swissnex in China |date=24 September 2021 |access-date=11 December 2026}}</ref> In March 2021, she participated in the US$9 million Series A funding round of the digital art marketplace [[SuperRare]], which was led by Velvet Sea Ventures and 1confirmation alongside investors including Samsung Next, Collaborative Fund, and Sound Ventures.<ref name="pulse2021">{{cite web |title=Digital Art Marketplace SuperRare Raises $9 Million |url=https://pulse2.com/digital-art-marketplace-superrare-raises-9-million/ |website=Pulse 2.0 |date=18 April 2021 |access-date=11 December 2026}}</ref><ref name="larryslist2021" /> She has also backed Mask Network and the art registry platform Artory, which raised US$4.5 million in September 2021 and merged with Winston Art Group in July 2025 to form Winston Artory Group.<ref name="larryslist2021" /><ref name="forkast2021">{{cite web |last1=Ballman |first1=Laura |last2=Greenwald |first2=Michael |title=2021 is a banner year for NFTs. Here's what you need to know |url=https://forkast.news/2021-is-a-banner-year-for-nfts-heres-what-you-need-to-know/ |website=Forkast |date=7 October 2021 |access-date=11 December 2026}}</ref><ref name="observer2025">{{cite web |last=Carollo |first=Elisa |title=Winston Artory Group Wants to Enhance Art Collection Management Through Tokenization |url=https://observer.com/2025/08/winston-artory-group-merger-tokenization-wealth-art-collectors/ |website=Observer |date=9 August 2025 |access-date=11 December 2026}}</ref>
+
+=== Art curation and cultural initiatives ===
+Wang has spoken on art and emerging technology at international art forums, including Bahrain Art Week (2019), the [[Christie's]] Art+Tech Summit in Hong Kong (2019), and the ''West Bund Voice'' forum at West Bund Art & Design in Shanghai (2020).<ref name="larryslist2021" /><ref name="thepaper2020" />
+
+In March 2021, Wang co-produced ''Virtual Niche: Have You Ever Seen Memes in the Mirror?'' alongside curator Sun Bohan and BlockCreateArt (BCA) at UCCA Lab in Beijing, followed by a touring presentation in Shanghai.<ref name="whitewall2021" /><ref name="technode2021" /> Featuring works by digital artists including [[Beeple]], Robert Alice, [[Pak (artist)|Pak]], [[Mario Klingemann]], and Mad Dog Jones, the exhibition was widely reported by international media as one of the first major institutional physical exhibitions dedicated to crypto art.<ref name="technode2021" /><ref name="whitewall2021" />
+
+Later in 2021, Wang served as one of the nineteen international co-curating collectors for [[Sotheby's]] inaugural Metaverse auction, ''Natively Digital 1.2: The Collectors''.<ref name="canvas2022">{{cite web |title=Materially Immaterial: Perspective and Value Creation through NFTs |url=https://www.canvasjournal.ca/read/materially-immaterial |website=Canvas Journal |date=5 September 2022 |access-date=11 December 2026}}</ref>
+
+In late 2021, Wang co-founded Atelier Changphel (山赴), a contemporary craft and art brand focused on reviving traditional Tibetan hand-knotted rug weaving in collaboration with contemporary artists and integrating digital provenance technologies.<ref name="tatler2022">{{cite web |title=雪域艺术品复兴的故事还没讲完 |url=http://www.shangliutatler.com/culture/yueyuyishufuxing-202203 |website=Tatler China |language=zh |date=6 March 2022 |access-date=11 December 2026}}</ref><ref name="adchina2023" />
+
+In March 2023, she was invited as a speaker for the ''Collector Talks'' programme at [[Art Dubai]], presented in collaboration with the Dubai Collection, discussing digital art collecting and cross-regional art ecosystems.<ref name="dmo2023">{{cite web |title=Art Dubai's largest ever edition to take place from March 1 to 5 |url=https://www.mediaoffice.ae/en/news/2023/february/25-02/art-dubailargest-ever-edition-to-take-place-from-march-1-to-5 |website=Government of Dubai Media Office |date=25 February 2023 |access-date=11 December 2026}}</ref><ref name="gulfnews2022">{{cite web |title=Art Dubai unveils extensive programme for 2023 |url=https://gulfnews.com/uae/art-dubai-unveils-extensive-programme-for-2023-1.92561647 |website=Gulf News |date=7 December 2022 |access-date=11 December 2026}}</ref><ref name="selections2022">{{cite web |title=Art Dubai unveils inclusive and extensive 2023 programme |url=

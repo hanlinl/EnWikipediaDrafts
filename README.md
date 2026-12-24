@@ -25,3 +25,9 @@ submitted for review) and `disclosed_at` (first revision containing the disclosu
 history. New drafts get these when first seen; older records are backfilled `--backfill N` (default 40) per run.
 `collect.py` is incremental and is run hourly by a scheduled task (fresh session -> checkout of this branch ->
 `python3 collect.py` -> commit and push `data/`).
+
+## Full draft text
+
+`data/text/<title>.wikitext` holds the full wikitext of each draft (first version seen; new
+drafts are saved when discovered). `python3 fetch_text.py` fills in any that are missing. Deleted
+drafts have no text unless they were collected before deletion.

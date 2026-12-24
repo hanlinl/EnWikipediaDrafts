@@ -1,0 +1,78 @@
+{{AfC submission|d|corp|u=SukaLiga|ns=118|decliner=Mekomo|declinets=20261015102236|ts=20261015100559}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=More sources are required to prove the club's notability for an article. [[User:Mekomo|Mekomo]] ([[User talk:Mekomo|talk]]) 10:22, 15 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used AI (Gemini) to help translate, format MediaWiki syntax, and structure the article based on historical Indonesian football sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:SukaLiga|SukaLiga]] ([[User talk:SukaLiga|talk]]) 10:05, 15 October 2026 (UTC)}}
+
+----
+
+{{Draft topics|sports|southeast-asia}}
+{{AfC topic|other}}
+
+{{Infobox football club
+| clubname  = Mataram Putra
+| image     = Mataram_Putra.png
+| fullname  = Mataram Putra
+| nickname  = 
+| founded   = * {{start date and age|1978|3|17}} {{small|(as ''Perkesa '78'')}}
+* 1980 {{small|(as ''Perkesa Utama'')}}
+* 1987 {{small|(as ''Perkesa Mataram'')}}
+* 1992 {{small|(as ''Mataram Putra'')}}
+* 1994 {{small|(as ''Mataram Indocement'')}}
+* 1997 {{small|(as ''Indocement Putra Cirebon'')}}
+| dissolved = 2003
+| ground    = * [[Pajajaran Stadium]], [[Bogor]] (1979–1980)
+* [[Jenggolo Stadium]], [[Sidoarjo Regency|Sidoarjo]] (1980–1987)
+* [[Mandala Krida Stadium]], [[Yogyakarta]] (1987–1997)
+* [[Bima Stadium]], [[Cirebon]] (1997–2003)
+| owner     = * Acub Zainal (Perkesa)
+* [[Indocement]] (from Mataram Indocement era)
+| chairman  = 
+| chrtitle  = 
+| season    = [[1995–96 Liga Indonesia Premier Division|1995–96]]
+| position  = Second stage (Round of 12) {{small|(as Mataram Indocement)}}
+| league    = [[Galatama]]<br>[[Liga Indonesia Premier Division|Liga Indonesia]]
+}}
+
+'''Mataram Putra''' (formerly named '''Perkesa '78''', '''Perkesa Utama''', and '''Perkesa Mataram''', and later renamed '''Mataram Indocement''' and '''Indocement Putra Cirebon''') was an Indonesian [[association football|football]] club based in [[Yogyakarta]]. Originally formed as '''Perkesa '78''' in [[Jakarta]] on 17 March 1978 by Brigadier General TNI (Ret.) Acub Zainal with its initial home ground in [[Bogor]], the club relocated to several cities before ultimately ending its operations in [[Cirebon]].
+
+== History ==
+=== Formation and Perkesa '78 Era (1978–1980) ===
+'''Perkesa '78''' was one of the 14 founding members and participants of the inaugural [[Galatama]] season in 1979–80.
+
+Originally formed as an amateur team from [[Kebayoran Baru]], [[South Jakarta]], under the name ''Persatuan Sepakbola Kebayoran dan Sekitarnya'', it was incorporated as a limited liability company (PT) in November 1978 by Acub Zainal (former Commander of Kodam XVII/Cenderawasih and Governor of Irian Jaya). Zainal scouted and developed young football talents from [[Papua]] who trained in [[Cipaku]], Bogor, under strict discipline.
+
+During the first season of Galatama, the team's progress was disrupted by a match-fixing scandal involving team captain Jafeth Sibi and several other players during a match against Cahaya Kita in June 1979. Although Zainal initially intended to dissolve the club, strong pleas from the Papuan community and national football figures led him to rebuild the squad instead.<ref name="Perkesa'78" />
+
+=== Perkesa Utama & Perkesa Mataram (1980–1992) ===
+To move past the scandal and expand its fanbase:
+* In 1980, the club relocated to [[Sidoarjo Regency|Sidoarjo]], [[East Java]], and was renamed '''Perkesa Utama''', playing at [[Jenggolo Stadium]].
+* In 1987, the club moved its base to [[Yogyakarta]] and was renamed '''Perkesa Mataram''', playing at [[Mandala Krida Stadium]].
+
+=== Mataram Putra & Mataram Indocement Era (1992–1997) ===
+Towards the end of the Galatama era in 1992, the club was renamed '''Mataram Putra'''.
+
+When Galatama merged with Perserikatan to form the [[Liga Indonesia Premier Division|Liga Indonesia]] for the 1994–95 season, the club secured main sponsorship from cement manufacturer [[Indocement]], adopting the name '''Mataram Indocement'''. During the [[1995–96 Liga Indonesia Premier Division]] season, captained by [[Inyong Lolombulan]], the team achieved its best performance by reaching the '''Second Stage (Round of 12)'''.
+
+=== Indocement Putra Cirebon and Dissolution (1997–2003) ===
+In 1997, management relocated the club from Yogyakarta to [[Cirebon]], [[West Java]], renaming it '''Indocement Putra Cirebon''' based at [[Bima Stadium]]. Following the acquisition of Indocement by HeidelbergCement Group and the team's declining performance resulting in relegation to Division II in 2002, financial support was withdrawn. Consequently, the club withdrew from Division II in 2003 and was officially dissolved.
+
+== Name and Location Changes ==
+* '''Perkesa '78''' (1978–1980) – [[Bogor]]
+* '''Perkesa Utama''' (1980–1987) – [[Sidoarjo Regency|Sidoarjo]]
+* '''Perkesa Mataram''' (1987–1992) – [[Yogyakarta]]
+* '''Mataram Putra''' (1992–1994) – [[Yogyakarta]]
+* '''Mataram Indocement''' (1994–1997) – [[Yogyakarta]]
+* '''Indocement Putra Cirebon''' (1997–2002) – [[Cirebon]]
+
+== References ==
+{{reflist|refs=
+<ref name="Perkesa'78">{{cite web |url=https://historia.id/olahraga/articles/perkesa-78-kisah-klub-sepakbola-orang-papua-vg13J |title=Perkesa 78, Kisah Klub Sepakbola Orang Papua |publisher=Historia.id |language=id |access-date=15 October 2026}}</ref>
+}}
+
+[[:Category:Defunct football clubs in Indonesia]]
+[[:Category:Football clubs in Yogyakarta]]
+[[:Category:Football clubs in West Java]]
+[[:Category:Football clubs in East Java]]
+[[:Category:Galatama clubs]]
+[[:Category:Liga Indonesia Premier Division clubs]]

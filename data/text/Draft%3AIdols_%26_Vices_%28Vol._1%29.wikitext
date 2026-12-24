@@ -1,0 +1,283 @@
+{{AfC submission|d|music|u=6ix5ifty8ight|ns=118|decliner=MidnightMayhem|declinets=20261206205702|reason2=ai|ts=20261028195227}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Thank you for your AI disclosure but this doesn't meet guidelines as it stands. Please review [[WP:NOLLM]] and [[WP:RSP]] to revise the text in your own words and find reliable sources before resubmitting. [[User:MidnightMayhem|<span style="color: #44A330">'''MidnightMayhem'''</span>]] ([[User talk:MidnightMayhem|talk]]) 20:57, 6 December 2026 (UTC)}}
+
+{{AfC comment|1=Spotify, Kimbra's Substack, Qobuz, Soundcloud and Apple Music are not independent reliable secondary sources. They should be removed and replaced with independent secondary sources. [[User:Dan arndt|Dan arndt]] ([[User talk:Dan arndt|talk]]) 06:21, 29 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I no longer have the transcript but I pulled interviews, album and concert reviews, news articles, and a couple video interviews that I transcribed, provided details that I wanted included in the wiki article to AI, asked it to organize it into the sections that I had specified and include the citation for each detail I provided, to only include information as sourced from the references I was providing, and that any deviation from my instructions were to be bun by me before giving me a result. I then took what it generated and read through the article closely, checked each of the citations for what details in the articles were pulled from which reference,.... everything checked out correctly.  The page is accurate, there are no hallucinations that I've detected.  May we publish the page?</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:6ix5ifty8ight|6ix5ifty8ight]] ([[User talk:6ix5ifty8ight|talk]]) 19:52, 28 October 2026 (UTC)}}
+
+----
+{{Draft topics|music}}
+{{AfC topic|other}}
+
+{{Draft article|nomove=yes}}
+
+{{Use dmy dates|date=October 2026}}
+{{Infobox album
+| name         = Idols & Vices (Vol. 1)
+| type         = studio
+| artist       = [[Kimbra]]
+<!-- Commented out: | cover        = Album cover of Idols & Vices (Vol. 1) by Kimbra.jpg -->
+| released     = 25 September 2024
+| recorded     = 
+| genre        = {{hlist|Hip-hop|R&B|soul|pop}}
+| length       = 46:42
+| label        = Inertia / [[PIAS Recordings|PIAS]]
+| producer     = {{hlist|Kimbra|Taylor Graves}}
+| prev_title   = [[A Reckoning]]
+| prev_year    = 2023
+| next_title   = 
+| next_year    = 
+| misc         = {{Singles
+| name = Idols & Vices (Vol. 1)
+| type = album
+| single1 = Right to the Head (Intro)
+| single1date = 26 June 2024<ref name="RightToHeadSpotify">{{cite web |title=Right to the Head (Intro) |url=https://open.spotify.com/album/1ES7MASb3Dor0kgGB4LQlL |website=Spotify |access-date=12 October 2026}}</ref>
+| single2 = Stuff I Don't Need
+| single2date = 3 July 2024<ref name="StuffSpotify">{{cite web |title=Stuff I Don't Need |url=https://open.spotify.com/album/2zpoawbfmqKewTBC9KYRYe |website=Spotify |access-date=12 October 2026}}</ref>
+| single3 = Force Field
+| single3date = 10 July 2024<ref name="ForceFieldSpotify">{{cite web |title=Force Field |url=https://open.spotify.com/album/1vGfvJP6PUaVFhp0exMFJi |website=Spotify |access-date=12 October 2026}}</ref>
+| single4 = Demi God
+| single4date = 17 July 2024<ref name="DemiGodSpotify">{{cite web |title=Demi God |url=https://open.spotify.com/album/5q08kDdIVPD5m3XBQGwmUh |website=Spotify |access-date=12 October 2026}}</ref>
+| single5 = Tethers
+| single5date = 24 July 2024<ref name="TethersSpotify">{{cite web |title=Tethers |url=https://open.spotify.com/album/4vckSGeDKaDyJxSJu5lSX4 |website=Spotify |access-date=12 October 2026}}</ref>
+| single6 = Keen
+| single6date = 31 July 2024<ref name="KeenSpotify">{{cite web |title=Keen |url=https://open.spotify.com/album/7Ej5UEFKXWLmQ6g5lYkpWL |website=Spotify |access-date=12 October 2026}}</ref>
+| single7 = Ride or Die
+| single7date = 7 August 2024<ref name="RideOrDieSpotify">{{cite web |title=Ride or Die |url=https://open.spotify.com/album/7u8oxXycaInV4ZZttBfJkU |website=Spotify |access-date=12 October 2026}}</ref>
+| single8 = Back to You
+| single8date = 14 August 2024<ref name="BackToYouSpotify">{{cite web |title=Back to You |url=https://open.spotify.com/album/5SdjFd7vXcbvQAjOy2kLwb |website=Spotify |access-date=12 October 2026}}</ref>
+| single9 = I Wonder
+| single9date = 21 August 2024<ref name="IWonderSpotify">{{cite web |title=I Wonder |url=https://open.spotify.com/album/4SkXs6ZdXQRSvh56zSwOju |website=Spotify |access-date=12 October 2026}}</ref>
+| single10 = Catch Ya in the Lie
+| single10date = 28 August 2024<ref name="CatchYaSpotify">{{cite web |title=Catch Ya in the Lie |url=https://open.spotify.com/album/2CKBLg73Zbk3EHl7x2ipTx |website=Spotify |access-date=12 October 2026}}</ref>
+| single11 = Space Jam
+| single11date = 4 September 2024<ref name="SpaceJamApple">{{cite web |title=Space Jam (feat. Tommy Raps & Sahtyre) |url=https://music.apple.com/us/song/space-jam-feat-tommy-raps-sahtyre/1767889681 |website=Apple Music |access-date=12 October 2026}}</ref>
+| single12 = The Moment
+| single12date = 11 September 2024<ref name="TheMomentSpotify">{{cite web |title=The Moment |url=https://open.spotify.com/album/41FS6HFv3K8xX66nuv3269 |website=Spotify |access-date=12 October 2026}}</ref>
+| single13 = RNTBCK
+| single13date = 18 September 2024<ref name="RNTBCKQobuz">{{cite web |title=RNTBCK |url=https://www.qobuz.com/us-en/album/rntbck-kimbra/o5zqod5tix60a |website=Qobuz |access-date=12 October 2026}}</ref>
+| single14 = Honeycomb
+| single14date = 20 September 2024<ref name="HoneycombSpotify">{{cite web |title=Honeycomb |url=https://open.spotify.com/album/22FE4FOlqe2yFxfnG2Ha40 |website=Spotify |access-date=12 October 2026}}</ref>
+}}
+}}
+
+'''''Idols & Vices (Vol. 1)''''' is the fifth studio album by New Zealand singer-songwriter [[Kimbra]], released on 25 September 2024 through Inertia and [[PIAS Recordings|PIAS]].<ref name="RollingStone">{{cite web |last=Downs |first=Sarah |title=Kimbra's New Collaborative Album Is Here |url=https://au.rollingstone.com/music/music-news/kimbra-collaborative-album-idols-and-vices-67301/ |work=[[Rolling Stone Australia]] |date=25 September 2024 |access-date=11 October 2026}}</ref> The album blends hip-hop and contemporary R&B with elements of pop and soul, and features guest appearances by [[BANKS (singer)|BANKS]], Sahtyre, Tommy Raps, [[Ivy Sole]], [[DRAM (musician)|DRAM]], [[Dawn Richard]], Fatboi Sharif, Le'Asha, and Taylor Graves, as well as a collaboration with the mobile game ''[[Candy Crush Saga]]''.<ref name="FEMMUSIC">{{cite web |last=Teitz |first=Alex |title=Kimbra – Idols & Vices (Vol. 1) |url=https://femmusic.com/2024/07/03/kimbra-idols-vices-vol-1/ |work=FEMMUSIC Magazine |date=3 July 2024 |access-date=11 October 2026}}</ref><ref name="RollingStone"/>
+
+Kimbra developed the album alongside her 2023 record ''[[A Reckoning]]'', drawing on songs and experimental vocal samples that did not fit the earlier album's more focused sound. Produced primarily by Kimbra and Taylor Graves, ''Idols & Vices (Vol. 1)'' explores digital identity, online distraction, celebrity worship, and the search for a more substantial sense of self. Its release was accompanied by a series of animated music videos created by New Zealand animator Greg Sharp, conceived as episodes in a continuous, surreal narrative.<ref name="SubstackAMA">{{cite web |last=Kimbra |title=Idols & Vices: Ask Me Anything! |url=https://kimbra.substack.com/p/idols-and-vices-ask-me-anything |website=Kimbra's Substack |date=30 June 2024 |access-date=11 October 2026}}</ref><ref name="SubstackRelease">{{cite web |last=Kimbra |title=New Album: "Idols & Vices" out today! |url=https://kimbra.substack.com/p/new-album-idols-and-vices-out-today |website=Kimbra's Substack |date=25 September 2024 |access-date=11 October 2026}}</ref>
+
+== Background and development ==
+
+Kimbra began developing ''Idols & Vices (Vol. 1)'' while working on ''A Reckoning''. During the COVID-19 pandemic, she travelled to Los Angeles to make music with producer Taylor Graves, creating beat-driven songs that she initially set aside because they did not fit the sound and themes she wanted for ''A Reckoning''. Rather than abandon the material or force it into the album, she decided to develop a second project at the same time.<ref name="SubstackAMA"/><ref name="SubstackRelease"/>
+
+In an interview with Australian radio station Double J, Kimbra described the two albums as having been made side by side. She said that moving between different bodies of work helped her preserve a sense of freshness and playfulness, and allowed songs that did not suit one album to find a home on the other.<ref name="DoubleJ">{{cite web |title=The hip-hop and R&B album Kimbra always wanted to make |url=https://www.abc.net.au/listen/programs/doublej-arvos/kimbra-idols-and-vices/104518990 |work=Double J, [[Australian Broadcasting Corporation]] |access-date=11 October 2026}}</ref> She described this approach as a new way of working creatively, drawing a comparison to the idea of "crop rotation", in which working on one project can replenish ideas for another.<ref name="DoubleJ"/>
+
+The material that became ''Idols & Vices (Vol. 1)'' grew from experimental beats and unusual vocal samples, some of which Kimbra had recorded during improvised sessions. She sent samples to Graves, who developed beats around them. The resulting music suggested a collaborative project in which other artists could inhabit different roles within the album's imagined world.<ref name="SubstackRelease"/>
+
+Kimbra described the project as more collaborative and less confessional than ''A Reckoning''. Whereas the earlier album was comparatively vulnerable and personal, ''Idols & Vices (Vol. 1)'' allowed her to adopt different personas and approach its themes through fictional characters. She cited artists including [[Beam (hip-hop musician)|BEAM]], [[Jill Scott (singer)|Jill Scott]], and [[Outkast]] among her musical influences, and discussed her longstanding interest in the interplay between hip-hop verses and R&B hooks.<ref name="SubstackRelease"/><ref name="DoubleJ"/>
+
+In the Double J interview, Kimbra said she had long wanted to make a record that drew more directly on the collaborative hip-hop and R&B music she grew up listening to, including music by [[Missy Elliott]], [[50 Cent]], [[Busta Rhymes]], [[Brandy Norwood|Brandy]], and Jill Scott. She viewed the album as both an expression of those influences and an opportunity to introduce listeners to artists whose work she admired.<ref name="DoubleJ"/>
+
+== Music and themes ==
+
+''Idols & Vices (Vol. 1)'' combines hip-hop and R&B with pop and soul elements, using bass-heavy production, experimental beats, processed vocal samples, and contrasting vocal performances. A review by Sputnikmusic described the record as a loose blend of hip-hop, R&B, soul, and pop, noting the prominence of its guest performers and the bass-heavy production on tracks such as "Demi God", "RNTBCK", and "Space Jam".<ref name="Sputnik">{{cite web |last=Stanciu |first=Raul |title=Kimbra – Idols and Vices (Vol. 1) |url=https://www.sputnikmusic.com/review/89066/Kimbra-Idols-and-Vices-Vol.-1/ |work=Sputnikmusic |date=30 September 2024 |access-date=11 October 2026}}</ref>
+
+Kimbra described the album's central subject as the increasingly complicated relationship between people and their digital lives. Its songs examine online self-invention, the desire for attention, celebrity worship, digital distraction, and the temptation to pursue an idealised version of oneself. In her introduction to the album, she described a world in which online personas can become objects of worship, while the pursuit of novelty and validation can distract people from a more grounded sense of identity.<ref name="SubstackRelease"/>
+
+The album's narrative follows a protagonist through an online abyss populated by larger-than-life figures, fantasies, and temptations. Kimbra described its characters as initially drawn into the promises of this world before becoming disillusioned and returning to a state of presence. She also connected the record's themes to the contrast between overstimulation and silence, explaining to Double J that she increasingly found stillness valuable in a world she experienced as noisy, crowded, and stimulating.<ref name="DoubleJ"/>
+
+In the same interview, Kimbra described "Demi God" as addressing the human desire to assume an almost messianic role. The song reflects the album's interest in the way people elevate public figures and online personalities into idealised or quasi-divine personas.<ref name="DoubleJ"/>
+
+The album's sequence was intended to be experienced as a continuous journey rather than as a collection of unrelated singles. Kimbra said she wanted the music's dense and sometimes overwhelming passages to contrast with quieter spaces, allowing listeners to register the moments between the extremes of stimulation. She also said that she designed the album particularly with headphone listening in mind.<ref name="SubstackRelease"/><ref name="DoubleJ"/>
+
+== Songs ==
+
+Kimbra described ''Idols & Vices (Vol. 1)'' as an exploration of digital existence, identity reinvention, celebrity worship and the disillusionment that can follow the pursuit of online validation. She conceived the album as a journey through a world of digital personas and temptations, in which people seek fulfilment through external sources before returning to a greater sense of presence and connection to themselves.<ref name="SubstackRelease"/>
+
+Kimbra said that "Right to the Head (Intro)" was the first song she developed for the album and that it established the setting for the project's visual world. She associated its imagery with Las Vegas, Hollywood, hedonism and intoxication, including symbols such as an altar, a palm tree and a figure on a pedestal.<ref name="BurntCD">{{cite web |title=Kimbra talks new album "Idols and Vices", overconsumption, songwriting & spirituality |website=The Burnt CD |url=https://www.youtube.com/watch?v=nAbWuQRvKIg |access-date=11 October 2026}}</ref> She identified "Demi God", featuring Sahtyre, as a central expression of the album's themes. In an interview with ABC's ''Double J'', she described the song as exploring the human desire to assume an almost messianic role in the world, connecting this ambition to narcissism and the things people strive to become.<ref name="DoubleJ"/> In ''The Burnt CD'' interview, she also discussed the intoxicating nature of a god complex and the ways people can become attached to an image of themselves as larger than life, particularly through online personas.<ref name="BurntCD"/>
+
+Kimbra explained that the "you" in "Back 2 You" could be understood in several ways, including as the internet, one's identity or one's ego. She contrasted the person presented online with the person living in the physical world, describing a recurring return to the phone, the self-image and the digital world even when that relationship is accompanied by loneliness. She characterised the songs on the album as love songs to the new digital world and people's relationship with it.<ref name="BurntCD"/> In discussing "Stuff I Don't Need", featuring BANKS, Kimbra questioned whether the things people acquire actually make them happy or bring them peace, suggesting that possessions and external achievements can offer an illusion of control or security. She described the song as an invitation to return to what matters and to consider the difference between what people want and what they need.<ref name="StuffSubstack">{{cite web |last=Kimbra |title=Tell me how you really feel. |website=Kimbra's Substack |date=6 July 2024 |url=https://kimbra.substack.com/p/tell-me-how-you-really-feel |access-date=11 October 2026}}</ref> In ''The Burnt CD'' interview, she also connected the song to society's tendency to look outward for beauty standards and models of success rather than searching within themselves.<ref name="BurntCD"/>
+
+Discussing "Space Jam", featuring Tommy Raps and Sahtyre, Kimbra explained that she wanted the music to make listeners feel physically connected to its rhythm. She described rhythm as fundamental to how she understands the world and approaches music, explaining that movement can create a shared experience between performer and listener.<ref name="BurntCD"/> Kimbra added "Honeycomb", featuring Candy Crush Saga, to the album during its final weeks of development after being invited to create a song for the mobile game. She sampled sounds and string flourishes from the game to build the track, describing the process as an opportunity to explore a playful, vividly coloured sonic world. She also said that curiosity and discovery were central to her creative process and that working with the game's sounds reminded her of the joy and freedom of making music.<ref name="SubstackRelease"/><ref name="CandyCrush">{{cite press release |title=Sweet PLAY-list: Candy Crush Saga Teams Up with Kimbra, TOKiMONSTA, and Łaszewo to Drop New Beats |url=https://www.prnewswire.com/news-releases/sweet-play-list-candy-crush-saga-teams-up-with-kimbra-tokimonsta-and-aszewo-to-drop-new-beats-302253347.html |publisher=PR Newswire |date=19 September 2024 |access-date=11 October 2026}}</ref>
+
+Kimbra said that "Catch Ya in the Lie", featuring Le'Asha, was inspired by catfishing culture and stalkers. She explained that digital anonymity can allow people to present false identities and deceive others, and described the song as being about reclaiming power from people who use those digital masks to harm or manipulate others.<ref name="BroadwayWorld">{{cite web |title=Kimbra Unveils New Album 'Idols & Vices (Vol. 1)' |website=BroadwayWorld |date=25 September 2024 |url=https://www.broadwayworld.com/bwwmusic/article/Kimbra-Unveils-New-Album-Idols-Vices-Vol-1-20240925 |access-date=11 October 2026}}</ref> "Keen", featuring DRAM, was written with Dan Edinberg, whom Kimbra had previously taken on tour as an opening act. In a post announcing the song, she said that the pair completed the writing in four hours.<ref name="KeenSubstack">{{cite web |last=Kimbra |title=Today, I put out a song called "Keen" |website=Kimbra's Substack |date=31 July 2024 |url=https://kimbra.substack.com/p/today-i-put-out-a-song-called-keen |access-date=11 October 2026}}</ref>
+
+An early rough version of "RNTBCK", featuring Sahtyre, circulated on SoundCloud before the album's release. The song was subsequently included on ''Idols & Vices (Vol. 1)'' in its final album version.<ref name="RNTBCKLeak">{{cite web |title=RNTBCK (Sahtyre x Kimbra) [Ruff] |url=https://soundcloud.com/avcados/rntbck-sahtyre-x-kimbra-ruff |website=SoundCloud |access-date=12 October 2026}}</ref>
+
+Kimbra conceived the album's animations as connected episodes in a larger story rather than as isolated music videos. She explained that the intended narrative follows a protagonist through different worlds, temptations and attempts at love before reaching a realisation. She deliberately avoided a neatly resolved ending, preferring to leave listeners to decide how they felt after completing the journey.<ref name="DoubleJ"/>
+
+== Visual concept ==
+
+The album's visual concept was developed with New Zealand animator Greg Sharp, whose work Kimbra had encountered through a music video for the band [[Unknown Mortal Orchestra]]. The animations drew on the style of older anime while incorporating surreal, eerie, and provocative imagery. Kimbra and Sharp developed the visuals as parts of a larger narrative rather than as unrelated promotional videos.<ref name="SubstackRelease"/><ref name="DoubleJ"/>
+
+Kimbra described the project as a film told through episodic animated sequences. Its protagonist moves through a landscape resembling a heightened, surreal version of Las Vegas, encountering altars, temptations, fantasies, and attempts at connection. The episodes were designed to flow into one another, following the protagonist's changing relationship with the digital world.<ref name="SubstackRelease"/><ref name="DoubleJ"/>
+
+The animations also gave Kimbra a way to explore the album's themes without placing herself at the centre of every visual. She described the album as a world of characters in which she could take on different roles, rather than presenting the same personal perspective throughout. The completed animations were subsequently assembled into a continuous short-film experience, allowing the music and visuals to be watched in sequence.<ref name="SubstackRelease"/><ref name="AnimatedWorld">{{cite web |last=Kimbra |title=The Animated World of "Idols & Vices" |url=https://kimbra.substack.com/p/the-animated-world-of-idols-and-vices |website=Kimbra's Substack |date=13 October 2024 |access-date=11 October 2026}}</ref>
+
+== Release and promotion ==
+
+Kimbra announced the album in June 2024, describing it as a project she had been developing for approximately four years. She initially planned to release one song each week leading up to the album's release on 25 September. The staggered rollout was intended to guide listeners through the record's track sequence over a concentrated period rather than focus only on a small number of selected singles.<ref name="SubstackAMA"/><ref name="FEMMUSIC"/>
+
+Kimbra discussed the apparent contradiction between the album's criticism of digital overstimulation and its own frequent release campaign. She explained that the campaign deliberately echoed the constant stream of information explored by the music, turning the promotional process into an extension of the album's themes.<ref name="DoubleJ"/>
+
+The early promotional track list did not include "Honeycomb". Kimbra added the song in the final weeks of the album's preparation after being invited to create original music for a campaign associated with ''Candy Crush Saga''. She sampled sounds and string flourishes from the game and produced and mixed the track herself over three days. She later decided to include it because its playful, repetitive qualities complemented the project's wider themes of digital stimulation and attachment.<ref name="SubstackRelease"/><ref name="CandyCrush"/>
+
+The album was released digitally on 25 September 2024. Kimbra's release announcement presented a 15-track sequence, including "Honeycomb (feat. Candy Crush Saga)".<ref name="SubstackRelease"/><ref name="AppleMusic">{{cite web |title=Idols & Vices (Vol. 1) |url=https://music.apple.com/us/album/idols-vices-vol-1/1767888224 |website=Apple Music |access-date=11 October 2026}}</ref>
+
+Kimbra said that she intended the project to continue beyond its first volume. At the time of the album's release, she said she had additional songs that had not made the final track list and had begun conversations with other artists about possible future volumes, although she did not specify a release timetable.<ref name="DoubleJ"/>
+
+== Critical reception ==
+
+Reviews of ''Idols & Vices (Vol. 1)'' noted its emphasis on collaboration and its departure from the more confessional character of ''A Reckoning''. ''Rolling Stone Australia'' described the album as more mysterious and psychedelic than its predecessor, highlighting its combination of early-1990s R&B influences with contemporary pop, soul, and hip-hop.<ref name="RollingStone"/>
+
+Raul Stanciu of Sputnikmusic described the album as a loose and bass-heavy mixture of hip-hop, R&B, soul, and pop. He considered the guest appearances an important source of variety, highlighting "Demi God", "RNTBCK", and "Space Jam", and wrote that the accompanying animations helped illuminate the album's treatment of social media and its intoxicating effects. The review was more critical of the album's overall consistency, describing its approach as meandering.<ref name="Sputnik"/>
+
+Zachary Blair of ''mxdwn'' praised Kimbra's vocal performance and the album's sense of independence and experimentation. The review highlighted the contrasting styles of its collaborations, including "Demi God", "Force Field", "Stuff I Don't Need", "I Wonder", and "Ride or Die", while expressing reservations about the balance between Kimbra's contributions and those of her guests on "RNTBCK".<ref name="mxdwn">{{cite web |last=Blair |first=Zachary |title=Album Review: Kimbra – Idols & Vices (Vol. 1) |url=https://music.mxdwn.com/2024/12/05/reviews/album-review-kimbra-idols-vices-vol-1/ |work=mxdwn |date=5 December 2024 |access-date=11 October 2026}}</ref>
+
+== Singles ==
+
+Kimbra introduced the project through a staggered release of songs and accompanying animations. "Right to the Head (Intro)" was released before the album campaign's first official single, "Stuff I Don't Need", which features BANKS and was released on 3 July 2024.<ref name="SubstackAMA"/><ref name="StuffSingle">{{cite web |title=Stuff I Don't Need (feat. BANKS) |url=https://music.apple.com/us/song/1767889381 |website=Apple Music |date=3 July 2024 |access-date=11 October 2026}}</ref>
+
+Other songs were released individually during the run-up to the album. "Tethers", featuring Fatboi Sharif, was released on 24 July 2024, and "Keen", featuring DRAM, followed on 31 July. The releases were accompanied by animations by Greg Sharp.<ref name="Tethers">{{cite web |title=Kimbra Releases New Song “Tethers” featuring Fatboi Sharif |url=https://www.pmstudio.com/music/20240725-23468 |work=pm studio |date=25 July 2024 |access-date=11 October 2026}}</ref><ref name="Keen">{{cite web |title=Kimbra Releases New Song “Keen” featuring DRAM |url=https://www.pmstudio.com/music/20240802-23532 |work=pm studio |date=2 August 2024 |access-date=11 October 2026}}</ref>
+
+"Honeycomb", featuring Candy Crush Saga, was unveiled as part of the album's release campaign after being added to the track list late in the process.<ref name="SubstackRelease"/><ref name="FEMMUSICRelease">{{cite web |last=Teitz |first=Alex |title=Kimbra – Idols & Vices Vol 1 |url=https://femmusic.com/2024/09/25/kimbra-idols-vices-vol-1-2/ |work=FEMMUSIC Magazine |date=25 September 2024 |access-date=11 October 2026}}</ref>
+
+== Track listing ==
+
+{| class="wikitable plainrowheaders" style="width:100%;"
+|+ ''Idols & Vices (Vol. 1)'' track listing<ref name="TrackCredits">{{cite web |title=Idols & Vices (Vol. 1) by Kimbra |url=https://www.qobuz.com/dk-en/album/idols-vices-vol-1-kimbra/k2439sgo0j80a |website=Qobuz |access-date=11 October 2026}}</ref>
+! scope="col" | No.
+! scope="col" | Title
+! scope="col" | Featuring
+! scope="col" | Songwriter(s)
+! scope="col" | Producer(s)
+! scope="col" | Length
+|-
+! scope="row" | 1
+| Right to the Head (Intro)
+| 
+| {{hlist|Kimbra|Taylor Graves}}
+| {{hlist|Kimbra|Graves}}
+| 1:50
+|-
+! scope="row" | 2
+| Demi God
+| Sahtyre
+| {{hlist|Kimbra|Graves}}
+| {{hlist|Kimbra|Graves}}
+| 2:56
+|-
+! scope="row" | 3
+| Force Field
+| Sahtyre
+| Kimbra
+| Kimbra
+| 2:15
+|-
+! scope="row" | 4
+| Back 2 You
+| 
+| {{hlist|Kimbra|Graves}}
+| {{hlist|Kimbra|Graves}}
+| 3:24
+|-
+! scope="row" | 5
+| Stuff I Don't Need
+| [[Banks (singer)|BANKS]]
+| {{hlist|Kimbra|Jillian Banks|[[Dan Carey (music producer)|Dan Carey]]}}
+| {{hlist|Kimbra|Graves}}
+| 2:54
+|-
+! scope="row" | 6
+| Space Jam
+| {{hlist|Tommy Raps|Sahtyre}}
+| {{hlist|Kimbra|Graves}}
+| {{hlist|Kimbra|Graves}}
+| 2:55
+|-
+! scope="row" | 7
+| I Wonder
+| Ivy Sole
+| {{hlist|Kimbra|Graves|Timon Martin}}
+| {{hlist|Kimbra|Graves|Martin}}
+| 4:10
+|-
+! scope="row" | 8
+| Ride or Die
+| Tommy Raps
+| {{hlist|Kimbra|Graves|Sigurd Lauritzen|Tommy Simpson|Jairus Mozee}}
+| {{hlist|Kimbra|Lauritzen|Simpson}}
+| 3:22
+|-
+! scope="row" | 9
+| Honeycomb
+| Candy Crush Saga
+| Kimbra
+| Kimbra
+| 2:56
+|-
+! scope="row" | 10
+| RNTBCK
+| Sahtyre
+| {{hlist|Kimbra|Cassidy Howell}}
+| Sahtyre
+| 3:34
+|-
+! scope="row" | 11
+| Tethers
+| Fatboi Sharif
+| {{hlist|Kimbra|Timon Martin|Stevie Mcquinn}}
+| {{hlist|Kimbra|Martin|Mcquinn}}
+| 3:18
+|-
+! scope="row" | 12
+| Catch Ya in the Lie
+| Le'Asha
+| {{hlist|Kimbra|Skrillex|Taylor Graves|Ron Bruner}}
+| Skrillex
+| 2:10
+|-
+! scope="row" | 13
+| Keen
+| DRAM
+| {{hlist|Kimbra|Dan Edinberg|Shelley Massenburg-Smith}}
+| {{hlist|Kimbra|Edinberg}}
+| 3:57
+|-
+! scope="row" | 14
+| The Moment
+| Dawn Richard
+| {{hlist|Kimbra|Dawn Richard|Sigurd Lauritzen|Tommy Simpson}}
+| {{hlist|Kimbra|Lauritzen|Simpson}}
+| 4:03
+|-
+! scope="row" | 15
+| Stay Strong
+| Taylor Graves
+| {{hlist|Kimbra|Graves}}
+| {{hlist|Kimbra|Graves}}
+| 2:58
+|-
+! colspan="5" style="text-align:right;" | Total length
+| 46:42
+|}
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [https://open.spotify.com/album/3ZRStuZuROwZNNpkEYAjDy ''Idols & Vices (Vol. 1)''] on Spotify
+* [https://music.apple.com/us/album/idols-vices-vol-1/1767888224 ''Idols & Vices (Vol. 1)''] on Apple Music
+* [https://kimbra.substack.com/p/new-album-idols-and-vices-out-today Kimbra's album announcement and track list]
+* [https://www.abc.net.au/listen/programs/doublej-arvos/kimbra-idols-and-vices/104518990 Double J interview with Kimbra]
+* [https://soundcloud.com/avcados/rntbck-sahtyre-x-kimbra-ruff Early rough version of "RNTBCK"]
+
+{{Kimbra}}
+
+{{Draft categories|
+[[Category:2024 albums]]
+[[Category:Kimbra albums]]
+[[Category:PIAS Recordings albums]]
+}}
+
+{{Drafts moved from mainspace|date=October 2026}}

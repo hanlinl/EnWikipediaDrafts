@@ -1,0 +1,64 @@
+{{AfC submission|d|bio|u=Boxcreature|ns=118|decliner=Sulfurboy|declinets=20261123003312|ts=20261122184145}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>No so-called "AI" was used in the writing of this article. I never consult the Chinese Room.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Boxcreature|Boxcreature]] ([[User talk:Boxcreature|talk]]) 18:41, 22 November 2026 (UTC)}}
+
+----
+
+{{Short description|British Philanthropist}}
+{{Draft topics|biography|northern-europe}}
+{{AfC topic|bdp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox officeholder
+|name               = Richard Bramwell Taylor
+|image              =
+|caption            = Richard Taylor, c. 1900
+|birth_date         = 1837
+|birth_place        = [[Shropshire, England]]
+|death_date         = {{death date and age|1907|4|29|1837}}
+|death_place        = [[Southport, England]]
+|resting_place      = Duke Street Cemetery, Southport, England <ref name="grave"/>
+|spouse             = Mary Ann Taylor <ref name="grave"/>
+|parents            = Sarah Taylor<br />Thomas Taylor
+}}
+
+Richard Bramwell Taylor (1837 - 29 April 1907) was an English businessman and philanthropist. In 1870, he co-founded the Manchester and Salford Boys' and Girls' Refuges and Homes, which now operates as the [[Together Trust]].<ref name="archive"/>
+
+==Early life==
+Richard was born to Sarah and Thomas Taylor on 1837 in the town of Steel, in [[Southport, England]].
+He grew up in a [[schoolhouse]] in the town of [[Wem]], and later, by the 1850's, came to find employment in [[Manchester]] as a [[draper]] assistant at [[Kendals|Kendal, Milne and Faulkner]].<ref name="archive"/>
+
+==Charitable work==
+Richard met [[Leonard Kilbee Shaw]] when they were both working as Sunday teachers at St Ann's [[Ragged School]] on Queen Street; he founded the Manchester and Salford Boys' and Girls' Refuges and Homes together with him on 1870, opening their first [[children's home]] on January 4 of that year.<ref name="archive"/><ref name="childrenshomes"/>
+
+==Death==
+Richard Taylor died on 29 April 1907 at his home in Southport, where he had earlier moved in with his wife.<ref name="archive"/>
+
+==References==
+{{Reflist |refs=
+<ref name="grave">
+{{Cite web
+|url=https://www.findagrave.com/memorial/203946741/richard_bramwell-taylor
+|title=Richard Bramwell Taylor (1837-1907) - Find a Grave Memorial
+|website=[[findagrave.com]]
+|access-date=30 October 2026}}</ref><ref name="archive">
+{{Cite web
+|url=https://togethertrustarchive.blogspot.com/2013/01/the-silent-partner-richard-taylor.html
+|title=The silent partner - Richard Taylor
+|publisher=[[Together Trust]]
+|access-date=30 October 2026}}</ref><ref name="childrenshomes">
+{{Cite web|url=https://www.childrenshomes.org.uk/ManchesterRefuges/
+|title=Manchester and Salford Boys' and Girls' Refuges, Manchester, Lancashire
+|access-date=30 October 2026}}
+</ref>
+}}
+
+{{Philanthropist-stub}}
+[[:Category:Philanthropists]]
+[[:Category:English philanthropists]]
+[[:Category:British philanthropists]]
+[[:Category:Philanthropist stubs]]
+[[:Category:19th-century births]]
+[[:Category:English people]]
+[[:Category:British people]]
+[[:Category:20th century deaths]]

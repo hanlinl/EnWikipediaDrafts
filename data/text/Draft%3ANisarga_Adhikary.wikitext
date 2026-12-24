@@ -1,0 +1,153 @@
+{{AfC submission|d|bio|u=~2026-56953-55|ns=118|decliner=Thilsebatti|declinets=20261105035120|ts=20261025063630}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>AI was used to format and rephrase the article.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-56953-55|~2026-56953-55]] ([[User talk:~2026-56953-55|talk]]) 06:36, 25 October 2026 (UTC)}}
+
+----
+
+{{Short description|Indian cybersecurity researcher, famous across various international and national media outlets }}
+{{Draft topics|internet-culture|software|technology}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Use Indian English|date=October 2026}}
+{{Use dmy dates|date=October 2026}}
+{{Infobox person
+| name               = Nisarga Adhikary
+| image              = 
+| birth_date         = 2006
+| birth_place        = [[Jalpaiguri]], [[West Bengal]], India
+| occupation         = Cybersecurity researcher; AI researcher; software engineer
+| employer           = C3iHub, [[Indian Institute of Technology Kanpur]]
+| known_for          = CBSE On-Screen Marking vulnerability disclosures & other cybersecurity research
+| website            = {{URL|https://ni5arga.com/}}
+}}
+
+'''Nisarga Adhikary''' (born 2006) is an Indian cybersecurity researcher and software engineer known for reporting security vulnerabilities in the [[Central Board of Secondary Education]]'s (CBSE) On-Screen Marking (OSM) system in 2026. In June that year, he joined C3iHub, a cybersecurity innovation hub at the [[Indian Institute of Technology Kanpur]], as an [[open-source intelligence]] and threat intelligence engineer.<ref name="ieAppointment">{{cite news |author=Education Desk |title=IIT Kanpur hires teen cybersecurity researcher who exposed CBSE OSM flaws |url=https://indianexpress.com/article/education/iit-kanpur-hired-cbse-hacker-nisarga-adhikary-osint-threat-intelligence-engineer-paper-leak-osm-row-manindra-agrawal-10734326/ |work=The Indian Express |date=12 June 2026 |access-date=25 October 2026}}</ref>
+
+His subsequent research has included the [[Election Commission of India]]'s digital services and Adalat AI. His vulnerability reporting has been acknowledged by the [[United States Department of Justice]] and [[Philips]].<ref name="ecinet">{{cite news |last=Bhardwaj |first=Deeksha |title=Flaws In Poll Body App ECINET Were Flagged To Cybersecurity Body Months Before Row |url=https://www.ndtv.com/india-news/flaws-in-poll-body-app-ecinet-were-flagged-to-cybersecurity-body-cert-in-months-before-row-12154701 |work=NDTV |date=8 October 2026 |access-date=25 October 2026}}</ref><ref name="adalat">{{cite web |author=Arghya Bhattacharya; Agniva De Sarker; Nisarga Adhikary |title=Designing for Compromise: Lessons from an Ethical Hacking Incident at Adalat AI |url=https://www.adalat.ai/blog/tech/designing-for-compromise |website=Adalat AI |date=9 September 2026 |access-date=25 October 2026}}</ref><ref name="ndtvDOJ">{{cite news |title=Nisarga Adhikary, Teen Who Flagged Flaws In CBSE's OSM System, Named In US DoJ Hall Of Fame |url=https://www.ndtv.com/education/nisarga-adhikary-teen-who-flagged-flaws-in-cbses-osm-system-named-in-us-doj-hall-of-fame-12089875 |work=NDTV |date=24 September 2026 |access-date=25 October 2026}}</ref><ref name="philips">{{cite web |title=Philips coordinated vulnerability disclosure Hall of Honors |url=https://www.philips.com/a-w/security/coordinated-vulnerability-disclosure/hall-of-honors.html |website=Philips |access-date=25 October 2026}}</ref>
+
+== Early life and education ==
+
+Adhikary was born in 2006 in [[Jalpaiguri]], [[West Bengal]], India.{{citation needed|date=October 2026}}
+
+Adhikary is from [[Siliguri]], [[West Bengal]]. He prepared for the [[Joint Entrance Examination]] through FIITJEE's South Delhi programme.<ref name="ieProfile">{{cite news |last=Bhattacharyya |first=Kartikeya |title=CBSE 'hack', IIT gig and US recognition: Nisarga Adhikary's incredible year at 19 |url=https://indianexpress.com/article/india/cbse-hack-iit-gig-and-us-recognition-nisarga-adhikarys-incredible-year-10906919/ |work=The Indian Express |date=5 October 2026 |access-date=25 October 2026}}</ref>
+
+He has said that he began exploring cybersecurity at around the age of 13.<ref name="ndtvInterview">{{cite news |last=Dutta |first=Tanushka |title='I Got Into Cybersecurity For Fun At 13': Nisarga Adhikary On Joining IIT Kanpur |url=https://www.ndtv.com/education/i-got-into-cybersecurity-for-fun-at-13-nisarga-adhikary-on-joining-iit-kanpur-11621536 |work=NDTV |date=11 June 2026 |access-date=25 October 2026}}</ref>
+
+== Career ==
+
+''Mint'', citing his LinkedIn profile, reported that Adhikary began his professional work with a web-development internship at the New Delhi Space Society in June 2023. He later founded and led a [[Hack Club]], and worked in software development at Skann from September 2024. He subsequently held software-engineering internships at Cypherock and Wavelength.<ref name="mintCareer">{{cite news |last=Singharia |first=Kanishka |title=Who is Nisarga Adhikary? 19-year-old Indian honoured by US DoJ for finding 'critical vulnerability' in law enforcement |url=https://www.livemint.com/news/india/who-is-nisarga-adhikary-19-year-old-indian-honoured-by-us-doj-for-finding-critical-vulnerability-in-law-enforcement-11790262198607.html |work=Mint |date=24 September 2026 |access-date=25 October 2026}}</ref><ref name="resume">{{cite web |last=Adhikary |first=Nisarga |title=Nisarga Adhikary |url=https://ni5arga.com/resume.pdf |website=ni5arga.com |format=PDF |access-date=25 October 2026}}</ref>
+
+In June 2026, [[IIT Kanpur]] director [[Manindra Agrawal]] confirmed Adhikary's appointment to C3iHub. Adhikary said Agrawal had approached him about the opportunity and described it as his first full-time position devoted entirely to cybersecurity. His reported responsibilities included identifying vulnerabilities, analysing publicly available information and researching cyber threats.<ref name="ndtvAppointment">{{cite news |title='Talented Young Engineer': IIT Kanpur Director On Hiring CBSE Whistleblower Nisarga Adhikary |url=https://www.ndtv.com/education/iit-kanpur-director-calls-nisarga-adhikary-a-talented-young-engineer-with-significant-potential-cbse-on-screen-marking-controversy-11621352 |work=NDTV |date=11 June 2026 |access-date=25 October 2026}}</ref><ref name="ndtvInterview" />
+
+The programme for the c0c0n cybersecurity conference in [[Kochi]] listed Adhikary as the speaker for "Hacking India's Largest Exam System" on 10 October 2026.<ref name="cocon">{{cite web |title=Hacking & Cyber Security Briefing: October 06–13, 2026 |url=https://c0c0n.org/print_agenda |website=c0c0n |access-date=25 October 2026}}</ref>
+
+== Security research ==
+
+=== CBSE On-Screen Marking disclosures ===
+
+In February 2026, Adhikary reported security weaknesses in CBSE's OSM system to the [[Indian Computer Emergency Response Team]] (CERT-In). The system was used to evaluate scanned Class 12 examination answer sheets. He published an account on 22 May, describing authentication and access-control weaknesses that he said could permit unauthorised access to examiner accounts and changes to marks.<ref name="iff">{{cite web |last=Gupta |first=Apar |title=When the exam itself can be hacked: IFF writes to the Ministry of Education and CERT-In on the CBSE On-Screen Marking disclosure |url=https://internetfreedom.in/when-the-exam-itself-can-be-hacked-iff-writes-to-the-ministry-of-education-and-cert-in-on-the-cbse-on-screen-marking-disclosure/ |website=Internet Freedom Foundation |date=26 May 2026 |access-date=25 October 2026}}</ref>
+
+On 26 May, CBSE stated that the website cited in the disclosure was a testing environment containing sample data and that its operational evaluation portal had not been compromised. Adhikary disputed the explanation, saying he had accessed production data and found similar weaknesses on related sites.<ref name="cbseDenial">{{cite news |title=No Breach In OSM System, Says CBSE; The Hacker Disputes Clarification |url=https://www.ndtv.com/education/cbse-dismisses-claims-of-osm-portal-breach-calls-viral-allegations-misleading-11550627 |work=NDTV |date=27 May 2026 |access-date=25 October 2026}}</ref>
+
+The same day, the [[Internet Freedom Foundation]] wrote to the Ministry of Education and CERT-In seeking an investigation, remedial measures and an independent security audit.<ref name="iff" />
+
+On 31 May, CBSE acknowledged vulnerabilities in its service provider's OnMark portal and said the identified weaknesses had been contained. The board said cybersecurity specialists from government bodies and the Indian Institutes of Technology had been brought in to strengthen the systems.<ref name="cbseResponse">{{cite news |title='Vulnerabilities contained, steps being taken to rule out exploitable weaknesses': CBSE |url=https://www.newindianexpress.com/india/2026/May/31/vulnerabilities-contained-steps-being-taken-to-rule-out-exploitable-weaknesses-cbse |work=The New Indian Express |date=31 May 2026 |access-date=25 October 2026}}</ref>
+
+=== Election Commission and ECINET ===
+
+On 8 July 2026, Adhikary reported vulnerabilities in the Election Commission of India's website and ECINET applications to CERT-In and the commission. His findings included alleged exposure of election officials' contact information and weaknesses involving encryption keys. In October, NDTV reported on correspondence concerning the disclosure: in a response dated 6 October, CERT-In said one reported issue had been fixed and that work on the remaining findings was continuing.<ref name="ecinet" />
+
+=== Adalat AI ===
+
+On 8 September 2026, Adhikary reported weaknesses at Adalat AI, a developer of software for courts. A report he co-authored with its staff described using AI agents and a C3iHub security framework under human supervision. It confirmed access to code and production infrastructure. Adalat AI said confidential court-user data was not accessed and described containment measures, including replacing credentials. The report also corrected an initial claim about sensitive court data being processed in Japan.<ref name="adalat" />
+
+=== Vulnerability disclosure and CERT-In ===
+
+In August 2026, Adhikary publicly criticised the [[Indian Computer Emergency Response Team]] (CERT-In) over its handling of vulnerability reports. On 28 August, the agency asked him to pause public disclosures while coordination and remediation were ongoing.<ref name="CERTIn-MediaNama">{{cite news |title=Explained: Why CERT-In asked a cybersecurity researcher to stop publicly disclosing vulnerabilities? |url=https://www.medianama.com/2026/09/223-cert-in-cybersecurity-researcher-vulnerabilities/ |work=MediaNama |date=2 September 2026 |access-date=25 October 2026}}</ref> A senior [[Ministry of Electronics and Information Technology]] official said premature disclosure could help attackers exploit unresolved vulnerabilities.<ref name="CERTIn-HT-disclosure">{{cite news |last=Sharma |first=Sejal |title=Cert-In asks teen researcher to hold off public vulnerability disclosures |url=https://www.hindustantimes.com/india-news/certin-asks-teen-researcher-to-hold-off-public-vulnerability-disclosures-101788028620326.html |work=Hindustan Times |date=30 August 2026 |access-date=25 October 2026}}</ref>
+
+Adhikary declined the request, saying that he gave affected organisations three to four weeks to address reported flaws before discussing them publicly. He alleged that some vulnerabilities remained exploitable despite notifications that they had been patched, and distinguished public statements about unresolved flaws from publishing information that would enable their exploitation.<ref name="CERTIn-MediaNama" />
+
+On 1 September 2026, ''Hindustan Times'' reported that Adhikary claimed a vulnerability enabled him to email CERT-In from an official government account.<ref name="CERTIn-HT-email">{{cite news |last=Sharma |first=Sejal |title=Told to stop posting flaws, teen hacker uses govt email ID to troll Cert-In |url=https://www.hindustantimes.com/india-news/told-to-stop-posting-flaws-teen-hacker-uses-govt-email-id-to-troll-certin-101788254228186.html |work=Hindustan Times |date=1 September 2026 |access-date=25 October 2026}}</ref>
+
+=== CVE credits ===
+
+Published vulnerability records credit Adhikary with reporting security flaws in Manacle Technologies' enterprise resource planning system and, jointly with Shriram Dhumal, the Schmooze mobile application.<ref name="manacle">{{cite web |title=Multiple Vulnerabilities in Manacle Technologies ERP System |url=https://www.cert-in.org.in/s2cMainServlet?VLCODE=CIVN-2026-0430&pageid=PUBVLNOTES01 |website=Indian Computer Emergency Response Team |date=1 September 2026 |access-date=25 October 2026}}</ref><ref name="schmooze">{{cite web |title=Information Disclosure Vulnerability in Schmooze dating mobile Application |url=https://www.cert-in.org.in/s2cMainServlet?VLCODE=CIVN-2026-0489&pageid=PUBVLNOTES01 |website=Indian Computer Emergency Response Team |date=6 October 2026 |access-date=25 October 2026}}</ref>
+
+{| class="wikitable"
+|+ Selected publicly documented CVE credits
+! Identifier !! Affected software !! Vulnerability
+|-
+| CVE-2026-84147
+| Manacle Technologies ERP
+| Remote code execution through unrestricted file upload<ref name="manacle" />
+|-
+| CVE-2026-84148
+| Manacle Technologies ERP
+| Insecure direct object reference and unauthorised data access<ref name="manacle" />
+|-
+| CVE-2026-84149
+| Manacle Technologies ERP
+| Information disclosure through an exposed Git repository<ref name="manacle" />
+|-
+| CVE-2026-107102
+| Manacle Technologies ERP
+| Account takeover through authentication bypass<ref name="cve107102">{{cite web |title=CVE-2026-107102 |url=https://app.opencve.io/cve/CVE-2026-107102 |website=OpenCVE |access-date=25 October 2026}}</ref>
+|-
+| CVE-2026-107103
+| Manacle Technologies ERP
+| SQL injection<ref name="cve107103">{{cite web |title=CVE-2026-107103 |url=https://app.opencve.io/cve/CVE-2026-107103 |website=OpenCVE |access-date=25 October 2026}}</ref>
+|-
+| CVE-2026-107104
+| Manacle Technologies ERP
+| Unsafe deserialization<ref name="cve107104">{{cite web |title=CVE-2026-107104 |url=https://app.opencve.io/cve/CVE-2026-107104 |website=OpenCVE |access-date=25 October 2026}}</ref>
+|-
+| CVE-2026-85153
+| Schmooze mobile application
+| Embedded credentials and cryptographic keys; co-reported with Shriram Dhumal<ref name="schmooze" />
+|}
+== Open-source software ==
+
+Adhikary developed Sightline, an open-source tool for searching and mapping infrastructure using [[OpenStreetMap]] data.<ref name="sightline">{{cite web |author=Nisarga Adhikary |title=Sightline |url=https://github.com/ni5arga/sightline |website=GitHub |access-date=25 October 2026}}</ref><ref name="resume" />
+
+FOSS United has credited him with contributions to its platform, including security fixes, validation of ticket transfers, and RSS feeds.<ref name="foss">{{cite web |title=Changelog |url=https://docs.fossunited.org/changelog/ |website=FOSS United Knowledge Base |access-date=25 October 2026}}</ref>
+
+== Acknowledgments ==
+
+In September 2026, Adhikary was publicly acknowledged through the United States Department of Justice's vulnerability disclosure programme. His name appears on the programme's list of researchers who have responsibly disclosed valid vulnerabilities.<ref name="ndtvDOJ" /><ref name="doj">{{cite web |title=Acknowledgments |url=https://fb6d331c8f530081fa81e12d81678ff8.responsibledisclosure.com/hc/en-us/articles/1500003305722-Acknowledgments |website=Synack's Management of Department of Justice |access-date=25 October 2026}}</ref>
+
+Adhikary said the finding concerned a law-enforcement system and that the department validated and fixed the issue within approximately a week. The affected system and technical details were not publicly identified in the reporting.<ref name="gulf">{{cite news |last=Pavithran |first=Lekshmy |title=Indian teen cybersecurity researcher who exposed CBSE flaws named in DoJ Hall of Fame |url=https://gulfnews.com/world/asia/india/indian-teen-cybersecurity-researcher-who-exposed-cbse-flaws-named-in-doj-hall-of-fame-1.500689474 |work=Gulf News |date=27 September 2026 |access-date=25 October 2026}}</ref>
+
+He also said he had reported a vulnerability in a United States Department of Defense or military system and received an acknowledgment through [[HackerOne]]. In September 2026, he described remediation of that finding as ongoing.<ref name="gulf" />
+
+Philips included Adhikary in its 2026 coordinated vulnerability disclosure Hall of Honors, which recognises researchers who report previously unacknowledged vulnerabilities and cooperate with the company.<ref name="philips" />
+
+== Political views and public activity ==
+
+=== Political outlook and protests ===
+
+In an October 2026 profile in ''The Indian Express'', Adhikary described his political views as "socially very left and economically right". He also expressed an interest in internet freedom, queer rights and the rights of neurodivergent people.<ref name="ieProfile" />
+
+On 24 July 2026, he participated in a protest organised by the Cockroach Janta Party at [[Jantar Mantar, New Delhi|Jantar Mantar]] in New Delhi. The demonstration formed part of protests over the NEET paper-leak controversy and demands for examination reforms.<ref name="protest">{{cite news |author=TOI City Desk |title='Energy here is truly crazy': Nisarga Adhikary, who flagged CBSE OSM flaws, joins CJP's Jantar Mantar protest |url=https://timesofindia.indiatimes.com/city/delhi/energy-here-is-truly-crazy-nisarga-adhikary-who-flagged-cbse-osm-flaws-joins-cjps-jantar-mantar-protest/articleshow/132608249.cms |work=The Times of India |date=24 July 2026 |access-date=25 October 2026}}</ref>
+
+During the CBSE controversy, [[Rahul Gandhi]] publicly praised Adhikary's work. Adhikary later told ''The Indian Express'' that he had declined an invitation to meet Gandhi alongside Sarthak Sidhant, another student involved in scrutinising the OSM system.<ref name="ieProfile" />
+
+=== Internet policy ===
+
+In June 2026, Adhikary criticised restrictions on [[Telegram (software)|Telegram]] introduced before the NEET-UG re-examination, arguing that users could circumvent a block. His comments prompted a public exchange with Manindra Agrawal, who said the measures were intended to address fabricated claims of examination-paper leaks. Adhikary also disputed Agrawal's account of Telegram's message-editing behaviour, pointing to the application's publicly available source code.<ref name="telegram">{{cite news |author=TOI Education |title='Will need to sit him down': IIT Kanpur professor, Nisarg Adhikary spar online over Telegram ban |url=https://timesofindia.indiatimes.com/education/news/will-need-to-sit-him-down-iit-kanpur-professor-nisarg-adhikary-spar-online-over-telegram-ban/articleshow/131794401.cms |work=The Times of India |date=17 June 2026 |access-date=25 October 2026}}</ref>
+
+=== Education and technical recruitment ===
+
+In commentary reported by ''The Economic Times'' in September 2026, Adhikary criticised reliance on examination ranks, degrees and institutional prestige as measures of technical competence. He advocated evaluating cybersecurity students and job applicants through demonstrated work and practical tasks. While acknowledging that entrance examinations could assess mathematical ability and performance under pressure, he argued that these measures did not establish a person's ability to build or secure computer systems. He cited practical assessment in IIT Kanpur's B.Cyber admissions process as an approach he supported.<ref name="education">{{cite news |author=Trending Desk |title=Nisarga Adhikary, who exposed CBSE and US defence flaws, says India's obsession with exam rank and reward for mugging PCM killing tech talent |url=https://economictimes.indiatimes.com/news/new-updates/nisarga-adhikary-who-exposed-cbse-and-us-defence-flaws-says-indias-obsession-with-exam-rank-and-reward-for-mugging-pcm-killing-tech-talent/articleshow/134458121.cms |work=The Economic Times |date=24 September 2026 |access-date=25 October 2026}}</ref>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+
+{{Official website|https://ni5arga.com/}}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+
+{{reflist}}

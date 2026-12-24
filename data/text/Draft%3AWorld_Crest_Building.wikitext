@@ -1,0 +1,78 @@
+{{AfC submission|d|nn|u=MegaBanBan11|ns=118|decliner=Qcne|declinets=20261030192617|ts=20261030181547}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Few AI used, only using Deepl to translate terms. Most of the information comes from the original article in french with a bit of info added.  Used gemini to create the information table (the one with an image, i didn't know how to delete the first one), where gemini created a code for the layout of the information table.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:MegaBanBan11|MegaBanBan11]] ([[User talk:MegaBanBan11|talk]]) 18:15, 30 October 2026 (UTC)}}
+
+----
+
+{{Short description|Residential tower part of a complex of skyscrapers in Mumbai, India. Translated from french.}}
+{{Draft topics|architecture|south-asia}}
+{{AfC topic|geo}}
+
+{{Infobox skyscraper
+| name             = World Crest
+| location         = Lower Parel, Mumbai
+| coordinates      = 
+| status           = Built
+| completion_date  = 2017
+| architect        = Pei Cobb Freed & Partners, Somaya & Kalappa Consultants
+| owner            = Lodha Group
+| cost             = 
+| top_floor        = 
+| floor_count      = 57
+| antenna_spire    = 
+| roof             = 222.5 m
+| elevator_count   = 
+| developer        = Lodha Group
+| engineer         = Leslie E. Robertson Associates
+| use              = Residential
+| country          = India
+| start_date       = 2011
+| contractor       = 
+}}
+{{Infobox Gratte-ciel|nom=World Crest|anciens noms=|image=<!-- Wikidata : Property:P18-->|taille image=|légende=|pays=<!-- Wikidata : Property:P17--> Inde|lien subdivision1=|subdivision1=|lien subdivision2=Ville|subdivision2=[[Mumbai]]|lien subdivision3=|subdivision3=|quartier=|adresse=<!-- Wikidata : voir Module:Adresse -->Lower Parel|latitude=<!-- Wikidata : Property:P625-->|longitude=<!-- Wikidata : Property:P625-->|architecte=<!-- Wikidata : Property:P84-->	Pei Cobb Freed & Partners, Somaya & Kalappa Consultants|ingénieur=<!-- Wikidata : Property:P631--> Leslie E. Robertson Associates|développeur=Lodha Group|conception=|construction=<!-- Wikidata : Property:P793-->[[2011]]-[[2017]]|coût=|inauguration=<!-- Wikidata : Property:P793-->|rénovation=<!-- Wikidata : Property:P793-->|restructuration=|fermeture=<!-- Wikidata : Property:P793-->|démolition=<!-- Wikidata : Property:P793-->|destruction=|statut=Construit|usage=<!-- Wikidata : Property:P18--> Résidences|style=<!-- Wikidata : Property:P135-->|protection=<!-- Wikidata : Property:P1435-->|antenne flèche=|toit=222,5 m|dernier étage=|étages=<!-- Wikidata : Property:P1101 (moins 1 étage) --> 57|sous-sol=<!-- Wikidata : Property:P1139-->|chambres=|superficie=|volume=|ascenseurs=<!-- Wikidata : Property:P1301-->|contracteur=|occupant=<!-- Wikidata : Property:P466-->|propriétaire=<!-- Wikidata : Property:P127--> Lodha Group|site officiel=<!-- Wikidata : Property:P856-->|géolocalisation=}}{{Infobox
+| title            = World Crest
+| image            = [[File:The World towers.jpg|200px|alt=The World Towers complex in Mumbai, featuring the wavy white balconies of the skyscrapers against a blue sky]]
+| caption          = World Crest in 2021 (left tower)
+| header1          = History
+| label2           = Architect
+| data2            = Pei Cobb Freed & Partners, Somaya & Kalappa Consultants
+| label3           = Engineer
+| data3            = Leslie E. Robertson Associates
+| label4           = Developer
+| data4            = Lodha Group
+| label5           = Construction
+| data5            = 2011-2017
+| label6           = Status
+| data6            = Built
+| label7           = Usage
+| data7            = Residential
+| header8          = Architecture
+| label9           = Roof height
+| data9            = 222.5 m
+| label10          = Floors
+| data10           = 57
+| header11         = Administration
+| label12          = Owner
+| data12           = Lodha Group
+| header13         = Location
+| label14          = Country
+| data14           = India
+| label15          = City
+| data15           = Mumbai
+| label16          = Address
+| data16           = Lower Parel
+}}
+The '''World Crest''' building is a residential [[Skyscraper]] with a 222 meters height, part of the '''World towers complex''' owned by the [[Lodha Group]]. Built in 2017 in [[Mumbai]], [[India]], the building counts 57 floors, including floors 9 to 60 (excepting floor 36) with appartments. 
+
+The '''World Crest''' building is a residential [[Skyscraper]] with a 222 meters height, part of the '''World towers complex''' owned by the [[Lodha Group]]. Built in 2017 in [[Mumbai]], [[India]], the building counts 60 floors, including floors 9 to 60 (excepting floor 36) with appartments. 
+
+== Internal links ==
+[[List of tallest buildings in Mumbai]]
+
+== External links ==
+https://www.skyscrapercenter.com/building/world-crest/14473[https://skyscrapercenter.com/building/world-crest/14473 CTBUH]
+
+https://www.burohappold.com/projects/the-world-towers/<nowiki/>{{Portal|Gratte-ciel|Inde
+}}{{Portal bar|India|Architecture}}
+[[:Category:Skyscrapers in India]]
+[[:Category:WikiProject India articles]]

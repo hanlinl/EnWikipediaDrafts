@@ -1,0 +1,40 @@
+{{Short description|An electronics companies of Taiwan}}
+{{Draft topics|business-and-economics|technology}}
+{{AfC topic|org}}
+{{AfC submission|||ts=20261112082129|u=Zxaustin|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Google Translate to translate from Traditional Chinese (zh:益和)</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Zxaustin|Zxaustin]] ([[User talk:Zxaustin|talk]]) 08:21, 12 November 2026 (UTC)}}
+{{AfC submission|d|corp|u=Zxaustin|ns=118|decliner=Theroadislong|declinets=20261102090203|ts=20261102065650}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Google Translate to translate from Traditional Chinese (zh:益和)</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Zxaustin|Zxaustin]] ([[User talk:Zxaustin|talk]]) 06:56, 2 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Zxaustin|Zxaustin]] ([[User talk:Zxaustin|talk]]) 10:40, 16 October 2026 (UTC)}}
+
+----
+
+
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox company
+| name             = MICROTEST Corporation
+| native_name      = 益和股份有限公司
+| native_name_lang = zh
+| type             = Private
+| founder          = Mike Chou
+| industry         = Electronic test equipment
+| products         = Test instruments, automated test systems
+}}
+
+'''MICROTEST Corporation''' is a Taiwanese manufacturer of electronic test instruments headquartered in [[Xizhi District]], New Taipei City. The company primarily develops and manufactures impedance analyzers, cable testers, and electric motor test equipment.<ref name="ctee2026">{{cite news |author1=蕭永樂 |script-title=zh:台灣量測設備產業在AI與EV高功率應用下的技術發展 |trans-title=Development of Taiwan's Measurement Equipment Industry in AI and EV High-Power Applications |url=https://money.udn.com/money/story/5635/9294487 |access-date=2026-09-11 |work=經濟日報 |date=28 January 2026  |language=zh}}</ref>
+
+== History ==
+MICROTEST Corporation was established in 1993.<ref name="ctee2026" /> In July 2001, the company announced the acquisition of a 65% stake in the test equipment division of British manufacturer Wayne Kerr Electronics for US$1.5 million to expand its brand presence and distribution network.<ref name="digitimes2001">{{cite news |last=Wang |first=Max |title=MICROTEST to acquire Wayne Kerr's tester department |url=https://www.digitimes.com/news/a2001071105032.html |work=DIGITIMES |date=12 July 2001 |access-date=12 November 2026 |language=en}}</ref>
+
+In October 2026, MICROTEST Corporation partnered with [[National Cheng Kung University]] (NCKU) to establish a joint Precision Measurement Center at the university's Department of Electrical Engineering.<ref name="cdns2026">{{cite news |author1=林雪娟 |script-title=zh:成大協同益和成立精密量測中心 |trans-title=NCKU Collaborates with MICROTEST to Establish Precision Measurement Center |url=https://www.cdns.com.tw/articles/1474742 |newspaper=China Daily News |date=14 October 2026 |access-date=12 November 2026 |language=zh}}</ref> As part of the collaboration, the company donated testing equipment for research and engineering education in high-power AI data center power supplies, robotics, and low-Earth orbit satellite components.<ref name="cdns2026" /><ref name="edn2026_2">{{cite news |author1=吳國棟 |script-title=zh:成大攜手MICROTEST 益和成立精密量測中心聚焦AI 電源、機器人與低軌衛星人才培育 |trans-title=NCKU and MICROTEST Establish Precision Measurement Center Focusing on AI Power, Robotics, and LEO Satellite Talent Cultivation |url=https://money.udn.com/money/story/11799/9814328 |newspaper=Economic Daily News |date=14 October 2026 |access-date=12 November 2026 |language=zh}}</ref>
+
+== Operations and products ==
+The company develops and manufactures standalone measurement instruments and integrated testing systems, including precision impedance analyzers (LCR meters), high- and low-voltage cable testers, and electric motor testing equipment.<ref name="ctee2026"/><ref name="cdns2026"/> Its equipment is used for component and system verification in sectors such as electric vehicles and high-voltage direct current (HVDC) power architectures for AI data centers.<ref name="ctee2026"/><ref name="eetimes2026">{{cite news |author1=EE Times |script-title=zh:AI資料中心電源架構升級下的產業供應鏈與技術驗證分析 |trans-title=Supply Chain and Technical Verification Analysis Under AI Data Center Power Architecture Upgrades |url=https://www.eettaiwan.com/20260416nt41-ai-data-center-power-architecture-800v-hvdc/ |date=16 April 2026 |access-date=2026-05-28 |agency=EE Times《電子工程專輯》 |language=zh}}</ref> In November 2026, coverage of the European Union's Cyber Resilience Act (CRA) noted that MICROTEST participated in a Taiwan government compliance guidance program reviewing product security, vulnerability management, and compliance processes.<ref name="lifetw_cra2026">{{cite news |last=Kao |first=Yi-ling |script-title=zh:歐盟CRA 全面適用倒數！產品資安成出口競爭力新關鍵 |trans-title=Countdown to Full EU CRA Applicability: Product Cybersecurity Becomes a New Key to Export Competitiveness |url=https://life.tw/article/%E6%AD%90%E7%9B%9Fcra-%E5%85%A8%E9%9D%A2%E9%81%A9%E7%94%A8%E5%80%92%E6%95%B8-%E7%94%A2%E5%93%81%E8%B3%87%E5%AE%89%E6%88%90%E5%87%BA%E5%8F%A3%E7%AB%B6%E7%88%AD%E5%8A%9B%E6%96%B0%E9%97%9C%E9%8D%B5-3233946 |newspaper=Taiwan Hao Bao (via LIFE) |date=25 November 2026 |language=zh}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

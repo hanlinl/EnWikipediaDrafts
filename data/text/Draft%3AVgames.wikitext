@@ -1,0 +1,46 @@
+{{AfC submission|d|ai|u=הטרמפיסט האדיאליסט|ns=118|decliner=Equivalent-Text2598|declinets=20261223142808|ts=20261223121930}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=[[WP:LLMT]] states the translation needs to be reviewed, I don't think that this has happened. [[User:Equivalent-Text2598|Equivalent-Text2598]] ([[User talk:Equivalent-Text2598|talk]]) 14:28, 23 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude to take Vgames Hebrew page and translate it to English</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:הטרמפיסט האדיאליסט|הטרמפיסט האדיאליסט]] ([[User talk:הטרמפיסט האדיאליסט|talk]]) 12:19, 23 December 2026 (UTC)}}
+
+----
+{{Short description|Israeli video game news website}}
+{{Draft topics|internet-culture|video-games}}
+{{AfC topic|org}}
+
+{{LLM-assisted translation|date=December 2026}}
+{{Infobox website
+| name = Vgames
+| website_type = [[Video game journalism]]
+| language = Hebrew
+| country_of_origin = Israel
+| founder = Doron Nir
+| owner = Roee Baeloha
+| editor = Guy Dahan
+| website = {{URL|https://www.vgames.co.il/}}
+| registration = Optional
+| launched = {{Start date and age|1999|07}}
+| current_status = Active
+}}
+
+'''Vgames''' ({{langx|he|ויגיימס}}) is an Israeli [[video game journalism|video game news website]] founded in 1999 by Doron Nir.<ref name="ten">{{cite web |url=https://vgames.co.il/article/7340.html |script-title=he:המשחקיה: 10 שנים לויגיימס |trans-title=10 years of Vgames |website=Vgames |language=he}}</ref> It publishes news, reviews and opinion pieces on video games, film and television, and formerly hosted an online forum community.
+
+== History ==
+The first version of the site went online in July 1999. In 2002 it was redesigned and launched a subscription service that included a download server, online game servers and an email magazine.{{Citation needed|date=December 2026}}
+
+In June 2011, ownership of the site passed to the web portal [[Walla!]], which later decided to stop investing in it.{{Citation needed|date=December 2026}} In March 2013, the site announced its expected closure.<ref name="closure">{{cite web |url=http://www.vgames.co.il/article/17427.html |title=Closure announcement |website=Vgames |language=he |date=March 2013 |archive-url=https://web.archive.org/web/20130324003453/http://www.vgames.co.il/article/17427.html |archive-date=24 March 2013 |url-status=dead}}</ref><ref name="games">{{cite web |date=13 March 2013 |script-title=he:אתר ויגיימס לקראת סגירה |trans-title=Vgames website nearing closure |url=http://www.games.co.il/article9470.html |website=Games.co.il |language=he}}</ref> On 15 April, it announced that it had changed owners and would continue to operate as usual.<ref name="unit101">{{cite web |date=April 2013 |script-title=he:Vgames לא ייסגר ויעבור לידיים חדשות |trans-title=Vgames will not close and will pass to new hands |url=http://unit101.co.il/index.php/2013-02-22-13-05-35/4645-vgames-gamex |website=Unit101 |language=he}}</ref><ref name="independent">{{cite web |date=15 April 2013 |script-title=he:Vgames יוצא לעצמאות! |trans-title=Vgames goes independent! |url=https://www.vgames.co.il/article/17429.html |website=Vgames |language=he}}</ref>
+
+The forums were closed in 2018.{{Citation needed|date=December 2026}} In March 2017, it was announced that the review aggregator [[Metacritic]] would publish the site's game reviews in English translation.<ref name="metacritic">{{cite web |title=Vgames |url=https://www.metacritic.com/publication/vgames |website=[[Metacritic]]}}</ref> In October 2026, the site launched a new design and a refreshed logo,<ref name="redesign">{{cite web |date=5 October 2026 |script-title=he:הפנים החדשות של ויגיימס - גרסת 2026 |trans-title=The new face of Vgames – 2026 version |url=https://www.vgames.co.il/article/32709.html |website=Vgames |language=he}}</ref> and announced that it had been selected for the voting jury of [[The Game Awards]].<ref name="tga">{{cite web |date=22 October 2026 |script-title=he:Vgames נבחר כגוף השיפוט הישראלי היחיד בטקס פרסי המשחקים |trans-title=Vgames chosen as the only Israeli jury outlet for The Game Awards |url=https://www.vgames.co.il/article/32810.html |website=Vgames |language=he}}</ref>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://www.vgames.co.il/}}
+
+{{Draft categories|
+[[Category:Video game news websites]]
+[[Category:Israeli websites]]
+[[Category:Internet properties established in 1999]]
+}}

@@ -1,0 +1,45 @@
+{{Short description|American enterprise software company}}
+{{Draft topics|software|business-and-economics|computing|technology}}
+{{AfC topic|other}}
+{{AfC submission|||ts=20261007221536|u=KD revisions|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The article text was written by me from the various sources provided. I then used an AI assistant (Claude) to find and summarize candidate sources, pull quotes from them (though verified myself), check sentences against articles for accuracy, generate citation templates and wikitext formatting, and flag grammar and style issues. It did not write the prose of the article. Thank you for reviewing.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:KD revisions|KD revisions]] ([[User talk:KD revisions|talk]]) 22:15, 7 October 2026 (UTC)}}
+{{AfC comment|1=This 12/9 revision was done by hand with no AI assistance.[[User:KD revisions|KD revisions]] ([[User talk:KD revisions|talk]]) 20:09, 9 December 2026 (UTC)}}
+{{AfC submission|d|corp|u=KD revisions|ns=118|decliner=S0091|declinets=20260930174152|ts=20260929213830}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Author has declared they are paid.  [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 17:43, 30 September 2026 (UTC)}}
+
+{{AfC comment|1=Most of the sources are based on what they say so not useful for notability. Also, multiple articles by the same author/publication are generally considered a single source.  Reuters makes no mention of them so should not be used nor another other sources that do mention the company. [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 17:41, 30 September 2026 (UTC)}}
+{{AfC comment|1=Revised after decline. Added independent coverage from Computerworld (July 2024, three named analysts), TechTarget (two additional authors, 2024 and 2026), and Techzine; removed Reuters and other sources that do not name the company. Text written by hand from the sources; software used only for citation formatting. [[User:KD revisions|KD revisions]] ([[User talk:KD revisions|talk]]) 22:12, 7 October 2026 (UTC)}}
+----
+
+{{Infobox company
+| name = Omnissa
+| type = [[Privately held company|Private]]
+| industry = [[Enterprise software]]
+| founded = {{start date and age|2024|07|01}}
+| headquarters_location = [[Mountain View, California|Mountain View]], United States<ref name="omnissa-hq">{{cite web |title=Connect with Omnissa |url=https://www.omnissa.com/contact-us/ |website=Omnissa}}</ref>
+| key_people = Amit Singh ([[Chief executive officer|CEO]])
+| products = [[AirWatch|Workspace ONE]], [[Omnissa Horizon]]
+| owner = [[Kohlberg Kravis Roberts|KKR]]
+| num_employees = ~4,000 (2024)
+| website = {{URL|omnissa.com}}
+}}
+
+Omnissa is an American enterprise software company. It was formed from [[VMware]]'s End-User Computing division after [[Broadcom]] acquired VMware and sold the division to [[Kohlberg Kravis Roberts|KKR]].<ref name="tt-knuth-2024">{{cite web |last=Knuth |first=Gabe |title=VMware EUC is now Omnissa: What we know so far |url=https://www.techtarget.com/enterprise-software/opinion/VMware-EUC-is-now-Omnissa-What-we-know-so-far |website=TechTarget |date=2024-05-23 |access-date=2026-12-10}}</ref><ref name="vr-2024">{{cite web |last=Fenton |first=Tom |title=What Is Omnissa? |url=https://virtualizationreview.com/articles/2024/07/18/omnissa.aspx |website=Virtualization Review |date=2024-07-18 |access-date=2026-12-10}}</ref>
+
+== History ==
+
+Broadcom acquired the end-user computing (EUC) business when it finalized its acquisition of VMware. Broadcom then sold the EUC to global investment firm KKR for approximately $4 billion.<ref name="cw-2024">{{cite news |last=Barker |first=Paul |title=Omnissa downplays its VMware past in official launch |url=https://www.computerworld.com/article/2513014/omnissa-downplays-its-vmware-past-in-official-launch.html |work=Computerworld |date=2024-07-02 |access-date=2026-12-10}}</ref> The purchase included desktop and application virtualization platform Horizon and unified endpoint management platform Workspace ONE.<ref name="cw-2024" /> The division was renamed Omnissa prior to the sale closing, and the company's reseller arrangement with Broadcom quelled some uncertainty for previous VMware customers.<ref name="tt-knuth-2024" /> However, with Broadcom having ended VMware's partner program, Omnissa would need to establish its own channel.<ref name="tt-knuth-2024" />
+
+Omnissa launched independently on July 1, 2024 under CEO Shankar Iyer, who formerly led the VMware EUC division.<ref name="cw-2024" /> Analysts noted open questions at launch around pricing, a new partner program, and migration concerns, but saw the timing of the launch as beneficial due to distracted competition. Competitor Citrix was seeking more cash investments and evaluating its customer portfolio, while Microsoft was pursuing fully cloud-native desktops at a time when enterprises still needed solutions that worked with the current software and devices in use.<ref name="cw-2024" />
+
+A plan was announced later that July with an emphasis on AI-infused autonomous workspaces.<ref name="register-gartner">{{cite web |last=Sharwood |first=Simon |title=Gartner warns Omnissa – formerly VMware's end-user compute biz – represents new risks |url=https://www.theregister.com/software/2024/08/28/gartner-warns-omnissa-represents-risk-for-vmware-euc-users/1458143 |website=The Register |date=2024-08-28 |access-date=2026-12-10}}</ref> Following the announcement, analyst firm Gartner advised customers of Omnissa to complete a risk assessment and create contingency plans, citing a lack of detailed product roadmaps, licensing concerns, and the uncertainty around the Horizon reseller agreement's future.<ref name="register-gartner" /> The firm mentioned KKR's intention to expand research and development while pursuing new strategic partnerships for the company, and that migrating from Omnissa may cause performance degradations and raise costs.<ref name="register-gartner" />
+
+Iyer was succeeded by Amit Singh in September 2026.<ref name="omnissa-ceo-pr">{{cite press release |title=Omnissa appoints Amit Singh as new CEO |url=https://www.omnissa.com/newsroom/news/omnissa-appoints-amit-singh-as-new-ceo/ |publisher=Omnissa |date=2026-09-28 |access-date=2026-12-10}}</ref>
+
+== Products ==
+
+Workspace ONE is a [[unified endpoint management]] product, originally [[AirWatch]], which was renamed in 2018.<ref name="vr-2024" /> [[Omnissa Horizon]] is a [[desktop virtualization|desktop and application virtualization]] product, formerly VMware Horizon.<ref name="vr-2024" /><ref name="tt-knuth-2024" />
+
+== References ==
+{{reflist}}

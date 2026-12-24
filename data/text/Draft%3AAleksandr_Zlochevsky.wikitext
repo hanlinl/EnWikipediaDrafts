@@ -1,0 +1,66 @@
+{{Short description|Chess GM Aleksander Zlochevsky}}
+{{Draft topics|biography|sports|north-asia|military-and-warfare|society}}
+{{AfC topic|blp}}
+{{AfC submission|||ts=20261102232101|u=MajorFelloww|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Same thing. The last comment provides the message I wanted to deliver. I added some basic references, as the original page of the Russian wikipedia states.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:MajorFelloww|MajorFelloww]] ([[User talk:MajorFelloww|talk]]) 23:21, 2 November 2026 (UTC)}}
+{{AfC submission|d|ilc|u=MajorFelloww|ns=118|decliner=Qcne|declinets=20261102222039|ts=20261102215318}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Yes, I used Gemini to help me translate what I wasn't certain. "Help me translate and adapt this page to english Wikipedia, keeping the main informations and references, but without creating fake or additional data". The name, for some reason, is incorrectly displayed as Aleksandr. I don't know if it's a regional/country variation, but some sources give "Alexander Zlochevsky" as his name. Aleksandr is also displayed in the article List of chess grandmasters. Please review it!</nowiki> [[User:MajorFelloww|MajorFelloww]] ([[User talk:MajorFelloww|talk]]) 21:53, 2 November 2026 (UTC)}}
+
+----
+
+
+
+{{Infobox chess player
+| name          = Alexander Zlochevsky
+| image         = 
+| caption       = 
+| full_name     = Aleksander Borisovich Zlochevsky
+| native_name   = Александр Борисович Злочевский
+| native_name_lang = ru
+| birth_date    = {{birth date and age|1963|6|25}}
+| birth_place   = [[Moscow]], [[Russian SFSR]], [[Soviet Union]]
+| title         = [[Grandmaster (chess)|Grandmaster]] (1994)
+| FIDE_id        = 4112100
+}}
+
+'''Alexander Borisovich Zlochevsky''' ({{langx|ru|Александр Борисович Злочевский}}; born 25 June 1963) is a Russian chess [[Grandmaster (chess)|Grandmaster]] and [[FIDE Arbiters|International Arbiter]].<ref name="fide">{{cite web |title=FIDE Player Card: Zlochevsky, Alexander |url=https://ratings.fide.com/profile/4112100 |publisher=[[FIDE]] |access-date=2 November 2026}}</ref>
+
+== Career ==
+Zlochevsky competed in the Soviet Junior Chess Championships in 1979 and 1980.<ref name="fshm">{{cite web |title=Александр Злочевский |trans-title=Alexander Zlochevsky |url=https://ruchess.ru/persons_of_day/zlochevsky_pd/ |website=[[Chess Federation of Russia]] |language=ru |access-date=2 November 2026}}</ref> He was awarded the [[Grandmaster (chess)|Grandmaster]] (GM) title by [[FIDE]] in 1994 after earning his final GM norm by winning a closed tournament in Moscow.<ref name="fshm" />
+
+In January 2001, he transferred his FIDE registration to represent [[Italy]], playing under the Italian flag in international events for several years.<ref name="fide" /><ref name="olimpbase">{{cite web |title=Eno Rating History: Zlochevskij, Alexander |url=http://www.olimpbase.org/Elo/player/Zlochevskij,%20Alexander.html |website=[[OlimpBase]] |access-date=2 November 2026}}</ref> He later returned to represent the [[Chess Federation of Russia]].<ref name="fide" />
+
+=== Tournament results ===
+* '''1990''': Tied for 2nd place with Dragan Barlov at the Nuremberg Open.<ref name="olimpbase" />
+* '''1991''': 2nd place behind Davor Komljenović in [[Augsburg]].<ref name="olimpbase" />
+* '''1994''': 1st place in the Moscow closed tournament (achieving his third GM norm).<ref name="fshm" />
+* '''1996''': 
+** Tied for 1st–3rd place with [[Mišo Cebalo]] and [[Anthony Miles]] at the [[Toscolano-Maderno|Toscolano Maderno]] Open;<ref name="olimpbase" />
+** Tied for 1st–3rd place with [[Spartaco Sarno]] and [[Ennio Arlandi]] at the Imperia Chess Festival.<ref name="olimpbase" />
+* '''1997''': 2nd place behind Mikhail Prusikin in [[Postbauer-Heng]].<ref name="olimpbase" />
+* '''2002''': 
+** Tied for 1st place with Evgeny Ermakov in Moscow;<ref name="olimpbase" />
+** Tied for 1st place with Emir Dizdarević in [[Celle Ligure]].<ref name="olimpbase" />
+* '''2006''': 
+** 1st place in [[Vidnoye]];<ref name="olimpbase" />
+** Tied for 1st–4th place in [[Tula, Russia|Tula]].<ref name="olimpbase" />
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{FIDE|id=4112100|name=Alexander Zlochevsky}}
+* {{Chessgames player|id=11899|name=Alexander Zlochevsky}}
+* {{365Chess.com player|id=Alexander_Zlochevsky}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Zlochevsky, Alexander}}
+[[:Category:1963 births]]
+[[:Category:Living people]]
+[[:Category:Chess grandmasters]]
+[[:Category:Russian chess players]]
+[[:Category:Soviet chess players]]
+[[:Category:Italian chess players]]
+[[:Category:Sportspeople from Moscow]]

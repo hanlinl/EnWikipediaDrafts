@@ -1,0 +1,172 @@
+{{AfC submission|d|ai|u=TheYazM|ns=118|decliner=Gurkubondinn|declinets=20261119144213|ts=20261118201505}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: {{Hidden begin}}nowikiI used AI to give me a lay out of how to structure the article and finding sources and pulling specific information to help me wrote it. 
+
+This is the file it generated:
+
+# 435 HW3: GRX-810 research notes (started 2026-11-18)
+
+**Due Tue 11/24, 11:59 PM.** Topic: new Wikipedia article on **GRX-810**. As of 11/18 there is no article; the alloy is only mentioned inside "Oxide dispersion-strengthened alloy."
+
+> These are **research notes only** (facts, numbers, sources). The assignment bans generative AI for the writing, so the article text must be Amelia's own. Check every number against the source before using it.
+
+## 1. Requirements checklist
+- [ ] Wikipedia account made (new pages need a 4-day-old account with 10 edits; otherwise write in Draft space)
+- [ ] ~500+ words, focused on **high-temperature mechanical behavior**
+- [ ] At least 3 academic sources (journal papers and NASA data count; news doesn't)
+- [ ] At least 5 links to other Wikipedia articles (10+ for extra credit)
+- [ ] At least 1 table or figure, self-made or open-source, with a caption that makes sense on its own
+- [ ] Jargon, formulas and abbreviations defined for a non-scientist
+- [ ] Citations in Wikipedia style (`<ref>{{cite journal ...}}</ref>`)
+- [ ] Canvas: PDF of the article. Since it's a new article, the "before" can be a screenshot of the search showing no article, plus the ODS article's one-line mention
+
+## 2. Sources
+
+### Academic (count toward the 3)
+1. **Smith et al. 2023, *Nature*** (open access). The main paper. PDF in `MAT 435/Homework/HW1 – LCA/Sources/`.
+   `{{cite journal |last1=Smith |first1=Timothy M. |last2=Kantzos |first2=Christopher A. |last3=Zarkevich |first3=Nikolai A. |display-authors=etal |title=A 3D printable alloy designed for extreme environments |journal=Nature |volume=617 |pages=513–518 |date=2023 |issue=7961 |doi=10.1038/s41586-023-05893-0 |pmid=37076622 |pmc=10191839 |bibcode=2023Natur.617..513S }}`
+2. **Smith et al. 2020, *Scientific Reports*.** The earlier NiCoCr-ODS process that GRX-810 builds on (same folder).
+   `{{cite journal |last1=Smith |first1=T. M. |last2=Thompson |first2=A. C. |last3=Gabb |first3=T. P. |last4=Bowman |first4=C. L. |last5=Kantzos |first5=C. A. |title=Efficient production of a high-performance dispersion strengthened, multi-principal element alloy |journal=Scientific Reports |volume=10 |article-number=9663 |date=2020 |issue=1 |doi=10.1038/s41598-020-66436-5 |doi-access=free |pmid=32541782 |pmc=7296023 |bibcode=2020NatSR..10.9663S }}`
+3. **Smith et al. 2025, *Nature Communications*: "The mechanisms underlying the enhanced high-temperature properties of GRX-810."** Covers tensile tests up to 1316 °C, creep in both build directions, oxidation, and why the finer trigonal yttrium oxides help. **Probably the best source for a "mechanisms" section.** Open access (PMC12847880). Not downloaded yet.
+   `{{cite journal |last1=Smith |first1=Timothy M. |last2=Kantzos |first2=Christopher A. |last3=Harder |first3=Bryan J. |display-authors=etal |title=The mechanisms underlying the enhanced high-temperature properties of GRX-810 |journal=Nature Communications |volume=17 |article-number=963 |date=2025 |issue=1 |doi=10.1038/s41467-025-67687-4 |doi-access=free |pmid=41392047 |pmc=12847880 }}`
+4. **Pourjam et al. 2025, *Materials Science and Engineering: A*: "GRX-810: High-temperature behavior, deformation mechanisms, and size effects."** Found deformation twinning on the fracture surfaces. doi 10.1016/j.msea.2025.149276 (NU library access).
+5. **Gradl et al. 2024, AIAA SciTech: hot-fire testing in liquid rocket engines.** Good for an "Applications" section. doi 10.2514/6.2024-0997
+6. **NASA GRX-810 Data Sheet (2025)**, public release (Carpenter-hosted PDF in the same folder). Tensile tables, modulus vs temperature, Larson–Miller plot. Counts as government data.
+
+Other papers, if useful: Tavenner et al. 2025 *Phys. Rev. Materials* (segregation at oxide–metal interfaces, DFT), doi 10.1103/8rrp-w6tb · Chen et al. 2026 *Prog. Addit. Manuf.* (yttria content vs properties), doi 10.1007/s40964-026-01834-1 · Shao et al. 2026 *Addit. Manuf. Lett.* (fatigue), doi 10.1016/j.addlet.2026.100382 · Pourjam et al. 2026 *J. Mater. Res. Technol.* (yield surface and anisotropy), doi 10.1016/j.jmrt.2026.05.201
+
+### Non-academic (fine to cite, don't count)
+- NASA licensing, 2024: four US co-exclusive licensees (Carpenter Technology, Elementum 3D, Linde AMT, Powder Alloy Corp.). [metal-am.com](https://www.metal-am.com/nasa-selects-elementum-3d-as-co-exclusive-licensee-for-grx-810-high-temperature-additive-manufacturing-alloy/), [3dprintingindustry.com](https://3dprintingindustry.com/news/american-companies-to-make-and-sell-nasas-grx-810-superalloy-230377/)
+- NASA 2025 webinar slides: [ntrs.nasa.gov 20250001832](https://ntrs.nasa.gov/api/citations/20250001832/downloads/GRX-810%20emerging%20materials%20webinar%20-%202025.pdf). Says the finer oxide size distribution may be why creep beats NiCoCr-ODS.
+
+## 3. Key facts (with source)
+
+**What it is**
+- Name: **G**lenn **R**esearch Center e**X**treme temperature, above **810** °C [Nature 2023]
+- An oxide-dispersion-strengthened (ODS) NiCoCr-based **multi-principal element alloy** (medium-entropy / "high-entropy" family) [Nature 2023]
+- Made by **laser powder bed fusion (L-PBF)** 3D printing. Nanoscale **Y₂O₃** (yttria) particles are coated onto the NiCoCr powder by high-energy (resonant acoustic) mixing, **not mechanical alloying**. Ball-milling is what made older ODS alloys expensive [Sci Rep 2020; Nature 2023]
+- Designed with computational modelling (thermodynamic phase predictions + DFT) instead of trial and error [Nature 2023]
+- Nominal composition (wt%): Ni bal., Co 33, Cr 29, W 3.0, Re 1.5, Nb 0.75, Al 0.3, Ti 0.25, C 0.05, plus Y₂O₃ [Nature 2023 Fig. 1]. The data sheet's base powder is Co 32, Cr 30, W 3.0, Re 1.5, Nb 0.8, Al 0.3, Ti 0.3, C 0.055
+- Microstructure: FCC matrix, nanoscale Y₂O₃, (Nb,Ti)C carbides; Cr/W/Re segregate to grain boundaries; stacking-fault tetrahedra and dislocations pinned at oxides [Nature 2023]
+- Used as-built or after HIP (1163 °C, 3–4 h, 103 MPa). **No aging or solution heat treatment needed** [Data sheet]
+
+**High-temperature mechanical behavior (the core of the article)**
+- At 1,093 °C vs wrought Ni alloys used in AM: **~2× strength, >1,000× creep life, ~2× oxidation resistance** [Nature 2023 abstract]
+- Creep at 1,093 °C / 20 MPa: HIP GRX-810 ruptured after **~6,500 h**; as-built test stopped at 1% strain after **2,804 h**. NiCoCr, AM 718, AM 625 and wrought Haynes 230 all **ruptured in under 40 h** [Nature 2023]
+- Mechanism points: oxides pin dislocations (dispersion strengthening works up to near melting, unlike γ′ precipitates that dissolve); stacking-fault tetrahedra add resistance; **base composition gives the strength, the oxides give the ductility** (non-ODS GRX-810 is about as strong but brittle) [Nature 2023]; finer trigonal yttrium oxides from AM [Nat Commun 2025]
+- Compared with the 2020 NiCoCr-ODS starting point: **2× the strength, >3× the ductility** at 1,093 °C [Nature 2023]
+- Stays ductile from **−196 °C to 1,093 °C**; 1.3 GPa tensile strength at cryogenic temperature [Nature 2023]
+- **Anisotropy:** properties depend on build direction (horizontal vs vertical), typical of L-PBF [Nature 2023; Data sheet; Pourjam 2026]
+- Young's modulus drops from 182 GPa (−196 °C) to 159 GPa (21 °C) to **43 GPa (1,093 °C)** [Data sheet Table 9]
+- Oxidation: 718 failed catastrophically at 1,200 °C; GRX-810 survived [Nature 2023]. Data sheet: oxidation resistant up to 1,316 °C
+
+**Applications / history**
+- Designed for rocket-engine injectors, preburners, turbines and hot-section parts, up to ~1,100 °C. Fills the **temperature gap between Ni superalloys and refractory alloys** [Data sheet]
+- Hot-fire tested in liquid rocket engine hardware [Gradl 2024]
+- Licensed to 4 US companies in 2024 [news]
+
+## 4. Table data: time to reach 1% creep strain at 1,093 °C and 20 MPa [Nature 2023, Table 1]
+| Alloy | Time to 1% strain (h) |
+|---|---|
+| NiCoCr (no oxides) | 0.35 |
+| AM superalloy 718 | 2.2 |
+| AM superalloy 625 (at 14 MPa) | 10 |
+| Wrought Haynes 230 | 5 |
+| ODS-ReB (NiCoCr-ODS + Re, B) | 9 |
+| C-103 niobium alloy (in vacuum) | 1,170 |
+| As-built GRX-810 | 2,804 |
+| HIP GRX-810 | 2,122 |
+
+Another option: tensile strength vs temperature from the data sheet (Single-Laser Printer 2, as-built, Z direction): UTS 794 MPa (24 °C) · 607 (538 °C) · 571 (649 °C) · 251 (871 °C) · 157 (982 °C) · 108 (1,093 °C) · 91 (1,149 °C) · 76 (1,204 °C) · 65 (1,260 °C) · 49 MPa (1,316 °C).
+
+## 5. Wikipedia articles to link (all checked to exist, 11/18)
+Oxide dispersion-strengthened alloy · Superalloy · Creep (deformation) · Dislocation creep · Grain boundary sliding · Larson–Miller relation · Inconel · Selective laser melting / 3D printing · Yttrium(III) oxide · High-entropy alloy · NASA Glenn Research Center · Hot isostatic pressing · Rocket engine · Stacking fault · Young's modulus · Anisotropy · Deformation mechanism
+All 18 titles above confirmed to exist on 11/18 (exact spellings: "Yttrium(III) oxide", "Glenn Research Center", "Selective laser melting", "Larson–Miller relation" with an en dash).
+
+## 6. Next steps
+1. Make the Wikipedia account **today**
+2. Read the *Nature Communications* 2025 paper for the mechanisms section
+3. Decide on sections and write the draft yourself
+4. Claude can check the draft against the rubric (jargon, missing citations, links) without rewriting it</nowiki>{{hidden end}} <!--Comment automatically added by the Submission Wizard--> [[User:TheYazM|TheYazM]] ([[User talk:TheYazM|talk]]) 20:15, 18 November 2026 (UTC)}}
+
+----
+
+{{Short description|3D-printable high-temperature alloy developed by NASA}}
+{{Draft topics|chemistry}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''GRX-810''' is a [[nickel]]–[[cobalt]]–[[chromium]] [[superalloy]] developed at NASA's [[Glenn Research Center]] for making parts by [[3D printing]] that must keep their strength at very high temperatures, such as components of [[rocket engine]]s and [[gas turbine]]s. It is an [[Oxide dispersion-strengthened alloy|oxide dispersion-strengthened]] (ODS) alloy, meaning that tiny ceramic particles of [[Yttrium(III) oxide|yttrium oxide]] (Y<sub>2</sub>O<sub>3</sub>, also called yttria) are spread through the metal to make it stronger. The name stands for "'''G'''lenn '''R'''esearch Center e'''X'''treme temperature, above '''810''' °C".<ref name="SmithKantzosZarkevichHarder2023-1">{{Cite journal |last1=Smith |first1=Timothy M. |last2=Kantzos |first2=Christopher A. |last3=Zarkevich |first3=Nikolai A. |last4=Harder |first4=Bryan J. |last5=Heczko |first5=Milan |last6=Gradl |first6=Paul R. |last7=Thompson |first7=Aaron C. |last8=Mills |first8=Michael J. |last9=Gabb |first9=Timothy P. |last10=Lawson |first10=John W. |date=2023-05-18 |title=A 3D printable alloy designed for extreme environments |journal=Nature |language=en |volume=617 |issue=7961 |pages=513–518 |doi=10.1038/s41586-023-05893-0 |issn=0028-0836 |pmc=10191839 |pmid=37076622 |bibcode=2023Natur.617..513S }}</ref>
+
+At {{convert|1093|C|F|-1}}, GRX-810 is about twice as strong as the conventional nickel-based alloys commonly used in 3D printing, lasts more than 1,000 times longer under a constant load, and resists oxidation about twice as well.<ref name="SmithKantzosZarkevichHarder2023-1" /> NASA licensed the alloy to four American companies in 2024.<ref name="SmithThompsonGabbBowman2020-1">{{Cite journal |last1=Smith |first1=T. M. |last2=Thompson |first2=A. C. |last3=Gabb |first3=T. P. |last4=Bowman |first4=C. L. |last5=Kantzos |first5=C. A. |date=2020-06-15 |title=Efficient production of a high-performance dispersion strengthened, multi-principal element alloy |journal=Scientific Reports |language=en |volume=10 |issue=1 |article-number=9663 |doi=10.1038/s41598-020-66436-5 |doi-access=free |issn=2045-2322 |pmc=7296023 |pmid=32541782 |bibcode=2020NatSR..10.9663S }}</ref>
+
+== Development ==
+ODS alloys have been used since the mid-20th century because the oxide particles stay solid and stable almost up to the alloy's melting point. They were traditionally made by [[mechanical alloying]], a slow and costly process in which metal and oxide powders are ground together in ball mills for long periods.<ref name="SmithKantzosZarkevichHarder2023-1" /> In 2020, a NASA team led by Timothy Smith showed that nanoscale yttria could instead be coated directly onto the surface of metal powder using a high-energy acoustic mixer, which shakes the powders together at high frequency. The coated powder could then be melted with a laser in [[Selective laser melting|laser powder bed fusion]] (L-PBF), a 3D printing process that builds a part layer by layer from a bed of powder.<ref name="SmithThompsonGabbBowman2020-1" />
+
+GRX-810 combined this coating method with a computer-designed base alloy. Rather than relying on trial and error, the team used [[CALPHAD]] thermodynamic modeling (more than ten million equilibrium calculations predicting which phases form at each temperature) and [[density functional theory]] (DFT), a quantum-mechanical method for calculating the energy of crystal structures. The goal was a composition that stays in a single [[Cubic crystal system|face-centred cubic]] (FCC) crystal structure, is strengthened by dissolved atoms, contains carbides that remain stable above 1,200 °C, and solidifies over a narrow temperature range so that it can be printed without cracking.<ref name="SmithKantzosZarkevichHarder2023-1" /> The alloy was co-invented by Smith and Christopher Kantzos and described in ''[[Nature (journal)|Nature]]'' in 2023, with co-authors from NASA and [[Ohio State University]].<ref name="SmithKantzosZarkevichHarder2023-1" />
+
+== Composition and microstructure ==
+GRX-810 belongs to the family of [[High-entropy alloy|multi-principal element alloys]], in which several elements are present in large amounts instead of one main element. Its base powder contains roughly equal atomic fractions of nickel, cobalt and chromium, with small additions of [[tungsten]], [[rhenium]], [[niobium]], [[aluminium]], [[titanium]] and [[carbon]].<ref name="SmithKantzosZarkevichHarder2023-1" /><ref name="carpentertechnology2026-1">{{Cite web |date=18/11/2026 |title=GRX-810 NASA Developed Data Sheet |url=https://www.carpentertechnology.com/hubfs/PDFs/20250513--GRX-810_Addtional_NASA_Data.pdf |access-date=18/11/2026}}</ref> A 2026 study of printed GRX-810 made with yttria contents from 0.3 to 1 percent by weight found that the amount of yttria significantly affects the alloy's thermal properties.<ref>{{Cite journal |last1=Chen |first1=Yehong |last2=Ding |first2=Huan |last3=Emanet |first3=Selami |last4=Bagheri |first4=Ehsan |last5=Talachian |first5=Michael M. |last6=Gradl |first6=Paul R. |last7=Guo |first7=Shengmin |date=September 2026 |title=The correlation between yttria content and thermal–mechanical properties of GRX-810 |journal=Progress in Additive Manufacturing |language=en |volume=11 |issue=9 |pages=8975–8992 |doi=10.1007/s40964-026-01834-1 |issn=2363-9512 |pmc=13631040 |pmid=42827538}}</ref>
+[[File:HIP_GRX-810_transverse_to_the_build_direction.jpg|thumb|Secondary electron SEM images revealing the microstructure of HIP GRX-810 transverse to the build direction (X-Y). Both MC carbides and nanoscale Y2O3 particles can be observed.<ref name="SmithKantzosZarkevichHarder2023-1" />]]
+After printing, the alloy consists of an FCC metal matrix containing nanoscale yttrium oxide particles and niobium–titanium carbides. Chromium, tungsten and rhenium collect at the [[grain boundary|grain boundaries]], the interfaces between neighboring crystals. Electron microscopy also shows many [[Stacking fault|stacking-fault]] tetrahedra, small pyramid-shaped defects in the crystal that can obstruct the motion of [[Dislocation|dislocations]] (the line defects whose movement allows metals to deform permanently).<ref name="SmithKantzosZarkevichHarder2023-1" />
+
+The alloy can be used as printed ("as-built") or after [[hot isostatic pressing]] (HIP), a treatment that applies heat and high gas pressure (1,163 °C and 103 MPa for 3–4 hours) to close internal pores. Unlike many superalloys, it does not need an additional aging or solution heat treatment.<ref name="carpentertechnology2026-1" />
+
+== High-temperature mechanical behavior ==
+
+=== Tensile strength ===
+The [[ultimate tensile strength]] (the highest stress a sample can carry before it breaks when pulled) of as-built GRX-810 falls from about 794 MPa at room temperature to 108 MPa at 1,093 °C and 49 MPa at 1,316 °C, measured along the build direction.<ref name="carpentertechnology2026-1" /> Although it is weaker than conventional superalloys at room temperature, its [[yield (engineering)|yield strength]] (the stress at which permanent deformation begins) is higher than that of [[Inconel]] 718 above about 950 °C, and higher than that of the single-crystal turbine-blade alloy CMSX-4 above 1,200 °C. It retains measurable strength at 1,316 °C, more than 97% of its solidus temperature (the temperature at which it begins to melt).<ref name="SmithKantzosHarderBezold2025-1">{{Cite journal |last1=Smith |first1=Timothy M. |last2=Kantzos |first2=Christopher A. |last3=Harder |first3=Bryan J. |last4=Bezold |first4=Andreas |last5=Heczko |first5=Milan |last6=Miao |first6=Jiashi |last7=Plummer |first7=Gabriel |last8=Mendelev |first8=Mikhail I. |last9=Thompson |first9=Aaron C. |last10=Puleo |first10=Bernadette J. |last11=Whitt |first11=Austin J. |last12=Stark |first12=Andreas |last13=Neumeier |first13=Steffen |last14=Gabb |first14=Timothy P. |last15=Lawson |first15=John W. |date=2025-12-14 |title=The mechanisms underlying the enhanced high-temperature properties of GRX-810 |journal=Nature Communications |language=en |publisher=Nature Publishing Group |volume=17 |issue=1 |pages=963 |doi=10.1038/s41467-025-67687-4 |doi-access=free |issn=2041-1723 |pmc=12847880 |pmid=41392047}}</ref>
+
+The alloy also stays [[Ductility|ductile]] (able to stretch substantially before breaking) from −196 °C to 1,093 °C, and reaches a tensile strength of about 1.3 GPa at −196 °C, the temperature of [[liquid nitrogen]].<ref name="SmithKantzosZarkevichHarder2023-1" /> Its stiffness, measured by [[Young's modulus]], drops from 182 GPa at −196 °C to 159 GPa at 21 °C and 43 GPa at 1,093 °C.<ref name="carpentertechnology2026-1" />
+
+=== Creep resistance ===
+[[Creep (deformation)|Creep]] is the slow, permanent deformation of a material held under a constant load, and at high temperature it is usually what limits the life of engine parts. At 1,093 °C and a stress of 20 MPa, a GRX-810 sample treated by HIP lasted about 6,500 hours before breaking, and an as-built test was stopped after more than 2,800 hours when it reached 1% strain (a 1% permanent stretch). Under the same conditions, the unstrengthened NiCoCr base alloy, 3D-printed Inconel 718 and 625, and wrought Haynes 230 all broke in less than 40 hours.<ref name="SmithKantzosZarkevichHarder2023-1" /> NASA's data sheet presents long-term creep results as a [[Larson–Miller relation|Larson–Miller]] plot, which combines test temperature and time into one parameter so that results from different conditions can be compared.<ref name="carpentertechnology2026-1" />
+
+{| class="wikitable"
+|+ Time for different alloys to reach 1% creep strain when held at 1,093 °C (2,000 °F) under a constant stress of 20 MPa. Longer times mean better creep resistance. "AM" means additively manufactured (3D-printed); HIP means hot isostatically pressed. Data from Smith et al. (2023).<ref name="SmithKantzosZarkevichHarder2023-1" />
+! Alloy !! Time to 1% strain (hours)
+|-
+| NiCoCr (no oxides) || 0.35
+|-
+| AM Inconel 718 || 2.2
+|-
+| Wrought Haynes 230 || 5
+|-
+| NiCoCr-ODS with rhenium and boron || 9
+|-
+| AM Inconel 625 (tested at 14 MPa) || 10
+|-
+| C-103 niobium alloy (tested in vacuum) || 1,170
+|-
+| HIP GRX-810 || 2,122
+|-
+| As-built GRX-810 || 2,804
+|}
+
+=== Strengthening mechanisms ===
+Most nickel superalloys are strengthened by gamma-prime (γ′) precipitates, small particles that form inside the alloy during heat treatment but dissolve back into the metal at very high temperatures. The yttrium oxide particles in GRX-810 do not dissolve, so they continue to block dislocations at temperatures where γ′-strengthened alloys lose most of their strength.<ref name="SmithKantzosZarkevichHarder2023-1" />Comparison with a version of GRX-810 made without oxides showed that the base composition provides most of the alloy's strength, while the oxides provide its ductility: the oxide-free version is about as strong but breaks after little stretching.<ref name="SmithKantzosZarkevichHarder2023-1" /> In creep at 1,093 °C, the oxide-free version broke after 16 hours, while the ODS alloy showed almost no creep.<ref name="SmithKantzosHarderBezold2025-1" />
+
+A 2026 study found that laser printing produces unusually fine trigonal (non-cubic) yttrium oxide particles, about 25 nm across on average, roughly half the size of the cubic oxides in an earlier NiCoCr-ODS alloy and more than five times as numerous. The closer spacing raises the calculated threshold stress (the stress below which dislocations cannot get past the particles) at 1,100 °C to about 32 MPa, roughly twice that of the earlier alloy. This finer oxide distribution is the proposed reason that GRX-810 outperforms ODS alloys of similar composition. Atomic-scale simulations suggest that the way alloying elements gather around the oxide particles (a process called [[Segregation (materials science)|segregation]]) also contributes to creep resistance. For example, carbon atoms are repelled from oxide surfaces that end in a layer of oxygen atoms but attracted to those that end in yttrium atoms.<ref>{{Cite journal |last1=Tavenner |first1=Jacob P. |last2=Mendelev |first2=Mikhail I. |last3=Smith |first3=Timothy M. |last4=Lawson |first4=John W. |date=2025-10-16 |title=Ab initio simulation of segregation at oxide-metal interfaces in GRX-810 alloy |url=https://link.aps.org/doi/10.1103/8rrp-w6tb |journal=Physical Review Materials |language=en |volume=9 |issue=10 |article-number=103604 |doi=10.1103/8rrp-w6tb |bibcode=2025PhRvM...9j3604T |issn=2475-9953}}</ref> Carbides that form at grain boundaries during creep may further hinder [[grain boundary sliding]], in which neighboring crystals slide past each other at high temperature.<ref name="SmithKantzosHarderBezold2025-1" /> Another study observed [[Crystal twinning|deformation twinning]], a form of deformation in which part of a crystal shifts into a mirror-image orientation, on fracture surfaces across a range of temperatures; it helps delay necking and fracture late in a tensile test. <ref>{{Cite journal |last1=Pourjam |first1=Mehrdad |last2=Demeneghi |first2=Gabriel |last3=June |first3=Daniel |last4=Gradl |first4=Paul |last5=Smith |first5=Timothy M. |last6=Tin |first6=Sammy |last7=Hazeli |first7=Kavan |date=December 2025 |title=GRX-810: High-temperature behavior, deformation mechanisms, and size effects |url=https://linkinghub.elsevier.com/retrieve/pii/S092150932501500X |journal=Materials Science and Engineering: A |volume=948 |article-number=149276 |doi=10.1016/j.msea.2025.149276 |issn=0921-5093}}</ref>
+
+=== Anisotropy ===
+Like many parts made by L-PBF, GRX-810 shows [[anisotropy]]: its properties depend on whether it is loaded along the build direction (vertical) or across it (horizontal).<ref name="SmithKantzosZarkevichHarder2023-1" /> At 1,093 °C, horizontal samples are stronger in tension but stretch only about 15% before breaking, compared with about 50% for vertical samples; the difference disappears above about 1,260 °C. In creep, vertical samples last much longer, while horizontal samples fail mainly along grain boundaries, which suggests that grain boundary sliding plays a larger role in that direction.<ref name="SmithKantzosHarderBezold2025-1" />
+
+=== Oxidation ===
+In repeated one-hour heating cycles at 1,200 °C in air, printed Inconel 718 oxidized catastrophically and fell apart after three cycles, while GRX-810 remained intact.<ref name="SmithKantzosZarkevichHarder2023-1" /> At 1,300 °C, GRX-810 performed better than all the other alloys tested, forming a continuous chromium oxide surface layer containing yttrium oxide.<ref name="SmithKantzosHarderBezold2025-1" /> NASA describes it as resistant to oxidation up to 1,316 °C.<ref name="carpentertechnology2026-1" />
+
+== Applications ==
+GRX-810 was designed for aerospace components such as [[Liquid-propellant rocket|liquid rocket engine]] injectors, preburners, turbines and other hot-section parts operating at up to about 1,100 °C. NASA describes its purpose as bridging the temperature gap between conventional nickel-based superalloys and [[refractory metals|refractory alloys]].<ref name="carpentertechnology2026-1" /> Printed GRX-810 injectors and channel-cooled nozzles were hot-fire tested by NASA's [[Marshall Space Flight Center]] using liquid oxygen with liquid hydrogen and with liquid methane, raising the alloy's [[technology readiness level]] (a nine-step NASA scale of maturity) from 3 to 5.<ref>{{Cite book |last1=Gradl |first1=Paul R. |last2=Smith |first2=Timothy M. |last3=Tinker |first3=Darren C. |last4=Williams |first4=Benjamin |last5=Kantzos |first5=Christopher |date=2024-01-08 |title=Extreme Temperature Additively Manufactured GRX-810 Alloy Development and Hot-fire Testing for Liquid Rocket Engines |url=https://arc.aiaa.org/doi/10.2514/6.2024-0997 |language=en |publisher=American Institute of Aeronautics and Astronautics |doi=10.2514/6.2024-0997 |isbn=978-1-62410-711-5}}</ref>
+
+== Commercialization ==
+In 2024 NASA granted co-exclusive licenses to produce and sell GRX-810 to four U.S. companies: Carpenter Technology, Elementum 3D, Linde Advanced Material Technologies and Powder Alloy Corporation. In 2025, NASA's Inventions and Contributions Board named it the agency's Commercial Invention of the Year.<ref>{{Cite web |date=2025-08-06 |title=NASA's GRX-810 Additive Manufacturing alloy wins Commercial Invention of the Year |url=https://www.metal-am.com/nasas-grx-810-additive-manufacturing-alloy-wins-commercial-invention-of-the-year/ |access-date=2026-11-18 |website=Metal Additive Manufacturing |language=en-GB}}</ref>
+
+== See also ==
+* [[Oxide dispersion-strengthened alloy]]
+* [[Superalloy]]
+* [[Inconel]]
+* [[Deformation mechanism]]
+* [[Dislocation creep]]
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

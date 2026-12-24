@@ -1,0 +1,84 @@
+{{AfC submission|d|corp|u=Zbp2016A|ns=118|decliner=El Banhara|declinets=20261018141321|ts=20261017111831}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Most of the sources are about the 2018 national snake vote or just mention Toad Day. None of them actually cover Reptiles of Israel as an organisation, which is what [[WP:NORG]] needs. The AmphiBios piece seems to come from the founder, so it isn't independent. If there are Hebrew news articles about the initiative or about Zobel's work, add them and resubmit. Also, since you have a COI, please don't add links or mentions of the initiative to other articles yourself; suggest them on the talk page instead. [[User:El Banhara|El Banhara]] ([[User talk:El Banhara|talk]]) 14:13, 18 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to assist with drafting and formatting the article. I reviewed and edited the content and sources before submission.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Zbp2016A|Zbp2016A]] ([[User talk:Zbp2016A|talk]]) 11:18, 17 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Zbp2016A|Zbp2016A]] ([[User talk:Zbp2016A|talk]]) 11:14, 17 October 2026 (UTC)}}
+
+----
+
+{{Short description|Israeli reptile education and conservation initiative}}
+{{Draft topics|west-asia}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''Reptiles of Israel''' (Hebrew: '''שומרים על זוחלי הארץ''', ''Shomrim al Zochalei Ha'Aretz'') is an Israeli reptile education and conservation initiative founded in 2016 by snake catcher and educator '''Avi Zobel'''. The initiative focuses on making information about reptiles accessible to the public, reducing misconceptions and fear of snakes, and encouraging the protection of reptiles and amphibians.<ref name="Ynet2018">{{cite news
+ |title=הנחש של ישראל: הצפע המצוי
+ |url=https://www.ynet.co.il/environment-science/article/5385969
+ |work=Ynet
+ |date=2 November 2018
+ |language=he
+ |access-date=17 October 2026
+}}</ref>
+
+The initiative uses and promotes citizen science by encouraging members of the public to document and report reptile observations. Photographs, observations and reports are used to collect and share information on species distribution, seasonality and encounters between reptiles and people.<ref name="Haipo2026">{{cite news
+ |title=173 Snake Captures in Haifa • The Most Prominent Species in the City
+ |url=https://haipo.co.il/en/item/649311/
+ |work=Haipo
+ |date=11 October 2026
+ |access-date=17 October 2026
+}}</ref>
+
+== National snake campaign ==
+
+In 2018, Reptiles of Israel initiated a campaign to select a national snake of Israel. The campaign involved Israeli nature and wildlife organisations and included a public vote through ''Ynet''.<ref name="Ynet2018" />
+
+The [[Daboia palaestinae|Palestine viper]] (''Daboia palaestinae'') received the largest number of votes and was selected as Israel's national snake.<ref name="Ynet2018" /> The campaign was also reported by the [[Jewish Telegraphic Agency]], which credited Zobel with initiating it.<ref name="JTA2018">{{cite news
+ |title=Palestine Viper declared Israel's national snake
+ |url=https://www.jta.org/2018/11/02/israel/israel-claims-palestine-viper-national-snake
+ |work=Jewish Telegraphic Agency
+ |date=2 November 2018
+ |access-date=17 October 2026
+}}</ref>
+
+The [[Israel Nature and Parks Authority]] identifies the Palestine viper as Israel's national snake and states that it has held the title since 2018.<ref name="INPA">{{cite web
+ |title=גאווה לאומית בטבע: הכירו את החיות הלאומיות של ישראל
+ |url=https://www.parks.org.il/new/national-animals
+ |publisher=Israel Nature and Parks Authority
+ |language=he
+ |access-date=17 October 2026
+}}</ref>
+
+== International Toad Day ==
+
+In 2026, Zobel founded '''International Toad Day''', observed on May 15. The initiative aims to raise awareness of toads and amphibians, address negative perceptions of them, and promote education about their ecological importance.<ref name="AmphiBios">{{cite web
+ |title=Building International Toad Day from Nothing
+ |url=https://amphibios.app/articles/building-international-toad-day
+ |work=AmphiBios
+ |publisher=Amphibian Survival Alliance
+ |year=2026
+ |access-date=17 October 2026
+}}</ref><ref name="Haipo2026" />
+
+In Israel, May 15 was included as Toad Day in the Ministry of Education's environmental calendar, together with educational information and activities concerning toads and amphibians.<ref name="MoE">{{cite web
+ |title=מאי – תאריכים ירוקים
+ |url=https://pop.education.gov.il/sustainability-education/green-calendar/may#pos_533770
+ |publisher=Israeli Ministry of Education
+ |language=he
+ |access-date=17 October 2026
+}}</ref>
+
+The National Natural History Collections of the Hebrew University of Jerusalem also marked International Toad Day in 2026. Its publication describes May 15 as International Toad Day and explains the initiative's aim of raising awareness of amphibians and toad conservation.<ref name="HUJI2026">{{cite web
+ |title=יום הקרפדה הבינלאומי (15 במאי)
+ |url=https://nnhc.huji.ac.il/news/%D7%99%D7%95%D7%9D-%D7%94%D7%A7%D7%A8%D7%A4%D7%93%D7%94-%D7%94%D7%91%D7%99%D7%A0%D7%9C%D7%90%D7%95%D7%9E%D7%99-15-%D7%91%D7%9E%D7%90%D7%99
+ |publisher=National Natural History Collections, Hebrew University of Jerusalem
+ |language=he
+ |access-date=17 October 2026
+}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+[[:Category:Reptile conservation]]

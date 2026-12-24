@@ -1,0 +1,49 @@
+{{AfC submission|d|ai|u=Red Winchester|ns=118|decliner=MSK|declinets=20261029181917|ts=20261022061929}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used DevRev's internal tool to help identify potential sources, understand Wikipedia policies, develop an article outline, and generate preliminary draft text. I was informed that Wikipedia's current guidance restricts the use of AI-generated or rewritten article content. I will not submit the AI-generated prose as article text and will independently review the original sources and write any proposed article content myself.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Red Winchester|Red Winchester]] ([[User talk:Red Winchester|talk]]) 06:19, 22 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Red Winchester|Red Winchester]] ([[User talk:Red Winchester|talk]]) 06:16, 22 October 2026 (UTC)}}
+
+----
+
+{{Short description|Indian-American technology entrepreneur}}
+{{Draft topics|biography|north-america|stem}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+'''Dheeraj Pandey''' is a technology executive who co-founded the software company [[Nutanix]] in 2009 and served as its chief executive until 2020.<sup>[1][2]</sup> He subsequently co-founded DevRev with Manoj Agarwal and became its chief executive.<sup>[3]</sup> He has also served on the board of [[Adobe Inc.]] since 2019.<sup>[4]</sup>
+
+== Education ==
+Dheeraj earned a bachelor's degree in computer science from the [[Indian Institute of Technology Kanpur]] and a master's degree in computer science from the [[University of Texas at Austin]].<sup>[5]</sup> IIT Kanpur gave him its Distinguished Alumnus Award in 2015.<sup>[6]</sup> UT Austin's College of Natural Sciences named him a Distinguished Alumnus in 2026.<sup>[7]</sup><ref>{{Cite web |last= |first= |date= |title= |url=}}</ref>
+
+== Career ==
+Before founding Nutanix, Dheeraj worked at Trilogy Software and [[Oracle Corporation]] and was vice president of engineering at Aster Data.<sup>[1][8]</sup>
+
+Dheeraj co-founded Nutanix in 2009. As its chief executive, he led the company through its initial public offering in 2016.<sup>[9]</sup> In August 2020, he announced plans to step down once a successor was appointed.<sup>[10]</sup> Rajiv Ramaswami succeeded him in December 2020.<sup>[2]</sup>Dheeraj and Agarwal co-founded DevRev in 2020. The company emerged publicly in July 2021.<sup>[3]</sup>
+
+== Board membership ==
+Adobe appointed Dheeraj to its board of directors in January 2019 and to its audit committee. Its 2026 proxy statement continued to list him as an audit committee member.<sup>[11][4]</sup>
+
+== Philanthropy ==
+In 2022, Dheeraj and Swapna Pandey gave $10 million to the University of Texas at Austin to support research combining computational oncology and machine learning.<sup>[12]</sup>
+
+== References ==
+
+# ↑Shah, Semil (August 16, 2012). “In the Studio,” Nutanix's Dheeraj Pandey is Making Computing and Storage Converge. ''TechCrunch''.
+# ↑Miller, Ron (December 9, 2020). Nutanix brings in former VMware exec as new CEO. ''TechCrunch''.
+# ↑Miller, Ron (July 14, 2021). Former Nutanix execs launch new startup with $50M seed round. ''TechCrunch''.
+# ↑Adobe Inc. (February 27, 2026). 2026 proxy statement. ''U.S. Securities and Exchange Commission''.
+# ↑Dheeraj Pandey. ''The University of Texas at Austin Department of Computer Science''.
+# ↑Distinguished Alumni Award past awardees. ''Indian Institute of Technology Kanpur''.
+# ↑Alumni & Friend Honors. ''University of Texas at Austin College of Natural Sciences''.
+# ↑Elias, Jennifer (June 8, 2017). Nutanix CEO Dheeraj Pandey: No one ever made history on their own. ''Silicon Valley Business Journal''.
+# ↑Kendall, Marisa (April 20, 2017). Meet the man behind 2016's biggest U.S. tech IPO. ''The Mercury News''.
+# ↑Yu, Johnny (August 28, 2020). Nutanix CEO plans to step down, search for successor begins. ''TechTarget''.
+# ↑Adobe Inc. (January 24, 2019). Current report, Form 8-K. ''U.S. Securities and Exchange Commission''.
+# ↑UT Researchers Aim to Change the Cancer Equation (May 18, 2022). ''University of Texas at Austin''.
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+
+{{DEFAULTSORT:Pandey, Dheeraj}}

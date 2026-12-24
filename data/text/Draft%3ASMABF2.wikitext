@@ -1,0 +1,61 @@
+{{AI-generated|date=December 2026}}
+{{AfC submission|d|ai|u=~2026-65215-48|ns=118|decliner=Sulfurboy|declinets=20261214224343|ts=20261214223350}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow AI usage such as you disclosed and is present in this draft. Please see [[WP:NOLLM]] . This draft will need to be fully re-written, not merely re-phrased, using your own words and citing sources that you check before it should be submitted again. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 22:43, 14 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Gemini to create a Wikipedia-styled article to tell viewers about the disease SMABF2 from ASCC1.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-65215-48|~2026-65215-48]] ([[User talk:~2026-65215-48|talk]]) 22:33, 14 December 2026 (UTC)}}
+
+----
+{{Short description|Autosomal recessive neuromuscular disorder}}
+{{Draft topics|medicine-and-health}}
+{{AfC topic|med}}
+
+{{Infobox medical condition
+| name              = Spinal muscular atrophy with congenital bone fractures 2
+| image             = Autosomal recessive - en.svg
+| caption           = SMABF2 is inherited in an autosomal recessive pattern.
+| synonyms          = SMABF2
+| specialty         = [[Medical genetics]], [[Neurology]]
+| symptoms          = [[Fetal hypokinesia]], [[hypotonia]], [[arthrogryposis multiplex congenita]], congenital [[bone fracture]]s, [[respiratory distress]]
+| onset             = Prenatal / Neonatal
+| causes            = [[Autosomal recessive]] mutations in ''[[ASCC1]]''
+| diagnostic_method = [[Genetic testing]] ([[whole exome sequencing]]), [[prenatal ultrasound]]
+| treatment         = [[Supportive care]] ([[mechanical ventilation]], [[feeding tube]], [[physical therapy]])
+| OMIM              = 616867
+}}
+
+'''Spinal muscular atrophy with congenital bone fractures 2''' ('''SMABF2''') is a rare, severe [[autosomal recessive]] [[neuromuscular disease|neuromuscular disorder]] characterized by prenatal onset of severe muscle weakness, multiple joint contractures, and congenital fractures of the long bones.<ref name="OMIM616867">{{cite web |title=Entry - #616867 - SPINAL MUSCULAR ATROPHY WITH CONGENITAL BONE FRACTURES 2; SMABF2 |url=https://omim.org |website=[[Online Mendelian Inheritance in Man]] (OMIM) |access-date=14 December 2026}}</ref> It is caused by [[biallelic]] [[pathogenic]] variants in the ''[[ASCC1]]'' gene.<ref name="Knierim2016">{{cite journal |last1=Knierim |first1=E |last2=Hirata |first2=H |last3=Wolf |first3=NI |last4=Morales-Gonzalez |first4=S |last5=Schottmann |first5=G |last6=Tanaka |first6=Y |last7=Rudnik-Schöneborn |first7=S |last8=Orgeur |first8=M |last9=Zerres |first9=K |last10=Vogt |first10=S |last11=van Riesen |first11=A |last12=Gill |first12=E |last13=Seifert |first13=F |last14=Zwermann |first14=A |last15=Lachmann |first15=R |last16=Stenzel |first16=W |last17=Schuelke |first17=M |title=Mutations in Subunits of the Activating Signal Cointegrator 1 Complex Are Associated with Prenatal Spinal Muscular Atrophy and Congenital Bone Fractures |journal=[[American Journal of Human Genetics]] |date=March 2016 |volume=98 |issue=3 |pages=473–489 |doi=10.1016/j.ajhg.2016.01.006 |pmid=26924529 |pmc=4800051}}</ref>
+
+== Signs and symptoms ==
+[[File:Medulla spinalis - Section - English.svg|thumb|right|240px|Cross-section of the [[spinal cord]] showing the anterior horn, where lower [[motor neuron]]s degenerate in spinal muscular atrophy.]]
+SMABF2 typically presents before birth and is identifiable on [[prenatal ultrasound]].<ref name="OMIM616867" /> Common clinical manifestations include:
+* '''Neuromuscular:''' Reduced or absent fetal movements ([[fetal akinesia|fetal hypokinesia]]), severe generalized [[hypotonia]] (low muscle tone), and muscle wasting ([[amyotrophy]]) caused by the degeneration of [[anterior horn cell]]s in the [[spinal cord]].<ref name="OMIM616867" /><ref name="Knierim2016" />
+* '''Skeletal:''' Congenital [[bone fracture]]s of the long bones (such as the [[femur]] and [[humerus]]) occurring ''[[in utero]]'' or at birth, alongside multiple congenital [[joint contracture]]s ([[arthrogryposis multiplex congenita]]).<ref name="OMIM616867" />
+* '''Respiratory and bulbar:''' Severe neonatal [[respiratory distress]] requiring [[mechanical ventilation]], weak cry, and feeding difficulties.<ref name="OMIM616867" /><ref name="Oliveira2017">{{cite journal |last1=Oliveira |first1=J |last2=Martins |first2=M |last3=Pinto Leite |first3=R |last4=Sousa |first4=M |last5=Santos |first5=R |title=The new neuromuscular disease related with defects in the ASC-1 complex: report of a second case confirms ASCC1 involvement |journal=[[Clinical Genetics]] |date=August 2017 |volume=92 |issue=2 |pages=234–235 |doi=10.1111/cge.12997 |pmid=28218388}}</ref>
+
+While the classic presentation is severe and often fatal in the [[neonatal]] period or early infancy due to [[respiratory failure]], milder or atypical [[phenotype]]s with fewer fractures and longer survival have been reported in medical literature.<ref name="OMIM616867" />
+
+== Genetics ==
+[[File:Chromosome 10.svg|thumb|upright=0.65|Ideogram of human [[chromosome 10]]; the ''ASCC1'' gene is located on the long arm at 10q22.1.]]
+SMABF2 is inherited in an [[autosomal recessive]] manner, meaning an affected individual inherits two mutated copies of the ''[[ASCC1]]'' gene—one from each parent.<ref name="OMIM616867" /> Parents who carry a single mutated copy are typically [[asymptomatic]] [[genetic carrier|carriers]].
+
+The ''ASCC1'' gene (activating signal cointegrator 1 complex subunit 1) is located on [[chromosome 10]] (10q22.1).<ref name="OMIM616867" /> It encodes a subunit of the ASC-1 [[coactivator (genetics)|transcriptional coactivator]] complex, which plays a role in [[regulation of gene expression|gene expression regulation]], [[RNA processing]], and [[DNA repair|DNA damage repair]].<ref name="Knierim2016" /><ref name="Giuffrida2020">{{cite journal |last1=Giuffrida |first1=MG |last2=Mastromoro |first2=G |last3=Guadagnolo |first3=D |last4=Truglio |first4=M |last5=Fabbretti |first5=M |last6=Bernardini |first6=L |last7=Pizzuti |first7=A |title=Novel compound heterozygous pathogenic variants in ASCC1 in a Chinese patient with spinal muscular atrophy with congenital bone fractures 2 |journal=[[Molecular Genetics & Genomic Medicine]] |date=July 2020 |volume=8 |issue=7 |doi=10.1002/mgg3.1274 |doi-access=free |pmc=7216800}}</ref>
+Loss of functional ASCC1 protein impairs the survival and development of [[motor neuron]]s ''in utero'', leading to severe fetal immobility.<ref name="Knierim2016" /> In turn, the lack of mechanical stress from fetal movement contributes to fragile bones and congenital fractures.
+
+== Diagnosis ==
+Diagnosis is typically suspected based on prenatal ultrasound findings (such as [[polyhydramnios]], reduced fetal movement, arthrogryposis, and long-bone fractures) or clinical examination at birth.<ref name="OMIM616867" /><ref name="Stavropoulos2022">{{cite journal |last1=Stavropoulos |first1=DJ |last2=Shuman |first2=C |title=Spinal muscular atrophy with congenital bone fractures 2 caused by a rare loss-of-function ASCC1 gene mutation in two Bulgarian Roma patients |journal=[[Clinical Genetics]] |date=July 2022 |volume=102 |issue=1 |pages=78–79 |doi=10.1111/cge.14130 |pmid=35338657}}</ref> Confirmation relies on [[molecular diagnostics|molecular genetic testing]]—such as [[whole exome sequencing]], [[whole genome sequencing]], or targeted neuromuscular [[gene panel]]s—to identify [[homozygous]] or [[compound heterozygous]] variants in ''ASCC1''.<ref name="Knierim2016" /><ref name="Giuffrida2020" /> [[Electromyography]] (EMG) and [[muscle biopsy]] may demonstrate neurogenic atrophy consistent with [[spinal muscular atrophy]].<ref name="Knierim2016" />
+
+== Management ==
+There is currently no curative treatment for SMABF2. Management is [[supportive care|supportive]] and multidisciplinary, focusing on:
+* '''Respiratory support:''' [[Non-invasive ventilation]] or [[mechanical ventilation]] for [[respiratory insufficiency]].
+* '''Nutritional support:''' [[Nasogastric intubation|Nasogastric tube]] feeding or [[gastrostomy]] to manage [[dysphagia]] and prevent [[pulmonary aspiration|aspiration]].
+* '''Orthopedic care:''' Gentle handling to prevent further fractures, [[splint (medicine)|splinting]], and [[physical therapy]] to manage contractures.
+
+== See also ==
+* [[Spinal muscular atrophy]]
+* [[Spinal muscular atrophy with congenital bone fractures 1]] (SMABF1)
+* [[Arthrogryposis multiplex congenita]]
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+== References ==
+{{reflist}}

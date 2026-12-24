@@ -1,0 +1,100 @@
+{{Short description|Israeli cybersecurity researcher and executive}}
+{{Draft topics|internet-culture|software|technology}}
+{{AfC topic|blp}}
+{{AfC submission|||ts=20261104082951|u=~2026-58583-52|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Cursor’s AI assistant extensively while preparing the draft. It researched and organized sources, generated and rewrote much of the article prose, formatted citations, and helped troubleshoot MediaWiki reference errors. I subsequently edited the text manually, but the underlying structure and substantial portions originated from AI. This went beyond basic copyediting. The transcript is stored locally in Cursor rather than at a public URL. I can provide relevant excerpts or an export if required.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-58583-52|~2026-58583-52]] ([[User talk:~2026-58583-52|talk]]) 08:29, 4 November 2026 (UTC)}}
+{{AfC submission|d|ai|u=Inaor|ns=118|decliner=MSK|declinets=20261020211633|ts=20261019111755}} <!-- Do not remove this line! -->
+
+{{Use dmy dates|date=October 2026}}
+
+{{Infobox person
+| name = Ido Naor
+| native_name = עידו נאור
+| native_name_lang = he
+| image  = Ido_Naor.png
+| caption = Naor in 2026
+| birth_place = [[Kabri]], Israel
+| alma_mater = [[College of Management Academic Studies]]
+| occupation = Cybersecurity researcher, executive, author
+| organization = Security Joes
+| notable_works = ''Standard Hacker''
+}}
+
+'''Ido Naor''' ({{langx|he|עידו נאור}}) is an Israeli cybersecurity researcher, executive and author. He is the co-founder and chief executive officer of Security Joes, a cybersecurity company.<ref name="thn-winsxs">{{cite news |last=Lakshmanan |first=Ravie |date=1 January 2024 |title=New Variant of DLL Search Order Hijacking Bypasses Windows 10 and 11 Protections |url=https://thehackernews.com/2024/01/new-variant-of-dll-search-order.html |work=The Hacker News |access-date=28 October 2026}}</ref> He previously worked in [[Kaspersky Lab]]'s Global Research and Analysis Team and co-founded VirusBay, a platform for sharing and discussing malware samples.<ref name="atm-toi2">{{cite news |last=Shamah |first=David |date=29 February 2016 |title=Zombies and mules: The inside story of the first-ever shekel bank hack |url=https://www.timesofisrael.com/zombies-and-mules-the-inside-story-of-the-first-ever-shekel-bank-hack/ |work=The Times of Israel |access-date=28 October 2026}}</ref><ref name="virusbay2">{{cite news |last=Abrams |first=Lawrence |date=27 March 2018 |title=VirusBay Aims To Make Malware Analysis More Social |url=https://www.bleepingcomputer.com/news/security/virusbay-aims-to-make-malware-analysis-more-social/ |work=BleepingComputer |access-date=28 October 2026}}</ref> His research has included banking malware, web applications and industrial control software. He is the author of the Hebrew-language autobiography ''Standard Hacker''.<ref name="evrit2">{{cite web |title=האקר סטנדרטי |trans-title=Standard Hacker |url=https://www.e-vrit.co.il/product/19918/%D7%94%D7%90%D7%A7%D7%A8-%D7%A1%D7%98%D7%A0%D7%93%D7%A8%D7%98%D7%99 |website=e-vrit |language=he |access-date=28 October 2026}}</ref>
+
+== Early life and education ==
+Naor was born in [[Kabri]] and raised in [[Afula]]. He served in [[Unit 504]] of the [[Israel Defense Forces]].<ref name="evrit2" /> He graduated in computer science from the [[College of Management Academic Studies]], where he later lectured on cybersecurity.<ref name="colman2">{{cite web |title=מה אתם באמת יודעים על האקרים? הצצה לחייו של האקר |trans-title=What do you really know about hackers? A glimpse into a hacker's life |url=https://www.colman.ac.il/blogs/computer-science/hackers-life/ |website=College of Management Academic Studies |language=he |access-date=28 October 2026}}</ref>
+
+== Career ==
+=== Early cybersecurity work ===
+In July 2011, Naor published "Medical Hazardous Implants", an article about the security of implantable medical devices, in the Israeli cybersecurity magazine ''Digital Whisper''.<ref name="digitalwhisper2011">{{cite journal |last=Naor |first=Ido |date=July 2011 |title=Medical Hazardous Implants |url=https://www.digitalwhisper.co.il/files/Zines/0x16/DigitalWhisper22.pdf |journal=Digital Whisper |issue=22 |pages=58–62 |language=he |access-date=28 October 2026}}</ref> His earlier employers included [[Cisco]] and McAfee Labs.<ref name="confidence2024">{{cite web |title=Program committee |url=https://2024.confidence-conference.org/program-committee/ |website=CONFidence 2024 |access-date=28 October 2026}}</ref>
+
+=== Kaspersky ===
+At Kaspersky, Naor worked in the Global Research and Analysis Team (GReAT), holding positions as a senior security researcher and a principal security researcher.<ref name="grabit2015">{{cite news |last=Higgins |first=Kelly Jackson |date=28 May 2015 |title=Small-to Mid-sized Organizations Targeted By 'Grabit' Cyberspies |url=https://www.darkreading.com/endpoint-security/small-to-mid-sized-organizations-targeted-by-grabit-cyberspies |work=Dark Reading |access-date=28 October 2026}}</ref><ref name="rsa-naor">{{cite web |title=Ido Naor |url=https://www.rsaconference.com/experts/ido-naor |website=RSA Conference |access-date=28 October 2026}}</ref> In 2015, he investigated Grabit, a cyberespionage campaign targeting small and medium-sized organizations.
+
+In July 2015, Naor published a report about a LinkedIn vulnerability involving comments submitted through its mobile application and the email notifications generated from them. The report described how the flaw could assist phishing attacks. Kaspersky gave an earlier responsible disclosure notification to LinkedIn in November 2014, and LinkedIn fixed the issue before publication.<ref name="linkedin2015">{{cite web |last=Naor |first=Ido |date=23 July 2015 |title=Kaspersky researchers warns Linkedin from potential spear phishing |url=https://securelist.com/kaspersky-researchers-warns-linkedin-from-potential-spear-phishing/71555/ |website=Securelist |publisher=Kaspersky |access-date=28 October 2026}}</ref> Naor also served as a mentor in Kaspersky's 2015 Security Startup Challenge, whose final was held at the [[Massachusetts Institute of Technology]].<ref name="startupchallenge2015">{{cite web |last=Naor |first=Ido |date=31 August 2015 |title=Taking A Break From Research To Accelerate Startups: SSC 2015 |url=https://securelist.com/taking-a-break-from-research-to-accelerate-startups-ssc-2015/72017/ |website=Securelist |publisher=Kaspersky |access-date=28 October 2026}}</ref>
+
+Naor led Kaspersky's investigation of ATM-Zombie, a banking-malware operation targeting customers of Israeli banks. The attackers used phishing to obtain banking credentials and recruited intermediaries to collect cash from automated teller machines. The investigation was reported publicly in February 2016.<ref name="atm-toi2" />
+
+In June 2016, Naor investigated a malware campaign that spread through Facebook notifications. Kaspersky reported almost 10,000 attempted infections over 48 hours.<ref name="facebook2016">{{cite web |last=Naor |first=Ido |date=30 June 2016 |title=Facebook malware: tag me if you can |url=https://securelist.com/facebook-malware-tag-me-if-you-can/75237/ |website=Securelist |publisher=Kaspersky |access-date=28 October 2026}}</ref> Naor and Dani Goland presented their investigation at the CODE BLUE security conference in Tokyo in October 2016.<ref name="codeblue2016">{{cite web |title=Speakers: Facebook Malware: Tag Me If You Can |url=https://archive.codeblue.jp/2016/en/contents/speakers.html |website=CODE BLUE 2016 |access-date=28 October 2026}}</ref>
+
+In February 2017, Naor and IDF C4I published "Breaking the Weakest Link of the Strongest Chain", a report on a mobile espionage operation against Israeli soldiers. The research described social engineering and malicious Android applications used to compromise devices belonging to more than 100 servicemen.<ref name="weakestlink2017">{{cite web |author1=IDF C4I |author2=Ido Naor |date=16 February 2017 |title=Breaking The Weakest Link Of The Strongest Chain |url=https://securelist.com/breaking-the-weakest-link-of-the-strongest-chain/77562/ |website=Securelist |publisher=Kaspersky |access-date=28 October 2026}}</ref>
+
+Later in 2017, Naor investigated a flaw in [[Instagram]]'s application programming interface that exposed users' email addresses and telephone numbers. He reported the issue to Instagram and examined the sale of information obtained through it. Instagram patched the vulnerability.<ref name="calcalist-instagram2">{{cite news |author=יואב סטולר |date=3 September 2017 |title=בין קורבנות הפריצה לאינסטגרם: בר רפאלי וגל גדות |trans-title=Among the victims of the Instagram breach: Bar Refaeli and Gal Gadot |url=https://www.calcalist.co.il/local/articles/0,7340,L-3720368,00.html |work=Calcalist |language=he |access-date=28 October 2026}}</ref><ref name="securityweek-instagram2">{{cite news |last=Kovacs |first=Eduard |date=5 September 2017 |title=Hackers Sell Celebrity Info Obtained in Instagram Hack |url=https://www.securityweek.com/hackers-sell-celebrity-info-obtained-instagram-hack/ |work=SecurityWeek |access-date=28 October 2026}}</ref>
+
+Naor and researcher Amihai Neiderman also investigated vulnerabilities in Orpak's SiteOmat software, which is used to manage fuel stations. Their research, reported publicly in 2018, described flaws that could allow remote attackers to change fuel prices or disrupt station operations.<ref name="securelist-siteomat">{{cite web |last=Naor |first=Ido |date=7 February 2018 |title=Gas is too expensive? Let's make it cheap! |url=https://securelist.com/expensive-gas/83542/ |website=Securelist |publisher=Kaspersky Lab |access-date=28 October 2026}}</ref><ref name="securityweek-siteomat2">{{cite news |last=Kovacs |first=Eduard |date=7 February 2018 |title=Automation Software Flaws Expose Gas Stations to Hacker Attacks |url=https://www.securityweek.com/automation-software-flaws-expose-gas-stations-hacker-attacks/ |work=SecurityWeek |access-date=28 October 2026}}</ref> A May 2019 advisory from the United States [[Cybersecurity and Infrastructure Security Agency]] credited both researchers with reporting the vulnerabilities.<ref name="cisa2">{{cite web |title=Orpak SiteOmat (ICSA-19-122-01) |date=2 May 2019 |url=https://raw.githubusercontent.com/cisagov/CSAF/develop/csaf_files/OT/white/2019/icsa-19-122-01.json |format=JSON |publisher=Cybersecurity and Infrastructure Security Agency |access-date=28 October 2026}}</ref>
+
+=== VirusBay ===
+Naor and Dani Goland launched VirusBay in November 2017 as a community for malware researchers. The platform allowed members to upload and request malware samples and discuss their analysis. By March 2018, it had more than 1,000 beta testers.<ref name="virusbay2" />
+
+At [[Black Hat Briefings|Black Hat USA]] in 2018, Naor and Goland presented "Dissecting Non-Malicious Artifacts: One IP at a Time", research on sensitive information exposed through uploads to public malware-analysis services.<ref name="blackhat2018">{{cite web |title=Dissecting Non-Malicious Artifacts: One IP at a Time |url=https://blackhat.com/us-18/briefings.html |website=Black Hat USA 2018 |access-date=28 October 2026}}</ref>
+
+=== Security Joes ===
+Naor co-founded Security Joes and became its chief executive officer.<ref name="thn-winsxs" /> The company was incorporated in Israel on 15 May 2019.<ref name="checkid-security-joes">{{cite web |title=SECURITY JOES LTD – 516024460 |url=https://en.checkid.co.il/company/SECURITY+JOES+LTD-epa3VeQ-516024460 |website=CheckID |access-date=28 October 2026}}</ref>
+
+Following the 2020 breach of the Israeli insurer Shirbit, Naor wrote that he contacted Black Shadow, the group claiming responsibility, through [[Telegram (software)|Telegram]] to ask about its motives.<ref name="colman2" /> In contemporaneous comments to ''Israel Hayom'', he discussed the exposed information and predicted a ransom demand.<ref name="jns-shirbit">{{cite news |date=2 December 2020 |title=Major Israeli insurance firm hacked; prominent clientele information compromised |url=https://www.jns.org/israel-news/major-israeli-insurance-firm-hacked-prominent-clientele-info-compromised |work=Jewish News Syndicate |agency=Israel Hayom |access-date=28 October 2026}}</ref> Later that month, he described attacks on Shirbit, Intel and Amital as evidence of a deliberate campaign against Israeli organizations.<ref name="jns-iai">{{cite news |date=21 December 2020 |title=Iranian hacker group claims to have penetrated IAI subsidiary |url=https://www.jns.org/israel-news/iranian-hacker-group-claims-to-have-penetrated-iai-subsidiary |work=Jewish News Syndicate |agency=Israel Hayom |access-date=28 October 2026}}</ref>
+
+In 2021, Security Joes and Profero reported on ransomware attacks against gaming companies that they associated with APT27.<ref name="ctech-apt273">{{cite news |author=CTech |date=4 January 2021 |title=State-sponsored Chinese hackers turning to financially motivated attacks, Israeli researchers find |url=https://www.calcalistech.com/ctech/articles/0,7340,L-3885637,00.html |work=CTech |publisher=Calcalist |access-date=28 October 2026}}</ref> The companies also examined an Ever101 ransomware incident, recovering tools used by the attackers and tracing a ransom payment.<ref name="bleep-ever101">{{cite news |last=Abrams |first=Lawrence |date=22 June 2021 |title=Mysterious ransomware payment traced to a sensual massage site |url=https://www.bleepingcomputer.com/news/security/mysterious-ransomware-payment-traced-to-a-sensual-massage-site/ |work=BleepingComputer |access-date=28 October 2026}}</ref>[[File:Ido_Naor_at_CyberWeek_2023.webp|thumb|437x437px|Naor speaking at Tel Aviv University's Cyber Week in 2023]]
+
+In March 2022, Naor and Felipe Duarte reported on an intrusion involving Sockbot, a modified version of the Ligolo reverse-tunnelling tool. Their report examined how the attackers used stolen credentials and adapted existing software to move through the victim's network.<ref name="thn-sockbot">{{cite news |last=Lakshmanan |first=Ravie |date=14 March 2022 |title=Russian Ransomware Gang Retool Custom Hacking Tools of Other APT Groups |url=https://thehackernews.com/2022/03/russian-ransomware-gang-retool-custom.html |work=The Hacker News |access-date=28 October 2026}}</ref>
+
+In February 2023, Naor discussed Security Joes' investigation of Ice Breaker, a campaign that targeted gaming and gambling businesses through social engineering of customer-support staff, in an interview with ''Gaming Eminence''.<ref name="icebreaker-interview">{{cite news |last=Jones |first=Kevin |date=4 February 2023 |title="Ice Breaker" Cyber Attack Campaign Uncovered, Raising Concerns in the Gaming and Gambling Sectors. |url=https://www.gamingeminence.com/post/ice-breaker-cyber-attack-campaign-uncovered-raising-concerns-in-the-gaming-and-gambling-sectors |work=Gaming Eminence |access-date=28 October 2026}}</ref><ref name="bleep-icebreaker">{{cite news |last=Toulas |first=Bill |date=1 February 2023 |title=Hackers use new IceBreaker malware to breach gaming companies |url=https://www.bleepingcomputer.com/news/security/hackers-use-new-icebreaker-malware-to-breach-gaming-companies/ |access-date=28 October 2026|work=BleepingComputer}}</ref>
+
+In June 2023, Naor, Thiago Peixoto and Felipe Duarte reported research on a Windows process-injection technique called Mockingjay. The research examined the use of existing writable and executable memory regions to run code, and its implications for security monitoring.<ref name="thn-mockingjay">{{cite news |last=Lakshmanan |first=Ravie |date=27 June 2023 |title=New Mockingjay Process Injection Technique Could Let Malware Evade Detection |url=https://thehackernews.com/2023/06/new-mockingjay-process-injection.html |work=The Hacker News |access-date=28 October 2026}}</ref>
+
+The company's other research in 2023 included Raspberry Robin infections targeting European financial and insurance organizations,<ref name="thn-raspberry">{{cite news |last=Lakshmanan |first=Ravie |date=3 January 2023 |title=Raspberry Robin Worm Evolves to Attack Financial and Insurance Sectors in Europe |url=https://thehackernews.com/2023/01/raspberry-robin-worm-evolves-to-attack.html |work=The Hacker News |access-date=28 October 2026}}</ref> attacks exploiting the MinIO storage platform,<ref name="bleep-minio">{{cite news |last=Toulas |first=Bill |date=4 September 2023 |title=Hackers exploit MinIO storage system to breach corporate networks |url=https://www.bleepingcomputer.com/news/security/hackers-exploit-minio-storage-system-to-breach-corporate-networks/ |access-date=28 October 2026|work=BleepingComputer}}</ref> and BiBi-Linux, destructive malware found during an incident at an Israeli organization.<ref name="bleep-bibi3">{{cite news |last=Gatlan |first=Sergiu |date=30 October 2023 |title=New BiBi-Linux wiper malware targets Israeli orgs in destructive attacks |url=https://www.bleepingcomputer.com/news/security/new-bibi-linux-wiper-malware-targets-israeli-orgs-in-destructive-attacks/ |work=BleepingComputer |access-date=28 October 2026}}</ref>
+
+In January 2024, Naor described Security Joes' research into a method of DLL search-order hijacking involving executables in the Windows WinSxS directory.<ref name="thn-winsxs" />
+
+In July 2026, [[n8n]] credited Naor with reporting a vulnerability that could allow users with workflow-editing permissions to escape its expression sandbox and execute commands on the host system. The issue was patched that month.<ref name="n8n-advisory">{{cite web |date=22 July 2026 |title=Expression sandbox escape via arrow-function bodies enabling command execution |url=https://github.com/n8n-io/n8n/security/advisories/GHSA-gv7g-jm28-cr3m |website=GitHub |publisher=n8n |access-date=28 October 2026}}</ref><ref name="thn-n8n">{{cite news |last=Khandelwal |first=Swati |date=27 July 2026 |title=n8n Sandbox Escape Lets Workflow Editors Run OS Commands as the n8n Process |url=https://thehackernews.com/2026/07/n8n-sandbox-escape-lets-workflow.html |work=The Hacker News |access-date=28 October 2026}}</ref>
+
+
+== Writing and media ==
+[[File:Ido_Naor_receiving_his_Kyokushin_Black_Belt,_with_his_daughter_Ophir_hugging_him.png|thumb|Naor receiving his first-dan black belt in December 2018]]
+Naor wrote ''Standard Hacker'' ({{langx|he|האקר סטנדרטי}}), a Hebrew-language autobiographical book about his background and work in cybersecurity, published by Segol in December 2020.<ref name="evrit2" />
+
+On 27 January 2021, the Israeli television network [[Channel 12 (Israel)|Keshet 12]] featured Naor in episode 16 of its ''Private Lesson'' series, discussing hacking and his work.<ref name="mako2">{{cite web |date=27 January 2021 |title=שיעור פרטי, פרק 16: עידו נאור |trans-title=Private Lesson, episode 16: Ido Naor |url=https://www.mako.co.il/mako-vod-keshet/private_lesson-s1/VOD-fbf98a35231f081027.htm |website=Mako |language=he |access-date=28 October 2026}}</ref>
+
+== Personal life ==
+Naor has three daughters. He practises martial arts and holds a first-dan black belt in [[Kyokushin]] Karate.
+
+{{clear}}
+
+== References ==
+{{reflist}}
+
+== External links ==
+
+[https://idonaor.blogspot.com/ Personal security blog]
+
+[https://securelist.com/author/idonoar/ Ido Naor at Securelist]
+
+{{Draft categories|
+[[Category people]]
+[[Category computer specialists]]
+[[Category security specialists]]
+[[Category chief executives]]
+[[Category technology company founders]]
+[[Category from Afula]]
+[[Category of Management Academic Studies alumni]]
+}}

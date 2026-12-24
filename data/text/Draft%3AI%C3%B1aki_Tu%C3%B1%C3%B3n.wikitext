@@ -1,0 +1,116 @@
+{{Short description|Spanish theoretical chemist}}
+{{AfC topic|blp}}
+{{AfC submission|||ts=20261125140625|u=ReviewerTwo|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Grammar fixes</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:ReviewerTwo|ReviewerTwo]] ([[User talk:ReviewerTwo|talk]]) 14:06, 25 November 2026 (UTC)}}
+{{AfC submission|d|ai|u=ReviewerTwo|ns=118|decliner=Athanelar|declinets=20261121125814|ts=20261114113514}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=ReviewerTwo|ns=118|decliner=MSK|declinets=20261112230714|small=yes|ts=20261105140510}} <!-- Do not remove this line! -->
+{{AfC submission|d|bio|u=ReviewerTwo|ns=118|decliner=WeirdNAnnoyed|declinets=20261104221634|small=yes|ts=20261024102821}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=As an academic, you should well know that a surface-level rewrite does not solve underlying problems in a text. You claim to have "rewritten" the AI generated text, but this "rewrite" amounts to things like changing {{tq|His research focuses on computer simulation of chemical reactions...}} to {{tq|His research interests are focused on the computational study of chemical processes...}} You need to '''remove all the AI generated text and start from scratch''', not merely pass over it with a thesaurus. [[User:Athanelar|Athanelar]] ([[User talk:Athanelar|talk]]) 12:58, 21 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Update: the earlier editing by Claude included rewording for style. After the decline I rephrased the text myself. I used Claude Code with Opus 5.5 to check grammar and to check that the references are correct.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:ReviewerTwo|ReviewerTwo]] ([[User talk:ReviewerTwo|talk]]) 11:35, 14 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude Opus 5.5 (Anthropic) to help edit the text, to fact-check and to find and format references. I checked all statements against the cited sources myself.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:ReviewerTwo|ReviewerTwo]] ([[User talk:ReviewerTwo|talk]]) 14:05, 5 November 2026 (UTC)}}
+
+{{AfC comment|1=Fails [[WP:NPROF]], since most sources are connected to the subject.  The few exceptions are either passing mentions (insufficient for notability), unreliable, or on other topics. [[User:WeirdNAnnoyed|WeirdNAnnoyed]] ([[User talk:WeirdNAnnoyed|talk]]) 22:16, 4 November 2026 (UTC)}}
+
+----
+
+{{Draft topics|chemistry}}
+
+{{Infobox scientist
+| name              = Iñaki Tuñón
+| image             = Iñaki Tuñón.jpg
+| caption           = Tuñón in 2026
+| birth_name        = Ignacio Nilo Tuñón García de Vicuña
+| fields            = [[Theoretical chemistry]], [[computational chemistry]]
+| workplaces        = [[University of Valencia]]
+| education         = [[University of Valencia]] (Licenciatura, 1989; PhD, 1993)
+| thesis_title      = Estudio de los efectos del medio sobre sistemas de interés químico: aplicación de modelos de cavidad
+| thesis_year       = 1993
+| doctoral_advisor  = Estanislao Silla
+| academic_advisors = [[Jean-Louis Rivail]]
+| known_for         = GEPOL molecular surface algorithm; [[QM/MM]] simulation of [[enzyme catalysis]]
+| website           = {{URL|https://www.tunonlab.com}}
+}}
+
+'''Ignacio Nilo "Iñaki" Tuñón García de Vicuña''' is a Spanish theoretical chemist and professor of [[physical chemistry]] at the [[University of Valencia]].<ref name="uvprofile" /> His research is dedicated to the studies of environment effects in chemical reactivity by means of [[QM/MM|hybrid quantum mechanics/molecular mechanics]] (QM/MM) simulations, with a focus on [[enzyme catalysis]].<ref name="uvprofile" /><ref name="abb2015" />
+
+== Education ==
+Tuñón graduated in chemistry from the University of Valencia in 1989 and completed his doctorate there in 1993 under the supervision of Estanislao Silla. His thesis was dedicated to the description of solute cavities in continuum solvation models.<ref name="uvprofile" /><ref name="tunonbio" />
+
+== Career ==
+With a fellowship from the Spanish Ministry of Education, he joined [[Jean-Louis Rivail]]'s laboratory at the [[University of Nancy]] in France as a postdoctoral researcher. With Rivail and Manuel F. Ruiz-López he worked on the implementation of one of the early QM/MM codes.<ref name="uvprofile" /><ref name="tunonbio" /> The Nancy team used this approach to model a water molecule in liquid water at the DFT/MM level.<ref name="dftmm1996" />
+
+After returning to Valencia, Tuñón became ''profesor titular'' (associate professor) in 2000 and ''catedrático'' (full professor) in 2010. He held visiting professorships at Nancy, the [[École normale supérieure (Paris)|École normale supérieure]] in Paris and the [[University of Talca]] in Chile,<ref name="uvprofile" /> and in 2019 he served as the president of the [[Royal Spanish Society of Chemistry]]'s computational chemistry group.<ref name="anales2019" />
+
+== Research ==
+Together with Silla and Juan Luis Pascual-Ahuir, Tuñón worked on GEPOL, an algorithm for calculating molecular surfaces. In [[implicit solvation|continuum solvation models]], these surfaces delimit the cavity occupied by the solute.<ref name="gepol2" /><ref name="gepol3" /> The documentation for [[Gaussian (software)|Gaussian]] cites their 1994 surface algorithm among the sources for the program's default [[polarizable continuum model]].<ref name="gaussian" /> The 1994 paper on the solvent-excluding surface was his most cited publication with over 900 citations (November 2026).<ref name="openalex" /><ref name="openalexauthor" />
+
+From the late 1990s Tuñón, Vicent Moliner and colleagues started to apply QM/MM free energy calculations to study enzymatic reaction mechanisms.<ref name="cm2001" /><ref name="csr2004" /> In 2006 Tuñón, Maite Roca, Moliner and [[James T. Hynes]] applied Grote–Hynes theory to [[catechol-O-methyltransferase]] to estimate how much the coupling with protein motions slows down the chemical step.<ref name="comt2006" /> In a later 2013 study of [[haloalkane dehalogenase]] (DhlA), the group calculated a free energy surface of the catalysed reaction with two coordinates, one for the chemical step and one for the response of its surroundings. They found that equilibrium fluctuations of the protein were enough to account for the flexibility required for DhlA catalysis.<ref name="natchem2013" /> In 2015 Tuñón reviewed the evidence for dynamical effects on enzyme reaction rates with Damien Laage and Hynes.<ref name="abb2015" /> Tuñón and Moliner co-edited ''Simulating Enzyme Reactivity'', published by the [[Royal Society of Chemistry]] in 2016.<ref name="rscbook" /> A 2017 study of hydride transfer in human [[dihydrofolate reductase]] directly estimated the limits of [[transition state theory]] (TST) applied to enzymatic catalysis. It was found that, once the optimal reaction coordinate is used, the residual TST error is smaller in the enzyme than for the reaction in water.<ref name="tst2017" />
+
+In 2020 Tuñón's group began studying how the [[3C-like protease|SARS-CoV-2 main protease]] works and how its activity can be inhibited.<ref name="mpro2020" /> The project was funded by COVID-19 donations administered by the [[Generalitat Valenciana]].<ref name="eldiario2021" /> The group also modelled FAST-[[PETase]], an enzyme that breaks down plastic.<ref name="petase" />
+
+The current work of Tuñón includes the application of [[Machine-learned_interatomic_potential|machine-learned interatomic potentials]] to condensed-phase reactivity<ref name="mlp2026" /> and the study of enzymatic nucleoside triphosphate hydrolysis, with the goal of understanding how the released energy is then used to perform useful work by [[molecular motor|biomolecular machines]].<ref name="tunonlab" /><ref name="mlp2026" /> The work includes studies of GTP hydrolysis in [[Transforming protein RhoA|RhoA]]<ref name="rhoa2025" /> and of the NS3 [[helicase]] of [[Zika virus]].<ref name="zika2026" />
+
+== Awards ==
+* Second national award for the chemistry degree (1989)<ref name="uvprofile" />
+* Extraordinary doctorate award, University of Valencia (1993)<ref name="uvprofile" />
+* Expoquimia research award (2008, with co-authors)<ref name="uvprofile" />
+* HPCwire Readers' Choice Awards for simulations of [[nirmatrelvir]], the SARS-CoV-2 protease inhibitor in Paxlovid (2022, with his group and [[Barcelona Supercomputing Center]])<ref name="uvaward2022" /><ref name="hpcwire2022" />
+
+== Selected publications ==
+=== Books ===
+* {{cite book |last1=Tuñón |first1=Iñaki |last2=Silla |first2=Estanislao |title=Química molecular estadística |publisher=Síntesis |location=Madrid |year=2008 |isbn=978-84-9756-589-9}}
+* {{cite book |editor1-last=Tuñón |editor1-first=Iñaki |editor2-last=Moliner |editor2-first=Vicent |title=Simulating Enzyme Reactivity: Computational Methods in Enzyme Catalysis |series=RSC Theoretical and Computational Chemistry Series |volume=9 |publisher=[[Royal Society of Chemistry]] |year=2016 |isbn=978-1-78262-429-5 |doi=10.1039/9781782626831}}
+
+=== Articles ===
+* {{cite journal |last1=Pascual-Ahuir |first1=J. L. |last2=Silla |first2=E. |last3=Tuñón |first3=I. |title=GEPOL: An improved description of molecular surfaces. III. A new algorithm for the computation of a solvent-excluding surface |journal=Journal of Computational Chemistry |year=1994 |volume=15 |issue=10 |pages=1127–1138 |doi=10.1002/jcc.540151009 |bibcode=1994JCoCh..15.1127P }}
+* {{cite journal |last1=Martí |first1=Sergio |last2=Roca |first2=Maite |last3=Andrés |first3=Juan |last4=Moliner |first4=Vicent |last5=Silla |first5=Estanislao |last6=Tuñón |first6=Iñaki |last7=Bertrán |first7=Juan |title=Theoretical insights in enzyme catalysis |journal=Chem. Soc. Rev. |year=2004 |volume=33 |issue=2 |pages=98–107 |doi=10.1039/b301875j |pmid=14767505 }}
+* {{cite journal |last1=García-Meseguer |first1=Rafael |last2=Martí |first2=Sergio |last3=Ruiz-Pernía |first3=J. Javier |last4=Moliner |first4=Vicent |last5=Tuñón |first5=Iñaki |title=Studying the role of protein dynamics in an SN2 enzyme reaction using free-energy surfaces and solvent coordinates |journal=Nature Chemistry |year=2013 |volume=5 |issue=7 |pages=566–571 |doi=10.1038/nchem.1660 |pmid=23787745 |bibcode=2013NatCh...5..566G |hdl=10234/114500 }}
+* {{cite journal |last1=Ramos-Guzmán |first1=Carlos A. |last2=Ruiz-Pernía |first2=J. Javier |last3=Tuñón |first3=Iñaki |title=Unraveling the SARS-CoV-2 Main Protease Mechanism Using Multiscale Methods |journal=ACS Catalysis |year=2020 |volume=10 |issue=21 |pages=12544–12554 |doi=10.1021/acscatal.0c03420 |pmid=34192089 }}
+
+== References ==
+{{reflist|refs=
+<ref name="uvprofile">{{cite web |url=https://www.uv.es/uvweb/college/en/profile-1285950309813.html?p2=tunon |title=Ignacio Nilo Tuñón García de Vicuña |website=Universitat de València |access-date=15 October 2026}}</ref>
+<ref name="tunonbio">{{Cite web |title=Iñaki Tuñón |url=https://www.tunonlab.com/author/inaki-tunon/ |access-date=2026-11-25 |website=Iñaki Tuñón Research Group |language=en-us}}</ref>
+<ref name="dftmm1996">{{cite journal |last1=Tuñón |first1=Iñaki |last2=Martins-Costa |first2=Marilia T. C. |last3=Millot |first3=Claude |last4=Ruiz-López |first4=Manuel F. |last5=Rivail |first5=Jean-Louis |title=A coupled density functional–molecular mechanics Monte Carlo simulation method: the water molecule in liquid water |journal=Journal of Computational Chemistry |year=1996 |volume=17 |issue=1 |pages=19–29 |doi=10.1002/(SICI)1096-987X(19960115)17:1<19::AID-JCC2>3.0.CO;2-3}}</ref>
+<ref name="anales2019">{{cite journal |title=XXXVII Reunión Bienal de la Real Sociedad Española de Química |journal=Anales de Química |volume=115 |issue=5 |year=2019 |pages=439–450 |url=https://analesdequimica.es/index.php/AnalesQuimica/article/download/1358/1944/4995 |language=es}}</ref>
+<ref name="gepol2">{{cite journal |last1=Silla |first1=Estanislao |last2=Tuñón |first2=Iñaki |last3=Pascual-Ahuir |first3=Juan Luis |title=GEPOL: An improved description of molecular surfaces II. Computing the molecular area and volume |journal=Journal of Computational Chemistry |year=1991 |volume=12 |issue=9 |pages=1077–1088 |doi=10.1002/jcc.540120905 |bibcode=1991JCoCh..12.1077S }}</ref>
+<ref name="gepol3">{{cite journal |last1=Pascual-Ahuir |first1=J. L. |last2=Silla |first2=E. |last3=Tuñón |first3=I. |title=GEPOL: An improved description of molecular surfaces. III. A new algorithm for the computation of a solvent-excluding surface |journal=Journal of Computational Chemistry |year=1994 |volume=15 |issue=10 |pages=1127–1138 |doi=10.1002/jcc.540151009 |bibcode=1994JCoCh..15.1127P }}</ref>
+<ref name="openalex">{{cite web |url=https://api.openalex.org/works?filter=author.id:A5082079166&sort=cited_by_count:desc |title=Works by Iñaki Tuñón, sorted by citation count |website=OpenAlex |access-date=25 November 2026}}</ref>
+<ref name="gaussian">{{cite web |url=https://gaussian.com/scrf/ |title=SCRF |website=Gaussian.com |publisher=Gaussian, Inc. |access-date=25 November 2026}}</ref>
+<ref name="openalexauthor">{{Cite web |title=Iñaki Tuñón |url=https://openalex.org/authors/A5082079166 |access-date=2026-11-25 |website=OpenAlex |language=en}}</ref>
+<ref name="cm2001">{{Cite journal |last1=Martí |first1=Sergio |last2=Andrés |first2=Juan |last3=Moliner |first3=Vicent |last4=Silla |first4=Estanislao |last5=Tuñón |first5=Iñaki |last6=Bertrán |first6=Juan |last7=Field |first7=Martin J. |date=2001-02-01 |title=A Hybrid Potential Reaction Path and Free Energy Study of the Chorismate Mutase Reaction |url=https://pubs.acs.org/doi/10.1021/ja003522n |journal=Journal of the American Chemical Society |language=en |volume=123 |issue=8 |pages=1709–1712 |doi=10.1021/ja003522n |pmid=11456771 |bibcode=2001JAChS.123.1709M |issn=0002-7863}}</ref>
+<ref name="csr2004">{{Cite journal |last1=Martí |first1=Sergio |last2=Roca |first2=Maite |last3=Andrés |first3=Juan |last4=Moliner |first4=Vicent |last5=Silla |first5=Estanislao |last6=Tuñón |first6=Iñaki |last7=Bertrán |first7=Juan |date=2004 |title=Theoretical insights in enzyme catalysis |url=https://pubs.rsc.org/cs/article/33/2/98-107/100050 |journal=Chem. Soc. Rev. |language=en |volume=33 |issue=2 |pages=98–107 |doi=10.1039/B301875J |pmid=14767505 |issn=0306-0012}}</ref>
+<ref name="comt2006">{{Cite journal |last1=Roca |first1=Maite |last2=Moliner |first2=Vicente |last3=Tuñón |first3=Iñaki |last4=Hynes |first4=James T. |date=2006-05-01 |title=Coupling between Protein and Reaction Dynamics in Enzymatic Processes: Application of Grote−Hynes Theory to Catechol O -Methyltransferase |url=https://pubs.acs.org/doi/10.1021/ja058826u |journal=Journal of the American Chemical Society |language=en |volume=128 |issue=18 |pages=6186–6193 |doi=10.1021/ja058826u |pmid=16669689 |bibcode=2006JAChS.128.6186R |issn=0002-7863}}</ref>
+<ref name="tst2017">{{Cite journal |last1=Zinovjev |first1=Kirill |last2=Tuñón |first2=Iñaki |date=2017-11-21 |title=Quantifying the limits of transition state theory in enzymatic catalysis |journal=Proceedings of the National Academy of Sciences |language=en |volume=114 |issue=47 |pages=12390–12395 |doi=10.1073/pnas.1710820114 |doi-access=free |issn=0027-8424 |pmc=5703300 |pmid=29101125 |bibcode=2017PNAS..11412390Z }}</ref>
+<ref name="natchem2013">{{cite journal |last1=García-Meseguer |first1=Rafael |last2=Martí |first2=Sergio |last3=Ruiz-Pernía |first3=J. Javier |last4=Moliner |first4=Vicent |last5=Tuñón |first5=Iñaki |title=Studying the role of protein dynamics in an SN2 enzyme reaction using free-energy surfaces and solvent coordinates |journal=Nature Chemistry |year=2013 |volume=5 |issue=7 |pages=566–571 |doi=10.1038/nchem.1660 |pmid=23787745 |bibcode=2013NatCh...5..566G |hdl=10234/114500 }}</ref>
+<ref name="abb2015">{{cite journal |last1=Tuñón |first1=Iñaki |last2=Laage |first2=Damien |last3=Hynes |first3=James T. |title=Are there dynamical effects in enzyme catalysis? Some thoughts concerning the enzymatic chemical step |journal=Archives of Biochemistry and Biophysics |year=2015 |volume=582 |pages=42–55 |doi=10.1016/j.abb.2015.06.004 |pmid=26087289 |pmc=4560206 }}</ref>
+<ref name="rscbook">{{cite book |editor1-last=Tuñón |editor1-first=Iñaki |editor2-last=Moliner |editor2-first=Vicent |title=Simulating Enzyme Reactivity: Computational Methods in Enzyme Catalysis |publisher=Royal Society of Chemistry |year=2016 |isbn=978-1-78262-429-5}}</ref>
+<ref name="zika2026">{{cite journal |last1=García-Martínez |first1=Adrián |last2=Ruiz-Pernía |first2=J. Javier |last3=Tuñón |first3=Iñaki |title=Tuning the ZIKV NS3 Helicase Motor Activity through Magnesium Coordination and RNA-Driven Allostery |journal=Journal of the American Chemical Society |year=2026 |volume=148 |issue=34 |pages=37154–37166 |doi=10.1021/jacs.6c11584 |pmid=42701296 |bibcode=2026JAChS.14837154G }}</ref>
+<ref name="rhoa2025">{{Cite journal |last1=Pardos |first1=Jorge |last2=García-Martínez |first2=Adrián |last3=Ruiz-Pernía |first3=J. Javier |last4=Tuñón |first4=Iñaki |date=2025-03-21 |title=Mechanistic Insights into GTP Hydrolysis by the RhoA Protein: Catalytic Impact of Glutamine Tautomerism |journal=ACS Catalysis |language=en |volume=15 |issue=6 |pages=4415–4428 |doi=10.1021/acscatal.5c00719 |issn=2155-5435 |pmc=12128172 |pmid=40463518}}</ref>
+<ref name="tunonlab">{{Cite web |title=Research projects |url=https://www.tunonlab.com/research/ |access-date=2026-11-25 |website=Iñaki Tuñón Research Group |language=en-us}}</ref>
+<ref name="mlp2026">{{Cite journal |last1=García-Martínez |first1=Adrián |last2=de la Puente |first2=Miguel |last3=Cunin |first3=Marion |last4=Zinovjev |first4=Kirill |last5=Ruiz-Pernía |first5=J. Javier |last6=Laage |first6=Damien |last7=Tuñón |first7=Iñaki |date=2026-05-27 |title=Protonation and magnesium ions shape the transition state diversity of phosphoanhydride hydrolysis in water |journal=Nature Communications |language=en |volume=17 |issue=1 |article-number=6878 |doi=10.1038/s41467-026-73697-7 |doi-access=free |issn=2041-1723 |pmc=13389389 |pmid=42203787 |bibcode=2026NatCo..17.6878G }}</ref>
+<ref name="mpro2020">{{Cite journal |last1=Ramos-Guzmán |first1=Carlos A. |last2=Ruiz-Pernía |first2=J. Javier |last3=Tuñón |first3=Iñaki |date=2020-11-06 |title=Unraveling the SARS-CoV-2 Main Protease Mechanism Using Multiscale Methods |url=https://pubs.acs.org/doi/10.1021/acscatal.0c03420 |journal=ACS Catalysis |language=en |volume=10 |issue=21 |pages=12544–12554 |doi=10.1021/acscatal.0c03420 |pmid=34192089 |issn=2155-5435}}</ref>
+<ref name="eldiario2021">{{Cite web |last=Giménez |first=Miguel |date=2021-02-27 |title=Donaciones contra la COVID: 1,2 millones de euros en aportaciones anónimas financian 5 proyectos de investigación contra la pandemia |url=https://www.eldiario.es/comunitat-valenciana/donaciones-covid-1-2-millones-euros-aportaciones-anonimas-financian-5-proyectos-investigacion-pandemia_1_7254913.html |access-date=2026-11-25 |website=elDiario.es |language=es}}</ref>
+<ref name="uvaward2022">{{Cite web |title=Un grupo de la Universitat, premiado internacionalmente por aplicar la supercomputación en el estudio de un fármaco anti Covid-19 |url=https://www.uv.es/uvweb/uv-noticias/es/noticias/grupo-universitat-premiado-internacionalmente-aplicar-supercomputacion-estudio-farmaco-anti-covid-19-1285973304159/Novetat.html?id=1286284572677&plantilla=UV_Noticies/Page/TPGDetaillNews |access-date=2026-11-25 |website=www.uv.es |language=es}}</ref>
+<ref name="hpcwire2022">{{Cite web |title=2022 Readers' & Editors' Choice Awards - Best HPC Response to Societal Plight |url=https://www.hpcwire.com/2022-readers-editors-choice-societal-plight/ |access-date=2026-11-25 |website=HPCwire |language=en-US}}</ref>
+<ref name="petase">{{Cite journal |last1=García-Meseguer |first1=Rafael |last2=Ortí |first2=Enrique |last3=Tuñón |first3=Iñaki |last4=Ruiz-Pernía |first4=J. Javier |last5=Aragó |first5=Juan |date=2023-09-06 |title=Insights into the Enhancement of the Poly(ethylene terephthalate) Degradation by FAST-PETase from Computational Modeling |journal=Journal of the American Chemical Society |language=en |volume=145 |issue=35 |pages=19243–19255 |doi=10.1021/jacs.3c04427 |issn=0002-7863 |pmc=10851425 |pmid=37585687 |bibcode=2023JAChS.14519243G }}</ref>
+}}
+
+== External links ==
+* {{official website|https://www.tunonlab.com}}
+* [https://www.uv.es/uvweb/college/en/profile-1285950309813.html?p2=tunon Profile at the University of Valencia]
+* {{Google Scholar id|YJzlGLQAAAAJ}}
+* {{ORCID|0000-0002-6995-1838}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Tunon, Inaki}}
+[[:Category:Living people]]
+[[:Category:Spanish chemists]]
+[[:Category:Theoretical chemists]]
+[[:Category:Computational chemists]]
+[[:Category:Academic staff of the University of Valencia]]
+[[:Category:University of Valencia alumni]]

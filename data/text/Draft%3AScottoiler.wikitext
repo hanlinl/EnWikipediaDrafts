@@ -1,0 +1,86 @@
+{{AfC submission|d|corp|u=Wikicontributor1997|ns=118|decliner=Rtpaz|declinets=20261012175822|ts=20261012081925}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I no longer have the transcript, but used Chat GPT to assist in the formatting of the citations, and create a structured wikitext</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Wikicontributor1997|Wikicontributor1997]] ([[User talk:Wikicontributor1997|talk]]) 08:19, 12 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Wikicontributor1997|Wikicontributor1997]] ([[User talk:Wikicontributor1997|talk]]) 08:17, 12 October 2026 (UTC)}}
+
+----
+
+{{Short description|Scottish brand of automatic motorcycle chain lubrication systems}}
+{{Draft topics|business-and-economics|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->'''Scottoiler''' is a Scottish brand of automatic motorcycle chain lubrication systems. Its products are designed to deliver lubricant to a motorcycle's drive chain while the motorcycle is operating. The system was developed by Fraser Scott in the late 1970s, with the first kits launched in 1984.<ref name="BDN40">{{cite web |date=11 June 2024 |title=Scottoiler hits 40 |url=https://britishdealernews.co.uk/news/uk/scottoiler-hits-40/ |access-date=9 October 2026 |website=British Dealer News}}</ref>
+
+The product range includes vacuum-operated and electronically controlled chain oilers, as well as chain lubricants and corrosion-protection products. Scottoiler has also supplied products through relationships with motorcycle manufacturers including BMW Motorrad and KTM.<ref name="About">{{cite web |title=About Scottoiler |url=https://www.scottoiler.com/explore-scottoiler/about/ |access-date=9 October 2026 |website=Scottoiler}}</ref>
+
+== History ==
+
+=== Development and launch ===
+According to an account published by ''British Dealer News'' in 2024, Fraser Scott developed the idea for an automatic motorcycle chain oiler after experiencing problems with chain wear and replacement. In the late 1970s, he adapted the vacuum mechanism used by a motorcycle's fuel tap to operate a chain lubrication system.<ref name="BDN40" />
+
+Scottoiler's published history states that Scott spent approximately five years developing the system, which became the vSystem. The company dates the vSystem's launch to 1983, while ''British Dealer News'' identifies 1984 as the year the first kits were launched.<ref name="About" /><ref name="BDN40" />
+
+The business initially sold systems on a small scale before expanding its operations. By the 1990s, it had established factory and office premises in Milngavie, near Glasgow, according to the company's historical account.<ref name="About" />
+
+=== Company ===
+The present company, Scottoiler (Scotland) Limited, was incorporated on 10 August 1992 as Scott Oilers (Scotland) Limited. Its name was changed to Scottoiler (Scotland) Limited on 10 December 2010.<ref name="CompaniesHouse">{{cite web |title=Scottoiler (Scotland) Limited: company information |url=https://find-and-update.company-information.service.gov.uk/company/SC139685 |access-date=9 October 2026 |website=Companies House |publisher=UK Government}}</ref>
+
+The product's development predates the incorporation of this legal entity. The company's published history describes its growth from Scott's original invention into a manufacturer and international supplier of motorcycle chain-lubrication systems.<ref name="About" />
+
+Fraser Scott died in 2022. The company's history records that Fiona Thomson later retired from the business in 2024, when Matthias Ennen and Nick Muddle took over its operation.<ref name="About" />
+
+=== International distribution and anniversary ===
+In June 2024, ''British Dealer News'' reported that Scottoiler was marking 40 years since the launch of its first kits. The article described the company's international distribution network and interviewed its marketing executive about the business's development and sales history.<ref name="BDN40" />
+
+The article reported company figures for the number of kits sold and the estimated distance travelled by motorcycles using its products. These figures were provided by the company's representative.<ref name="BDN40" />
+
+=== Product development ===
+The original vSystem uses engine vacuum to operate the lubricant delivery mechanism. Later products introduced electronic controls. Scottoiler's range includes the eSystem and xSystem, which use electronic systems to regulate lubricant delivery.<ref name="About" />
+
+The company also produces Scottoil chain lubricant and FS 365, a product marketed for motorcycle corrosion protection.<ref name="About" />
+
+=== Relationships with motorcycle manufacturers ===
+Scottoiler has announced relationships with motorcycle manufacturers to supply chain-oiling products for particular models. The company reported extending its relationship with BMW Motorrad in 2017 and announced a relationship with KTM in 2021.<ref>{{cite web |date=24 November 2017 |title=Scottoiler extend BMW Motorrad partnership |url=https://www.scottoiler.com/blog/2017/11/24/scottoiler-extend-bmw-motorrad-partnership/ |access-date=9 October 2026 |website=Scottoiler}}</ref><ref>{{cite web |date=3 May 2021 |title=Scottoiler announce KTM relationship |url=https://www.scottoiler.com/ca/blog/2021/05/03/scottoiler-announce-ktm-relationship/ |access-date=9 October 2026 |website=Scottoiler}}</ref>
+
+=== Retail and distribution ===
+Scottoiler products are listed by specialist motorcycle retailer Sportsbikeshop in its online catalogue.<ref>{{cite web |title=Scottoiler products |url=https://www.sportsbikeshop.co.uk/brands/scottoiler |access-date=9 October 2026 |website=Sportsbikeshop}}</ref>
+
+In an article titled ''Scottoiler Essentials: SBS Special'', ''Motorcycle News'' also covered activity involving Scottoiler and Sportsbikeshop.<ref>{{cite web |title=Scottoiler Essentials: SBS Special |url=https://www.motorcyclenews.com/bike-kit/news/scottoiler-essentials-sbs-special/ |access-date=9 October 2026 |website=Motorcycle News}}</ref>
+
+=== Mobile application ===
+Scottoiler publishes an iOS application through Apple's App Store. The listing identifies Scottoiler (Scotland) Limited as the developer and describes compatibility with the xSystem 3.0 and later systems.<ref>{{cite web |title=Scottoiler App |url=https://apps.apple.com/gb/app/scottoiler/id6465208838 |access-date=9 October 2026 |website=App Store |date=24 September 2026 |publisher=Apple}}</ref>
+
+== Chain lubrication ==
+Roller chains are used in applications including industrial machinery, conveyors and motorcycle drive systems. Lubrication helps reduce friction and wear between moving components and can limit chain elongation and corrosion. In roller chains, lubricant needs to reach the internal working surfaces, particularly the areas between pins and bushes.<ref>{{cite web |title=Properly Lubricated Chains Last Longer |url=https://www.renold.com/company/latest-news/properly-lubricated-chains-last-longer/ |access-date=9 October 2026 |website=Renold}}</ref><ref>{{cite web |title=Roller Chain Lubrication |url=https://en.tt-net.tsubakimoto.co.jp/tecs/engd/cdc/engd_cdc_tri_jyn.asp |access-date=9 October 2026 |website=Tsubaki}}</ref>
+
+Motorcycle chain manufacturers recommend periodic cleaning and lubrication, with the interval depending on the chain type and operating conditions. RK Japan recommends cleaning and lubricating sealed chains used on the road every 300 miles (500 km), or whenever they become dirty. For non-sealed chains used on the road, it recommends shorter intervals. Regina recommends lubricating motorcycle chains every 400 km (250 miles), or more frequently when necessary.<ref>{{cite web |title=Maintenance |url=https://global.rk-japan.co.jp/maintenance/ |access-date=9 October 2026 |website=RK Japan}}</ref><ref>{{cite web |title=Chain maintenance |url=https://www.reginachain.net/motorcycle/catalogues/Manutenzione_2024.pdf |access-date=9 October 2026 |website=Regina}}</ref>
+
+Automatic chain lubrication systems deliver lubricant to the drive chain during operation, reducing the need for riders to apply lubricant manually at frequent intervals. Scottoiler's products are designed to automate this process.<ref name="About" />
+
+== Products ==
+Scottoiler's product range includes automatic motorcycle chain-lubrication systems and associated maintenance products.
+
+* '''vSystem''' – a vacuum-operated automatic chain oiler.
+* '''eSystem''' – an electronically controlled chain-oiling system.
+* '''xSystem''' – an electronically controlled chain oiler using motion detection.
+* '''Scottoil''' – lubricant used in Scottoiler chain-oiling systems.
+* '''FS 365''' – a corrosion-protection product for motorcycles.<ref name="About" />
+
+== Reception ==
+Scottoiler's automatic chain-lubrication systems have been reviewed by specialist motorcycle publications.
+
+In a long-term test published in November 2021, MotoNZ evaluated the xSystem 2.0 on a Yamaha Ténéré 700. The reviewer described using the system over approximately 12 months and discussed its operation, lubricant consumption and practical maintenance implications.<ref>{{cite web |date=19 November 2021 |title=Tested |url=https://www.motonz.com/tested-scottoiler-x-system-2-0/ |access-date=9 October 2026 |website=MotoNZ&#124;Scottoiler X-System 2.0}}</ref>
+
+In September 2021, ADVMoto published a review drawing on more than a decade of the author's experience with Scottoiler systems on several motorcycles. The article discussed their use during long-distance touring and noted limitations relating to cost and off-road riding conditions.<ref>{{cite web |date=28 September 2021 |title=Scottoiler Chain Oiler Systems Review |url=https://adventuremotorcycle.com/gear/scottoiler-chain-oiler-systems-review |access-date=9 October 2026 |website=ADVMoto}}</ref>
+
+In a review published in April 2013, ''Rider Magazine'' examined the electronic eSystem. The reviewer reported having tested five chain-oiling systems over a five-month period before discussing the eSystem's operation and features.<ref>{{cite web |date=3 April 2013 |title=Scottoiler Chain Oiler eSystem Review |url=https://ridermagazine.com/scottoiler-chain-oiler-esystem-review/ |access-date=9 October 2026 |website=Rider Magazine}}</ref>
+
+== External links ==
+
+* {{Official website|https://www.scottoiler.com/}}
+* [https://apps.apple.com/gb/app/scottoiler/id6465208838 Scottoiler app on the Apple App Store]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

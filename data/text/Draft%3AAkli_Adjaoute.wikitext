@@ -1,0 +1,119 @@
+{{AfC submission|d|bio|u=AIFirstGeneration|ns=118|decliner=Thilsebatti|declinets=20261221140249|ts=20261214195514}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=AIFirstGeneration|ns=118|decliner=JavaHurricane|declinets=20261214115424|small=yes|ts=20261214071432}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=AIFirstGeneration|ns=118|decliner=Sulfurboy|declinets=20261210054730|small=yes|ts=20261210050333}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow AI usage such as you disclosed and is present in this draft. Please see [[WP:NOLLM]] . This draft will need to be fully re-written, not merely re-phrased, using your own words and citing sources that you check before it should be submitted again. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 05:47, 10 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>write it ine the format excpected by wikipedia</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:AIFirstGeneration|AIFirstGeneration]] ([[User talk:AIFirstGeneration|talk]]) 05:03, 10 December 2026 (UTC)}}
+
+----
+{{Short description|French-American AI entrepreneur and inventor}}
+{{Draft topics|biography|technology}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+[[File:Akli Adjaoute portrait 2025.jpg|thumb|right|Akli Adjaoute]]
+
+Akli Adjaoute is a Franco-American computer scientist, entrepreneur, and author known for his work in artificial intelligence applied to fraud detection and risk management. He founded Brighterion, a company acquired by [[Mastercard]] in 2017,<ref>{{cite report |author=Mastercard Incorporated |title=Fiscal Year 2017 Form 10-K Annual Report |url=https://www.sec.gov/Archives/edgar/data/1141391/000114139118000009/ma12312017-10xk.htm |publisher=U.S. Securities and Exchange Commission}}</ref>
+<ref>{{cite press release |title=Unisys Partners with Brighterion to Provide Advanced Real-Time Analytics Financial Crime Solutions in Asia Pacific |url=https://www.unisys.com/news-release/cn-unisys-partners-with-brighterion-to-provide-advanced-real-time-an/ |publisher=Unisys |date=April 19, 2016}}</ref>. Akli Adjaoute  is the author of ''Inside AI'', distributed by Simon & Schuster.<ref name="SimonBio">{{cite web |title=Akli Adjaoute |url=https://www.simonandschuster.com/authors/Akli-Adjaoute/219938959 |website=Simon & Schuster}}</ref>
+
+== Early life and education ==
+Adjaoute studied [[mathematics]] and [[computer science]] in France. He received a doctorate in artificial intelligence from [[Pierre and Marie Curie University]] (Paris VI).<ref>{{cite web
+ |title=Akli Adjaoute
+ |url=https://theses.fr/152963618
+ |website=Theses.fr
+ |publisher=Agence bibliographique de l'enseignement supérieur
+ |language=fr
+}}</ref> 
+<ref>{{cite web
+ |title=RYLM : générateur de systèmes experts pour les problèmes d'aide aux diagnostics ; Ykra : système d'enseignement
+ |url=https://search.worldcat.org/title/490376189
+ |website=WorldCat
+ |publisher=OCLC
+ |language=fr
+}}</ref>
+His doctoral research conducted at [[Necker–Enfants Malades Hospital]] focused on the use of artificial intelligence for  teaching clinical reasoning to medical students .
+
+== Entrepreneurial career ==
+
+While completing his doctorate, Adjaoute founded Conception Intelligence Artificielle in France.<ref>{{cite web
+ |title=Conception et Intelligence Artificielle – RCS Créteil 344 588 215
+ |url=https://www.bodacc.fr/telechargements/COMMERCIALES/PDF/B/BODACC-B_20080237_0001_p000.pdf
+ |website=Bulletin officiel des annonces civiles et commerciales
+ |publisher=Journal officiel de la République française
+ |at=Announcement 3604
+ |year=2008
+ |language=fr
+}}</ref>
+The company developped an AI platform that combined multiple techniques, including [[rule-based system]]s, [[constraint programming]], [[fuzzy logic]], [[neural network]]s, [[genetic algorithm]]s and, [[intelligent agent]]s.<ref>{{cite patent
+ |country=US
+ |number=20190213498A1
+ |title=Artificial intelligence for context classifier
+ |inventor-last=Adjaoute
+ |inventor-first=Akli
+ |assign=Brighterion Inc.
+ |pubdate=2019-07-11
+ |url=https://patents.google.com/patent/US20190213498A1/en
+}}</ref>
+
+In 2000, Adjaoute founded Brighterion in San Francisco to apply artificial intelligence to risk management.<ref>{{cite web |title=How Artificial Intelligence Prevents Fraud |url=https://www.rsaconference.com/library/video/how-artificial-intelligence-prevents-fraud |website=RSA Conference |date=May 2, 2014}}</ref> The company specialized in real-time artificial intelligence for detecting credit card fraud and other forms of financial crime. Its technology analyzed individual behavioral patterns to identify unusual activity.<ref>{{cite news |title=Brighterion Artificial Intelligence Technology |url=https://nilsonreport.com/articles/brighterion-artificial-intelligence-technology/ |work=Nilson Report |date=November 2015 |issue=1075 |url-access=subscription}}</ref>
+<ref>{{cite web
+ |title=Systems and methods for dynamic detection and prevention of electronic fraud and network intrusion
+ |author=Akli Adjaoute
+ |url=https://patents.google.com/patent/US20020133721A1/en
+ |website=Google Patents
+ |date=September 19, 2002
+ |id=US20020133721A1
+}}</ref>
+<ref name="Forbes2014">{{cite web |last=Groenfeldt |first=Tom |title=Brighterion Working Overtime to Prevent Fraud on Black Friday |url=https://www.forbes.com/sites/tomgroenfeldt/2014/11/28/brighterion-working-overtime-to-prevent-fraud-on-black-friday/ |website=Forbes |date=November 28, 2014}}</ref>
+
+In July 2017, Mastercard announced an agreement to acquire Brighterion.<ref>{{cite press release |title=Mastercard Enhances Artificial Intelligence Capability with the Acquisition of Brighterion, Inc. |url=https://investor.mastercard.com/investor-news/investor-news-details/2017/Mastercard-Enhances-Artificial-Intelligence-Capability-with-the-Acquisition-of-Brighterion-Inc/default.aspx |publisher=Mastercard |date=July 17, 2017}}</ref>
+<ref name="Nasdaq">{{cite web |title=Mastercard Credits Key Acquisitions For Recent Wins |url=https://www.nasdaq.com/articles/mastercard-credits-key-acquisitions-for-recent-wins-2019-08-06 |website=Nasdaq |author=The Motley Fool |date=August 6, 2019}}</ref><ref name="FTC">{{cite web |title=20171600: MasterCard Incorporated; Akli Adjaoute |url=https://www.ftc.gov/legal-library/browse/early-termination-notices/20171600 |publisher=Federal Trade Commission |year=2017}}</ref>
+
+In November 2017, Brighterion received the inaugural Morgan Stanley Fintech Award. Adjaoute accepted the award on behalf of the company at Morgan Stanley's annual Fintech Summit in New York.<ref name="Forbes2017">{{cite web |last=Groenfeldt |first=Tom |title=Brighterion's Artificial Intelligence Software Wins Morgan Stanley's First Fintech Award |url=https://www.forbes.com/sites/tomgroenfeldt/2017/11/20/brighterion-anti-fraud-software-wins-morgan-stanley-first-fintech-award/ |website=Forbes |date=November 20, 2017}} <ref name="MorganStanley"/></ref><ref>{{cite press release |title=Morgan Stanley Recognizes Brighterion with Fintech Award at Firm’s Annual Fintech Summit |url=https://www.morganstanley.com/press-releases/morgan-stanley-recognizes-brighterion-with-fintech-award-at-firm |publisher=Morgan Stanley |date=November 14, 2017}}</ref>
+
+Adjaoute founded, in 2020, Exponion, a venture capital firm.<ref>{{cite web |title=What We Do |url=https://exponion.com/exponion-what-we-do/ |website=Exponion}}</ref>
+== Contributions to artificial intelligence ==
+
+Beginning in the 1990s, Adjaoute's research in applied artificial intelligence has focused on hybrid architectures that integrate supervised and unsupervised machine learning around multi-agent systems to address behavioral profiling and real-time anomaly detection. Across more than 35 U.S. patents granted<ref name="Justia">{{cite web |title=Akli Adjaoute Inventions, Patents and Patent Applications |url=https://patents.justia.com/inventor/akli-adjaoute |website=Justia Patents}}</ref>, he describes scalable, distributed software architectures that model individual entities, such as financial accounts, devices, or clinical records, as autonomous agents capable of updating behavioral profiles dynamically as new data arrives. 
+Several publications, including ''[[Forbes]]'', ''[[InformationWeek]]'', ''[[The Washington Post]]'', ''Medical Economics'' and PYMNTS, have covered Adjaoute’s work at Brighterion or quoted him on artificial intelligence and cybersecurity.<ref name="Forbes2014"/><ref name="InformationWeek">{{cite web |title=No, AI Won't Kill Us All |url=https://www.informationweek.com/machine-learning-ai/no-ai-won-t-kill-us-all |website=InformationWeek}}</ref><ref name="WashingtonPost">{{cite news |last=Tsukayama |first=Hayley |title=Selling Girl Scout cookies online can have a dark side |url=https://www.washingtonpost.com/news/the-switch/wp/2014/12/02/is-it-safe-for-girl-scouts-to-sell-cookies-online/ |work=The Washington Post |date=December 3, 2014}}</ref><ref name="MedicalEconomics">{{cite web |title=Can computers help doctors reduce diagnostic errors? |url=https://www.medicaleconomics.com/view/can-computers-help-doctors-reduce-diagnostic-errors |website=Medical Economics}}</ref><ref name="PYMNTS">{{cite web |title=Brighterion CEO on Artificial Intelligence |url=https://www.pymnts.com/news/artificial-intelligence/2017/brighterion-ceo-akli-adjaoute-on-ais-predictive-analytics-tech/ |website=PYMNTS |date=September 20, 2017}}</ref>
+
+In higher education, Adjaoute served as head of the artificial intelligence department and chair of the scientific committee at [[EPITA|École pour l'informatique et les techniques avancées]], in France,<ref>{{cite web
+ |title=30 ans de TCOM : Interview M. Alain Stephan
+ |url=https://www.epita-alumni.org/fr/news/30-ans-de-tcom-interview-m-alain-stephan-27
+ |website=EPITA Alumni
+ |language=fr
+}}</ref> and later taught as an adjunct professor at the [[University of San Francisco]].<ref name="Interview2025">{{cite web |title=Podcast with author Akli Adjaoute, Ph.D. about inside artificial intelligence |url=https://hispanicmpr.com/2025/08/18/podcast-with-author-akli-adjaoute-ph-d-about-inside-artificial-intelligence/ |website=Hispanic Marketing and Public Relations |date=August 18, 2025}}</ref><ref name="SimonBio">{{cite web |title=Akli Adjaoute |url=https://www.simonandschuster.com/authors/Akli-Adjaoute/219938959 |website=Simon & Schuster}}</ref>
+
+In 2024, Manning Publications published Adjaoute's book ''Inside AI'', distributed by [[Simon & Schuster]].<ref>{{cite web
+ |title=Inside AI by Akli Adjaoute
+ |url=https://www.simonandschuster.com/books/Inside-AI/Akli-Adjaoute/9781633437722
+ |publisher=Simon & Schuster
+}}</ref>.The book examines the history, methodologies, practical applications and limitations of artificial intelligence. It also discusses how to manage AI projects.<ref>{{cite web |title=Inside AI |url=https://www.midwestbookreview.com/ibw/may_25.htm |work=Internet Bookwatch |publisher=Midwest Book Review |date=May 2025 |at=The AI Studies Shelf}}</ref>
+
+The foreword was written by [[Raymond Kendall]], former Secretary General of [[Interpol]]. The book is also available in Russian and Simplified Chinese.<ref>Manning Publications, ''Inside AI'', publisher’s catalogue, “available in Russian, Simplified Chinese”.</ref>
+
+== Ex Parte Adjaoute ==
+
+Adjaoute's patent applications date back to at least 2001, including inventions concerning the detection and prevention of electronic fraud and computer network intrusions.<ref name="Patent2001">{{cite web |title=Systems and methods for dynamic detection and prevention of electronic fraud and network intrusion |url=https://patents.google.com/patent/US20020133721A1/en |website=Google Patents}}</ref>
+
+On October 10, 2019, the United States [[Patent Trial and Appeal Board]] issued a decision in ''Ex parte Adjaoute'' (Appeal No. 2018-007443), reversing a patent examiner's rejection concerning patent eligibility under 35 U.S.C. § 101.<ref name="NSIP">{{cite web |title=Summations – Spring 2020 |url=https://www.nsiplaw.com/images/documents/Summations-Spring-2020.pdf |publisher=NSIP Law |year=2020 |format=PDF}}</ref>
+The invention involved the use of multiple artificial intelligence classification techniques for monitoring machinery, predicting equipment failures and determining preventive maintenance requirements. Each technique looked at the same problem from a different angle and produced its own output. A weighting matrix combined those outputs into a final prediction. The patent compares the matrix to a judge presiding over a jury.<ref>{{cite web |title=Method for calling for preemptive maintenance and for equipment failure prevention |url=https://patents.google.com/patent/US10671915B2/en |website=Google Patents |date=June 2, 2020 |id=US10671915B2 |at=Figure 1 and accompanying description}}</ref>
+
+The Board evaluated the patent eligibility of Adjaoute’s invention under the framework established by the [[Supreme Court of the United States|United States Supreme Court]] in ''[[Alice Corp. v. CLS Bank International]]''.<ref name="NSIP"/>The Board found that the claimed AI operations could not practically be performed in the human mind and that the invention integrated the techniques into a practical technological application.<ref name="Faegre">{{cite web |title=Artificial Intelligence at the Patent Trial and Appeal Board |url=https://www.faegredrinker.com/en/insights/publications/2020/7/artificial-intelligence-at-the-patent-trial-and-appeal-board |publisher=Faegre Drinker |year=2020}}</ref> <ref>{{cite journal
+ |last=Sheehan
+ |first=Kelley
+ |title=How the U.S. Can Make Subject Matter Eligibility More Predictable and Free Artificial Intelligence Innovation
+ |journal=San Diego International Law Journal
+ |year=2022
+ |volume=23
+ |issue=2
+ |page=351
+ |url=https://digital.sandiego.edu/ilj/vol23/iss2/3/
+}}</ref>
+
+The decision has since been cited in legal publications as an example of how U.S. patent eligibility standards apply to practical applications of artificial intelligence. <ref name="Faegre"/><ref name="NSIP"/>
+In 2025, the Intellectual Property Owners Association referenced ''Ex parte Adjaoute'' in the third edition of its ''AI Patenting Handbook'' as an example of a successful appeal against the rejection of a patent application for an AI invention on eligibility grounds.<ref name="IPO">{{cite web |title=AI Patenting Handbook, Version 3.0 |url=https://ipo.org/wp-content/uploads/2025/10/AI-Patenting-Handbook-v3.0-Final.pdf |publisher=Intellectual Property Owners Association |year=2025 |format=PDF}}</ref>
+== References ==
+
+{{reflist}}

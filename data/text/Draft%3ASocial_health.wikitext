@@ -1,0 +1,53 @@
+{{AfC submission|d|ai|u=Fsiaosi|ns=118|decliner=S0091|declinets=20260929205710|ts=20260929204210}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=I suggest starting over using your own word as content by AI/LLM is not allowed.  Also unclear why there's so much focus on Kozlowski. [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 20:57, 29 September 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic's AI assistant) to help research sources, draft parts of the text, and format citations. I directed the content and scope. Each cited source was checked against the original, and all quotes and figures were verified. Claude also made the draft edits under my account at my direction. I have a conflict of interest with the Social Health Initiative, disclosed on my user page and on the draft talk page.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Fsiaosi|Fsiaosi]] ([[User talk:Fsiaosi|talk]]) 20:42, 29 September 2026 (UTC)}}
+
+----
+
+{{Short description|Aspect of health involving relationships}}
+{{Draft topics|medicine-and-health}}
+{{AfC topic|other}}
+
+<!-- Disclosure: This draft was written with the assistance of an AI tool (Claude) and reviewed by the submitting editor, who checked every source cited. The submitting editor has a conflict of interest with the Social Health Initiative; see User:Fsiaosi and the draft talk page. -->
+'''Social health''' is the dimension of [[health]] concerned with a person's relationships, [[social connection]], and sense of [[Belongingness|belonging]]. It is commonly described alongside [[physical health]] and [[mental health]] as one of the core components of overall well-being. The constitution of the [[World Health Organization]], adopted in 1946, defines health as "a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity."<ref name="WHO">{{cite web |title=Constitution of the World Health Organization |publisher=World Health Organization |url=https://www.who.int/about/governance/constitution |access-date=2026-09-29}}</ref>
+
+Social health is distinct from the [[social determinants of health]], which refers to the economic and social conditions that influence health outcomes. Social health instead refers to the quality of a person's own relationships and connection to others.
+
+== Definitions ==
+Early academic attempts to define the concept include R. D. Russell's 1973 paper, which described social health as the dimension of an individual's well-being concerning how they get along with other people, how others react to them, and how they interact with social institutions and societal norms.<ref name="Russell">{{cite journal |last=Russell |first=R. D. |year=1973 |title=Social health: an attempt to clarify this dimension of well-being |journal=International Journal of Health Education |volume=16 |pages=74–82}}</ref>
+
+A 2024 review in ''[[Health Psychology Review]]'' by David M. Doyle and [[Bruce Link|Bruce G. Link]] defines social health as the "adequate quantity and quality of relationships in a particular context to meet an individual's need for meaningful human connection," and treats it as a component of health equal to physical and mental health.<ref name="DoyleLink">{{cite journal |last1=Doyle |first1=David M. |last2=Link |first2=Bruce G. |year=2024 |title=On social health: history, conceptualization, and population patterning |journal=Health Psychology Review |volume=18 |issue=3 |pages=619–648 |doi=10.1080/17437199.2024.2314506 |pmc=11332409}}</ref>
+
+=== Distinction from social well-being ===
+Social health is distinct from ''social well-being'', a concept developed by sociologist [[Corey Keyes]] in 1998. Keyes described social well-being as a person's appraisal of their circumstances and functioning in society, measured across five dimensions: social integration, social acceptance, social contribution, social actualization, and social coherence.<ref name="Keyes">{{cite journal |last=Keyes |first=Corey L. M. |year=1998 |title=Social well-being |journal=Social Psychology Quarterly |volume=61 |issue=2 |pages=121–140 |doi=10.2307/2787065}}</ref> Social well-being concerns how individuals evaluate their place in the wider society, whereas social health concerns the adequacy of a person's own relationships as a health outcome in its own right.<ref name="DoyleLink"/>
+
+=== Distinction from social determinants of health ===
+Social health also differs from the [[social determinants of health]], the structural conditions such as income, education and discrimination that influence health. Doyle and Link note that while societal factors shape social health, social health itself "is ultimately considered here to be a property of the individual."<ref name="DoyleLink"/>
+
+=== Other usage ===
+More recent popular usage describes social health as "the quality of our relationships and sense of belonging."<ref name="KSL2025">{{cite news |last=Benson |first=Emma |title=Utahns come together for 'Social Health Games' to build real-life connections |work=KSL.com |date=2025-10-18 |url=https://www.ksl.com/article/health/utah-social-health-games/833824 |access-date=2026-09-29}}</ref>
+
+== Health effects ==
+A 2010 [[meta-analysis]] of 148 studies found that people with stronger social relationships had a 50% greater likelihood of survival over the study periods than those with weaker relationships.<ref name="HoltLunstad">{{cite journal |last1=Holt-Lunstad |first1=Julianne |last2=Smith |first2=Timothy B. |last3=Layton |first3=J. Bradley |year=2010 |title=Social relationships and mortality risk: a meta-analytic review |journal=PLOS Medicine |volume=7 |issue=7 |pages=e1000316 |doi=10.1371/journal.pmed.1000316 |doi-access=free}}</ref> In 2023, [[Surgeon General of the United States|U.S. Surgeon General]] [[Vivek Murthy]] issued an advisory describing loneliness and social isolation as a public health concern, comparing the mortality impact of disconnection to smoking up to 15 cigarettes a day.<ref name="SG2023">{{cite report |title=Our Epidemic of Loneliness and Isolation: The U.S. Surgeon General's Advisory on the Healing Effects of Social Connection and Community |publisher=U.S. Department of Health and Human Services |year=2023 |url=https://www.hhs.gov/sites/default/files/surgeon-general-social-connection-advisory.pdf}}</ref>
+
+== In education and practice ==
+In the United States, marriage and family therapist and former [[Utah Utes football|University of Utah]] football player David Kozlowski founded the nonprofit Social Health Initiative in 2010.<ref name="KSL2025"/> Kozlowski has described social health as a third health system alongside physical and mental health: "We have physical health for your body, mental health for your mind, but now we're starting a whole new health system called social health."<ref name="KSL2025"/>
+
+In his 2024 book ''Youth of the Nation'', Kozlowski defines social health as "one's ability to build, maintain, and improve mutually beneficial relationships" with family, friends, peers, online connections, technology, one's environment, and oneself.<ref name="Studio5">{{cite news |title=Teens need to learn social health. Here's how these skills can combat poor mental health |work=Studio 5 |publisher=KSL-TV |date=2024-05-03 |url=https://studio5.ksl.com/kids-learn-social-health-skills-help-mental-health/ |access-date=2026-09-29}}</ref><ref name="YOTN">{{cite book |last=Kozlowski |first=David |year=2024 |title=Youth of the Nation: Youth Suicide Is a Social Health Problem with Serious Mental Health Side Effects |publisher=OG Therapy}}</ref> As the book's subtitle states, he argues that youth suicide is a social health problem with serious mental health side effects, and he has advocated for social health to be taught as a core subject in K–12 education.<ref name="Studio5"/>
+
+During the 2020–2021 school year, Kozlowski developed a social health curriculum for a sophomore class called "Level-Up" at [[Herriman High School]] in [[Herriman, Utah]], covering skills such as handling rejection, making friends, and online socialization. In a student survey, 92% of participants said all students should take the course, and Kozlowski announced plans, with support from the Orrin G. Hatch Foundation, to expand it to additional Utah schools.<ref name="KUTV2021">{{cite news |last=Vaughen |first=Kelly |title=New social health class at Herriman High may expand to schools across Utah |work=KUTV |date=2021-08-13 |url=https://kutv.com/news/local/new-social-health-class-at-herriman-high-may-expand-to-schools-across-utah |access-date=2026-09-29}}</ref>
+
+== See also ==
+* [[Social connection]]
+* [[Loneliness]]
+* [[Social isolation]]
+* [[Social determinants of health]]
+* [[Well-being]]
+
+== References ==
+{{reflist}}
+
+[[:Category:Health]]
+[[:Category:Interpersonal relationships]]

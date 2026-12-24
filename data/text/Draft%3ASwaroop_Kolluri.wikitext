@@ -1,0 +1,76 @@
+{{AfC submission|d|ai|u=Cartonblanc|ns=118|decliner=Gurkubondinn|declinets=20261211172354|ts=20261211172300}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Cartonblanc|ns=118|decliner=Sulfurboy|declinets=20261211092546|small=yes|ts=20261210173352}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>J'ai utilisé scribens, reverso pour identifié des fautes et effectué des reformulations.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Cartonblanc|Cartonblanc]] ([[User talk:Cartonblanc|talk]]) 17:23, 11 December 2026 (UTC)}}
+
+----
+{{Short description|American venture capitalist and entrepreneur}}
+{{Draft topics|biography|media|stem}}
+{{AfC topic|blp}}
+
+{{Infobox person
+| name        = Kittu Kolluri
+| birth_name  = Swaroop Krishna Kolluri
+| birth_date  = {{Birth date and age|1963|11|30}}
+| birth_place = [[Hyderabad]], [[India]]
+| education   = [[IIT Madras]] (BTech)<br>[[University at Buffalo]] (MS)
+| occupation  = Venture capitalist, entrepreneur
+| known_for   = Co-founding [[Healtheon]]; CEO of Neoteris; founding Neotribe Ventures
+| website     = {{URL|https://www.neotribe.vc/}}
+}}
+
+'''Swaroop Krishna "Kittu" Kolluri''' (koh-LOO-ree; born November 30, 1963) is an Indian-American venture capitalist and technology executive. He is the founder and managing director of Neotribe Ventures, a Silicon Valley venture capital firm he launched in early 2017 after have being a general partner at [[New Enterprise Associates]].
+
+== Early life and education ==
+Kolluri grew up in [[Hyderabad]], [[India]].<ref>https://www.thebiotechstartupspodcast.com/episodes/kittu-kolluri-part-1</ref> He earned a Bachelor of Technology in [[mechanical engineering]] from the [[Indian Institute of Technology Madras]] in 1986, then moved to the [[United States]] where he has had a [[Master of Science]] in [[operations research]] at the [[University at Buffalo|State University of New York at Buffalo]] in 1988.<ref name="IITM_Heritage" /><ref name="BuffaloNews2015" />
+
+== Career ==
+=== Early career and Healtheon ===
+Kolluri started in engineering and management roles at [[Silicon Graphics]].<ref name="IITM_Heritage" /><ref name="ColumbiaBoV" /> In the mid-1990s, he joined the early team at [[Healtheon]], a dot-com startup internet healthcare .<ref name="IITM_Heritage" /> In 1999, Healtheon went public and announced plans to merge with [[WebMD]] in a stock transaction valued at roughly $5.5 billion. He was the Senior Vice-President and General Manager in-charge of Provider Services at Healtheon/WebMD.<ref name="WSJ1999"/><ref>https://engineering.buffalo.edu/home/news/seas.host.html/content/shared/engineering/home/articles/news-articles/2015/school-of-engineering-and-applied-sciences-graduates-record-numb.detail.html</ref> [[Michael Lewis]] wrote about Healtheon's early years, including Kolluri's role, in his 1999 book ''[[The New New Thing]]''.<ref name="Lewis1999" />
+
+=== Neoteris and Juniper Networks ===
+In 2001, Kolluri became CEO of Neoteris, a company that designed SSL VPN remote-access products for corporate networks, which was acquired by NetScreen Technologies in 2003.<ref name="WSJ2001" /><ref name="Computerworld2003"/> He went on to lead secure-access products at NetScreen and joined [[Juniper Networks]] after Juniper acquired NetScreen in 2004 where he held the position of executive vice president and general manager of the Security Products group until the end of 2005.<ref name="LightReading2005" />
+
+=== New Enterprise Associates ===
+In 2006, Kolluri joined [[New Enterprise Associates]] (NEA), a leading venture capital firm that is focused on helping entrepreneurs create and build major new technology based enterprises as a general partner.<ref>https://heritage.iitm.ac.in/node/5955</ref> Companies linked to his investments include [[The Climate Corporation]] (formerly Weatherbill), [[Robinhood Markets|Robinhood]], and VeloCloud, alongside personal early-stage investments in [[Aruba Networks]] and [[Bloom Energy]].<ref name="Fortune2015" /><ref name="ColumbiaBoV" /> He was also involved in NEA's activity in India and discussed investing there in a September 2013 ''[[Business Today (India)|Business Today]]'' interview.<ref name="Stanford2014" /><ref name="BusinessToday2013" /> In December 2016, He left NEA .<ref name="Axios2017" />
+
+=== Neotribe Ventures ===
+In 2017, Kolluri started Neotribe Ventures, a venture capital firm.<ref name="Axios2017"/> Launch in February 2017 with an initial target above $90 million for the first fund, has raise about $138 million and closed on $220 million for the outfit’s second fund, a sizable jump up from its $138 million debut fund.<ref name="Axios2017" /><ref name="TechCrunch2020" /> Kolluri wrote about what he looks for in founders in a September 2024 ''[[Fast Company]]'' article.<ref name="FastCompany2024" /> Neotribe has backed companies in enterprise software, cybersecurity, [[artificial intelligence]], energy, and healthcare, including early investment in molecular diagnostics company BillionToOne (BLLN), which went public in 2025.<ref name="Bloomberg2025" /> In 2026, Neotribe is on ''[[Time (magazine)|Time]]'' magazine's list of America's Top Venture Capital Firms.<ref name="Time2026" />
+
+== Recognition and academic affiliations ==
+Kolluri received the Distinguished Alumnus Award from IIT Madras in 2005 and the Dean's Award for Achievement from the University at Buffalo School of Engineering and Applied Sciences in 2015.<ref name="IITM_Heritage" /><ref name="Buffalo2015" /> In 2016, CB Insights and ''[[The New York Times]]'' included him on their top 100 venture capitalists list.<ref name="CBInsights2016" /> He has served on the Board of Visitors of [[Fu Foundation School of Engineering and Applied Science|Columbia University's Fu Foundation School of Engineering and Applied Science]]. In March 2024, Columbia Engineering announced him as the speaker for its graduate student Class Day ceremony in May 2024.<ref name="Columbia2024" /><ref name="ColumbiaBoV" />
+
+== References ==
+== References ==
+<references>
+<ref name="IITM_Heritage">{{cite web |title=Mr. Krishna Kittu Kolluri |website=Indian Institute of Technology Madras, Heritage Centre |url=https://heritage.iitm.ac.in/node/5955 |access-date=2026-12-11}}</ref>
+<ref name="BuffaloNews2015">{{cite web |title=School of Engineering and Applied Sciences graduates record number of master's students |website=University at Buffalo |date=2015-06-08 |url=https://engineering.buffalo.edu/home/news/seas.host.html/content/shared/engineering/home/articles/news-articles/2015/school-of-engineering-and-applied-sciences-graduates-record-numb.detail.html |access-date=2026-12-11}}</ref>
+<ref name="ColumbiaBoV">{{cite web |title=Kittu Kolluri |website=Columbia Engineering |url=https://www.engineering.columbia.edu/about/columbia-engineering-leadership/board-visitors/kittu-kolluri |access-date=2026-12-11}}</ref>
+<ref name="WSJ1999">{{cite news |title=Healtheon, WebMD Announce Plan for $5.5 Billion Stock Swap |work=The Wall Street Journal |date=1999-05-20 |url=https://www.wsj.com/articles/SB927205602260859038 |access-date=2026-12-11}}</ref>
+<ref name="Lewis1999">{{cite book |last=Lewis |first=Michael |title=The New New Thing: A Silicon Valley Story |publisher=W. W. Norton & Company |date=1999 |url=https://books.google.com/books/about/The_New_New_Thing.html?id=odqk4bsjdKAC |access-date=2026-12-11}}</ref>
+<ref name="WSJ2001">{{cite news |title=Neoteris Names Kittu Kolluri President and Chief Executive Officer |work=The Wall Street Journal |date=2001-11-05 |url=https://www.wsj.com/articles/SB100491851870196040 |access-date=2026-12-11}}</ref>
+<ref name="Computerworld2003">{{cite news |title=NetScreen to buy Neoteris for $265 million |work=Computerworld |date=2003-10-06 |url=https://www.computerworld.com/article/1726337/netscreen-to-buy-neoteris-for-265-million.html |access-date=2026-12-11}}</ref>
+<ref name="LightReading2005">{{cite web |title=Kittu Keeps the Kitty |website=Light Reading |date=2005 |url=https://www.lightreading.com/cable-technology/kittu-keeps-the-kitty |access-date=2026-12-11}}</ref>
+<ref name="Fortune2015">{{cite magazine |title=Robinhood, the app for no-commission stock trading, rakes in $50 million |magazine=Fortune |date=2015-05-07 |url=https://fortune.com/2015/05/07/robinhood-stock-trading-funding/ |access-date=2026-12-11}}</ref>
+<ref name="Stanford2014">{{cite web |title=New Enterprise Associates in India: The Agile International Venture Capital Firm |website=Stanford Graduate School of Business |date=2014 |url=https://www.gsb.stanford.edu/faculty-research/case-studies/new-enterprise-associates-india-agile-international-venture-capital |access-date=2026-12-11}}</ref>
+<ref name="BusinessToday2013">{{cite news |title=Venture capitalists investing in India after the rupee's fall |work=Business Today |date=2013-09-24 |url=https://www.businesstoday.in/opinion/interviews/story/venture-capitalists-investing-in-india-after-rupee-fall-130269-2013-09-24 |access-date=2026-12-11}}</ref>
+<ref name="Axios2017">{{cite news |last=Primack |first=Dan |title=Ex-NEA partner launches NeoTribe Ventures |work=Axios |date=2017-02-17 |url=https://www.axios.com/2017/12/15/ex-nea-partner-launches-neotribe-ventures-1513300510 |access-date=2026-12-11}}</ref>
+<ref name="TechCrunch2020">{{cite news |last=Loizos |first=Connie |title=Veteran VC Kittu Kolluri has $216 million more to invest through his new firm, Neotribe |work=TechCrunch |date=2020-07-17 |url=https://techcrunch.com/2020/07/17/veteran-vc-kittu-kolluri-has-216-million-more-dollars-to-invest-through-his-new-firm-neotribe/ |access-date=2026-12-11}}</ref>
+<ref name="FastCompany2024">{{cite magazine |last=Kolluri |first=Kittu |title=I'm a VC and these are the 7 things I look for in founders before investing |magazine=Fast Company |date=2024-09-13 |url=https://www.fastcompany.com/91188843/im-a-vc-and-these-are-the-7-things-i-look-for-in-founders-before-investing |access-date=2026-12-11}}</ref>
+<ref name="Bloomberg2025">{{cite news |last=Martinez |first=Amethyst |title=Molecular Diagnostics Firm BillionToOne raises $273 million in IPO |work=Bloomberg |date=2025-11-06 |url=https://www.bloomberg.com/news/articles/2025-11-06/molecular-diagnosis-firm-billiontoone-raises-273-million-in-ipo |access-date=2026-12-11}}</ref>
+<ref name="Time2026">{{cite magazine |last=Strebulaev |first=Ilya |title=America's Top Venture Capital Firms of 2026 |magazine=Time |date=2026-08-18 |url=https://time.com/article/2026/08/12/americas-top-venture-capital-firms-2026/ |access-date=2026-12-11}}</ref>
+<ref name="Buffalo2015">{{cite web |title=SEAS Dean's Award for Achievement |website=University at Buffalo School of Engineering and Applied Sciences |date=2015 |url=https://engineering.buffalo.edu/home/alumni/association/seas-deans-award-for-achievement.html |access-date=2026-12-11}}</ref>
+<ref name="CBInsights2016">{{cite web |title=The Top 100 Venture Capitalists in 2016 |website=CB Insights |date=2016-03-13 |url=https://www.cbinsights.com/research/2016-top-100-venture-capitalists/ |access-date=2026-12-11}}</ref>
+<ref name="Columbia2024">{{cite web |title=Kittu Kolluri Named 2024 Class Day Speaker for Columbia Engineering's Graduate Student Class Day |website=Columbia Engineering |date=2024-03-22 |url=https://www.engineering.columbia.edu/about/news/kittu-kolluri-named-2024-class-day-speaker-columbia-engineerings-graduate-student-class |access-date=2026-12-11}}</ref>
+</references>
+
+== External links ==
+* [https://www.neotribe.vc/ Neotribe Ventures]
+* [https://www.engineering.columbia.edu/about/columbia-engineering-leadership/board-visitors/kittu-kolluri Kittu Kolluri] at Columbia Engineering
+
+[[:Category:1963 births]]
+[[:Category:Living people]]
+[[:Category:American venture capitalists]]
+[[:Category:Emigrants from India to the United States]]
+[[:Category:Indian Institute of Technology Madras alumni]]
+[[:Category:University at Buffalo alumni]]

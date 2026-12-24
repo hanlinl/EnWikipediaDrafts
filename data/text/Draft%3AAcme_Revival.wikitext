@@ -1,0 +1,59 @@
+{{AfC submission|d|ai|u=Mediaacm|ns=118|decliner=Helpful Raccoon|declinets=20261118023757|ts=20261118000600}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Mediaacm|ns=118|decliner=Helpful Raccoon|declinets=20261117075733|small=yes|ts=20261109175846}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Mediaacm|ns=118|decliner=Silvers Rayleigh|declinets=20261104164543|small=yes|ts=20261104151532}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=The only significant coverage about the company is a series of local news pieces describing how it sued its customers (the other lawsuits don't have much independent coverage of the company itself). That doesn't seem like enough to meet [[WP:NCORP|Wikipedia's inclusion criteria]]. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 03:51, 18 November 2026 (UTC)}}
+
+{{AfC comment|1=The text has merely been reworded, not deleted and rewritten from scratch without an LLM. Continued resubmission without addressing this will lead to the draft being rejected. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 02:37, 18 November 2026 (UTC)}}
+
+{{AfC comment|1=Please ''delete'' (not just rewrite) all text, while keeping the review templates, and start over without an LLM. See [[Help:Your first article]] for general advice. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 07:57, 17 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to assist in drafting and revising this Wikipedia article about Acme Revival. AI assistance included improving grammar, clarity, neutrality, article structure, citation formatting, and descriptions of legal proceedings. ChatGPT also helped me understand Wikipedia's editing process and the reviewer's feedback. I reviewed the draft and its references before resubmission.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Mediaacm|Mediaacm]] ([[User talk:Mediaacm|talk]]) 17:58, 9 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help understand Wikipedia's editing, citation, and Articles for Creation submission process.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Mediaacm|Mediaacm]] ([[User talk:Mediaacm|talk]]) 15:15, 4 November 2026 (UTC)}}
+
+----
+
+{{Short description|American electronics repair company}}
+{{COI|date=November 2026}}
+{{Draft topics|north-america|business-and-economics|technology}}
+{{AfC topic|org}}
+
+'''Acme Revival''' is an American electronics repair company based in [[Colorado]], United States. Established in 2020, the company operates an online platform connecting customers with electronics repair technicians.<ref name="bbb">{{cite web |title=Acme Revival, Inc. |url=https://www.bbb.org/us/co/denver/profile/electronic-equipment-repair/acme-revival-inc-1296-1000125731 |access-date=2026-11-17 |website=Better Business Bureau}}</ref><ref name="wastedive">{{cite news |last=Quinn |first=Megan |date=2026-08-20 |title=Toast among first companies sued under Colorado's electronics repair law |url=https://www.wastedive.com/news/toast-sued-under-colorado-electronics-repair-law-acme-revival/828379/ |access-date=2026-11-17 |work=Waste Dive}}</ref>
+
+The company has received media coverage for lawsuits seeking access to manufacturers' repair materials under Colorado's [[right to repair]] legislation. It has also been the subject of investigative reporting concerning customer billing practices, equipment returns and legal disputes.<ref name="wastedive" /><ref name="customers">{{cite news |last1=Allen |first1=Jaclyn |last2=Vaccarelli |first2=Joe |title='Customers pay': Colorado electronics repair shop sues dozens of its online customers |url=https://www.denver7.com/news/investigations/customers-pay-colorado-electronics-repair-shop-sues-dozens-of-its-online-customers |access-date=2026-11-17 |work=Denver7}}</ref>
+
+== Company background and operations ==
+Acme Revival provides electronics repair services through an online platform and a network of technicians. According to ''Waste Dive'', the company facilitates repairs for customers across the United States, including repairs involving consumer electronics, cameras, videoconferencing equipment and point-of-sale systems.<ref name="wastedive" />
+
+According to the [[Better Business Bureau]], the company began operating on March 19, 2020, and was incorporated on March 30, 2020. Logan Beck is identified as its president in business records and as its chief executive in news coverage.<ref name="bbb" /><ref name="customers" />
+
+== Right-to-repair litigation ==
+In 2026, Acme Revival filed lawsuits against electronics manufacturers under Colorado's Consumer Repair Bill of Rights Act, whose provisions concerning consumer electronics took effect in January 2026.<ref name="wastedive" />
+
+In August 2026, ''Waste Dive'' reported that Acme Revival had filed separate lawsuits against [[Toast, Inc.|Toast]], [[Owl Labs]] and [[Blackmagic Design]]. The company alleged that the manufacturers had failed or refused to provide repair materials, including replacement parts, technical documentation, software and diagnostic tools, needed to complete customer-requested repairs.<ref name="wastedive" />
+
+The company argued that the alleged restrictions prevented it from servicing certain devices. Toast declined to comment, while Owl Labs and Blackmagic Design had not responded to ''Waste Dive'' requests for comment at the time of publication.<ref name="wastedive" />
+
+In September 2026, Acme Revival filed a lawsuit against [[Meta Platforms]], [[Luxottica]] and related entities concerning repair resources for [[Ray-Ban Meta]] smart glasses. According to ''Top Class Actions'', the complaint alleged that the companies had not provided requested replacement parts, technical documentation and software. Acme Revival sought access to the repair materials and compensation for alleged business losses. The allegations were claims made in litigation rather than established findings of wrongdoing.<ref name="meta">{{cite news |date=2026-09-19 |title=Lawsuit alleges Meta, Luxottica violate right to repair law with Meta smart glasses |url=https://topclassactions.com/lawsuit-settlements/lawsuit-news/lawsuit-alleges-meta-luxottica-violate-right-to-repair-law-with-meta-smart-glasses/ |access-date=2026-11-17 |work=Top Class Actions}}</ref>
+
+== Customer disputes and policy changes ==
+Acme Revival has been the subject of investigations by Denver7 concerning customer lawsuits, repair charges and delays in returning equipment.<ref name="customers" />
+
+Denver7 reported that the company had filed numerous lawsuits against customers over unpaid diagnostic charges, storage fees and related costs. Some customers disputed the charges and questioned whether the fees had been adequately disclosed. Beck defended the company's practices, arguing that customers had left equipment with the business and that the applicable charges had been communicated.<ref name="customers" />
+
+In a subsequent report, Denver7 stated that a Jefferson County judge had dismissed 47 lawsuits against out-of-state defendants because the court lacked jurisdiction. Following the decision, Acme Revival announced changes to its billing and equipment-return policies, including removing certain storage fees. Beck disagreed with the jurisdictional ruling but acknowledged that the company had made changes in response to the proceedings.<ref name="policy">{{cite news |last1=Allen |first1=Jaclyn |last2=Vaccarelli |first2=Joe |title=Colorado electronics repair shop changes policies after judge throws out lawsuits against customers |url=https://www.denver7.com/news/investigations/colorado-electronics-repair-shop-changes-policies-after-judge-throws-out-lawsuits-against-customers |access-date=2026-11-17 |work=Denver7}}</ref>
+
+Denver7 also investigated a dispute involving Colorado-based G-Way Solutions, which had paid approximately $7,000 for work on a testing instrument valued at about $100,000. The customer reported waiting more than a year for the equipment to be returned. The device was returned following inquiries by Denver7. Beck acknowledged that the company had failed to ensure delivery and attributed the delay to return-shipping problems.<ref name="equipment">{{cite news |last=Allen |first=Jaclyn |title=Denver7 Investigates helps Colorado company recover $100,000 test device from Acme Revival |url=https://www.denver7.com/news/investigations/denver7-investigates-helps-colorado-company-recover-100-000-test-device-from-acme-revival |access-date=2026-11-17 |work=Denver7}}</ref>
+
+== Consumer-protection and bankruptcy proceedings ==
+In June 2025, the State of Colorado initiated an adversary proceeding in the United States Bankruptcy Court for the District of Colorado involving Logan Beck and Acme Revival. The proceeding concerned allegations about business practices and claims associated with Beck's personal bankruptcy case.<ref name="ag">{{cite news |last1=Allen |first1=Jaclyn |last2=Vaccarelli |first2=Joe |title=Colorado AG's Office files complaint against Acme Revival on CEO's bankruptcy case |url=https://www.denver7.com/news/investigations/colorado-ags-office-files-complaint-against-acme-revival-on-ceos-bankruptcy-case-denver7-investigates |access-date=2026-11-17 |work=Denver7}}</ref><ref name="court">
+{{cite web |title=Order Granting Motion to Dismiss |url=https://www.govinfo.gov/content/pkg/USCOURTS-cob-1_25-ap-01184/pdf/USCOURTS-cob-1_25-ap-01184-0.pdf |website=GovInfo |publisher=United States Bankruptcy Court for the District of Colorado |date=2026-02-09 |access-date=2026-11-17}}
+</ref>
+
+According to the court's February 2026 order, the state's amended complaint alleged misleading and deceptive trade practices under the Colorado Consumer Protection Act and sought injunctive relief against Acme Revival. The company challenged the bankruptcy court's jurisdiction over the claim.<ref name="court" />
+
+On February 9, 2026, the bankruptcy court granted Acme Revival's motion to dismiss, finding that it lacked subject-matter jurisdiction over the state's claim against the company. The court dismissed Acme Revival from the adversary proceeding without deciding the merits of the underlying allegations.<ref name="court" />
+
+== References ==
+{{reflist}}

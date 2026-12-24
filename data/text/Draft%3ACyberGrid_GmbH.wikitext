@@ -1,0 +1,90 @@
+{{AI-generated|date=December 2026}}
+{{AfC submission|d|corp|u=SilentArchivist11|ns=118|decliner=Sulfurboy|declinets=20261201230423|reason2=ai|ts=20261201165339}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude for help finding sources and Google Translate for translating certain words from Slovenian (my primary language) to English.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:SilentArchivist11|SilentArchivist11]] ([[User talk:SilentArchivist11|talk]]) 16:53, 1 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:SilentArchivist11|SilentArchivist11]] ([[User talk:SilentArchivist11|talk]]) 16:45, 1 December 2026 (UTC)}}
+
+----
+{{Short description|Austrian energy software company}}
+{{Draft topics|media|business-and-economics|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Use dmy dates|date=November 2026}}
+{{Infobox company
+| name         = CyberGrid GmbH
+| type         = [[Subsidiary]] of [[EVN AG|EVN Group]]
+| industry     = Energy software
+| founded      = 2010
+| hq_location_city    = [[Vienna]]
+| hq_location_country = Austria
+| key_people = Alexander Kofink (CEO)<br />Peter Nemček (CTO and co-founder)<ref name="CGAbout" />
+| products     = CyberNoc
+| parent       = [[EVN AG|EVN Group]]
+| website      = {{URL|https://www.cyber-grid.com}}
+}}
+
+'''CyberGrid GmbH''' is an Austrian software company based in [[Vienna]]. It develops CyberNoc, a cloud-based platform that pools distributed energy resources such as battery storage, solar and wind installations and industrial loads into a [[virtual power plant]] and offers their flexibility on electricity markets.<ref name="BGEN2022" /><ref name="Taiyang" /> The company was founded in 2010<ref name="BGEN2022" /> and has been part of [[EVN AG|EVN Group]] since 2022.<ref name="BGEN2022" />
+
+== History ==
+CyberGrid was founded in 2010 in Vienna.<ref name="BGEN2022" /> Its first customer was the Slovenian distribution utility [[Elektro Ljubljana]], whose control centre began using the first version of CyberNoc in 2011.<ref name="ELJ2011" /> By mid-2013 the company's virtual power plant system had been introduced commercially in Slovenia.<ref name="EEPower2013" />
+
+On 3 July 2013, [[Toshiba]] announced that it had acquired a 76% interest in the company, as part of the expansion of its "smart community" business in Europe.<ref name="JapanTimes2013" /><ref name="EEPower2013" /> In September 2015, Toshiba announced that it had transferred its entire stake to the company's other shareholders and ended its involvement in the company's management. <ref name=Toshiba2015 />
+
+In March 2022, [[EVN Group]], an Austrian energy utility, acquired CyberGrid. EVN said the company's software for integrating renewable energy would complement its existing portfolio.<ref name="BGEN2022" />
+
+According to the company, later versions of CyberNoc added the ability to trade in markets for manual and automatic frequency restoration reserves, and in 2019 the platform was first connected to a 22&nbsp;MWh [[battery energy storage system]]. A further version released in 2023 added automated bidding, trading of frequency containment reserve and participation in intraday markets, and the platform was extended to residential assets such as home batteries, electric vehicles, photovoltaic systems and heat pumps.<ref name="EnergyCommunity" />
+
+CyberGrid has taken part in several EU-funded research and demonstration projects, including FLEXICIENCY<ref name="Flexiciency" /> and InterConnect, a €36&nbsp;million project on the interoperability of smart-home and energy-management devices.<ref name="InterConnect" />
+
+== Products ==
+CyberNoc is a cloud-based [[software as a service]] platform. It collects measurements from connected energy assets, estimates the flexibility they can offer, and submits bids to balancing and wholesale electricity markets, with bidding that can be automated.<ref name="Taiyang" /> The company states that it updates asset data every second and that the platform can connect assets regardless of type or manufacturer.<ref name="EnergyCommunity" />
+
+[[EVN AG|EVN Group]] uses the platform to market the flexibility of its own battery storage assets on balancing and wholesale markets.<ref name="Enlit" />
+
+== Awards ==
+* 2016 – MongoDB Innovation Award, Enterprise Startup category.<ref name="MongoDB2016" />
+* 2019 – Second European Power Network Award, presented by [[E.DSO]] and [[ENTSO-E]] at the InnoGrid2020+ conference in Brussels. The prize was shared with Western Power Distribution's Signposting Information project, and CyberGrid received it for CyberNoc.<ref name="ENTSOE2019" />
+* 2024 – The smarter E Award, Smart Integrated Energy category, for CyberNoc.<ref name="BatteriesIntl2024" />
+
+== References ==
+{{Reflist|refs=
+<ref name="BGEN2022">{{Cite web |title=Austrian EVN improves flexibility management capability by taking over cyberGRID |url=https://balkangreenenergynews.com/austrian-evn-improves-flexibility-management-capability-by-taking-over-cybergrid/ |website=Balkan Green Energy News |date=17 March 2022 |access-date=30 November 2026}}</ref>
+
+<ref name="Taiyang">{{Cite web |title=CyberGrid's SaaS Solution To Manage And Monetize Energy Sources |url=https://taiyangnews.info/technology/cybergrids-saas-solution-to-manage-and-monetize-energy-sources |website=TaiyangNews |access-date=30 November 2026}}</ref>
+
+<ref name="ELJ2011">{{Cite report |title=Annual Report 2011 |publisher=Elektro Ljubljana |url=https://www.elektro-ljubljana.si/Portals/0/Za-medije/Letna-porocila/EN/LP_ELJ_2011-ANG.pdf |page=7 |access-date=30 November 2026}}</ref>
+
+<ref name="EEPower2013">{{Cite web |last=Shepard |first=Jeff |title=Toshiba Acquires cyberGRID expanding Smart Grid Offering with Demand Response |url=https://eepower.com/news/toshiba-acquires-cybergrid-expanding-smart-grid-offering-with-demand-response/ |website=EEPower |date=2 July 2013 |access-date=30 November 2026}}</ref>
+
+<ref name="JapanTimes2013">{{Cite news |title=Toshiba buys Austrian firm to up infrastructure sector |url=https://japantimes.co.jp/news/2013/07/03/business/corporate-business/toshiba-buys-austrian-firm-to-up-infrastructure-sector |work=The Japan Times |date=3 July 2013 |access-date=30 November 2026}}</ref>
+
+<ref name="Toshiba2015">{{Cite press release |title=Toshiba dissolved its capital ties with cyberGRID |url=https://www.global.toshiba/ww/news/infrastructure/2015/09/news-20150924-01.html |publisher=Toshiba Corporation |date=24 September 2015 |access-date=30 November 2026}}</ref>
+
+<ref name="CGAbout">{{Cite web |title=About Us {{!}} CyberGrid: Driving Innovation in Energy Flexibility |url=https://www.cyber-grid.com/about |website=CyberGrid |publisher=CyberGrid GmbH |access-date=30 November 2026}}</ref>
+
+<ref name="EnergyCommunity">{{Cite web |title=CyberGrid: Flexibility Experts since 2010 |url=https://www.energy-community.org/dam/jcr:625e2e9f-e6d1-403f-8e08-cc3964bbbe2b/CyberGrid%20Flexibility%20Experts%20since%202010.pdf |publisher=CyberGrid GmbH (hosted by the Energy Community) |access-date=30 November 2026}}</ref>
+
+<ref name="Flexiciency">{{Cite press release |title=Simplifying Interactions Among Electricity Stakeholders |url=https://www.newswire.com/news/simplifying-interactions-among-electricity-stakeholders-20795642 |publisher=cyberGRID GmbH |via=Newswire |access-date=30 November 2026}}</ref>
+
+<ref name="InterConnect">{{Cite press release |title=cyberGRID Software to Connect 2,000 Flexible Energy Assets in Pan-European Interoperability Project |url=https://www.newswire.com/news/cybergrid-software-to-connect-2-000-flexible-energy-assets-in-pan-21156396 |publisher=cyberGRID GmbH |via=Newswire |access-date=30 November 2026}}</ref>
+
+<ref name="Enlit">{{Cite web |title=How intelligent flexibility can make renewables more profitable |url=https://www.enlit.world/library/how-intelligent-flexibility-can-make-renewables-more-profitable |website=Enlit Europe |access-date=30 November 2026}}</ref>
+
+<ref name="MongoDB2016">{{Cite press release |title=Third Annual MongoDB Innovation Award Winners Announced |url=https://www.mongodb.com/company/newsroom/press-releases/third-annual-mongodb-innovation-award-winners-announced |publisher=MongoDB |date=28 June 2016 |via=PR Newswire |access-date=30 November 2026}}</ref>
+
+<ref name="ENTSOE2019">{{Cite press release |title=ENTSO-E, E.DSO and partners award energy experts of tomorrow at Innogrid 2020+ kick-off |url=https://www.entsoe.eu/news/2019/05/13/press-release-entso-e-e-dso-and-partners-award-energy-experts-of-tomorrow-at-innogrid-2020-kick-off/ |publisher=ENTSO-E |date=13 May 2019 |access-date=30 November 2026}}</ref>
+
+<ref name="BatteriesIntl2024">{{Cite news |title=The Smarter E Europe announces 2024 winners |url=https://www.batteriesinternational.com/?p=19918 |work=Batteries International |date=21 June 2024 |access-date=30 November 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://www.cyber-grid.com}}
+
+[[:Category:Companies based in Vienna]]
+[[:Category:Austrian companies established in 2010]]
+[[:Category:Software companies of Austria]]
+[[:Category:Energy companies of Austria]]
+[[:Category:Smart grid]]

@@ -1,0 +1,133 @@
+{{AfC submission|d|corp|u=~2026-60986-60|ns=118|decliner=Sulfurboy|declinets=20261121075406|ts=20261118203935}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used AI to find additional sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-60986-60|~2026-60986-60]] ([[User talk:~2026-60986-60|talk]]) 20:39, 18 November 2026 (UTC)}}
+
+----
+
+{{Short description|British visual effects and computer animation company}}
+{{Draft topics|internet-culture|films}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox company
+| name = Untold Studios
+| logo = 
+| type = Independent company
+| founded = 2018
+| founder = {{Plainlist|
+* Darren O'Kelly
+* Rochelle Palmer
+* Neil Davies
+}}
+| num_employees =
+| industry = [[Visual effects]]
+| parent = 
+| website = {{URL|https://untoldstudios.tv}}
+}}
+'''Untold Studios''' is a British independent  [[visual effects]] and [[computer animation]] studio known for their work in film, television, music and advertising. Founded in 2018, the company is headquartered in [[London]] with studios in [[Los Angeles]], [[New York City]], [[Toronto]] and [[Mumbai]].<ref>{{cite web |last1=Butler |first1=Georgia |title=A VFX studio's story, Untold |url=https://www.datacenterdynamics.com/en/analysis/a-vfx-studios-story-untold/ |publisher=Data Center Dynamics |access-date=2026-11-18}}</ref><ref>{{cite web |title=Untold Studios Unlocks Creative Potential by Running Entirely on AWS |url=https://aws.amazon.com/solutions/case-studies/untold-studios-case-study/ |publisher=Amazon Work Services |access-date=2026-11-18}}</ref> It was established with a cloud-based production infrastructure, using cloud computing to support visual effects production and collaboration between artists working in different locations. It has provided visual effects for television productions including ''[[The Crown (TV series)|The Crown]]'', ''[[The Sandman (TV series)|The Sandman]]'', ''[[The Boys (TV series)|The Boys]]'' and ''[[Alien: Earth]]'', and feature films including ''[[Mission: Impossible – Dead Reckoning Part One]]'', ''[[Sonic the Hedgehog 3 (film)|Sonic the Hedgehog 3]]'', ''[[Lilo & Stitch (2025 film)|Lilo & Stitch]]'', ''[[The Running Man (2025 film)|The Running Man]]'', ''[[Remarkably Bright Creatures (film)|Remarkably Bright Creatures]]'', ''[[Masters of the Universe (2026 film)|Masters of the Universe]]'' and ''[[Ebenezer (2026 film)|Ebenezer]]''.<ref>{{cite web |title=Untold Studios Unlocks Creative Potential by Running Entirely on AWS |url=https://aws.amazon.com/solutions/case-studies/untold-studios-case-study/ |publisher=Amazon Work Services |access-date=2026-11-18}}</ref>
+
+== History ==
+Untold Studios was established in 2018 by Darren O'Kelly, Rochelle Palmer and Neil Davies. From its inception, the company adopted a cloud-based production model by working with [[Amazon Web Services]] (AWS) to develop its technical infrastructure, using cloud computing to provide artists with access to computing resources and production tools remotely.<ref>{{cite web |title=Telling the story of Untold Studios |url=https://www.investec.com/en_gb/focus/business-growth/telling-the-story-of-Untold-Studios.html |publisher=Investec |access-date=2026-11-18}}</ref><ref>{{cite web |title=Meet the Studio: Untold Studios |url=https://forums.autodesk.com/t5/community-blog-m-e-english/meet-the-studio-untold-studios/ba-p/13900456 |publisher=Autodesk |access-date=2026-11-18}}</ref> According to AWS, the studio launched its cloud-based operations within six weeks and expanded from an initial team of six to more than 100 employees within 13 months. In 2026, visual effects supervisor [[Sara Bennett]], a co-founder of the studio [[Milk VFX]] who won an Academy Award for ''[[Ex Machina]]'', joined the company's film and episodic division,<ref>{{cite web |last1=Sarto |first1=Dan |title=Untold Studios Adds Oscar-Winning VFX Supervisor Sara Bennett |url=https://www.awn.com/news/untold-studios-adds-oscar-winning-vfx-supervisor-sara-bennett |publisher=Animation World Network |access-date=2026-11-18}}</ref> while Adrianna "AJ" Cohen was appointed president of film and episodic visual effects.<ref>{{cite web |last1=Sarto |first1=Dan |title=Untold Studios Names Adrianna 'AJ' Cohen President of Film and Episodic VFX |url=https://www.awn.com/news/untold-studios-names-adrianna-aj-cohen-president-film-and-episodic-vfx |publisher=Animation World Network |access-date=2026-11-18}}</ref>
+
+== Filmography ==
+=== Film<ref>{{cite web |title=VFX - Untold Studios |url=https://untoldstudios.tv/vfx/?filter=film-episodic |publisher=Untold Studios |access-date=2026-11-18}}</ref> ===
+{| class="wikitable"
+|-
+! Year
+! Films
+! Distributor(s)
+|-
+|2022
+| ''[[The Woman King]]''
+| [[Sony Pictures Releasing]]
+|-
+| rowspan="3" | 2023
+| ''[[Sharper (film)|Sharper]]''
+| [[Apple Studios]]<br />[[A24]]
+|-
+| ''[[Rye Lane]]''
+| [[Searchlight Pictures]]
+|-
+| ''[[Mission: Impossible – Dead Reckoning Part One]]''
+| rowspan="2" | [[Paramount Pictures]]
+|-
+|2024
+| ''[[Sonic the Hedgehog 3 (film)|Sonic the Hedgehog 3]]''
+|-
+| rowspan="5" | 2025
+| ''[[Lilo & Stitch (2025 film)|Lilo & Stitch]]''
+| [[Walt Disney Pictures]]
+|-
+| ''[[Mission: Impossible – The Final Reckoning]]''
+| Paramount Pictures
+|-
+| ''[[Heads of State (film)|Heads of State]]''
+| [[Amazon MGM Studios]]
+|-
+| ''[[The Running Man (2025 film)|The Running Man]]''
+| Paramount Pictures
+|-
+| ''[[The Family Plan 2]]''
+| Apple Studios
+|-
+|rowspan="7" | 2026
+| ''[[Remarkably Bright Creatures (film)|Remarkably Bright Creatures]]''
+| [[Netflix]]
+|-
+| ''[[Masters of the Universe (2026 film)|Masters of the Universe]]''<ref>{{cite web |last1=Frei |first1=Vincent |title=Masters of the Universe - The Art of VFX |url=https://www.artofvfx.com/masters-of-the-universe/ |publisher=The Art of VFX |access-date=2026-01-22}}</ref>
+| Amazon MGM Studios
+|-
+|''[[Enola Holmes 3]]''
+|rowspan="2" | Netflix
+|-
+| ''[[The Last House]]''
+|-
+| ''[[The Dog Stars (film)|The Dog Stars]]''
+| [[20th Century Studios]]
+|-
+| ''[[Digger (2026 film)|Digger]]''
+| [[Warner Bros. Pictures]]
+|-
+| ''[[Ebenezer (2026 film)|Ebenezer]]''<ref>{{cite web |last1=Frei |first1=Vincent |title=Ebenezer - The Art of VFX |url=https://www.artofvfx.com/ebenezer/ |publisher=The Art of VFX |access-date=2026-11-18}}</ref>
+| Paramount Pictures
+|-
+|}
+
+===Television===
+*''[[The Crown (TV series)|The Crown]]'' (2019-2023)
+*''[[The Sandman (TV series)]]'' (2022-2025)
+*''[[Ted Lasso]]'' (2023)
+*''[[Citadel (TV series)]]'' (2023)
+*''[[Bodies (2023 TV series)|Bodies]]'' (2023)
+*''[[The Buccaneers (2023 TV series)|The Buccaneers]]'' (2023)
+*''[[Avatar: The Last Airbender (2024 TV series)|Avatar: The Last Airbender]]'' (2024-present)
+*''[[Knuckles (TV series)]]'' (2024)
+*''[[The Tattooist of Auschwitz]]'' (2024)
+*''[[The Boys (TV series)|The Boys]]'' (2024)
+*''[[1923 (TV series)|1923]]'' (2025)
+*[[Doctor Who series 15|''Doctor Who'' series 15]] (2025)
+*''[[Alien: Earth]]'' (2025)
+*''[[Neagley]]'' (2026)<ref>{{cite web |last1=Frei |first1=Vincent |title=Neagley - The Art of VFX |url=https://www.artofvfx.com/neagley/ |publisher=The Art of VFX |access-date=2026-11-18}}</ref>
+*''[[Below (miniseries)|Below]]'' (2026)<ref>{{cite web |last1=Frei |first1=Vincent |title=Below - The Art of VFX |url=https://www.artofvfx.com/below/ |publisher=The Art of VFX |access-date=2026-11-18}}</ref>
+*''[[The Lord of the Rings: The Rings of Power]]'' (2026)
+
+===Television Specials===
+{| class="wikitable"
+|-
+! Year
+! Films
+! Distributor(s)
+|-
+| 2022
+| ''[[Entergalactic (TV special)|Entergalactic]]''
+| [[Netflix]]
+|-
+| 2023
+| ''[[The Star Beast (Doctor Who episode)|The Star Beast]]''
+| [[BBC Television]]
+|-
+|}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

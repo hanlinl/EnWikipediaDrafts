@@ -1,0 +1,1075 @@
+{{AfC submission|d|reason|Please see [[WP:LLMTRANSLATE]], particularly prong 5 about properly attributing to the Wiki page you are translating from. |u=MORINAGARAMUNE|ns=118|decliner=Sulfurboy|declinets=20261205092948|ts=20261205085104}} <!-- Do not remove this line! -->
+{{AfC submission|d|reason|Please properly disclose your [[WP:COI]] before submitting for review.|u=MORINAGARAMUNE|ns=118|decliner=Sulfurboy|declinets=20261202075012|small=yes|ts=20261202051501}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help translate the Japanese Wikipedia article on Tetsuya Tamano into English and revise the wording of the English draft.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:MORINAGARAMUNE|MORINAGARAMUNE]] ([[User talk:MORINAGARAMUNE|talk]]) 08:51, 5 December 2026 (UTC)}}
+
+----
+{{Short description|Japanese graphic designer}}
+{{Draft topics|biography|east-asia}}
+{{AfC topic|blp}}
+
+{{Infobox person
+| name = Tetsuya Tamano
+| native_name = 玉野 哲也
+| native_name_lang = ja
+| image = Tamano Tetsuya Portrait.png
+| image_size = 280px
+| caption = Portrait of Tetsuya Tamano (Volterra, Italy, 1997). The notebook alternates between a diary of daily events and a dream diary recording dreams seen that day.
+| birth_date = 1972
+| nationality = Japanese
+| alma_mater = Musashino Art University
+| occupation = Graphic designer, art director, educator, researcher, visual artist
+| employer = Sapporo Otani University
+| known_for = ''Basic Language'', ''COLORS'', ''Jomugen Tetsuya''
+| children = Teruhiro Tamano
+| parents = Yoshio Tamano, Kiyoko Tamano
+| relatives = Toshio Tamano (uncle)
+| website = Tamano Laboratory
+}}
+
+{{Nihongo|'''Tetsuya Tamano'''|玉野 哲也|Tamano Tetsuya|born 1972|lead=yes}} is a Japanese [[graphic designer]] and [[art director]]. He is an associate professor in the Department of Fine Arts, Faculty of Art, at [[Sapporo Otani University]]. His specialty is visual communication design.<ref name="ja-ref1">Sapporo Otani University, [https://www.sapporo-otani.ac.jp/department/art/teachers/ "Tetsuya Tamano", Faculty of Art, Department of Fine Arts, faculty introduction].</ref><ref name="ja-ref2">Musashino Art University Press / publisher's profile on Pubridge, ''graphic elements'', author profile: Tetsuya Tamano (2015).</ref>
+
+Starting with ''Basic Language'', a computer graphics series that creates images from combinations of words, Tamano worked at FABRICA, a communication research center in [[Italy]]. Under [[Oliviero Toscani]], he collaborated with creators from different countries and produced posters associated with United Nations agencies. He served as art director for the magazine ''COLORS'' in Italy and, after returning to Japan, for ''Kokoku Hihyo'' (''Advertising Criticism''). At university, he researches and teaches visual communication without words, methods for organizing and structuring complex information, and idea-generation methods through studio exercises. In recent years, he has also incorporated AI-assisted expression and its applications into his research and teaching. Alongside social-engagement and international projects, his personal practice includes ''Jomugen Tetsuya'', in which he uses his long-running dream diaries as primary material and works with generative AI to reconstruct dream descriptions as images.<ref name="ja-ref2" /><ref name="ja-ref8">DNP Foundation for Cultural Promotion, [https://www.dnpfcp.jp/publications/annual/pdf/annual_09-10.pdf ''Annual 2009–2010'', “Kokoku Hihyo: End of One Era, Start of Another”].</ref>
+
+{{Anchor|ja-section0}}
+== Career ==
+
+Tamano was born in 1972 and grew up in Kawagoe, Saitama Prefecture. He also works as an educator, researcher, and visual artist.
+
+He graduated from the Department of Visual Communication Design, College of Art and Design, [[Musashino Art University]], and completed the required coursework without earning a degree in the doctoral program at the Graduate School of Engineering, Fukui University of Technology.<ref name="ja-ref1" /><ref name="ja-ref2" />
+
+Tamano was a classmate of painter [[Tetsuya Ishida]] in the Department of Visual Communication Design at Musashino Art University.<ref name="ja-ishida-catalogue">Musashino Art University, Visual Communication Design Course, ''Graduation Works Exhibition'', January 1996, p. 13; 10gokan-3f, 312Ⓑ. Tetsuya Ishida, “TV LIFE,” and Tetsuya Tamano, “Delicate Channel.” See the catalogue cover and p. 13.</ref><ref name="ja-ishida-desk">Tetsuya Tamano, “The World and Work of Tetsuya Ishida,” Fukui University of Technology, ''Work Studies'', lecture 13, 2020, 81-minute video.</ref> Their works were displayed in the same room at the graduation exhibition.<ref name="ja-ishida-catalogue" /> Tamano received an excellence award for his graduation project.<ref name="ja-review-source-136">Tetsuya Tamano, ''Education and Research Achievements'', 1 May 2025, PDF p. 33, “Awards for exhibited works” [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=33] (accessed 30 November 2026); records the March 1996 excellence award for the graduation project.</ref> In a later account, Tamano recalled that Ishida worked at the desk next to his, that they rarely spoke, and that they entered the same open-call exhibitions each year and competed for the grand prize.<ref name="ja-diary145">Tetsuya Tamano, “DIARY,” 30 November 2026, ''Jomugen Tetsuya''. Public diary recalling his student years and work at FABRICA, ''COLORS'', and ''Kokoku Hihyo''. [https://jomugen.tetsuya.tamanolab.com/text-diary.html] (accessed 30 November 2026).</ref>
+
+
+{{Anchor|ja-kisogengo}}In 1994, Tamano shifted from primarily hand-drawn work to computer graphics made on a [[Macintosh]]. In ''Basic Language'', he combined familiar words and arranged the images they suggested on the screen. Tamano has described the series as an attempt to render visually how combinations of words change form and meaning.<ref name="ja-diary145" />
+
+In 1995, he received the silver prize (third place) at the JACA Japan Visual Arts Exhibition. Tamano later recalled that turning to computer-based production marked a turning point that led to the award.<ref name="ja-diary145" /><ref name="ja-ref3">Tetsuya Tamano / Sapporo Otani University, ''Education and Research Achievements'' (2025 public edition).</ref><ref name="ja-review-source-137">Tetsuya Tamano, ''Education and Research Achievements'', 1 May 2025, PDF p. 33 [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=33] (accessed 30 November 2026); lists the June 1995 silver prize (third place) and awards in June and July 1996.</ref>
+
+In 1996, Tamano received grand prizes at the first Beijing International Computer Art Exhibition and the JACA ’96 Japan Visual Arts Exhibition special exhibition. The following year, his work appeared in “Work from Tokyo,” a feature in the design magazine ''Idea''. Tamano has said that these awards led to his invitation to FABRICA in Italy.<ref name="ja-ref3" /><ref name="ja-ref4">Seibundo Shinkosha, [https://www.idea-mag.com/en/idea_magazine/262/ ''Idea'', no. 262, “Work from Tokyo,” May 1997, feature contents].</ref><ref name="ja-verify-128">Sapporo Otani University public record, “Awards for exhibited works,” PDF p. 33 (Beijing exhibition and JACA special exhibition).</ref><ref name="ja-diary145" />
+
+In 1997, Tamano's classmate Ishida received the grand prize at the JACA Japan Visual Arts Exhibition.<ref name="ja-ishida-award">Wada Fine Arts, [https://wadafinearts.com/jp/en/tetsuyaishida/ “Tetsuya Ishida: Awards”].</ref>
+
+=== Work at FABRICA under Toscani ===
+
+[[File:スクリーンショット 2026-11-29 10.54.35.png|thumb|Tetsuya Tamano (left) with Issey Miyake at FABRICA.]]
+
+[[File:FABRICA CASTING LIVORNO 98.jpg|thumb|Group photograph for “CASTING LIVORNO” (1998). Oliviero Toscani is in the center; Tamano, who participated as a photographer, is beside him.]]
+
+[[File:Fabrica集合写真.jpg|thumb|A group photograph at FABRICA. Tetsuya Tamano is in the center.]]
+
+In 1994, Luciano Benetton and photographer Oliviero Toscani established FABRICA, a communication research center near [[Treviso]], in the [[Veneto]] region of northeastern Italy. Architect [[Tadao Ando]] designed the restoration and extension of its main building. According to Benetton's materials and Tamano's portfolio, at the time Tamano joined, FABRICA hosted up to 25 young creators under the age of 25, recommended from around the world, for residential creative work.<ref name="ja-v8-fabrica">[https://www.benettongroup.com/en/the-group/comunication/cultural-heritage/ Benetton Group, “Cultural Heritage”]; Tamano Laboratory Portfolio 2023, p. 44.</ref>
+
+When Issey Miyake visited Benetton and Toscani, Toscani asked Miyake to recommend one young person from Japan to join FABRICA. After returning to Japan, Miyake consulted artist Noriyuki Tanaka, who introduced Tamano to Miyake. In 1997, Tamano became the first Japanese person invited to FABRICA. Tamano recounted this sequence in a 2000 interview with ''sputnik magazine''.<ref name="ja-diary145" /><ref name="ja-v8-intro">''sputnik magazine'', 14 April 2000, pp. 025–027 (''FABRICA-COLORS.pdf'', p. 89). Tetsuya Tamano's account of his introduction to FABRICA.</ref><ref name="ja-verify-129">Nara Gakuen University public achievements record, “Work at FABRICA” (period of activity, recommendation by Issey Miyake, and invitation as the first Japanese participant) [https://www.naragakuen-u.jp/introduction/pdf/04_kyoikukenkyugyoseki_h2510.pdf].</ref>
+
+At FABRICA, Tamano studied under Toscani and produced posters and other work associated with the [[Office of the United Nations High Commissioner for Refugees]] (UNHCR) and the [[Food and Agriculture Organization]] (FAO). For the Italian magazine ''Sette'', he also created editorial pages using photography and graphics to express views on society.<ref name="ja-ref1" /><ref name="ja-ref2" /><ref name="ja-ref3" /><ref name="ja-v5-recommendation">''sputnik magazine'', “Colors: Tetsuya Tamano (Tama),” 14 April 2000, pp. 025–027. ''FABRICA-COLORS.pdf'', PDF p. 89.</ref>
+
+Tamano continued working at FABRICA, including on ''COLORS'', until July 2000. The magazine's editorial office and FABRICA were in the same location. People with whom he interacted there included Adam Broomberg,<ref name="ja-fabrica-friend-adam">[https://adambroomberg.com/ Adam Broomberg official website].</ref> Carlos Casas,<ref name="ja-verify-132">[https://www.carloscasas.net/ Carlos Casas official website]; Benetton Group, ''Integrated Report 2022'', pp. 128–129 (resident at FABRICA in the late 1990s) [https://www.benettongroup.com/site/assets/files/7902/dinamico_bilancio_integrativo_2022_new_2-en-video-2.pdf].</ref> Gala Fernández,<ref name="ja-fabrica-friend-gala">[https://www.marionfriedmann.com/gala-fernandez Marion Friedmann Gallery, “Gala Fernández Montero”].</ref> Akira Fujimoto,<ref name="ja-peer-1">[https://www.kanakawanishi.com/akira-fujimoto KANA KAWANISHI GALLERY, “Akira Fujimoto”]; 3331 Art Fair, “Akira Fujimoto,” 2015.</ref> Nina Gaul,<ref name="ja-fabrica-friend-nina">[https://www.oestudio.com.br/ OESTUDIO official website]; [https://www1.folha.uol.com.br/fsp/serafina/sr3008200902.htm ''Folha de S.Paulo'', 2009 (on Nina Gaul and Nobuyuki Ogata meeting at Benetton's research center)].</ref> Gabriella Gómez-Mont,<ref name="ja-fabrica-friend-gabriella">[https://www.experimentalistas.com/ Experimentalista]; [https://www-prod.media.mit.edu/people/g.gm/overview/ MIT Media Lab, “Gabriella Gómez-Mont” (FABRICA alumna)].</ref> Jaime Hayon,<ref name="ja-peer-0">[https://www.ied.es/noticias/jaime-hayon IED, “Jaime Hayon”]; [https://www.cassina.com/ww/en/contemporanei/jaime-hayon.html Cassina, “Jaime Hayon” (FABRICA and design department)].</ref> Anthony Keegan,<ref name="ja-fabrica-friend-anthony">[https://anthony-keegan.squarespace.com/ Anthony Keegan Design].</ref> Michal Kosakowski,<ref name="ja-peer-2">[https://dokweb.net/database/persons/biography/f8695601-6141-4c70-8349-d15451edf5e0/michal-kosakowski DOKweb, “Michal Kosakowski”].</ref> Jean-Sébastien Lallemand,<ref name="ja-fabrica-friend-lallemand">[https://www.jialigallery.com/artists/seba-lallemand/ Jiali Gallery, “Jean-Sébastien Lallemand”].</ref> Jason McGlade,<ref name="ja-verify-134">[https://www.jasonmcglade.com/ Jason McGlade official website], “Biography.”</ref> Boris Missirkov,<ref name="ja-fabrica-friend-boris">[https://www.missirkovbogdanov.com/ missirkov/bogdanov].</ref> James Mollison,<ref name="ja-verify-133">[https://www.jamesmollison.com/ James Mollison official website]; Benetton Group, ''Annual Report 1998'' (cover credits) [https://www.benettongroup.com/site/assets/files/6166/1998_annual_report_en.pdf].</ref> Nandlal Nayak,<ref name="ja-fabrica-friend-nandlal">''The Tribune'', [https://www.tribuneindia.com/news/nation/dhumkkudiya-a-tale-of-shattered-tribal-dreams-set-to-pierce-hearts-at-cannes-274869/ “Dhumkkudiya: A Tale of Shattered Tribal Dreams Set to Pierce Hearts at Cannes”]; “Tutti i colori della musica” [https://sgalambro.altervista.org/1998-08-07-tutti-i-colori-della-musica/].</ref> Joshua Ray Stephens,<ref name="ja-fabrica-friend-joshua">[https://www.thursdaycity.com/ Thursday City]; Wolfsonian–FIU, [https://thoughtsondemocracy.wolfsonian.org/teachers/thoughts-on-democracy/images/joshua-ray-stephens.html “Joshua Ray Stephens” (work at FABRICA)].</ref> Guillermo Tragant,<ref name="ja-peer-3">[https://www.tragant.com/about TRAGANT, “About”].</ref> Anselmo Tumpić,<ref name="ja-fabrica-friend-anselmo">[https://www.tumpic-prenc.hr/en/ Tumpić/Prenc].</ref> and Marcelo Zavareze (Batman Zavareze).<ref name="ja-fabrica-friend-marcelo">[https://www.batmanzavareze.com/ Batman Zavareze].</ref> This list of associates is based on Tamano's public diary and portfolio.<ref name="ja-diary145" /><ref name="ja-v8-fabrica" /><ref name="ja-review-source-138">Tetsuya Tamano, ''Education and Research Achievements'', 1 May 2025, PDF p. 31 [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=31] (accessed 30 November 2026); records his period of work on ''COLORS'' as July 1999–July 2000.</ref>
+
+Tamano continued his personal ''Basic Language'' work at FABRICA and held a solo exhibition at a Benetton shop in Milan in 1999. Works made during his residency were later shown at the FABRICA exhibition at the Ginza Graphic Gallery in Tokyo (2003) and “Fabrica: les yeux ouverts” at the [[Centre Pompidou]] in Paris (2006).<ref name="ja-ref3" /><ref name="ja-ref5">ZoneZero, [https://v1.zonezero.com/exposiciones/icon.eng.9.html “Tetsuya Tamano, Exhibitions”] (12 photographs; text credited to FABRICA).</ref><ref name="ja-ref10">DNP Foundation for Cultural Promotion, ''Annual 2010–2011'', “Exhibitions and Events,” May 2003, no. 204, FABRICA exhibition.</ref><ref name="ja-ref11">Centre Pompidou, [https://www.centrepompidou.fr/fr/programme/agenda/evenement/cTp5q6 “Fabrica: les yeux ouverts,” Paris, 2006].</ref>
+
+Some of Tamano's personal work from his FABRICA period was also published by the online photography gallery ZoneZero. The series consists of 12 color and monochrome photographs responding to questions about how to view contemporary society. Benetton's 1998 annual report credits him with the cover concept. The cover of ''COLORS'' no. 33, “Venice,” lists photographer James Mollison and Tamano.<ref name="ja-ref5" /><ref name="ja-ref6">Benetton Group, [https://www.benettongroup.com/site/assets/files/6166/1998_annual_report_it.pdf ''Annual Report 1998'', cover / concept credit].</ref><ref name="ja-ref7">Benetton Group, ''COLORS'' magazine cover archive, no. 33, “Venice.”</ref>
+
+=== ''COLORS'' and ''Kokoku Hihyo'' ===
+
+[[File:COLORS MAGAZINE by Tetsuya TAMANO.png|thumb|Covers of ''COLORS'' art-directed by Tamano. The upper row shows no. 33, “Venice: How Much?” and no. 36, “Monoculture.”]]
+
+[[File:Oliviero and Tama.jpg|thumb|An editorial meeting for ''COLORS''. From left: Oliviero Toscani and Tetsuya Tamano.<ref name="ja-colors-meeting-source">Photograph published in ''Kokoku Hihyo'', no. 230, “All About Benetton,” Madra Publishing, September 1999.</ref>]]
+
+In 1999, Tamano became the fourth art director of the visual magazine ''COLORS''. He art-directed issues on themes including “Mother,” “Monoculture,” and “Prayer.” After returning to Japan, he became art director of ''Kokoku Hihyo'' (''Advertising Criticism'').<ref name="ja-ref2" /><ref name="ja-ref3" /><ref name="ja-ref7" /><ref name="ja-ref8" /><ref name="ja-verify-130">Sapporo Otani University public achievements record, “COLORS” (record of Tamano as its fourth art director).</ref>
+
+The ''Kokoku Hihyo'' reporting team interviewed Tamano in Italy for its September 1999 feature “All About Benetton.”<ref name="ja-medref-56">''Kokoku Hihyo'', no. 230, Madra Publishing, September 1999, “All About Benetton.”</ref> Following the interview, Tamano served as art director of Madra Publishing's monthly magazine ''Kokoku Hihyo'' for one year in 2001.<ref name="ja-diary145" /> The magazine's cover and pages changed with successive art directors. Tamano succeeded Kazunari Hattori, and Gugi Akiyama took over the following year. In issue 245 (January 2001), Tamano was also featured in a four-page interview as one of “21 Creators Shaping the 21st Century.”<ref name="ja-ref3" /><ref name="ja-ref8" /><ref name="ja-ref9">National Diet Library, [https://ndlsearch.ndl.go.jp/books/R000000004-I5674976 “Tetsuya Tamano (art director/designer): Interview,”] ''Kokoku Hihyo'', no. 245, Madra Publishing, January 2001, pp. 84–87, bibliographic ID 5674976.</ref>
+
+In 2001, Tamano designed the “iii” logo and publicity materials for the University of Tokyo's Interfaculty Initiative in Information Studies. From 2006 to 2008, he worked as art director for “fibercity,” an urban research project led by Hidetoshi Ohno's laboratory in the University of Tokyo's Department of Architecture and Graduate School of Frontier Sciences. He organized the research on shrinking cities into illustrations for publications and exhibition panels.<ref name="ja-ref3" /><ref name="ja-ref12">Shinkenchiku-sha, [https://backnumber.japan-architect.co.jp/japanese/2maga/ja/ja0063/top.html ''JA'' no. 63, ''TOKYO 2050 fibercity''].</ref><ref name="ja-review-source-139">Tetsuya Tamano, ''Education and Research Achievements'', 1 May 2025, PDF p. 32, “fibercity” (accessed 30 November 2026); records the laboratory and his work as art director.</ref>
+
+His work for the Interfaculty Initiative included the “iii” logo, faculty introduction booklets, and posters. For “fibercity,” he worked with diagrams made by laboratory students, advising on how to order and scale information to convey the research, and helped redesign the illustrations. Publications presenting the research included ''JA'' no. 63, ''TOKYO 2050 fibercity''.<ref name="ja-ref3" /><ref name="ja-ref12" />
+
+In 2001, Tamano participated in TAKEO PAPER SHOW “White Paper,” exhibiting work under the theme “Paper-like, unprintable paper.”<ref name="ja-review-source-144">TAKEO PAPER SHOW 2001, “White Paper,” 19–22 April 2001, Spiral Garden and Hall [https://takeopaper.com/finder/tps/2001/]; Tetsuya Tamano is listed among third-floor exhibitors.</ref>
+
+== Design education ==
+
+Tamano describes assignments used in his teaching and how he conducts them in the co-authored book ''graphic elements: Basic Exercises in Graphic Design'' and in his education and research achievements records.<ref name="ja-ref14" /><ref name="ja-ref21" />
+
+After returning from Italy, Tamano was invited by Katsuhito Oibe, who had supervised his seminar as a student, to teach graphic design in the Department of Design Informatics in the correspondence education program at Musashino Art University's College of Art and Design in 2002. From 2011, he taught in the Department of Information Science, Faculty of Information Science, at Nara Sangyo University (now Nara Gakuen University); from 2015, he taught design in the Department of Design, Faculty of Environmental and Information Sciences, at Fukui University of Technology. In 2024, he joined the Department of Fine Arts, Faculty of Art, at Sapporo Otani University. He is scheduled to transfer to the Department of Design, Faculty of Art, at Sapporo University of the Arts in April 2027.<ref name="ja-ref2" /><ref name="ja-ref3" /><ref name="ja-ref13">Sapporo Otani University Alumni Association, [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/graduate/alumni/dousoukaidayori_48.pdf ''Alumni Association Newsletter'', no. 48, 1 October 2024], introduction of new faculty in the Department of Fine Arts.</ref><ref name="ja-v5-appointment">Confirmation of Tamano's planned affiliation; the university name change and establishment of the department are described on the official Sapporo University of the Arts website.</ref><ref name="ja-verify-131">Sapporo University of the Arts, [https://www.satsugei.ac.jp/design/faculty/ “Design Department Faculty”] (listing Tetsuya Tamano).</ref><ref name="ja-review-source-140">Tetsuya Tamano, ''Education and Research Achievements'', 1 May 2025, PDF pp. 1–2 [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=1] (accessed 30 November 2026); records his teaching of foundational graphic design courses from 2002.</ref>
+
+{{Anchor|ja-teaching-2}}
+=== Butterfly assignment ===
+
+[[File:蝶課題参考作品.png|thumb|“Careless types: I messed up.” Examples compare spilled sauce, burnt food, and broken plates to butterfly specimens. Tamano teaches the butterfly assignment.]]
+
+Students classify a single subject in a format reminiscent of a butterfly specimen. “Water,” for example, can be divided into ice, liquid water, and vapor, or into oceans, lakes, and rivers. The choice changes the group of butterflies that represents the same subject. What counts as one group, and which differences should stand out? The assignment asks students to communicate their chosen criteria through the forms and arrangement of the butterflies.<ref name="ja-ref14">National Institute of Informatics / CiNii Books, ''Graphic elements: Basic Exercises in Graphic Design'', Musashino Art University Press, April 2015, ISBN 9784864630290, contents 3 and 5.</ref><ref name="ja-ref21">Tetsuya Tamano, ''Education and Research Achievements'', 1 May 2026: examples of teaching methods, educational and professional achievements, books, and creative work.</ref>
+
+“Information line-segment editing,” incorporated into the [[#ja-teaching-2|butterfly assignment]], reorganizes information by developing relationships among elements through lines, planes, and three-dimensional forms.
+
+Students create three butterflies from one subject. The specimen format makes it possible to compare what the three have in common and where they differ when viewed as a set. Choosing a classification criterion and shaping the work so that the criterion can be read are treated as a continuous process of information editing.<ref name="ja-rev4-edu4">Tamano Laboratory Portfolio 2023, p. 4.</ref>
+
+As Tamano moved between teaching at Musashino Art University, Nara Gakuen University, and Fukui University of Technology, he compiled examples of the assignment into teaching materials. In 2016, he produced a 65-page booklet at Fukui University of Technology, ''The “Butterfly Assignment” and Examples'', to show how different classifications and forms can emerge from the same specimen format.<ref name="ja-v5-manual0">Tetsuya Tamano, ''Education and Research Achievements'', entry for supplementary teaching materials, September 2016.</ref>
+
+{{Anchor|ja-teaching-3}}
+=== Visual Opinion ===
+
+[[File:FABRICA SETTE OPINION by Tetsuya TAMANO.png|thumb|Nine opinion advertisements for ''Sette'' on topics including the environment, nuclear power, and smoking. Art direction and design by Tetsuya Tamano.]]
+
+This assignment grew out of Tamano's work for the Italian magazine ''Sette'' at FABRICA. Students express an opinion about society in a single image. In correspondence-course critiques, instructors were shown students' idea sketches without the accompanying explanations. They reported separately what they thought was depicted and what opinion they understood the image to express. Students compared these readings with their own intentions and developed the next proposal.<ref name="ja-ref3" /><ref name="ja-ref21" />
+
+The exercise asks whether viewers who have not read an explanation can understand the creator's opinion from the relationships among objects in the image. Tamano compiled supplementary teaching material on how combinations of forms and arrangements create meaning under the term “visual grammar.”<ref name="ja-rev4-edu5">Tamano Laboratory Portfolio 2023, p. 5.</ref>
+
+Works submitted at Musashino Art University and Nara Gakuen University were later organized by academic year. In 2016, Tamano produced a 91-page teaching resource for the “Graphic Design Workshop” at Fukui University of Technology. It assembled student work from several years as examples for later students to study how images are read and how opinions can be communicated.<ref name="ja-v5-manual1">Tetsuya Tamano, ''Education and Research Achievements'', entry for supplementary teaching materials, September 2016.</ref>
+
+In the co-authored 2015 book ''graphic elements: Basic Exercises in Graphic Design'', Tamano wrote chapters 3, “Thinking about Categories,” and 5, “Visualizing Messages,” corresponding to these two exercises.<ref name="ja-ref14" /><ref name="ja-ref21" />
+
+{{Anchor|ja-teaching-4}}
+=== Association Rope ===
+
+“[[#ja-teaching-4|Association Rope]]” is an exercise in which students continue associations from one word to another, then combine the words arranged on a page in different orders to develop new images and stories. In 2018, Tamano presented on its application to character design at the fifth-branch research meeting of the Japan Society for the Science of Design.<ref name="ja-ref3" />
+
+Students first trace branching associations through words and then rearrange them on a page. Two words that were far apart in the original sequence may end up next to each other; students then use them to develop another image or story. The exercise treats this process as a method of generating ideas.<ref name="ja-ref3" />
+
+{| class="wikitable mw-collapsible mw-collapsed" style="width:100%;"
+|+ Assignments, workshops, and public lectures (40)
+|-
+! Period !! Institution / host !! Assignment or lecture !! Description
+|-
+| 2002.07–2016.03 || Musashino Art University || Graphic Design Basics 1 || In-person exercises in ideation, production, and critique.
+|-
+| 2002.07–2026.05* || Musashino Art University / Nara Gakuen University / Fukui University of Technology / Sapporo Otani University || [[#ja-teaching-4|Association Rope]] || Word association and rearrangement.
+|-
+| 2002.09–2016.03 || Musashino Art University || Graphic Design Basics 2 || Exercises in visual communication through correspondence-course critique.
+|-
+| 2011.04–2015.03 || Nara Gakuen University || Digital Drawing || Repeatedly edit a photograph of one's own face and try image-processing techniques.
+|-
+| 2011.04–2015.03 || Nara Gakuen University || Mixed Picture || Each student contributes 3,000 photographs; the group creates a 48-page book around individual themes.
+|-
+| 2011.04–2015.08 || Nara Gakuen University || Mind Pamphlet || Edit memories and future aspirations into a self-introduction booklet using both vertical and horizontal typography.
+|-
+| 2011.04–2026.05* || Nara Gakuen University / Fukui University of Technology || Business cards and print-ready data || Edit a portrait taken on the spot, set the type, and produce a printable business card.
+|-
+| 2011.09–2015.03 || Nara Gakuen University || On-demand textbook || Build a website while compiling the operations and knowledge needed into a textbook.
+|-
+| 2011–2015 || Nara Gakuen University || Trying out smartphones || Outreach and public lectures (period varies by host institution).
+|-
+| 2012.04–2015.08 || Nara Gakuen University || Collaborative website production || Divide reporting, writing, design, and other tasks and create a site based on field reporting.
+|-
+| 2015.09–2024.03 || Fukui University of Technology || Common-sense quiz || Students write questions about what they consider common knowledge, answer one another's questions, and mark their own questions.
+|-
+| 2016.04–2024.03 || Fukui University of Technology || Paper airplanes and their plans || Fold an original aircraft, draw instructions that children can follow, and record its flight distance.
+|-
+| 2016.04–2024.03 || Fukui University of Technology || Mobile || Translate a chosen theme into materials and forms, balance their weight, and suspend the work in space.
+|-
+| 2016.04–2024.03 || Fukui University of Technology || “○○-person croquis” || Take turns modeling and draw everyone while varying materials, drawing hands, and time limits.
+|-
+| 2016.04–2024.03 || Fukui University of Technology || Matryoshka interview || Draw a portrait of a speaker within a matryoshka-shaped frame while listening to a public interview.
+|-
+| 2016.04–2024.03 || Fukui University of Technology || A single line || Draw past events and future goals as one line and use it to introduce oneself.
+|-
+| 2016.04–2024.03 || Fukui University of Technology || Map of childhood games || Talk about games played in childhood and draw remembered places and people on a pictorial map.
+|-
+| 2016.04–2024.03 || Fukui University of Technology || Blindfold walk || Compare a route map made by a guide with the impressions recorded by a person walking with eyes closed.
+|-
+| 2016.04–2024.03 || Fukui University of Technology || Wheelchair experience || Travel in a wheelchair and observe a familiar route from a different perspective.
+|-
+| 2016.04–2024.03 || Fukui University of Technology || Thai typography with iron-on beads || Treat each bead as a pixel and arrange a nameplate and portrait.
+|-
+| 2016.04–2024.03 || Fukui University of Technology || A day in four-panel comics || Describe four events from the first day of school.
+|-
+| 2016.04–2024.03 || Fukui University of Technology || Storyboard relay || Pass the continuation of a drawing to the person next to you and create a story together until the notebook goes around the group.
+|-
+| 2016.04–2024.03 || Fukui University of Technology || Replica made from one sheet of paper || Observe the shape, color, and texture of a familiar object and reproduce it using one B3 sheet of Kent paper.
+|-
+| 2016.04–2026.05* || Fukui University of Technology / Sapporo Otani University || Motion pictograms || Observe walking, running, and jumping; represent them by arranging 30 components in a 5 × 5 grid.
+|-
+| 2016.09–2024.03 || Fukui University of Technology || Drawn lecture report || Respond visually to lecture topics such as the invention of writing and messages to extraterrestrials.
+|-
+| 2016.09–2024.03 || Fukui University of Technology || Summer free project || Combine materials used in class to depict a subject chosen independently during the summer holiday.
+|-
+| 2016.09–2024.03 || Fukui University of Technology || F’s Design REVIEW || Produce an annual 64-page publication introducing graduation projects and research, from interviews through color proofing.
+|-
+| 2016–2024 || Fukui University of Technology || Social issues seen through student assignments || Outreach and public lectures (period varies by host institution).
+|-
+| 2016–2024 || Fukui University of Technology || Parent-and-child business-card design || Outreach and public lectures (period varies by host institution).
+|-
+| 2016–2024 || Fukui University of Technology || Idea generation through [[#ja-teaching-4|Association Rope]] || Outreach and public lectures (period varies by host institution).
+|-
+| 2016–2024 || Fukui University of Technology || What is design? || Outreach and public lectures (period varies by host institution).
+|-
+| 2016–2024 || Fukui University of Technology || Motion pictograms || Outreach and public lectures (period varies by host institution).
+|-
+| 2017.04–2024.03 || Fukui University of Technology || F’s Design NEWS || Report and photograph departmental news and publish it three times a year in an eight-page A5 newsletter.
+|-
+| 2018.09–2024.03 || Fukui University of Technology || Group work on social problems || Students in housing, product, and media design form groups and present proposals for social issues at a critique session.
+|-
+| 2019.04–2024.03 || Fukui University of Technology || Color composition using PCCS || Use paints to study color relationships through value and saturation, tone, color schemes, and composition.
+|-
+| 2020.09–2024.03 || Fukui University of Technology || Good and bad design in Fukui || Walk through the city, record things to improve, and develop concrete proposals in groups.
+|-
+| 2024.04–2026.05* || Sapporo Otani University || Group research presentations on contemporary art || Groups of four research an area of interest and present their findings in writing and orally.
+|-
+| 2024.06–2026.05* || Sapporo Otani University || Creative exercise using image-generating AI || Select and edit generated images to create a collection, a four-panel story, and a picture book.
+|-
+| 2024.09–2026.05* || Sapporo Otani University || Picture-book production || Create a 15 cm square, 12-page story, from original illustrations through typesetting, printing, and binding.
+|-
+| 2024–2026.05* || Sapporo Otani University || Motion pictograms || Outreach and public lectures (period varies by host institution).
+|}
+
+Source: ''Education and Research Achievements'', 1 May 2026. * Ongoing as of that date.<ref name="ja-ref21" />
+{| class="wikitable mw-collapsible mw-collapsed" style="width:100%;"
+|+ Courses taught (lectures, practical courses, and seminars) (53)
+|-
+! Period !! Institution !! Course and format
+|-
+| 2002–2015 || Musashino Art University || Graphic Design Basics 1 (15 in-person practical sessions)
+|-
+| 2002–2015 || Musashino Art University || Graphic Design Basics 2 (15 in-person practical sessions)
+|-
+| 2002–2015 || Musashino Art University || Image Editing (correspondence-course practical work)
+|-
+| 2011–2015 || Nara Gakuen University || Web Design Basics and HTML (15 practical sessions)
+|-
+| 2011–2015 || Nara Gakuen University || Web Design (15 practical sessions)
+|-
+| 2011–2015 || Nara Gakuen University || Desktop Publishing (15 practical sessions)
+|-
+| 2011–2015 || Nara Gakuen University || Introduction to Digital Expression (30 practical sessions)
+|-
+| 2011–2015 || Nara Gakuen University || Digital Content Production I (30 practical sessions)
+|-
+| 2011–2015 || Nara Gakuen University || Digital Content Production III (30 practical sessions)
+|-
+| 2011–2015 || Nara Gakuen University || Information Studies Exercise Ib / Information Studies Seminar IIA (15 practical sessions)
+|-
+| 2011–2015 || Nara Gakuen University || Information Studies Seminar IIB (15 practical sessions)
+|-
+| 2011–2015 || Nara Gakuen University || Information Studies Seminar III (year-long)
+|-
+| 2011–2015 || Nara Gakuen University || Information Studies Seminar IV / Graduation Project (year-long)
+|-
+| 2015–2024 || Fukui University of Technology || Career Seminar I (8 lectures)
+|-
+| 2015–2024 || Fukui University of Technology || Career Seminar II (8 lectures)
+|-
+| 2015–2024 || Fukui University of Technology || Career Seminar III (8 lectures)
+|-
+| 2015–2024 || Fukui University of Technology || Career Seminar IV (8 lectures)
+|-
+| 2015–2024 || Fukui University of Technology || Technical Writing (8 practical sessions)
+|-
+| 2015–2024 || Fukui University of Technology || Presentation (8 practical sessions)
+|-
+| 2015–2024 || Fukui University of Technology || Research Project (15 practical sessions)
+|-
+| 2015–2024 || Fukui University of Technology || Fundamentals of Environmental and Information Studies (15 practical sessions)
+|-
+| 2015–2024 || Fukui University of Technology || Environmental and Information Studies Exercise 1 (15 practical sessions)
+|-
+| 2015–2024 || Fukui University of Technology || Environmental and Information Studies Exercise 2 (15 practical sessions)
+|-
+| 2015–2024 || Fukui University of Technology || Environmental and Information Studies Exercise 3 (15 practical sessions)
+|-
+| 2015–2024 || Fukui University of Technology || Introduction to Design Studies (one lecture)
+|-
+| 2015–2024 || Fukui University of Technology || Studies in Artists' Work (two lectures)
+|-
+| 2015–2024 || Fukui University of Technology || Work Studies (one lecture and 14 extracurricular study sessions)
+|-
+| 2015–2024 || Fukui University of Technology || Introduction to Environmental and Information Studies (one lecture)
+|-
+| 2015–2024 || Fukui University of Technology || Advanced Multimedia Engineering (graduate course; 15 lectures)
+|-
+| 2015–2024 || Fukui University of Technology || Media Studies (7 lectures)
+|-
+| 2015–2024 || Fukui University of Technology || Fundamentals of Design Theory (7 lectures)
+|-
+| 2015–2024 || Fukui University of Technology || Form and Design Workshop I (30 practical sessions)
+|-
+| 2015–2024 || Fukui University of Technology || Form and Design Workshop II (30 practical sessions)
+|-
+| 2015–2024 || Fukui University of Technology || Graphic Design Workshop (15 practical sessions)
+|-
+| 2015–2024 || Fukui University of Technology || Digital Expression Techniques (15 practical sessions)
+|-
+| 2015–2024 || Fukui University of Technology || Design Studies (15 seminar sessions)
+|-
+| 2015–2024 || Fukui University of Technology || Graduation Research (year-long seminar)
+|-
+| 2015–2024 || Fukui University of Technology || Special Design Studies Practicum A (graduate course; year-long seminar)
+|-
+| 2015–2024 || Fukui University of Technology || Design and Form Studies II (graduate course; 15 practical sessions)
+|-
+| 2015–2024 || Fukui University of Technology || Design Seminar A / Master's Research (graduate course; year-long seminar)
+|-
+| 2024–2026.05* || Sapporo Otani University || Graphic Design and Illustration Studies A (30 practical sessions)
+|-
+| 2024–2026.05* || Sapporo Otani University || Graphic Design and Illustration Studies C (30 practical sessions)
+|-
+| 2024–2026.05* || Sapporo Otani University || Graphic Design and Illustration Studies D (30 practical sessions)
+|-
+| 2024–2026.05* || Sapporo Otani University || Media Expression Seminar A (15 practical sessions)
+|-
+| 2024–2026.05* || Sapporo Otani University || Media Expression Seminar B (15 practical sessions)
+|-
+| 2024–2026.05* || Sapporo Otani University || Media Expression Seminar C (15 practical sessions)
+|-
+| 2024–2026.05* || Sapporo Otani University || Media Expression Seminar D (15 practical sessions)
+|-
+| 2024–2026.05* || Sapporo Otani University || Media Studies A (30 practical sessions)
+|-
+| 2024–2026.05* || Sapporo Otani University || Common Foundations B (68 practical sessions)
+|-
+| 2024–2026.05* || Sapporo Otani University || General Expression Exercise A (48 practical sessions)
+|-
+| 2024–2026.05* || Sapporo Otani University || First-Year Education and Information Literacy (8 practical sessions)
+|-
+| 2024–2026.05* || Sapporo Otani University || Creators' Library (one lecture)
+|-
+| 2024–2026.05* || Sapporo Otani University || Graduation Project (year-long seminar)
+|}
+
+Source: ''Education and Research Achievements'', 1 May 2026. * Ongoing as of that date.<ref name="ja-ref21" />
+
+{| class="wikitable mw-collapsible mw-collapsed" style="width:100%;"
+|+ Textbooks and teaching materials (original titles) (19)
+|-
+! Date !! Institution !! Title / material
+|-
+| 2006.09 || Musashino Art University || Supplementary material for in-person course assignments
+|-
+| 2006.09 || Musashino Art University || Supplementary material for correspondence-course assignments
+|-
+| 2016.09 || Fukui University of Technology || ''The “Butterfly Assignment” and Examples'' / supplementary teaching booklet (A4, 65 pages)
+|-
+| 2016.09 || Fukui University of Technology || ''The “Visual Opinion” Assignment and Examples'' / supplementary teaching booklet (A4, 91 pages)
+|-
+| 2016.09 || Fukui University of Technology || ''The “Opinion Advertisement” Assignment and Examples'' / supplementary teaching booklet (A4, 47 pages)
+|-
+| 2020.05 || Fukui University of Technology || Fundamentals of Design Theory / supplementary video material
+|-
+| 2020.05 || Fukui University of Technology || Introduction to Design Studies / supplementary video material
+|-
+| 2020.05 || Fukui University of Technology || Studies in Artists' Work / supplementary video material
+|-
+| 2020.08 || Fukui University of Technology || Work Studies / supplementary video material
+|-
+| 2020.08 || Fukui University of Technology || Media Studies / supplementary video material
+|-
+| 2020.04 || Fukui University of Technology || Form and Design Workshop I / supplementary video material
+|-
+| 2020.08 || Fukui University of Technology || Form and Design Workshop II (lecture component) / supplementary video material
+|-
+| 2020.04 || Fukui University of Technology || Form and Design Workshop II (color composition) / supplementary video material
+|-
+| 2020.04 || Fukui University of Technology || Form and Design Workshop II (sculptural forms) / supplementary video material
+|-
+| 2021.03 || Fukui University of Technology || Form and Design Workshop II (replica construction) / supplementary video material
+|-
+| 2020.08 || Fukui University of Technology || Graphic Design Workshop / supplementary video material
+|-
+| 2020.08 || Fukui University of Technology || Technical Writing / supplementary video material
+|-
+| 2024.06 || Sapporo Otani University || Creators' Library / introduction to Tamano Laboratory (video)
+|-
+| 2015/4 || Musashino Art University || ''Graphic Elements: Basic Exercises in Graphic Design''
+|}
+
+=== Social and community-engaged design ===
+
+This section is based on Tamano's education and research achievements records, supplemented by publicly available records from universities, local authorities, and media organizations. Activities and responsibilities based on the achievements records are identified as information reported in those records.<ref name="ja-ref21" />
+
+==== Oleander Story ==== 
+
+In 2001, a competition began in which elementary and junior high school students expressed their thoughts about peace through painting, calligraphy, and book reports after reading ''The Oleander Story: I'm Sorry I Forgot You'', written and illustrated by Hiroshima lawyer Shumpei Ogata.<ref name="ja-contest-48">Kuwana City Medical Center, [https://www.kuwanacmc.or.jp/rijichoblog/page/92/ “The Chairman's Office: Shumpei Ogata and ''The Oleander Story''”].</ref> Tamano joined the preparations as a volunteer in October 2000; actor [[Sayuri Yoshinaga]] also helped establish the competition.<ref name="ja-ref21" /> Tamano worked on publicity, exhibitions, and the production of collections of submitted works.<ref name="ja-contest-49">''The Oleander Story: I'm Sorry I Forgot You'' Competition Collection of Paintings, Calligraphy, and Book Reports, colophon, 28 November 2024 [https://www.kyouchikutou.jp/wp/wp-content/uploads/2025/04/3c5405fa9614fb1a86b144caf7de5de9.pdf].</ref>
+
+==== Delivery Support Kit ====
+
+For the “Delivery Support Kit,” developed with childbirth during disasters in mind, Tamano devised a system that arranged medical instruments in the order of use and labeled each container with instructions. The sequence of instruments and labels was designed to make the next step clear. In 2013, the system was patented in Japan as “Medical Instrument Container and Medical Kit.”<ref name="ja-ref20">Japan Patent Office, Patent No. 5265764, “Medical Instrument Container and Medical Kit.”</ref><ref name="ja-ref21" />
+
+{| class="wikitable mw-collapsible mw-collapsed" style="width:100%;"
+|+ List of social and community-engagement, PBL, and collaborative production projects (30)
+|-
+! Period !! Project / outcome !! Institution / partner
+|-
+| 2000.10–2026.05* || '''“The Oleander Story” reading competition, exhibitions, and collection.''' Children across Japan who read Shumpei Ogata's picture book submit paintings, calligraphy, and essays about peace and life. Tamano volunteered from the first competition's preparations and worked on publicity, judging, exhibitions, and the collection. Winning works were exhibited at the Hiroshima Peace Memorial Museum on 6 August before touring other locations.<ref name="ja-ref21" /><ref name="ja-pbl-source-1">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 32 [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=32]; competition collection (November 2024), colophon and production credits [https://www.kyouchikutou.jp/wp/wp-content/uploads/2025/04/3c5405fa9614fb1a86b144caf7de5de9.pdf].</ref> || Hiroshima / competition office
+|-
+| 2001.10 || '''Corporate identity and printed materials for the University of Tokyo's Interfaculty Initiative in Information Studies.''' Tamano created visual materials for the public relations of the Interfaculty Initiative in Information Studies and the Graduate School of Interdisciplinary Information Studies. He designed the “iii” logo and produced posters, pamphlets, and faculty introduction booklets.<ref name="ja-ref21" /><ref name="ja-pbl-source-2">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 31 [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=31].</ref> || University of Tokyo
+|-
+| 2006.04–2008.03 || '''Art direction for fibercity.''' Tamano joined Hidetoshi Ohno's laboratory at the University of Tokyo, which researched urban planning during a period of population decline, as art director. He advised graduate students on the design of illustrations and tables for publications and exhibition panels, and redesigned illustrations himself. Major publications included ''JA'' no. 63 and ''Shrinking Nippon''.<ref name="ja-ref21" /><ref name="ja-pbl-source-3">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 32; Shinkenchiku-sha, ''JA'' no. 63, “fibercity.”</ref> || University of Tokyo, Department of Architecture / Hidetoshi Ohno Laboratory
+|-
+| 2007.09–2015.03 || '''Development of the Delivery Support Kit.''' Tamano planned a childbirth kit for distribution to women in their seventh month of pregnancy in preparation for emergencies such as earthquakes. The plan also considered collecting unused kits and redirecting childbirth supplies to developing countries where they were needed. In 2014, the project was presented at Keihanna Business Messe as an initiative of Nara Gakuen University's Social Engagement Center.<ref name="ja-ref21" /><ref name="ja-pbl-source-4">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 32 [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=32]; Japan Patent No. 5265764, “Medical Instrument Container and Medical Kit” (invention and inventor) [https://patents.google.com/patent/JP5265764B2/ja].</ref> || Nara Gakuen University Social Engagement Center (exhibited in 2014)
+|-
+| 2009.05–2015.03 || '''Kotono Hako: planning a will-storage box.''' Tamano proposed a box for storing wills and worked with the Organization for Small & Medium Enterprises and Regional Innovation, Japan; the “Koshi-no-kuni Club,” involving local industries in Etchū, Echigo, and Echizen; and lawyers. The project considered production, sales, and distribution of the box as well as management of data related to wills. In 2013, the proposal was presented to people involved in forestry, crafts, and industrial promotion in Nara Prefecture.<ref name="ja-ref21" /><ref name="ja-pbl-source-5">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 32 [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=32].</ref> || Organization for Small & Medium Enterprises and Regional Innovation / Koshi-no-kuni Club
+|-
+| 2015.09–2015.12 || '''Emblem for the Fukui Football Association.''' The association and Tamano Laboratory incorporated the emblem design into a third-year “Communication Design Workshop II” assignment. Students proposed designs under Tamano's supervision, and one was selected. The completed emblem was used on certificates and plaques presented to players at regional tournaments.<ref name="ja-ref21" /><ref name="ja-pbl-source-6">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 19; Fukui University of Technology, “Emblem Created for the Fukui Football Association.”</ref> || Fukui University of Technology / Fukui Football Association
+|-
+| 2016.04–2019.03 || '''Photo-pattern curtains and an app.''' With Almac, a curtain manufacturer in Fukui, Tamano developed an ordering system that let customers create their own patterns. Users combined photographs and original illustrations in an app, adjusted their scale, and sent the designs to the manufacturer with the required dimensions. In 2018, the app and finished curtains were exhibited at a home-textiles trade fair in [[Hong Kong]].<ref name="ja-ref21" /><ref name="ja-pbl-source-7">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 20 [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=20]; ''Fukui Keizai Shimbun'', 27 February 2017 (collaborative curtain development) [https://fukui.keizai.biz/headline/381/].</ref> || Fukui University of Technology / Almac
+|-
+| 2016.04–2019.07 || '''Interior decoration for the Tanabata Art Train.''' For the Tanabata festival, a train in regular service became an exhibition space for about three weeks. First-year students, supported by senior students, handled proposals to the railway company, measurements inside the train, budgeting, production, installation, and removal. Works were also exhibited at Mikuni Station; from 2018, the theme expanded from Tanabata to outer space.<ref name="ja-ref21" /><ref name="ja-pbl-source-8">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 20 [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=20]; Kanai Gakuen, “Space Art Train Project” (formerly the Tanabata Art Train) [https://www.kanaigakuen.ac.jp/press/university/entry-1708.html].</ref> || Fukui University of Technology / Echizen Railway
+|-
+| 2016.04–2019.12 || '''Heshiko Summit (COC+).''' A student team researching Fukui's food culture focused on heshiko, a local food made with mackerel. After a year of experimenting with different seasonings, the team held a tasting, film screening, and symposium with producers and researchers in 2018 at Misakichi in Wakasa. The second summit took place the following year at Hapiterasu in front of Fukui Station.<ref name="ja-ref21" /><ref name="ja-pbl-source-9">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 22; Wakasa Town, ''Wakasa Public Relations'', no. 165 (record of the 2018 event at Misakichi).</ref> || Fukui University of Technology / University of Fukui, COC+
+|-
+| 2016.04–2019.12 || '''“Dakara Fukui” regional-brand research and publications.''' Students researched Fukui's regional resources from five perspectives: food, objects, activities, people, and images. Students and graduate students from Tamano Laboratory worked on editing and page design. The “People” team's research appeared in the commercial book ''Dakara, Fukui de Hatarakitai'' (2018). The following year, the teams' work was collected in the free report ''Dakara, Fukui de Kurashitai''.<ref name="ja-ref21" /><ref name="ja-pbl-source-10">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 23 [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=23]; University of Fukui Faculty of Engineering, publication list for the Textile Engineering program [https://www.eng.u-fukui.ac.jp/wp-content/uploads/2018frontierfiber.pdf].</ref> || Fukui University of Technology / University of Fukui, COC+
+|-
+| 2016.07 || '''Judging the Fukui Design Competition.''' In July 2016, Tamano served as a commissioned judge for the 42nd Fukui Design Competition, organized by the Fukui Designers Association. The competition included an open graphic-design category; ''DEAR THE WORLD'', submitted by University of Fukui students, received the Fukui Bank Special Award.<ref name="ja-ref21" /><ref name="ja-pbl-source-11">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 27 [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=27]; University of Fukui, “Award at the Fukui Design Competition” [https://www.u-fukui.ac.jp/voice/31692/].</ref> || Fukui Design Competition
+|-
+| 2017.05–2017.12 || '''Visual identity and packaging for Echizen Shirokuki Gobo.''' Tamano and Mitera Laboratories worked with Sakai City on how to present the traditional vegetable Echizen Shirokuki Gobo from Harue, Sakai, at points of sale. Second-year students conducted field research, and one of their proposals was selected. The symbol was applied to packaging, product labels, explanatory leaflets, and shop banners.<ref name="ja-ref21" /><ref name="ja-pbl-source-12">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 20; Sakai City, “About Echizen Shirokuki Gobo.”</ref> || Fukui University of Technology / Sakai City / Mitera Laboratory
+|-
+| 2017.09–2018.03 || '''Recruitment poster for the Japan Self-Defense Forces.''' A request from the Fukui Provincial Cooperation Office was incorporated into the second-year “Digital Expression Techniques” course. Students proposed B2-size recruitment posters under Tamano's supervision, and one design was selected. Given the nature of the assignment, students who did not wish to participate for reasons of conscience could choose an alternative topic and receive instruction on that work instead.<ref name="ja-ref21" /><ref name="ja-pbl-source-13">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 21 [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=21].</ref> || Fukui University of Technology / Fukui Provincial Cooperation Office, Japan Self-Defense Forces
+|-
+| 2018.04–2019.03 || '''Visual identity for Tanokashira District's Keiryu rice.''' Second-year students conducted field research on Keiryu rice, grown in the mountainous Tanokashira district of Fukui. Based on what they learned at the production site, groups proposed designs for sale, and several proposals were selected. The students created rice packaging, a tri-fold pamphlet, flyers, and posters.<ref name="ja-ref21" /><ref name="ja-pbl-source-14">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 21 [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=21].</ref> || Fukui University of Technology / Tanokashira district, Fukui
+|-
+| 2018.08 || '''Parent-and-child balloon-making at FBC Summer Festa.''' Students ran an art workshop for families at the FBC Summer Festa in central Fukui. Participants turned balloons into faces by drawing eyes and mouths and making hair from yarn and cotton, creating their own “smiling balloons.” More than 200 parent-and-child groups attended the two-day event held in collaboration with FBC Fukui Broadcasting.<ref name="ja-ref21" /><ref name="ja-pbl-source-15">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 21.</ref> || Fukui University of Technology / FBC Fukui Broadcasting
+|-
+| 2019.02 || '''Tourism-tool planning in Lampang.''' Four Fukui University of Technology students visited Nation University in Lampang and joined a six-day Japan–Thailand workshop. Using the chicken, a symbol associated with the area's ceramics industry, two mixed teams developed tourism proposals. On the final day, they presented in English concepts for a tourism app and a café using discarded ceramics.<ref name="ja-ref21" /><ref name="ja-pbl-source-16">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 24 [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=24].</ref> || Fukui University of Technology / Nation University
+|-
+| 2019.03 || '''Planning and judging a cultural-facilities tour tool.''' Ono City established a committee to assess proposals from businesses for a tool to guide visitors among cultural facilities in the city. Tamano served as a judge for the proposal process in March 2019. The city's board of education meeting materials include a draft outline for establishing the committee.<ref name="ja-ref21" /><ref name="ja-pbl-source-17">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 27 [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=27]; Ono City Board of Education, 2019 meeting minutes, agenda item 21 (draft committee guidelines) [https://www.city.ono.fukui.jp/kosodate/kyoikuiinkai/kyoikuiinkaikaigi/H31kaigiroku.html].</ref> || Ono City
+|-
+| 2019.10–2020.01 || '''Illuminations at Echitetsu Fukui Station.''' Students created an installation to decorate Echizen Railway's Fukui Station from Christmas into the new year. A group centered on first-year volunteers proposed the theme “Me and My Beloved,” presented the plan to the railway company, and then measured and tested the installation on site. Objects made from yarns of various colors were illuminated and displayed until early January.<ref name="ja-ref21" /><ref name="ja-pbl-source-18">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 23; Kanai Gakuen, 16 December 2019 (station decoration, theme, and press coverage).</ref> || Fukui University of Technology / Echizen Railway
+|-
+| 2020.11 || '''Visual identity for Fukui Phoenix Hyper Project.''' Tamano designed a symbol for Fukui University of Technology's space-research initiative, which succeeded an earlier project. The design combined the 13.5-metre parabolic antenna used in joint research with [[JAXA]] and the university-developed microsatellite. The identity was applied to publications and commemorative goods as well as a wrapped bus.<ref name="ja-ref21" /><ref name="ja-pbl-source-19">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 23 [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=23]; Fukui University of Technology, [https://www.fukui-ut.ac.jp/phoenixhyper/ “Fukui Phoenix Hyper Project”].</ref> || Fukui University of Technology / Fukui Phoenix
+|-
+| 2021.02–2021.07 || '''Illustrations for the Kanai Gakuen website.''' Tamano Laboratory and C&B Inc. developed characters to present activities shared by Kanai Gakuen's schools and cooperation among them on the group's website. Tamano worked with graduate student Azusa Nakanishi to produce illustrations aligned with the group's public-relations policy.<ref name="ja-ref21" /><ref name="ja-pbl-source-20">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 23 [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=23].</ref> || Fukui University of Technology / C&B Inc. / Kanai Gakuen
+|-
+| 2021.03–2026.05* || '''Koyori Project (international collaboration).''' Craft makers in northern Thailand and Japanese and Thai students formed teams to develop products while learning materials and techniques in local workshops. From 2021, Tamano supervised the Japanese students. The results were exhibited at design weeks in [[Chiang Mai]] and [[Bangkok]]. In 2025, five Sapporo Otani University students joined the project, working on regional crafts and air-pollution issues.<ref name="ja-ref21" /><ref name="ja-pbl-source-21">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 25; Fukui University of Technology, broadcast record of the Koyori Project 2023 interim presentation.</ref> || Fukui University of Technology / Sapporo Otani University / RMUTL / LCCA
+|-
+| 2022.10–2022.12 || '''Q&A booklet on employment support for people with disabilities.''' Tamano Laboratory edited and designed a 12-page A5 booklet for a Fukui Prefecture employment-support initiative. It used a question-and-answer format in which employers answered questions from job seekers, pairing the exchanges with illustrations to explain employment information. A consortium of universities in Fukui Prefecture supported production.<ref name="ja-ref21" /><ref name="ja-pbl-source-22">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 24 [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=24].</ref> || Fukui University of Technology / Fukui Academic Alliance
+|-
+| 2024.04–2024.07 || '''Notebooks and badges for visitors to Okadama Airport.''' Third-year students at Sapporo Otani University designed notebooks and badges for elementary-school students visiting the airport. They toured airport facilities and an airline hangar and incorporated what they saw and experienced into the designs. The items were produced with Sapporo Okadama Airport Building and distributed to visitors.<ref name="ja-ref21" /><ref name="ja-pbl-source-23">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 26 [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=26]; Itsumi Tozawa, “Design of Novelty Items and Products for Sapporo Okadama Airport” (co-instructor's record) [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tozawa.pdf].</ref> || Sapporo Otani University / Sapporo Okadama Airport Building
+|-
+| 2024.04–2026.05* || '''Agricultural tourism in Hokkaido: rural reporting and A2 posters.''' “Agritourism Hokkaido” is a community-engagement project of the Hokkaido Government's Department of Agriculture and Sapporo Otani University, involving the university's community-engagement center and departments of fine arts and regional sociology. Students visited rural communities in Hokkaido and created A2 tourism posters based on farm work and conversations with residents. The posters were displayed in the Hokkaido Government Office lobby, and the top entry was selected for a Hokkaido public-relations poster.<ref name="ja-ref28">Hokkaido Government, [https://www.pref.hokkaido.lg.jp/fs/1/0/9/2/3/4/3/6/_/%E8%B3%87%E6%96%995%28%E6%9C%AD%E5%B9%8C%E5%A4%A7%E8%B0%B7%E5%A4%A7%E5%AD%A6%E3%81%8B%E3%82%89%E3%81%AE%E6%B4%BB%E5%8B%95%E5%A0%B1%E5%91%8A%29.pdf “Rural Tourism Collaboration Project” activity report, document 5].</ref><ref name="ja-catalogref34">Sapporo Otani University / Hokkaido Government Department of Agriculture, “Agritourism Hokkaido.”</ref><br><ref name="ja-ref21" /><ref name="ja-pbl-source-24">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 26 [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=26]; Hokkaido Government, “Document 6: Publicity Posters by Sapporo Otani University” [https://www.pref.hokkaido.lg.jp/fs/1/0/9/2/4/6/6/8/_/%E8%B3%87%E6%96%996%28%E6%9C%AD%E5%B9%8C%E5%A4%A7%E8%B0%B7%E5%A4%A7%E5%AD%A6%E3%81%AEPR%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC%29.pdf].</ref> || Sapporo Otani University / Hokkaido Government Department of Agriculture
+|-
+| 2024.04–2026.05* || '''Publicity materials for ''Don Giovanni''.''' Fine-arts students produced publicity under faculty supervision for an art program held on 13 December 2024 at the Creative Studio of Sapporo Community Plaza. They planned the placement of the production description, date and time, and registration QR code, then created an A4 flyer and A1 poster displayed in the venue.<ref name="ja-ref21" /><ref name="ja-pbl-source-25">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 26 [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=26]; Sapporo Community Plaza, [https://www.sapporo-community-plaza.jp/event.php?num=3974 “Art Program 2024”] (program, date, and venue).</ref> || Sapporo Otani University / Sapporo Community Plaza / hitaru
+|-
+| 2024.09–2024.10 || '''Kitaunga District logos and printed materials.''' Tamano Laboratory handled publicity for a cultural-tourism event organized by a civic group based at the former Warehouse No. 3 in October 2024. The laboratory created separate commemorative and event logos for the warehouse's centenary and applied them to A1 posters and A3 bi-fold leaflets. Students participated from planning through print preparation; the materials were used for local publicity and visitor guidance.<ref name="ja-ref21" /><ref name="ja-pbl-source-26">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 27; Otaru Creative Plus, “KITAUNGA DISTRICT” (2024 event record).</ref> || Sapporo Otani University / Otaru Creative Plus
+|-
+| 2025.01–2026.03 || '''32-page booklet documenting activities around the former Warehouse No. 3 and Kitaunga Canal.''' In [[Otaru]], Tamano Laboratory at Sapporo Otani University joined civic efforts concerning the preservation and use of the former Warehouse No. 3 on Kitaunga Canal. After producing a centenary logo and event posters in 2024, the laboratory worked with nonprofit Otaru Creative Plus on a 32-page booklet about the preservation campaign and the warehouse's future. The laboratory supervised the structure and editing, while students designed the pages from cover to body text.<ref name="ja-ref21" /><ref name="ja-ref22">''Otaru Journal'', [https://www.otaru-journal.com/2025/09/post-109075/ “Creating Kitaunga Together on 20–21 September: ‘KITAUNGA Design DISTRICT’,” September 2025].</ref><br><ref name="ja-pbl-source-27">Tetsuya Tamano, ''Education and Research Achievements'', Sapporo Otani University public edition (2025), p. 27 [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=27].</ref> || Sapporo Otani University / Otaru Creative Plus
+|-
+| 2025.04–2026.05* || '''Kitaunga Design District 2025.''' Students proposed transparent panels to help visitors read the historic landscape and canal-themed badges based on things they noticed while walking along the canal. They presented an exhibition and workshop and discussed their proposals with visitors. Tamano spoke at a symposium about the history of activities based at the former Warehouse No. 3 and plans for its future use.<ref name="ja-ref21" /><ref name="ja-ref22" /><br><ref name="ja-pbl-source-28">Tetsuya Tamano, ''Education and Research Achievements'', 1 May 2026, “Industry–academia collaborative design practice and community co-creation at KITAUNGA DESIGN DISTRICT 2025”; Otaru Creative Plus, “KITAUNGA DESIGN DISTRICT 2025” (program and venue).</ref> || Sapporo Otani University / Hokkaido University / Otaru University of Commerce
+|-
+| 2025.04–2026.05* || '''Ainu culture and design: from paper-cutting to products and graphics.''' Ainu artist ToyToy met with students to discuss his work and life and introduced them to the tonkori. In a subsequent workshop, students created paper-cut designs using the meanings and structures of Ainu patterns as a guide. They developed the forms they cut into proposals for products, packaging, logos, and graphics for spatial use.<ref name="ja-ref21" /><ref name="ja-pbl-source-29">Tetsuya Tamano, ''Education and Research Achievements'', 1 May 2026, “Weaving Ainu Culture and Design: Co-creative Practice in Expression.”</ref> || Sapporo Otani University / ToyToy
+|-
+| 2026.09.19 || '''Otaru Creative Weeks 2026.''' Tamano gave a lecture titled “The unseen in a familiar city: observation, discovery, design” and joined a discussion on the use of the former Warehouse No. 3 and Kitaunga Canal. Sapporo Otani University also held a workshop in which participants used LEGO bricks to build a vision of Otaru's future.<ref name="ja-ocw26">Otaru Creative Plus, [https://otarucreativeplus.org/2026/11/08/city-edit-day1/ “A City Can Be Edited | Day 1: Creating Knowledge”]; ''Otaru Journal'', [https://www.otaru-journal.com/2026/09/post-126863/ “Visit the Former Warehouse No. 3! Otaru Creative Weeks 2026”].</ref><ref name="ja-pbl-source-30">Otaru Tourism Association, “Otaru Creative Weeks 2026” (dates and event information).</ref> || Tamano Laboratory, Department of Fine Arts, Faculty of Art, Sapporo Otani University
+|}
+
+Source: ''Education and Research Achievements'', 1 May 2026. * Ongoing as of that date.<ref name="ja-ref21" />
+
+{{Anchor|ja-koyori}}
+== Crafts in northern Thailand and the Koyori Project ==
+
+Information on the project's history and Tamano's role is drawn from publicly available university materials and his education and research achievements records. Announcements by participating institutions and media are also cited for events and awards.<ref name="ja-ref21" />
+
+Since 2021, Tamano has worked as an international consultant on the Koyori Project, which focuses on traditional crafts in the Lanna region of northern Thailand. He has taken part in product development using regional materials and techniques with local craftspeople and Japanese and Thai students and designers. “NK Blow Glass,” a glass product for which he served as design consultant, received a gold award at the Hong Kong International Invention and Design Competition 2021.<ref name="ja-ref1" /><ref name="ja-ref3" /><ref name="ja-ref15">Creative Economy Agency / Bangkok Design Week, [https://www.bangkokdesignweek.com/en/bkkdw2025/program/106618 “Koyori” (BKKDW 2025 exhibition programme)].</ref><ref name="ja-review-source-143">Tetsuya Tamano, ''Education and Research Achievements'', 1 May 2025, p. 30 [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=30] (accessed 30 November 2026); lists T. Tamano as a consultant for NK Blow Glass. This source is not used to substantiate the award.</ref>
+
+[[File:The delegation visiting Thailand’s Ministry of Higher Education, Science, Research and Innovation in Bangkok in 2022. Tamano stands immediately to the viewer’s left of Minister Anek Laothamatas.webp|thumb|The delegation visiting Thailand's Ministry of Higher Education, Science, Research and Innovation in Bangkok. Tamano stands immediately to the viewer's left of Minister Anek Laothamatas (2022).<ref name="ja-ref39">Fukui University of Technology Supporters Association, newsletter no. 65 (2022), p. 11, “Koyori Project.”</ref>]]
+
+[[File:Participants at the final presentation of the 2026 Koyori Project.jpg|thumb|Participants at the final presentation of the 2026 Koyori Project.]]
+
+[[File:Opening ceremony of the 2026 Koyori Project at the Royal Project Agricultural Research and Development Center,.jpg|thumb|Opening ceremony of the 2026 Koyori Project at the Royal Project Agricultural Research and Development Center in Chiang Mai Province, 2 May 2026.<ref name="ja-ref40">Consulate-General of Japan in Chiang Mai, [https://www.chiangmai.th.emb-japan.go.jp/itpr_ja/11_000001_00086.html “Attendance at the Opening Ceremony of Koyori Project 2026,” 2 May 2026].</ref><ref name="ja-ref41">Consulate-General of Japan in Chiang Mai, [https://www.chiangmai.th.emb-japan.go.jp/itpr_th/11_000001_01589.html “Participation in the Opening Ceremony of Koyori Project 2026”] (Thai).</ref> Photograph: the Consulate-General of Japan in Chiang Mai's official Facebook page.<ref name="ja-ref42">Consulate-General of Japan in Chiang Mai official Facebook post, “Attendance at the Opening Ceremony of Koyori Project 2026,” 9 May 2026.</ref>]]
+
+The Koyori Project brings teams together for field trips to workshops, prototyping by designers and craftspeople, and presentations at exhibitions. “NK Blow Glass” was shown at Chiang Mai and Bangkok Design Weeks. Workshops for which Tamano served as consultant include groups working in glassblowing, handwoven wool, jade carving, and woven grass mats. A series produced by Thai public broadcaster Thai PBS followed the production team from field research through completion of the products.<ref name="ja-ref3" /><ref name="ja-ref15" /><ref name="ja-ref21" /><ref name="ja-review-source-142">Tetsuya Tamano, ''Education and Research Achievements'', 1 May 2025, p. 30 [https://www.sapporo-otani.ac.jp/wp/wp-content/themes/sapporo-otani/images/about/general/publicinfo/2025/research_art_tamano.pdf#page=30] (accessed 30 November 2026); records reporting from field trips through presentations and his consultant role with each team.</ref>
+
+In 2026, research on the Koyori Project received the “Star of Discovery” and “Star of Outstanding” awards in an international call for World Heritage education. The same year, the project at Rajamangala University of Technology Lanna received the ESD Okayama Award.<ref name="ja-ref16">Rajamangala University of Technology Lanna, Lampang, [https://lpc.rmutl.ac.th/news/33595-pr-lampang2026 “RMUTL Lampang researchers win international awards at World Heritage Education event”] (2026; Thai).</ref><ref name="ja-ref17">City of Okayama, “The Winners of the ESD Okayama Award 2026,” 28 September 2026.</ref>
+
+{| class="wikitable mw-collapsible mw-collapsed" style="width:100%;"
+|+ Products co-developed through Koyori and exhibition venues (20)
+|-
+! Year !! Workshop / product !! Exhibition venue
+|-
+| 2021 || NK Blow Glass || Chiang Mai Design Week / Bangkok Design Week
+|-
+| 2021 || Gaori Aromatic Lamp || Chiang Mai Design Week
+|-
+| 2021 || primism || Chiang Mai Design Week / Bangkok Design Week
+|-
+| 2021 || ANAMOR || Chiang Mai Design Week
+|-
+| 2021 || VALEEYA || Chiang Mai Design Week
+|-
+| 2022 || WASOO || Chiang Mai Design Week
+|-
+| 2022 || Ka Jae Lhong Lue || Chiang Mai Design Week
+|-
+| 2022 || Pang Tong Wool Weaver's Collective || Chiang Mai Design Week
+|-
+| 2022 || SUKSUKDIBDIB || Chiang Mai Design Week / Bangkok Design Week
+|-
+| 2022 || Kam Kued Pirun || Chiang Mai Design Week / Bangkok Design Week
+|-
+| 2023 || SIREN || Chiang Mai Design Week / Phuket Central Festival / Bangkok Design Week
+|-
+| 2023 || Baan Thung Kwao || Chiang Mai Design Week / Phuket Central Festival
+|-
+| 2023 || D MEE || Chiang Mai Design Week / Phuket Central Festival
+|-
+| 2023 || Wiang Phang Kham Jade Carving || Chiang Mai Design Week / Phuket Central Festival
+|-
+| 2023 || Mae Bua Phat Reed Mat || Chiang Mai Design Week / Phuket Central Festival / Bangkok Design Week
+|-
+| 2025 || Lisu Handicrafts || Chiang Mai Design Week / Phuket Central Festival / Bangkok Design Week / Thai Festival Tokyo 2026
+|-
+| 2025 || Pailin Ceramic || Chiang Mai Design Week / Phuket Central Festival / Bangkok Design Week / Thai Festival Tokyo 2026
+|-
+| 2025 || Nikom Ceramic || Chiang Mai Design Week / Phuket Central Festival / Bangkok Design Week / Thai Festival Tokyo 2026
+|-
+| 2025 || Lawa Blend, Ban Dong Lawa Cotton || Chiang Mai Design Week / Phuket Central Festival / Bangkok Design Week / Thai Festival Tokyo 2026
+|-
+| 2025 || Ban Tam Nam Lom Water Hyacinth || Chiang Mai Design Week / Phuket Central Festival / Bangkok Design Week / Thai Festival Tokyo 2026
+|}
+
+Source: ''Education and Research Achievements'', 1 May 2026. * Ongoing as of that date.<ref name="ja-ref21" />
+
+{| class="wikitable mw-collapsible mw-collapsed" style="width:100%;"
+|+ Koyori: reports and pages featuring Tamano's work (4)
+|-
+! Publication date !! Project year / publisher !! Pages and section titles
+|-
+| 2022/3 || Koyori Project 2021 / LCCA || pp. 54–61 “ANAMOR”; pp. 154–161 “primism”; pp. 162–169 “NK Blow Glass”; pp. 178–185 “VALEEYA”; pp. 220–227 “Gaori Aromatic Lamp”
+|-
+| 2022/12 || Koyori Project 2022 / LCCA || pp. 86–95 “Ka Jae Lhong Lue”; pp. 46–53 “WASOO”; pp. 166–173 “SUKSUKDIBDIB”; pp. 182–189 “Kam Kued Pirun”; pp. 132–139 “Pang Tong Wool Weaver's Collective”
+|-
+| 2023/11 || Koyori Project 2023 / LCCA || pp. 15–21 “Rising Clay & Crafts”; pp. 114–121 “Baan Thung Kwao”; pp. 106–113 “D MEE”; pp. 164–171 “Wiang Phang Kham Jade Carving”; pp. 172–179 “Mae Bua Phat Reed Mat”
+|-
+| 2025/11 || Koyori Project 2025 / LCCA || pp. 40–47 “Lawa Blend, Ban Dong Lawa Cotton”; pp. 108–115 “Lisu Handicrafts”; pp. 144–151 “Nikom Ceramic”; pp. 160–167 “Pailin Ceramic”; pp. 206–211 “Ban Tam Nam Lom Water Hyacinth”
+|}
+
+Source: ''Education and Research Achievements'', 1 May 2026. * Ongoing as of that date.<ref name="ja-ref21" />
+
+{{Anchor|ja-section3}}
+== ''Jomugen Tetsuya'' ==
+
+[[File:JOMUGEN TETSUYA WEB 2026.png|thumb|The ''Jomugen Tetsuya'' project website. Each spread places text on the left and a combination of color and monochrome images on the right. Created by Tetsuya Tamano.]]
+
+According to Tamano's project website, he began ''Jomugen Tetsuya'' in 2025 using generative AI and records of dreams and daily life that he had kept since 1992. The monochrome series “First Dream” revisits past records, while the color series “Second Dream” proceeds alongside dreams from the current day. New works are produced and published daily. The website also describes a plan to create around 10,000 works in total.<ref name="ja-catalogref35">Tetsuya Tamano, [https://jomugen.tetsuya.tamanolab.com/ ''Jomugen Tetsuya''].</ref>
+
+Tamano has described ''Basic Language'', which explored images through combinations of words, and ''Jomugen Tetsuya'', which revisits past dream records and reconstructs images from them, as practices connected by a common approach to his creative work.
+
+In his public diary, Tamano writes that people he worked with at FABRICA and ''COLORS'' appear in the same dream scenes as people and places he encountered at different times. He also describes moving between collaborative production and personal work that reconstructs images from dream records as part of his creative practice.<ref name="ja-diary145" /><ref name="ja-catalogref35" />
+
+{{Anchor|ja-dream-comparison}}
+=== Dream records and dates ===
+
+In his public diary, Tamano compares his work with the art and creative records of Keiichi Tanaami, Tetsuya Ishida, On Kawara, and Christian Meyer, and discusses his views on the relationship between the date a dream is recorded and the date a work based on it is made.<ref name="ja-diary135">Tetsuya Tamano, ''Jomugen Tetsuya'' DIARY, 29 November 2026 [https://jomugen.tetsuya.tamanolab.com/index.html#diary-top].</ref>
+
+In the 1990s, while Tamano placed distorted bodies in city and café scenes in ''Basic Language'', Ishida depicted people whose bodies merged with desks and machines. The collection records at the National Museum of Modern Art, Tokyo, also document works from around 1997.<ref name="ja-context-43b">National Museum of Modern Art, Tokyo, collection record, [https://search.artmuseums.go.jp/records.php?sakuhin=192416 “Untitled”].</ref> Ishida's notebooks of ideas for paintings were exhibited with his paintings after his death.<ref name="ja-context-43">Shizuoka Prefectural Museum of Art, “Tetsuya Ishida: Notes, Signs of Dreams.”</ref> Tanaami also kept notebooks in which he periodically wrote and drew his dreams from the 1970s onward. At a 2024 retrospective, these dream diaries and drawings were shown alongside works about memory and dreams.<ref name="ja-context-44">National Art Center, Tokyo, [https://www.nact.jp/exhibition_special/2024/keiichitanaami/ “Keiichi Tanaami: Adventures in Memory”].</ref>
+
+The dates in these works refer to different times. In On Kawara's ''Today'' series, begun in 1966, the date on a painting is the day it was made.<ref name="ja-context-45">Solomon R. Guggenheim Museum, [https://www.guggenheim.org/teaching-materials/on-kawara-silence/paintings-today-series-date-paintings “On Kawara: Today Series / Date Paintings”].</ref> Christian Meyer's ''The Dream Diaries'' makes it possible to view dream diaries from 2003–04, text from 2024, and AI-assisted works from 2025 and 2026 in chronological order.<ref name="ja-context-46">Christian Meyer, ''The Dream Diaries''.</ref>
+
+The dates on the monochrome spreads in ''Jomugen Tetsuya'' take readers back to when the dreams were recorded. The adjacent images were made decades later, when Tamano reread the text. The color spreads, by contrast, include newly recorded dreams. The two spreads made on the same day open onto different days: one in the past and one in the present.<ref name="ja-catalogref35" />
+
+Four works involving dreams are discussed below.
+
+==== Grete Stern: ''Sueños'' ====
+
+From 1948, Grete Stern made photomontages based on dreams submitted by readers to the Argentine magazine ''Idilio''.<ref name="ja-dreamref-30">The Metropolitan Museum of Art, [https://www.metmuseum.org/art/collection/search/301888 collection record].</ref> Like Tamano's project, Stern's work translated written accounts of dreams into images and was published periodically. In Stern's case, the dream submitter and image-maker were different people, with the magazine's editorial section between them. In Tamano's case, the person who wrote the earlier record and the person making the current image are the same, separated by time.
+
+==== Jim Shaw: ''Dream Drawings'' ====
+
+Jim Shaw made more than 200 drawings of his own dreams and also created three-dimensional works, including ''Dream Objects'', based on them.<ref name="ja-dreamref-31">Museum of Modern Art, [https://www.moma.org/collection/works/82235 collection record].</ref> Shaw and Tamano both repeatedly use their own dreams as material. In Shaw's work, things seen in dreams develop into other artworks; in Tamano's, a single record returns to the archive as a facing-page spread of text and image.
+
+==== Akira Kurosawa: ''Dreams'' ====
+
+[[Akira Kurosawa]]'s 1990 film ''[[Dreams (1990 film)|Dreams]]'' arranged the director's dreams and Japanese traditions into eight episodes.<ref name="ja-dreamref-32">The Criterion Collection, ''Dreams''.</ref> In the film, viewers watch the eight stories in a set order. In Tamano's project, dates guide browsing, and the range of material available to read expands whenever a new spread is added.
+
+==== Yasuhito Nakasato: “Dream-Inspired Art, Comparing Human and AI Approaches” ====
+
+Yasuhito Nakasato recorded his dreams for two months and in 2024 published a comparison of images he made in Photoshop and images generated with DALL·E.<ref name="ja-dreamref-33">''The Canadian Art Teacher'', 20(1), 59–64 (2024) [https://doi.org/10.7202/1115214ar].</ref> His work offers a direct comparison with Tamano's in its use of generative AI to create images from one's own dreams. Nakasato compares different production methods, while Tamano's two series—monochrome and color—are distinguished by the periods in which their records were made.
+
+Across these four comparisons, a recurring question is the interval between recording a dream and making an image after rereading it. For the monochrome series, that interval can span decades; for the color series, daily recording and production proceed in parallel. Because the text remains alongside the image in each spread, readers can move between what was written and what was made later.
+
+{{Anchor|media}}
+== Media coverage, broadcasts, and publication of work ==
+
+Tamano was featured in the design magazine IDEA’s “Work from Tokyo” feature in 1997.<ref name="ja-medref-52">[https://www.idea-mag.com/en/idea_magazine/262/ 誠文堂新光社『アイデア』262号、特集目次。]</ref> In 1998, the British magazine Creative Review published work from “Basic Language,” and the Italian magazine kult published an interview with Tamano alongside images of his work.<ref name="ja-medref-72">Creative Review, May 1998, pp. 28–29. FABRICA-COLORS.pdf, PDF 54–55. Tamano Laboratory Portfolio 2023, p. 42.</ref><ref name="ja-medref-75">kult, anno 1, n. 1, luglio/agosto 1998, «Officina creativa»; «Vorrei fare qualcosa al Polo Sud», intervista a Tetsuya Tamano. FABRICA-COLORS.pdf, PDF 45 (cover), 46–50 (interview heading: 48; folios 100/101, 102/103: 49–50). Tamano Laboratory Portfolio 2023, p. 42.</ref> On 14 April 2000, sputnik magazine published a bilingual Japanese-English interview about his work for COLORS.<ref name="ja-medref-78">sputnik magazine, 14/04/2000, pp. 025–027. FABRICA-COLORS.pdf, PDF 89–91.</ref> In 2001, he was interviewed for a creators feature in Kōkoku Hihyō (Advertising Criticism).<ref name="ja-medref-53">国立国会図書館、書誌ID 5674976。</ref>
+
+{| class="wikitable mw-collapsible mw-collapsed" style="width:100%;"
+|+ Media and broadcast record (51)
+
+|-
+! Date
+
+! Outlet
+
+! Program, feature, or subject
+
+! Description
+
+|-
+| 1997-05
+
+| IDEA
+
+| Work from Tokyo
+
+| Feature (issue 262)<ref name="ja-medref-52" />
+
+|-
+| 1997-05-24
+
+| ZoneZero
+
+| Untitled
+
+| Online photography exhibition<ref name="ja-medref-54">[https://v2.zonezero.com/index.php?lang=en&limit=25&limitstart=150&option=com_alphacontent&ordering=3 ZoneZero, Galleries, Tetsuya Tamano, 24 May 1997.]</ref>
+
+|-
+| 1998
+
+| Sette
+
+| FABRICA
+
+| Series of opinion advertisements<ref name="ja-medref-55">Tamano Laboratory Portfolio 2023, FABRICA／SETTE.</ref><ref name="ja-medref-66">Tamano Laboratory Portfolio 2023, pp. 41, 43 (AD, design, photography: Tetsuya Tamano; CD: Oliviero Toscani).</ref>
+
+|-
+| 1998-04-10/11
+
+| El País de las Tentaciones
+
+| El taller del tejedor
+
+| FABRICA feature introducing Tamano as a photographer and graphic designer<ref name="ja-medref-71">Ana Alfageme, fotografías de Santos Cirilo, «El taller del tejedor», El País de las Tentaciones, 10–11 abril 1998, pp. 28–29 (Tamano: p. 28). FABRICA-COLORS.pdf, PDF 24–25.</ref>
+
+|-
+| 1998-05
+
+| Creative Review
+
+| Toscani after shock
+
+| Published work from “Basic Language” with artist credit (p. 29)<ref name="ja-medref-72" />
+
+|-
+| 1998-06-18
+
+| L’Espresso
+
+| Ho inventato una Fabrica di idee
+
+| Coverage of FABRICA’s activities<ref name="ja-medref-73">L’Espresso, 18 giugno 1998, pp. 194–195. FABRICA-COLORS.pdf, PDF 32–33.</ref>
+
+|-
+| 1998-06-30
+
+| Il Tirreno
+
+| Si è visto di tutto
+
+| On-location report on “CASTING LIVORNO,” covering Toscani and the crew after the shoot<ref name="ja-medref-74">Alessandro Bernini, «Si è visto di tutto. Livorno in cinquemila foto», Il Tirreno, Livorno, 30 giugno 1998, p. 23. FABRICA-COLORS.pdf, PDF 31. Tamano Laboratory Portfolio 2023, pp. 41, 45.</ref>
+
+|-
+| 1998-07/08
+
+| kult
+
+| Officina creativa / «Vorrei fare qualcosa al Polo Sud»
+
+| Interview with Tamano and images from “Basic Language”<ref name="ja-medref-75" />
+
+|-
+| 1999
+
+| Emzin
+
+| Fabrica, šola kreativnosti
+
+| Reprinted pages from Sette and credited Tamano as one of the authors (p. 43)<ref name="ja-medref-76">Aurora Fonda, «Fabrica, šola kreativnosti», Emzin, 1–2/1999, pp. 38–46, esp. p. 43. FABRICA-COLORS.pdf, PDF 36–44, esp. 41.</ref>
+
+|-
+| 1999-03-18
+
+| la tribuna
+
+| Venezia diventa una Fabrica
+
+| Report on a joint project involving [[Venice]] and FABRICA<ref name="ja-medref-77">la tribuna, «Idee e protagonisti», 18 marzo 1999, p. 35. FABRICA-COLORS.pdf, PDF 87. Tamano Laboratory Portfolio 2023, p. 41.</ref>
+
+|-
+| 1999-09
+
+| Kōkoku Hihyō (Advertising Criticism)
+
+| All About Benetton
+
+| Photograph of a COLORS editorial meeting (issue 230; printed p. 87)<ref name="ja-medref-56" /><ref name="ja-medref-67">「『COLORS』編集会議」p. 87. FABRICA-COLORS.pdf, PDF 83 (pp. 86–87).</ref>
+
+|-
+| 2000-04-14
+
+| sputnik magazine
+
+| Colors: Tetsuya Tamano (Tama)
+
+| Bilingual interview with Tamano about his work for COLORS<ref name="ja-medref-78" />
+
+|-
+| 2001-01
+
+| Kōkoku Hihyō (Advertising Criticism)
+
+| 21 Creators Shaping the 21st Century
+
+| Interview with Tamano (issue 245, pp. 84–87)<ref name="ja-medref-53" />
+
+|-
+| 2001-05
+
+| DTPWORLD
+
+| “A Look at the Work: Tetsuya Tamano”
+
+| Interview with Tamano; published “Basic Language,” opinion advertisements, posters for international organizations, and pages from COLORS<ref name="ja-medref-79">DTPWORLD, 2001.5, pp. 21–24. FABRICA-COLORS.pdf, PDF 94–97 (printed pp. 21, 22, 24, 23).</ref>
+
+|-
+| 2001-06-07
+
+| Chunichi Shimbun
+
+| “Oleander Story” as a theme: submissions of paintings and book reports
+
+| Report on submissions for a competition based on a picture book<ref name="ja-medref-80">中日新聞、2001年6月7日、三重総合17面。Tamano Laboratory Portfolio 2023, PDF 53.</ref>
+
+|-
+| 2017-02-27
+
+| Fukui Keizai Shimbun
+
+| Online curtains allow customers to combine fabrics and patterns; Fukui company develops them with Fukui University of Technology students
+
+| Collaborative curtain development<ref name="ja-medref-57">福井経済新聞、2017年2月27日。</ref>
+
+|-
+| 2017-04
+
+| FM Fukui
+
+| F.U.T LAB.
+
+| Collaborative curtain development<ref name="ja-medref-58">玉野哲也『教育研究業績書』2026年5月1日、「テレビ・ラジオメディアへの出演、報道」。</ref>
+
+|-
+| 2017-04-05
+
+| The Nikkei
+
+| Hokuriku business section
+
+| Featured Almack’s custom-printed curtains; “Combine your favorite photos and freely create a curtain pattern”<ref name="ja-medref-59">[https://manten-order.com/blog/page/7 アルマック「日本経済新聞に掲載されました」2017年4月5日。]</ref><ref name="ja-medref-68">Tamano Laboratory Portfolio 2023, PDF 25.</ref>
+
+|-
+| 2018-06-27
+
+| Chunichi Shimbun
+
+| Echizen Railway train takes “space” as its theme
+
+| Report on a train decorated by Fukui University of Technology students<ref name="ja-medref-81">中日新聞、2018年6月27日。「福井工大の学生 飾り付け」。Tamano Laboratory Portfolio 2023, PDF 26.</ref>
+
+|-
+| 2018-07
+
+| Fukui Chamber of Commerce and Industry, Bulletin
+
+| “Seizing business opportunities through new product development: Lessons from local case studies”
+
+| Collaborative curtain development with Almack; included a photograph of the press announcement<ref name="ja-medref-82">[https://www.fcci.or.jp/about_us/magazine/ 福井商工会議所『会報』2018年7月号、34頁。Tamano Laboratory Portfolio 2023, PDF 25.]</ref>
+
+|-
+| 2018-07-18
+
+| Fukui Television
+
+| Okaeri Nasai
+
+| Broadcast in the 5 p.m. hour, introducing the “Space Art Train” program researched and edited by students<ref name="ja-medref-83">金井学園「7/18（水）福井テレビ『おかえりなさ～い』にて、学生が自ら取材・編集を行った番組が放送されました」2018年7月18日。</ref>
+
+|-
+| 2019-07-04
+
+| Fukui Shimbun
+
+| Space Art Train
+
+| Report on a train decoration project by Echizen Railway and students; “Coral made of paper and plastic transforms train into a mysterious space,” local news section, p. 3<ref name="ja-medref-60">[https://www.kanaigakuen.ac.jp/media/university/shinbun_u/entry-2772.html 金井学園「宇宙アート電車プロジェクト」掲載記録、2019年7月4日付各紙。]</ref><ref name="ja-medref-69">Tamano Laboratory Portfolio 2023, PDF 26.</ref>
+
+|-
+| 2019-07-04
+
+| Nikkan Kenmin Fukui
+
+| Space Art Train
+
+| Report on a train decoration project by Echizen Railway and students<ref name="ja-medref-60" />
+
+|-
+| 2019-07-04
+
+| Chunichi Shimbun (Fukui edition)
+
+| Space Art Train
+
+| Report on a train decoration project by Echizen Railway and students<ref name="ja-medref-60" />
+
+|-
+| 2022
+
+| KANAI GAKUEN ACTION BOOK
+
+| Connecting People, Communities, and the World
+
+| Students described Tamano’s role as a consultant<ref name="ja-medref-61">金井学園「タイ王国アネック大臣一行が福井工業大学訪問」。</ref>
+
+|-
+| 2022-01-15
+
+| Thai PBS
+
+| Koyori · primism
+
+| Coverage of a workshop or team advised by Tamano<ref name="ja-medref-62">玉野哲也『教育研究業績書』2026年5月1日、Thai PBS「Koyori」の担当チーム別放送記録。</ref>
+
+|-
+| 2022-03-31
+
+| Thai PBS
+
+| Koyori · ANAMOR
+
+| Coverage of a workshop or team advised by Tamano<ref name="ja-medref-62" />
+
+|-
+| 2022-05
+
+| FM Fukui
+
+| F.U.T LAB.
+
+| Introduction to the Koyori Project<ref name="ja-medref-58" />
+
+|-
+| 2022-05-12
+
+| Thai PBS
+
+| Koyori · NK blow glass
+
+| Coverage of a workshop or team advised by Tamano<ref name="ja-medref-63">[https://www.thaipbs.or.th/program/Koyori/episodes/86780 玉野哲也『教育研究業績書』2026年5月1日、Thai PBS「Koyori」の担当チーム別放送記録。 Thai PBS, ประโยชน์ใหม่ หัวใจเดิม.]</ref>
+
+|-
+| 2022-06-02
+
+| Thai PBS
+
+| Koyori · Gaori
+
+| Coverage of a workshop or team advised by Tamano<ref name="ja-medref-62" />
+
+|-
+| 2022-06-23
+
+| Thai PBS
+
+| Koyori · VALEEYA
+
+| Coverage of a workshop or team advised by Tamano<ref name="ja-medref-62" />
+
+|-
+| 2022-07
+
+| HAB Hokuriku Asahi Broadcasting
+
+| I Am Evolving
+
+| Introduction to the Koyori Project<ref name="ja-medref-58" />
+
+|-
+| 2022-07
+
+| MRO Hokuriku Broadcasting
+
+| Information Sommelier
+
+| Introduction to the Koyori Project<ref name="ja-medref-58" />
+
+|-
+| 2023
+
+| NHK General TV
+
+| Good Morning Japan
+
+| Introduction to the Koyori Project<ref name="ja-medref-64">Tamano Laboratory Portfolio 2023,「こよりプロジェクト」；玉野哲也『教育研究業績書』2026年5月1日、国際交流事業。</ref><ref name="ja-medref-70">Tamano Laboratory Portfolio 2023, PDF 37.</ref>
+
+|-
+| 2023
+
+| Thai PBS
+
+| Koyori · WASOO
+
+| Coverage of a workshop or team advised by Tamano<ref name="ja-medref-62" />
+
+|-
+| 2023
+
+| Thai PBS
+
+| Koyori · Kam Kued Pirun
+
+| Coverage of a workshop or team advised by Tamano<ref name="ja-medref-62" />
+
+|-
+| 2023
+
+| Thai PBS
+
+| Koyori · SUKSUKDIBDIB
+
+| Coverage of a workshop or team advised by Tamano<ref name="ja-medref-62" />
+
+|-
+| 2023
+
+| Thai PBS
+
+| Koyori · Pang Tong Wool
+
+| Coverage of a workshop or team advised by Tamano<ref name="ja-medref-62" />
+
+|-
+| 2023
+
+| Thai PBS
+
+| Koyori · Ka Jae Lhong Lue
+
+| Coverage of a workshop or team advised by Tamano<ref name="ja-medref-62" />
+
+|-
+| 2023-04
+
+| BS Yoshimoto
+
+| Long Coat Daddy’s Tsuru-tsuru Ippai Academy
+
+| Introduced Tamano’s laboratory in an episode about the design department<ref name="ja-medref-58" />
+
+|-
+| 2023-06-04
+
+| NHK Fukui
+
+| News
+
+| Report on the Koyori Project 2023 mid-term presentation<ref name="ja-medref-65">[https://www.fukui-ut.ac.jp/news/education/ic/entry-9640.html 福井工業大学「こよりプロジェクト2023」の中間発表の放映記録、2023年7月13日。]</ref>
+
+|-
+| 2023-09
+
+| HAB Hokuriku Asahi Broadcasting
+
+| I Am Evolving
+
+| Introduction to the Koyori Project<ref name="ja-medref-58" />
+
+|-
+| 2023-11
+
+| NHK BS
+
+| International News 2023
+
+| Feature on a traditional textile initiative by young people in Japan and Thailand<ref name="ja-medref-58" />
+
+|-
+| 2024
+
+| Thai PBS
+
+| Koyori · Rising Clay & Crafts
+
+| Coverage of a workshop or team advised by Tamano<ref name="ja-medref-62" />
+
+|-
+| 2024
+
+| Thai PBS
+
+| Koyori · Baan Thung Kwao
+
+| Coverage of a workshop or team advised by Tamano<ref name="ja-medref-62" />
+
+|-
+| 2024
+
+| Thai PBS
+
+| Koyori · D MEE
+
+| Coverage of a workshop or team advised by Tamano<ref name="ja-medref-62" />
+
+|-
+| 2024
+
+| Thai PBS
+
+| Koyori · Wiang Phang Kham
+
+| Coverage of a workshop or team advised by Tamano<ref name="ja-medref-62" />
+
+|-
+| 2024
+
+| Thai PBS
+
+| Koyori · Mae Bua Phat Reed
+
+| Coverage of a workshop or team advised by Tamano<ref name="ja-medref-62" />
+
+|-
+| 2024-10-01
+
+| Sapporo Ōtani University, Alumni Newsletter
+
+| Issue 48
+
+| Introduction of new faculty members in the Department of Fine Arts<ref name="ja-ref13" />
+
+|-
+| —
+
+| Web Designing
+
+| “What should be designed on the Web now is the ‘framework’”
+
+| Interview with Tamano in the “Ideas for Inspiration” feature<ref name="ja-medref-84">Web Designing, pp. 60–63. FABRICA-COLORS.pdf, PDF 98–101.</ref>
+
+|-
+| —
+
+| WWD Japan
+
+| “What We Learned at Fabrica”
+
+| Interview with three former FABRICA residents; Tamano discusses his experience there<ref name="ja-medref-85">WWDジャパン, «Life in Fabrica». FABRICA-COLORS.pdf, PDF 93.</ref>
+
+|}
+
+{{Anchor|family}}
+== Personal life ==
+
+Tamano’s son, Teruhiro Tamano, is a member of Japan’s national freestyle skiing moguls team.<ref name="ja-ref23">全日本スキー・スノーボード連盟 · [https://www.ski-japan.or.jp/snowjapan/fsmo/ SNOW JAPAN フリースタイル・モーグル 2026/2027]</ref><ref name="ja-ref24">道新スポーツ · 「福井から札幌へモーグル留学の16歳・玉野輝弘　男子ナショナルチーム最年少でメンバー入り」2026年9月14日</ref><ref name="ja-catalogref36">[https://www.ski-japan.or.jp/players/05002107/ 全日本スキー連盟・SNOW JAPAN「玉野輝弘」]</ref>
+
+Toshio Tamano, head of the International Shoreikan Goju-ryu Okinawa Karate organization, is Tamano’s uncle.<ref name="ja-rev4-family">玉野哲也による親族関係の確認。</ref><ref name="ja-rev4-karate">[https://webhiden.jp/master/_tamano_toshio/ WEB秘伝「玉野十四雄 Tamano Toshio」]</ref>
+
+{{Anchor|references}}
+== References ==
+
+<references />
+
+{{Anchor|external-links}}
+== External links ==
+
+[https://tamanolab.com/ Tamano Laboratory]
+
+[https://jomugen.tetsuya.tamanolab.com/ ''Jomugen Tetsuya'' project website]
+
+[[:Category:Japanese graphic designers]]
+[[:Category:Japanese art directors]]
+[[:Category:1972 births]]
+[[:Category:Living people]]

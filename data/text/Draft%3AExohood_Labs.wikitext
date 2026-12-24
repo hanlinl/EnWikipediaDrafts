@@ -1,0 +1,95 @@
+{{AfC submission|d|corp|u=Nelteges|ns=118|decliner=Sulfurboy|declinets=20261127062123|ts=20261126163941}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to assist with source research, fact-checking, editorial feedback, article structure, citation formatting and Wikitext preparation. ChatGPT also provided preliminary drafting suggestions. I subsequently prepared and revised the article in my own words, focusing on neutrality, factual accuracy and appropriate referencing.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Nelteges|Nelteges]] ([[User talk:Nelteges|talk]]) 16:39, 26 November 2026 (UTC)}}
+
+----
+
+{{Short description|Technology research organisation}}
+{{Draft topics|europe|business-and-economics|stem}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''Exohood Labs''' is a research and technology development organisation working in [[artificial intelligence]], [[quantum computing]], [[computer security|cybersecurity]] and [[blockchain]]. Its parent entity, Exohood Labs Inc., describes itself as a non-profit.<ref name="CompanyFacts">{{cite web
+ |title=Company Facts
+ |url=https://exohood.com/company-facts
+ |publisher=Exohood Labs
+ |access-date=26 November 2026
+}}</ref>
+
+== History ==
+
+According to the organisation, it was founded by Alexander Cohen, its research began in 2020 and it launched publicly in 2021.<ref name="Leadership">{{cite web
+ |title=Leadership
+ |url=https://exohood.com/leadership
+ |publisher=Exohood Labs
+ |access-date=26 November 2026
+}}</ref><ref name="CompanyFacts" />
+
+== Research and development ==
+
+The organisation's activities include the technology platforms Exania (artificial intelligence), Alpascape (cybersecurity) and Exoswap (a decentralised exchange aggregator), as well as Exoquantic, a quantum computing research programme.<ref name="CompanyFacts" /><ref name="Investors">{{cite web
+ |title=Investor Relations
+ |url=https://exohood.com/investors
+ |publisher=Exohood Labs
+ |access-date=26 November 2026
+}}</ref>
+
+== Funding and industry coverage ==
+
+KPMG's ''Venture Pulse'' report for the third quarter of 2024 listed a US$188.1 million Series A financing for the organisation as the eighth-largest venture deal in Europe that quarter.<ref name="KPMG2024">{{cite report
+ |title=Venture Pulse Q3 2024
+ |publisher=KPMG
+ |date=16 October 2024
+ |page=72
+ |url=https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/2024/10/venture-pulse-q3-2024.pdf
+ |access-date=26 November 2026
+}}</ref> Wilson Sonsini's ''The Entrepreneurs Report'' for full-year 2024 ranked a £143 million financing for the organisation, dated 17 September 2024, eighth among the largest UK deals of the year.<ref name="WilsonSonsini2024">{{cite report
+ |title=The Entrepreneurs Report: Private Company Financing Trends, Full-Year 2024
+ |publisher=Wilson Sonsini
+ |page=22
+ |url=https://www.wsgr.com/a/web/7AvRWFXmj6A4QbqqbEvciD/entrepreneurs-report-q4-2024_uk.pdf
+ |access-date=26 November 2026
+}}</ref> Neither KPMG nor Wilson Sonsini identifies the legal entity that received these funds.<ref name="KPMG2024" /><ref name="WilsonSonsini2024" />
+
+The [[Royal Academy of Engineering]]'s ''State of UK Deep Tech 2024'' report named Exohood Labs as an "AI research organisation" among companies with sizeable first-time venture rounds that year.<ref>{{cite report
+ |title=State of UK Deep Tech 2024
+ |publisher=Royal Academy of Engineering
+ |year=2024
+ |page=17
+ |url=https://raeng.org.uk/media/by0l0j4h/state-of-uk-deep-tech-2024.pdf
+ |access-date=26 November 2026
+}}</ref>
+
+In June 2025, the Hurun Research Institute listed Exohood Labs among the new British entries in its ''Global Unicorn Index 2025''.<ref>{{cite web
+ |title=Hurun Global Unicorn Index 2025
+ |publisher=Hurun Research Institute
+ |url=https://www.hurun.co.uk/hurun-global-unicorn-index-2025
+ |access-date=26 November 2026
+}}</ref>
+
+In May 2026, the [[European Securities and Markets Authority]] included the organisation in a chart of venture funding to European quantum computing companies in its report on quantum computing in financial markets.<ref>{{cite report
+ |title=Quantum computing in financial markets: applications, investments and prospects
+ |publisher=European Securities and Markets Authority
+ |date=13 May 2026
+ |id=ESMA50-481369926-33801
+ |page=8
+ |url=https://www.esma.europa.eu/sites/default/files/2026-05/ESMA50-481369926-33801_TRV_Risk_Analysis_Quantum_Computing_in_Financial_Markets.pdf
+ |access-date=26 November 2026
+}}</ref>
+
+== Corporate structure ==
+
+Exohood Labs Limited, the British company incorporated in 2023, was dissolved in September 2025.<ref>{{cite web
+ |title=EXOHOOD LABS LIMITED
+ |publisher=Companies House
+ |url=https://find-and-update.company-information.service.gov.uk/company/15068598
+ |access-date=26 November 2026
+}}</ref> Exohood Labs Inc. now describes itself as the non-profit parent of separate group companies, each with its own legal identity.<ref name="Investors" />
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+
+== External links ==
+* [https://exohood.com/ Official website]

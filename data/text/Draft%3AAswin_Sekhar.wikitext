@@ -1,0 +1,88 @@
+{{AfC submission|d|prof|u=Michibuddha|ns=118|decliner=Ldm1954|declinets=20261104134310|reason2=adv|ts=20261102084545}} <!-- Do not remove this line! -->
+{{AfC submission|d|prof|u=Vedansh Academy|ns=118|decliner=S0091|declinets=20260930175138|reason2=ai|small=yes|ts=20260929103520}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Promo pages such as this do not belong on Wikipedia. He has a long way to go before he passes any of the notability criteria. [[User:Ldm1954|Ldm1954]] ([[User talk:Ldm1954|talk]]) 13:43, 4 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help organize information supplied from publicly available sources, draft encyclopedic prose, and format citations in Wikipedia wikitext. I reviewed the resulting draft and checked factual claims against the cited sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Vedansh Academy|Vedansh Academy]] ([[User talk:Vedansh Academy|talk]]) 10:35, 29 September 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Vedansh Academy|Vedansh Academy]] ([[User talk:Vedansh Academy|talk]]) 10:31, 29 September 2026 (UTC)}}
+
+----
+
+{{Infobox scientist
+| name              = Aswin Sekhar
+| native_name       = അശ്വിൻ ശേഖർ
+| native_name_lang  = ml
+| honorific_suffix  = [[Fellow of the Royal Astronomical Society|FRAS]]
+| image             = 
+| image_size        = 250px
+| caption           = 
+| birth_date        = {{birth date and age|1985|10|5|df=yes}}
+| birth_place       = [[Ottapalam]], [[Palakkad district]], [[Kerala]], India
+| citizenship       = Indian
+| education         = [[Mahatma Gandhi College, Thiruvananthapuram]] (B.Sc.)<br>[[Vellore Institute of Technology]] (M.Sc.)<br>[[Queen's University Belfast]] (Ph.D.)
+| known_for         = [[Meteoroid]] stream dynamics<br>Celestial mechanics<br>Eponym of asteroid [[33928 Aswinsekhar]]
+| awards            = [[33928 Aswinsekhar]] named in his honor (2023)<br>[[Fellow of the Royal Astronomical Society]] (2011)<br>''[[Icarus (journal)|Icarus]]'' Best Reviewer Award (2022)
+| fields            = [[Astrophysics]], [[celestial mechanics]], [[planetary science]]
+| workplaces        = [[Paris Observatory]] (IMCCE)<br>[[University of Oslo]] (CEED)<br>[[Armagh Observatory]]
+| doctoral_advisor  = David J. Asher
+| website           = {{URL|https://www.aswinsekhar.in}}
+}}
+
+'''Aswin Sekhar''' (born 5 October 1985) is an Indian [[astrophysicist]] and [[celestial mechanics|celestial dynamicist]] specializing in meteoroid stream dynamics.<ref name="TheHindu-2023">{{cite news |date=28 June 2023 |title=Asteroid named after Indian astronomer Aswin Sekhar |url=https://www.thehindu.com/sci-tech/science/asteroid-named-after-indian-astronomer-aswin-sekhar/article67018243.ece |work=[[The Hindu]] |access-date=2 November 2026}}</ref><ref name="ThePrint-2023">{{cite news |last=Mohan |first=Sulogna |date=29 June 2023 |title=From Palakkad to Paris: How Aswin Sekhar became India's first meteor astronomer to have asteroid named after him |url=https://theprint.in/science/from-palakkad-to-paris-how-aswin-sekhar-became-indias-first-meteor-astronomer-to-have-asteroid-named-after-him/1647242/ |work=[[ThePrint]] |access-date=2 November 2026}}</ref> His scientific research focuses on celestial mechanics, the orbital evolution and resonance mechanisms of [[meteoroid]] streams, and the [[Kozai–Lidov mechanism]] in small Solar System bodies.<ref name="MNRAS-2014">{{cite journal |last1=Sekhar |first1=A. |last2=Asher |first2=D. J. |date=2014 |title=Resonance of the Orionid meteoroid stream with Jupiter and Saturn |journal=[[Monthly Notices of the Royal Astronomical Society]] |volume=437 |issue=3 |pages=2249–2256 |doi=10.1093/mnras/stt2047 |doi-access=free |bibcode=2014MNRAS.437.2249S}}</ref>
+
+In June 2023, the [[International Astronomical Union]] (IAU) named the asteroid [[33928 Aswinsekhar]] in his honor.<ref name="DC-2023">{{cite news |date=27 June 2023 |title=IAU names minor planet after first Indian meteor astronomer Aswin Sekhar |url=https://www.deccanchronicle.com/science/science/270623/iau-names-minor-planet-after-first-indian-meteor-astronomer-aswin-sekh.html |work=[[Deccan Chronicle]] |access-date=2 November 2026}}</ref> He is a researcher at the Institut de mécanique céleste et de calcul des éphémérides (IMCCE) at the [[Paris Observatory]] in France.<ref name="IAU-Member">{{cite web |title=IAU Individual Members: Aswin Sekhar |url=https://www.iau.org/administration/membership/individual/16943/ |publisher=[[International Astronomical Union]] |access-date=2 November 2026}}</ref>
+
+== Early life and education ==
+Aswin Sekhar was born on 5 October 1985 in [[Ottapalam]], [[Palakkad district]], [[Kerala]], India.<ref name="ThePrint-2023"/> He grew up in the village of Nellaya along the [[Bharathapuzha]] river basin.<ref name="Onmanorama-2023">{{cite news |date=28 June 2023 |title=Sky was his limit: Story of Aswin Sekhar who reached for the stars |url=https://www.onmanorama.com/lifestyle/keralasource/2023/06/28/aswin-sekhar-minor-planet-named-after-him-iau-kerala.html |work=[[Onmanorama]] |access-date=2 November 2026}}</ref>
+
+Sekhar attended school in Cherpulassery, Palakkad district, and completed his higher secondary education at Bhavan's Vidya Mandir, Girinagar, [[Kochi]].<ref name="Official-Bio">{{cite web |title=Aswin Sekhar – Profile |url=https://www.aswinsekhar.in/ |website=aswinsekhar.in |access-date=2 November 2026}}</ref> He earned a Bachelor of Science (B.Sc.) in Physics from [[Mahatma Gandhi College, Thiruvananthapuram]] (affiliated with the [[University of Kerala]]) in 2004, and a Master of Science (M.Sc.) in Physics from [[Vellore Institute of Technology]] (VIT University) in 2007.<ref name="Official-Bio"/>
+
+He completed his doctoral studies in astrophysics at [[Queen's University Belfast]] and the [[Armagh Observatory]] in Northern Ireland under the supervision of David J. Asher and Mark E. Bailey, graduating in 2014.<ref name="Belfast-Grad">{{cite news |date=9 July 2014 |title=Queen's University Graduations |url=https://www.belfasttelegraph.co.uk/news/education/queens-university-graduations-july-9-2014/30418439.html |work=[[Belfast Telegraph]] |access-date=2 November 2026}}</ref> His thesis examined the celestial mechanics and orbital resonances governing meteoroid streams.<ref name="MNRAS-2014"/>
+
+== Career ==
+From 2014 to 2018, Sekhar was a postdoctoral research fellow at the Centre for Earth Evolution and Dynamics (CEED) at the [[University of Oslo]] in Norway, supported by the [[Research Council of Norway]].<ref name="RAS-Sekhar">{{cite web |title=Dr. Aswin Sekhar FRAS |url=https://ras.ac.uk/aswin-sekhar |publisher=[[Royal Astronomical Society]] |access-date=2 November 2026}}</ref>
+
+Sekhar subsequently joined the meteor science group at the Institut de mécanique céleste et de calcul des éphémérides (IMCCE) at the [[Paris Observatory]].<ref name="ThePrint-2023"/> His research areas include:
+* '''Orbital resonances:''' Examining how mean-motion resonances with [[Jupiter]] and [[Saturn]] concentrate meteoroids into resonant swarms, causing periodic outbursts of meteor showers such as the [[Perseids]], [[Leonids]], and [[Taurids]].<ref name="AA-2018">{{cite journal |last1=Sekhar |first1=A. |last2=Vaubaillon |first2=J. |last3=Asher |first3=D. J. |date=2018 |title=Dynamical evolution and outburst predictions for the Perseid meteor shower |journal=[[Astronomy & Astrophysics]] |volume=615 |pages=A128 |doi=10.1051/0004-6361/201732541 |doi-access=free |bibcode=2018A&A...615A.128S}}</ref><ref name="Mathrubhumi-2023">{{cite news |last=Antony |first=Joseph |date=August 2023 |title=സൗരയൂഥത്തിലെ അശ്വിൻ ശേഖർ [Aswin Sekhar in the Solar System] |work=[[Mathrubhumi]] Weekly |issue=23 |language=ml}}</ref>
+* '''Kozai–Lidov mechanism:''' Calculating the influence of planetary encounters on the [[Kozai–Lidov mechanism]] in eccentric meteoroid streams, which alters orbital inclinations and collision probabilities with Earth and the Moon.<ref name="MNRAS-2017">{{cite journal |last1=Sekhar |first1=A. |last2=Asher |first2=D. J. |last3=Vaubaillon |first3=J. |last4=Li |first4=G. |date=2017 |title=Change in Kozai-Lidov cycles of meteoroids due to planetary encounters |journal=[[Monthly Notices of the Royal Astronomical Society]] |volume=468 |issue=2 |pages=1405–1414 |doi=10.1093/mnras/stx541 |doi-access=free |bibcode=2017MNRAS.468.1405S}}</ref>
+* '''Spacecraft impact risk:''' Modeling orbital intersections between dense meteoroid trails and space missions to provide impact risk forecasts for artificial satellites.<ref name="ThePrint-2023"/>
+
+== Asteroid 33928 Aswinsekhar ==
+On 21 June 2023, the [[International Astronomical Union]]'s Working Group for Small Bodies Nomenclature (WGSBN) named minor planet [[33928 Aswinsekhar]] (provisional designation 2000 LJ₂₇) in his honor during the ''Asteroids, Comets, Meteors Conference'' in [[Flagstaff, Arizona]].<ref name="DC-2023"/><ref name="WGSBN-Citation">{{cite web |title=WGSBN Bulletin Archive |url=https://www.wgsbn-iau.org/ |publisher=[[International Astronomical Union]] Working Group for Small Bodies Nomenclature |access-date=2 November 2026}}</ref> Discovered on 6 June 2000 by the [[LONEOS]] survey, the asteroid orbits in the main [[Asteroid belt]].<ref name="TheHindu-2023"/>
+
+== Affiliations and recognition ==
+* '''[[Royal Astronomical Society]]:''' Elected a Fellow of the Royal Astronomical Society (FRAS) in 2011.<ref>{{cite journal |title=New Fellows |journal=Astronomy & Geophysics |volume=52 |issue=2 |pages=2.39 |date=2011 |doi=10.1111/j.1468-4004.2011.52239_1.x |url=https://academic.oup.com/astrogeo/article/52/2/2.39/206824}}</ref>
+* '''[[International Astronomical Union]]:''' Member of Division F (Planetary Systems and Astrobiology) and Commission F1 (Meteors, Meteorites, and Interplanetary Dust).<ref name="IAU-Member"/>
+* '''[[American Astronomical Society]]:''' Member of the Division on Dynamical Astronomy (DDA).<ref>{{cite web |title=AAS DDA 2023 Meeting Program |url=https://dda.aas.org/meetings/2023/program |publisher=Division on Dynamical Astronomy |access-date=2 November 2026}}</ref>
+* '''Dannie Heineman Prize Selection Committee:''' Served on the selection committee for the [[Dannie Heineman Prize for Astrophysics]] for the 2022–2025 term.<ref>{{cite web |title=Dannie Heineman Prize Committee |url=https://aas.org/comms/dannie-heineman-prize-committee |publisher=[[American Astronomical Society]] |access-date=2 November 2026}}</ref>
+* '''''[[Icarus (journal)|Icarus]]'' Reviewer Award:''' Received a Best Reviewer Award in January 2023 from the journal ''Icarus''.<ref>{{cite web |title=Best Reviewer Awards 2022 – Icarus |url=https://www.journals.elsevier.com/icarus/news/best-reviewer-awards-2022-icarus |publisher=[[Elsevier]] |access-date=2 November 2026}}</ref>
+* '''[[Astronomical Society of India]]:''' Life Member.<ref>{{cite web |title=List of Life Members |url=https://www.astron-soc.in/list-of-life-members?combine=aswin+sekhar |publisher=Astronomical Society of India |access-date=2 November 2026}}</ref>
+
+== Selected bibliography ==
+* {{cite journal |last1=Sekhar |first1=A. |last2=Asher |first2=D. J. |date=2014 |title=Resonance of the Orionid meteoroid stream with Jupiter and Saturn |journal=[[Monthly Notices of the Royal Astronomical Society]] |volume=437 |issue=3 |pages=2249–2256 |doi=10.1093/mnras/stt2047 |doi-access=free |bibcode=2014MNRAS.437.2249S}}
+* {{cite journal |last1=Sekhar |first1=A. |last2=Asher |first2=D. J. |last3=Vaubaillon |first3=J. |last4=Li |first4=G. |date=2017 |title=Change in Kozai-Lidov cycles of meteoroids due to planetary encounters |journal=[[Monthly Notices of the Royal Astronomical Society]] |volume=468 |issue=2 |pages=1405–1414 |doi=10.1093/mnras/stx541 |doi-access=free |bibcode=2017MNRAS.468.1405S}}
+* {{cite journal |last1=Sekhar |first1=A. |last2=Vaubaillon |first2=J. |last3=Asher |first3=D. J. |date=2018 |title=Dynamical evolution and outburst predictions for the Perseid meteor shower |journal=[[Astronomy & Astrophysics]] |volume=615 |pages=A128 |doi=10.1051/0004-6361/201732541 |doi-access=free |bibcode=2018A&A...615A.128S}}
+* {{cite journal |last1=Sekhar |first1=A. |last2=Asher |first2=D. J. |date=2013 |title=Meteoroid stream dynamics in resonance with planets |journal=[[Earth, Moon, and Planets]] |volume=112 |issue=1–4 |pages=21–34 |doi=10.1007/s11038-014-9434-2 |doi-access=free |bibcode=2014EM&P..112...21S}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://www.aswinsekhar.in}}
+* [https://www.iau.org/administration/membership/individual/16943/ IAU profile: Aswin Sekhar]
+* [[:ml:അശ്വിൻ ശേഖർ|Aswin Sekhar]] on [[Malayalam Wikipedia]]
+
+{{DEFAULTSORT:Sekhar, Aswin}}
+{{Draft categories|1=
+[[:Category:1985 births]]
+[[:Category:Living people]]
+[[:Category:People from Palakkad district]]
+[[:Category:Malayali people]]
+[[:Category:Indian astrophysicists]]
+[[:Category:Indian astronomers]]
+[[:Category:University of Kerala alumni]]
+[[:Category:Vellore Institute of Technology alumni]]
+[[:Category:Alumni of Queen's University Belfast]]
+[[:Category:Fellows of the Royal Astronomical Society]]
+}}

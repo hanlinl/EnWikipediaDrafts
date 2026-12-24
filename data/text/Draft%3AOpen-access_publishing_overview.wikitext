@@ -1,0 +1,54 @@
+{{AfC submission|d|n|u=Voxa.edits|ns=118|decliner=Sulfurboy|declinets=20261015202415|reason2=e|reject=yes|ts=20261015194231}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=The only thing worse than using an LLM is blatantly lying about it. This sort of behavior simply isn't tolerated here and this draft will not be considered further. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 20:24, 15 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>No AI chatbots used</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Voxa.edits|Voxa.edits]] ([[User talk:Voxa.edits|talk]]) 19:42, 15 October 2026 (UTC)}}
+
+----
+
+{{Short description|Academic publishing}}
+{{Draft topics|stem}}
+{{AfC topic|other}}
+
+{{Draft article}}
+
+'''Open-access publishing''' ('''OA publishing''') is a publishing model that provides online, digital and royalty-free access to scholarly and academic research publications, Readers are granted permission to access,download,copy distribute and print researcxh material without financial, legal or technical barriers provided attribution to the original authors is properly maintained
+
+== History ==
+The movement toward this began gaining momentum in the late 1990s alongside the growth of the Internet which significantly lowered distribution costs for academic literature.<ref name="Suber_Book" /> Major mileastones include the [[Budapest Open Access Initiative]] (BOAI) in February 2002 the [[Bethesda Statement on Open Access Publishing]] in April 2003 and the [[Berlin Declaration on Open Access to Knowledge in the Sciences and Humanities]] in October 2003<ref name="BOAI_Statement" /><ref name="Max_Planck" />
+
+These initiatives established global definitions and policy frameworks encouraging research institutions,universities and funding agencies to make publicly funded research accessible to all<ref name="UNESCO_OA" />
+
+== Publishing Models ==
+Open access operates through several primary publishing pathways which are-
+
+=== Gold Open Access ===
+In the Gold model the final published version of an article is made freely and permanently accessible online for everyone immediately upon publication.Publication costs are frequently covered by an [[Article processing charge]] (APC) paid by the author,thier host institution or a research funding agency<ref name="PLOS_Gold" />
+
+=== Green Open Access ===
+Also known as self-archiving the Green model involves authors deposiiting a version of their peer-reviewed manuscript (such as a pre-print or post-print version) into an institutional or disciplinary repository such as [[arXiv]] or [[PubMed Central]] Access to the meanuscript depends on publisher archiving policies and potential embargo periods<ref name="NIH_PublicAccess" />
+
+=== Diamond/Platinum Open Access ===
+Diamond or Platinum open-access journals publish articles without charging subscription fees to readers or article processing charges (APCs) to authors,These publications are typically funded directly by academic institutionsscholarly societies or government organizations<ref name="ScienceEurope_Diamond" />
+
+== Impact and Industry Growth ==
+Academic studies evaluating citation patterns have observed an "open-access citation advantage," where articles published without paywalls tend to receive higher download numbers and broader interdisciplinary reach.<ref name="Nature_OA_Growth" />
+
+== References ==
+<references>
+<ref name="Suber_Book">{{cite book | last = Suber | first = Peter | title = Open Access | publisher = MIT Press | year = 2012 | isbn = 978-0262517638 | url = https://mitpress.mit.edu/9780262517638/open-access/ | access-date = October 2, 2026}}</ref>
+
+<ref name="BOAI_Statement">{{cite web | title = Budapest Open Access Initiative | publisher = Budapest Open Access Initiative | url = https://www.budapestopenaccessinitiative.org/  | access-date = October 15, 2026}}</ref>
+
+<ref name="Max_Planck">{{cite web | title = Berlin Declaration on Open Access to Knowledge in the Sciences and Humanities | publisher = Max Planck Society | url = https://openaccess.mpg.de/Berlin-Declaration  | access-date = October 2, 2026}}</ref>
+
+<ref name="UNESCO_OA">{{cite web | title = Open Access to Scientific Information | publisher = UNESCO | url = https://www.unesco.org/en/open-science | access-date = October 2, 2026}}</ref>
+
+<ref name="PLOS_Gold">{{cite web | title = How Open Access Works | publisher = Public Library of Science (PLOS) | url = https://plos.org/open-science/open-access/ | access-date = October 2, 2026}}</ref>
+
+<ref name="NIH_PublicAccess">{{cite web | title = NIH Public Access Policy Details | publisher = National Institutes of Health | url = https://publicaccess.nih.gov/ | access-date = October 5, 2026}}</ref>
+
+<ref name="ScienceEurope_Diamond">{{cite web | title = Action Plan for Diamond Open Access | publisher = Science Europe | date = March 2022 | url = https://www.scienceeurope.org/our-priorities/open-science/diamond-open-access/  | access-date = October 5, 2026}}</ref>
+
+<ref name="Nature_OA_Growth">{{cite news | last = Larivière | first = Vincent | title = Long-term trend of open access publishing | newspaper = Nature | date = October 24, 2017 | url = https://www.nature.com/  | access-date = October 5, 2026}}</ref>
+</references>

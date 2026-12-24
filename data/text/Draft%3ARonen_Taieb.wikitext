@@ -1,0 +1,103 @@
+{{AfC submission|d|ai|u=Integrity231|ns=118|decliner=Kisseran|declinets=20261019173348|reason2=resume|ts=20261019131655}} <!-- Do not remove this line! -->
+{{AfC submission|d|bio|u=Integrity231|ns=118|decliner=Aydoh8|declinets=20261019130230|reason2=ai|small=yes|ts=20261019125749}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiThe original biographical and executive profile was written and provided by Ronen Taieb himself. He personally requested that I prepare the Wikipedia draft as part of my professional responsibilities.
+
+I am employed by איי איי סי ויי טכנולוגיה, and I have disclosed this paid professional relationship on my Wikipedia user page and the draft's talk page.
+
+I used ChatGPT to assist with translating, restructuring, rewriting, and formatting the original material into Wikipedia-style content, including organizing references. I personally read and reviewed the resulting text and checked the cited sources.
+
+The original biographical information was supplied by Ronen Taieb, and I took responsibility for reviewing the draft before submission.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Integrity231|Integrity231]] ([[User talk:Integrity231|talk]]) 13:16, 19 October 2026 (UTC)}}
+
+----
+
+{{Short description|Israeli cybersecurity executive}}
+{{Draft topics|biography|software|business-and-economics|computing|technology}}
+{{AfC topic|blp}}
+
+'''Ronen Taieb''' is an Israeli entrepreneur and business executive, the founder and owner of '''Integrity Cyber''', a company operating in cybersecurity, information security, cyber risk management, data privacy, corporate governance, and cyber incident preparedness for organizations in Israel and international markets.
+
+Taieb has more than a decade of professional experience in risk management, information security, and strategic consulting, alongside involvement in business and technological activities with complex organizations, financial institutions, commercial companies, and public-sector entities.
+
+== Professional expertise ==
+
+Taieb's professional approach to information security connects technological risks, business implications, executive responsibility, and regulatory requirements.
+
+His areas of professional activity include:
+
+* '''Cybersecurity Governance:''' Cybersecurity strategy, risk management, corporate governance, and CISO services.
+* '''Incident Response and Cyber Resilience:''' Cyber incident preparedness, incident response, crisis management, and organizational resilience.
+* '''Security Operations:''' Security Operations Center (SOC) services, threat detection, vulnerability management, and security assessments.
+* '''Data Protection and Privacy:''' Data Protection Officer (DPO) services, personal data protection, privacy regulation, and compliance.
+* '''AI and Cybersecurity Innovation:''' Entrepreneurship and the development of artificial intelligence-based solutions for detecting, investigating, and responding to cyber incidents.
+* '''Business Strategy and International Partnerships:''' Business development, strategic partnerships, and expansion into international markets.
+
+In July 2017, Taieb published a professional article through the Israeli Directors Union examining cybersecurity threats, organizational preparedness, and the responsibilities of corporate management and boards of directors in addressing cyber risks.<ref name="Directors2017">{{cite web
+ |title=מאמרו של רונן טייב למידעון 07/2017
+ |url=https://idu.minisite.ms/n/80166
+ |website=Israeli Directors Union
+ |date=July 2017
+ |language=he
+}}</ref>
+
+== Leadership and entrepreneurship ==
+
+As the founder of Integrity Cyber, Taieb works to develop an end-to-end cybersecurity services framework combining professional expertise, established methodologies, and advanced security technologies.
+
+His management philosophy emphasizes professional accountability, performance measurement, the reduction of business exposure, and the creation of tangible value for clients.
+
+Taieb served as chairman of Integrity Consulting and Risk Management in 2015.<ref name="Integrity2015">{{cite news
+ |title=זירות המסחר היזהרו, המחוקק בדרך
+ |url=https://www.calcalist.co.il/local/articles/0,7340,L-3659888,00.html
+ |work=Calcalist
+ |date=22 May 2015
+ |language=he
+}}</ref>
+
+By 2018, he was serving as president of Integrity Consulting and Risk Management. In May of that year, he was included in the program of a professional conference organized by Bar-Ilan University's Chair in Israeli Corporate Governance, addressing cybersecurity risks and the role of corporate boards.<ref name="BarIlan2018">{{cite web
+ |title=External Directors Club Conference on Cyber Risks and the Role of Board of Directors
+ |url=https://sites.biu.ac.il/israeli-cg-center/page/6027
+ |publisher=Bar-Ilan University
+ |date=8 May 2018
+}}</ref>
+
+Alongside his activities in cybersecurity services, Taieb is involved in technological entrepreneurship in information security and artificial intelligence, including the activities of the separate product company AiCY and its AIIR solutions.
+
+== International activities ==
+
+Taieb promotes business relationships and strategic partnerships in cybersecurity and technology across international markets, including Europe, Latin America, and the United States.
+
+These activities focus on expanding access to cybersecurity services, developing international cooperation, and creating business models combining managed services with innovative technologies.
+
+== Religious and community activities ==
+
+Alongside his business activities, Rabbi Ronen Taieb is involved in Torah education, delivering religious lessons, and community activities.
+
+He is active in the religious community of Modi'in, including at the Nitzotz HaKedusha synagogue, combining business activities, community leadership, and efforts to strengthen Torah study.
+
+== Professional vision ==
+
+The following statement expresses the professional vision attributed to Taieb in his executive profile:
+
+{{blockquote|Cybersecurity is not merely a technological challenge. It is a managerial and business responsibility that requires an understanding of risks, constant preparedness, professional decision-making, and the ability to protect an organization's operational continuity, information, and reputation.}}
+
+== Professional publications and appearances ==
+
+Taieb has published professional articles addressing risk management, financial regulation, cybersecurity, and corporate governance.
+
+In May 2015, he co-authored an article with Inga Eisenberg in ''Calcalist'' concerning the regulation of financial trading platforms in Israel.<ref name="Integrity2015" />
+
+In July 2017, he published an article through the Israeli Directors Union addressing organizational preparedness for cyberattacks and the implications for corporate management.<ref name="Directors2017" />
+
+In May 2018, he was included in the program of a conference at Bar-Ilan University concerning cybersecurity risks and corporate board responsibilities.<ref name="BarIlan2018" />
+
+In February 2025, Taieb was scheduled to deliver a presentation on cybersecurity threats and the importance of ISO 27001 at the annual conference of the Israeli Lighting Association.<ref name="Lighting2025">{{cite web
+ |title=הכינוס השנתי של האגודה פברואר 2025
+ |url=https://www.light.org.il/convention-2025
+ |website=Israeli Lighting Association
+ |date=25 February 2025
+ |language=he
+}}</ref>
+
+== References ==
+{{reflist}}

@@ -1,0 +1,116 @@
+{{Short description|Indian aeronautical engineer (1925–1995)}}
+{{Draft topics|biography|south-asia|transportation|engineering}}
+{{AfC topic|bdp}}
+{{AfC submission|||ts=20261116103727|u=Rahulsawla|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I carried out the primary research, collecting historical facts, biographical details, and citations from sources like Vayu Aerospace & Defence Review, NAL institutional history, HAL records, IISc, and SIPRI reports. Gemini was used only to help with Wikitext syntax formatting, organizing the infobox, and polishing the prose to align with Wikipedia’s Neutral Point of View (NPOV) guidelines after an initial review.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Rahulsawla|RahulSawla]] ([[User talk:Rahulsawla|talk]]) 10:37, 16 November 2026 (UTC)}}
+{{AfC submission|d|ai|u=Rahulsawla|ns=118|decliner=ChrysGalley|declinets=20261116103347|reason2=bio|ts=20261116102137}} <!-- Do not remove this line! -->
+{{AfC submission|d|npov|u=Rahulsawla|ns=2|decliner=Qcne|declinets=20261116095339|small=yes|ts=20261116084413}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=I have moved the sandbox item to Draft Space since that is the usual area for this sort of item. Unfortunately I have to decline it for 3 reasons. Firstly it was largely AI written, the text and attribution shows heavy signs of AI assistance, and under [[WP:NOLLM]] we simply can't allow that. Also the notability criteria, by independent sources - well 2 are not clear, and the others are primary. So work would be needed on this. But the overall impression was that this is a memorial page, we we also don't allow - we need this to look like (say) an encyclopedic obituary of a notable subject. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 10:33, 16 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I conducted the primary research and gathered all historical facts, biographical details, and citations from Vayu Aerospace & Defence Review, NAL institutional history, HAL records, IISc, and SIPRI reports. I used Gemini solely to assist with Wikitext syntax formatting, structuring the infobox, and refining the prose to adhere to Wikipedia's Neutral Point of View (NPOV) guidelines after an initial review.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Rahulsawla|RahulSawla]] ([[User talk:Rahulsawla|talk]]) 10:21, 16 November 2026 (UTC)}}
+
+{{AfC comment|1=This needs a complete re-write to meet our neutral point of view policies. <span style="background:#006888;border-radius:1em;padding:4px">'''[[User:Qcne|<span style="color:#fff">qcne</span>]]''' <small>[[User talk:Qcne|<span style="color:#fff">(talk)</span>]]</small></span> 09:53, 16 November 2026 (UTC)}}
+
+----
+
+
+
+{{Infobox
+| bodyclass   = vcard
+| titleclass  = fn
+| titlestyle  = font-size: 130%; font-weight: bold; padding: 5px;
+| title       = Raj Mahindra
+| image       = <!-- [[File:Raj Mahindra.jpg|220px|alt=Portrait of Raj Mahindra]] (पेज लाइव होने के बाद इसके आगे-पीछे के कमेंट टैग हटा दें) -->
+| above       = 
+| headerstyle = background-color: #E6E6FA;
+
+| header1     = Personal details
+| label2      = Born
+| data2       = {{Birth date|1925|9|15|df=y}}<br />[[Delhi]], [[British Raj]]
+| label3      = Died
+| data3       = {{Death date and age|1995|2|16|1925|9|15|df=y}}<br />[[Delhi]], [[India]]
+| label4      = Nationality
+| data4       = [[United Kingdom|British]]<ref name="SIPRI1994"/>
+| label5      = Spouse
+| data5       = Peggy
+
+| header6     = Education
+| label7      = Degrees
+| data7       = [[Master of Science|M.Sc.]] in [[Physics]]; Aeronautics studies
+| label8      = Alma mater
+| data8       = [[Panjab University|University of the Punjab]]<br/>[[Imperial College London|Imperial College of Science and Technology, London]]
+
+| header9     = Scientific career
+| label10     = Fields
+| data10      = [[Aerospace engineering|Aeronautical engineering]], [[Aircraft design process|Aircraft design]]
+| label11     = Workplaces
+| data11      = [[de Havilland|De Havilland]]<br/>[[D. Napier & Son|D. Napier & Sons]]<br/>Sir George Godfrey & Partners<br/>[[Hindustan Aeronautics Limited]] (HAL)<br/>[[Aeronautical Development Agency]] (ADA) (1984)<br/>[[National Aerospace Laboratories]] (NAL) (1985–1995)
+| label12     = Known for
+| data12      = [[HAL HJT-16 Kiran|HJT-16 Kiran]]<br/>[[HAL Tejas|Light Combat Aircraft]] (LCA) programme<br/>[[NAL Saras|SARAS]]
+}}
+
+'''Raj Mahindra''' (15 September 1925 – 16 February 1995) was an Indian aircraft designer and aeronautical engineer whose career spanned approximately 45 years.<ref name="Vayu1995"/> He worked in the British aircraft industry before returning to India in 1959 to join [[Hindustan Aeronautics Limited]] (HAL).<ref name="Vayu1995"/> At HAL, he was involved in the development of the [[HAL HF-24 Marut]], the [[HAL Ajeet]], and the [[HAL HJT-16 Kiran]] jet trainer programme, later serving as the company's Managing Director for Design and Development.<ref name="Vayu1995"/><ref name="HALHistory"/> He participated in the early conceptualisation of India's [[HAL Tejas|Light Combat Aircraft (LCA) programme]] and subsequently worked with the [[National Aerospace Laboratories]] (NAL) on its light transport aircraft initiative, which became the [[NAL Saras|SARAS programme]].<ref name="Vayu1995"/><ref name="NALHistory"/>
+
+== Early life and education ==
+Mahindra was born on 15 September 1925 in [[Delhi]], then part of [[British Raj|British India]].<ref name="Vayu1995"/> He held British citizenship, which later became a subject of political debate during his tenure in India.<ref name="SIPRI1994"/>
+
+He studied at the [[Panjab University|University of the Punjab]] in Lahore, obtaining a Master of Science (M.Sc.) degree in physics, and subsequently travelled to the United Kingdom to study aeronautics at the [[Imperial College London|Imperial College of Science and Technology]] in London.<ref name="Vayu1995"/> During his school years, Mahindra was a classmate of the physicist [[Abdus Salam]], who later received the [[Nobel Prize in Physics]]. According to a 1995 biographical profile in ''Vayu Aerospace & Defence Review'', Mahindra and Salam belonged to a small group of academically competitive school friends.<ref name="Vayu1995"/>
+
+At Imperial College, his academic work came to the attention of his professor, Sir Arnold Hall, who encouraged him to pursue a master's degree through the [[University of London]] rather than continue with the Diploma of Imperial College programme. When the aircraft manufacturer [[de Havilland]] approached Hall seeking engineering graduates, Hall recommended Mahindra for a position with the company.<ref name="Vayu1995"/>
+
+== Career in the British aircraft industry ==
+Mahindra began his career in 1950 as an aerodynamics engineer with the de Havilland Aircraft Company at [[Hatfield, Hertfordshire|Hatfield]], England.<ref name="Vayu1995"/> He subsequently worked with [[D. Napier & Son]] and Sir George Godfrey & Partners.<ref name="Vayu1995"/> His assignments in the United Kingdom involved aspects of aircraft and missile design, providing him with training in aerodynamics and engineering design prior to his return to India.<ref name="Vayu1995"/>
+
+== Career at Hindustan Aeronautics Limited ==
+=== Return to India and early aircraft programmes ===
+In 1959, Mahindra returned to India and joined Hindustan Aeronautics Limited (HAL) during a period when the organisation was expanding from licensed production into indigenous aircraft design.<ref name="Vayu1995"/> At HAL, he worked alongside the German aircraft designer [[Kurt Tank]] on the [[HAL HF-24 Marut]] fighter-bomber programme, and was also associated with the development of the [[HAL Ajeet]] fighter aircraft.<ref name="Vayu1995"/><ref name="HALHistory"/>
+
+=== HJT-16 Kiran programme ===
+In 1961, Mahindra was appointed Senior Designer in charge of the [[HAL HJT-16 Kiran]] basic jet trainer programme.<ref name="Vayu1995"/> The project had been initiated under HAL's Chief Designer, [[Vishnu Madav Ghatage|V. M. Ghatage]], who assigned Mahindra day-to-day responsibility for its design execution.<ref name="Vayu1995"/>
+
+The HJT-16 Kiran was developed to meet the [[Indian Air Force]]'s requirement for a basic jet trainer and entered service in multiple variants, including the Kiran Mk I, Mk IA, and Mk II, as well as with the [[Indian Navy]].<ref name="HALHistory"/> The 1995 ''Vayu'' profile noted that Mahindra led the design team on the Kiran programme and trained a group of aircraft designers at HAL.<ref name="Vayu1995"/>
+
+=== Senior leadership at HAL ===
+Mahindra continued to work on HAL's combat aircraft projects through the 1960s and 1970s.<ref name="Vayu1995"/> In 1977, he was appointed Managing Director, Design and Development, heading HAL's aircraft design organisation until his retirement in 1983.<ref name="Vayu1995"/>
+
+== Light Combat Aircraft (LCA) programme and controversy ==
+In the late 1970s, aerospace scientist [[Roddam Narasimha]] proposed an indigenous light combat aircraft and discussed the concept with [[Satish Dhawan]], [[Sitaram Rao Valluri|S. R. Valluri]], and Mahindra.<ref name="IIScManna"/> In November 1978, Narasimha and Mahindra presented the proposal to the Indian Air Force at a meeting at HAL.<ref name="IIScManna"/> Following feasibility studies by a committee led by Valluri, the Government of India approved the programme and established the [[Aeronautical Development Agency]] (ADA) in Bangalore on 2 July 1984.<ref name="IIScManna"/>
+
+Valluri selected Mahindra to lead the LCA design effort as its first Project Director.<ref name="IIScManna"/><ref name="SIPRI1994"/> However, Mahindra's appointment drew objections from Members of Parliament and sections of the press, who questioned his suitability on the grounds of his age and his British citizenship.<ref name="SIPRI1994"/><ref name="IIScManna"/>
+
+According to a 1994 study by the [[Stockholm International Peace Research Institute]] (SIPRI), V. S. Arunachalam, then Chief Scientific Adviser to the Ministry of Defence, asked Valluri to remove Mahindra from the ADA following the parliamentary and media controversy.<ref name="SIPRI1994"/> Valluri disagreed with the request and with the proposed management structure for the programme, resulting in the resignations of both Valluri and Mahindra from the ADA.<ref name="SIPRI1994"/> In December 1985, [[Kota Harinarayana]] was appointed Programme Director of the ADA and Chief Designer of the LCA.<ref name="IIScManna"/> The SIPRI study noted that the departure of Valluri and Mahindra affected technical decision-making and research continuity in the early phase of the programme.<ref name="SIPRI1994"/>
+
+== Later career and SARAS programme ==
+Following his departure from the ADA, Mahindra became associated with the [[National Aerospace Laboratories]] (NAL) in Bangalore.<ref name="NALHistory"/> Strategy reports prepared jointly by J. P. Singh and Mahindra outlined requirements for civil aviation and small transport aircraft development in India.<ref name="NALHistory"/>
+
+Mahindra subsequently worked on NAL's light transport aircraft project, pursued in collaboration with the Russian [[Myasishchev]] Design Bureau (MDB), which developed into the [[NAL Saras|SARAS]] multi-role light transport aircraft.<ref name="Vayu1995"/><ref name="NALHistory"/> Institutional records of NAL describe him as a key advisor behind the SARAS initiative.<ref name="NALHistory"/>
+
+== Death ==
+Mahindra died in [[Delhi]] following a cardiac arrest.<ref name="Vayu1995"/> NAL's institutional history records his date of death as 16 February 1995, while the 1995 ''Vayu'' tribute states that he suffered the cardiac event on the night of 15 February 1995.<ref name="Vayu1995"/><ref name="NALHistory"/> At the time, he was in Delhi with a joint team of representatives from NAL and the Myasishchev Design Bureau for meetings with the Director General of the [[Council of Scientific and Industrial Research]] (CSIR) regarding the light transport aircraft programme.<ref name="Vayu1995"/> According to ''Vayu'', he had experienced physical discomfort earlier in the day, which he attributed to a minor stomach ailment, and continued attending meetings until around 9:30 p.m.<ref name="Vayu1995"/>
+
+== Legacy and tributes ==
+Following his death, NAL held a memorial service on 20 February 1995, where several Indian aerospace scientists and administrators paid tribute to his work:<ref name="NALHistory"/>
+* [[Satish Dhawan]], former Chairman of ISRO, stated: "For Raj, aircraft design was not only professionally satisfying, but also aesthetically fulfilling."<ref name="NALHistory"/>
+* [[Sitaram Rao Valluri|S. R. Valluri]], former Director of NAL, stated: "Raj was enormously knowledgeable; I can't think of anyone who knew more about aircraft design in India."<ref name="NALHistory"/>
+* [[Roddam Narasimha]] noted: "Every time I had a question to ask about a particular aircraft, I just called Raj. He had all the answers!"<ref name="NALHistory"/>
+* [[U. R. Rao]], former Chairman of ISRO, described him as "so charming, so sincere, so committed – and he had such a great and reassuring smile."<ref name="NALHistory"/>
+
+== References ==
+{{Reflist|refs=
+<ref name="Vayu1995">{{cite journal |title=Raj Mahindra |journal=Vayu Aerospace & Defence Review |issue=III/2024 |pages=136–137 |url=https://www.vayuaerospace.in/Issue/202406071206061673.pdf |access-date=15 November 2026}}. Originally published as a tribute in Vayu, March–April 1995.</ref>
+<ref name="NALHistory">{{cite book |title=History of NAL: A Personal Account |publisher=National Aerospace Laboratories |page=124 |url=https://www.nal.res.in/en/history-of-nal |access-date=15 November 2026}}</ref>
+<ref name="HALHistory">{{cite web |title=Our History |website=Hindustan Aeronautics Limited |url=https://hal-india.co.in/our-history |access-date=15 November 2026}}</ref>
+<ref name="IIScManna">{{cite web |last=Manna |first=Debraj |date=10 June 2023 |title=Giving Wings to the LCA |website=Connect with IISc |url=https://connect.iisc.ac.in/2023/06/giving-wings-to-the-lca/ |access-date=15 November 2026}}</ref>
+<ref name="SIPRI1994">{{cite book |last=Smith |first=Chris |year=1994 |title=India's Ad Hoc Arsenal: Direction or Drift in Defence Policy? |publisher=Oxford University Press |pages=170–171 |isbn=978-0198291688 |url=https://books.google.com/books?id=bU3fAAAAMAAJ |access-date=15 November 2026}}</ref>
+}}
+
+{{DEFAULTSORT:Mahindra, Raj}}
+[[:Category:1925 births]]
+[[:Category:1995 deaths]]
+[[:Category:Indian aerospace engineers]]
+[[:Category:Aircraft designers]]
+[[:Category:Hindustan Aeronautics Limited people]]
+[[:Category:Alumni of the University of the Punjab]]
+[[:Category:Alumni of Imperial College London]]
+[[:Category:Fellows of the Indian Academy of Sciences]]

@@ -1,0 +1,40 @@
+{{Short description|App store for Linux distributions}}
+{{Draft topics|software|computing|technology}}
+{{AfC topic|other}}
+{{AfC submission|||ts=20261207000823|u=CliveMat|ns=118}}
+{{AfC submission|d|nn|u=CliveMat|ns=118|decliner=Sulfurboy|declinets=20261129220831|ts=20261129150412}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>No public chat link is available (private session). I wrote and verified the facts and URLs myself, and used an AI assistant only to help format the Infobox, wikitext markup, and {{cite web}} templates. After one year, this app store is now on its 68th release, and I was surprised no one had written an article on it yet.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:CliveMat|CliveMat]] ([[User talk:CliveMat|talk]]) 15:04, 29 November 2026 (UTC)}}
+
+----
+
+
+{{Infobox software
+| name = Bazaar
+| developer = Kolunmi
+
+| released = {{Start date and age|2025}}
+| repo = {{URL|https://gitlab.gnome.org/World/bazaar}}
+| programming_language = [[C (programming language)|C]]
+| operating_system = [[Linux]]
+
+| platform = [[GTK|GTK4]], [[Libadwaita]]
+| type = [[Package manager]], [[App store]]
+
+| license = [[GNU General Public License|GPL-3.0-or-later]]
+| website = {{URL|https://usebazaar.org}}
+}}
+
+'''Bazaar''' is a graphical software center for [[Linux]] designed specifically for managing [[Flatpak]] applications and add-ons.<ref>{{cite web |url=https://zdnet.com/article/this-new-flatpak-app-store-should-be-installed-by-default-on-every-linux-distro/ |title=This new Flatpak app store should be installed by default on every Linux distro |last=Wallen |first=Jack |date=October 13, 2025 |website=ZDNET |access-date=November 29, 2026}}</ref><ref>{{cite web |url=https://itsfoss.com/bazaar-app/ |title=The (Almost) Perfect Linux Marketplace App for Flatpak Lovers |last=Prakash |first=Abhishek |date=November 2, 2025 |website=It's FOSS |access-date=November 29, 2026}}</ref> Developed by Kolunmi using [[GTK|GTK4]] and [[Libadwaita]], the program uses a multi-threaded architecture that separates its user interface from background package transactions to allow concurrent downloads without blocking the interface.<ref name="omgubuntu">{{cite web |url=https://omgubuntu.co.uk/2025/08/bazaar-new-flatpak-app-store-gnome-linux |title=Bazaar is a Slick New Desktop Flathub Frontend |last=Sneddon |first=Joey |date=August 29, 2025 |website=OMG! Ubuntu |access-date=November 29, 2026}}</ref> It can run as a background service to maintain state when closed and integrates with [[GNOME Shell]] search and [[KDE Plasma]]'s KRunner.<ref name="omgubuntu" />
+
+Unlike general-purpose software managers such as [[GNOME Software]] or [[KDE#Software|KDE Discover]], Bazaar does not manage system updates, firmware, or native distribution packages.<ref name="omgubuntu" /> It includes curated application collections, download statistics, and prominent developer donation links sourced from [[Flathub]] metadata.<ref name="omgubuntu" /> Bazaar is included as the default application store in several Universal Blue Linux distributions, including [[Bazzite (operating system)|Bazzite]], Project Bluefin, and Aurora.<ref>{{cite web |url=https://fossforce.com/2025/10/why-bazaar-is-the-best-flatpak-app-store-youre-not-using/ |title=Why Bazaar Is the Best Flatpak App Store You're Not Using |last=Wallen |first=Jack |date=October 1, 2025 |website=FOSS Force |access-date=November 29, 2026}}</ref>
+
+== References ==
+{{reflist}}
+
+[[:Category:Free software programmed in C]]
+[[:Category:GNOME]]
+[[:Category:Linux software]]
+
+{{Linux-stub}}
+{{Free-software-stub}}

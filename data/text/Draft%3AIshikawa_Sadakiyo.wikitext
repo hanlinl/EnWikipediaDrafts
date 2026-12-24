@@ -1,0 +1,59 @@
+{{AI-generated|reason=[[Wikipedia:AI noticeboard/JohannKarl847]]|date=December 2026}}
+{{AfC submission|d|ai|u=JohannKarl847|ns=118|decliner=Gurkubondinn|declinets=20261204214840|ts=20261203123240}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Johan Elijah|ns=118|decliner=ChrysGalley|declinets=20261129112444|reason2=nn|small=yes|ts=20261129103239}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Google Gemini to translate and synthesize text from the Italian Wikipedia article (it:Ishikawa Sadakiyo), filter out unverified claims, and locate supporting historical citations (Papinot's Historical and Geographical Dictionary of Japan, the Inuyama Castle Foundation, and the Fukui Prefectural Archives). I reviewed and verified the final wikitext and references before submitting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:JohannKarl847|JohannKarl847]] ([[User talk:JohannKarl847|talk]]) 12:32, 3 December 2026 (UTC)}}
+
+{{AfC comment|1=This was taken into draft status by another editor with reasonable concerns of the use of AI or machine generated text, and indeed the words here are very much AI driven. So that concern seems reasonable. This means the draft should go through changes to meet those concerns, however it has been resubmitted with no such changes, only a note that it is a translation from Italian Wikipedia. Now it is the case that under [[WP:NOLLM]] there is an exception for interlanguage translations such as from Italian to English. However: this is not a direct translation of Italian Wikipedia. Secondly the edit history does not show the attribution requirement of [[WP:TRANSLATE]], so technically this is a copyright issue, thirdly the additional words added here are also AI assisted, at least by the looks of it, and those words are not covered by [[WP:NOLLM]]. Finally the submitter has not confirmed that their English and Italian knowledge conforms to the requirement of [[WP:LLMTRANSLATE]]. As things stand this draft is in breach [[WP:LLMTRANSLATE]], which is a guideline, and therefore cannot progress without remedy.
+Second and unrelated issue: under the usual notability requirement for multiple independent sources, the usual interpretation of multiple is three sources, and here there are two. Sometimes that is OK, if the sources are very strong, but that is not obvious here since they are both offline sources. If the submitter feels that they are in fact sufficient for "multiple" then it's best to put an explanation on to the subject's Talk page to explain this. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 11:24, 29 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Google Translate to translate from Italian Wikipedia.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Johan Elijah|Johan Elijah]] ([[User talk:Johan Elijah|talk]]) 10:32, 29 November 2026 (UTC)}}
+
+----
+{{Short description|Japanese samurai and daimyo}}
+{{Draft topics|asia}}
+{{AfC topic|bdp}}
+
+{{Translated page|it|Ishikawa Sadakiyo|version=}}
+{{Use dmy dates|date=December 2026}}
+{{Infobox military person
+| name               = Ishikawa Sadakiyo
+| native_name        = 石川 貞清
+| native_name_lang   = ja
+| image              = 
+| caption            = 
+| birth_date         = 
+| birth_place        = 
+| death_date         = {{Death date|1626|5|3|df=y}}
+| death_place        = 
+| allegiance         = [[Toyotomi clan]]
+| branch             = 
+| serviceyears       = 
+| rank               = 
+| commands           = [[Inuyama Castle]]
+| battles            = [[Battle of Sekigahara]]
+| relatives          = [[Ishida Mitsunari]] (father-in-law)<br />[[Sanada Yukimura|Sanada Nobushige]] (father-in-law)
+| spouse             = Okane (daughter of Sanada Nobushige)
+| issue              = 
+| parents            = 
+}}
+
+{{nihongo|'''Ishikawa Sadakiyo'''|石川 貞清||died 3 May 1626}}, also known as '''Ishikawa Mitsuyoshi''' (石川 光吉), was a Japanese [[samurai]] and ''[[daimyō]]'' of the [[Sengoku period|Sengoku]] and early [[Edo period]]s who served the [[Toyotomi clan]].
+
+== Biography ==
+Sadakiyo was a longtime retainer of [[Toyotomi Hideyoshi]] and was assigned [[Inuyama Castle]] in [[Owari Province]] with an assessed revenue of 12,000 ''[[koku]]''.<ref name="Papinot">{{cite book |last=Papinot |first=Edmond |title=Historical and Geographical Dictionary of Japan |year=1964 |orig-year=1910 |publisher=F. Ungar Pub. Co. |page=213 |url=https://archive.org/details/historicalgeogra02papi}}</ref><ref name="InuyamaCastle">{{cite web |title=History |url=https://inuyamajo.jp/learn/history/index.html |website=National Treasure Inuyama Castle |publisher=Inuyama Castle Foundation |access-date=3 December 2026}}</ref>
+
+During the [[Battle of Sekigahara|Sekigahara Campaign]] in 1600, Sadakiyo sided with [[Ishida Mitsunari]] and the Western Army.<ref name="Papinot" /><ref name="InuyamaCastle" /> Because [[Fukushima Masanori]] at nearby [[Kiyosu Castle]] aligned with [[Tokugawa Ieyasu]]'s Eastern Army, Inuyama Castle became a frontline stronghold for the Western forces, receiving substantial reinforcements.<ref name="InuyamaCastle" /> However, following secret negotiations and political maneuvering by Ieyasu's senior general [[Ii Naomasa]], the reinforcing commanders defected to the Eastern Army, forcing Sadakiyo to withdraw and abandon the castle.<ref name="InuyamaCastle" />
+
+== Family ==
+Historical records link Sadakiyo through marriage to prominent Toyotomi loyalists. Edmond Papinot identifies him as a son-in-law of Ishida Mitsunari.<ref name="Papinot" /> Additionally, records preserved by the Fukui Prefectural Archives note that Sadakiyo was married to Okane, a daughter of [[Sanada Yukimura|Sanada Nobushige (Yukimura)]] and [[Chikurin-in]] (the sister/adopted daughter of [[Ōtani Yoshitsugu]]), and that the Ishikawa family's ancestral temple was Daiju-in, a sub-temple of [[Ryōan-ji]] in [[Kyoto]].<ref>{{cite journal |last=Yamada |first=Kazuo |title=真田信繁と大谷吉継、そして越前松平家 |trans-title=Sanada Nobushige, Ōtani Yoshitsugu, and the Echizen Matsudaira Clan |journal=Fukui Prefectural Archives Research Bulletin (福井県文書館研究紀要) |year=2018 |volume=15 |pages=1–16 |publisher=Fukui Prefectural Archives |url=https://www.library-archives.pref.fukui.lg.jp/fukui/08/2017bulletin/images/15-all.pdf}}</ref>
+
+== References ==
+{{Reflist}}
+
+{{Authority control}}
+
+[[:Category:1626 deaths]]
+[[:Category:Year of birth unknown]]
+[[:Category:Samurai]]
+[[:Category:Daimyo]]

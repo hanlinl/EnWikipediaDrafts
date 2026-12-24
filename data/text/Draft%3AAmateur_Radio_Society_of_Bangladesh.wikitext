@@ -1,0 +1,61 @@
+{{AfC submission|d|ai|u=S21NZ|ns=118|decliner=ChrysGalley|declinets=20261122080613|reason2=corp|ts=20261122061103}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=The wording here is too close to AI language, this is an AI assisted draft that goes beyond copyedits. See the section on Disaster Communication Advocacy, which looks identical to Claude's version. So it needs to be rewritten in full by a human being. The sourcing is going the right way, but see the requirements of [[WP:CLUB]]. It's a high barrier and I don't think there is enough yet. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 08:06, 22 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (an AI assistant) to help with this draft. It searched for and checked sources, suggested the structure and wiki formatting (infobox and citation templates), and wrote an initial version. I then rewrote every section of the article text in my own words, and the AI corrected my grammar and spelling. I checked the claims against the cited sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:S21NZ|S21NZ]] ([[User talk:S21NZ|talk]]) 06:11, 22 November 2026 (UTC)}}
+
+----
+
+{{Short description|Amateur radio society in Bangladesh}}
+{{Draft topics|media|south-asia}}
+{{AfC topic|org}}
+
+{{Infobox organization
+| name            = Amateur Radio Society of Bangladesh
+| abbreviation    = ARSB
+| formation       = 2016
+| type            = [[Amateur radio]] society
+| status          = Registered society under the Societies Registration Act, 1860 (registered 2019)
+| headquarters    = [[Banani]], [[Dhaka]], Bangladesh
+| region_served   = Bangladesh
+| leader_title    = President
+| leader_name     = Tawfiq Rahman<ref name="committee">{{cite web |title=ARSB Executive Committee |url=https://s21arsb.com/arsb-executive-committee/ |website=Amateur Radio Society of Bangladesh |access-date=22 November 2026}}</ref>
+| website         = {{URL|https://s21arsb.com}}
+}}
+
+The '''Amateur Radio Society of Bangladesh''' ('''ARSB''') is an [[amateur radio]] organization in [[Bangladesh]]. ARSB started its journey in 2016 and got government registration in 2019.<ref name="legal">{{cite web |title=ARSB Legal Status |url=https://s21arsb.com/amateur-radio-society-of-bangladesh/ |website=Amateur Radio Society of Bangladesh |access-date=22 November 2026}}</ref> It has the club call sign S21AHQ, issued by the [[Bangladesh Telecommunication Regulatory Commission]] (BTRC).<ref name="legal" /> ARSB runs training and workshops and organises field days.<ref name="ittefaq2020" /><ref name="dhakatimes2019" />
+
+== History ==
+In 2008, the Bangladeshi government restarted amateur radio licensing exams.<ref name="arrl2008">{{cite web |title=Amateur Radio Exams, Licensing Return to Bangladesh |url=https://www.arrl.org/news/amateur-radio-exams-licensing-return-to-bangladesh |publisher=[[American Radio Relay League]] |date=15 August 2008 |access-date=22 November 2026}}</ref> ARSB was formed in 2016 and registered in 2019.<ref name="legal" />
+
+== Activities ==
+=== Licensing and training ===
+ARSB helps people prepare for the BTRC licence exam.<ref name="legal" /> It is one of the registered organizations in Bangladesh that offer free training programmes.<ref name="tbs2026">{{cite news |last1=Hossain |first1=Miraz |author2=MOB Jihad |title=Talking to the world from a rooftop in Dhaka: The story of Bangladesh's amateur radio community |url=https://www.tbsnews.net/features/panorama/talking-world-rooftop-dhaka-story-bangladeshs-amateur-radio-community-1404521 |work=[[The Business Standard]] |date=6 April 2026 |access-date=22 November 2026}}</ref>
+
+In November 2020, ARSB held a workshop in [[Rangpur, Bangladesh|Rangpur]] on licence exam preparation and disaster communication. At the end of the workshop, the vice-chancellor of [[Begum Rokeya University, Rangpur|Begum Rokeya University]] announced plans to form an amateur radio club at the university.<ref name="ittefaq2020">{{cite news |title=বেরোবিতে অ্যামেচার রেডিও ক্লাব গঠন |trans-title=Amateur radio club formed at Begum Rokeya University |url=https://www.ittefaq.com.bd/198854/বেরোবিতে-অ্যামেচার-রেডিও-ক্লাব-গঠন |work=[[The Daily Ittefaq]] |date=14 November 2020 |language=bn |access-date=22 November 2026}}</ref>
+
+In 2023, ARSB called on the BTRC to hold licence exams regularly so that amateur radio could grow in the country.<ref name="itv2023">{{cite AV media |title=পৃথিবীর যেকোনও প্রান্তে এমনকি নভোচারীর সঙ্গেও যোগাযোগ করা যায়? |trans-title=Is it possible to communicate with any corner of the world, even with astronauts? |url=https://www.youtube.com/watch?v=gcaw0Gnk3yc |publisher=[[Independent Television (Bangladesh)|Independent Television]] |date=9 May 2023 |language=bn |via=YouTube |access-date=22 November 2026}}</ref> In September 2023, an [[Ekhon|Ekhon TV]] report showed how ARSB helps people interested in amateur radio to become licensed operators.<ref name="ekhon2023">{{cite AV media |title=যেভাবে পাবেন হ্যাম রেডিও লাইসেন্স |trans-title=How to get a ham radio licence |url=https://www.youtube.com/watch?v=fPZX08paHEw |publisher=Ekhon TV |date=16 September 2023 |time=5:05 |language=bn |via=YouTube |access-date=22 November 2026}}</ref>
+
+=== Field Day ===
+On 8 February 2019, ARSB held the "Amateur Radio Field Day 2019" at the National Scout Training Centre in Mouchak, [[Gazipur District|Gazipur]], sponsored by [[BRAC University]]. More than 150 amateur radio operators attended the day-long event. The event included a ham radio school for beginners, a demonstration of disaster radio communication, a briefing on amateur radio rules, receiving images from weather satellites, and contacting operators in other countries using an HF station.<ref name="dhakatimes2019">{{cite news |title=হ্যাম রেডিও অপারেটরদের নিয়ে ফিল্ড ডে |trans-title=Field day with ham radio operators |url=https://www.dhakatimes24.com/2019/02/18/113220/হ্যাম-রেডিও-অপারেটরদের-নিয়ে-ফিল্ড-ডে |work=Dhaka Times |date=18 February 2019 |language=bn |access-date=22 November 2026}}</ref>
+
+=== Disaster communication advocacy ===
+In July 2025, ARSB took part in a BTRC seminar on amateur radio in disaster management. ARSB called for club call signs, recognition of operators as first responders, easier customs rules for equipment, simpler online licensing, and a nationwide repeater network.<ref name="bss2025">{{cite news |title=BTRC assures full support to HAM radio operators |url=https://www.bssnews.net/others/297278 |work=[[Bangladesh Sangbad Sangstha]] |date=30 July 2025 |access-date=22 November 2026}}</ref><ref name="digibangla2025">{{cite news |title=Ham Hope: Operators Seek Role in National Disaster Protocol |url=https://digibanglatech.news/156079 |work=Digi Bangla |date=30 July 2025 |access-date=22 November 2026}}</ref>
+
+=== Satellite transponder proposal ===
+In 2026, ARSB applied to Bangladesh Satellite Company Limited for an amateur radio transponder on the planned Bangladesh Satellite-2. ARSB also organised a worldwide petition in support of the application.<ref name="amsatuk2026">{{cite web |title=Petition for Amateur Transponder on Bangladesh Satellite-2 |url=https://amsat-uk.org/2026/08/17/petition-for-amateur-transponder-on-bangladesh-satellite-2 |publisher=AMSAT-UK |date=17 August 2026 |access-date=22 November 2026}}</ref>
+
+== See also ==
+* [[Amateur radio]]
+* [[Bangladesh Amateur Radio League]]
+* [[List of amateur radio organizations]]
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://s21arsb.com}}
+
+[[:Category:Amateur radio organizations]]
+[[:Category:Organisations based in Dhaka]]
+[[:Category:2016 establishments in Bangladesh]]

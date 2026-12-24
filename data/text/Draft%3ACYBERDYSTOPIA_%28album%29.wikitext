@@ -1,0 +1,48 @@
+{{AfC submission|d|music|u=Tabbiisstrange|ns=118|decliner=Sulfurboy|declinets=20261122225448|ts=20261122224953}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>AI was not used for any part of the process of writing, researching, and otherwise producing for this page. Every aspect of this page was manually written and researched by me, Tabbi using DuckDuckGo (with all AI features disabled) and direct links to relevant sites (such as store.gamersnexus.net).</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Tabbiisstrange|Tabbiisstrange]] ([[User talk:Tabbiisstrange|talk]]) 22:49, 22 November 2026 (UTC)}}
+
+----
+
+{{Draft topics|internet-culture|video-games}}
+{{AfC topic|media}}
+
+{{Infobox album
+| name         = CYBERDYSTOPIA
+| type         = soundtrack
+| artist       = Aaron Pauley
+| released     = 2026
+| genre        = Dark Electronic, Chiptune
+| label        = None
+}}
+
+'''''CYBERDYSTOPIA''''' is an independent soundtrack produced by [[Aaron Pauley]] for a [[YouTube]] [[journalism]] series by [[GamersNexus]]<ref name="GamersNexus_Official_Store-1">{{Cite web |title=CYBERDYSTOPIA Music CD with 3D Printed Case {{!}} Music by Aaron Pauley {{!}} MADE BY GN |url=https://store.gamersnexus.net/products/cyberdystopia-music-audio-cd-w-3d-printed-case-by-aaron-pauley |access-date=2026-11-22 |website=GamersNexus Official Store |language=en-US}}</ref> documenting corruption, collusion, and under-the-table dealings within the computer hardware manufacturing industry<ref>{{Cite web |date=2026-09-03 |title=Original AI GPU Black Market Research Document {{!}} GamersNexus |url=http://gamersnexus.net/features-gn-extras/original-ai-gpu-black-market-research-document |access-date=2026-11-22 |website=gamersnexus.net |language=en}}</ref>. The soundtrack is notable for its complete independence from a publishing label, having every aspect of physical production and distribution being handled in-house by the [[GamersNexus]] team who clone the [[Compact disc|CDs]] and [[3D printing|3D print]] the cases<ref name="GamersNexus_Official_Store-1" />, selling them on their [[Webstore]] [https://store.gamersnexus.net/products/cyberdystopia-music-audio-cd-w-3d-printed-case-by-aaron-pauley store.gamersnexus.net] for US$30.00. 
+
+The soundtrack was produced over the span of several years<ref>{{Cite news |date=2026-10-30 |title=Aaron Pauley (@aaronpauley) on X |url=https://x.com/aaronpauley/status/2116310516431987019 |access-date=2026-11-22 |work=X (formerly Twitter) |language=en-US}}</ref> before being compiled and sold as a complete album on the aforementioned online store. The tracks, like the documentary content for which they were made, follow themes of a dark [[digital dystopia]] inspired by both [[Video game music|retro video-game soundtracks]], and that of the game [[Cyberpunk 2077]], as well as an 8-bit [[chiptune]]-style described as [[Tron]]-like and "game-themed"<ref name="GamersNexus_Official_Store-1" />. For this, [[Aaron Pauley|Pauley]] used [[Synthesizer|synth emulation]] to accurately reproduce the sound of iconic retro video-game soundtracks like those of classic [[Sega|SEGA]] and [[Nintendo Entertainment System|NES]] games.<ref name="GamersNexus_Official_Store-1" />
+
+A major appeal of this soundtrack is its intentional framing as a counter to the prevalence of [[Generative AI|GenAI]] "[[AI slop|slop]]" in asset production, while also being intentionally as independent and [[Consumer protection|consumer friendly]] as possible; [[GamersNexus]] explicitly stating on their store page that there is no [[Digital rights management|DRM]] whatsoever, explicitly stating that owners are encouraged to "[[Ripping|rip]] the music to your [[Self-hosting (network)|personal library]]!"<ref name="GamersNexus_Official_Store-1" />, and [[Music licensing|content licensing]] is completely open for any [[Non-commercial activity|non-commercial]] use with attribution to both [[Aaron Pauley|Pauley]] and [[GamersNexus|GN]].<ref name="GamersNexus_Official_Store-1" />
+
+== Tracklist ==
+{{Track listing
+| all_music     = Aaron Pauley
+| title1        = Cyb3rpunK
+| title2        = NeonStyle
+| title3        = Thriving and Growing
+| title4        = D4T4 TH14F
+| title5        = M0N€Y
+| title6        = GR33D
+| title7        = H4X0r
+| title8        = Nightdrive
+| title9        = TacticalSneak
+| title10       = Cruising
+| title11       = Genesis, Pt. 1
+| title12       = Genesis, Pt. 2
+| title13       = Streets of Age
+| title14       = Honic the Sledgehog
+| title15       = Metalcore Bossfight
+| title16       = HeroTheme
+}}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

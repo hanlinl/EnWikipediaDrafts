@@ -1,0 +1,26 @@
+{{AfC submission|d|bio|u=Sams2917|ns=118|decliner=Silvers Rayleigh|declinets=20261013161253|ts=20261013120724}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to research public sources, organise material I provided, and prepare a neutral draft with citations. It also helped with Wikipedia formatting and submission instructions. Some supplied videos and print material could not be independently inspected; these limitations are disclosed on the draft Talk page. I am the subject of the draft and have disclosed my conflict of interest.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Sams2917|Sams2917]] ([[User talk:Sams2917|talk]]) 12:07, 13 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Sams2917|Sams2917]] ([[User talk:Sams2917|talk]]) 11:33, 13 October 2026 (UTC)}}
+
+----
+
+{{Short description|Autonomous mobility engineer and Policy Maker Province of Groningen (The Netherlands)}}
+{{Draft topics|biography|europe|stem}}
+{{AfC topic|blp}}
+
+'''Ehetasham Tahir''' is an automotive engineer working in autonomous mobility in the Netherlands. He worked as a test engineer on the WEpods automated-shuttle project and subsequently worked on autonomous-shuttle testing in Groningen.<ref name="heise">{{cite web |last=Dorsch |first=Hans |date=2016-09-15 |title=Bus ohne Fahrer |url=https://www.heise.de/hintergrund/Bus-ohne-Fahrer-3295046.html |access-date=2026-10-13 |website=Heise Online |language=de}}</ref><ref name="kivi">{{cite web |title=5G Techniek achter autonome voertuigen! |url=https://kivi.nl/communities/vakafdelingen/telecommunicatie/activiteiten/5g-techniek-achter-autonome-voertuigen |access-date=2026-10-13 |website=KIVI |language=nl}}</ref> A University of Groningen event announcement in 2026 identifies him as technical director of autonomous mobility at the Province of Groningen.<ref name="rug">{{cite web |title=Tammes Talks (7 Oct) |url=https://www.rug.nl/jantina-tammes-school/calendar/2026/tammes-talks-i |access-date=2026-10-13 |website=University of Groningen}}</ref>
+
+== Career ==
+In September 2016, German technology publication Heise published Hans Dorsch's report on the WEpods project at Wageningen University. The report identified Tahir as a test engineer and described him operating a shuttle with a joystick during a software-update restriction and accompanying automated journeys with access to the emergency-stop control.<ref name="heise" />
+
+A 2018 announcement by the Royal Netherlands Society of Engineers (KIVI) identified Tahir as chief engineer at robotTUNER. It described his earlier work on WEpods in Gelderland, testing of EasyMile EZ10 and Navya shuttles with the Province of Groningen, and collaboration with KPN and 5Groningen to explore connections between 5G networks and autonomous vehicles.<ref name="kivi" />
+
+The final report on autonomous transport at Ommelander Hospital in Scheemda lists Tahir in the project implementation team, with RobotTuner and, from 2019, the Province of Groningen.<ref>{{cite web |title=Eindrapport autonoom vervoer Scheemda |url=https://at-north.nl/app/uploads/2022/02/Eindrapport-autonoom-vervoer-Scheemda.pdf |access-date=2026-10-13 |website=@north |at=Projectteam |language=nl}}</ref> In October 2026, the University of Groningen listed him as a contributor to its Tammes Talks session on automated driving.<ref name="rug" />
+
+== Knowledge for Policy community ==
+As of October 2026, Tahir is listed among community members of the Competence Centre on Participatory and Deliberative Democracy on the European Commission's Knowledge for Policy platform. His profile describes work in public-sector policy, autonomous mobility, AI governance and emerging technologies.<ref>{{cite web |title=Meet our community members |url=https://knowledge-for-policy.ec.europa.eu/group/19/our-members_en |access-date=2026-10-13 |website=Knowledge for Policy |publisher=European Commission}}</ref>
+
+== References ==
+{{reflist}}

@@ -1,0 +1,125 @@
+{{AfC submission|d|bio|u=~2026-60813-32|ns=118|decliner=Sulfurboy|declinets=20261119195243|ts=20261119193432}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=~2026-60320-49|ns=118|decliner=Athanelar|declinets=20261117234100|small=yes|ts=20261114154053}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Kingston1673|ns=118|decliner=Kisseran|declinets=20261105172630|small=yes|ts=20261105165444}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Passing over the AI text with a thesaurus isn't enough. Delete it all and start over with no AI. [[User:Athanelar|Athanelar]] ([[User talk:Athanelar|talk]]) 23:41, 17 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://chatgpt.com/share/6aecb4b6-6754-83e9-89d4-802cb9d3e8e3</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Kingston1673|Kingston1673]] ([[User talk:Kingston1673|talk]]) 16:54, 5 November 2026 (UTC)}}
+
+----
+
+{{Short description|Canadian politician and mayor-elect of Kingston, Ontario}}
+{{Draft topics|biography|north-america}}
+{{AfC topic|blp}}
+
+{{Use Canadian English|date=November 2026}}
+{{Use mdy dates|date=November 2026}}
+
+{{Infobox officeholder
+| name                = Conny Glenn
+| image               =
+| caption             =
+| office              = Mayor-elect of [[Kingston, Ontario]]
+| term_start          = November 24, 2026
+| succeeding          = [[Bryan Paterson]]
+| office1             = Kingston City Councillor for Sydenham District
+| term_start1         = November 15, 2022
+| term_end1           =
+| predecessor1        =
+| successor1          = Annie Palone (councillor-elect)
+| education           = [[University of Waterloo]]
+| occupation          = Politician, businesswoman
+| website             = {{URL|https://connyglenn.ca/}}
+}}
+
+'''Conny Glenn''' is a Canadian politician who is the mayor-elect of [[Kingston, Ontario]]. In the [[2026 Ontario municipal elections|2026 municipal election]] she was elected mayor, defeating incumbent mayor [[Bryan Paterson]]. Between 2022 and 2026, represented Sydenham District on [[Kingston City Council]].<ref name="Elxn2026"/><ref name="Elxn2022"/>
+
+== Electoral record ==
+
+=== 2026 Kingston mayoral election ===
+
+{| class="wikitable sortable"
+|+ 2026 Kingston mayoral election
+! Candidate
+! Votes
+! Percentage
+|-
+| '''Conny Glenn'''
+| '''16,451'''
+| '''43.25%'''
+|-
+| [[Bryan Paterson]]
+| 15,658
+| 41.17%
+|-
+| Vanessa Mensah
+| 5,351
+| 14.06%
+|-
+| Grant Bedard
+| 572
+| 1.50%
+|}
+''Source: City of Kingston, 2026 municipal election results.''<ref name="Elxn2026"/>
+
+=== 2022 Kingston municipal election ===
+
+{| class="wikitable sortable"
+|+ Sydenham District (District 10)
+! Candidate
+! Votes
+! Percentage
+|-
+| '''Conny Glenn'''
+| '''504'''
+| '''35.10%'''
+|-
+| Peter Stroud
+| 447
+| 31.13%
+|-
+| Rami Maassarani
+| 288
+| 20.06%
+|-
+| Paul Joseph Charbonneau
+| 197
+| 13.72%
+|}
+''Source: City of Kingston, 2022 municipal election results.''<ref name="Elxn2022"/>
+
+== References ==
+
+<references>
+
+<ref name="Elxn2026">{{cite web
+ |title=City announces official Municipal Election Results
+ |url=https://www.cityofkingston.ca/news/posts/city-announces-official-municipal-election-results/
+ |website=City of Kingston
+ |date=October 27, 2026
+ |access-date=November 19, 2026
+}}</ref>
+
+<ref name="Elxn2022">{{cite web
+ |title=City of Kingston – 2022 Municipal Election – Certificate of Election Results
+ |url=https://www.cityofkingston.ca/media/5xwj2z11/clerks_results_certificateof2022elections.pdf
+ |publisher=City of Kingston
+ |date=2022
+ |access-date=November 19, 2026
+}}</ref>
+
+</references>
+== External links ==
+
+* [https://connyglenn.ca/ Official website]
+* [https://www.cityofkingston.ca/ City of Kingston]
+
+{{Mayors in Ontario}}
+
+{{DEFAULTSORT:Glenn, Conny}}
+[[:Category:Living people]]
+[[:Category:Mayors of Kingston, Ontario]]
+[[:Category:Women mayors of places in Ontario]]
+[[:Category:University of Waterloo alumni]]
+[[:Category:21st-century Canadian women politicians]]
+[[:Category:21st-century mayors of places in Ontario]]

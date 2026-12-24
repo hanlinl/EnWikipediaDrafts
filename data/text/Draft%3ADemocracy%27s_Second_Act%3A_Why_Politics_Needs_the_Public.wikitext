@@ -1,0 +1,38 @@
+{{AfC submission|d|book|u=Chrisrellis|ns=118|decliner=Sulfurboy|declinets=20261202191217|ts=20261202185613}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used AI to help with grammar/errors and figure out some broken wiki code I was having trouble with.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Chrisrellis|Chrisrellis]] ([[User talk:Chrisrellis|talk]]) 18:56, 2 December 2026 (UTC)}}
+
+----
+{{Short description|2026 book by Peter MacLeod and Richard Johnson}}
+{{Draft topics|literature|media}}
+{{AfC topic|media}}
+
+{{Infobox book
+| name          = Democracy's Second Act: Why Politics Needs the Public
+| author        = Peter MacLeod<br />Richard Johnson
+| language      = English
+| subject       = [[Deliberative democracy]], [[Citizens' assembly|citizens' assemblies]], [[sortition]]
+| publisher     = Aevo UTP ([[University of Toronto Press]])
+| published     = February 2026
+| media_type    = Print (hardcover), e-book
+| pages         = 310
+| isbn          = 978-1-4875-1713-7
+}}
+'''''Democracy's Second Act: Why Politics Needs the Public''''' is a book by Peter MacLeod and Richard Johnson about [[Citizens' assembly|citizens' assemblies]] and other ways of involving the public in government. It was published in February 2026 by Aevo UTP, an imprint of the [[University of Toronto Press]].<ref name="book">{{cite book |last1=MacLeod |first1=Peter |last2=Johnson |first2=Richard |title=Democracy's Second Act: Why Politics Needs the Public |publisher=Aevo UTP |location=Toronto |date=February 2026 |isbn=978-1-4875-1713-7 |doi=10.3138/9781487517137 |url=https://utppublishing.com/doi/book/10.3138/9781487517137 |access-date=2 December 2026}}</ref>
+
+== Background ==
+MacLeod founded MASS LBP, a Toronto consultancy that organizes citizens' assemblies and [[Citizens' Reference Panel|reference panels]] for governments. Johnson, a former journalist, is the firm's policy director.<ref name="book" />
+
+== Summary ==
+The authors divide democracy into two "acts". The first is the extension of voting rights and the growth of representative government, which they credit with large gains. The second would give people who are not elected officials a regular role in public decisions between elections.<ref name="book" /> The book draws on citizens' assemblies in Ireland, Canada and France, as well as examples from more than a dozen other countries.<ref name="book" /> Proposals discussed include [[civic lottery|civic lotteries]], "service ballots" and a fund for democratic projects.<ref>{{cite news |last=Moscrop |first=David |title=Power to the People! Ready for Democracy's Second Act? |work=[[The Tyee]] |date=13 April 2026 |url=https://thetyee.ca/Culture/2026/04/13/Power-People-Democracy-Second-Act/ |access-date=2 December 2026}}</ref>
+
+== Reception ==
+Kyle Wyatt, editor of the ''[[Literary Review of Canada]]'', called the book optimistic and practical and found its case studies easy for general readers to follow. He noted that its value would depend on whether public officials were willing to read it with an open mind.<ref>{{cite magazine |last=Wyatt |first=Kyle |title=Some Assembly Required? |magazine=[[Literary Review of Canada]] |date=May 2026 |url=https://reviewcanada.ca/magazine/2026/05/some-assembly-required-review-democracys-second-act/ |access-date=2 December 2026}}</ref>
+
+== References ==
+{{reflist}}
+
+[[:Category:2026 non-fiction books]]
+[[:Category:Books about democracy]]
+[[:Category:Canadian non-fiction books]]
+[[:Category:University of Toronto Press books]]

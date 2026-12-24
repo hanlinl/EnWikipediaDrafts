@@ -1,0 +1,59 @@
+{{AfC submission|d|ai|u=Hunterhughesr|ns=118|decliner=Asilvering|declinets=20261121035710|ts=20261121031629}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>This draft was written with Claude, an AI assistant (by Anthropic), working from the cited independent sources, and then edited on my Wikipedia account. I have no transcript link. I am the founder of H Heuristics, which published a related self-published report cited once in the lead; this conflict of interest is disclosed on the draft talk page and with a COI tag.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Hunterhughesr|Hunterhughesr]] ([[User talk:Hunterhughesr|talk]]) 03:16, 21 November 2026 (UTC)}}
+
+----
+
+{{Short description|Resilience to interacting crises}}
+{{Draft topics|business-and-economics|stem}}
+{{AfC topic|soc}}
+
+{{COI|date=November 2026}}
+
+'''Polycrisis resilience''' is the capacity of societies, institutions, economies and firms to anticipate, withstand and adapt to a ''[[polycrisis]]'': a situation in which multiple, interdependent crises interact so that their combined effects are more severe than any one crisis alone. It differs from resilience to a single hazard in that it concerns the interactions between crises, not only each crisis in isolation.<ref name="jrc" /> The term is used in public policy, regulatory studies, economics and management research, and in practitioner literature.<ref name="jrc">{{cite report |url=https://publications.jrc.ec.europa.eu/repository/handle/JRC142772 |last1=Cataldo |first1=Fabian |last2=Redecker |first2=Christine |last3=Montanari |first3=Elia |last4=Galariotis |first4=Ioannis |last5=Greidanus |first5=Harm |last6=Quetel |first6=Christophe |display-authors=3 |title=Rethinking societal resilience in a time of polycrisis |publisher=European Commission, Joint Research Centre |location=Ispra |series=Science for Policy Brief |id=JRC142772 |date=27 June 2025 |access-date=2026-11-21}}</ref><ref name="lodge">{{cite journal |last=Lodge |first=M. |year=2025 |title=The resilience of the regulatory state in an age of polycrisis |journal=Revista del CLAD Reforma y Democracia |issue=ee1 |pages=84–105 |doi=10.69733/clad.ryd.nee1.a477 |url=https://researchonline.lse.ac.uk/id/eprint/129777/ |access-date=2026-11-21}}</ref> The concept was developed by Hunter Hughes, founder of the research organization H Heuristics, in a self-published 2026 report.<ref name="hh52">{{cite report |last=Hughes |first=Hunter |title=Polycrisis Resilience: Defining the Capacity to Withstand, Adapt to and Reduce the Interconnected Risks of the 21st Century |id=HH-2026-52 |publisher=H Heuristics |date=5 November 2026 |doi=10.5281/zenodo.23967038 |url=https://researchreports.hheuristics.com/reports/polycrisis-resilience/ |access-date=2026-11-21}}</ref>
+
+== Definition and scope ==
+In general usage, polycrisis resilience combines two ideas. A ''polycrisis'' refers to entangled crises whose interactions amplify their effects, and ''resilience'' refers to the capacity to absorb, adapt to and recover from disruption. Polycrisis resilience is therefore concerned with how well a society, institution or firm can function when several shocks arrive together, interact or follow one another.<ref name="jrc" /><ref name="pedersen" />
+
+Sources use the term at different levels of analysis:
+* '''Societal''': the capacity of people, communities and nations to cope, studied through policy research on societal resilience.<ref name="jrc" />
+* '''Institutional and regulatory''': the capacity of governance systems, such as the regulatory state, to keep functioning and adapting.<ref name="lodge" />
+* '''Economic and organizational''': the capacity of firms and production networks to maintain productivity and stability.<ref name="pedersen" />
+
+== Background: polycrisis and entangled shocks ==
+Research on polycrisis examines how shocks in different domains, such as economic, environmental, geopolitical and health systems, become entangled. A study summarized by the [[Stockholm Resilience Centre]] analysed 50 years of data from 175 countries and found that shocks tend to co-occur more frequently in certain regions, such as Asia and Africa, and that climatic, technological and conflict-related shocks often coincide. The summary draws the conclusion that smarter crisis management is needed to prevent shocks from amplifying one another.<ref name="src">{{cite web |title=The dynamics of polycrisis: Lessons from 50 years of global shocks |url=https://www.stockholmresilience.org/research/research-stories/2025-08-19-the-dynamics-of-polycrisis-lessons-from-50-years-of-global-shocks.html |website=Stockholm Resilience Centre |publisher=Stockholm University |date=19 August 2025 |access-date=2026-11-21}}</ref> Work on polycrisis resilience starts from this observation and asks what capacities allow societies and organizations to cope when crises overlap.
+
+== Core ideas ==
+=== Understanding interactions ===
+A 2025 science-for-policy brief from the European Commission's Joint Research Centre, based on a scoping review, argues that strengthening societal resilience in a polycrisis context requires a clear understanding of how interdependent and causally entangled crises interact.<ref name="jrc" /> The brief says this understanding can inform targeted policies that address underlying drivers of vulnerability, and enable effective pathways to build resilience capacity from the individual and community level to national and transnational levels.<ref name="jrc" />
+
+=== Resilience as information-processing capacity ===
+In a 2025 article, M. Lodge examines the resilience of the [[regulatory state]] in an age of polycrisis. The paper considers resilience in terms of information-processing capacity and asks how regulatory regimes may develop capacity for resilience. It identifies four possible futures for the regulatory state, noting that these depend on assumptions about the resourcefulness of regulators and of the regulated, and suggests that building resilience into regulatory capacity requires continuous mediation and conversation rather than reliance on fixed blueprints.<ref name="lodge" />
+
+=== Resilience of firms and production networks ===
+A peer-reviewed study of Danish manufacturing firms by Torben Pedersen, Peter D. Ørberg Jensen and Louise Marie Busck-Lumholt, published in the ''[[Journal of Economic Geography]]'' in 2026, examines the resilience strategies of lead firms in [[global value chain|global production networks]]. It reports that most firms were affected by the polycrisis and took precautions by expanding business intelligence and early-warning systems. Firms tended to prefer cautious strategies involving modest changes, such as buffering and scanning, over more radical and costly options such as redundancy and supplier flexibility, which require changes to a firm's global configuration. The authors draw implications for the governance of global production networks.<ref name="pedersen">{{cite journal |last1=Pedersen |first1=Torben |last2=Jensen |first2=Peter D. Ørberg |last3=Busck-Lumholt |first3=Louise Marie |title=Navigating the Polycrisis: Resilience Strategies of Firms in Global Production Networks |journal=Journal of Economic Geography |date=4 June 2026 |doi=10.1093/jeg/lbag031 |url=https://doi.org/10.1093/jeg/lbag031 |access-date=2026-11-21}}</ref>
+
+== Approaches and practice ==
+Approaches to building polycrisis resilience described in the literature include:
+* '''Mapping interactions''' between crises in order to target the underlying drivers of vulnerability, rather than responding to each crisis separately.<ref name="jrc" />
+* '''Building monitoring and early-warning capacity''', including business intelligence and scanning, so that organizations detect disruptions early.<ref name="pedersen" />
+* '''Holding buffers''' and, in some cases, investing in more costly forms of redundancy and supplier flexibility.<ref name="pedersen" />
+* '''Continuous mediation and learning''' within governance systems rather than fixed blueprints.<ref name="lodge" />
+* '''Prioritization''': a 2022 article in PwC's ''strategy+business'' advised organizations that wish to stay operational in the worst of times to focus on what matters most, arguing that this changes an organization's risk culture.<ref name="pwc">{{cite magazine |last1=Ramsden-Knowles |first1=Bobbie |last2=Houston |first2=James |last3=Stainback |first3=David |last4=Williams |first4=Paul |date=12 April 2022 |title=Building resilience in a polycrisis world |magazine=strategy+business |publisher=PwC |url=https://www.pwc.com/gx/en/issues/risk-regulation/business-resilience-in-a-polycrisis-world.html |access-date=2026-11-21}}</ref>
+
+In November 2026, Rym Ayadi, founder and president of the Euro-Mediterranean Economists Association, addressed the development of resilient economies amid polycrisis in a speech.<ref name="emea">{{cite web |last=Ayadi |first=Rym |date=4 November 2026 |title=Developing Resilient Economies in the Midst of Polycrisis |url=https://euromed-economists.org/developing-resilient-economies-in-the-midst-of-polycrisis/ |publisher=Euro-Mediterranean Economists Association |access-date=2026-11-21}}</ref>
+
+== Critiques and limitations ==
+Lodge notes that the futures open to the regulatory state in a polycrisis depend on assumptions about the resourcefulness of regulators and the regulated, and cautions against relying on fixed blueprints.<ref name="lodge" /> The Danish firm survey found that most firms favoured modest, lower-cost measures over more radical options such as redundancy and supplier flexibility.<ref name="pedersen" />
+
+== See also ==
+* [[Polycrisis]]
+* [[Community resilience]]
+* [[Systemic risk]]
+* [[Disaster risk reduction]]
+
+== References ==
+{{reflist}}
+
+[[:Category:Emergency management]]
+[[:Category:Risk management]]

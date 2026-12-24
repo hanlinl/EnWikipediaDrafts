@@ -1,0 +1,49 @@
+{{AfC submission|d|lang|Estonian|u=Andreesko20|ns=118|decliner=FlammablePizza|declinets=20261209195953|ts=20261209195539}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help brainstorm the article topic, develop an outline, identify relevant scientific publications and format references. ChatGPT also helped with an initial draft structure and wording. I reviewed the suggestions and sources and am responsible for checking the accuracy of the information and writing the final article in my own words.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Andreesko20|Andreesko20]] ([[User talk:Andreesko20|talk]]) 19:55, 9 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Andreesko20|Andreesko20]] ([[User talk:Andreesko20|talk]]) 19:46, 9 December 2026 (UTC)}}
+
+----
+{{Short description|Use of drones in raptor monitoring}}
+{{Draft topics|stem}}
+{{AfC topic|stem}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+'''Droonide kasutamine röövlindude seires''' on üks [[Mehitamata õhusõiduk|mehitamata õhusõidukite]] kasutamise valdkondi loodusteaduslikes uuringutes ja [[Looduskaitse|looduskaitses]]. Droone kasutatakse [[Linnud|lindude]] ja nende [[Elupaik|elupaikade]] uurimiseks, pesitsuspaikade vaatlemiseks ning keskkonnamuutuste dokumenteerimiseks. Tehnoloogia võimaldab koguda [[Aerofoto|aerofotosid]] ja videomaterjali piirkondadest, kuhu maapinnalt võib olla raske ligi pääseda.
+
+Droonide kasutamine lindude uurimisel võib vähendada vajadust inimeste füüsilise kohaloleku järele uuritavas piirkonnas. Samas võib õhusõidukite lähedus põhjustada lindudes häirereaktsioone. Seetõttu tuleb droonide kasutamisel arvestada uuritava liigi käitumise, pesitsusperioodi ja lennutingimustega.<ref name="brisson">Brisson-Curadeau, É. jt (2025). A meta-analysis of the impact of drones on birds. – ''Frontiers in Ecology and the Environment'' 23(2). {{doi|10.1002/fee.2809}}</ref>
+
+== Kasutamine linnuseires ==
+Droonid võimaldavad koguda lindude uurimiseks aerofotosid ja videomaterjali. Nende abil saab dokumenteerida pesitsuskolooniaid, uurida lindude elupaiku ning jälgida keskkonnas toimuvaid muutusi. Droonide kasutamine võib muuta seiret tõhusamaks, vähendades mõnel juhul uuringuteks kuluvat aega ja inimeste liikumist tundlikes piirkondades.<ref name="zink">Zink, R. jt (2023). Assessing the potential disturbance effects on the use of Unmanned Aircraft Systems (UASs) for European vultures research: a review and conservation recommendations. – ''Bird Conservation International'' 33: e45. {{doi|10.1017/S0959270923000102}}</ref>
+
+== Droonide mõju lindudele ==
+Droonide lennutamine võib põhjustada lindudes erinevaid käitumuslikke reaktsioone, näiteks valvsuse suurenemist, eemaldumist või põgenemist. Lindude reaktsioon sõltub muu hulgas drooni lennukõrgusest, kaugusest, kiirusest ja linnuliigist.
+
+2020. aastal avaldatud uuringus tehti 561 katset 22 linnuliigiga, et uurida lindude põgenemisreaktsioone droonide lähenemisel. Uuring näitas, et madalamal lendava drooni korral esines lindudel sagedamini põgenemisreaktsioone.<ref name="weston">Weston, M. A. jt (2020). Escape responses of terrestrial and aquatic birds to drones: Towards a code of practice to minimize disturbance. – ''Journal of Applied Ecology'' 57(4): 777–785. {{doi|10.1111/1365-2664.13575}}</ref>
+
+2025. aastal avaldatud [[Metaanalüüs|metaanalüüsis]] käsitleti 149 teadusuuringut, milles kasutati droone lindude uurimiseks. Analüüsi põhjal mõjutasid lindude põgenemisreaktsioone muu hulgas drooni kaugus, lennukiirus, linnu kehamass ja pesitsusstaatus. Autorid rõhutasid, et droonide kasutamisel tuleb arvestada liikide erinevustega ning võimalike häiringutega.<ref name="brisson" />
+
+== Kasutamine röövlindude uurimisel ==
+Droonide kasutamist [[Röövlinnud|röövlindude]] uurimisel on käsitletud näiteks Euroopa [[Raisakotkas|raisakotkaste]] kohta avaldatud teadusülevaates. Selles uuriti mehitamata õhusõidukite võimalikku mõju raisakotkastele ning nende kasutamise võimalusi looduskaitses. Uuringu autorid tõid välja, et droonid võivad vähendada uurimistööks vajalikku aega, kulusid ja inimeste kokkupuudet raskesti ligipääsetavate pesitsuspaikadega. Samas on teadmised droonide pikaajalise mõju kohta raisakotkaste tervisele ja sigimisedukusele endiselt piiratud.<ref name="zink" />
+
+Autorid soovitasid vältida droonide regulaarset kasutamist aktiivsete pesade läheduses eriti tundlikel pesitsusperioodidel. Samuti rõhutati liigipõhiste juhiste ja ühtsete seiremeetodite vajadust.<ref name="zink" />
+
+== Droonide kasutamise piirangud ==
+Droonide kasutamisel loodusseires tuleb arvestada võimaliku häiringuga lindudele ja teistele [[Metsloomad|metsloomadele]]. 2017. aastal avaldatud süstemaatilises ülevaates leiti, et loomade reaktsioonid sõltuvad nii õhusõiduki omadustest kui ka uuritava looma liigist, elujärgust ja käitumisest. Tugevamaid reaktsioone seostati muu hulgas suuremate ja mürarikkamate õhusõidukitega ning loomade suunas tehtud lendudega.<ref name="mulero">Mulero-Pázmány, M. jt (2017). Unmanned aircraft systems as a new source of disturbance for wildlife: A systematic review. – ''PLOS ONE'' 12(6): e0178448. {{doi|10.1371/journal.pone.0178448|doi-access=free}}</ref>
+
+Droonide kasutamisel tuleb hinnata lennu vajalikkust, valida sobiv lennukõrgus ja -kaugus ning vältida lindude tahtlikku jälitamist. Eriti ettevaatlik tuleb olla aktiivsete pesade ja poegade läheduses.
+
+== Edasised uurimisvõimalused ==
+Droonide kasutamine looduskaitses on arenev uurimisvaldkond. 2025. aastal avaldatud ülevaates käsitleti droonide mõju erinevatele metsloomadele ning rõhutati vajadust arvestada loomade käitumise, keskkonna ja õhusõidukite omadustega.<ref name="afridi">Afridi, S. jt (2025). Impact of Drone Disturbances on Wildlife: A Review. – ''Drones'' 9(4): 311. {{doi|10.3390/drones9040311|doi-access=free}}</ref>
+
+Edasistes uuringutes on oluline täpsustada, kuidas erinevad linnuliigid droonidele reageerivad ning millised lennutingimused põhjustavad kõige vähem häiringuid.
+
+== Viited ==
+{{viited}}
+
+[[Kategooria:Droonid]] [[Kategooria:Ornitoloogia]] [[Kategooria:Looduskaitse]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

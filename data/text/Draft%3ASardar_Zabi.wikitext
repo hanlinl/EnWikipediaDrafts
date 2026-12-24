@@ -1,0 +1,62 @@
+{{Short description|Pakistani Cybersecurity Researcher}}
+{{Draft topics|internet-culture|software|technology}}
+{{AfC topic|blp}}
+{{AfC submission|||ts=20261221192957|u=SardarAnonymous|ns=118}}
+{{AfC submission|d|ai|u=SardarAnonymous|ns=118|decliner=Gurkubondinn|declinets=20261221163747|ts=20261221163520}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to assist with organising the draft's structure, improving wording, and identifying ways to present the information in a neutral encyclopaedic style. I supplied the subject-specific information and references. I understand that Wikipedia requires articles to be written by their contributors, and I will independently review and revise the text to ensure accuracy, neutrality, and compliance with Wikipedia's content policies.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:SardarAnonymous|SardarAnonymous]] ([[User talk:SardarAnonymous|talk]]) 16:35, 21 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:SardarAnonymous|SardarAnonymous]] ([[User talk:SardarAnonymous|talk]]) 16:19, 21 December 2026 (UTC)}}
+
+----
+{{AI-generated|reason=[[Special:Diff/1392705035]]|date=December 2026}}
+
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''<big>Self Taught Cyber Security Researcher, Pakistan</big>'''
+
+[https://www.linkedin.com/in/sardar-zabi-379ba3303/ Sardar Zabi], who also goes by the online alias '''Sardar Anonymous''', is a Pakistani cybersecurity researcher and independent bug bounty hunter from '''[[Gujar Khan]]''', Punjab, Pakistan. He has found and responsibly disclosed security vulnerabilities to international organisations, among them the '''[[NASA|National Aeronautics and Space Administration (NASA)]]'''. In July 2026 he received a Letter of Recognition from NASA and was named in the agency's Vulnerability Disclosure Program Hall of Fame.<ref>{{cite web |last1=Zabi |first1=Sardar |title=External SMTP submission allows unauthenticated email delivery to internal NASA domain recipients with potential for spoofed sender identity display |url=https://bugcrowd.com/disclosures/350eedae-27d6-4d94-a1aa-bec8fc480c69/external-smtp-submission-allows-unauthenticated-email-delivery-to-internal-nasa-domain-recipients-with-potential-for-spoofed-sender-identity-display |website=Bugcrowd |publisher=NASA |access-date=21 December 2026</ref>
+
+[https://propakistani.pk/ ProPakistani] reported that Zabi was the first person from Gujar Khan to receive a NASA Letter of Recognition and a place in the Hall of Fame.<ref>{{cite news |last1=Sohaib |first1=Rija |title=Self Taught Pakistani Researcher Recognized by NASA for Reporting Security Flaw |url=https://propakistani.pk/2026/07/14/self-taught-pakistani-researcher-recognized-by-nasa-for-reporting-security-flaw/ |access-date=21 December 2026 |issue=Propakistani |date=Jul 14, 2026}}</ref>
+
+'''<big>Background</big>'''
+
+Zabi is from [[Ghungrila|Ghungrilla]], a village in [[Gujar Khan]], Rawalpindi District, Punjab. He completed his Intermedite in computer science from [https://www.google.com/maps/place/Best+Group+of+Colleges+Gujar+Khan+Campus/@33.2783923,73.2868981,17z/data=!3m1!4b1!4m6!3m5!1s0x39200607ca0fce9d:0xf30374a1f7fa87f2!8m2!3d33.2783923!4d73.2868981!16s%2Fg%2F11f06ndkrs?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoAS Best Group of Colleges Gujar Khan]. He developed his skills through independent study and practical research; media coverage has described him as self-taught, without formal mentorship in the field<ref>{{cite news |last1=Webdesk |first1=Webdesk |title=Pakistani Cybersecurity Researcher Receives NASA Letter of Recognition for Reporting Security Vulnerability |url=https://csopakistan.com/pakistani-cybersecurity-researcher-receives-nasa-letter-of-recognition-for-reporting-security-vulnerability/ |access-date=22 December 2026 |issue=CSO Security Insights |publisher=CSO Pakistan |date=Jul 14, 2026}}</ref>.
+
+'''<big>Cybersecurity career</big>'''
+
+In 2024, He completed his professional internship at the [https://mcs.nust.edu.pk/research/2246/ National Cyber Security Auditing and Evaluation Lab (NCSAEL)], [https://mcs.nust.edu.pk/ Military College of Signals (MCS), National University of Sciences and Technology (NUST)], Rawalpindi, Pakistan. During this internship (June-July 2024), he gained hands on exposure to cybersecurity operations, statistics protection, vulnerability assessment, and penetration testing. The program provided treasured knowledge of capabilities, strengthened his knowledge of real-world international cybersecurity situations, and helped build a strong foundation for his ongoing adventure as an impartial cybersecurity researcher and internet application penetration tester.
+
+Zabi started works in vulnerability research and responsible disclosure in back 2025, taking part in vdp disclosures and bug bounty programmes through platforms including
+[[HackerOne]], [[Bugcrowd]], [[YesWeHack]], [https://www.intigriti.com Intigriti] and [https://www.signalfisher.com/ Bug Bounty Switzerland]<ref>{{cite web |last1=Portfolio |first1=Portfolio |title=Sardar Zabi Portfolio |url=https://sardaranonymous.github.io/ |website=Github  Portfolio |publisher=Github |access-date=21 December 2026}}</ref>.
+
+His research covers web applications, authentication systems and digital services. In coordinated disclosure, a researcher reports a flaw to the organisation affected so that it can investigate and fix it<ref>{{cite news |last1=Technology |first1=Technology |title=Self-Taught Pakistani Cybersecurity Researcher Earns NASA Recognition After Reporting Security Flaw |url=https://thedigitalrecorder.com/self-taught-pakistani-cybersecurity-researcher-earns-nasa-recognition-after-reporting-security-flaw/ |access-date=22 December 2026 |issue=The Digital Recorder |publisher=The Digital Recorder |date=Jul 14, 2026}}</ref>.
+
+'''<big>NASA recognition</big>'''
+
+In July 2026 [[NASA]] sent Zabi a Letter of Recognition through its [[Vulnerability disclosure program|Vulnerability Disclosure Program]] and added him to the programme's Hall of Fame for security researchers<ref>{{cite news |last1=Staff Report |first1=Staff Report |title=Self-taught Pakistani researcher recognised by NASA for uncovering security flaw |url=https://www.pakistantoday.com.pk/2026/07/14/self-taught-pakistani-researcher-recognised-by-nasa-for-uncovering-security-flaw |access-date=22 December 2026 |issue=Pakistan Today |publisher=Pakistan Today |date=Jul 14, 2026}}</ref>.
+
+The letter followed his report of an external SMTP service that accepted unauthenticated email for delivery to internal NASA addresses and could display a spoofed sender identity. He submitted the report through NASA's Vulnerability Disclosure Program, and Bugcrowd published it after the issue was fixed<ref>{{cite news |last1=Fatima |first1=Urooj |title=21-year-old Pakistani Researcher Sardar Zabi Earns NASA Recognition for Reporting Security Flaw. |url=https://businessbytes.pk/blog/2026/07/15/21-year-old-pakistani-researcher-sardar-zabi-earns-nasa-recognition-for-reporting-security-flaw/ |access-date=22 December 2026 |agency=Business Bytes Pk |publisher=Business Bytes Pk |date=Jul 14, 2026}}</ref>.
+
+'''<big>Microsoft recognition</big>'''
+
+In 2026, Zabi also received recognition from [https://www.microsoft.com/en-us/msrc Microsoft's Security Response Center (MSRC)] for responsibly identifying and reporting a security vulnerability affecting Microsoft. Following the disclosure and resolution process, he was featured in [[Microsoft|Microsoft's]] 2026 MSRC Special Mentions, recognising his contribution to Microsoft's security ecosystem.<ref>{{cite web |last1=MSRC |first1=MSRC |title=Microsoft Special Mentions 2026 |url=https://msrc.microsoft.com/special-mention |website=Microsoft |publisher=Microsoft |access-date=24 December 2026}}</ref>
+
+'''<big>Recognition by Pakistan's National CERT</big>'''
+
+[[Pakistan Computer Emergency Response Team|Pakistan's National Cyber Emergency Response Team (PKCERT)]] gave Zabi a Certificate of Recognition through its Cyber Patriot Vulnerability Disclosure Program.The certificate credits him with finding and reporting a high-severity vulnerability, and the Director General of National CERT signed it<ref>{{cite web |last1=CERT Pakistan |first1=National |title=National CERT Pakistan Appreciation Certificate |url=https://drive.google.com/file/d/1A5aAfF5YuCmo4tkXxY0M6xC4OOSTC7m6/view?usp=sharing |website=National CERT Pakistan |publisher=National CERT Pakistan |access-date=21 December 2026}}</ref>.
+
+His entry also appears on the [https://vdp.pkcert.gov.pk/ National CERT's public Vulnerability Disclosure Program] dashboard, marked high severity and acknowledged<ref>{{cite web |last1=Vulnerability Disclosure Program |first1=National CERT Pakistan |title=National CERT Pakistan |url=https://vdp.pkcert.gov.pk/ |website=National CERT Pakistan Vulnerability Disclosure Program |publisher=National CERT Pakistan |access-date=21 December 2026}}</ref>.
+
+'''<big>Other Acknowledgements</big>'''
+
+Alongside the [[NASA]], [[Microsoft]] and [[Pakistan Computer Emergency Response Team|PKCERT]] awards, Zabi has acknowledgements from several international organisations for his vulnerability reports.
+
+[[CodeSignal]] listed him in its public security acknowledgements in February 2026 for taking part in its coordinated disclosure process<ref>{{cite web |last1=Signal |first1=Code |title=CodeSignal Hall of Fame |url=https://codesignal.com/.well-known/security-acknowledgments.txt |website=Codesignal |publisher=Codesignal |access-date=21 December 2026}}</ref>.[[Lululemon]] and [https://www.webpros.com/ WebPros] include him in their Hall of Fame listings.Zabi reports that [https://www.pairnow.ai/ PAIR] AI recognised him under its responsible disclosure programme<ref>{{cite web |last1=Pair |first1=Pairnow |title=PAIR Hof |url=https://www.pairnow.ai/legal/responsible-disclosure |website=PAIR |publisher=PAIR |access-date=21 December 2026}}</ref><ref>{{cite web |last1=Webpros |first1=Webpros |title=Webpros Hof |url=https://hackerone.com/webpros/thanks |website=Webpros |publisher=Hackerone |access-date=21 December 2026}}</ref><ref>{{cite web |last1=Lululemon |first1=Lululemon |title=Lululemon Hof |url=https://bugcrowd.com/engagements/lululemon/hall_of_fames |website=Lululemon |publisher=Bugcrowd |access-date=21 December 2026}}</ref>.
+
+On [[HackerOne]] he ranks first on [[Scottish Parliament|the Scottish Parliament's]] researcher leaderboard and 28th on the [[Silicon Labs]] leaderboard. His research for Silicon Labs included reporting a high-severity vulnerability, CVE-2023-4528.He also reports recognition from [https://www.protectstar.com/en Protectstar] Inc & [https://yetone.pro/ YetOne.pro], through its vulnerability disclosure programme<ref>{{cite web |last1=YetOne.pro |first1=YetOne.pro |title=YetOne.pro Hof |url=https://yetone.pro/legal/security/ |website=YetOne.pro |publisher=YetOne.pro |access-date=21 December 2026}}</ref><ref>{{cite web |last1=Protectstar Inc. |first1=Protectstar Inc |title=Protectstart Hof |url=https://www.protectstar.com/en/security |website=Protectstart Inc. |publisher=Protectstart Inc. |access-date=21 December 2026}}</ref><ref>{{cite web |last1=Silicon Labs |first1=Silicon Labs |title=Silicon Labs Hof |url=https://hackerone.com/sardaranonymous |publisher=Hackerone |access-date=21 December 2026}}</ref><ref>{{cite web |last1=Hackerone |first1=Hackerone |title=The Scottish Parliament Hof |url=https://hackerone.com/sardaranonymous |website=The Scottish Parliament |publisher=Hackerone |access-date=21 December 2026}}</ref>.
+
+== References ==
+
+{{reflist}}

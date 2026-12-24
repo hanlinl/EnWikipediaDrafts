@@ -1,0 +1,61 @@
+{{AfC submission|d|e|u=~2026-57529-91|ns=118|decliner=Sulfurboy|declinets=20261121051548|reject=yes|ts=20261121031234}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Fryingpanfire|ns=118|decliner=Helpful Raccoon|declinets=20261008040057|reason2=corp|small=yes|ts=20261008032444}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Multiple AI submissions and undisclosed PE editing. This draft will not be considered further. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 05:15, 21 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The initial draft was written by an employee of Evolve. Evolve has confirmed that AI was used only to provide feedback on the employee’s human-written draft; it was not used to generate or rewrite the article text. The employee retained authorship and made the final editorial decisions. I subsequently entered and formatted the supplied draft for Wikipedia as a disclosed paid contributor on behalf of Evolve.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-57529-91|~2026-57529-91]] ([[User talk:~2026-57529-91|talk]]) 03:12, 21 November 2026 (UTC)}}
+
+{{AfC comment|1=Sourced to routine reports of company announcements, as well as coverage that regurgitates what executives want to say about their own company. Also, the draft supplied by Evolve was definitely LLM-assisted (assuming you didn't add new text). [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 04:00, 8 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The draft was supplied by Evolve's team and manually entered. Grammarly was used for spelling and grammar checks.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Fryingpanfire|Fryingpanfire]] ([[User talk:Fryingpanfire|talk]]) 03:24, 8 October 2026 (UTC)}}
+
+----
+
+{{Short description|American vacation rental company}}
+{{Draft topics|internet-culture|software|business-and-economics|technology}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = Evolve
+| former_name = Evolve Vacation Rental
+| type = Private
+| industry = {{ubl|Hospitality|Vacation rental management|Travel technology}}
+| founded = 2011
+| founders = {{ubl|Brian Egan|Adam Sherry}}
+| hq_location_city = [[Denver]], Colorado
+| hq_location_country = United States
+| key_people = Brian Egan (co-founder and chief executive officer)
+| services = Vacation rental property management
+| website = {{URL|https://evolve.com}}
+}}
+'''Evolve''', formerly known as Evolve Vacation Rental, is an American vacation rental management company headquartered in [[Denver]], Colorado.<ref>{{Cite web |last=Rumage |first=Jeff |title=Evolve Pulls In $100M to Optimize Vacation Rentals {{!}} Built In Colorado |url=https://www.builtincolorado.com/articles/vacation-rental-platform-evolve-raises-100m-hiring |access-date=2026-10-08 |website=www.builtincolorado.com |language=en}}</ref> Founded in 2011 by Brian Egan and Adam Sherry, the company manages [[Short-term rental|short-term rental properties]] on behalf of homeowners, marketing listings through its own website and through third-party booking platforms, including [[Airbnb]] and [[Vrbo]].<ref>{{Cite web |last=Rumage |first=Jeff |title=Evolve Pulls In $100M to Optimize Vacation Rentals {{!}} Built In Colorado |url=https://www.builtincolorado.com/articles/vacation-rental-platform-evolve-raises-100m-hiring |access-date=2026-10-08 |website=www.builtincolorado.com |language=en}}</ref>
+== History ==
+Evolve was founded in 2011 by Brian Egan and Adam Sherry, early employees of Denver-based members club [[Brent Handler#Exclusive Resorts|Exclusive Resorts]].<ref>{{Cite web |last=Schonfeld |first=Erick |date=2011-11-07 |title=Evolve Vacation Rental Brings White-Glove Service To Online Listings |url=https://techcrunch.com/2011/11/07/evolve-vacation-rental/ |access-date=2026-10-08 |website=TechCrunch |language=en-US}}</ref> PBS12 reported that Evolve grew from 21 vacation rentals to approximately 33,000.<ref>{{Cite AV media |url=https://www.youtube.com/watch?v=55sRwTBGWYM |title=How Evolve Grew From 21 Vacation Rentals to Over 30,000 {{!}} Business of Colorado |date=2026-09-30 |last=PBS12 |access-date=2026-10-28 |via=YouTube}}</ref>
+
+=== Expansion and restructuring ===
+In 2018, ''the'' ''Wall Street Journal'' reported that the company had closed an $80 million round led by [[T. Rowe Price|T. Rowe Price & Associates]], with participation from Winslow Capital Management, Foxhaven Asset Management, ArrowMark Partners, and existing backers Annox Capital, [[Allen & Company]], and PAR Capital Ventures.<ref>{{Cite news |date=2018-08-27 |title=Evolve Vacation Rental Network Picks Up $80 Million |url=https://www.wsj.com/articles/evolve-vacation-rental-network-picks-up-80-million-1535386273 |access-date=2026-10-08 |work=Wall Street Journal |language=en-US |issn=0099-9660}}</ref>
+
+In October 2018, Evolve acquired Everbooked, a [[dynamic pricing]] platform for short-term rentals; the transaction was reported by ''PhocusWire'' as an asset purchase that absorbed Everbooked's pricing technology and intellectual property into Evolve's [[revenue management]] toolset.<ref>{{Cite web |title=Evolve acquires vacation rental pricing platform Everbooked |url=https://www.phocuswire.com/Evolve-acquires-Everbooked |access-date=2026-10-08 |website=www.phocuswire.com |language=en}}</ref>
+
+In February 2022, ''Built In Colorado'' and ''PhocusWire'' reported that Evolve had raised an additional $100 million from new investor Durable Capital Partners, bringing total capital raised to $235 million.<ref>{{Cite web |last=Rumage |first=Jeff |title=Evolve Pulls In $100M to Optimize Vacation Rentals {{!}} Built In Colorado |url=https://www.builtincolorado.com/articles/vacation-rental-platform-evolve-raises-100m-hiring |access-date=2026-10-08 |website=www.builtincolorado.com |language=en}}</ref><ref>{{Cite web |title=Evolve nabs $100M to add vacation rental properties |url=https://www.phocuswire.com/evolve-vacation-rental-management-raises-100m |access-date=2026-10-08 |website=www.phocuswire.com |language=en}}</ref>
+
+The company reported managing more than 19,000 homes in February 2022.<ref>{{Cite web |title=Evolve nabs $100M to add vacation rental properties |url=https://www.phocuswire.com/evolve-vacation-rental-management-raises-100m |access-date=2026-10-08 |website=www.phocuswire.com |language=en}}</ref> By August of that same year, it reported more than 24,000 homes across more than 750 markets.<ref>{{Cite web |last=Stevens |first=Paul |date=2022-08-29 |title=Evolve announced as Hopper's largest direct rental supplier |url=https://shorttermrentalz.com/news/evolve-hopper-direct-supplier/ |access-date=2026-10-08 |website=Short Term Rentals |language=en-GB}}</ref>
+
+In May 2023, Evolve reduced its workforce by 14%, eliminating 164 positions. The company attributed the reduction to changes in the short-term rental market, including supply growth that exceeded demand and lower-than-expected average daily rates, bookings, and revenue per property.<ref>{{Cite web |last=Stevens |first=Paul |date=2023-05-24 |title=Evolve announces 14 per cent workforce reduction |url=https://shorttermrentalz.com/news/evolve-us-workforce-reductions/ |access-date=2026-10-08 |website=Short Term Rentals |language=en-GB}}</ref> In September 2023, Evolve announced a second reduction affecting approximately 20% of its workforce, or about 175 employees. ''Skift'' reported that the second restructuring included increased use of offshore support and artificial intelligence.<ref>{{Cite web |last=Schaal |first=Dennis |date=2023-09-14 |title=Property Manager Evolve Lays Off 20% of Its Workforce |url=https://skift.com/2023/09/13/property-manager-evolve-lays-off-20-of-its-workforce/ |access-date=2026-10-08 |website=Skift |language=en-US}}</ref>
+
+In late 2025, ''PhocusWire'' reported that Evolve had acquired Guestworks’ portfolio from [[Vacasa]].<ref>{{Cite web |title=Evolve acquires Guestworks portfolio from Vacasa |url=https://www.phocuswire.com/evolve-acquires-guestworks-portfolio-vacasa |access-date=2026-10-08 |website=www.phocuswire.com |language=en}}</ref>
+
+== Business model ==
+Evolve uses a vacation rental management model that centers on a flat management fee per booking.<ref>{{Cite web |last=Schonfeld |first=Erick |date=2011-11-07 |title=Evolve Vacation Rental Brings White-Glove Service To Online Listings |url=https://techcrunch.com/2011/11/07/evolve-vacation-rental/ |access-date=2026-10-08 |website=TechCrunch |language=en-US}}</ref> The company manages online listings, pricing, booking distribution, and guest support while relying on local third-party providers for services such as cleaning and property maintenance.<ref>{{Cite web |last=Rumage |first=Jeff |title=Evolve Pulls In $100M to Optimize Vacation Rentals {{!}} Built In Colorado |url=https://www.builtincolorado.com/articles/vacation-rental-platform-evolve-raises-100m-hiring |access-date=2026-10-08 |website=www.builtincolorado.com |language=en}}</ref> The company provides listing creation and optimization, and revenue management; and refers owners to local third-party cleaners and maintenance providers rather than employing in-market field staff.<ref>{{Cite web |last=Schonfeld |first=Erick |date=2011-11-07 |title=Evolve Vacation Rental Brings White-Glove Service To Online Listings |url=https://techcrunch.com/2011/11/07/evolve-vacation-rental/ |access-date=2026-10-08 |website=TechCrunch |language=en-US}}</ref>
+
+In August 2022, ''Short Term Rentalz'' and ''PhocusWire'' reported that Evolve had become the largest direct vacation-rental supplier to the travel app Hopper, making more than 24,000 of its homes available through Hopper Homes.<ref>{{Cite web |last=Stevens |first=Paul |date=2022-08-29 |title=Evolve announced as Hopper's largest direct rental supplier |url=https://shorttermrentalz.com/news/evolve-hopper-direct-supplier/ |access-date=2026-10-08 |website=Short Term Rentals |language=en-GB}}</ref>
+
+In 2026, Skift reported that Evolve had built an AI-powered guest resolution platform that resolved approximately 60 percent of incoming guest inquiries, increased from 30 percent within about 120 days.<ref>{{Cite web |date=2026-06-03 |title=IHG and Evolve at Skift Data + AI Summit 2026 |url=https://skift.com/2026/06/03/ihg-evolve-skift-data-ai-summit-2026/ |access-date=2026-10-08 |website=Skift |language=en-US}}</ref>
+
+== Recognition and awards ==
+In 2021, the ''Denver Business Journal'' named Evolve the top-ranked large company on its "Fast 50" list of the fastest-growing companies in the [[Denver metropolitan area|Denver metro area]].<ref>{{Cite web |date=2021-10-19 |title=Fast 50 Large No. 1: Evolve leads vacation rental market to maturity |url=https://www.bizjournals.com/denver/news/2021/10/19/fast-50-2021-large-evolve.html |access-date=2026-10-08 |website=Denver Business Journal |language=en-US}}</ref> That same year, co-founder and CEO Brian Egan received a regional [[EY Entrepreneur of the Year Award|Entrepreneur of the Year award]] from [[Ernst & Young|EY]].<ref>{{Cite web |date=2021-07-30 |title=EY winner Evolve, past pandemic travel bans, sees billion-dollar growth in its future |url=https://www.bizjournals.com/denver/news/2021/07/30/ey-entrepreneur-of-the-year-winner-evolve-vacation.html |access-date=2026-10-08 |website=Denver Business Journal |language=en-US}}</ref>
+
+== See also ==
+* [[Vacation rental]]
+* [[Short-term rental]]
+* [[Property management]]

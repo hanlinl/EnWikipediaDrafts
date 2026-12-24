@@ -1,0 +1,146 @@
+{{Short description|Large-scale collaborative research approach}}
+{{Draft topics|literature|stem}}
+{{AfC topic|stem}}
+{{AfC submission|||ts=20261201083640|u=DRDCV|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I relied on my knowledge and the  scientific papers I published for years on this topic! Not on IA which was used for formating and check only. And I also asked to translate from FR to UK 1 paragraph I built from scratch 
+"Traduits moi 
+Plusieurs auteurs présentent des limites et des risques au BTS. 
+Forscher et ses collègues parlent de de « méga-erreurs » concernant ces risques.
+Vaidis et ses collègues considèrent que la structuration d'une équipe BTS est fondamentale pour éviter le retrait de l'équipe coordinatrice qui génère un abandon du projet avec des conséquences en termes de ressources gachées correspondant aux efforts humains et aux ressources investies.
+De grands échantillons ne garantissent pas non plus, à eux seuls, la généralisabilité des résultats. Pour exemple, Adetula et ses collègues soutiennent que les projets devraient provenir des zones sous représentées et donc se généraliser à partir de, et pas uniquement s'appliquer aux pays tiers. 
+Les premiers auteurs des articles de BTS psychologie se sont concentrés dans les pays WEIRD.
+Vaidis et ses collègues mettent de même en garde contre le risque que la BTS devienne un « super-MTurk » (en référence à Amazon Mechanical Turk), dans lequel les laboratoires partenaires se contentent de fournir des participants sans contribuer à la conception de la recherche, avec un risque de faible qualité des données lié à une moindre implication. Selon eux, un projet dont les contributeurs ne sont traités que comme des moyens au service d'une fin ne relève pas de la BTS."</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:DRDCV|DRDCV]] ([[User talk:DRDCV|talk]]) 08:36, 1 December 2026 (UTC)}}
+{{AfC submission|d|ai|u=DRDCV|ns=118|decliner=Kisseran|declinets=20261130185458|ts=20261127152859}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=DRDCV|ns=118|decliner=ChrysGalley|declinets=20261127104431|small=yes|ts=20261127100723}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowiki I rewrote the section which was structured using LLM (I'm a french speaker).
+I rewrote the full section from scratch. I suppressed one reference.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:DRDCV|DRDCV]] ([[User talk:DRDCV|talk]]) 15:28, 27 November 2026 (UTC)}}
+
+{{AfC comment|1=This is a "clarification required" decline: the section under "Criticism, risks and limitations" uses a lot of AI language and styling. Can the author kindly confirm whether AI was used to draft that particular section please? [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 10:44, 27 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic, Opus) to format in Wikipedia and check the reference. I defined an build the content and checked it.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:DRDCV|DRDCV]] ([[User talk:DRDCV|talk]]) 10:07, 27 November 2026 (UTC)}}
+
+----
+
+
+
+{{Distinguish|Big science|Science of team science}}
+'''Big team science''' ('''BTS'''), sometimes called Big Team Social Science (BTSS) is an approach to social science and behavioural research in which a comparatively large number of researchers, distributed across institutions and countries, pool their intellectual and/or material resources to pursue a common scientific goal.<ref name="Baumgartner2023" /><ref name="Forscher2023" /> The approach developed mainly in psychology and the behavioural sciences during the 2010s, partly in response to the [[replication crisis]], with early projects such as Many Labs.<ref name="Klein2014" /> Since the late 2010s it has spread to adjacent fields, including [[comparative cognition]] and [[linguistics]].<ref name="Coles2022" /><ref name="Vaidis2026" /><ref name="Faytak2026" />
+
+== Definition and scope ==
+Several definitions coexist; all emphasise large scale but differ on what else is required.<ref name="Vaidis2026" /> Importantly, this approach is conceptually distinguishable from other large scale multi-site projects in fields like physics or medicine, where large multi-site projects are the disciplinary norm, due to different organizational structures and different disciplinary challenges. Forscher and colleagues define BTS by the relatively large number of collaborators, who may be spread across laboratories, institutions, fields, cultures and continents, and contrast it with "small team science" organised around a single principal investigator.<ref name="Forscher2023" /> Baumgartner and colleagues emphasise the pooling of intellectual and/or material resources toward a common goal.<ref name="Baumgartner2023" /> Vaidis and colleagues characterise a BTS project as a large-scale project built on collective effort, divided into tasks and specialties, and argue that size alone does not qualify a project as BTS when contributors serve only as data collectors.<ref name="Vaidis2026" /> Bibliometric studies of BTS use operational thresholds based on author size, such as ten or more authors.<ref name="Coles2026" />
+
+== History ==
+BTS as an approach emerged from early efforts to address disciplinary concerns about the "Replication Crisis", specifically large-scale multi-site replication efforts in psychology, including the Open Science Collaboration<ref>{{Cite journal |date=2015-08-28 |title=Estimating the reproducibility of psychological science |url=https://www.science.org/doi/full/10.1126/science.aac4716 |journal=Science |language=EN |volume=349 |issue=6251 |article-number=aac4716 |doi=10.1126/science.aac4716 |pmid=26315443 |issn=0036-8075 |archive-url=http://web.archive.org/web/20230721003453/https://www.science.org/doi/full/10.1126/science.aac4716 |archive-date=2023-07-21}}</ref> and the Many Labs projects.<ref name="Klein2014" /><ref name="Ebersole2016" /><ref name="Klein2018" /> Inspired by these efforts, the Psychological Science Accelerator and ManyBabies (and infancy-specific group) were founded in 2017<ref name="Moshontz2018" /><ref name="Frank2017" />, with The Framework for Open and Reproducible Research Traing (FORRT) emerging in 2018. <ref>{{Cite web |last=FORRT |title=FORRT - Framework for Open and Reproducible Research Training |url=https://forrt.org/ |access-date=2026-11-28 |website=FORRT - Framework for Open and Reproducible Research Training |language=en-US}}</ref> A bibliometric analysis of more than three million psychology articles published in the 21st century found that papers with ten or more authors remain relatively rare but are increasing in number and receive unusually high attention in scholarly, news, social-media, and policy sources.<ref name="Coles2026" /> An analysis of BTS publications found that they are increasingly led by early-career researchers from WEIRD regions, while the share of non-WEIRD authors has grown over time.<ref name="BuchananLewis2023" /> Since 2022, an annual virtual Big Team Science Conference (BTSCON) has brought together researchers, funders, and stakeholders; it is currently presented by CONNECT (Coordinated Network of Networks for Enhancing Collaborative Teams), a partnership funded by the [[Social Sciences and Humanities Research Council]] that unites several BTS networks and community organizations and works to address structural challenges of BTS.<ref name="BTSCON" />
+
+== Rationale and benefits ==
+Proponents argue that pooling resources across many laboratories can address problems of [[Replication crisis|replicability]], [[generalizability]], and [[Reproducibility|computational reproducibility]] that arise when individual studies are under-resourced.<ref name="Forscher2023" /> Reviews also highlight gains in [[statistical power]] and in the cultural diversity of samples.<ref name="Vaidis2026" /> Participants in BTS projects can also exchange expertise, grow their professional networks, and realize projects that are difficult to achieve on one's own. In BTS projects, researchers work together towards are common goal, rather than compete for resources or recognition. Some BTS projects specifically work to bring in diverse or competing theoretical perspectives and voices, which can help promote robustness of design and analysis.
+
+== Organisation and governance ==
+BTS initiatives have developed formal governance structures and policies for selecting, preparing, conducting, and disseminating studies, and practical guides discuss leadership, decision-making and team-building in large collaborations.<ref name="Moshontz2018" /><ref name="Baumgartner2023" />
+
+== Authorship and credit ==
+Large author lists raise questions about what counts as an authorship-worthy contribution, how contributions are documented, and how disagreements among co-authors are resolved.<ref name="Coles2023" /> Projects document contributions with the Contributor Roles Taxonomy (CRediT),<ref name="Brand2015" /> sometimes extended by Method Reporting with Initials for Transparency (MeRIT),<ref name="Nakagawa2023" /> and several have used the tenzing tool to collect and report contributions.<ref name="Holcombe2020" />
+
+== Criticism, risks and limitations ==
+Several authors have described limitations and risks of BTS.
+Vaidis and colleagues consider that the structuring of a BTS team is fundamental to prevent the withdrawal of the coordinating team, which leads to the abandonment of the project, with consequences in terms of wasted resources corresponding to the human effort and resources invested.<ref name="Vaidis2026" /> What Forscher and colleagues refer to "mega-mistakes".<ref name="Forscher2023" />
+Vaidis and colleagues consider that the structuring of a BTS team is fundamental to prevent the withdrawal of the coordinating team, which leads to the abandonment of the project, with consequences in terms of wasted resources corresponding to the human effort and resources invested.<ref name="Vaidis2026" />
+Large samples also do not, by themselves, guarantee the generalizability of results.<ref name="Ghai2024" /><ref name="Vaidis2026" /> For example, Adetula and colleagues argue that projects should originate from underrepresented regions and thus generalize from them, rather than only being applied to other countries.
+<ref name="Adetula2022" />
+The first authors of BTS psychology papers are concentrated in WEIRD countries.<ref name="Coles2026" />
+Vaidis and colleagues likewise warn against the risk of BTS becoming a "super-MTurk" (in reference to [[Amazon Mechanical Turk]]), in which partner laboratories merely supply participants without contributing to the design of the research, with a risk of low data quality due to lower involvement. In their view, a project whose contributors are treated only as means to an end does not qualify as BTS.<ref name="Vaidis2026" />
+
+== Networks ==
+
+{| class="wikitable sortable"
+! Network !! Field !! Founded !! Website !! Reference
+|-
+| [[Psychological Science Accelerator]] (PSA) || Psychology || 2017 || [https://psysciacc.org/ psysciacc.org] || <ref name="Moshontz2018" />
+|-
+| ManyBabies || Developmental psychology || 2017 || [https://manybabies.org/ manybabies.org] || <ref name="Frank2017" /><ref name="ManyBabies2020" />
+|-
+| Many Labs || Social psychology (replication) || 2014 || <!-- TODO: OSF page --> || <ref name="Klein2014" /><ref name="Klein2018" />
+|-
+| ManyPrimates || Primate cognition ||2018
+| [https://manyprimates.github.io/ manyprimates.github.io] || <ref name="ManyPrimatesAltschulBeranBohn2019-1">{{Cite journal |last1=ManyPrimates |last2=Altschul |first2=Drew M. |last3=Beran |first3=Michael J. |last4=Bohn |first4=Manuel |last5=Call |first5=Josep |last6=DeTroy |first6=Sarah |last7=Duguid |first7=Shona J. |last8=Egelkamp |first8=Crystal L. |last9=Fichtel |first9=Claudia |last10=Fischer |first10=Julia |last11=Flessert |first11=Molly |last12=Hanus |first12=Daniel |last13=Haun |first13=Daniel B. M. |last14=Haux |first14=Lou M. |last15=Hernandez-Aguilar |first15=R. Adriana |date=2019-10-24 |title=Establishing an infrastructure for collaboration in primate cognition research |journal=PLOS ONE |language=en |publisher=Public Library of Science |volume=14 |issue=10 |article-number=e0223675 |doi=10.1371/journal.pone.0223675 |doi-access= free|issn=1932-6203 |pmc=6812783 |pmid=31648222|bibcode= 2019PLoSO..1423675A}}</ref>
+|-
+| ManyDogs || Canine cognition || <!-- TODO --> || [https://manydogsproject.github.io/ manydogsproject.github.io] || <!-- TODO -->
+|-
+| ManyBirds || Avian cognition || <!-- TODO --> || [http://themanybirds.com themanybirds.com] || <!-- TODO -->
+|-
+| ManyManys || Comparative cognition || <!-- TODO --> || [https://manymanys.github.io/ manymanys.github.io] || <!-- TODO -->
+|-
+| ManyFishes || Fish cognition and behaviour || <!-- TODO --> || [https://themanyfishes.github.io/ themanyfishes.github.io] || <!-- TODO -->
+|-
+| CREP (Collaborative Replications and Education Project) || Psychology (teaching, replication) || <!-- TODO --> || [https://osf.io/wfc6u/ osf.io/wfc6u] || <!-- TODO: Wagge et al. 2019, Frontiers in Psychology -->
+|-
+| FORRT (Framework for Open and Reproducible Research Training) || Open scholarship, research training, metascience || 2018 || [https://forrt.org/ forrt.org] || <ref name="Azevedo2022" /><ref name="Parsons2022" />
+|-
+| CONNECT (Coordinated Network of Networks for Enhancing Collaborative Teams) || Social sciences (network of networks) || <!-- TODO --> || [https://connect-btss.github.io/ connect-btss.github.io] || <ref name="BTSCON" />
+|-
+|
+|}
+
+=== Psychological Science Accelerator ===
+The [[Psychological Science Accelerator]] (PSA) is a globally distributed network of laboratories that supports crowdsourced research projects in psychology.<ref name="Moshontz2018" /> One of its first projects tested the valence–dominance model of social perception across world regions.<ref name="Jones2021" />
+<!-- TODO: network size (number of researchers/countries) with a dated, published source; avoid "largest" (WP:PEACOCK) unless a source says so - the CONNECT would confirm. A separate PSA article could be created. + cite the award Einstein Foundation 2023-->
+
+=== ManyBabies ===
+ManyBabies is a collaborative network in [[developmental psychology]] that conducts multi-laboratory studies of infant cognition.<ref name="Frank2017" /> Its first project tested infants' preference for [[infant-directed speech]] across 67 laboratories.<ref name="ManyBabies2020" />
+
+=== ManyPrimates ===
+ManyPrimates was launched in 2018<ref>{{Cite web |title=Leipzig primate researchers initiate global collaboration |url=https://www.mpg.de/14067044/leipzig-primate-researchers-initiate-global-collaboration |access-date=2026-12-12 |website=www.mpg.de |language=en}}</ref> to establish a culture of collaboration in [[primate cognition]] research.<ref name="ManyPrimatesAltschulBeranBohn2019-1" /> Its first project tested [[short-term memory]] in 421 individuals of 41 species across 29 sites in an experimental delayed-response task.<ref>{{Cite journal |last1=ManyPrimates |last2=Aguenounon |first2=Géraud |last3=Allritz |first3=Matthias |last4=Altschul |first4=Drew |last5=Ballesta |first5=Sébastien |last6=Beaud |first6=Alice |last7=Bohn |first7=Manuel |last8=Bornbusch |first8=Sally |last9=Brandão |first9=Angela |last10=Brooks |first10=James |last11=Bugnyar |first11=Thomas |last12=Burkart |first12=Judith |last13=Bustamante |first13=Léa |last14=Call |first14=Josep |last15=Canteloup |first15=Charlotte |date=2020-11-01 |title=The Evolution of Primate Short-Term Memory |url=https://www.animalbehaviorandcognition.org/uploads/journals/50/6%20ManyPrimates_ABC_9(4).pdf |journal=Animal Behavior and Cognition |volume=9 |issue=4 |pages=428–516 |doi=10.26451/abc.09.04.06.2022}}</ref> Its findings confirm that longer delays decrease memory performance across species and taxa. This study represents the largest and most diverse primate sample to date that tested primate cognition.
+
+=== ManyManys ===
+
+=== FORRT ===
+
+The Framework for Open and Reproducible Research Training (FORRT) is an international grassroots community, initiated at the 2018 meeting of the [[Society for the Improvement of Psychological Science]], that develops open educational resources and meta-scientific research on open and reproducible scholarship.<ref name="Azevedo2022" /> Its collaborative curation of pedagogical resources is itself carried out as big team science: its community-sourced glossary of open scholarship terms, published in ''[[Nature Human Behaviour]]'',<ref name="Parsons2022" /> is cited by Coles and colleagues as an example of big team science in which a large group of researchers received authorship for specialised contributions.<ref name="Coles2023" /> In a similar manner, members of FORRT have also put together the largest database of replication efforts so far. <ref>{{Cite journal |last1=Röseler |first1=Lukas |last2=Kaiser |first2=Leonard |last3=Doetsch |first3=Christopher |last4=Klett |first4=Noah |last5=Seida |first5=Christian |last6=Schütz |first6=Astrid |last7=Aczel |first7=Balazs |last8=Adelina |first8=Nadia |last9=Agostini |first9=Valeria |last10=Alarie |first10=Samuel |last11=Albayrak-Aydemir |first11=Nihan |last12=Aldoh |first12=Alaa |last13=Al-Hoorie |first13=Ali H. |last14=Azevedo |first14=Flavio |last15=Baker |first15=Bradley J. |date=2024-09-11 |title=The Replication Database: Documenting the Replicability of Psychological Science |journal=Journal of Open Psychology Data |language=English |publisher=Ubiquity Press |volume=12 |issue=1 |pages=8 |doi=10.5334/jopd.101 |doi-access=free |issn=2050-9863 |pmc=12270267 |pmid=40687679}}</ref> FORRT is a community partner of CONNECT.<ref name="CONNECTpartners">{{cite web |title=Partners |website=CONNECT |url=https://connect-btss.github.io/partners/ |access-date=2026-11-27}}</ref>
+
+== See also ==
+* [[Big science]]
+* [[Science of team science]]
+* [[Metascience]]
+* [[Replication crisis]]
+* [[Open science]]
+* [[Crowdsourcing]]
+* [[Citizen science]]
+
+== References ==
+{{reflist|refs=
+<ref name="Baumgartner2023">{{cite journal |last1=Baumgartner |first1=Heidi A. |last2=Alessandroni |first2=Nicolás |last3=Byers-Heinlein |first3=Krista |last4=Frank |first4=Michael C. |last5=Hamlin |first5=J. Kiley |last6=Soderstrom |first6=Melanie |last7=Voelkel |first7=Jan G. |last8=Willer |first8=Robb |last9=Yuen |first9=Francis |last10=Coles |first10=Nicholas A. |title=How to build up big team science: a practical guide for large-scale collaborations |journal=Royal Society Open Science |year=2023 |volume=10 |issue=6 |article-number=230235 |doi=10.1098/rsos.230235 |doi-access=free |pmid=37293356 |pmc=10245199 |bibcode=2023RSOS...1030235B }}</ref>
+<ref name="Forscher2023">{{cite journal |last1=Forscher |first1=Patrick S. |last2=Wagenmakers |first2=Eric-Jan |last3=Coles |first3=Nicholas A. |last4=Silan |first4=Miguel Alejandro |last5=Dutra |first5=Natália |last6=Basnight-Brown |first6=Dana |last7=IJzerman |first7=Hans |title=The benefits, barriers, and risks of big-team science |journal=Perspectives on Psychological Science |year=2023 |volume=18 |issue=3 |pages=607–623 |doi=10.1177/17456916221082970 |pmid=36190899 }}</ref>
+<ref name="Coles2022">{{cite journal |last1=Coles |first1=Nicholas A. |last2=Hamlin |first2=J. Kiley |last3=Sullivan |first3=Lauren L. |last4=Parker |first4=Timothy H. |last5=Altschul |first5=Drew |title=Build up big-team science |journal=Nature |year=2022 |volume=601 |issue=7894 |pages=505–507 |doi=10.1038/d41586-022-00150-2 |pmid=35079150 |bibcode=2022Natur.601..505C }}</ref>
+<ref name="Vaidis2026">{{cite journal |last1=Vaidis |first1=David C. |last2=Miranda |first2=Jacob F. |last3=Buchanan |first3=Erin M. |display-authors=etal |title=The advantage of big team science: Lessons learned from cognitive science |journal=Collabra: Psychology |year=2026 |volume=12 |issue=1 |article-number=160129 |doi=10.1525/collabra.160129}}</ref>
+<ref name="Coles2026">{{cite journal |last1=Coles |first1=Nicholas A. |last2=Goes Braga Takayanagi |first2=João Francisco |last3=Grant |first3=Gabrielle L. |last4=Basnight-Brown |first4=Dana M. |title=The rise, impact, and imbalances of big-team psychology |journal=Psychological Science |year=2026 |volume=37 |issue=4 |pages=287–297 |doi=10.1177/09567976261433459 |pmid=41932597 }}<!-- TODO: authors --></ref>
+<ref name="Coles2023">{{cite journal |last1=Coles |first1=Nicholas A. |last2=DeBruine |first2=Lisa M. |last3=Azevedo |first3=Flavio |last4=Baumgartner |first4=Heidi A. |last5=Frank |first5=Michael C. |title='Big team' science challenges us to reconsider authorship |journal=Nature Human Behaviour |year=2023 |volume=7 |issue=5 |pages=665–667 |doi=10.1038/s41562-023-01572-2 |pmid=36928785 |url=https://eprints.gla.ac.uk/300584/ }}</ref>
+<ref name="Weinstein2026">{{cite journal |last1=Weinstein |first1=Netta |last2=Ghai |first2=Sakshi |last3=Moin |first3=Tia |last4=Legate |first4=Nicole |last5=Matos |first5=Lennia |last6=Przybylski |first6=Andrew K. |title=Realizing the full potential of big-team behavioral science: How global collaborations can benefit from participatory open-research practices |journal=Advances in Methods and Practices in Psychological Science |year=2026 |volume=9 |issue=2 |article-number=25152459261423052 |doi=10.1177/25152459261423052}}</ref>
+<ref name="Wu2019">{{cite journal |last1=Wu |first1=Lingfei |last2=Wang |first2=Dashun |last3=Evans |first3=James A. |title=Large teams develop and small teams disrupt science and technology |journal=Nature |year=2019 |volume=566 |issue=7744 |pages=378–382 |doi=10.1038/s41586-019-0941-9 |pmid=30760923 |arxiv=1709.02445 |bibcode=2019Natur.566..378W }}</ref>
+<ref name="Faytak2026">{{cite journal |last1=Faytak |first1=Matthew |display-authors=etal |title=Big Team Science for language science: opportunities and challenges |journal=Linguistics |year=2026 |volume=64 |issue=6 |pages=1165–1220 |doi=10.1515/ling-2024-0233}}<!-- TODO: check authors, volume --></ref>
+<ref name="Moshontz2018">{{cite journal |last1=Moshontz |first1=Hannah |last2=Campbell |first2=Lorne |last3=Ebersole |first3=Charles R. |display-authors=etal |title=The Psychological Science Accelerator: Advancing psychology through a distributed collaborative network |journal=Advances in Methods and Practices in Psychological Science |year=2018 |volume=1 |issue=4 |pages=501–515 |doi=10.1177/2515245918797607 |pmid=31886452 |pmc=6934079}}</ref>
+<ref name="Jones2021">{{cite journal |last1=Jones |first1=Benedict C. |last2=DeBruine |first2=Lisa M. |last3=Flake |first3=Jessica K. |display-authors=etal |title=To which world regions does the valence–dominance model of social perception apply? |journal=Nature Human Behaviour |year=2021 |volume=5 |issue=1 |pages=159–169 |doi=10.1038/s41562-020-01007-2 |pmid=33398150 }}</ref>
+<ref name="ManyBabies2020">{{cite journal |author=The ManyBabies Consortium |title=Quantifying sources of variability in infancy research using the infant-directed-speech preference |journal=Advances in Methods and Practices in Psychological Science |year=2020 |volume=3 |issue=1 |pages=24–52 |doi=10.1177/2515245919900809}}</ref>
+<ref name="Frank2017">{{cite journal |last1=Frank |first1=Michael C. |display-authors=etal |title=A collaborative approach to infant research: Promoting reproducibility, best practices, and theory-building |journal=Infancy |year=2017 |volume=22 |issue=4 |pages=421–435 |doi=10.1111/infa.12182 |pmid=31772509 |pmc=6879177 }}
+<ref name="ManyPrimates2019">{{cite journal |author=ManyPrimates |last2=Altschul |first2=Drew M. |last3=Beran |first3=Michael J. |display-authors=etal |title=Establishing an infrastructure for collaboration in primate cognition research |journal=PLOS ONE |year=2019 |volume=14 |issue=10 |article-number=e0223675 |doi=10.1371/journal.pone.0223675 |doi-access=free |pmid=31648222 |pmc=6812783 |bibcode=2019PLoSO..1423675A }}</ref>
+<ref name="Klein2014">{{cite journal |last1=Klein |first1=Richard A. |display-authors=etal |title=Investigating variation in replicability: A "many labs" replication project |journal=Social Psychology |year=2014 |volume=45 |issue=3 |pages=142–152 |doi=10.1027/1864-9335/a000178}}<!-- TODO: verify --></ref>
+<ref name="Ebersole2016">{{cite journal |last1=Ebersole |first1=Charles R. |display-authors=etal |title=Many Labs 3: Evaluating participant pool quality across the academic semester via replication |journal=Journal of Experimental Social Psychology |year=2016 |volume=67 |pages=68–82 |doi=10.1016/j.jesp.2015.10.012 }}<!-- TODO: verify --></ref>
+<ref name="Klein2018">{{cite journal |last1=Klein |first1=Richard A. |last2=Vianello |first2=Michelangelo |last3=Hasselman |first3=Fred |display-authors=etal |title=Many Labs 2: Investigating variation in replicability across samples and settings |journal=Advances in Methods and Practices in Psychological Science |year=2018 |volume=1 |issue=4 |pages=443–490 |doi=10.1177/2515245918810225}}</ref>
+<ref name="BuchananLewis2023">{{cite journal |last1=Buchanan |first1=Erin M. |last2=Lewis |first2=Savannah C. |title=What defines big team science? |journal=OSF Preprints |year=2023 |doi=10.31219/osf.io/hqta4}}</ref>
+<ref name="BTSCON">{{cite web |title=Big Team Science Conference |url=https://bigteamscienceconference.github.io/ |access-date=2026-11-27}}</ref>
+<ref name="Brand2015">{{cite journal |last1=Brand |first1=Amy |last2=Allen |first2=Liz |last3=Altman |first3=Micah |last4=Hlava |first4=Marjorie |last5=Scott |first5=Jo |title=Beyond authorship: attribution, contribution, collaboration, and credit |journal=Learned Publishing |year=2015 |volume=28 |issue=2 |pages=151–155 |doi=10.1087/20150211 |bibcode=2015LePub..28..151B }}</ref>
+<ref name="Nakagawa2023">{{cite journal |last1=Nakagawa |first1=Shinichi |last2=Ivimey-Cook |first2=Edward R. |last3=Grainger |first3=Matthew J. |display-authors=etal |title=Method Reporting with Initials for Transparency (MeRIT) promotes more granularity and accountability for author contributions |journal=Nature Communications |year=2023 |volume=14 |issue=1 |article-number=1788 |doi=10.1038/s41467-023-37039-1 |doi-access=free |pmid=37012240 |pmc=10070262 |bibcode=2023NatCo..14.1788N }}</ref>
+<ref name="Holcombe2020">{{cite journal |last1=Holcombe |first1=Alex O. |last2=Kovacs |first2=Marton |last3=Aust |first3=Frederik |last4=Aczel |first4=Balazs |title=Documenting contributions to scholarly articles using CRediT and tenzing |journal=PLOS ONE |year=2020 |volume=15 |issue=12 |article-number=e0244611 |doi=10.1371/journal.pone.0244611 |doi-access=free |pmid=33383578 |pmc=7775117 |bibcode=2020PLoSO..1544611H }}</ref>
+<ref name="Azevedo2022">{{cite journal |last1=Azevedo |first1=Flávio |last2=Liu |first2=Meng |last3=Pennington |first3=Charlotte R. |display-authors=etal |title=Towards a culture of open scholarship: the role of pedagogical communities |journal=BMC Research Notes |year=2022 |volume=15 |issue=1 |article-number=75 |doi=10.1186/s13104-022-05944-1 |doi-access=free |pmid=35193662 |pmc=8862562}}<!-- TODO: verify title, volume, DOI --></ref>
+<ref name="Parsons2022">{{cite journal |last1=Parsons |first1=Sam |last2=Azevedo |first2=Flávio |last3=Elsherif |first3=Mahmoud M. |display-authors=etal |title=A community-sourced glossary of open scholarship terms |journal=Nature Human Behaviour |year=2022 |volume=6 |issue=3 |pages=312–318 |doi=10.1038/s41562-021-01269-4 |pmid=35190714 }}</ref>
+<ref name="Ghai2024">{{cite journal |last1=Ghai |first1=Sakshi |last2=Forscher |first2=Patrick S. |last3=Chuan-Peng |first3=Hu |title=Big-team science does not guarantee generalizability |journal=Nature Human Behaviour |year=2024 |volume=8 |issue=6 |pages=1053–1056 |doi=10.1038/s41562-024-01902-y |pmid=38839946 }}</ref>
+<ref name="Adetula2022">{{cite journal |last1=Adetula |first1=Adeyemi |last2=Forscher |first2=Patrick S. |last3=Basnight-Brown |first3=Dana |last4=Azouaghe |first4=Soufian |last5=IJzerman |first5=Hans |title=Psychology should generalize from — not just to — Africa |journal=Nature Reviews Psychology |year=2022 |volume=1 |issue=7 |pages=370–371 |doi=10.1038/s44159-022-00070-y}}</ref>
+
+== External links ==
+* [https://bigteamscienceconference.github.io/ Big Team Science Conference (BTSCON)]
+
+[[:Category:Metascience]]
+[[:Category:Science]]
+[[:Category:Psychology]]
+[[:Category:Behavioural sciences]]
+[[:Category:Cognitive science]]

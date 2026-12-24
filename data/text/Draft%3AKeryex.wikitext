@@ -1,0 +1,43 @@
+{{AfC submission|d|ai|u=Ckirkland.intel|ns=118|decliner=Helpful Raccoon|declinets=20261107054855|reason2=nn|ts=20261107053228}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=No indication of meeting Wikipedia's notability criteria; also, LLMs were used for far more than "spelling mistakes". Note: Media Bias/Fact Check is a self-published source and is considered unreliable. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 05:48, 7 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used Grammarly for spelling mistakes.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Ckirkland.intel|Ckirkland.intel]] ([[User talk:Ckirkland.intel|talk]]) 05:32, 7 November 2026 (UTC)}}
+
+----
+
+{{Short description|Digital news and OSINT journalism organization.}}
+{{Draft topics|media|stem}}
+{{AfC topic|org}}
+
+{{Connected contributor|User1=ckirkland.intel|Declared=yes|Employer=Keryex Network|Client=Keryex Network}}
+
+'''Keryex Network''' is an independent digital news organization established in 2026. The platform specializes in international reporting, open-source intelligence (OSINT), and evidence-based analysis covering global security, geopolitics, and severe weather.
+
+{{Infobox company
+| name = Keryex Network
+| logo = File:2026_Keryex_Logo_Black.svg
+| type = Private Collective
+| industry = Journalism, Digital Media
+| founded = 2026
+| area_served = Global
+| services = Digital reporting, Open-source intelligence (OSINT)
+| website = {{URL|https://keryex.com}}
+| headquarters = United States
+}}
+
+== History and Operations ==
+Keryex Network was founded in 2026 as a digital newsroom focused on international military, maritime, and aviation affairs. Rather than relying entirely on traditional institutional reporting, the platform relies heavily on public geospatial information, flight radars, and maritime tracking systems to build objective news frameworks.
+
+The organization operates as an independent collective newsroom under its own editorial oversight. Because of the nature of open-source intelligence gathering and tracking sensitive geopolitical events, investigators and analysts for the network occasionally write under collective or pseudonymous newsroom bylines.
+
+== Notable Coverage and Reporting ==
+In late 2026, Keryex Network published original reporting regarding U.S. military activity in the Middle East. The outlet reported via internal intelligence sources that United States Central Command (CENTCOM) conducted a targeted military response on Qeshm following the downing of an American Intelligence, Surveillance, and Reconnaissance (ISR) asset by Iranian forces. The coverage coincided with broader tracking of military positioning and maritime security escalations in the Persian Gulf and Black Sea regions.
+
+== Editorial Stance and Reception ==
+Independent media watchdogs, including [[Media Bias/Fact Check]], evaluate Keryex Network as "Least Biased," citing straight news reporting that avoids picking partisan political alignments. The organization holds a "High" factual reporting rating due to its emphasis on source-transparency standards, explicit evidence-based sourcing, and a clean initial record with international fact-checking organizations.
+
+== References ==
+{{Reflist|refs=<ref name="MBFC">{{cite web |last=Van Zandt |first=Dave |title=Keryex Network - Bias and Credibility |url=https://mediabiasfactcheck.com |website=Media Bias/Fact Check |date=October 19, 2026 |access-date=November 6, 2026}}</ref>
+<ref name="About">{{cite web |title=About - Keryex |url=https://keryex.com/about |website=Keryex Network |date=2026 |access-date=November 6, 2026}}</ref>
+<ref name="CENTCOM-Exclusive">{{cite web |title=Exclusive: CENTCOM Conducted Targeted Military Response After Iran Downed U.S. ISR Asset |url=https://www.keryex.com/live |website=Keryex Network |date=November 3, 2026 |access-date=November 6, 2026}}</ref>}}

@@ -1,0 +1,75 @@
+{{AfC submission|d|corp|u=Oxygenjf|ns=118|decliner=Quid Est Squid|declinets=20261020204023|ts=20261020200618}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Drafted with Claude (Anthropic) via Claude Code. The AI wrote the initial wikitext from Hitmarker's about page and the cited news articles, and checked the figures against the sources it could access. I reviewed the draft, corrected it, and manually checked the remaining references before submitting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Oxygenjf|Oxygenjf]] ([[User talk:Oxygenjf|talk]]) 20:06, 20 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Oxygenjf|Oxygenjf]] ([[User talk:Oxygenjf|talk]]) 20:03, 20 October 2026 (UTC)}}
+
+----
+
+{{Short description|Video game and esports jobs platform}}
+{{Draft topics|internet-culture|video-games}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox company
+| name             = Hitmarker
+| type             = [[Private company|Private]]
+| industry         = [[Employment website|Online recruitment]]
+| founded          = {{start date and age|2017}}
+| founder          = Philip Huggan
+| hq_location_city = [[Newcastle upon Tyne]]
+| hq_location_country = England
+| area_served      = Worldwide
+| products         = Job board, candidate profiles, Hitmarker Pro (hiring software)
+| website          = {{URL|hitmarker.net}}
+}}
+
+'''Hitmarker''' is a British online recruitment platform for the [[video game industry]], [[esports]] and related
+creator and entertainment businesses. Founded in [[Newcastle upon Tyne]] in 2017, it lists jobs from game
+studios, publishers, esports organisations and content creators, and describes itself as the largest jobs
+platform for gaming and esports.<ref name="about"/>
+
+== History ==
+Hitmarker was founded by Philip Huggan and launched in mid-2017 as a jobs platform for the esports industry;
+his brother Richard Huggan joined later that year and became managing director.<ref name="ssc"/><ref name="netimes"/>
+It later broadened from esports to the wider games industry.<ref name="ssc"/><ref name="invenglobal"/>
+
+In 2019 the company ran an equity [[crowdfunding]] campaign on [[Crowdcube]], seeking a minimum of £80,000 for
+4% of its equity, and reached 207% of that target within seven days.<ref name="netimes"/><ref name="upcomer"/><ref name="thegamer"/><ref name="ssc"/>
+A second Crowdcube round in December 2020 raised approximately €568,000 to fund expansion into new markets.<ref name="eustartups"/><ref name="invenglobal"/>
+The company states that both rounds were led by Ironmonger360, the investment vehicle of Duncan Ironmonger,
+co-founder and former chief executive of the controller maker Scuf Gaming, and that Ironmonger Properties made a
+further strategic investment in 2025.<ref name="about"/>
+
+In April 2026 Hitmarker launched Hitmarker Pro, a subscription hiring product for games companies with
+applicant tracking, AI-assisted candidate matching and automation.<ref name="businesswire"/>
+
+== Platform ==
+Employers post vacancies, and candidates create profiles and apply. Roles span game development (engineering,
+art, design, audio, production), esports, community and content, marketing and business functions.<ref name="about"/>
+According to the company, more than 200,000 jobs have been posted on the platform, and by 2024 it had over
+300,000 registered members and around one million annual users.<ref name="about"/>
+
+== See also ==
+* [[Employment website]]
+* [[Esports]]
+
+== References ==
+{{reflist|refs=
+<ref name="about">{{cite web |title=About Hitmarker |url=https://hitmarker.net/about |website=Hitmarker |access-date=20 October 2026}}</ref>
+<ref name="netimes">{{cite web |title=Newcastle based esports jobs platform launches crowdfunding campaign |url=https://netimesmagazine.co.uk/technology/newcastle-based-esports-jobs-platform-launches-crowdfunding-campaign/ |work=NE Times Magazine |access-date=20 October 2026}}</ref>
+<ref name="upcomer">{{cite web |title=Esports job platform Hitmarker announces crowdfunding campaign |url=https://upcomer.com/esports-job-platform-hitmarker-announces-crowdfunding-campaign/ |work=Upcomer |access-date=20 October 2026}}</ref>
+<ref name="ssc">{{cite web |title=Startup stories: Newcastle's Hitmarker going global with second crowdfunding campaign |url=https://www.sunderlandsoftwarecity.com/news/startup-stories-newcastles-hitmarker-going-global-with-second-crowdfunding-campaign |work=Sunderland Software City |access-date=20 October 2026}}</ref>
+<ref name="thegamer">{{cite web |title=Esports job platform Hitmarker crowdfunding campaign |url=https://www.thegamer.com/esports-job-platform-hitmarker-crowdfunding-campaign/ |work=TheGamer |access-date=20 October 2026}}</ref>
+<ref name="invenglobal">{{cite web |title=Esports and gaming job platform Hitmarker launches second equity crowdfunding campaign to facilitate expansion into new markets |url=https://www.invenglobal.com/culture/articles/12791/esports-and-gaming-job-platform-hitmarker-launches-second-equity-crowdfunding-campaign-to-facilitate-expansion-into-new-markets |work=Inven Global |access-date=20 October 2026}}</ref>
+<ref name="eustartups">{{cite web |title=Esports and video game job platform Hitmarker raised €568K via equity crowdfunding to accelerate its expansion |url=https://www.eu-startups.com/2020/12/esports-and-video-game-job-platform-hitmarker-raised-e568k-via-equity-crowdfunding-to-accelerate-its-expansion/ |work=EU-Startups |date=December 2020 |access-date=20 October 2026}}</ref>
+<ref name="businesswire">{{cite press release |title=Hitmarker Launches Hitmarker Pro, a New End-to-End Hiring Platform Built Specifically for the Gaming Industry |url=https://www.businesswire.com/news/home/20260427151778/en/ |publisher=Business Wire |date=27 April 2026 |access-date=20 October 2026}}</ref>
+}}
+
+{{DEFAULTSORT:Hitmarker}}
+[[:Category:Employment websites]]
+[[:Category:Esports]]
+[[:Category:Video game industry]]
+[[:Category:Companies based in Newcastle upon Tyne]]
+[[:Category:Internet properties established in 2017]]

@@ -1,0 +1,29 @@
+{{AfC submission|d|corp|u=Indigo247|ns=118|decliner=Avgeekamfot|declinets=20261025155556|ts=20261024142026}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude to verify the various citations and discuss which were most notable and worthy of inclusion, to draft the markdown syntax and for suggestions on grammar.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Indigo247|Indigo247]] ([[User talk:Indigo247|talk]]) 14:20, 24 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Indigo247|Indigo247]] ([[User talk:Indigo247|talk]]) 14:07, 24 October 2026 (UTC)}}
+
+----
+
+{{Short description|British rail fares information website}}
+{{Draft topics|transportation}}
+{{AfC topic|product}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+'''BR Fares''' is a British website that lists fares for journeys on the [[National Rail]] network in [[Great Britain]]. It was founded in 2012 by Paul Kelly and is operated by BR Fares Ltd.<ref name="about">{{cite web |title=About BR Fares |url=https://www.brfares.com/!info?type=about |publisher=BR Fares Ltd. |access-date=24 October 2026}}</ref><ref name="ft2025"/>
+
+== Content ==
+For any pair of stations, the site lists the available fares with their price, route, time restrictions and validity. Railcard discounts can be applied.<ref name="doe2015">{{cite magazine |last=Doe |first=Barry |title=Are new Scottish operators less generous than before? |department=The Fare Dealer |at=p. 42, sidebar "Wealth of information provided on brfares.com" |magazine=[[Rail (magazine)|Rail]] |issue=774 |date=13–26 May 2015}}</ref><ref name="doe2022">{{cite magazine |last=Doe |first=Barry |title=Many staff appear to lack knowledge – across all lines |department=The Fare Dealer |at=pp. 54–55, sidebar "Check your options using brfares.com" |magazine=[[Rail (magazine)|Rail]] |issue=949 |date=26 January – 8 February 2022}}</ref> Mark Smith, author of the rail travel website ''[[The Man in Seat Sixty-One]]'', has described it as an online version of the rail industry's fares manuals, noting that it takes some getting used to.<ref name="s61gb">{{cite web |last=Smith |first=Mark |title=Train travel in Britain |url=https://www.seat61.com/train-travel-in-britain.htm#how-to-check-train-times-and-fares |website=The Man in Seat 61 |access-date=24 October 2026}}</ref> Since June 2026 the site has also sold tickets for walk-up fares, as a sub-agent of the rail ticket retailer Raileasy.<ref name="purchase">{{cite web |title=About ticket purchase |url=https://www.brfares.com/!info?type=purchase |publisher=BR Fares Ltd. |access-date=24 October 2026}}</ref>
+
+== Reception ==
+Barry Doe, who wrote a fares column for ''[[Rail (magazine)|Rail]]'', recommended the site in several columns. In 2015 he highlighted the detail it gives on ticket restrictions and validity, information he argued operators should be required to show before sale.<ref name="doe2015" /> In 2021 he noted that some through fares missing from the National Rail journey planner were listed on BR Fares. At a time when some industry systems were applying railcard discounts with incorrect rounding, he recommended the site for checking the correct fare, describing it as accurate where many internal industry systems were not.<ref name="doe2021">{{cite magazine |last=Doe |first=Barry |title=Unreliability a barrier towards transport integration |department=The Fare Dealer |magazine=[[Rail (magazine)|Rail]] |issue=937 |date=11–24 August 2021 |pages=60–61}}</ref> In 2022 he advised readers to check fares on the site before buying any walk-up ticket, contrasting it with journey planners, which show only the fares for the trains they list.<ref name="doe2022" />
+
+Smith recommends the site for "London International (CIV)" fares, which connect domestic journeys with [[Eurostar]].<ref name="s61civ">{{cite web |last=Smith |first=Mark |title=Starting your journey from the UK regions |url=https://www.seat61.com/european-travel-from-uk-regions.htm#London_international_CIV |website=The Man in Seat 61 |access-date=24 October 2026}}</ref> The ''[[Financial Times]]'' used BR Fares data in a 2025 analysis of season-ticket value and quoted Kelly on the loss of flexible fares.<ref name="ft2025">{{cite news |last=Vincent |first=Jonathan |date=3 August 2025 |title=In charts: Death of the season ticket |url=https://www.ft.com/content/2c85492b-8a16-40b7-b2f0-a9fa5622e147 |url-access=subscription |work=[[Financial Times]]}}</ref> In 2016 the campaign group [[Railfuture]], testing how quickly websites and ticket machines added newly opened stations, found that BR Fares did not yet list two stations several days after they opened.<ref name="railfuture2016">{{cite web |last=Alderson |first=Jerry |date=24 January 2016 |title=Sent to Coventry |url=https://www.railfuture.org.uk/article1647-Sent-to-Coventry |access-date=24 October 2026 |publisher=[[Railfuture]]}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+
+== External links ==
+* {{official website|https://www.brfares.com/}}

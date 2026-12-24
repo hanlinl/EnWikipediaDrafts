@@ -1,0 +1,79 @@
+{{AfC submission|d|book|u=Wildferns|ns=118|decliner=Stuartyeates|declinets=20261211091633|ts=20261211061537}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Wildferns|ns=118|decliner=Sulfurboy|declinets=20261207070246|reason2=book|small=yes|ts=20261207064858}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>AI tool was not used.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Wildferns|Wildferns]] ([[User talk:Wildferns|talk]]) 06:15, 11 December 2026 (UTC)}}
+
+----
+{{Short description|Academic book}}
+{{Draft topics|books}}
+{{AfC topic|media}}
+
+{{Infobox book
+| name              = Wild Spaces in Urban Development: Grassroots Imaginaries in a Globalising World
+| image             = 
+| alt               = 
+| caption           = 
+| author            = [[Amartya Deb]]
+| subject           = Urban Political Ecology
+| genre             = Non-fiction
+| location          = [[New York]], [[London]]
+| publisher         = [[Routledge]]
+| publication_date  = 2023
+| publication_place = New York
+| media_type        = Print & eBook
+| pages             = 222
+| isbn              = 9781003374602
+| isbn_note         = (ebook)
+| website           = https://www.routledge.com/
+| first             = Amartya
+| last              = Deb
+}}
+
+'''''Wild Spaces in Urban Development''''' is a book authored by Amartya Deb and published in 2023 by [[Routledge]]. It builds upon ideas in [[landscape]] studies such as Anna Jørgensen and Marian Tylecote's work on ambivalent landscapes<ref>{{Cite journal |last=Jorgensen |first=Anna |last2=Tylecote |first2=Marian |date=2007-08-01 |title=Ambivalent landscapes—wilderness in the urban interstices |url=https://doi.org/10.1080/01426390701449802 |journal=Landscape Research |publisher=Routledge |volume=32 |issue=4 |pages=443–462 |doi=10.1080/01426390701449802 |issn=0142-6397}}</ref>, [[Jennifer Wolch|Jennifer R. Wolch]]'s work on [[environmental justice]]<ref>{{Cite web |title=How 'Just Green Enough' Adds the Equity to 'Green' |url=https://www.planetizen.com/node/71777 |access-date=2026-12-11 |website=www.planetizen.com |language=en}}</ref>, and [[Matthew Gandy]]'s work on unintentional landscapes<ref>{{Cite journal |last=Gandy |first=Matthew |date=2016-05-18 |title=Unintentional landscapes |url=https://doi.org/10.1080/01426397.2016.1156069 |journal=Landscape Research |publisher=Routledge |volume=41 |issue=4 |pages=433–440 |doi=10.1080/01426397.2016.1156069 |issn=0142-6397}}</ref>. Deb's work focuses on cities in Ecuador, India and the UK. 
+
+The book introduced "landscape fractions" as a unit of analysis to examine [[urban nature]]. Deb examines [[urban wilderness]] sites such as trees growing on buildings, moss growing on walls, and climbers growing on electric poles, to show nature is not always under human control in [[cities]]. Deb offers examples to show how different [[grassroots]] communities manage wild nature in their own ways.
+
+==Reception==
+
+Deb's fascination for informal green spaces as medium for imagination and discovering [[urban nature]] is quoted in ''[[Skateboarding]] and the Senses: Skills, Surfaces, and Spaces'', a book on [[sensory anthropology]] by Sandra Hölsgens and Brian Glenney.<ref>{{cite book
+|last1=Hölsgens
+|first1=Sander
+|last2=Glenney
+|first2=Brian
+|title=Skateboarding and the Senses: Skills, Surfaces, and Spaces
+|year=2024
+|publisher=Routledge
+|doi=10.4324/9781003510642
+|location=London}}</ref>  
+
+In 2024, ''Wild Spaces in Urban Development'' was listed as a course material <ref>{{Cite web |title=Urban plant ethnographies - University of Warsaw |url=https://informatorects.uw.edu.pl/en/courses/view?prz_kod=3102-LMER |access-date=2026-12-08 |website=informatorects.uw.edu.pl |language=en}}</ref> for Urban Plant Ethnographies, organized by the Institute of [[Ethnology]] and [[Cultural Anthropology]] at [[University of Warsaw]]. The course is now noted as optional and currently not conducted. 
+
+The book is reviewed in ''Community Development'' (a peer-reviewed journal of [[Taylor & Francis|Taylor and Francis]]) by Yovita Aryani in 2025.<ref>{{cite journal
+|last=Aryani
+|first=Yovita
+|title=Wild spaces in urban development: Grassroots imaginaries in a globalising world
+|journal=Community Development
+|volume=56
+|issue=5
+|year=2025
+|pages=810–812
+|doi=10.1080/15575330.2025.2471146
+}}</ref> 
+
+== References ==
+{{reflist}}
+
+{{DEFAULTSORT:Wild Spaces in Urban Development}}
+
+==Bibliography==
+*Deb, Amartya (2023). ''Wild Spaces in Urban Development: Grassroots Imaginaries in a Globalising World''. New York: Routledge. [[Doi (identifier)|doi]]:10.4324/9781003374602. [[ISBN (identifier)|ISBN]]&#x20;[[Special:BookSources/9781003374602|<bdi>9781003374602</bdi>]]. 
+
+== External links ==
+*[https://www.routledge.com/Wild-Spaces-in-Urban-Development-Grassroots-Imaginaries-in-a-Globalising-World/Deb/p/book/9781032449333 Wild Spaces in Urban Development: Grassroots Imaginaries in a Globalising World - Routledge]<!-- Categories -->
+*[https://blackwells.co.uk/bookshop/product/Wild-Spaces-in-Urban-Development-by-Amartya-Deb/9781032449333 Wild Spaces in Urban Development : Amartya Deb : 9781032449333 : Blackwell's]
+*[https://search.worldcat.org/title/Wild-spaces-in-urban-development-:-grassroots-imaginaries-in-a-globalising-world/oclc/1388499731 Wild spaces in urban development : grassroots imaginaries in a globalising world | WorldCat.org]
+{{Wikipedia-stub}}
+
+[[:Category:2024 non-fiction books]]
+[[:Category:Routledge books]]
+[[:Category:Environmental non-fiction books]]

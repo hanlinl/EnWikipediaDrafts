@@ -1,0 +1,48 @@
+{{AfC submission|d|corp|u=AKASH.OBEROI|ns=118|decliner=KylieTastic|declinets=20261120205856|ts=20261120203526}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to restructure the draft wikitext, add section headings, hidden editor notes marking where references are still needed, and a GitHub citation, and to correct the headquarters location. All facts were supplied by me (the founder, COI disclosed on my user page and the draft talk page).</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:AKASH.OBEROI|AKASH.OBEROI]] ([[User talk:AKASH.OBEROI|talk]]) 20:35, 20 November 2026 (UTC)}}
+
+----
+
+{{Short description|Indian software company}}
+{{Draft topics|business-and-economics|technology}}
+{{AfC topic|org}}
+
+<!-- STATUS: Do not submit yet. WP:NCORP requires at least 2-3 independent, reliable sources with significant coverage of the company (not passing mentions, press releases, interviews or paid articles). Submit only after such sources are added. -->
+
+{{Infobox company
+| name = Akarika Technologies Pvt Ltd
+| type = [[Private limited company|Private]]
+| industry = Information technology
+| founded = 2025 <!-- REF NEEDED: MCA/ROC registration or a news article -->
+| founder = Akash Kumar Jha
+| hq_location_city = Jagdishpur Urf Makundpur, Bihar
+| hq_location_country = India
+| key_people = Akash Kumar Jha (CEO)
+| products = QuickChat, RAG PDF Reader
+| website = {{URL|https://www.akarikatechnologies.me}}
+}}
+'''Akarika Technologies Pvt Ltd''' is an Indian software company based in Jagdishpur Urf Makundpur, [[Bihar]].<!-- REF NEEDED: independent source --> It was founded in 2025 by Akash Kumar Jha.<!-- REF NEEDED: founding year and founder from a news article -->
+
+== History ==
+<!-- TO WRITE: when and why the company started, funding, incubator/accelerator, Startup India/DPIIT recognition, major clients or milestones. Cite each sentence with<ref>...</ref>. Avoid promotional words ("leading", "innovative", "best"). -->
+
+== Operations ==
+The company provides software development, [[artificial intelligence]] and [[cloud computing|cloud engineering]] services.<!-- REF NEEDED: independent source; the company website may be used only for basic facts -->
+
+== Products ==
+* '''QuickChat''', a web-based messaging application.<ref>{{cite web |title=quick-chat |url=https://github.com/akashjhaoberoi/quick-chat |website=GitHub |access-date=2026-11-21}}</ref><!-- Primary source: shows the product exists, does not establish notability. Add independent reviews/coverage if available. -->
+* '''RAG PDF Reader''', a document question-answering tool based on [[retrieval-augmented generation]].<!-- REF NEEDED: GitHub repo or product page; ideally an independent review -->
+
+== Reception ==
+<!-- Write only if media or experts have covered the company or its products. Do not add fake or self-commissioned reviews. -->
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://www.akarikatechnologies.me}}
+
+[[:Category:Software companies of India]]
+[[:Category:Companies based in Bihar]]
+[[:Category:Technology companies established in 2025]]

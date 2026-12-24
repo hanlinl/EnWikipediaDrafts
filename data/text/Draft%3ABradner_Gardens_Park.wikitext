@@ -1,0 +1,46 @@
+{{AfC submission|d|ai|u=BradnerFamilyDescendant|ns=118|decliner=Sulfurboy|declinets=20261123014746|ts=20261122020050}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow LLM usage such as you described. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 01:47, 23 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used Gemini to help organize verified historical sources, format wikitext citations/infoboxes, and check neutral tone; all facts and sources were reviewed and verified by the author.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:BradnerFamilyDescendant|BradnerFamilyDescendant]] ([[User talk:BradnerFamilyDescendant|talk]]) 02:00, 22 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:BradnerFamilyDescendant|BradnerFamilyDescendant]] ([[User talk:BradnerFamilyDescendant|talk]]) 01:57, 22 November 2026 (UTC)}}
+
+----
+
+{{Short description|Public park in Seattle, Washington}}
+{{Draft topics|north-america}}
+{{AfC topic|geo}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox park
+| name            = Bradner Gardens Park
+| image           = 
+| caption         = 
+| type            = Urban park and [[P-Patch|community garden]]
+| location        = [[Mount Baker, Seattle]], [[Washington (state)|Washington]], U.S.
+| coordinates     = {{coord|47.5877|-122.2948|region:US-WA_type:landmark|display=inline,title}}
+| size            = 1.6 acres (0.65 ha)
+| opened          = 1998
+| operator        = [[Seattle Parks and Recreation]]
+| website         = {{URL|https://www.seattle.gov/parks/allparks/bradner-gardens-park}}
+}}
+
+'''Bradner Gardens Park''' is a 1.6-acre (0.65 ha) public park and [[P-Patch]] community garden located in the [[Mount Baker, Seattle|Mount Baker]] neighborhood of [[Seattle]], [[Washington (state)|Washington]].<ref name="Parks">{{cite web |title=Bradner Gardens Park |url=https://www.seattle.gov/parks/allparks/bradner-gardens-park |publisher=Seattle Parks and Recreation |access-date=2026-11-21}}</ref> Situated along Bradner Place South, the park combines P-Patch garden plots, Master Gardener demonstration beds, public art installations, and recreational space.<ref name="SmartCities">{{cite web |last=Brenner |first=Kelly |title=A Case Study: Bradner Gardens Park |url=https://www.smartcitiesdive.com/ex/sustainablecitiescollective/case-study-bradner-gardens-park/15833/ |website=Smart Cities Dive |access-date=2026-11-21}}</ref>
+
+== History ==
+The City of Seattle purchased the 1.6-acre parcel in 1971 as part of a broader municipal land acquisition for future park space, though the site was initially leased for school district and social service uses.<ref name="SmartCities" /> During the 1990s, neighborhood residents and community garden advocates organized to prevent the parcel from being sold for private development, securing its preservation as permanent public open space and expanding its existing community garden.<ref>{{cite news |title=Nurse practitioner's quick action saves community garden pioneer |url=https://www.heart.org/en/news/2024/05/10/nurse-practitioners-quick-action-saves-community-garden-pioneer |work=American Heart Association News |date=May 10, 2024 |access-date=2026-11-21}}</ref><ref>{{cite news |title=Pea-O'd |url=https://www.seattleweekly.com/2007/02/12/pea-od/ |work=Seattle Weekly |date=February 12, 2007 |access-date=2026-11-21}}</ref>
+
+The park was developed through a collaboration among Seattle Parks and Recreation, the Seattle Department of Neighborhoods P-Patch program, and King County Master Gardeners, with garden design overseen by horticulturalist Cheryl Petterson.<ref>{{cite web |title=Garden Walkers |url=https://depts.washington.edu/mbwc/news/article/garden-walkers |publisher=University of Washington Memory and Brain Wellness Center |date=September 21, 2017 |access-date=2026-11-21}}</ref>
+
+== Features ==
+Bradner Gardens Park includes P-Patch community garden plots, King County Master Gardener demonstration gardens, a picnic shelter, a multi-purpose court, and integrated public art.<ref name="Parks" /><ref name="SmartCities" /> The park also hosts community horticultural programming, including accessible garden walks organized in partnership with the University of Washington Memory and Brain Wellness Center.<ref>{{cite web |title=Garden Walkers |url=https://depts.washington.edu/mbwc/news/article/garden-walkers |publisher=University of Washington Memory and Brain Wellness Center |date=September 21, 2017 |access-date=2026-11-21}}</ref>
+
+== References ==
+{{Reflist}}
+
+{{Parks in Seattle}}
+
+[[:Category:Parks in Seattle]]
+[[:Category:Community gardens in the United States]]
+[[:Category:Mount Baker, Seattle]]

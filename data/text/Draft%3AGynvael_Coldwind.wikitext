@@ -1,0 +1,55 @@
+{{Short description|Polish computer security researcher}}
+{{Draft topics|biography|internet-culture|software|computing}}
+{{AfC topic|blp}}
+{{AfC submission|||ts=20261004110016|u=Bezpieczny Bezpiecznik|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>This draft is a translation and adaptation of the existing Polish Wikipedia article (see the attribution in the edit summary). I used AI chatbot Google Gemini Pro to translate the text and convert the citations to English Wikipedia templates. I reviewed the final text before submitting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Bezpieczny Bezpiecznik|Bezpieczny Bezpiecznik]] ([[User talk:Bezpieczny Bezpiecznik|talk]]) 11:00, 4 October 2026 (UTC)}}
+{{AfC submission|t||ts=20261004105130|u=Bezpieczny Bezpiecznik|ns=118|demo=}}
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Use dmy dates|date=October 2026}}
+{{Infobox person
+| name         = Gynvael Coldwind
+| birth_name   = Michał Składnikiewicz
+| occupation   = Computer security researcher, programmer
+| known_for    = Dragon Sector, ''Paged Out!''
+| website      = {{URL|https://gynvael.coldwind.pl}}
+}}
+'''Gynvael Coldwind''' (real name '''Michał Składnikiewicz'''<ref name="hakin9">{{cite web |url=http://research.tiger.com.pl/blog_data/DigitalLib/Hakin9/contents.html |title=Hakin9 1/2008 |archive-url=https://web.archive.org/web/20200128174640/http://research.tiger.com.pl/blog_data/DigitalLib/Hakin9/contents.html |archive-date=2020-01-28 |access-date=2026-09-25 |language=pl}}</ref>) is a Polish programmer and [[White hat (computer security)|white hat]] [[Security hacker|hacker]] specialising in [[computer security]].<ref name="antyweb">{{cite web |url=https://antyweb.pl/wywiad-z-hakerem |title=Kim jest haker, kto może zostać dobrym hakerem i w jakim wieku? |author=Grzegorz Marczak |website=AntyWeb |date=2016-04-13 |access-date=2026-09-25 |language=pl}}</ref> In 2013 he co-founded the [[Capture the flag (cybersecurity)|capture the flag]] team Dragon Sector,<ref name="antyweb" /> and the same year he and [[Mateusz Jurczyk]] received a [[Pwnie Awards|Pwnie Award]] for research on race conditions in the Windows kernel.<ref name="scmagazine">{{cite web |url=https://www.scmagazineuk.com/pwnie-awards-gongs-barnaby-jack-edward-snowden-dual-core/article/1482067 |title=Pwnie awards see gongs for Barnaby Jack, Edward Snowden and Dual Core |author=Dan Raywood |website=SC Magazine UK |date=2013-08-02 |archive-url=https://web.archive.org/web/20191122213408/https://www.scmagazineuk.com/pwnie-awards-gongs-barnaby-jack-edward-snowden-dual-core/article/1482067 |archive-date=2019-11-22 |access-date=2026-09-25}}</ref> He created the free technical magazine ''Paged Out!''<ref name="vice">{{cite web |author=Karl Bode |title=New Zine 'Paged Out!' Is a Return to the Golden Era Of Hacker Zines |url=https://www.vice.com/en/article/new-zine-paged-out-is-a-return-to-the-golden-era-of-hacker-zines/ |website=Vice |date=2019-08-14 |access-date=2026-09-25}}</ref> and wrote the book ''Zrozumieć programowanie'' (''To Understand Programming'').<ref name="pwnbook">{{cite web |url=https://ksiegarnia.pwn.pl/autor/Gynvael-Coldwind,a,121242046 |title=Gynvael Coldwind |website=Księgarnia Internetowa PWN |access-date=2026-09-25 |language=pl}}</ref> From 2010 to 2023 he worked for [[Google]] in [[Zurich]].<ref name="x">{{cite web |url=https://twitter.com/gynvael/status/1653342828079071238 |title=Friday was my last day at Google. I'm saddened to leave behind my team... |author=Gynvael Coldwind |website=Twitter |date=2023-05-02 |access-date=2026-09-25}}</ref><ref name="codedive">{{cite web |url=https://web.archive.org/web/20181014040811/http://codedive.pl/index/speaker/name/gynvael-coldwind |title=code::dive |via=Wayback Machine |date=2018-10-14 |access-date=2026-09-25}}</ref>
+
+== Career ==
+From 2010 he worked for Google in Zurich, among other roles as an information security engineer.<ref name="codedive" /> He announced his departure from Google in May 2023.<ref name="x" />
+
+In February 2013, together with Mateusz Jurczyk ("j00ru") and Adam Iwaniuk, he founded Dragon Sector, a team competing in capture the flag (CTF) competitions.<ref name="antyweb" /> He was the team's captain<ref name="codedive" /> and remains a member.<ref name="ctftime">{{cite web |url=https://ctftime.org/team/3329/ |title=CTFtime.org / Dragon Sector |website=CTFtime |access-date=2026-09-25}}</ref> Dragon Sector ranked first in the annual CTFtime ranking in 2014, 2018 and 2019.<ref name="ctftime_ref">{{cite web |url=https://web.archive.org/web/20210412222507/https://hackingdept.com/aktualnosci/dragon-sector-i-p4-podbijaja-roczny-ranking-ctftime_5.html |title=Dragon Sector i p4 podbijają roczny ranking CTFtime! |via=Wayback Machine |access-date=2026-09-25 |language=pl}}</ref><ref name="ctftime" />
+
+He chaired the programme committee of the Security PWNing Conference, organised by Instytut PWN, for its first four editions, until 2019.<ref name="pwning">{{cite web |url=https://web.archive.org/web/20220516213731/https://www.instytutpwn.pl/konferencja/pwning2019/ |title=Security PWNing Conference 2019 {{!}} Instytut PWN |via=Wayback Machine |date=2022-05-16 |access-date=2026-09-25 |language=pl}}</ref><ref name="cd24">{{cite web |url=https://cyberdefence24.pl/polityka-i-prawo/iv-edycja-security-pwning-conference-2019 |title=IV edycja Security Pwning Conference 2019 |website=CyberDefence24 |date=2019-10-04 |access-date=2026-09-25 |language=pl}}</ref> He also serves on the programme committee of the CONFidence conference.<ref name="confidence">{{cite web |url=https://web.archive.org/web/20210723175308/https://confidence-conference.org/conf_committee.html |title=Confidence 2021 |via=Wayback Machine |date=2021-07-23 |access-date=2026-09-25}}</ref><ref name="confpc">{{cite web |url=https://confidence-conference.org/program-committee/ |title=Program Committee |website=CONFidence |access-date=2026-09-25}}</ref>
+
+== Research ==
+In 2013, together with Mateusz Jurczyk, he received a Pwnie Award in Las Vegas in the "Most Innovative Research" category<ref>{{cite web |url=https://web.archive.org/web/20240222052257/https://event.justjoin.it/schedule/gynvael-coldwind/ |title=Gynvael Coldwind - Wywiady z polskimi programistami na Świecie |via=Wayback Machine |date=2024-02-22 |access-date=2026-09-25 |language=pl}}</ref><ref name="pwnbook" /><ref name="scmagazine" /> for the paper ''Identifying and Exploiting Windows Kernel Race Conditions via Memory Access Patterns''. The paper described a method of detecting double fetch bugs (a type of [[race condition]]) in [[Kernel (operating system)|operating system kernels]] using CPU-level instrumentation.<ref name="pwnies">{{cite web |url=https://pwnies.com/identifying-and-exploiting-windows-kernel-race-conditions-via-memory-access-patterns/ |title=Identifying and Exploiting Windows Kernel Race Conditions via Memory Access Patterns |website=The Pwnie Awards |access-date=2026-09-25}}</ref> Their tool, Bochspwn, found at least 37 vulnerabilities in the kernel and drivers of [[Microsoft Windows]],<ref name="pwnies" /> and they presented the results at [[Black Hat Briefings|Black Hat USA]] 2013.<ref>{{cite web |author=Kurt Baumgartner |title=Blackhat USA 2013 Day 2 |url=https://securelist.com/blackhat-usa-2013-day-2/57485/ |website=Securelist |publisher=Kaspersky |date=2013-08-02 |access-date=2026-09-25}}</ref>
+
+== ''Paged Out!'' ==
+In 2019 he launched ''Paged Out!'', a free, experimental technical magazine covering programming, hacking, computer security and retro computing, in which each article fits on a single page. Its models included the magazines from which he had learned programming, such as ''[[Bajtek]]''.<ref name="vice" /> He leads the project.<ref name="pagedout">{{cite web |title=About |url=https://pagedout.institute/?page=about.php |website=Paged Out! Institute |access-date=2026-09-25}}</ref>
+
+== Writing ==
+He has published articles in industry magazines, including ''Hakin9'', under his real name,<ref name="hakin9" /> and ''Programista'', where he wrote the series "Diabeł tkwi w szczegółach" ("The devil is in the details") on topics at the intersection of programming and security.<ref>{{cite web |url=https://gynvael.coldwind.pl/?id=542 |title=Diabeł tkwi w szczegółach: hosting plików, free PDF |author=Gynvael Coldwind |website=gynvael.coldwind//vx.log |access-date=2026-10-03 |language=pl}}</ref>
+
+== Selected publications ==
+* {{cite book |author=Gynvael Coldwind |title=Zrozumieć programowanie |edition=1st |location=Warsaw |publisher=Wydawnictwo Naukowe PWN |year=2015 |isbn=978-83-01-18202-1 |language=pl}}<!-- ISBN of the first 2015 printing. Later printings (from late 2016) have ISBN 978-83-01-19087-3 -->
+* {{cite book |editor1=Mateusz Jurczyk |editor2=Gynvael Coldwind |title=Praktyczna inżynieria wsteczna. Metody, techniki i narzędzia |location=Warsaw |publisher=Wydawnictwo Naukowe PWN |year=2016 |isbn=978-83-01-18951-8 |language=pl}}
+* {{cite book |author=Gynvael Coldwind |chapter=O etyce w hackingu |editor=Michał Sajdak |title=Wprowadzenie do bezpieczeństwa IT |volume=1 |edition=1st |location=Kraków |publisher=Securitum |year=2023 |isbn=978-83-968874-0-5 |language=pl}}
+* {{citation |last1=Jurczyk |first1=Mateusz |last2=Coldwind |first2=Gynvael |title=Identifying and Exploiting Windows Kernel Race Conditions via Memory Access Patterns |year=2013}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://gynvael.coldwind.pl}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Coldwind, Gynvael}}
+{{Draft categories|
+[[Category:Living people]]
+[[Category:Polish computer programmers]]
+[[Category:Polish computer scientists]]
+[[Category:Computer security specialists]]
+[[Category:Google employees]]
+}}

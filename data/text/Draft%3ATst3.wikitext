@@ -1,0 +1,37 @@
+{{Short description|Neurotoxin}}
+{{Draft topics|chemistry}}
+{{AfC topic|other}}
+{{AfC submission|||ts=20261203144737|u=TowZerNeuron|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>No ai was used.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:TowZerNeuron|TowZerNeuron]] ([[User talk:TowZerNeuron|talk]]) 14:47, 3 December 2026 (UTC)}}
+{{AfC submission|d|nn|u=TowZerNeuron|ns=118|decliner=Sulfurboy|declinets=20261116210431|ts=20261116155259}} <!-- Do not remove this line! -->
+
+
+
+[[File:Tityus stigmurus 171170738.jpg|thumb|344x344px|''Tityus stigmurus.'']]<!-- Important, do not remove anything above this line before article has been created. -->
+
+= Tst3 =
+Tst3 is an α-scorpion toxin from the venom of the Brazilian scorpion ''[[Tityus stigmurus]]''. It slows the fast inactivation of [[Voltage-gated ion channel|voltage-gated]] [[Sodium channel|sodium channels]] by binding to the voltage sensors of domain IV. 
+
+== Source ==
+''[[Tityus stigmurus]]'' is one of the scorpions responsible for scorpionism in Northern Brazil. Tst3 was identified through proteomic and biochemical analysis of venom collected from specimens ''Tityus stigmurus'' in Rio Grande do Norte.<ref name="TiberyNunesda_MataMenezes2024-1">{{Cite journal |last1=Tibery |first1=Diogo Vieira |last2=Nunes |first2=João Antonio Alves |last3=da Mata |first3=Daniel Oliveira |last4=Menezes |first4=Luis Felipe Santos |last5=de Souza |first5=Adolfo Carlos Barros |last6=Fernandes-Pedrosa |first6=Matheus de Freitas |last7=Treptow |first7=Werner |last8=Schwartz |first8=Elisabeth Ferroni |date=2024-06-03 |title=Unveiling Tst3, a Multi-Target Gating Modifier Scorpion α Toxin from Tityus stigmurus Venom of Northeast Brazil: Evaluation and Comparison with Well-Studied Ts3 Toxin of Tityus serrulatus |journal=Toxins |language=en |volume=16 |issue=6 |pages=257 |doi=10.3390/toxins16060257 |doi-access=free |issn=2072-6651 |pmc=11209618 |pmid=38922152}}</ref>
+
+== Chemistry ==
+Tst3 is a 64-residue peptide with an average mass of 7406.89 Da that lacks C-terminal amidation.<ref name="TiberyNunesda_MataMenezes2024-1" /> α-scorpion toxins of this kind are typically 60-70 residues long and cross-linked by four disulfide bonds.  
+[[File:AASeq Tst3.png|thumb|333x333px|Amino acid sequence of ''Tst3.'']]
+It shares 96.88% sequence identity with Ts3 from ''[[Tityus serrulatus]],'' the scorpion responsible for the most fatal incidents in South America.<ref>{{Cite journal |last1=Cologna |first1=Camila |last2=Marcussi |first2=Silvana |last3=Giglio |first3=Jose |last4=Soares |first4=Andreimar |last5=Arantes |first5=Eliane |date=2009-08-01 |title=Tityus serrulatus Scorpion Venom and Toxins: An Overview |url=http://www.eurekaselect.com/openurl/content.php?genre=article&issn=0929-8665&volume=16&issue=8&spage=920 |journal=Protein & Peptide Letters |language=en |volume=16 |issue=8 |pages=920–932 |doi=10.2174/092986609788923329 |pmid=19689419 }}</ref> The two have three differences: Val41Ala, Leu44Thr, and a non-amidated C-terminal serine in Tst3, where Ts3 has an amidated serine. Val41Ala changes one non-polar aliphatic residue for another within a β-turn and Leu44Thr replaces a hydrophobic residue with a polar uncharged one at the start of a β sheet.<ref name="TiberyNunesda_MataMenezes2024-1" />
+
+== Target ==
+Tst3 acts on [[Sodium channel|voltage-gated sodium channels]]. Its binding has been placed at neurotoxin receptor site 3, formed by the extracellular S1-S2 and S3-S4 loops of domain IV.<ref name="TiberyNunesda_MataMenezes2024-1" />  
+
+Experiments show that it affects all seven isoforms from Nav1.1 to Nav1.7 at 200 nM. The strongest effects were on Nav1.7, where the fast-inactivation time constant increased by 18.8ms, followed by Nav1.5 (13.2ms) and Nav1.2 (9.2ms). Nav1.4 was studied more in depth and showed a smaller increase (about 5.6ms). Nav1.6 is the one isoform where the ‘up’ conformation of the voltage sensor was favored over the "down" one.<ref name="TiberyNunesda_MataMenezes2024-1" />  
+
+== Mode of action ==
+Tst3 is part of the gating-modifier class of toxins. After binding to the S3-S4 loop of domain IV, it is thought to hold the domain IV voltage sensor in place. Binding models for Nav1.4 show a preference for the ‘down’ conformation of that voltage sensor with a ΔG of –3.68kcal/mol, though the error on the estimate is large.<ref name="TiberyNunesda_MataMenezes2024-1" />  
+
+This binding delays the outward movement that compels fast inactivation and prolongs the channel opening.<ref name="TiberyNunesda_MataMenezes2024-1" /> Sodium ions can therefore freely flow into the neuron, keeping the cell membrane depolarized and preventing the neuron from repolarizing to its resting state.<ref name="HeLeiQinCao2025-1">{{Cite journal |last=He |first=Dangui |last2=Lei |first2=Yining |last3=Qin |first3=Haixin |last4=Cao |first4=Zhijian |last5=Kwok |first5=Hang Fai |date=2025-04-21 |title=Deciphering Scorpion Toxin-Induced Pain: Molecular Mechanisms and Ion Channel Dynamics |url=https://www.ijbs.com/v21p2921.htm |journal=International Journal of Biological Sciences |language=en |volume=21 |issue=7 |pages=2921–2934 |doi=10.7150/ijbs.109713 |issn=1449-2288 |pmc=12080380 |pmid=40384871}}</ref> The neurons stay in a heightened state of excitation where they continuously generate abnormal action potentials. These abnormal signals are transported to the CNS where they prolong pain sensation. The sustained neuronal overactivity leads to severe pain often experienced as a tingling or burning sensation. <ref name="HeLeiQinCao2025-1" />
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+[[:Category:Toxins]]
+[[:Category:Neurotoxins]]

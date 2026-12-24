@@ -1,0 +1,32 @@
+{{Short description|Managed authoritative DNS service}}
+{{Draft topics|computing|technology}}
+{{AfC topic|product}}
+{{AfC submission|||ts=20261012101831|u=Mailsameersahu1989|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used it for better sentence framing</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Mailsameersahu1989|Mailsameersahu1989]] ([[User talk:Mailsameersahu1989|talk]]) 10:18, 12 October 2026 (UTC)}}
+{{AfC submission|d|v|u=Mailsameersahu1989|ns=118|decliner=Dan arndt|declinets=20261012083808|ts=20261012075132}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Lacks any inline citations - see [[WP:REFB|Wikipedia's guide to referencing for beginners]]. [[User:Dan arndt|Dan arndt]] ([[User talk:Dan arndt|talk]]) 08:38, 12 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>No not used, just used ai for sentence corrections and grammatical errors</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Mailsameersahu1989|Mailsameersahu1989]] ([[User talk:Mailsameersahu1989|talk]]) 07:51, 12 October 2026 (UTC)}}
+
+----
+
+
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''IBM NS1 Connect''' is a [[Domain Name System]] (DNS) and traffic-steering service offered by [[IBM]]. It allows organizations to configure DNS responses according to factors including application availability and network performance.<ref name="networkworld">{{cite news |last=Cooney |first=Michael |title=IBM service uses DNS to deliver multicloud connectivity |url=https://www.networkworld.com/article/957322/ibm-service-uses-dns-to-deliver-multicloud-connectivity.html |work=Network World |date=2023-09-26}}</ref>
+
+== History ==
+IBM announced NS1 Connect in September 2023 after acquiring DNS provider NS1 earlier that year. The announcement scheduled general availability for 17 October 2023.<ref name="sdxcentral">{{cite news |last=Kerner |first=Sean Michael |title=IBM releases NS1 Connect to help enterprises optimize DNS connectivity |url=https://www.sdxcentral.com/news/ibm-releases-ns1-connect-to-help-enterprises-optimize-dns-connectivity/ |work=SDxCentral |date=2023-09-27}}</ref>
+
+== Capabilities ==
+The service provides configurable traffic-steering policies for selecting application endpoints. It can use endpoint monitoring and information from third-party monitoring services to inform those selections. It also supports traffic steering using real-user monitoring data.<ref name="networkworld" />
+
+NS1 Connect supports [[Domain Name System Security Extensions]] (DNSSEC). Its management features include DNS query reporting and controls for users, teams and API keys.<ref name="networkworld" />
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [https://www.ibm.com/products/ns1-connect Official website]

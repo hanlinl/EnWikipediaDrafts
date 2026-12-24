@@ -1,0 +1,40 @@
+{{AfC submission|d|corp|u=~2026-59222-07|ns=118|decliner=Quinntropy|declinets=20261107115837|ts=20261106153332}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude but there is no transcript.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-59222-07|~2026-59222-07]] ([[User talk:~2026-59222-07|talk]]) 15:33, 6 November 2026 (UTC)}}
+
+----
+
+{{Short description|Danish software and artificial intelligence company}}
+{{Draft topics|northern-europe|business-and-economics|technology}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = Foundry IX ApS
+| type = [[Anpartsselskab|Private limited company (ApS)]]
+| industry = [[Software industry|Software]], [[artificial intelligence]]
+| founded = {{start date and age|2025|9|9|df=yes}}
+| founders = Andreas Markussen, Jon Hu Hindsgaul Hansen, Lucas Val Eggers
+| hq_location_city = [[Copenhagen]]
+| hq_location_country = Denmark
+| products = Alloy
+| website = {{URL|https://foundryix.com}}
+}}
+'''Foundry IX ApS''' is a Danish software and [[artificial intelligence]] company based in the [[Nørrebro]] district of [[Copenhagen]].<ref name="cvr">{{cite web |title=Foundry IX ApS – CVR 45868192 |url=https://datacvr.virk.dk/enhed/virksomhed/45868192 |website=Det Centrale Virksomhedsregister |publisher=Danish Business Authority |access-date=6 November 2026}}</ref> It was registered on 9 September 2025 and was founded by Andreas Markussen, Jon Hu Hindsgaul Hansen and Lucas Val Eggers.<ref name="cvr"/><ref name="story">{{cite web |title=Vores historie |url=https://foundryix.com/da/our-story |website=Foundry IX |access-date=6 November 2026}}</ref>
+
+== Activities ==
+The company develops AI agents intended to take over recurring administrative tasks, such as reporting and reconciliation, and builds custom software for client organisations.<ref name="home">{{cite web |title=Foundry IX |url=https://foundryix.com/en |website=Foundry IX |access-date=6 November 2026}}</ref> Its product Alloy is an AI assistant that connects to existing business systems, including ERP and accounting software, with role-based access control and audit logging.<ref name="alloy">{{cite web |title=Alloy |url=https://foundryix.com/da/alloy |website=Foundry IX |access-date=6 November 2026}}</ref>
+
+According to the company, the name combines "foundry", a reference to casting reusable patterns, with "IX", short for "Industrial Transformation".<ref name="story"/>
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://foundryix.com}}
+
+{{Authority control}}
+
+[[:Category:Software companies of Denmark]]
+[[:Category:Companies based in Copenhagen]]
+[[:Category:Technology companies established in 2025]]
+[[:Category:Danish companies established in 2025]]

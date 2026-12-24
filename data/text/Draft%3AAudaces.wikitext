@@ -1,0 +1,77 @@
+{{Multiple issues|
+{{Notability|1=Companies|date=December 2026}}
+{{Promotional|date=December 2026}}
+{{Paid contributions|date=December 2026}}
+}}
+{{AfC submission|d|corp|u=Alice Kühlkamp Felipe|ns=118|decliner=Sulfurboy|declinets=20261201220621|ts=20261201202711}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Alice Kühlkamp Felipe|ns=118|decliner=Athanelar|declinets=20261116134401|small=yes|ts=20261110220609}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The previous version had been translated from Portuguese to English with an AI assistant (Claude). Therefore, the rejection was correct. That text was removed, and the current text was written by me, in my own words, based on the cited sources, without the use of AI to generate or rewrite the content. AI was used previously to organize the data collection, compare what each source supports, and assess their independence; therefore, the set of facts and sources is the same. No AI tools were used in the new version.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Alice Kühlkamp Felipe|Alice Kühlkamp Felipe]] ([[User talk:Alice Kühlkamp Felipe|talk]]) 20:27, 1 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI assistant (Claude, by Anthropic) while preparing this draft. It helped me review an earlier Portuguese-language draft against Wikipedia's sourcing and neutrality guidelines, rewrite and adapt the text for English Wikipedia, and check what each cited source supports. The English text was adapted from the Portuguese Wikipedia article about the same company, with a leaner structure. I reviewed the draft and checked its claims against the cited sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Alice Kühlkamp Felipe|Alice Kühlkamp Felipe]] ([[User talk:Alice Kühlkamp Felipe|talk]]) 22:06, 10 November 2026 (UTC)}}
+
+----
+{{Short description|Brazilian fashion technology company}}
+{{Draft topics|business-and-economics|stem}}
+{{AfC topic|org}}
+
+{{Infobox organization
+| name                     = Audaces
+| formation                = {{start date and age|1992|2|13}}<ref name="transparencia" />
+| logo                     = Logotipo atual da Audaces.png
+| founder                  = Claudio Roberto Grando<br />Ricardo Cunha
+| type                     = [[Private company|Private]] ([[Limited liability company|limited liability]])
+| location                 = [[Florianópolis]], [[Brazil]] (Americas)<ref name="transparencia" /><ref name="site_audaces360" /><br />[[Rovereto]], [[Italy]] (Europe, Asia and Africa)<ref name="site_audaces360" /><ref name="amanha" /><ref name="exame" />
+| products                 = Software and equipment for fashion
+| leader_title             = Global president
+| leader_name              = Matheus Diogo Fagundes<ref name="amanha" />
+| subsidiaries             = Sizebay<ref name="economiasc_sizebay" /><br />BKR Internacional<ref name="acontecendoaqui" /><ref name="veja" />
+| website                  = {{URL|www.audaces.com/en}}
+}}
+
+'''Audaces''' is a Brazilian company that develops technology for the [[fashion industry]].<ref name="amanha">{{cite web |url=https://amanha.com.br/empresa/matheus-fagundes-assume-como-presidente-global-da-audaces |title=Matheus Fagundes assume como presidente global da Audaces |work=Grupo AMANHÃ |date=2026-02-12 |access-date=2026-12-11 |language=pt}}</ref><ref name="exame">{{cite web |url=https://exame.com/negocios/sem-maos-na-maquina-empresa-de-sc-vai-investir-r-1-bilhao-para-automatizar-a-costura-no-mundo/ |last=Giussani |first=Daniel |title=Sem mãos na máquina: empresa de SC vai investir R$ 1 bilhão para automatizar a costura no mundo |work=Exame |date=2024-02-21 |access-date=2026-12-11 |language=pt}}</ref>
+
+Its solutions include equipment for the cutting room and software for several stages of the fashion production process, including design, pattern making, marker making and online sales.<ref name="site_audaces360">{{cite web |url=https://audaces.com/en/solutions/audaces-360 |title=Audaces360 |work=Audaces |access-date=2026-12-11 |language=en}}</ref>
+
+Founded in 1992 in [[Florianópolis]], Brazil, the company opened a European headquarters in [[Rovereto]], Italy, in 2017.<ref name="transparencia">{{cite web |url=https://portaldatransparencia.gov.br/busca/pessoa-juridica/85236743000118 |title=Pessoa Jurídica – Registro: 85236743000118 |work=Portal da Transparência |publisher=Controladoria-Geral da União |access-date=2026-12-11 |language=pt}}</ref><ref name="amanha" /><ref name="exame" />
+
+In 2024, Audaces acquired Sizebay, a company that develops solutions for fashion e-commerce.<ref name="economiasc_sizebay">{{cite web |url=https://economiasc.com/2024/07/23/audaces-compra-a-sizebay-para-ampliar-expansao-internacional/ |last=Dahlke |first=Ana Paula |title=Audaces compra a Sizebay para ampliar expansão internacional |work=Economia SC |date=2024-07-23 |access-date=2026-12-11 |language=pt}}</ref> In 2026, the acquisition of the Portuguese company BKR Internacional, a manufacturer of spreading machines, was announced.<ref name="acontecendoaqui">{{cite web |url=https://acontecendoaqui.com.br/tech/empresa-catarinense-anuncia-aquisicao-da-bkr-internacional/ |title=Empresa catarinense anuncia aquisição da BKR Internacional |work=Acontecendo Aqui |date=2026-03-10 |access-date=2026-12-11 |language=pt}}</ref><ref name="veja">{{cite web |url=https://veja.abril.com.br/coluna/radar-economico/audaces-compra-portuguesa-bkr-e-acelera-na-industria-da-moda/ |author=Machado da Costa |title=Audaces compra portuguesa BKR Internacional e amplia presença na Europa |work=Veja (Radar Econômico) |date=2026-03-04 |access-date=2026-12-11 |language=pt}}</ref>
+
+== History ==
+
+=== Founding ===
+Audaces was founded in 1992, in Florianópolis, in southern Brazil, as a university project by Claudio Roberto Grando and Ricardo Cunha, then [[Computer science]] students at the [[Federal University of Santa Catarina]] (UFSC).<ref name="transparencia" /><ref name="amanha" /><ref name="exame" />
+
+=== International expansion ===
+The company began its international expansion in 1996, a process that gained momentum with the opening of its European headquarters in Rovereto, Italy, in 2017.<ref name="amanha" /><ref name="exame" /> 
+
+In February 2024, Audaces shared a plan to invest BRL 1 billion over six years, with funding allocated to areas such as research and development, marketing, new channels, human resources and expanding market share.<ref name="economiasc_ceo">{{cite web |url=https://economiasc.com/2024/02/22/audaces-troca-ceo-a-anuncia-investimento-de-r-1-bilhao/ |last=Dahlke |first=Ana Paula |title=Audaces troca CEO e anuncia investimento de R$ 1 bilhão |work=Economia SC |date=2024-02-22 |access-date=2026-12-11 |language=pt}}</ref><ref name="exame" /> 
+
+In July of the same year, the company acquired Sizebay, a company specializing in size recommendation solutions for fashion e-commerce.<ref name="economiasc_sizebay" />
+
+In March 2026, Audaces announced the acquisition of BKR Internacional, a Portuguese manufacturer of fabric spreading machines and automated tables for cutting rooms.<ref name="acontecendoaqui" /><ref name="veja" />
+
+== See also ==
+
+* [[Fashion industry]]
+* [[Textile industry]]
+* [[Industry 4.0]]
+
+== References ==
+<references>
+<ref name="amanha">{{cite web |url=https://amanha.com.br/empresa/matheus-fagundes-assume-como-presidente-global-da-audaces |title=Matheus Fagundes assume como presidente global da Audaces |work=Grupo AMANHÃ |date=2026-02-12 |access-date=2026-12-11 |language=pt}}</ref>
+<ref name="exame">{{cite web |url=https://exame.com/negocios/sem-maos-na-maquina-empresa-de-sc-vai-investir-r-1-bilhao-para-automatizar-a-costura-no-mundo/ |last=Giussani |first=Daniel |title=Sem mãos na máquina: empresa de SC vai investir R$ 1 bilhão para automatizar a costura no mundo |work=Exame |date=2024-02-21 |access-date=2026-12-11 |language=pt}}</ref>
+<ref name="site_audaces360">{{cite web |url=https://audaces.com/en/solutions/audaces-360 |title=Audaces360 |work=Audaces |access-date=2026-12-11 |language=en}}</ref>
+<ref name="transparencia">{{cite web |url=https://portaldatransparencia.gov.br/busca/pessoa-juridica/85236743000118 |title=Pessoa Jurídica – Registro: 85236743000118 |work=Portal da Transparência |publisher=Controladoria-Geral da União |access-date=2026-12-11 |language=pt}}</ref>
+<ref name="economiasc_ceo">{{cite web |url=https://economiasc.com/2024/02/22/audaces-troca-ceo-a-anuncia-investimento-de-r-1-bilhao/ |last=Dahlke |first=Ana Paula |title=Audaces troca CEO e anuncia investimento de R$ 1 bilhão |work=Economia SC |date=2024-02-22 |access-date=2026-12-11 |language=pt}}</ref>
+<ref name="economiasc_sizebay">{{cite web |url=https://economiasc.com/2024/07/23/audaces-compra-a-sizebay-para-ampliar-expansao-internacional/ |last=Dahlke |first=Ana Paula |title=Audaces compra a Sizebay para ampliar expansão internacional |work=Economia SC |date=2024-07-23 |access-date=2026-12-11 |language=pt}}</ref>
+<ref name="acontecendoaqui">{{cite web |url=https://acontecendoaqui.com.br/tech/empresa-catarinense-anuncia-aquisicao-da-bkr-internacional/ |title=Empresa catarinense anuncia aquisição da BKR Internacional |work=Acontecendo Aqui |date=2026-03-10 |access-date=2026-12-11 |language=pt}}</ref>
+<ref name="veja">{{cite web |url=https://veja.abril.com.br/coluna/radar-economico/audaces-compra-portuguesa-bkr-e-acelera-na-industria-da-moda/ |author=Machado da Costa |title=Audaces compra portuguesa BKR Internacional e amplia presença na Europa |work=Veja (Radar Econômico) |date=2026-03-04 |access-date=2026-12-11 |language=pt}}</ref>
+</references>
+
+== External links ==
+
+* [https://audaces.com/en Official website]
+[[:Category:Software companies of Brazil]]
+[[:Category:Brazilian companies established in 1992]]
+[[:Category:Companies based in Florianópolis]]

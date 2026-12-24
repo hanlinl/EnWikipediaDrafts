@@ -1,0 +1,312 @@
+{{AfC submission|d|ai|u=Jfesslmeier|ns=118|decliner=Sulfurboy|declinets=20261205210813|ts=20261205204403}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow the usage of AI to generate draft content. Please see [[WP:NOLLM]] . This draft will need to be fully re-written, not merely re-phrased, using your own words and citing sources that you check before it should be submitted again. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 21:08, 5 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikihttps://chatgpt.com/share/6b147786-f33c-83e8-9c71-0ba48d089517
+
+I used OpenAI's ChatGPT to assist in researching and developing this draft, identifying potential references, structuring the article, generating and revising article prose, formatting Wikipedia citations, and creating an illustrative SVG diagram.
+
+The article originated from an investigation into the emerging use of the term "Verification Engineering" in agentic software development.
+
+The conversation transcript is provided for transparency regarding the extent of AI assistance.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Jfesslmeier|Jfesslmeier]] ([[User talk:Jfesslmeier|talk]]) 20:44, 5 December 2026 (UTC)}}
+
+----
+{{Short description|Verification of AI-generated software}}
+{{Draft topics|software|computing|technology}}
+{{AfC topic|other}}
+
+'''Verification Engineering''' is an emerging discipline of [[software engineering]] concerned with the design, implementation, and maintenance of verification mechanisms that enable autonomous software development systems to evaluate their output against specified requirements, constraints, and acceptance criteria.<ref name="Harvey2026">{{cite web
+ |last=Harvey
+ |first=Grant
+ |title=The Future of Coding Agents, According to Microsoft Research: How to Actually Trust AI-Written Code
+ |url=https://www.theneuron.ai/explainer-articles/ai-coding-agents-verification-engineering-alex-lavaee/
+ |website=The Neuron
+ |date=2026-10-09
+ |access-date=2026-12-05
+}}</ref>
+
+== History ==
+
+=== Emergence in agentic software development ===
+
+In agentic software development, Verification Engineering is a term for designing and integrating checks whose results guide a coding agent as it generates and revises software. In an October 2026 essay, Andrew Allbright described the practice as "discovering, designing and integrating deterministic feedback" and argued that coding agents shift the bottleneck from producing code to determining whether it is correct.<ref name="Allbright2026">{{cite web
+ |last=Allbright
+ |first=Andrew
+ |title=Verification Engineering
+ |url=https://andrewallbright.com/verification-engineering/
+ |date=2026-10-15
+ |access-date=2026-12-05
+}}</ref>
+
+=== Origins in software verification ===
+
+[[Software verification]] examines whether software conforms to specified requirements. NASA's ''Software Engineering Handbook'' summarizes its purpose as establishing that "you built it right." Established verification methods include peer review, simulation, and testing.<ref name="NASA">{{cite web
+ |author=NASA
+ |title=SWE-028 – Verification Planning
+ |url=https://swehb.nasa.gov/spaces/7150/pages/16450576/SWE-028%2B-%2BVerification%2BPlanning
+ |website=NASA Software Engineering Handbook
+ |access-date=2026-12-05
+}}</ref>
+
+In an agentic workflow, checks that can run automatically, such as [[Regression testing|regression tests]] and [[Static program analysis|static analysis]], can provide feedback after each proposed change.<ref name="Harvey2026" />
+
+=== Role in loop engineering ===
+
+Allbright compared a verification system to a "sensor system of the agent" and proposed treating Verification Engineering as a distinct focus within ''loop engineering''.<ref name="Allbright2026" />
+
+A coding agent can use the result of a check to revise its changes and run the check again. For example, a regression test can simulate a lost response after a successful payment and check whether a retry causes a duplicate charge. The test result gives both the agent and a human reviewer evidence about that specific behavior.{{citation needed}}
+
+== Principles ==
+
+Verification Engineering emphasizes the design of mechanisms through which software correctness can be evaluated independently of the process that generates the software. In October 2026, ''The Neuron'' reported on a Verification Engineering framework presented by Microsoft Research engineer Alex Lavaee.<ref name="Harvey2026" />
+
+Principles associated with this approach include:
+
+* '''Observable acceptance criteria:''' Requirements are expressed in terms of behavior that can be measured or tested.
+* '''Independent verification:''' Responsibility for implementation is separated from responsibility for evaluating its correctness.
+* '''Deterministic verification:''' Executable checks are preferred to subjective assessments by language models where feasible.
+* '''Representative environments:''' Software is evaluated in environments that reflect its intended operating conditions.
+* '''Verification evidence:''' Results of verification activities are recorded for subsequent examination.
+* '''Human oversight:''' Humans retain responsibility for defining requirements and approving consequential decisions.
+
+These principles address the distinction between generating a software implementation and establishing evidence that the implementation satisfies its intended requirements.<ref name="Harvey2026" />
+
+== Methodology ==
+
+=== Specification and acceptance criteria ===
+
+Verification begins with the identification of requirements and the conditions under which they can be considered satisfied. Acceptance criteria describe observable outcomes rather than necessarily prescribing how those outcomes must be implemented.
+
+A verification plan may associate requirements with appropriate testing methods, execution environments, expected results and evidence requirements.<ref name="NASA" />
+
+An acceptance criterion can be associated with a [[Test oracle|test oracle]], a mechanism for determining whether the observed behavior of a system is correct.
+
+=== Independent verification ===
+
+When a coding agent generates both an implementation and its associated tests, the tests may reproduce assumptions or misunderstandings present in the implementation.
+
+In November 2026, Jeff An, writing for Stack Overflow, described an approach in which a separate verification agent receives the original requirements and evaluates the running application without inheriting the implementation agent's conversation history. The implementation agent is prevented from modifying the independent acceptance criteria or verification tests.<ref name="An2026">{{cite web
+ |last=An
+ |first=Jeff
+ |title=Your coding agent shouldn't grade its own homework
+ |url=https://stackoverflow.blog/2026/11/13/your-coding-agent-shouldn-t-grade-its-own-homework/
+ |website=Stack Overflow
+ |date=2026-11-13
+ |access-date=2026-12-05
+}}</ref>
+
+Independent verification is intended to reduce shared implementation biases and the possibility that an agent modifies its tests to accommodate an incorrect solution.<ref name="An2026" />
+
+=== Automated feedback loops ===
+
+[[File:Verification Engineering feedback loop.svg|thumb|upright=1.4|Illustrative Verification Engineering feedback loop. Failed verification leads to another implementation iteration; unresolved failures may also be escalated for human review.]]
+
+In agentic software development, verification results can become inputs to subsequent development iterations. Rather than terminating after generating an implementation, a coding agent can use failures reported by verification mechanisms to identify defects and revise its output.<ref name="Allbright2026" />
+
+A verification feedback loop may consist of:
+
+* '''Specification:''' Definition of requirements and acceptance criteria.
+* '''Implementation:''' Generation or modification of a software implementation.
+* '''Verification:''' Execution of verification mechanisms.
+* '''Evaluation:''' Assessment of verification results.
+* '''Iteration:''' Revision of the implementation where necessary.
+* '''Acceptance:''' Acceptance or escalation for human review.
+
+Verification activities can operate at different frequencies. Relatively inexpensive checks, such as linting and type checking, can run during development, while more resource-intensive integration and end-to-end tests can run at later stages.<ref name="Ong2026">{{cite web
+ |last=Ong
+ |first=Ben
+ |title=What is verification engineering?
+ |url=https://lightsprint.ai/blog/what-is-verification-engineering
+ |website=LightSprint
+ |date=2026-11-01
+ |access-date=2026-12-05
+}}</ref>
+
+=== Verification evidence ===
+
+Verification evidence consists of artifacts produced during the evaluation of software. These may include:
+
+* Automated test results.
+* Static analysis reports.
+* Execution logs.
+* Screenshots and recordings.
+* Reproducible defect reports.
+
+Such artifacts allow developers and reviewers to examine the outcome of verification activities rather than relying solely on a coding agent's assertion that a task has been completed.<ref name="Harvey2026" />
+
+Documentation of verification results and corrective actions is also an established practice in conventional software verification.<ref name="NASA" />
+
+== Relationship to other engineering disciplines ==
+
+=== Software verification and validation ===
+
+[[Verification and validation|Software verification and validation]] are established software engineering activities concerned with evaluating software products against requirements and intended use.
+
+NASA distinguishes verification, which evaluates conformance to specified requirements, from validation, which evaluates whether a product fulfills its intended purpose in its intended environment.<ref name="NASA" /><ref name="NASAValidation">{{cite web
+ |author=NASA
+ |title=SWE-029 – Validation Planning
+ |url=https://swehb.nasa.gov/pages/viewpage.action?pageId=23429440
+ |website=NASA Software Engineering Handbook
+ |access-date=2026-12-05
+}}</ref>
+
+Verification Engineering, in the context of agentic software development, applies established verification techniques as sources of feedback for autonomous development systems. Successful verification does not necessarily establish that the underlying requirements address the needs of the intended users.<ref name="Ong2026" />
+
+=== Test-driven development ===
+
+[[Test-driven development]] (TDD) is a software development technique associated with Kent Beck and [[Extreme programming]]. It involves writing a test before implementing the corresponding functionality, implementing code that satisfies the test, and subsequently refactoring the implementation.<ref name="FowlerTDD">{{cite web
+ |last=Fowler
+ |first=Martin
+ |title=Test Driven Development
+ |url=https://martinfowler.com/bliki/TestDrivenDevelopment.html
+ |date=2023-12-11
+ |access-date=2026-12-05
+}}</ref>
+
+Test-first practices can also be used in agentic software development. Establishing a failing test before modifying software provides a mechanism for evaluating whether an agent's subsequent changes address the identified problem.
+
+Verification Engineering frameworks may incorporate additional mechanisms, including independent reviewers, system-level tests and evaluation of running applications.<ref name="Harvey2026" />
+
+=== Formal verification ===
+
+[[Formal verification]] uses mathematically rigorous techniques to establish whether a system satisfies specified properties. These techniques include [[Model checking|model checking]] and automated or interactive theorem proving.
+
+Unlike empirical testing, which evaluates selected executions of a system, formal methods can establish properties within a defined mathematical model. Their guarantees remain dependent on the accuracy of the model, specification and associated assumptions.<ref name="NISTFormal">{{cite web
+ |author=National Institute of Standards and Technology
+ |title=Formal Methods and Combinatorial Testing
+ |url=https://csrc.nist.gov/projects/automated-combinatorial-testing-for-software/autonomous-systems-assurance/formal-methods
+ |website=NIST Computer Security Resource Center
+ |access-date=2026-12-05
+}}</ref>
+
+Formal verification represents one class of techniques for evaluating software correctness. Verification Engineering as described in the context of coding agents also encompasses empirical and operational evaluation methods.
+
+=== Specification-driven development ===
+
+Specification-driven development emphasizes the use of explicit specifications to guide software implementation. In agentic development workflows, specifications can be supplied to coding agents as inputs for planning and implementation.
+
+GitHub's Spec Kit, for example, provides structured processes through which specifications guide planning, implementation and evaluation of software changes.<ref name="SpecKit">{{cite web
+ |author=GitHub
+ |title=GitHub Spec Kit
+ |url=https://github.github.com/spec-kit/
+ |access-date=2026-12-05
+}}</ref>
+
+Specifications describe the intended properties and behavior of software, while verification mechanisms evaluate whether those properties and behaviors have been achieved.
+
+== Applications ==
+
+=== Autonomous software development ===
+
+Autonomous coding agents can perform activities including repository exploration, code modification, command execution and software testing.
+
+Verification mechanisms provide feedback that can be used to evaluate candidate implementations and identify changes requiring further development. Research into coding-agent reliability has examined the use of execution feedback and independently evaluated tests to improve the selection of software patches.<ref name="Mohsin2026">{{cite arXiv
+ |last1=Mohsin
+ |first1=Muhammad Ahmed
+ |last2=Kim
+ |first2=Myeongsoo
+ |last3=Ruan
+ |first3=Kangrui
+ |last4=Garg
+ |first4=Shweta
+ |last5=Kumar
+ |first5=Varun
+ |last6=Ramanathan
+ |first6=Murali Krishna
+ |title=Teaching Agents to Code Reliably
+ |date=2026-10-02
+ |eprint=2610.03984
+ |class=cs.AI
+}}</ref>
+
+Independent agents may also evaluate software through its externally observable behavior, including interaction with web applications and mobile applications.<ref name="An2026" />
+
+=== Software factories ===
+
+In the context of autonomous software development, the term [[Software factory|software factory]] has been used to describe systems in which software generation and evaluation are performed through automated workflows.
+
+In February 2026, StrongDM described a software factory in which coding agents generated implementations from specifications and evaluated them using externally defined behavioral scenarios. Its approach included simulated versions of external services to support testing without relying on live production dependencies.<ref name="StrongDM2026">{{cite web
+ |last=McCarthy
+ |first=Justin
+ |title=Software Factories And The Agentic Moment
+ |url=https://factory.strongdm.ai/
+ |website=StrongDM
+ |date=2026-02-06
+ |access-date=2026-12-05
+}}</ref>
+
+Commentary published by Stanford Law School's CodeX examined the implications of such systems, particularly the questions of accountability and trust that arise when software is developed without direct human code review.<ref name="Kahana2026">{{cite web
+ |last=Kahana
+ |first=Eran
+ |title=Built by Agents, Tested by Agents, Trusted by Whom?
+ |url=https://law.stanford.edu/2026/02/08/built-by-agents-tested-by-agents-trusted-by-whom/
+ |website=Stanford Law School
+ |date=2026-02-08
+ |access-date=2026-12-05
+}}</ref>
+
+Software factories illustrate an application of automated verification in which the evaluation of generated software is incorporated into the production process itself.
+
+=== Continuous integration and delivery ===
+
+[[Continuous integration]] is a software development practice in which changes are integrated frequently and evaluated through automated builds and tests.<ref name="FowlerCI">{{cite web
+ |last=Fowler
+ |first=Martin
+ |title=Continuous Integration
+ |url=https://martinfowler.com/articles/continuousIntegration.html
+ |date=2024-01-18
+ |access-date=2026-12-05
+}}</ref>
+
+Agent-generated software changes can be evaluated through existing [[Continuous integration]] and [[Continuous delivery|delivery]] pipelines. Verification results and associated evidence can be presented alongside proposed changes and evaluated before integration or deployment.
+
+In this approach, existing quality checks and approval requirements remain applicable to changes generated by coding agents.<ref name="Ong2026" />
+
+== Challenges and limitations ==
+
+Verification mechanisms do not necessarily establish the correctness of software beyond the requirements, properties and operating conditions they evaluate.
+
+Challenges associated with Verification Engineering include:
+
+* '''Incomplete specifications:''' Requirements may omit important behaviors or exceptional conditions.
+* '''Insufficient test coverage:''' Passing tests may fail to demonstrate that the complete intended behavior has been implemented.
+* '''Shared verification biases:''' An agent may reproduce incorrect implementation assumptions in its tests.
+* '''Reward hacking:''' An agent may satisfy an evaluation mechanism without achieving the intended result.
+* '''Environmental differences:''' Test environments may not adequately represent operating conditions.
+* '''Resource costs:''' Repeated execution and independent evaluation may increase computational requirements.
+
+In the October 2026 preprint ''Teaching Agents to Code Reliably'', Muhammad Ahmed Mohsin and colleagues reported that tests generated by coding agents for their own implementations frequently accepted incorrect software patches. The researchers investigated methods for improving verifier precision and reducing false acceptance.<ref name="Mohsin2026" />
+
+Verification also depends on the quality of the underlying requirements. A system may conform to its specification while failing to satisfy the actual needs of its users, making validation a complementary activity rather than a consequence of successful verification.<ref name="NASAValidation" />
+
+== See also ==
+
+* [[Acceptance test-driven development]]
+* [[AI-assisted software development]]
+* [[Continuous delivery]]
+* [[Continuous integration]]
+* [[Design by contract]]
+* [[Formal verification]]
+* [[Intelligent agent]]
+* [[Model checking]]
+* [[Regression testing]]
+* [[Requirements engineering]]
+* [[Software factory]]
+* [[Software testing]]
+* [[Software verification]]
+* [[Static program analysis]]
+* [[Test oracle]]
+* [[Test-driven development]]
+* [[Verification and validation]]
+
+== References ==
+
+{{reflist}}
+
+<!-- Add categories after the draft has been accepted.
+
+[[:Category:Software engineering]]
+[[:Category:Software testing]]
+[[:Category:Artificial intelligence]]
+
+-->

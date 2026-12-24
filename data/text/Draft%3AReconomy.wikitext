@@ -1,0 +1,109 @@
+{{AfC submission|d|reason|Procedural decline. No revisions made since last decline. Persistent resubmission without improvement will lead to outright rejection.
+
+|u=Maxm1101|ns=118|decliner=Sulfurboy|declinets=20261203085846|ts=20261203085713}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Tom Swinbourne|ns=118|decliner=Sulfurboy|declinets=20261201051436|small=yes|ts=20261130131600}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Tom Swinbourne|ns=118|decliner=Athanelar|declinets=20261123143701|small=yes|ts=20261022134707}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Tom Swinbourne|ns=118|decliner=S0091|declinets=20261021155838|reason2=ai|small=yes|ts=20261021124609}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=[[WP:ORGTRIV]] and [[WP:CHURN]] do not establish notability. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 05:14, 1 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude to help me format the content that we'd written for Wikipedia and put together the source list.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Tom Swinbourne|Tom Swinbourne]] ([[User talk:Tom Swinbourne|talk]]) 13:16, 30 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The only involvement of AI was to generate the reference list format.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Tom Swinbourne|Tom Swinbourne]] ([[User talk:Tom Swinbourne|talk]]) 13:47, 22 October 2026 (UTC)}}
+
+{{AfC comment|1=See also [[WP:Articles for deletion/Reconomy]]. [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 15:58, 21 October 2026 (UTC)}}
+
+----
+{{Short description|British circular economy company}}
+{{Draft topics|internet-culture|business-and-economics|technology}}
+{{AfC topic|other}}
+
+{{Paid contributions|date=October 2026}}
+
+{{Use British English|date=October 2026}}
+{{Use dmy dates|date=October 2026}}
+{{Infobox company
+| name = Reconomy
+| logo =
+| type = [[Private company|Private]]
+| industry = [[Waste management]], [[Recycling]], [[Extended producer responsibility]], [[Reverse logistics]]
+| founded = {{start date and age|1994|07|22|df=yes}}<ref name="ch" />
+| founder = Paul Cox<ref name="rm2023" />
+| hq_location_city = [[Telford]], [[Shropshire]]
+| hq_location_country = England
+| area_served = Worldwide (more than 175 countries)<ref name="sr2025" />
+| owner = EMK Capital<ref name="lr2019" /><ref name="emk" />
+| website = {{URL|https://www.reconomy.com}}
+}}
+'''Reconomy''' is a circular economy and waste management company headquartered in [[Telford]], [[Shropshire]], England.<ref name="ss2017" /> It provides waste and resource management, environmental compliance, and take-back and reverse logistics services to industrial and commercial clients.<ref name="sr2025" />
+
+== History ==
+The company, originally an outsourced waste management business, has expanded through a series of acquisitions in the United Kingdom, mainland Europe and North America.<ref name="ue2022" /><ref name="lr2us" />
+
+=== 1994 to 2016: Founding and early growth ===
+The company's UK trading entity, Reconomy (UK) Limited, was incorporated on 22 July 1994 under the name Critical Resource Limited and adopted its current name in 2012.<ref name="ch" /> Paul Cox joined the company as operations director in 1999.<ref name="lr2022ceo" />
+
+In 2006, when Reconomy traded as WasteFile, the private equity firm Englefield Capital, later acquired by Bregal Capital, invested in the business.<ref name="initium" /><ref name="lr2015" /> After the [[2008 financial crisis]], Cox refocused the business on technology, data for customers and services for a broader range of sectors, including infrastructure, utilities and commercial industry.<ref name="lr2022ceo" /> In 2015, Reconomy completed the acquisition of Countrywide Waste Management in January and Just Hire UK, which traded as Network Waste, in October. At that time, the business employed about 180 people, and expected annual turnover of about £90 million.<ref name="lr2015" /> In 2016, it acquired the waste brokerage businesses of Cory Environmental, including Skippy Nationwide and Skip Hire UK, and its sales rose by 27% to £111 million.<ref name="ss2017b" />
+
+=== 2017 to 2021: EMK Capital ownership and diversification ===
+In August 2017, London-based private equity firm EMK Capital increased its stake and completed a full acquisition of the business. At the time, the company employed about 300 people, had £111 million in sales the previous year and managed about three million tonnes of waste a year.<ref name="ss2017" /> EMK Capital had been set up by Edmund Lazarus, a managing partner at Bregal, which had previously backed Reconomy.<ref name="lr2019" />
+
+In 2018, the company refinanced its debt with a £70.7 million facility from [[Macquarie Group|Macquarie Bank]], reporting a £122 million turnover in 2017.<ref name="unq2018" /> That year it made three acquisitions: the waste broker Waste Check, the consultancy Helistrat and the compliance scheme provider Valpak, which continued to operate under its own brand.<ref name="lr2019" /><ref name="lrvalpak" /> The Valpak deal was announced days after the publication of England's Resources and Waste Strategy, which proposed changes to extended producer responsibility that would affect Valpak's business.<ref name="lrvalpak" /> Group revenue was forecast to exceed £250 million for the 2018/2019 financial year.<ref name="lrvalpak" /><ref name="lr2019" />
+
+The company began to expand outside the UK in 2020. In October 2020, it acquired Noventiz, a business operating a packaging compliance scheme, headquartered in [[Cologne]], Germany,<ref name="euwidnov" /><ref name="lrrlg" /> and agreed in late December 2020 to acquire Reverse Logistics Group (RLG), a [[Munich]]-based provider of outsourced resource management and environmental services operating in more than 80 countries. The acquisitions grew the group's pro-forma revenue for 2020 to more than £465 million.<ref name="lrrlg" /><ref name="ue2022" />
+
+In March 2021, Reconomy acquired the recycling business Eurokey Recycling, taking the group's annualised turnover above £550 million.<ref name="ss2021" /><ref name="bp2021" /> In May 2021, the company acquired the global returns management business ReBound.<ref name="fu2021" /><ref name="ue2022" /> In late 2021, Reconomy acquired the British recycling business Casepak and logistics firm Advanced Supply Chain Group.<ref name="euwidcase" /><ref name="mt2021" /><ref name="ue2022" />
+
+=== 2022 to present: Further acquisitions and North America ===
+In December 2022, Reconomy announced that Paul Cox would step down after nearly 13 years as chief executive. The company said that he had grown its revenue and profitability more than tenfold, creating an international group with revenues of £1 billion.<ref name="lr2022ceo" /> On 1 January 2023, Guy Wakeley succeeded Paul Cox as Chief Executive. Paul Cox moved to the role of founder director on the group board.<ref name="rm2023" />
+
+In August 2024, the company acquired waste and resource management business Lincoln Waste Solutions, of [[Windsor, Connecticut]].<ref name="wt2024" /><ref name="lr2us" /> It continued US expansion in 2025 with the acquisitions of Complete Solutions & Sourcing and Waste Focus.<ref name="lr2us" /> By November 2025, it had made six US acquisitions in just over a year, including American Outsourced Waste and Recycling and National Waste Associates,<ref name="lrsixth" /><ref name="fo2025" /> and in December 2025 it acquired Integrated Waste Analysts, its seventh acquisition in North America.<ref name="amrec2025" />
+
+In January 2026, Reconomy's subsidiary RLG acquired a 51% stake in the Munich-based lithium-ion battery logistics company LiBCycle.<ref name="euwid2026" /><ref name="lrlib" /> In early 2026, Reconomy also acquired the German industrial waste management company Gesellschaft für Abfallwirtschaft (GfAW), which was integrated into its Nordic business.<ref name="lrgfaw" />
+
+In March 2026, Reconomy announced that its Eurokey brand would open a £20 million plastic recycling plant in [[Corby]], [[Northamptonshire]], with capacity to process up to 38,000 tonnes of plastic a year and more than 30 jobs.<ref name="bbc2026" /><ref name="tce2026" /> It was planned as Eurokey's second plastic recycling site in the UK, after its plant in [[Kettering]].<ref name="tce2026" />
+
+== Operations ==
+Reconomy categorises its services in three areas called loops: Recycle, covering outsourced waste and resource management; Comply, covering producer responsibility and environmental compliance; and Reuse, covering returns management, reverse logistics and supply chain services.<ref name="sr2025" /> The consultancy [[AlixPartners]] has described Reconomy as having used acquisitions to build an integrated "Recycle–Comply–Re-use" platform rather than to buy isolated waste volumes,<ref name="alix2026" /> and as an example of a hybrid model that integrates commercial and back-office functions while keeping operational specialisms within individual business units.<ref name="alix2025" />
+
+According to the company, it served more than 25,000 customers in over 175 countries in 2025, with about 32% of revenue from the UK, 42% from the European Union and 23% from North America.<ref name="sr2025" />
+== Public policy ==
+Reconomy comments on UK packaging and waste policy. In 2026, it called for the government to introduce mandatory minimum recycled-content requirements for plastic packaging.<ref name="grocer2026" /> In November 2026, data the company obtained from the [[Environment Agency]] under the [[Freedom of Information Act 2000|Freedom of Information Act]] showed that new waste carrier licence applications in England averaged 2,878 a week in the three weeks after the first phase of mandatory digital waste tracking began on 1 October 2026, compared with a weekly average of 1,142 earlier in the year.<ref name="lr2026dwt" /><ref name="circ2026dwt" />
+== References ==
+{{Reflist|refs=
+<ref name="ch">{{cite web |title=Reconomy (UK) Limited, company number 02951661 |url=https://find-and-update.company-information.service.gov.uk/company/02951661 |website=Companies House |access-date=22 October 2026}}</ref>
+<ref name="initium">{{cite web |title=WasteFile (Reconomy) agrees investment with Bregal Capital |url=https://www.initium.com/transactions/wastefile-reconomy-agrees-investment-with-bregal-capital/ |publisher=Initium |date=24 April 2007 |access-date=22 October 2026}}</ref>
+<ref name="lr2015">{{cite web |last=Eminton |first=Steve |title=Reconomy buys up Network Waste |url=https://www.letsrecycle.com/news/reconomy-buys-up-network-waste/ |website=letsrecycle.com |date=8 October 2015 |access-date=22 October 2026}}</ref>
+<ref name="ss2017">{{cite news |title=Telford-based Reconomy snapped up by investment firm |url=https://www.shropshirestar.com/business/telford-based-reconomy-snapped-up-by-investment-firm-6258097 |work=[[Shropshire Star]] |date=22 August 2017 |access-date=22 October 2026}}</ref>
+<ref name="unq2018">{{cite web |last=Tovstiga |first=Nicole |title=EMK's Reconomy in £70.7m refinancing |url=https://www.unquote.com/uk/official-record/3009885/emks-reconomy-in-gbp707m-refinancing |website=Unquote |date=11 May 2018 |access-date=22 October 2026}}</ref>
+<ref name="lrvalpak">{{cite web |last=Eminton |first=Steve |title=Reconomy acquires compliance specialist Valpak |url=https://www.letsrecycle.com/news/reconomy-acquires-compliance-specialist-valpak |website=letsrecycle.com |date=21 December 2018 |access-date=22 October 2026}}</ref>
+<ref name="lr2019">{{cite web |last=Eminton |first=Steve |title=Driving data and growth at Reconomy |url=https://www.letsrecycle.com/news/driving-data-and-growth-at-reconomy/ |website=letsrecycle.com |date=11 February 2019 |access-date=22 October 2026}}</ref>
+<ref name="euwidnov">{{cite web |title=Valpak parent Reconomy acquires Noventiz |url=https://www.euwid-recycling.com/news/business/valpak-parent-reconomy-acquires-noventiz-251120/ |website=EUWID Recycling and Waste Management |date=25 November 2020 |access-date=22 October 2026}}</ref>
+<ref name="lrrlg">{{cite web |last=Doherty |first=Josh |title=Reconomy continues international expansion |url=https://www.letsrecycle.com/news/reconomy-continues-international-expansion/ |website=letsrecycle.com |date=22 December 2020 |access-date=22 October 2026}}</ref>
+<ref name="fu2021">{{cite web |title=Reconomy Group acquires ReBound to supercharge sustainable returns |url=https://fashionunited.uk/news/business/reconomy-group-acquires-rebound-to-supercharge-sustainable-returns/2021051155410 |website=FashionUnited |date=11 May 2021 |access-date=22 October 2026}}</ref>
+<ref name="mt2021">{{cite web |title=Advanced Supply Chain bought by Reconomy Group |url=https://motortransport.co.uk/3238.article |website=Motor Transport |year=2021 |access-date=22 October 2026}}</ref>
+<ref name="euwidcase">{{cite web |title=Reconomy buys British service providers Casepak and Oceala |url=https://www.euwid-recycling.com/news/business/reconomy-buys-british-service-providers-casepak-and-oceala-260122/ |website=EUWID Recycling and Waste Management |date=26 January 2022 |access-date=22 October 2026}}</ref>
+<ref name="ue2022">{{cite web |last=Rathgeber |first=Eva |title=Mit Buy and Build zum globalen Marktführer der Kreislaufwirtschaft |trans-title=Becoming a global circular economy leader through buy and build |url=https://www.unternehmeredition.de/mit-buy-and-build-zum-globalen-marktfuehrer-der-kreislaufwirtschaft/ |website=Unternehmeredition |language=de |date=29 March 2022 |access-date=22 October 2026}}</ref>
+<ref name="rm2023">{{cite web |title=Reconomy Group has announced that Guy Wakeley has been appointed CEO effective 1 January 2023 |url=https://www.recycling-magazine.com/2023/01/12/reconomy-group-has-announced-that-guy-wakeley-has-been-appointed-ceo-effective-1-january-2023-he-succeeds-paul-cox-who-has-transitioned-to-the-role-of-founder-director-on-the-group-board/ |website=Recycling Magazine |date=12 January 2023 |access-date=22 October 2026}}</ref>
+<ref name="wt2024">{{cite web |title=Reconomy acquires Lincoln Waste Solutions |url=https://www.wastetodaymagazine.com/news/lincoln-waste-solutions-acquired-reconomy-uk-usa-recycling-2024/ |website=Waste Today |year=2024 |access-date=22 October 2026}}</ref>
+<ref name="lr2us">{{cite web |last=Coombe |first=Savannah |title=Reconomy makes two US acquisitions |url=https://www.letsrecycle.com/news/reconomy-makes-two-us-acquisitions/ |website=letsrecycle.com |date=27 January 2025 |access-date=22 October 2026}}</ref>
+<ref name="bbc2026">{{cite news |title=Corby plastic recycling plant to be one of UK's largest |url=https://www.bbc.co.uk/news/articles/cwywe01eve0o |work=[[BBC News]] |year=2026 |access-date=30 November 2026}}</ref>
+<ref name="tce2026">{{cite web |last=Majid |first=Aniqah |title=UK's largest plastic recycling centre to open in Colby |url=https://www.thechemicalengineer.com/news/uk-s-largest-plastic-recycling-centre-to-open-in-colby/ |website=[[The Chemical Engineer]] |year=2026 |access-date=30 November 2026}}</ref>
+<ref name="grocer2026">{{cite news |title=Is it time to scrap the UK's packaging tax regime? |url=https://www.thegrocer.co.uk/analysis-and-features/is-it-time-to-scrap-the-uks-packaging-tax-regime/723209.article |work=[[The Grocer]] |year=2026 |access-date=30 November 2026}}</ref>
+<ref name="lr2026dwt">{{cite web |last=Jones |first=Beth |title=Waste carrier licence applications more than double after DWT launch |url=https://www.letsrecycle.com/news/waste-carrier-licence-applications-more-than-double-after-dwt-launch/ |website=letsrecycle.com |date=26 November 2026 |access-date=30 November 2026}}</ref>
+<ref name="circ2026dwt">{{cite web |last=Dennis |first=Peter |title=Waste carrier licence applications more than double following DWT |url=https://www.circularonline.co.uk/news/waste-carrier-licence-applications-more-than-double-following-dwt/ |website=Circular Online |date=26 November 2026 |access-date=30 November 2026}}</ref>
+<ref name="emk">{{cite web |title=Reconomy |url=https://www.emkcapital.com/our-portfolio/reconomy |publisher=EMK Capital |access-date=30 November 2026}}</ref>
+<ref name="lr2022ceo">{{cite web |title=Reconomy Group's CEO to stand down in January |url=https://www.letsrecycle.com/news/reconomy-groups-ceo-to-stand-down-in-january/ |website=letsrecycle.com |date=14 December 2022 |access-date=30 November 2026}}</ref>
+<ref name="ss2017b">{{cite news |title=Telford-based Reconomy notches up strong growth |url=https://www.shropshirestar.com/news/business/business-picks/2017/05/09/telford-based-reconomy-notches-up-strong-growth |work=[[Shropshire Star]] |date=9 May 2017 |access-date=30 November 2026}}</ref>
+<ref name="ss2021">{{cite news |title=Reconomy continues transformational growth strategy with Eurokey acquisition |url=https://www.shropshirestar.com/news/business/2021/03/30/reconomy-continues-transformational-growth-strategy-with-eurokey-acquisition |work=[[Shropshire Star]] |date=30 March 2021 |access-date=30 November 2026}}</ref>
+<ref name="bp2021">{{cite news |last=Pegden |first=Tom |title=Eurokey Recycling acquired by Reconomy to create £550m turnover waste management group |url=https://www.inkl.com/news/eurokey-recycling-acquired-by-reconomy-to-create-550m-turnover-waste-management-group |work=[[Birmingham Post]] |via=inkl |year=2021 |access-date=30 November 2026}}</ref>
+<ref name="lrsixth">{{cite web |title=Reconomy acquires sixth US waste company |url=https://www.letsrecycle.com/news/reconomy-acquires-sixth-us-waste-company/ |website=letsrecycle.com |year=2025 |access-date=30 November 2026}}</ref>
+<ref name="fo2025">{{cite news |title=Acquisitions & Partnerships: Industry consolidation fuels expansion across trucking and transportation sectors |url=https://www.fleetowner.com/news/mergers-acquistions/news/55329962/acquisitions-partnerships-industry-consolidation-fuels-expansion-across-trucking-and-transportation-sectors |work=FleetOwner |date=13 November 2025 |access-date=30 November 2026}}</ref>
+<ref name="amrec2025">{{cite web |title=Reconomy acquires Integrated Waste Analysts |url=https://americanrecycler.com/waste/reconomy-acquires-integrated-waste-analysts/ |website=American Recycler |date=December 2025 |access-date=30 November 2026}}</ref>
+<ref name="euwid2026">{{cite web |title=RLG übernimmt Mehrheit an Logistikplattform Libycle für EV-Batterie-Rücknahme |trans-title=RLG takes majority stake in logistics platform LiBCycle for EV battery take-back |url=https://www.euwid-recycling.de/news/wirtschaft/rlg-uebernimmt-mehrheit-an-logistikplattform-libycle-fuer-ev-batterie-ruecknahme-150126/ |website=EUWID Recycling und Entsorgung |language=de |date=15 January 2026 |access-date=30 November 2026}}</ref>
+<ref name="lrlib">{{cite web |title=Reconomy acquires German battery logistics firm |url=https://www.letsrecycle.com/news/reconomy-acquires-german-battery-logistics-firm/ |website=letsrecycle.com |year=2026 |access-date=30 November 2026}}</ref>
+<ref name="lrgfaw">{{cite web |title=Reconomy adds German industrial waste firm to Nordics platform |url=https://www.letsrecycle.com/?p=250321 |website=letsrecycle.com |year=2026 |access-date=30 November 2026}}</ref>
+<ref name="alix2025">{{cite report |title=Tipping point: The future of the U.K. waste industry |url=https://www.alixpartners.com/media/2qcg2szg/alixpartners_tipping-point_the-future-of-the-uk-waste-industry_june-2025.pdf |publisher=[[AlixPartners]] |date=June 2025 |access-date=30 November 2026}}</ref>
+<ref name="alix2026">{{cite report |title=Strategic M&A in waste management: Five lessons for successful transactions |url=https://www.alixpartners.com/media/a2qp5pr4/p_057420-204203496720-c2a0waste20management20202620tl_a4-komprimiertc2a028129.pdf |publisher=[[AlixPartners]] |year=2026 |access-date=30 November 2026}}</ref>
+<ref name="sr2025">{{cite report |title=Reconomy Sustainability Report 2025 |url=https://www.reconomy.com/wp-content/uploads/2026/07/Reconomy-Sustainability-Report-Top-line-2025.pdf |publisher=Reconomy |year=2026 |access-date=22 October 2026}}</ref>
+}}

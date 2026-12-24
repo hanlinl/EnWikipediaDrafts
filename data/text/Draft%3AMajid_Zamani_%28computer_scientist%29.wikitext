@@ -1,0 +1,80 @@
+{{Short description|Cyber-physical systems researcher}}
+{{Draft topics|stem}}
+{{AfC topic|blp}}
+{{AfC submission|||ts=20261214153857|u=Zamani1362|ns=118}}
+{{AfC submission|d|ai|u=Zamani1362|ns=118|decliner=Sulfurboy|declinets=20261214083909|ts=20261213235647}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow AI usage such as you disclosed and is present in this draft. Please see [[WP:NOLLM]] . [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 08:39, 14 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Codex to check sources, format citations, and suggest revisions to the draft.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Zamani1362|Zamani1362]] ([[User talk:Zamani1362|talk]]) 23:56, 13 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Majidzamani1362|Majidzamani1362]] ([[User talk:Majidzamani1362|talk]]) 22:53, 11 December 2026 (UTC)}}
+
+----
+
+
+{{Multiple issues|
+{{Notability|1=Biographies|date=December 2026}}
+{{Autobiography|date=December 2026}}
+{{Only primary sources|date=December 2026}}
+{{AI-generated|date=December 2026}}
+}}
+<!-- Important, do not remove anything above this line before article has been created. -->{{Infobox scientist
+| name              = Majid Zamani
+| image             = Portrait of Majid Zamani.jpg
+| alt               = Portrait of Majid Zamani
+}}
+
+<br />'''Majid Zamani''' is an Associate Professor in the Computer Science Department at the University of Colorado Boulder. His research mainly focuses on the verification and control of cyber-physical systems.<ref name="cu-boulder">{{cite web |title=Majid Zamani |url=https://www.colorado.edu/cs/majid-zamani |website=University of Colorado Boulder}}</ref>
+
+== Education and career ==
+
+=== Education ===
+
+* 2005 – BSc in Electrical Engineering, Isfahan University of Technology.<ref name="cu-boulder" />
+* 2007 – MSc in Electrical Engineering, Sharif University of Technology.<ref name="cu-boulder" />
+* 2012 – MA in mathematics, University of California, Los Angeles (UCLA).<ref name="cu-boulder" />
+* 2012 – PhD in Electrical Engineering, University of California, Los Angeles (UCLA).<ref name="cu-boulder" />
+
+=== Academic career ===
+
+* Delft University of Technology – Postdoctoral Researcher (2012–2013) and Assistant Professor (2013–2014).<ref>{{cite web |title=Hybrid Control Systems: Zamani |url=https://webarchiv.typo3.tum.de/static/EI/hcs/en/members/zamani/index.html |website=Technical University of Munich}}</ref>
+* Technical University of Munich – Assistant Professor (2014–2019).<ref name="cu-boulder" />
+* University of Colorado Boulder – Associate Professor (2022–now).<ref name="cu-boulder" />
+* LMU Munich – Visiting Professor (2019-now).<ref>{{cite web |date=27 January 2026 |title=Two LMU research projects awarded with ERC Proof of Concept Grants |url=https://www.lmu.de/en/newsroom/news-overview/news/two-lmu-research-projects-awarded-with-erc-proof-of-concept-grants-36ae7b52.html |website=LMU Munich}}</ref>
+
+=== IEEE service ===
+* IEEE Control Systems Society – Chair of the Technical Committee on Hybrid Systems (2020–2025).<ref>{{cite web |title=IEEE Control Systems Society 2020 Roster |url=https://ieeecss.org/sites/ieeecss/files/2020-08/IEEE%20CSS%202020%20Roster%20%2804%20Aug%2020%29.pdf#page=5 |publisher=IEEE Control Systems Society |page=5}}</ref><ref>{{cite web |title=IEEE Control Systems Society 2025 Roster |url=https://ieeecss.org/sites/ieeecss/files/2025-01/2025%20CSS%20Roster%20-%2001.01.25_0.pdf#page=6 |publisher=IEEE Control Systems Society |page=6}}</ref>
+* ''IEEE Transactions on Automatic Control'' – Associate editor.<ref>{{cite web |title=IEEE Transactions on Automatic Control Editorial Board |url=https://www.ieeecss.org/publication/transactions-automatic-control/editors |website=IEEE Control Systems Society}}</ref>
+
+== Research ==
+The central goal of Zamani’s research is to make safety, security, and high-level mission requirements part of the synthesis process itself.<ref>{{cite journal |last1=Liu |first1=Siyuan |last2=Trivedi |first2=Ashutosh |last3=Yin |first3=Xiang |last4=Zamani |first4=Majid |year=2022 |title=Secure-by-construction synthesis of cyber-physical systems |url=https://www.sciencedirect.com/science/article/pii/S1367578822000104 |journal=Annual Reviews in Control |volume=53 |pages=30–50 |doi=10.1016/j.arcontrol.2022.03.004 }}</ref> This research direction develops scalable methods for verifying and synthesizing controllers for cyber-physical systems (CPS), possibly with unknown or partially known models.<ref>{{cite journal |last1=Salamati |first1=Ali |last2=Lavaei |first2=Abolfazl |last3=Soudjani |first3=Sadegh |last4=Zamani |first4=Majid |year=2024 |title=Data-driven verification and synthesis of stochastic systems via barrier certificates |journal=Automatica |volume=159 |article-number=111323 |doi=10.1016/j.automatica.2023.111323}}</ref>
+
+=== Machine learning and safety certification ===
+Data collected from complex autonomous systems can be leveraged to address key challenges in formal verification and controller synthesis, particularly for systems with partially or entirely unknown models. Zamani’s research in this area includes ''Scalable Neural Safety Certification via Monotonicity''.<ref>{{cite conference |last1=Alavi |first1=Amirreza |last2=Zamani |first2=Majid |last3=Jafarpour |first3=Saber |year=2026 |title=Scalable Neural Safety Certification via Monotonicity |conference=40th Conference on Neural Information Processing Systems (NeurIPS) |arxiv=2611.11119 }}</ref> His work on robustness certification for machine-learning models includes ''Probabilistic Robustness Certificates against Adversarial Attacks''.<ref>{{cite conference |last1=Taheri |first1=Sara |last2=Zamani |first2=Majid |year=2026 |title=Probabilistic Robustness Certificates against Adversarial Attacks |url=https://proceedings.mlr.press/v306/taheri26b.html |series=Proceedings of Machine Learning Research (ICML) |volume=306 |pages=118037–118055 |book-title=Proceedings of the 43rd International Conference on Machine Learning|conference=}}</ref>
+
+=== Secure-by-construction controller synthesis for autonomous systems ===
+This framework extends correct-by-construction methodologies to simultaneously address both ''opacity'' and ''safety'' requirements at the design phase.<ref>{{cite journal |last1=Zhong |first1=Bingzhuo |last2=Liu |first2=Siyuan |last3=Caccamo |first3=Marco |last4=Zamani |first4=Majid |year=2025 |title=Secure-by-Construction Synthesis for Control Systems |journal=IEEE Transactions on Automatic Control |volume=70 |issue=6 |pages=4170–4177 |doi=10.1109/TAC.2025.3532541 |arxiv=2307.02564 |bibcode=2025ITAC...70.4170Z }}</ref> Opacity means that an external observer cannot reliably infer secret or sensitive system behaviors from observable outputs.<ref>{{cite journal |last1=Yin |first1=Xiang |last2=Zamani |first2=Majid |last3=Liu |first3=Siyuan |year=2021 |title=On Approximate Opacity of Cyber-Physical Systems |journal=IEEE Transactions on Automatic Control |volume=66 |issue=4 |pages=1630–1645 |doi=10.1109/TAC.2020.2998733 |arxiv=1902.09411 |bibcode=2021ITAC...66.1630Y }}</ref><ref>{{cite journal |last1=Mangini |first1=Agostino Marcello |last2=Liu |first2=Ruotian |last3=Duan |first3=Wei |last4=Zhang |first4=Shu |last5=Fanti |first5=Maria Pia |year=2026 |title=Recent Advances in Fault Diagnosis and Opacity Analysis in Discrete Event Systems |journal=Sensors |volume=26 |issue=4 |page=1144 |doi=10.3390/s26041144 |doi-access=free |pmid=41755087 |pmc=12943936 |bibcode=2026Senso..26.1144M }}</ref>
+
+=== Compositional verification and synthesis of interconnected autonomous systems ===
+Scalability is a central obstacle in formal verification and certified-by-construction design. Compositional techniques compute local certificates for individual subsystems and compose them into global certificates, enabling scalable verification and synthesis without sacrificing formal guarantees.<ref>{{cite journal |last1=Anand |first1=Mahathi |last2=Lavaei |first2=Abolfazl |last3=Zamani |first3=Majid |year=2022 |title=From Small-Gain Theory to Compositional Construction of Barrier Certificates for Large-Scale Stochastic Systems |journal=IEEE Transactions on Automatic Control |volume=67 |issue=10 |pages=5638–5645 |doi=10.1109/TAC.2022.3183032 |arxiv=2101.06916 |bibcode=2022ITAC...67.5638A }}</ref>
+
+=== Symbolic controller synthesis ===
+This approach involves expressing requirements through [[temporal logic]] or automata-based representations. A finite ''abstraction'' of the continuous-space dynamical system is constructed, allowing for the design of controllers that can be refined for the original system.<ref>{{cite journal |last1=Cordeiro |first1=Lucas C. |last2=de Lima Filho |first2=Eddie B. |last3=Bessa |first3=Iury V. |title=Survey on automated symbolic verification and its application for synthesising cyber-physical systems |journal=IET Cyber-Physical Systems: Theory & Applications |year=2020 |volume=5 |at=Section 5.1 |doi=10.1049/iet-cps.2018.5006}}</ref> Tool ''SCOTS'' is an open-source software tool for the synthesis of symbolic controllers for uncertain nonlinear control systems.<ref>{{cite conference |last1=Rungger |first1=Matthias |last2=Zamani |first2=Majid |title=SCOTS: A Tool for the Synthesis of Symbolic Controllers |publisher=ACM |year=2016 |pages=99–104 |doi=10.1145/2883817.2883834}}</ref><ref>{{cite journal |last=Kurucan |first=Mehmet |title=Accurate Frequency Control of Energy Storage Systems with a Symbolic Game Theory Approach |journal=Çukurova Üniversitesi Mühendislik Fakültesi Dergisi |year=2026 |volume=41 |issue=1 |pages=195–212 |doi=10.21605/cukurovaumfd.1878644}}</ref> SCOTS has been benchmarked against other controller synthesis tools.<ref>{{cite conference |last1=Li |first1=Yinan |last2=Liu |first2=Jun |title=ROCS: A Robustly Complete Control Synthesis Tool for Nonlinear Dynamical Systems |url=https://www.math.uwaterloo.ca/~j49liu/papers/2018/li2018rocs.pdf#page=5 |publisher=ACM |year=2018 |at=Table 1 |doi=10.1145/3178126.3178153}}</ref>
+
+=== Information-based control ===
+
+The notion of ''Invariance feedback entropy'' measures how much information a controller needs to keep a system within a specified set of states. Zamani studied this quantity for nondeterministic control systems.<ref>{{cite conference |last1=Rungger |first1=Matthias |last2=Zamani |first2=Majid |title=Invariance Feedback Entropy of Nondeterministic Control Systems |conference=ACM International Conference on Hybrid Systems: Computation and Control |year=2017 |doi=10.1145/3049797.3049801}}</ref><ref>{{cite journal |last1=Zhong |first1=Xingfu |last2=Huang |first2=Yu |last3=Zou |first3=Xingfu |title=Invariance entropy for uncertain control systems |journal=Systems & Control Letters |year=2023 |volume=180 |article-number=105623 |doi=10.1016/j.sysconle.2023.105623 |arxiv=2205.05510 }}</ref> In a follow-up study, they showed that this quantity gives a tight lower bound on the communication rate needed to keep an uncertain system within that set.<ref>{{cite journal |last1=Tomar |first1=Mahendra Singh |last2=Rungger |first2=Matthias |last3=Zamani |first3=Majid |title=Invariance Feedback Entropy of Uncertain Control Systems |journal=IEEE Transactions on Automatic Control |year=2021 |volume=66 |issue=12 |pages=5680–5695 |doi=10.1109/TAC.2020.3038702 |arxiv=1706.05242 |bibcode=2021ITAC...66.5680T }}</ref>
+
+== Awards and funding ==
+
+* 2026 – Friedrich Wilhelm Bessel Research Award, Alexander von Humboldt Foundation.<ref>{{cite web |title=Prof. Dr. Majid Zamani |url=https://www.humboldt-foundation.de/en/connect/explore-the-humboldt-network/singleview/1162936/prof-dr-majid-zamani |website=Alexander von Humboldt Foundation}}</ref>
+* 2025 – DARPA Disruptive Idea Award (NeuS), for ''Stochastic Neural Simulation Relations for Control Transfer''.<ref>{{cite web |title=AI ‘translator’ would seamlessly transfer autonomous vehicle control logic from simulations to real world |url=https://www.colorado.edu/cs/ai-translator-would-seamlessly-transfer-autonomous-vehicle-control-logic-simulations |website=University of Colorado Boulder}}</ref>
+* 2023 – IEEE Control Systems Society George S. Axelby Outstanding Paper Award, shared with four coauthors for ''A Lyapunov-Based Small-Gain Theorem for Infinite Networks''.<ref>{{cite web |title=2023 George S. Axelby Outstanding Paper Award |url=https://ieeecss.org/awards/ieee-css-george-s-axelby-outstanding-paper-award/recipient/christoph-kawan-andrii |website=IEEE Control Systems Society}}</ref>
+* 2022 – National Science Foundation CAREER Award for ''A Data-Driven Approach for Verification and Control of Cyber-Physical Systems''.<ref>{{cite web |date=24 June 2022 |title=Zamani CAREER award to bridge the gap between industry and academia in autonomous systems |url=https://www.colorado.edu/cs/2022/06/24/zamani-career-award-bridge-gap-between-industry-and-academia-autonomous-systems |website=University of Colorado Boulder}}</ref>
+* 2018 – European Research Council Starting Grant for ''AutoCPS''.<ref>{{cite web |title=ERC Starting Grants 2018: List of Principal Investigators |url=https://erc.europa.eu/sites/default/files/document/file/erc_2018_stg_results_all_domains.pdf#page=10 |publisher=European Research Council |page=10}}</ref>
+* European Research Council Proof of Concept grants for ''CertiCar'' (announced in 2024)<ref>{{cite web |date=18 January 2024 |title=Four new ERC grants for LMU |url=https://www.lmu.de/en/newsroom/news-overview/news/four-new-erc-grants-for-lmu-fc980133.html |website=LMU Munich}}</ref> and ''CertiLane'' (announced in 2026).<ref>{{cite web |date=27 January 2026 |title=Two LMU research projects awarded with ERC Proof of Concept Grants |url=https://www.lmu.de/en/newsroom/news-overview/news/two-lmu-research-projects-awarded-with-erc-proof-of-concept-grants-36ae7b52.html |website=LMU Munich}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

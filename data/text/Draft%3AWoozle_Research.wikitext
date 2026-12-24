@@ -1,0 +1,64 @@
+{{AfC submission|d|ai|u=Itshawktime|ns=118|decliner=ChrysGalley|declinets=20261127101409|ts=20261127095303}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=There is very obvious AI wording and AI arrangement here, including [[WP:AIATTR]]. I am grateful for the AI disclosure, but that's a misunderstanding of the Guideline here: [[WP:NOLLM]]. Only 2 limited exceptions are allowed for AI usage, and this draft is well outside of this. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 10:14, 27 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to find independent sources and to draft the article text and citations. I am the company's founder and have disclosed this on my user page. I checked each statement against the cited source and edited the wording myself.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Itshawktime|Itshawktime]] ([[User talk:Itshawktime|talk]]) 09:53, 27 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[Special:Contributions/~2026-62404-27|~2026-62404-27]] ([[User talk:~2026-62404-27|talk]]) 09:41, 27 November 2026 (UTC)}}
+
+----
+
+{{Short description|British primary research company}}
+{{Draft topics|business-and-economics}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox company
+| name = Woozle Research Limited
+| type = [[Privately held company|Private]]
+| industry = {{Unbulleted list|Investment research|Market research|Primary research}}
+| founded = {{Start date and age|df=yes|2016|02|15}}
+| founders = {{Unbulleted list|Mark Pacitti|Charlie Ellis}}
+| hq_location_city = London
+| hq_location_country = England
+| key_people = Mark Pacitti (Managing Director)
+| services = {{Unbulleted list|Channel checks|Expert calls|B2B surveys|B2C surveys}}
+| num_employees = About 30
+| num_employees_year = 2026
+| website = {{URL|woozleresearch.com}}
+}}
+
+'''Woozle Research''' is a British primary research company based in London, with a second office in Glasgow. It carries out expert interviews, surveys and [[channel check]]s for institutional investors such as [[hedge fund]]s.<ref name="efc2026">{{cite web |last=Butcher |first=Sarah |title=The ex-Citadel and Goldman Sachs guy offering graduates an alternative route to hedge fund jobs |url=https://www.efinancialcareers.com/news/graduate-jobs-hedge-funds |website=eFinancialCareers |date=18 May 2026 |access-date=27 November 2026}}</ref><ref name="trade">{{cite web |last=Whitehouse |first=David |title=Reviving research in an unbundled world |url=https://www.thetradenews.com/reviving-research-unbundled-world/ |website=The TRADE |date=23 March 2020 |access-date=27 November 2026}}</ref> It was founded in 2016 by Mark Pacitti.<ref name="iam">{{cite web |last=Chandler |first=Beverly |title=Investigating the Woozle effect |url=https://institutionalassetmanager.co.uk/investigating-woozle-effect/ |website=Institutional Asset Manager |date=19 February 2017 |access-date=27 November 2026}}</ref>
+
+== History ==
+Woozle Research Limited was incorporated in England and Wales on 15 February 2016.<ref name="ch">{{cite web |title=Woozle Research Limited |url=https://find-and-update.company-information.service.gov.uk/company/10006042 |website=Companies House |access-date=27 November 2026}}</ref> It was founded by Mark Pacitti and Charlie Ellis. Pacitti had spent three years at the hedge fund [[Citadel LLC|Citadel]], where he worked in global quantitative strategies with alternative data sets, and had earlier worked at [[Goldman Sachs]].<ref name="iam" /><ref name="efc2017">{{cite web |last=Clarke |first=Paul |title=New survival options for investment banks' equity researchers |url=https://www.efinancialcareers.com/news/2017/03/equity-research-alternative-jobs |website=eFinancialCareers |date=16 March 2017 |access-date=27 November 2026}}</ref>
+
+The company takes its name from the [[Woozle effect]], in which a finding comes to be accepted as true because it is repeatedly cited rather than because the evidence supports it.<ref name="iam" /><ref name="trade" />
+
+In its first year the company covered about 70 consumer companies and sold its research by subscription. Its researchers questioned employees, customers and other people connected to a company in order to anticipate its trading results, and it also took on custom projects in other sectors. ''Institutional Asset Manager'' reported in 2017 that its clients included several hedge funds.<ref name="iam" /> In the same year ''eFinancialCareers'' described the firm's approach as gathering information through conversations and on-the-ground investigation, and gave the example of a hedge fund asking it to assess the effect of new [[Lidl]] stores.<ref name="efc2017" /> A 2017 report by the consultancy Quinlan & Associates listed Woozle among the independent research providers launched ahead of the [[MiFID II]] rules.<ref name="quinlan">{{cite report |title=A Brave Call: Is It Time for Investment Banks to Explore Alternative Research Models Post-MiFID II? |url=https://www.quinlanandassociates.com/wp-content/uploads/2017/07/Quinlan-Associates-A-Brave-Call-1.pdf |publisher=Quinlan & Associates |date=June 2017 |access-date=27 November 2026}}</ref>
+
+In 2020 ''The TRADE'' reported a Woozle study based on interviews with 45 independent research boutiques in Europe. Most said they were disappointed with the commission they earned through research marketplace platforms, and 30% earned no revenue from them.<ref name="trade" />
+
+In December 2025 the company published ''The State of the Expert Economy 2025'', a survey of 1,368 people who take part in [[expert network]] consultations. It reported that 31% of respondents had completed calls for which they did not consider themselves fully qualified.<ref name="newsfile">{{cite press release |title=31% of Expert Network Calls Include Experts Who Say They Weren't Fully Qualified, Landmark Woozle Research Study Finds |url=https://www.newsfilecorp.com/release/276948 |publisher=Woozle Research |via=Newsfile |date=4 December 2025 |access-date=27 November 2026}}</ref>
+
+By 2026 the company employed about 30 people across Glasgow and London.<ref name="efc2026" />
+
+== Services ==
+Woozle carries out primary research commissioned by investment firms. A client supplies a short brief naming the themes it is studying and the kinds of people it wants to hear from. The company's staff then design a questionnaire, interview the participants and deliver transcripts and survey data through an online platform.<ref name="efc2026" /> Participants are paid for their time; ''eFinancialCareers'' reported a typical payment of about £200 for an hour-long interview.<ref name="efc2026" />
+
+The company's researchers identify themselves when gathering information, and the firm has said that it relies on public, non-material information.<ref name="iam" />
+
+== Staff ==
+The company pays for its analysts to sit the [[Chartered Financial Analyst]] examinations. ''eFinancialCareers'' reported in 2026 that former employees had moved on to research and finance roles at hedge funds and investment banks.<ref name="efc2026" />
+
+== Media coverage ==
+News organisations have cited the company's research. In 2026 [[Reuters]] reported what drinks distributors had told Woozle about [[PepsiCo]]'s pricing,<ref name="reuters">{{cite news |last1=Marrow |first1=Alexander |last2=Tabassum |first2=Juveria |title=PepsiCo faces pressure to show Elliott-triggered turnaround is working |url=https://www.reuters.com/sustainability/sustainable-finance-reporting/pepsico-faces-pressure-show-elliott-triggered-turnaround-is-working-2026-04-14/ |work=Reuters |date=14 April 2026 |access-date=27 November 2026}}</ref> and in 2019 [[CNBC]] quoted Pacitti on the performance of film sequels at the box office.<ref name="cnbc">{{cite news |title='Dark Phoenix' and 'Godzilla' box office numbers are a bad sign for summer blockbusters |url=https://www.cnbc.com/2019/06/15/dark-phoenix-and-godzilla-box-office-numbers-are-a-bad-sign-for-summer-blockbusters.html |work=CNBC |date=15 June 2019 |access-date=27 November 2026}}</ref>
+
+== See also ==
+* [[Channel check]]
+* [[Expert network]]
+* [[Woozle effect]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

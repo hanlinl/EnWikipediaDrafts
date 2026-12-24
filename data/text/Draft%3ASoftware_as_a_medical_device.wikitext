@@ -1,0 +1,27 @@
+{{AfC submission|d|dict|u=Ziemowit Ostrowski|ns=118|decliner=Stuartyeates|declinets=20261115044940|ts=20261113090902}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>During the preparation of this work, the author used a generative AI tool solely to improve readability, check grammar, and refine phrasing. All scientific content, definitions, and conclusions were conceived, verified, and edited by the author, who take full responsibility for the final text.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Ziemowit Ostrowski|Ziemowit Ostrowski]] ([[User talk:Ziemowit Ostrowski|talk]]) 09:09, 13 November 2026 (UTC)}}
+
+----
+
+{{Short description|Medical software device US (FDA) definition}}
+{{Draft topics|medicine-and-health}}
+{{AfC topic|stem}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''Software as a Medical Device''' '''(SaMD)''' is [[medical software]] intended to perform one or more medical purposes<ref>{{Cite web |last= |first= |date=2018-04-18 |title=Software as a Medical Device (SaMD) |url=https://www.fda.gov/medical-devices/digital-health-center-excellence/software-medical-device-samd |access-date=2026-11-12 |website= |publisher=FDA, Digital Health Center of Excellence |language=en|url-status=live}}</ref> - such as diagnosis, prediction, prevention, monitoring or treatment planning -  without being part of a hardware [[medical device]].
+
+The SaMD term is recognized and used by the [[Food and Drug Administration|FDA]].
+
+SaMD can be deployed either as a [[Software as a service|SaaS]] or in an [[On-premises software|on-prem]] environment.
+
+== See also ==
+
+* [[Medical Device Software]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+[[:Category:Medical software]]
+[[:Category:Medical devices]]

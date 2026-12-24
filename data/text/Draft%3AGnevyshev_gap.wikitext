@@ -1,0 +1,70 @@
+{{AfC submission|d|ai|u=IGKos|ns=118|decliner=Jishara|declinets=20261214161611|ts=20261022201349}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We don't permit any AI-generated text - please reword in your own human words. [[User:Jishara|Jishara (please ping upon response)]] ([[User talk:Jishara|talk]]) 16:16, 14 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>ChatGPT was used to help draft and edit the article, organize the structure, and format citations. I reviewed the scientific content, checked the cited sources, and manually revised the draft before submission.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:IGKos|IGKos]] ([[User talk:IGKos|talk]]) 20:13, 22 October 2026 (UTC)}}
+
+----
+{{Short description|Solar-cycle double-maximum phenomenon}}
+{{Draft topics|earth-and-environment|space}}
+{{AfC topic|stem}}
+
+'''Gnevyshev gap''' is a temporary decrease in [[solar activity]] that often occurs near the maximum of the approximately 11-year [[solar cycle]], separating two peaks or episodes of enhanced activity. The double-peaked structure is observed in several indices of solar activity and is named after Soviet solar physicist [[Mstislav Gnevyshev]], who identified the phenomenon while studying solar-cycle maxima.<ref name="Hathaway2015">{{cite journal |last=Hathaway |first=David H. |year=2015 |title=The Solar Cycle |journal=Living Reviews in Solar Physics |volume=12 |article-number=4 |doi=10.1007/lrsp-2015-4 |pmid=27194958 |pmc=4841188 }}</ref><ref name="Storini2003">{{cite journal |last1=Storini |first1=M. |last2=Bazilevskaya |first2=G. A. |last3=Flückiger |first3=E. O. |last4=Krainev |first4=M. B. |last5=Makhmutov |first5=V. S. |last6=Sladkova |first6=A. I. |year=2003 |title=The Gnevyshev gap: A review for space weather |journal=Advances in Space Research |volume=31 |issue=4 |pages=895–900 |doi=10.1016/S0273-1177(02)00789-5}}</ref>
+
+The prominence and timing of the gap vary between solar cycles and between different measures of solar activity. In some cycles it produces a conspicuous double maximum, while in others it is much less distinct.
+
+<gallery mode="packed" heights="180">
+File:Solar Cycle 21.png|Solar cycle 21 showing a double-peaked maximum in monthly mean sunspot number, illustrating the Gnevyshev gap.
+File:Solar Cycle 22.png|Solar cycle 22 showing a double-peaked maximum in monthly mean sunspot number.
+File:Solar Cycle 23.png|Solar cycle 23 showing a double-peaked maximum in monthly mean sunspot number.
+</gallery>
+
+== History ==
+Gnevyshev found that [[Solar cycle 19]] showed two maxima in several measures of solar activity, particularly in the intensity of the coronal green line at 5303 Å, with a decrease lasting approximately one to two years between them.<ref name="Hathaway2015" /> He later suggested that the 11-year solar cycle is generally characterized by two waves of activity, with the separation between them producing the observed double maximum.<ref name="Hathaway2015" />
+
+Subsequent studies found similar double-peaked structures in a variety of solar and geophysical activity indices. The term ''Gnevyshev gap'' became established for the temporary weakening of activity between the two maxima.<ref name="Bazilevskaya2014">{{cite journal |last1=Bazilevskaya |first1=G. |last2=Broomhall |first2=A.-M. |last3=Elsworth |first3=Y. |last4=Nakariakov |first4=V. M. |year=2014 |title=A Combined Analysis of the Observational Aspects of the Quasi-biennial Oscillation in Solar Magnetic Activity |journal=Space Science Reviews |volume=186 |issue=1–4 |pages=359–386 |doi=10.1007/s11214-014-0068-0}}</ref>
+
+== Observational characteristics ==
+The Gnevyshev gap has been observed in measures including [[sunspot]] area and number, coronal emission, prominences, flare activity, and other indicators of solar and heliospheric activity.<ref name="Hathaway2015" /><ref name="Storini2003" /><ref name="Bazilevskaya2014" />
+
+The effect is not equally prominent in all indicators. Gnevyshev's original example from cycle 19, for instance, was much clearer in coronal emission than in sunspot number.<ref name="Hathaway2015" /> The appearance of the gap can also differ from one solar cycle to another, and minima in different activity indices do not necessarily occur at exactly the same time.<ref name="Storini2003" />
+
+More recent studies have also identified the Gnevyshev gap in solar flare indices. A study of flare activity covering 1937–2024 found particularly clear examples during solar cycles 18, 20, 22, and 24.<ref name="Velasco2025">{{cite journal |last1=Velasco Herrera |first1=V. M. |year=2025 |title=Solar Flare Activity, 1937–2024: Introducing the New Hemispheric Solar Flare Index (hSFI) in the Context of 2024's Major Solar Storm Events |journal=Space Weather |volume=23 |issue=11 |article-number=e2025SW004515 |doi=10.1029/2025SW004515 |doi-access=free}}</ref>
+
+== Hemispheric behavior ==
+One possible explanation for a double maximum is that activity in the northern and southern solar hemispheres reaches its maximum at different times. Combining two hemispheric activity curves that are out of phase could then produce two peaks in the total activity.
+
+Norton and Gallagher examined this possibility using hemispheric sunspot-area and sunspot-number data for solar cycles 12–23. They found that the Gnevyshev gap also occurs separately within individual hemispheres and concluded that it cannot in general be explained simply by the superposition of northern and southern activity that is out of phase.<ref name="Norton2010">{{cite journal |last1=Norton |first1=A. A. |last2=Gallagher |first2=J. C. |year=2010 |title=Solar-Cycle Characteristics Examined in Separate Hemispheres: Phase, Gnevyshev Gap, and Length of Minimum |journal=Solar Physics |volume=261 |issue=1 |pages=193–207 |doi=10.1007/s11207-009-9479-6 |arxiv=1001.3186 }}</ref>
+
+Later analyses have likewise found the gap separately in the two hemispheres.<ref name="Takalo2020">{{cite journal |last=Takalo |first=J. |year=2020 |title=Comparison of Latitude Distribution and Evolution of Even and Odd Sunspot Cycles |journal=Solar Physics |volume=295 |issue=3 |article-number=49 |doi=10.1007/s11207-020-01615-1}}</ref>
+
+== Relation to quasi-biennial variability ==
+The Gnevyshev gap has been associated with shorter-term variations superimposed on the 11-year solar cycle, particularly the solar [[quasi-biennial oscillation]], which has characteristic timescales of roughly one to four years.
+
+A review by Bazilevskaya et al. treated the temporary weakening of activity around solar maximum as an important manifestation of quasi-biennial variability, although it noted that it is not established that the Gnevyshev gap can be reduced entirely to the quasi-biennial oscillation.<ref name="Bazilevskaya2014" />
+
+A later review of solar-cycle observations similarly described the double peak in sunspot activity near solar maximum as a manifestation of quasi-biennial variability and noted that such variations develop independently in the two solar hemispheres.<ref name="Norton2023">{{cite journal |last1=Norton |first1=Aimee |last2=Howe |first2=Rachel |last3=Upton |first3=Lisa |last4=Usoskin |first4=Ilya |year=2023 |title=Solar Cycle Observations |journal=Space Science Reviews |volume=219 |issue=8 |article-number=64 |doi=10.1007/s11214-023-01008-3}}</ref>
+
+== Proposed explanations ==
+The physical origin of the Gnevyshev gap is not fully established. Gnevyshev proposed that the solar cycle contains two distinct waves of activity with different physical properties.<ref name="Hathaway2015" /><ref name="Bazilevskaya2014" /> Other work has examined whether hemispheric phase differences could produce the double maximum, although observations of the gap within each hemisphere show that this mechanism alone is insufficient.<ref name="Norton2010" />
+
+The relation between the gap and quasi-biennial solar variability provides another framework for interpreting the double-peaked structure, but the physical mechanism producing this variability is itself still under investigation.<ref name="Bazilevskaya2014" /><ref name="Norton2023" />
+
+A simplified solar magnetic-field model proposed by Kosakovskij (2024) produces two distinct peaks of activity near solar maximum. The model relates this double-peaked structure to two different physical processes of sunspot formation, consistent with Gnevyshev's earlier suggestion that the 11-year cycle contains two waves of activity with different physical properties.<ref name="Kosakovskij2024">{{cite journal |last=Kosakovskij |first=I.G. |year=2024 |title=Simplified Model of the Solar Magnetic Field |journal=The Astrophysical Journal |volume=971 |issue=1 |article-number=77 |doi=10.3847/1538-4357/ad5afb |doi-access=free}}</ref>
+
+== Space weather ==
+The Gnevyshev gap is also observed in parameters relevant to [[space weather]]. Storini et al. reviewed its influence during the maximum phase of the solar cycle and emphasized that the temporary decrease in solar atmospheric activity can be reflected in the time evolution of space-weather parameters.<ref name="Storini2003" />
+
+Signatures of the gap have also been reported in geomagnetic activity and solar energetic particle occurrence, showing that the double-peaked structure of solar maximum can propagate into the heliosphere and near-Earth environment.<ref name="Takalo2021">{{cite journal |last=Takalo |first=J. |year=2021 |title=Comparison of Geomagnetic Indices During Even and Odd Solar Cycles SC17–SC24: Signatures of Gnevyshev Gap in Geomagnetic Activity |journal=Solar Physics |volume=296 |article-number=19 |doi=10.1007/s11207-021-01765-w}}</ref>
+
+== See also ==
+
+* [[Solar dynamo]]
+* [[Gnevyshev–Ohl rule]]
+
+== References ==
+
+{{Reflist}}
+
+[[:Category:Solar phenomena]]
+[[:Category:Space weather]]

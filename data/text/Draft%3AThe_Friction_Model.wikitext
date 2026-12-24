@@ -1,0 +1,30 @@
+{{AfC submission|d|nn|u=28man|ns=118|decliner=S0091|declinets=20261204185644|reason2=ai|ts=20261201144909}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to generate an initial draft with the following prompt. "Please write a short English-language Wikipedia article about the friction model described in the attached file. Include a reference to the ICF." I attached a copy of the research article on which I am the first author. I then revised the draft manually.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:28man|28man]] ([[User talk:28man|talk]]) 14:49, 1 December 2026 (UTC)}}
+
+----
+{{Short description|A model of the dynamics of disability}}
+{{Draft topics|stem}}
+{{AfC topic|stem}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+The '''friction model''' is a conceptual model of functioning and [[disability]] that draws on the [[International Classification of Functioning, Disability and Health]] (ICF). It uses mechanical [[friction]] as an analogy for how interaction with the environment affects a person's activities and participation.<ref name="BorgLarssonÖstergrenEide2010-1">{{Cite journal |last=Borg |first=Johan |last2=Larsson |first2=Stig |last3=Östergren |first3=Per-Olof |last4=Eide |first4=Arne H. |date=2010-01-01 |title=The Friction Model – a dynamic model of functioning, disability and contextual factors and its conceptual and practical applicability |url=https://doi.org/10.3109/09638280903531220 |journal=Disability and Rehabilitation |publisher=Taylor & Francis |volume=32 |issue=21 |pages=1790–1797 |doi=10.3109/09638280903531220 |issn=0963-8288 |pmid=20100045}}</ref>
+
+'''Relationship to the ICF'''
+
+The ICF distinguishes ''capacity'', a person's ability to carry out a task in a standardized environment, from ''performance'', what the person does in their current environment.<ref>{{Cite book |title=Towards a Common Language for Functioning, Disability and Health (ICF) |publisher=[[World Health Organization]] |year=2002 |location=Geneva}}</ref> In the friction model, a sled and a suspended load represent the person, and the surface beneath the sled represents the environment. The suspended mass represents capacity, and the load on the sled represents performance. The sled's runners represent the person's health condition, body functions and structures, and personal factors. Friction at the contact between the runners and the surface represents the interaction between these factors and the environment.<ref name="BorgLarssonÖstergrenEide2010-1" />
+
+'''Coefficient of friction'''
+
+The model defines the coefficient of friction as capacity divided by performance, using comparable scores on which higher values represent better functioning and the performance score is greater than zero. A value below 1 means performance exceeds measured capacity. A value above 1 means performance falls below measured capacity, and a value of 1 means the scores are equal.<ref name="BorgLarssonÖstergrenEide2010-1" />
+
+'''Applications'''
+
+A survey from Malawi yielded a national friction coefficient of 0.959, with the lowest coefficient in the Northern Region and the highest in the Southern Region. Across surveys from Malawi, Zambia, Zimbabwe, Namibia, and South Africa, the friction coefficient tended to be higher in countries with higher national [[Human Development Index]] (HDI) values in 2005.<ref name="BorgLarssonÖstergrenEide2010-1" />
+[[File:The Friction Model.png|alt=A load on a sled represents performance. A hanging bucket represents capacity. Three sled runners represent person-related factors, and the surface beneath them represents environmental factors. The coefficient is capacity divided by performance.|thumb|The friction model uses a sled to illustrate how a person’s capacity and performance relate to their environment, which can be described through the coefficient of friction. Based on Figure 2 and Table I in Borg et al. (2010).]]
+The authors noted that the same friction coefficient can arise from different levels of capacity and performance and called for further empirical studies of the model's practical applicability.<ref name="BorgLarssonÖstergrenEide2010-1" />
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

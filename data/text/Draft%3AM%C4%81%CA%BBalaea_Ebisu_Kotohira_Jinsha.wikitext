@@ -1,0 +1,64 @@
+{{AI-generated |reason= [[Wikipedia:AI noticeboard/Kryptanova]] |date=November 2026}}
+{{AfC submission|d|nn|u=Kryptanova|ns=118|decliner=Athanelar|declinets=20261102194133|ts=20261026195326}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://chatgpt.com/share/6adfaf82-6834-83e9-a064-0483faad50a1</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Kryptanova|Kryptanova]] ([[User talk:Kryptanova|talk]]) 19:53, 26 October 2026 (UTC)}}
+
+----
+
+{{Short description|Shinto Shrine in Hawaii}}
+{{Draft topics|visual-arts}}
+{{AfC topic|geo}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox religious building
+| name = Māʻalaea Ebisu Kotohira Jinsha
+| native_name = マラエア恵比須金刀比羅神社
+| native_name_lang = ja
+| image = Maalaea Shrine by Alan Gowans.tif
+| caption = The earlier shrine, photographed by [[Alan Gowans]] in 1990. National Gallery of Art Library.<ref name="GowansPhoto">{{cite web |title=File:Maalaea Shrine by Alan Gowans.tif |url=https://commons.wikimedia.org/wiki/File:Maalaea_Shrine_by_Alan_Gowans.tif |website=Wikimedia Commons |access-date=2026-10-22}}</ref><ref name="NGAGowans">{{cite web |title=Collections from Scholars |url=https://www.nga.gov/research/library/image-collections/collections-scholars |publisher=National Gallery of Art |at=Alan Gowans (1923–2001) |access-date=2026-10-22}}</ref>
+| religious_affiliation = [[Shinto]]
+| deity = [[Ebisu (mythology)|Ebisu]]
+| location = Maalaea Road, [[Māʻalaea, Hawaii|Māʻalaea]], [[Maui]], Hawaii 96793
+| governing_body = Maalaea Ebisu Kotohira Jinsha<ref name="Loomis" />
+| state = [[Hawaii]]
+| country = United States
+}}
+
+'''Māʻalaea Ebisu Kotohira Jinsha (マラエア恵比須金刀比羅神社)''' is a [[Shinto shrine]] at Māʻalaea Small Boat Harbor in [[Māʻalaea, Hawaii|Māʻalaea]], on the island of [[Maui]], Hawaii. It is dedicated to [[Ebisu (mythology)|Ebisu]], worshipped as a protector of fishermen.<ref name="marker">{{cite web |title=Guardian of Sea-Going People |url=https://www.hmdb.org/m.asp?m=290129 |website=The Historical Marker Database |access-date=2026-10-22}}</ref>
+
+== History ==
+According to oral history recounted by shrine secretary Allan Murayama in 2015, local villagers and Japanese fishermen established the shrine in 1914.<ref name="Loomis">{{cite news |last=Loomis |first=Ilima |title=Neighbors: Upholding the tradition |url=https://www.mauinews.com/opinion/columns/2015/01/neighbors-upholding-the-tradition/ |work=The Maui News |date=2015-01-23 |access-date=2026-10-22}}</ref> The National Register of Historic Places nomination for the nearby Māʻalaea General Store states that the shrine had been built by 1916 by fisherman and boatbuilder Momoye Matsunaga.<ref name="nomination">{{cite report |title=Māʻalaea General Store: National Register of Historic Places Registration Form |url=https://historichawaii.org/wp-content/uploads/Maui_Wailuku_MaalaeaHarborRoad_232_reduced.pdf |access-date=2026-10-22}}</ref>
+
+Sources differ on the reconstruction date. The historic-register nomination dates the shrine's dismantling and rebuilding beside the general store to 1995,<ref name="nomination" /> while local historian Peter T. Young describes the present shrine as a replica completed in 1999.<ref name="Young">{{cite web |last=Young |first=Peter T. |title=Māʻalaea |url=https://imagesofoldhawaii.com/ma%CA%BBalaea/ |website=Images of Old Hawaiʻi |access-date=2026-10-22}}</ref>
+
+== Religious observances ==
+In January 2015, the shrine's community celebrated its centennial with ceremonies led by Daiya Amano of the [[Izumo Taishakyo Mission of Hawaii]]. The gathering included boat blessings, a ceremony at the shrine, and a communal meal.<ref name="Loomis" /> 
+
+== Enshrined deity ==
+The shrine is dedicated to [[Ebisu (mythology)|Ebisu]]. An interpretive panel at the site identifies him as a deity of fishermen and one of the [[Seven Lucky Gods]], and explains that offerings were made to seek safety and prosperity at sea.<ref name="marker" />
+
+== Architecture ==
+The present shrine is described as a replica of the earlier building.<ref name="Young" /> It stands beside the Māʻalaea General Store,<ref name="nomination" /> and its entrance is marked by a red [[torii]] near the [[Maui Ocean Center]].<ref name="Nagata2025">{{cite web
+ |last=Nagata
+ |first=Sachiko
+ |title=ザトウクジラの生態とハワイの海の神秘を知る「マウイ・オーシャン・センター」 ～ハワイの離島へ マウイ島の旅②
+ |url=https://www.risvel.com/column/1340
+ |website=Risvel
+ |date=2025-01-24
+ |language=ja
+ |access-date=2026-10-22
+}}</ref>
+
+== References ==
+{{reflist}}
+
+==See also==
+*[[Overseas Shinto]]
+*[[List of Shinto shrines in the United States]]
+
+[[:Category:Shinto shrines in the United States]]
+[[:Category:Japanese-American culture in Hawaii]]
+[[:Category:Lists of religious buildings and structures in the United States|Shinto shrines]]
+[[:Category:Lists of Shinto shrines|United States]]
+[[:Category:Shinto shrines completed in the 20th century]]

@@ -1,0 +1,77 @@
+{{AfC submission|d|reason|Procedural decline. No improvement since last decline. If you have issues with previous declines the solution is to go to the [[WP:AFCHD]] or speak with previous reviewers. The worst you can do is tendentiously resubmit wasting the time of reviewers and their workflow. Continuing to do so will likely lead to outright rejection. |u=Davide Dal Pos|ns=118|decliner=Sulfurboy|declinets=20261122161134|ts=20261122155212}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=~2026-61515-19|ns=118|decliner=Sulfurboy|declinets=20261122063629|small=yes|ts=20261122032505}} <!-- Do not remove this line! -->
+{{AfC submission|d|nn|u=Davide Dal Pos|ns=118|decliner=Stuartyeates|declinets=20261122011059|small=yes|ts=20261121183855}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=I want to understand the basis for this decline. Every statement in the draft is factual, is supported by a cited published source, and has been checked against that source by me. I disclosed the AI assistance in good faith; nothing in the draft is invented, unsourced or promotional. I used AI becasue it is easier and get things done. 
+
+If there is a problem with the content (a statement that is wrong, unsupported or non-neutral), please point to it and I will fix it. If the objection is only to how the text was first drafted, I would liek to know how I should rewrite it, but I would like that to be stated clearly, together with what else, if anything, stands in the way of acceptance.
+
+On notability, my earlier comment lists the independent coverage. If it is still considered insufficient, please say which sources fall short and why, so the next version can address it. This is an entomological collection. We have the history of this collection. There is no independent verifier of a collection where only 2 people at the time worked. This is not a company. It is kind of amazing the rejection comments! 
+
+Can I have a secnf opinion form AfC Help Desk? [[User:Davide Dal Pos|Davide Dal Pos]] ([[User talk:Davide Dal Pos|talk]]) 15:51, 22 November 2026 (UTC)}}
+
+{{AfC comment|1=We do not allow LLM usage such as you described. Please see [[WP:NOLLM]] [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 06:36, 22 November 2026 (UTC)}}
+
+{{AfC comment|1=I disagree that this subject fails notability. The Enns Entomology Museum was founded in 1874 by C. V. Riley, holds 6–7 million specimens, and is one of the largest university insect collections in the United States. Its coverage is not routine:
+* '''Independent, significant coverage:''' ''Inside Columbia'' (privately owned city magazine; a full feature on the museum and its holdings) and ''Ozarks Farm & Neighbor'' (regional newspaper; detailed coverage of the collection and its NSF digitization project).
+* '''Editorially independent press:''' the ''Columbia Missourian'' is a daily newspaper with a professional editorial staff, not a university publicity outlet, and published a full feature on the museum in November 2026.
+* '''Historical record:''' published accounts from 1957 and 1994 document its founding and growth across 150 years.
+University publications are now cited only for historical facts, not to establish notability. If specific sources are still considered insufficient, please say which, so they can be addressed. As stated, I am the museum's director and have declared this conflict of interest. [[Special:Contributions/~2026-61515-19|~2026-61515-19]] ([[User talk:~2026-61515-19|talk]]) 03:24, 22 November 2026 (UTC)}}
+
+{{AfC comment|1=We need secondary sources not associated with the institution that hosts the collection. [[User:Stuartyeates|Stuartyeates]] ([[User talk:Stuartyeates|talk]]) 01:10, 22 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to help draft the text and format the citations. The AI gathered information from the cited sources; I reviewed the draft and checked each statement against the sources listed. I am the museum's director and have declared my conflict of interest on my user page.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Davide Dal Pos|Davide Dal Pos]] ([[User talk:Davide Dal Pos|talk]]) 18:38, 21 November 2026 (UTC)}}
+
+----
+
+{{Short description|Insect collection of the University of Missouri}}
+{{Draft topics|north-america|stem}}
+{{AfC topic|org}}
+
+{{Infobox museum
+| name            = Enns Entomology Museum
+| established     = 1874
+| location        = Agriculture Building, [[University of Missouri]], [[Columbia, Missouri]], United States
+| type            = [[Entomology|Entomological]] collection
+| collection_size = 6–7 million specimens<ref name="insidecolumbia" /><ref name="ofn2013" />
+| founder         = [[Charles Valentine Riley|Charles V. Riley]]
+| director        = Davide Dal Pos
+| website         = {{URL|https://ennsmuseum.missouri.edu}}
+}}
+
+The '''Enns Entomology Museum''' is the insect collection of the [[University of Missouri]] in [[Columbia, Missouri]], United States. It began in 1874 as a teaching collection assembled by [[Charles Valentine Riley|Charles V. Riley]], and holds between 6 and 7 million specimens of insects, [[arachnid]]s and fossils.<ref name="insidecolumbia" /><ref name="ofn2013" /><ref name="hall1994" /> It is the largest insect collection in Missouri and one of the largest university insect collections in the United States, and is a primary source of specimens from the [[Ozarks|Ozark Plateau]].<ref name="insidecolumbia" /><ref name="ofn2013" />
+
+== History ==
+In April 1874 the university's Board of Curators asked Riley, then Missouri's state entomologist and non-resident professor of entomology, to provide an insect collection for the university by July of that year. Riley prepared the collection from duplicate specimens of his own collection and of the cabinet of the state board of agriculture, and acted as its first curator; the board recorded the "Entomological Cabinet" as completed in December 1874.<ref name="hall1994" /><ref name="insidecolumbia" />
+
+The collection grew substantially under the care of Wilbur R. Enns. In 1941 G. W. Bock donated about 300,000 beetles and E. P. Meiners about 35,000 insects; Enns joined the faculty in 1946, and in 1953 the Board of Curators approved funding for a formal entomological museum built on Riley's collection.<ref name="hall1994" /> Enns also used the collection to identify insects sent in by the public.<ref name="alumnus1957" /> The museum moved with the entomology department into the Agriculture Building in 1960, and after Enns retired in 1978 it was named after him.<ref name="hall1994" />
+
+In 2013 the museum joined a ten-year [[National Science Foundation]] project with twelve other Midwestern institutions to digitize their insect collections.<ref name="ofn2013" /> It celebrated its 150th anniversary in 2024.<ref name="maneater2025" /> In early 2025 the student newspaper ''[[The Maneater]]'' reported that staff departures and budget cuts had left the museum understaffed and had suspended its programs with local schools.<ref name="maneater2025" /> In 2026 Davide Dal Pos became the museum's director.<ref name="missourian2026" />
+
+== Collection ==
+The collection includes pinned, slide-mounted and fluid-preserved material: in 2013 it comprised more than 3,400 drawers of pinned insects, 272,720 vials and 60,000 microscope slides.<ref name="ofn2013" /> Most of the material comes from Missouri and the Ozarks, including aquatic insects of Ozark streams.<ref name="insidecolumbia" /><ref name="ofn2013" /> It also holds specimens of the extinct [[Xerces blue]] butterfly and of the federally endangered [[American burying beetle]].<ref name="insidecolumbia" />
+
+The museum is used by faculty, researchers and students for the identification and confirmation of species, and maintains a public display in the Agriculture Building.<ref name="insidecolumbia" /><ref name="missourian2026" /> Its specimen records are published through the [[Global Biodiversity Information Facility]].<ref name="gbif" />
+
+== References ==
+{{Reflist|refs=
+<ref name="insidecolumbia">{{cite magazine |title=Bugging Out: 5 Unique Species Found at the Enns Entomology Museum |url=https://insidecolumbia.net/life/bugging-out-5-unique-species-found-at-the-enns-entomology-museum |magazine=Inside Columbia |access-date=21 November 2026}}</ref>
+<ref name="ofn2013">{{cite news |title=MU helps create virtual entomology museum |url=https://ozarksfn.com/2013/06/13/mu-helps-create-virtual-entomology-museum/ |work=Ozarks Farm & Neighbor |date=13 June 2013 |access-date=21 November 2026}}</ref>
+<ref name="hall1994">{{cite report |editor-last=Hall |editor-first=Robert D. |title=Entomology at the University of Missouri |series=Special Report 469 |publisher=College of Agriculture, Food and Natural Resources, University of Missouri-Columbia |date=December 1994 |url=https://core.ac.uk/download/62792684.pdf |access-date=21 November 2026}}</ref>
+<ref name="alumnus1957">{{cite magazine |last=Hansbrough |first=Vivian |title=Those Fascinating Insects |magazine=Missouri Alumnus |date=April 1957 |pages=16–17 |url=https://core.ac.uk/download/344664411.pdf |access-date=21 November 2026}}</ref>
+<ref name="maneater2025">{{cite news |last=Jepsen |first=Jae |title=MU bug museum looks toward uncertain future |url=https://themaneater.com/123616/news/the-university-of-missouris-enns-entomology-museum-future-remains-uncertain-amid-staff-changes-and-program-cuts/ |work=The Maneater |date=2 February 2025 |access-date=21 November 2026}}</ref>
+<ref name="missourian2026">{{cite news |title=7 million bugs are housed on the MU campus — a real gift for science |url=https://www.columbiamissourian.com/news/local/7-million-bugs-are-housed-on-the-mu-campus-a-real-gift-for-science/article_c0bc5475-e43d-4af2-8b74-6b38deb0a3e5.html |work=Columbia Missourian |date=16 November 2026 |access-date=21 November 2026}}</ref>
+<ref name="gbif">{{cite web |title=Enns Entomology Museum Collection (EEM) |url=https://doi.org/10.15468/eqzfmb |website=Global Biodiversity Information Facility |access-date=21 November 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://ennsmuseum.missouri.edu}}
+* [https://www.gbif.org/dataset/a6a90206-efc3-4a7c-9449-ea4f9255bc5d Enns Entomology Museum Collection] on GBIF
+
+{{Draft categories|
+[[Category:University of Missouri]]
+[[Category:Natural history museums in Missouri]]
+[[Category:Insect museums]]
+[[Category:Museums in Columbia, Missouri]]
+[[Category:1874 establishments in Missouri]]
+}}

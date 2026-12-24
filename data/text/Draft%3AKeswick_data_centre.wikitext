@@ -1,0 +1,59 @@
+{{AfC submission|d|ai|u=HelsinkiHemisphere|ns=118|decliner=ClaudineChionh|declinets=20261110100644|ts=20261029152226}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Thank you for your transparency. Using AI to draft article text is [[WP:NOLLM|prohibited]] – there would have been a link to this guideline in the Article Wizard. If you can [[WP:SHARESESSION|share a public link to your Claude session]], that will help us see how extensively it was used in the writing of this draft. —[[User:ClaudineChionh|ClaudineChionh]] <small>([[Wikipedia:Editors' pronouns|''she/her'']] · [[User talk:ClaudineChionh|talk]] · [[Special:EmailUser/ClaudineChionh|email]])</small> 10:06, 10 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (an AI assistant) to help find news sources, draft the article text and format the citations. I then checked each statement against the cited sources myself, corrected the citation titles to match the original articles, and removed anything I couldn’t verify. I also have a conflict of interest, declared on the draft: I submitted a letter of support for the planning application. I’m happy to share the relevant part of the AI conversation, or make any changes reviewers request.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:HelsinkiHemisphere|HelsinkiHemisphere]] ([[User talk:HelsinkiHemisphere|talk]]) 15:22, 29 October 2026 (UTC)}}
+
+{{AfC comment|1=HelsinkiHemisphere <!--Comment automatically added by the Article Wizard--> [[User:HelsinkiHemisphere|HelsinkiHemisphere]] ([[User talk:HelsinkiHemisphere|talk]]) 15:19, 29 October 2026 (UTC)}}
+
+----
+
+{{Short description|Proposed data centre near Norwich}}
+{{Draft topics|northern-europe|stem}}
+{{AfC topic|geo}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Use British English|date=October 2026}}
+{{Use dmy dates|date=October 2026}}
+{{Infobox building
+| name             = Keswick data centre
+| alternate_names  = Norwich Apex Data Centre
+| location_town    = [[Keswick, South Norfolk|Keswick]], [[Norfolk]]
+| location_country = United Kingdom
+| status           = Proposed
+| developer        = Norwich Apex Ltd
+| cost             = £3&nbsp;billion (developer's estimate)
+| floor_area       = {{cvt|25000|m2|sqft|-3}}
+}}
+
+The '''Keswick data centre''' is a proposed 150-megawatt [[data centre]] on land off Ipswich Road at [[Keswick, South Norfolk|Keswick]], on the southern edge of [[Norwich]], England. It is being promoted by Norwich Apex Ltd and would be built within the Apex Business Park, opposite a [[Tesco]] superstore.<ref name="silicon">{{cite web |last=Broersma |first=Matthew |title=Norfolk Residents Fight Local Data Centre Plans |url=https://www.silicon.co.uk/cloud/datacenter/norfolk-data-centre-630645 |website=Silicon UK |date=14 July 2026 |access-date=29 October 2026}}</ref> A planning application (reference 2026/2957) was submitted to [[South Norfolk|South Norfolk Council]] in October 2026.<ref name="portal"><!-- REPLACE url and title with the actual 2026/2957 application page -->{{cite web |title=Planning application 2026/2957 |url=https://www.southnorfolkandbroadland.gov.uk/planning/planning-applications/find-planning-application |publisher=South Norfolk Council |access-date=29 October 2026}}</ref> The proposal has attracted significant local opposition, including a petition signed by more than 12,000 people.<ref name="itv">{{cite web |title=Jake Humphrey joins campaigners against 'mega data centre' on the outskirts of Norwich |url=https://www.itv.com/news/anglia/2026-08-21/jake-humphrey-joins-campaigners-against-mega-data-centre |publisher=ITV News Anglia |date=21 August 2026 |access-date=29 October 2026}}</ref>
+
+== History ==
+The site forms part of a 32-acre business park off Ipswich Road and the [[B1113 road|B1113]], south of Norwich.<ref name="silicon" /><ref name="parish">{{cite web |title=Parish Council expresses serious concerns ahead of expected Apex Data Centre planning application |url=https://keswick-intwoodpc.norfolkparishes.gov.uk/wp-content/uploads/2026/09/Press-Statement.pdf |publisher=Keswick and Intwood Parish Council |date=August 2026 |access-date=29 October 2026}}</ref> Planning permission had previously been granted for industrial, warehouse and office use on the land, and construction of the wider business park had begun by August 2026.<ref name="itv" /> The site lies about 650 metres from [[Marston Marshes]], a protected wildlife area in the [[River Yare]] valley.<ref name="thenews">{{cite web |title=Why 5,000 people are fighting Norwich data centre? |url=https://www.thenews.com.pk/latest/1408556-why-5000-people-are-fighting-norwich-data-centre |website=The News International |access-date=29 October 2026}}</ref>
+
+== Design ==
+The developer proposes a 150&nbsp;MW facility operating 24 hours a day, with a two-storey building of around 25,000 square metres.<ref name="itv" /> Norwich Apex has said the project would represent an investment of around £3&nbsp;billion and create 100 to 150 jobs, including IT technicians, engineers and logistics staff.<ref name="itv" /><ref name="thenews" />
+
+Early plans described a closed-loop water cooling system.<ref name="silicon" /> Later reporting stated that the developer planned to use air cooling, with water needed only for staff facilities and none drawn from local rivers or marshes.<ref name="resultsense">{{cite web |title=Keswick data centre plan near Norwich draws noise and wildlife fears |url=https://www.resultsense.com/news/2026-10-09-keswick-data-centre-norwich-noise-wildlife/ |website=Resultsense |date=9 October 2026 |access-date=29 October 2026}}</ref> The developer's own assessments identified the potential for "very high levels of noise", mainly from 72 rooftop chiller units, but its spokesperson said the design would keep operational noise at nearby homes in line with existing background levels.<ref name="resultsense" /> Power would be drawn from the Norwich substation near the [[A47 road|A47]].<ref name="itv" />
+
+== Planning application ==
+A formal planning application was validated by South Norfolk Council on 2 October 2026, with public consultation on the application running until 6 November 2026.<ref name="portal" /> As of October 2026, no decision had been made.<ref name="resultsense" />
+
+== Response to the project ==
+The developer has argued that the site already has planning consent for business use, and that landscaping, planting and the cooling design would limit its impact on the surrounding area.<ref name="itv" /><ref name="resultsense" /> The government classes data centres as [[critical national infrastructure]].<ref name="thenews" />
+
+A petition against the plans had gathered nearly 5,000 signatures by July 2026<ref name="silicon" /> and more than 12,000 by August 2026.<ref name="itv" /> Concerns raised by residents include noise, electricity and water use, heat, diesel backup generators, and the effect on Marston Marshes.<ref name="itv" /><ref name="resultsense" />
+
+Broadcaster [[Jake Humphrey]], a local resident, joined campaigners, describing it as "the wrong development in the wrong place and the wrong size".<ref name="itv" /> Keswick and Intwood Parish Council raised concerns about noise, residential amenity, landscape impact, ecology, energy demand, heat and construction traffic, while acknowledging possible benefits such as investment and employment.<ref name="parish" /> Daniel Elmer, leader of South Norfolk Council and the area's county councillor, said the development was "just too damned big for the site" and that he would formally object.<ref name="resultsense" />
+
+[[Clive Lewis (politician)|Clive Lewis]], the Labour MP for [[Norwich South (UK Parliament constituency)|Norwich South]], did not oppose data centres in principle but set out four tests for the scheme, covering public reporting of water and energy use, a planning decision that weighs grounds for refusal, transparency about operators and funders, and lasting community benefits.<ref name="lewis">{{cite web |last=Lewis |first=Clive |author-link=Clive Lewis (politician) |title=Statement: Proposed Data Centre in South Norfolk |url=https://www.clivelewis.org/uncategorised/news-and-updates/2026/07/22/statement-proposed-data-centre-in-south-norfolk/ |date=22 July 2026 |access-date=29 October 2026}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+
+{{Draft categories|
+[[Category:Proposed buildings and structures in England]]
+[[Category:Data centres in the United Kingdom]]
+[[Category:South Norfolk]]
+}}

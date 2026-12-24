@@ -1,0 +1,191 @@
+{{AfC submission|d|ai|u=Driss at Triol|ns=118|decliner=ChrysGalley|declinets=20261120124306|reason2=corp|ts=20261120123825}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Four issues here: AI usage of this sort is banned, see [[WP:NOLLM]], [[WP:NCORP]] is not demonstrated via reliable sources, in particular corporate depth, and in part that is due to not referencing in the citations in a way that can be checked. Finally it's promotional in tone, this is what the company wants us to know about them rather than being a concise summary of reliable sources. In other words [[WP:BACKWARDS]]. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 12:43, 20 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The text was drafted with the help of an AI assistant from company materials (website, brochures) and reviewed by me and the company. Claude (Anthropic) was then used to convert the Word document into wikitext formatting (infobox, headings, lists); the wording was not changed in that step. I am a paid editor employed by Triol (disclosed on my user page).</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Driss at Triol|Driss at Triol]] ([[User talk:Driss at Triol|talk]]) 12:38, 20 November 2026 (UTC)}}
+
+----
+
+{{Short description|Power electronics manufacturer}}
+{{Draft topics|business-and-economics|technology}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = Triol Corporation Group
+| type = Private group of companies
+| industry = Power electronics, Artificial lift, Industrial automation
+| founded = 1993
+| founder = Dmitry Khachaturov
+| area_served = Worldwide
+| products = Variable frequency drives, Variable speed drives for oil production, downhole telemetry systems, linear electric submersible pumps, monitoring software
+| num_employees = 501-1000
+| subsid = Triol DWC LLC<br />Triol Trading LLC<br />Triol-Poland Sp. z o.o.<br />Triol Colombia SAS
+| website = {{URL|triolcorp.com}}
+}}
+
+'''Triol Corporation Group''' ('''Triol Group''', '''Triol''') is an international group of companies that develops and manufactures power electronics and motor control equipment for the oil and gas industry and other industrial sectors. Its products include low- and medium-voltage variable frequency drives, variable speed drives for oil and gas production, downhole telemetry systems, linear electric submersible pumps and remote monitoring software.
+
+The group is made up of independent legal entities linked by a common business and the shared Triol brand, and has no single parent company. Its largest members are Triol Trading LLC in Houston, Texas, Triol DWC-LLC in Dubai and Triol-Poland Sp. z o.o. in Ostrówek, Poland. The group’s main office is in Houston, and its main production site and research and development centre are in Poland. In the United States its oil production drives have carried UL certification since 2017, and it operates a sales and service centre in Midland, Texas.
+
+Triol was founded in 1993 by Dmitry Khachaturov. According to the company, its equipment has been used in more than 6,000 projects. Triol develops, manufactures, commissions and services its products itself. The company’s slogan is “Outsmart limits. Outperform expectations.”
+
+== Mission and values ==
+Triol states its mission as building “intelligent, resilient systems that turn industrial pressure into performance” through disciplined engineering and partnership with customers, and its vision as “to redefine what’s possible” in its industry. The company has set a target of developing ten of its products into world-leading solutions within five years.
+
+The company describes its approach as engineering-driven rather than catalogue-driven: products are developed from problems encountered in the field rather than adapted from standard designs; customer support is organised around monitoring, training and fast recovery rather than repair after failure; and equipment is assessed by its total cost of ownership over its service life rather than by purchase price.
+
+Triol’s corporate profile lists nine values:
+
+* '''Customer ownership''' – taking responsibility for customers’ operating results and conditions.
+* '''Problem solving under pressure''' – identifying problems early and eliminating their root causes.
+* '''Adaptability''' – adjusting to changes in technology and operating conditions.
+* '''Integrity''' – direct communication and accountability for decisions.
+* '''Resilience''' – maintaining performance under tight deadlines and growing complexity.
+* '''Anticipation''' – identifying and addressing risks before they materialise.
+* '''Teaming and belonging''' – mutual support and open sharing of knowledge.
+* '''Thoroughness''' – attention to detail and solving problems at their source.
+* '''Transparency''' – open communication and early disclosure of problems.
+
+== History ==
+Triol was founded in June 1993 in Kharkiv by Dmitry Khachaturov and partners, a group of engineers specialising in electric drives. By 1997 Khachaturov had bought out his partners and become the company’s sole owner. The company began serial production of its first variable-frequency drive, the AT01, in 1996. In 2001 it entered the market for oil production equipment with the AK03 variable speed drive for electric submersible pumps, and during the 2000s artificial lift equipment became its principal business.
+
+In 2012 Triol began selling on international markets, introducing the AK06 oil production drive, the TM01 downhole telemetry system, the AT24 low-voltage drive and the AT27 multilevel medium-voltage drive. Its first downhole telemetry system, delivered that year, measured temperature, pressure and vibration at depths of up to 3,000 m.
+
+In 2017 the company opened offices in Houston, Texas, and Dubai, United Arab Emirates, and the AK06 received UL certification for the North American market. The Houston office became the company’s base for supplying drives for electric submersible pumps, sucker rod pumps and progressive cavity pumps to oilfield service and oil companies in North America. Series production of the EP01 linear electric submersible pump began in 2019, and in 2021 Triol introduced the AT24 MP drive for mining excavators.
+
+Following Russia’s full-scale invasion of Ukraine in February 2022, Triol withdrew from the Russian market. According to the company, it stopped doing business in Russia immediately after the invasion began and completed its legal withdrawal in October 2023. Russian companies that had traded under the Triol name were liquidated in 2023.
+
+In 2022 Triol opened its production in Poland; within months it started manufacturing and shipments to customers. In March 2022 it registered Triol-Poland Sp. z o.o., and later that year opened a manufacturing plant in Ostrówek, which became its principal production site and research and development centre, combining a design office, electronics production, assembly and testing. The first product manufactured there was the E-Cabinet, an integrated drive system for electric submersible pumps on offshore platforms.
+
+In 2024 Triol renewed its UL certification and opened offices in Bogotá, Colombia, and Jakarta, Indonesia. In 2025 it opened a second plant in Poland and offices in Mexico City and Alexandria, Egypt. The same year Triol Trading LLC applied to register the TRIOL trademark in the United States. A third Polish plant is under construction, and the company has opened a showroom in Midland, Texas. Products introduced in 2026 include the EP02 linear pump, the AT24 UB AquaSync and SolarSync drives, the AT27 UL series, the TM02 downhole system and the Triol Cloud Control platform.
+
+== Solutions ==
+Triol supplies complete systems, from surface drives to downhole sensors, grouped into four lines:
+
+* '''Artificial lift systems''' – controllers for electric submersible pumps (ESP), sucker rod pumps (SRP) and progressive cavity pumps (PCP), and linear submersible pumps.
+* '''Power and drive systems''' – low- and medium-voltage frequency drives and harmonic filters.
+* '''Motion control systems''' – drives for cranes, excavators and conveyors.
+* '''Monitoring and telemetry''' – downhole measuring systems and the Triol Cloud Control platform.
+
+According to the company, its product development is driven primarily by the requirements of oilfield service companies, including SLB, Baker Hughes, Halliburton, Liberty Lift, ChampionX, Weatherford and Lufkin, and of oil companies such as Chevron, Occidental Petroleum and Eni. It is also shaped by the requirements of manufacturers of complex equipment, including LG, Torishima, Voith and VEM.
+
+The equipment is used in oil and gas, mining, cement, water and wastewater, marine and offshore operations, and manufacturing and industrial automation.
+
+== Manufacturing and engineering ==
+Triol carries out research and development, electronics and software design, manufacturing, testing, supply, commissioning and service itself. Engineering, production and service are organised around product lines, and customers receive a whole system from a single supplier under a single warranty.
+
+=== Production in Poland ===
+The company’s principal manufacturing site and research and development centre is located at ul. Fabryczna 59 in Ostrówek, Masovian Voivodeship. The site houses the design office, electronics production, assembly and test areas. A second plant opened in 2025, and a third is under construction. Production in Poland has been organised around European manufacturing standards and process automation since it began in 2022.
+
+Triol manufactures the components that determine how its systems perform in the field, including electronic control modules, power units, metalwork, enclosures and cabinets. Its control software and controllers, including the UMKA series used across its drives, are developed in-house. For downhole equipment such as linear pumps, the company operates its own service workshop.
+
+=== Testing, safety and quality ===
+Products are tested at the factory before shipment, and integrated systems such as the E-Cabinet are delivered fully assembled and tested in a single enclosure, ready for connection on site. Equipment for North America is certified to UL standards, and AK06 drives and E-Cabinets can be supplied certified to SIL 3 under IEC 61508. The company provides technical support around the clock.
+
+=== Lean and fast ===
+Triol applies lean manufacturing principles, using only the materials, time and energy a product requires. According to the company, a complex system can be taken from initial specification to delivery in about 120 days, and its equipment carries warranties of one to five years.
+
+== Products ==
+Triol’s products fall into six main families; detailed specifications are published on the company’s website.
+
+AK06 is a family of variable speed drives for oil production. The drives control the motors of electric submersible pumps and surface pumps, adjusting pump speed to well conditions and protecting the equipment from overloads and power disturbances.
+
+AT24 is a family of low-voltage frequency drives that regulate the speed of electric motors in pumps, fans, compressors, conveyors, cranes and mining excavators. Specialised versions control sucker rod and progressive cavity pumps in oil wells, water supply systems and pumps powered by solar panels.
+
+AT27 is a family of medium-voltage frequency drives for large motors with a power of up to 10 MW, used in oil and gas, mining, cement, water and other heavy industries. A regenerative version returns braking energy to the grid.
+
+E-Cabinet is a self-contained drive station for electric submersible pumps that combines transformers and a drive in a single enclosure, designed for offshore platforms and other confined or harsh sites.
+
+TM01 and TM02 are downhole measuring systems that monitor pressure, temperature and vibration in oil wells and transmit the data to the surface, allowing operators to optimize production and detect equipment problems early.
+
+EP01 and EP02 are linear electric submersible pumps: plunger pumps driven by a downhole linear motor, used to lift oil from low-rate wells and wells that are difficult for conventional pumps, such as deviated, horizontal or high-gas wells.
+
+The company also produces the PF01 passive harmonic filter, which improves power quality in industrial electrical networks, and the Triol Cloud Control platform for remote monitoring and control of drives, pumps and wells.
+
+== How Triol competes ==
+Triol competes with larger suppliers of drives and artificial lift equipment primarily through its own technology, customisation and project support rather than price. The company’s approach rests on the following elements:
+
+* '''Own technology'''. Triol develops its control algorithms, controllers and complete systems in-house. Dmitriy Khachaturov is named as the inventor on a United States patent for a linear electric submersible pump unit, granted in 2021.
+* '''Customer requirements'''. Product development follows the specifications of the oilfield service companies, oil companies and equipment manufacturers that use the products, and engineers work directly with customers’ field teams.
+* '''Project completion'''. The company undertakes complex, multi-party implementations in which results also depend on other suppliers, site conditions and the well itself, and continues working on them until the system meets the agreed performance.
+* '''In-house critical components'''. Manufacturing the key elements of its systems allows the company to control their quality and lead times.
+* '''Integration of departments'''. Research and development, production, sales and service work in direct contact, so field feedback is incorporated into product updates.
+
+== Energy efficiency and environmental impact ==
+Triol states that sustainability “starts at the design table”. Most of its products are intended to match the energy supplied to a process to the energy the process requires.
+
+* '''Variable speed control'''. Pumps, fans and compressors running at the speed the process requires use less energy than motors throttled by valves or dampers; under the affinity laws, reducing the flow of a centrifugal pump by one fifth roughly halves the power required.
+* '''High-efficiency and regenerative drives'''. The AT27 ED medium-voltage drive has a stated system efficiency above 97%, and the AT27 ED-RG returns braking energy to the grid instead of dissipating it as heat.
+* '''Power quality'''. Harmonic filtering in line with IEEE 519 reduces losses and extends the service life of transformers, motors and cables.
+* '''Solar pumping'''. The AT24 UB SolarSync runs pumps from solar panels, the grid or both, with maximum power point tracking efficiency of up to 99.8%, allowing water pumping without diesel generators.
+* '''Remote monitoring'''. Downhole telemetry and the Triol Cloud Control platform allow operators to detect problems early and adjust equipment remotely, reducing breakdowns and site visits.
+
+In its own production, the company applies lean principles to reduce material and energy waste. Its sustainability statement says that its responsibility “doesn’t end with delivery – it begins there”.
+
+== People ==
+Triol employed about 650 people worldwide in 2026. The company develops much of its workforce internally.
+
+=== Training and development ===
+Triol runs in-house schools for engineers, production staff, sales specialists and managers, and has held two “Schools of Professionals” in Poland to train new specialists for its plant. Internal trainers prepare employees for their roles, and dedicated courses train managers and mentors. Employees are offered language courses.
+
+=== Working conditions ===
+The company uses flexible working hours and offers employees loans towards buying a home.
+
+=== Community, schools and universities ===
+Triol supports vocational schools and children’s initiatives in the communities around its Polish sites. It cooperates with the Warsaw University of Technology: electrical engineering students visit the Ostrówek plant on open days organised with the university’s careers service, tour its research and development and production departments, and are presented with internship and employment opportunities.
+
+== Industry presence ==
+Triol exhibits at international energy and industry trade shows; only in 2026 it took part in shows in Cairo, Veracruz, Stavanger, Dubai (including WETEX), Riyadh, Abu Dhabi, Cartagena and Beijing.
+
+The company publishes technical articles and case studies, has run webinars on its technologies since at least 2017, trains customers’ personnel – and maintains LinkedIn and YouTube channels.
+
+Products developed by Triol include the linear electric submersible pump as an alternative lift method for low-rate and difficult wells, medium-voltage drives with an integrated transformer that removes the need for external transformer equipment, and a monitoring platform that also connects equipment from other manufacturers.
+
+== International presence ==
+=== Group structure ===
+Triol is an association of independent legal entities linked by a common business and the shared Triol brand. The companies of the group take part in the development, manufacture and marketing of its products while remaining legally and organisationally independent, and the group has no single parent company. Its largest members are Triol DWC-LLC, registered in the Dubai World Central free zone; Triol Trading LLC, with its main office in Houston, Texas; and Triol-Poland Sp. z o.o., with its main office in Ostrówek, east of Warsaw. Other members include Triol Colombia SAS, Triol Egypt, Jiangyin Triol Industrial Equipment Co., Ltd.
+
+=== United States ===
+Triol has operated in the United States since 2017, when it opened an office in Houston and its AK06 drives received UL certification. Its US business is conducted by Triol Trading LLC, which imports and distributes the group’s equipment and in 2025 applied to register the TRIOL trademark in the United States. The company also has a sales and service centre in Midland, Texas, in the Permian Basin, which works with oilfield service companies, equipment manufacturers, engineering contractors and dealers.
+
+Product lines built for the North American market include the UL-certified AK06 CD-UL drives and AT27 ED-UL medium-voltage drives, and the E-Cabinet NEMA 3R outdoor drive station. According to the company, by 2026 more than 310 AK06 drives, 45 TM01 downhole systems and 44 EP01 linear pumps had been installed in the United States. Its product development follows the requirements of US oilfield service companies, including SLB, Baker Hughes, Halliburton, Liberty Lift, ChampionX, Weatherford and Lufkin, and of US oil companies such as Chevron and Occidental Petroleum.
+
+=== Other regions ===
+* '''Europe''' – main production sites and research and development centre in Poland.
+* '''Latin America''' – sales and service centres in Colombia and Brazil.
+* '''Middle East and Africa''' – offices in the United Arab Emirates and Egypt.
+* '''Asia''' – offices in Indonesia and China.
+
+The company is expanding its operations in Oman, Egypt, Mexico and Indonesia.
+
+== See also ==
+* [[Variable frequency drive]]
+* [[Electric submersible pump]]
+
+== References ==
+* “About Triol”. Triol Corporation. https://triolcorp.com/en/about-us. Retrieved 2026-10-29.
+* “Industrial Equipment – Triol Corporation”. Triol Corporation. https://triolcorp.com/en. Retrieved 2026-10-29.
+* “Variable Speed Drives for Artificial Lift – AK06”. Triol Corporation. https://triolcorp.com/en/product-family/oil-production-variable-speed-drive-ak06. Retrieved 2026-10-29.
+* “Integrated ESP Drive Systems – E-Cabinet”. Triol Corporation. https://triolcorp.com/en/product-family/low-voltage-drive-e-cabinet. Retrieved 2026-10-29.
+* “Outsmart limits. Outperform expectations: company profile”. Triol Corporation, 2026. (brochure)
+* “Open Day: Meet with Triol Poland, an employer in the power electronics industry”. Warsaw University of Technology Careers Service, 2024-05-24. https://bk.pw.edu.pl/events/details/9590. Retrieved 2026-10-29.
+* “Triol Poland Sp. z o.o. – employer profile”. Pracuj.pl. https://pracodawcy.pracuj.pl/company/1074103743 (in Polish). Retrieved 2026-10-29.
+* “Triol-Poland Spółka z ograniczoną odpowiedzialnością (KRS 0000961030)”. BizRaport. https://www.bizraport.pl/krs/0000961030/triol-poland-spolka-z-ograniczona-odpowiedzialnoscia (in Polish). Retrieved 2026-10-29.
+* “Triol Cloud Control (TCC): Monitor and Control Any Equipment”. Triol Corporation. https://triolcorp.com/en/news-and-insights/ocqebxxltkkqndubisernh3i. Retrieved 2026-10-29.
+* “EP02 Linear ESP”. Triol Corporation. https://triolcorp.com/en/product-family/linear-electrical-submersible-pump-ep02. Retrieved 2026-10-29.
+* “EP01 and EP02 Service Work Shop”. Triol Corporation. (brochure)
+* “Safety integrity level 3 (SIL3) in AK06 and E-Cabinet”. Triol Corporation. (brochure)
+* “AK06 ID line: technical catalog”. Triol Corporation. (brochure)
+* “Sustainability”. Triol Corporation. https://triolcorp.com/en/sustainability. Retrieved 2026-10-29.
+* “Low Voltage Variable Frequency Drives – AT24 UB Family”. Triol Corporation. https://triolcorp.com/en/product-family/low-voltage-industrial-drive-at24. Retrieved 2026-10-29.
+* “Low voltage industrial drive AT24”. Triol Corporation. https://triolcorp.com/en/product-family/low-voltage-vfd-at24. Retrieved 2026-10-29.
+* “Sucker Rod & PCP Variable Speed Drives – AT24”. Triol Corporation. https://triolcorp.com/en/product-family/low-voltage-drive-for-srp-and-pcp-at24. Retrieved 2026-10-29.
+* “Medium Voltage Variable Frequency Drives – AT27”. Triol Corporation. https://triolcorp.com/en/product-family/medium-voltage-vfd-at27. Retrieved 2026-10-29.
+* “Downhole Monitoring Systems – TM01 & TM02”. Triol Corporation. https://triolcorp.com/en/product-family/downhole-measuring-system-tm01-tm02. Retrieved 2026-10-29.
+* “US 10934819 B2: Linear electric submersible pump unit”. United States Patent and Trademark Office, 2021-03-02. https://patents.google.com/patent/US10934819B2. Retrieved 2026-10-29.
+* “Triol Corporation”. LinkedIn. https://www.linkedin.com/company/triolglobal. Retrieved 2026-10-29.
+* “Practical Training on AK06 UD at Türkiye Petrolleri A.O.”. Triol Corporation. https://triolcorp.com/en/news-and-insights/c995jlswoyem3b0lyymr7niz. Retrieved 2026-10-29.
+* “Dmitry Khachaturov – President, Triol Corporation”. LinkedIn. https://www.linkedin.com/in/dmitry-khachaturov-174aa1a0/. Retrieved 2026-10-29.
+* “Contacts”. Triol Corporation (US). https://triolcorp.us/contacts. Retrieved 2026-10-29.
+* “Triol”. Automa.net. https://automa.net/es/compania/triol. Retrieved 2026-10-29.
+* “Triol DWC LLC”. ImportGenius. https://www.importgenius.com/suppliers/triol-dwc-llc. Retrieved 2026-10-29.

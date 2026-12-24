@@ -1,0 +1,44 @@
+{{Short description|Croatian multimedia artist}}
+{{Draft topics|biography|visual-arts|southern-europe}}
+{{AfC topic|blp}}
+{{AfC submission|||ts=20261006101051|u=~2026-53902-28|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used the google AI to ask if the person is eligible and to give me a rough bio draft of him. He then turned it into a code which i copy pasted</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-53902-28|~2026-53902-28]] ([[User talk:~2026-53902-28|talk]]) 10:10, 6 October 2026 (UTC)}}
+{{AfC comment|1=Update: Since the original submission, I have rewritten this draft and checked every statement against the cited independent sources; AI tools were used only to help with wording. My conflict of interest is disclosed on the talk page. [[User:Sans39|Sans39]] ([[User talk:Sans39|talk]]) 16:13, 12 October 2026 (UTC)}}
+{{Infobox artist
+| name        = Siniša Koprivnjak
+| nationality = Croatian
+| field       = Digital art, generative art, 3D animation, sound
+| website     = {{URL|sinisakoprivnjak.com}}
+}}
+
+'''Siniša Koprivnjak''' is a Croatian multimedia artist based in [[Zagreb]]. His work spans digital and generative art, 3D animation, video, photography and sound.<ref name="tportal" /> He received coverage in the Croatian press in 2024 and 2025 for two projects that sent his artwork into the stratosphere and to the Moon.<ref name="tportal" /><ref name="24sata-mar" />
+
+== Background ==
+Koprivnjak started playing the electric guitar at the age of twelve. Music led him to sound production, and later to film, photography and graphic design, before he moved into 3D animation and generative art.<ref name="jutarnji" /> He has talked about his work in television interviews on [[HRT 4]] in 2024 and on [[Nova TV (Croatia)|Nova TV]] in 2025.<ref name="hrt4" /><ref name="novatv" />
+
+== Work ==
+=== ''Watchers'' (2024) ===
+In May 2024 his work ''Watchers'' was carried by a stratospheric balloon to an altitude of about 35 kilometres. Several Croatian outlets described it as the first Croatian artwork displayed at the edge of space.<ref name="tportal" /><ref name="story" /><ref name="hello" /><ref name="wish" />
+
+=== Blue Ghost Mission 1 (2025) ===
+In January 2025 one of his works was launched to the Moon on [[Blue Ghost Mission 1]], a lunar lander mission by [[Firefly Aerospace]] under NASA's [[Commercial Lunar Payload Services]] programme, launched on a SpaceX [[Falcon 9]] rocket. The work was recorded on a ceramic nanofiche, together with works by other independent artists, carried on the lander.<ref name="jutarnji" /><ref name="24sata-jan" /> The lander touched down on the lunar surface in March 2025.<ref name="24sata-mar" /><ref name="novatv" /> ''Jutarnji list'' reported that he was the only Croatian whose work was included in the mission.<ref name="jutarnji" /><ref name="blic" />
+
+=== Digital art platforms and exhibitions ===
+He was selected for the Launchpad programme of [[MakersPlace]], a digital art platform based in San Francisco. One of his works was shown on a screen in [[Times Square]], New York, during [[New York Fashion Week]].<ref name="tportal" />
+
+== References ==
+{{reflist|refs=
+<ref name="jutarnji">{{cite news |title=Ovo je Siniša, jedini Hrvat kojeg je Elon Musk odabrao za misiju na Mjesec: 'Moj rad poslao je raketom, evo kako je sve počelo...' |trans-title=This is Siniša, the only Croatian chosen for the mission to the Moon: 'My work was sent by rocket' |url=https://www.jutarnji.hr/vijesti/zagreb/ovo-je-sinisa-jedini-hrvat-kojeg-je-elon-musk-odabrao-za-misiju-na-mjesec-moj-rad-poslao-je-raketom-evo-kako-je-sve-pocelo-15544412 |work=[[Jutarnji list]] |date=19 January 2025 |language=hr}}</ref>
+<ref name="24sata-jan">{{cite news |last=Šaponja |first=Antonela |title=Hrvatu će umjetnina završiti u muzeju na Mjesecu: 'Bit će tamo 300.000 godina, nevjerojatno' |trans-title=A Croatian's artwork will end up in a museum on the Moon |url=https://www.24sata.hr/news/hrvatu-ce-umjetnina-zavrsiti-u-muzeju-na-mjesecu-bit-ce-tamo-300-000-godina-nevjerojatno-1011849 |work=[[24sata (Croatia)|24sata]] |date=18 January 2025 |language=hr}}</ref>
+<ref name="24sata-mar">{{cite news |last=Šaponja |first=Antonela |title=Zagrebačkom umjetniku slika završila na Mjesecu: 'Kada je lander sletio, obuzeo me plač' |trans-title=Zagreb artist's picture ends up on the Moon: 'When the lander touched down, I cried' |url=https://www.24sata.hr/tech/video-zagrebackom-umjetniku-slika-zavrsila-na-mjesecu-kada-je-lander-sletio-obuzeo-me-plac-1036779 |work=[[24sata (Croatia)|24sata]] |date=6 March 2025 |language=hr}}</ref>
+<ref name="blic">{{cite news |title=Hrvatski umetnik Siniša Koprivnjak postao prvi koji je poslao svoje delo na Mesec uz pomoć NASA-e i SpaceX-a |trans-title=Croatian artist Siniša Koprivnjak sends his work to the Moon |url=https://www.blic.rs/slobodno-vreme/hrvatski-umetnik-sinisa-koprivnjak-postao-prvi-koji-je-poslao-svoje-delo-na-mesec-uz/gp2gtv8 |work=[[Blic]] |date=20 January 2025 |language=sr}}</ref>
+<ref name="tportal">{{cite news |title=Multimedijalni umjetnik Siniša Koprivnjak svoj rad 'Watchers' izložio na 35 tisuća metara |trans-title=Multimedia artist Siniša Koprivnjak exhibits his work 'Watchers' at 35,000 metres |url=https://www.tportal.hr/kultura/clanak/multimedijalni-umjetnik-sinisa-koprivnjak-svoj-rad-watchers-izlozio-na-35-tisuca-metara-20240517 |work=[[tportal.hr]] |date=17 May 2024 |language=hr}}</ref>
+<ref name="story">{{cite news |title=Prva hrvatska umjetnost postavljena na rubu svemira: Siniša Koprivnjak svoj rad izložio na 35 tisuća metara |trans-title=First Croatian art placed at the edge of space |url=https://story.hr/storybook/culture/a373064/sinisa-koprivnjak-svoj-rad-izlozio-na-35-tisuca-metara.html |work=Story.hr |date=17 May 2024 |language=hr}}</ref>
+<ref name="hello">{{cite news |title=Prva hrvatska umjetnost postavljena na rubu svemira! |trans-title=First Croatian art placed at the edge of space! |url=https://hellomagazin.hr/culture-club/izlozbe/prva-hrvatska-umjetnost-postavljena-na-rubu-svemira/ |work=Hello! magazin |date=17 May 2024 |language=hr}}</ref>
+<ref name="wish">{{cite news |title=Siniša Koprivnjak svoj rad "Watchers" izložio na 35 tisuća metara |trans-title=Siniša Koprivnjak exhibits his work "Watchers" at 35,000 metres |url=https://www.wish.hr/sinisa-koprivnjak-svoj-rad-watchers-izlozio-na-35-tisuca-metara/ |work=Wish.hr |language=hr}}</ref>
+<ref name="hrt4">{{cite AV media |title=Interview with Siniša Koprivnjak |url=https://www.youtube.com/watch?v=jSAszagoxyk |publisher=[[Croatian Radiotelevision]] ([[HRT 4]]) |date=August 2024 |language=hr}}</ref>
+<ref name="novatv">{{cite AV media |title=Interview with Siniša Koprivnjak |url=https://www.youtube.com/watch?v=M5vRZbAsxak |publisher=[[Nova TV (Croatia)|Nova TV]] |date=March 2025 |language=hr}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://sinisakoprivnjak.com}}

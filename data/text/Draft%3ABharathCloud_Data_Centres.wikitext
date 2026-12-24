@@ -1,0 +1,27 @@
+{{AfC submission|d|corp|u=Srinidhi Cheera23|ns=118|decliner=A412|declinets=20261025200501|ts=20261022050630}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Srinidhi Cheera23|ns=118|decliner=Sulfurboy|declinets=20261021062421|small=yes|ts=20261021055404}} <!-- Do not remove this line! -->
+{{AfC submission|d|ns|u=Srinidhi Cheera23|ns=118|decliner=Balabush|declinets=20261021050509|small=yes|ts=20261021045249}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Added sources are insufficiently [[WP:ORGIND|intellectually independent]] from company press releases. ~ [[User:A412|<span style="color: #CC5500;">A412</span>]] <sup>[[User talk:A412|talk!]]</sup> 20:05, 25 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (an AI chatbot) to help draft the text from the company's public website and from news articles. I reviewed the text and verified the citations myself.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Srinidhi Cheera23|Srinidhi Cheera23]] ([[User talk:Srinidhi Cheera23|talk]]) 05:06, 22 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (an AI chatbot) to draft the introductory paragraph from the company's public website. I reviewed and edited the text myself.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Srinidhi Cheera23|Srinidhi Cheera23]] ([[User talk:Srinidhi Cheera23|talk]]) 05:54, 21 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Srinidhi Cheera23|Srinidhi Cheera23]] ([[User talk:Srinidhi Cheera23|talk]]) 04:48, 21 October 2026 (UTC)}}
+
+----
+{{Short description|Indian cloud computing company}}
+{{Draft topics|computing|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+'''BharathCloud''' is an Indian cloud computing company. It offers public, private and community cloud services, managed services and cloud migration.<ref name="company">{{cite web |title=Bharath Cloud |url=https://bharathcloud.com |website=Bharath Cloud |access-date=2026-10-22}}</ref>
+
+== History ==
+In January 2026, BharathCloud appointed the real estate advisory firm JLL as an advisory partner for a planned expansion of AI-ready sovereign cloud infrastructure in India and selected international locations. The company stated that it planned to invest up to US$100 million over five years, subject to board approvals.<ref>{{cite news |title=BharathCloud appoints JLL to support $100 million AI cloud expansion |url=https://indianinfrastructure.com/2026/01/16/bharathcloud-appoints-jll-to-support-100-million-ai-cloud-expansion/ |work=Indian Infrastructure |date=2026-01-16 |access-date=2026-10-22}}</ref>
+
+In May 2026, BharathCloud opened an AI-ready sovereign cloud centre hosted at a CtrlS data centre in Hyderabad.<ref>{{cite news |title=BharathCloud launches AI-ready sovereign cloud center in Hyderabad |url=https://datacenters.economictimes.indiatimes.com/news/policy-land-power/bharathcloud-launches-ai-ready-sovereign-cloud-center-in-hyderabad/131130281 |work=ET DataCenter |date=May 2026 |access-date=2026-10-22}}</ref>
+
+== References ==
+{{reflist}}

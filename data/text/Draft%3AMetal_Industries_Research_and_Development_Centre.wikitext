@@ -1,0 +1,279 @@
+{{AfC submission|d|corp|u=Choozmo video|ns=118|decliner=DoubleGrazing|declinets=20261223125448|reason2=adv|ts=20261125091608}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Choozmo video|ns=118|decliner=Sulfurboy|declinets=20261119033409|small=yes|ts=20261119032506}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=This is not an encyclopaedia article, this is a corporate brochure. [[User:DoubleGrazing|DoubleGrazing]] ([[User talk:DoubleGrazing|talk]]) 12:54, 23 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The article text and sources were entirely written and compiled by humans; AI was only used to format the Wikitext markup and citation templates.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Choozmo video|Choozmo video]] ([[User talk:Choozmo video|talk]]) 09:16, 25 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Choozmo video|Choozmo video]] ([[User talk:Choozmo video|talk]]) 09:07, 25 November 2026 (UTC)}}
+
+----
+{{Short description|Government-funded research foundation in Kaohsiung, Taiwan}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox organization
+| name                = Metal Industries Research & Development Centre
+| logo                = 金屬中心企業識別系統 基本規範更新-01.png
+| logo_size           = 220px
+| caption             = A Kaohsiung-based research institute for metal processing technology and cross-disciplinary applications.
+| abbreviation        = MIRDC
+| type                = Government-funded [[Foundation (nonprofit)|foundation]]
+| formation           = {{start date|1963|10}}
+| founder             = [[United Nations]], [[Republic of China]]
+| headquarters        = No. 1001, Gaonan Highway, [[Nanzih District]], [[Kaohsiung]], Taiwan
+| location            = 13 operating locations across Taiwan
+| purpose             = Technology R&D, technical services, testing and verification, industrial promotion, consulting, and talent training
+| leader_title        = Chairperson
+| leader_name         = Liu Chia-ju<ref name="moea-roster" />
+| leader_title2       = President
+| leader_name2        = Lai Yung-hsiang<ref name="ar2024" />
+| parent_organization = [[Ministry of Economic Affairs (Taiwan)|Ministry of Economic Affairs]]
+| revenue             = [[New Taiwan dollar|NT$]]4,828,646,647<ref name="ar2024" />
+| num_staff           = 1,100+<ref name="ar2024" />
+| website             = {{URL|www.mirdc.org.tw}}
+}}
+The '''Metal Industries Research & Development Centre''', commonly known as '''MIRDC''', is a nonprofit research institution affiliated with the [[Ministry of Economic Affairs (Taiwan)|Ministry of Economic Affairs]] of the [[Republic of China]] (Taiwan). It was established in October 1963 under the "Metal Industries Development Implementation Program", which was initially promoted by the government of the Republic of China, the United Nations Special Fund, and the [[International Labour Organization]]. After the completion of the program in 1968, the organization was transferred to the government for continued operation, and it was formally renamed to its current name in 1993. Headquartered in [[Kaohsiung]], it is the only technology research institution under the Ministry of Economic Affairs of the [[Executive Yuan]] based in southern Taiwan.<ref name="mirdc-intro">{{cite web |title=Introduction to the Metal Industries Research & Development Centre |url=https://www.mirdc.org.tw/Article?MID=b92e1818-450b-4e1d-97a2-bdbe055de52b |publisher=Metal Industries Research & Development Centre (MIRDC) |access-date=1 July 2026}}</ref><ref name="mirdc-history">{{cite web |title=History - Metal Industries Research & Development Centre |url=https://www.mirdc.org.tw/english/HistoryList.aspx?Pindex=67 |publisher=Metal Industries Research & Development Centre (MIRDC) |access-date=1 July 2026}}</ref>
+
+MIRDC focuses its research and development efforts on key areas including metal materials and fabricated metal products, high value-add precision micro products, medical devices and healthcare, high-value equipment, green energy, and emerging cross-disciplinary applications. In each area, corresponding subfields and technology roadmaps are established in alignment with industry needs and national policy directions. Through technological research, development, and innovative applications, MIRDC aims to drive the upgrading and transformation of Taiwan’s industries.<ref name="mirdc-intro" /><ref name="mirdc-history" />
+
+Over the years, MIRDC has acted as a technology integration hub, committed to bringing together the capabilities of industry, government, academia, research institutions, and the medical sector in Taiwan and abroad to build a comprehensive industrial empowerment ecosystem. Its research achievements have received international recognition, including the [[R&D 100 Awards]] and [[Edison Awards]], demonstrating that its R&D capabilities are aligned with global standards. In response to the global trend toward net-zero emissions, the Centre actively supports national industrial policy by promoting digital and green dual-axis transformation, guiding Taiwan’s industries toward smart manufacturing production and sustainable operations with net-zero emissions.<ref name="mirdc-intro" /><ref name="netzero-center">{{cite web |title=MIRDC Establishes Industrial Net-Zero Service Center |url=https://www.mirdc.org.tw/NewsDetail?Cate=b09529a0-424d-48a3-914c-7b03cfbfd4d6&ID=a2ff86f0-aa2e-4931-a97d-9b34d5222480&MCode=N02&MID=5826c8de-2b85-4437-980f-abb1ef5819b8 |publisher=Metal Industries Research & Development Centre (MIRDC) |date=2026 |access-date=1 July 2026}}</ref><ref name="ghg-verif">{{cite web |title=MIRDC Verification Capabilities Support Corporate Green Transition |url=https://www.mirdc.org.tw/FileDownLoad/News/2023725105829942850.docx |publisher=Metal Industries Research & Development Centre (MIRDC) |date=2023 |access-date=1 July 2026}}</ref><ref name="rd100-cna">{{cite news |title=MIRDC Wins 2023 R&D 100 Awards |url=https://www.cna.com.tw/postwrite/chi/353735 |agency=Central News Agency |date=2023 |access-date=1 July 2026}}</ref><ref name="edison2025">{{cite web |title=MIRDC Wins 1 Gold, 2 Silver and 1 Bronze at the Edison Awards |url=https://www.mirdc.org.tw/NewsDetail?Cate=b09529a0-424d-48a3-914c-7b03cfbfd4d6&ID=2fd085ef-0da9-4ce6-a704-8ba15a195c9c&MCode=N02&MID=5826c8de-2b85-4437-980f-abb1ef5819b8 |publisher=Metal Industries Research & Development Centre (MIRDC) |date=2025 |access-date=1 July 2026}}</ref><ref name="thermomind">{{cite web |title=Smart Energy-Efficiency Combustion System (ThermoMind) |url=https://www.mirdc.org.tw/FileDownLoad/Develop_B/2025114151551302429.pdf |publisher=Metal Industries Research & Development Centre (MIRDC) |access-date=28 August 2026}}</ref>
+
+== History ==
+
+=== Founding Background ===
+In the early 1960s, the government of the Republic of China began seeking international technical cooperation to promote industrial modernization. In October 1963, the government of the Republic of China, the United Nations Special Fund, and the International Labour Organization jointly promoted the "Metal Industries Development Implementation Program Executive Plan." Under this framework, the Metal Industries Development Centre was established as a foundation. In its early years, the institution was headquartered in Kaohsiung and primarily engaged in the introduction and promotion of metal production and management technologies to support the development of domestic metals and related industries. After the plan ended in 1968, the institution continued to be operated by the government. As the industrial environment changed and its operations expanded, the institution was renamed the Metal Industries Research & Development Centre in 1993.<ref name="mirdc-intro" /><ref name="mirdc-history" />
+
+=== Development ===
+Since its establishment in 1963, MIRDC has evolved in line with national industrial policy. It moved from early technology introduction and industrial foundation-building toward independent R&D, and in recent years has become a promoter of cross-disciplinary technology integration and industrial development.<ref name="mirdc-intro" /><ref name="mirdc-history" />
+
+==== Foundation-building Phase (1963–1992) ====
+During this period, MIRDC focused on supporting the national policy of industrial modernization. Through international cooperation, it introduced production and management technologies and established Taiwan’s foundational metal-processing capabilities.<ref name="mirdc-history" />
+* '''Official Establishment:''' In October 1963, the government of the Republic of China, the United Nations Special Fund, and the International Labour Organization jointly signed an implementation plan and established the Metal Industries Development Centre as a foundation.<ref name="mirdc-intro" /><ref name="mirdc-history" />
+* '''Program Transfer:''' In 1968, after the United Nations program reached completion, the institution was formally transferred to the government of the Republic of China for continued operation. It continued to promote R&D and the dissemination of metal-industry technologies.<ref name="mirdc-intro" /><ref name="mirdc-history" />
+* '''Deepening of the Metal Industry:''' During this stage, the Centre introduced advanced technologies from abroad and assisted Taiwan’s traditional metal industries in establishing fundamental manufacturing processes, thereby laying a solid foundation for national industrial upgrading.<ref name="mirdc-history" />
+
+==== Institutional Development Phase (1993–2010) ====
+As Taiwan’s industrial structure upgraded, MIRDC gradually strengthened its independent R&D capabilities and extended its technology applications to precision manufacturing, medical devices, biotechnology, and healthcare-related fields.<ref name="mirdc-history" />
+* '''Official Renaming:''' In 1993, to strengthen its R&D capabilities, the institution was formally renamed the Metal Industries Research & Development Centre (MIRDC).<ref name="mirdc-intro" /><ref name="mirdc-history" />
+* '''Precision Technology Development:''' Beginning in 2003, MIRDC invested in research on precision manufacturing system technologies, developing high-precision products such as micro motors and micro shaft fasteners, thereby helping domestic manufacturing technologies move toward greater precision.<ref name="mirdc-history" />
+* '''Local Development of Medical Devices:''' In line with national biomedical policy, MIRDC established the Medical Devices and Optoelectronic Equipment Department in 2007 and entered the Kaohsiung Science Park (Luzhu Park) of the [[Southern Taiwan Science Park]]. This site focuses on R&D for technologies such as dental implants, minimally invasive surgical instruments, and positioning systems. It also provides clinical regulatory consulting and product verification services to support the establishment and upgrading of the medical-device industry cluster in southern Taiwan.<ref name="mirdc-history" />
+* '''Cross-disciplinary Applications:''' Core technologies of the metal industry were extended into the biotechnology and healthcare sector. In 2010, MIRDC officially entered the Chiayi Industrial Innovation and R&D Center, with R&D focused on high-value biotechnology and food technologies. Focusing on biotechnology, food, and health, the Centre promoted the industrial transformation of local agriculture, livestock, and fisheries in the Yunlin-Chiayi-Tainan region.<ref name="mirdc-history" />
+
+==== Institutional Upgrading Phase (2011–present) ====
+During this period, MIRDC established its role as a technology integration hub. It has actively supported Taiwan’s industries in transitioning toward emerging industries, digital and artificial intelligence applications, and net-zero sustainability, while providing key technical support.<ref name="mirdc-intro" /><ref name="mirdc-history" />
+
+=== Emerging Industries ===
+* '''Marine Technology:''' In 2020, MIRDC established the Marine Technology Industry Innovation Service Office and was commissioned by the Ministry of Economic Affairs to operate the Marine Technology Industrial Innovation Zone at Xingda Harbor in Kaohsiung. The office is responsible for offshore wind power talent training, operation and maintenance technology R&D, and verification services. It has also obtained GWO international certification, supporting Taiwan’s development as an Asia-Pacific offshore wind training base.<ref name="mtic">{{cite web |title=Maritime Technology Innovation Center (MTIC) |url=https://www.mtic.org.tw/ |publisher=Marine Technology Industry Innovation Zone (MTIC) |access-date=1 July 2026}}</ref><ref name="offshore2026">{{cite web |title=2026 Offshore Wind International Talent Training Class |url=https://www.mirdc.org.tw/NewsDetail?Cate=b09529a0-424d-48a3-914c-7b03cfbfd4d6&ID=91051c77-5cab-4bbd-bd27-27dbd20449ff&MCode=N02&MID=5826c8de-2b85-4437-980f-abb1ef5819b8 |publisher=Metal Industries Research & Development Centre (MIRDC) |date=2026 |access-date=1 July 2026}}</ref>
+* '''Aerospace Technology:''' In 2023, MIRDC established the Aerospace Technology Industry Development Office, integrating its internal R&D and industry guidance capabilities. It provides overall technical and industrial solutions for sectors such as aerospace, national defense, unmanned aerial vehicles, and low-Earth-orbit satellites. The office assists companies in entering the supply chains of major international manufacturers and strengthens Taiwan’s autonomous capabilities in aerospace and related fields.<ref name="budget2025">{{cite report |title=Survey of Satellite Ground Equipment Testing Laboratories in Taiwan |url=https://www.mirdc.org.tw/download/114%E9%A0%90%E7%AE%97-%E5%AE%98%E7%B6%B2%E7%94%A8.pdf |publisher=MIRDC Aerospace Technology Industry Development Office |date=2023 |access-date=1 July 2026}}</ref>
+
+=== Digital and AI Applications ===
+In 2018, MIRDC formally entered the Traditional Industries Innovation and Value-Added Center, Ministry of Economic Affairs, providing facilities such as the Metal Smart Manufacturing Center and the Additive Manufacturing Center to help traditional industries conduct field validation and technology development.<ref name="moea-ti">{{cite web |title=Opening Ceremony of the Traditional Industries Innovation and Value-Added Center |url=https://www.moea.gov.tw/Mns/doit/activephoto/ActivePhoto.aspx?ap_id=11830&menu_id=13399 |publisher=Ministry of Economic Affairs, Department of Industrial Technology |date=2018 |access-date=1 July 2026}}</ref>
+
+In 2024, MIRDC further established an Artificial Intelligence Systems Laboratory at its headquarters and cooperated with Japan-based AI HAYABUSA to assist Taiwan’s manufacturing sector in digital and smart upgrading. Through AI-enabled applications for traditional industries, the initiative helps address key challenges such as high energy consumption, complex manufacturing processes, and labor shortages.<ref name="hayabusa">{{cite web |title=MIRDC and AI HAYABUSA Develop Industrial AI Technologies |url=https://www.mirdc.org.tw/FileDownLoad/News/20245278597684065.doc |publisher=Metal Industries Research & Development Centre (MIRDC) |date=2024 |access-date=1 July 2026}}</ref>
+
+=== Net-Zero Sustainability ===
+In alignment with national energy-transition policy, MIRDC has developed capabilities in hydrogen energy storage and transportation, high-temperature combustion carbon-reduction technologies, and energy storage verification. In 2022, it received accreditation from the Taiwan Accreditation Foundation (TAF) as a greenhouse-gas verification body, helping enterprises respond to international carbon-related trade barriers such as the [[Carbon Border Adjustment Mechanism]] (CBAM) and the Clean Competition Act (CCA).<ref name="ghg-verif" />
+
+In 2026, MIRDC established the Industrial Net-Zero Service Center, integrating key capabilities in carbon management, carbon-reduction technologies, regulatory guidance, and talent development. The Centre is intended to provide industries with comprehensive net-zero emissions solutions and professional consulting services, helping companies strengthen their sustainability competitiveness.<ref name="netzero-center" />
+
+== Research and Development Fields ==
+
+=== Metal Materials and Products ===
+This field focuses on the recycling and reuse of metal materials, lightweight structures, and high-value metal applications, covering industries related to steel, aluminium, copper, and metal products. Its technical directions include low-carbon materials, high-strength lightweight materials, materials for hydrogen applications, and metal components for the semiconductor industry.<ref name="techfields">{{cite web |title=Technical Fields and Key Achievements |url=https://www.mirdc.org.tw/TechService?MCode=T11&MID=de1aecb7-4329-4f4a-83b0-2f2ede2e7f60 |publisher=Metal Industries Research & Development Centre |language=zh |access-date=29 July 2026}}</ref> Major project outcomes include:
+
+* '''Case 1: Renewable Polymorphic Transition Materials (Poly-T Materials)'''
+: Renewable Polymorphic Transition Materials (Poly-T Materials) is a circular-material technology developed using waste marble sludge and oyster shells. By controlling the conversion mechanisms involving silicon dioxide (SiO<sub>2</sub>) in marble and calcium carbonate (CaCO<sub>3</sub>) in oyster shells, the technology establishes a process for producing low-carbon artificial sand that can replace part of the natural sand used in casting, reducing resource consumption and carbon emissions in casting processes.<ref name="polyt-mirdc">{{cite web |title=Renewable Polymorphic Transition Materials (Poly-T Materials) |url=https://www.mirdc.org.tw/TechServiceDetail?ID=a123b434-ac56-4065-8896-a52173a2fbb4&MCode=T11&MID=de1aecb7-4329-4f4a-83b0-2f2ede2e7f60 |publisher=Metal Industries Research & Development Centre |language=zh |access-date=29 July 2026}}</ref><ref name="polyt-expo">{{cite web |title=Renewable Polymorphic Transition Materials |url=https://tie.twtm.com.tw/zh-tw/exhibition-detail/229 |publisher=Taiwan Innotech Expo |language=zh |access-date=29 July 2026}}</ref> The material has been applied in the casting processes of Yeong Chen Asia Pacific Co., Ltd., China Metal Products Co., Ltd. (CMP), and Yingjie Foundry Industry Co., Ltd., as a material solution for green casting and low-carbon manufacturing.<ref name="polyt-mirdc" /> The technology has also been combined with 3D printing to produce artificial-reef bases for coral attachment and habitat restoration, with marine ecological restoration projects carried out in cooperation with non-governmental organizations including Eco-Angel and the Wiwynn Sustainability Foundation.<ref name="ntpc">{{cite web |title=Promoting Marine Sustainability: New Taipei City Government Joins Hands with Industry, Government and Academia in Releasing Marine Organisms |url=https://www.ntpc.gov.tw/ch/home.jsp?dataserno=202506160030&id=28 |publisher=New Taipei City Government |date=16 June 2025 |language=zh |access-date=29 July 2026}}</ref>
+
+* '''Case 2: 4D (3D + Dissimilar Materials) Solid-State Additive Manufacturing'''
+: 4D (3D + dissimilar materials) solid-state additive manufacturing is an additive manufacturing technology used for large metal components and the joining of dissimilar materials. It combines friction stir welding with a dissimilar-material layered design and uses a solid-state additive process to form three-dimensional dissimilar aluminium structures.<ref name="fsw-mirdc">{{cite web |title=4D (3D + Dissimilar Materials) Solid-State Additive Manufacturing |url=https://www.mirdc.org.tw/TechServiceDetail?ID=5f7d08a2-37f5-48d6-bbd7-fa73a47b606c&MCode=T11&MID=de1aecb7-4329-4f4a-83b0-2f2ede2e7f60 |publisher=Metal Industries Research & Development Centre |language=zh |access-date=29 July 2026}}</ref><ref name="fsw-expo">{{cite web |title=4D (3D + Dissimilar Materials) Solid-State Additive Manufacturing |url=https://tie.twtm.com.tw/zh-tw/exhibition-detail/4906 |publisher=Taiwan Innotech Expo |language=zh |access-date=29 July 2026}}</ref> The process can preserve the properties of the original materials while taking advantage of complementary material characteristics to produce high-strength, lightweight metal components.<ref name="fsw-mirdc" /> The technology has been transferred to the aerospace sector through Yueh Cheng Enterprise Co., Ltd. and has also supported industrial services for the [[Taiwan Space Agency]]. Applications include reflector structures for 5G/6G antenna measurement systems and fuel tanks for satellites.<ref name="fsw-mirdc" /><ref name="fsw-expo" />
+
+* '''Case 3: Next-Generation Intelligent Heat-Treatment System for High-Performance Cast Materials'''
+: The next-generation intelligent heat-treatment system for high-performance cast materials is a heat-treatment solution integrating artificial intelligence-based image recognition, adaptive learning, and intelligent control technologies, primarily for the heat treatment of ductile iron.<ref name="edison2026">{{cite web |title=MIRDC Demonstrates R&D Strength on the International Stage, Winning Two Silver and Two Bronze Medals at the U.S. Edison Awards |url=https://www.mirdc.org.tw/NewsDetail?Cate=b09529a0-424d-48a3-914c-7b03cfbfd4d6&ID=c584e8ed-5f77-4075-91c5-cfc29cb3c265&MCode=N02&MID=5826c8de-2b85-4437-980f-abb1ef5819b8 |publisher=Metal Industries Research & Development Centre |date=13 May 2026 |language=zh |access-date=29 July 2026}}</ref> Through image recognition and analysis, the system identifies the microstructural condition of materials and automatically adjusts heat-treatment parameters to improve strength, toughness, and process stability while reducing energy consumption and production costs. The system has been developed in cooperation with GSD Industrial Co., Ltd. and Chia Yi Steel Co., Ltd., with applications in renewable-energy equipment, intelligent electromechanical systems, and advanced manufacturing.<ref name="edison2026" />
+
+=== High-Value Precision Products ===
+In response to the global trend toward lighter, thinner, shorter, and smaller products, this field focuses on high-value industries related to precision manufacturing technologies. Its development directions include high-value molds, semiconductor equipment, and the electric motors industry.<ref name="techfields" /><ref name="microparts-cna">{{cite press release |title=Continuous Micro Parts Heat Treatment System Equipment Returns to the International Stage, Creating Business Opportunities for the Precision and Micro-Manufacturing Industry |url=https://www.cna.com.tw/postwrite/chi/291763 |publisher=Central News Agency |date=26 April 2021 |language=zh |access-date=28 August 2026}}</ref> Key achievements include the following:
+
+* '''Case 1: Continuous Micro Parts Heat Treatment System'''
+: The Continuous Micro Parts Heat Treatment System is a piece of heat-treatment equipment and process technology developed for micro-components with diameters under 2 mm. It integrates automatic feeding, real-time monitoring and control, and intelligent cloud-based management to improve the hardness, dimensional accuracy, and wear resistance of micro-components.<ref name="microparts-cna" /> The system also incorporates Internet of Things (IoT) data analytics for monitoring heat-treatment parameters and managing production processes, with applications in precision-component and micromechanism manufacturing.<ref name="microparts-cna" /> The technology has been introduced into the manufacturing processes of Sha Yang Ye Industrial and Hsing Kwang Industrial, enabling them to enter the supply chains of [[Tesla, Inc.|Tesla]] and [[Robert Bosch GmbH|Bosch]].<ref name="microparts-cna" /><ref name="niia">{{cite web |title=Heat Treatment System Team |url=https://service.moea.gov.tw/EE514/tw/niia/290-3129.html |publisher=National Industrial Innovation Award, Ministry of Economic Affairs |language=zh |access-date=28 August 2026}}</ref>
+
+* '''Case 2: Corrosion-Resistant and Surface-Hardening System for Stainless Steel'''
+: The Corrosion-Resistant and Surface-Hardening System for Stainless Steel is a surface modification technology for austenitic stainless steel. It primarily addresses the reductions in corrosion resistance, insufficient strength, and limited mass-production efficiency that may arise when conventional stainless-steel materials undergo surface hardening.<ref name="moea-edison2024">{{cite web |title=MOEA-Supported Innovative Technologies Win Two Gold, Four Silver and Two Bronze Medals at the Edison Awards, Setting a New Record |url=https://mnscdn.moea.gov.tw/MNS/Populace/news/News.aspx?kind=1&menu_id=40&news_id=114547 |publisher=Ministry of Economic Affairs, R.O.C. |date=22 April 2024 |language=zh |access-date=28 August 2026}}</ref> The technology uses a continuous low-temperature process that increases surface hardness while maintaining corrosion resistance. It also supports flexible, high-volume production, providing a manufacturing solution for high-value-added stainless-steel products.<ref name="moea-edison2024" /> It has been applied to product development and process implementation by Marketech International, All Ring Tech, Dajia Yung Ho Machine Industry, Ching Ta, and Fang Cheng.<ref name="moea-edison2024" />
+
+* '''Case 3: AI-Optimized Electrical Discharge Machining Equipment for Aerospace Applications'''
+: The AI-Optimized Electrical Discharge Machining (EDM) Equipment for Aerospace Applications is a smart manufacturing technology for precision metalworking. It combines artificial intelligence (AI)-based adaptive control with real-time monitoring and compensation mechanisms, automatically adjusting EDM parameters to improve machining accuracy and process efficiency.<ref name="edm-moea">{{cite web |title=AI-Optimized Smart EDM Equipment |url=https://www.moea.gov.tw/MNS/doit_e/content/Content.aspx?menu_id=44512 |publisher=Department of Industrial Technology, Ministry of Economic Affairs |date=24 June 2026 |access-date=28 August 2026}}</ref><ref name="edm-ma">{{cite web |last1=Chuang |first1=Min-Chun |last2=Chan |first2=Chia-Ming |title=Edison Awards Silver Medal Winner: AI Optimization Technology for Advanced Aerospace Electrical Discharge Machining |url=https://www.ma-online.com.tw/en/article/tech-trends/205 |website=www.ma-online.com.tw |date=28 January 2026 |access-date=28 August 2026}}</ref> The system also integrates cloud-based Artificial Intelligence of Things (AIoT) management for remote monitoring and production-history management. It is used in the manufacture of terminal molds for high-end electric-vehicle connectors and critical aircraft-engine components.<ref name="edm-moea" /><ref name="edm-ma" /> The technology has been introduced into the manufacturing operations of First EDM and Joemars.<ref name="edm-ma" />
+
+=== Medical Devices and Healthcare ===
+The centre integrates materials development, optomechatronic technologies, and artificial intelligence (AI) applications in medicine to shorten the transition from medical-device research and development to clinical adoption, while advancing innovative and intelligent medical devices. Key outcomes include:<ref name="techfields" />
+
+* '''Case 1: 3D MAGVIS-NAV ICH System'''
+: The 3D Magnetic Tracking-Guided ICH Surgical Navigation System (3D MAGVIS-NAV ICH System) combines 3D magnetic tracking with a multifunctional endoscope. It provides real-time navigation and multimodal image integration, helping physicians locate intracerebral hemorrhage lesions and reducing the risk of rebleeding from repeated puncture.<ref name="moea-edison2025">{{cite web |title=MOEA Wins 5 Gold, 6 Silver, and 3 Bronze Edison Awards; 50 AI Pilot Lines Launched to Power Industrial Transformation |url=https://www.moea.gov.tw/Mns/doit_e/news/News_En.aspx?kind=6&menu_id=5673&news_id=119552 |publisher=Department of Industrial Technology, Ministry of Economic Affairs |date=5 June 2025 |access-date=14 August 2026}}</ref><ref name="inside-ich">{{cite web |title=A GPS in the Dark: Understanding the 3D Magnetic Tracking-Guided ICH Surgical Navigation System at a Glance |url=https://www.inside.com.tw/article/38246-ich |website=INSIDE |date=27 May 2025 |language=zh |access-date=14 August 2026}}</ref> The system uses magnetic sensors and endoscopic imaging to guide intracranial procedures, which can reduce intraoperative radiation exposure and improve surgical accuracy. It has been applied to neurosurgical treatment of intracerebral hemorrhage and stroke.<ref name="moea-edison2025" /><ref name="inside-ich" /> The technology was developed in cooperation with ClearMind Biomedical Inc. and [[Kaohsiung Veterans General Hospital]] as an assistive technology for minimally invasive brain surgery.<ref name="moea-edison2025" />
+
+* '''Case 2: Next-generation multi-indication rTMS system'''
+: The next-generation multi-indication repetitive transcranial magnetic stimulation (rTMS) system is a magnetic stimulation technology for treating psychiatric disorders. It combines high-speed pulse control with multi-axis magnetic-field regulation to support stimulation protocols for different treatment settings.<ref name="ar2024">{{cite report |title=2024 Annual Report (ROC Year 113) |url=https://www.mirdc.org.tw/download/113y/MIRDC%202024%E5%B9%B4%E5%A0%B1.pdf |publisher=Metal Industries Research & Development Centre |year=2024 |page=21 |language=zh |access-date=14 August 2026}}</ref><ref name="snn">{{cite news |title=MIRDC Develops a Transcranial Magnetic Stimulation System and Signs Cooperation MOU with the National Health Research Institutes and U.S.-based NoetherTech |url=https://www.steelnews.com.tw/news/content?id=147785 |work=SNN Steel News Network |date=5 December 2024 |language=zh |access-date=14 August 2026}}</ref> MIRDC and the [[National Health Research Institutes (Taiwan)|National Health Research Institutes]] conducted animal-safety and mechanism-of-action studies and established a preclinical R&D validation process. MIRDC also signed a memorandum of understanding with the U.S.-based NoetherTech to facilitate exchanges on treatment protocols and technology.<ref name="ar2024" /><ref name="snn" /> The technology has been licensed to Formosa Heavy Industries Corporation and the biomedical division of Gillion Application Technology Co., Ltd. for applications in smart healthcare and international medical-device markets.<ref name="ar2024" />
+
+* '''Case 3: AI-guided interactive speech-language therapy system'''
+: The AI-Guided Interactive Speech-Language Therapy System is a digital speech-language therapy technology that combines gamified learning, AI-guided interaction, and language assessment. It is designed to support training for people with autism spectrum disorder or language-development delays and has been introduced into clinical speech-language therapy and home rehabilitation settings.<ref name="magicabc">{{cite web |title=MagicABC |url=https://www.moea.gov.tw/MNS/doit_e/content/Content.aspx?menu_id=45256 |publisher=Department of Industrial Technology, Ministry of Economic Affairs |date=6 July 2026 |access-date=14 August 2026}}</ref><ref name="commercial-times">{{cite news |last=Kuo |first=Wen-cheng |title=MIRDC Develops Interactive Speech Therapy Software |url=https://www.chinatimes.com/newspapers/20250901000220-260208 |work=Commercial Times |date=1 September 2025 |language=zh |access-date=14 August 2026}}</ref> The system uses AI models for speech and language analysis and visualises assessments of semantic, syntactic, and pragmatic abilities, helping parents and speech-language pathologists track learning progress.<ref name="magicabc" /><ref name="commercial-times" /> The technology has been implemented in cooperation with medical and educational institutions including Chung-Ho Memorial Hospital, Kaohsiung Municipal United Hospital, and Bozheng Child Development Center. Its applications cover language comprehension and verbal-expression training and are being expanded to aphasia, special education, home rehabilitation, and cross-language training.<ref name="magicabc" />
+
+=== High-Value Equipment ===
+The high-value equipment industry focuses on smart, digital, and green equipment technologies, with applications in smart manufacturing, semiconductors, low Earth orbit satellites, artificial intelligence (AI) robots, and carbon-negative circular economy applications. Notable examples include:
+
+* '''Case 1: Compact and High-Performance Welding Cobot'''
+: The compact and high-performance welding cobot is a smart manufacturing technology for welding large metal structures. It integrates 3D laser scanning with artificial intelligence (AI)-based welding path recognition to analyse weld geometry and quality in real time. The system supports work in confined spaces and coordinated multi-robot welding, improves the stability of multi-pass welding, and reduces the need for reworking thick plates. It can be used in shipbuilding, infrastructure, and large-scale structural steel engineering. The technology has been developed in cooperation with [[CSBC Corporation, Taiwan]], Jong Shyn Shipbuilding, Fraunhofer IPA, and Techman Robot, and has been deployed in the construction of Terminal 3 at [[Taoyuan International Airport]] and in large-vessel manufacturing projects.<ref name="cobot">{{cite web |title=Compact and High-Performance Welding Cobot |url=https://www.mirdc.org.tw/TechServiceDetail?MCode=T11&MID=de1aecb7-4329-4f4a-83b0-2f2ede2e7f60&ID=5572c4f1-4110-4115-9420-dd398ff00daa |publisher=Metal Industries Research & Development Centre |language=zh |access-date=28 August 2026}}</ref>
+
+* '''Case 2: Supercritical Carbon Dioxide Cleaning Equipment Technology'''
+: This cleaning technology is used in semiconductor filter-media manufacturing and employs supercritical carbon dioxide to replace part of the conventional organic-solvent and water-washing processes, thereby reducing wastewater and organic solvent use. It has been incorporated into mass-production cleaning equipment for electronic-grade filter media, improving cleaning efficiency and production capacity. The equipment has been introduced into the manufacturing process of the Singapore operations of [[Entegris]] as an energy-saving and low-pollution manufacturing solution for the semiconductor industry.<ref name="sco2">{{cite web |title=Supercritical Carbon Dioxide Cleaning Equipment Technology |url=https://www.mirdc.org.tw/FileDownLoad/EpaperFile/2/69/MPNEWS9808_2_69/text/9808-2_lab.pdf |publisher=Metal Industries Research & Development Centre |language=zh |access-date=28 August 2026}}</ref>
+
+* '''Case 3: Micro Complex Internal Pipe Coating System Technology'''
+: This precision surface engineering technology is used in satellite propulsion systems and can apply nanoscale coatings to the inner surfaces of slender and curved pipes with an internal diameter of approximately 4 millimetres. Developed in cooperation with the Taiwan Space Agency, it has been used on multichannel stainless steel fuel lines in satellite orbital manoeuvring systems. The coating improves compatibility between the pipes and propellant, reduces the rate of propellant decomposition, extends satellite service life, and supports the localisation of key satellite components in Taiwan's aerospace industry.<ref name="pipe-coating">{{cite web |title=Micro Complex Internal Pipe Coating System Technology |url=https://www.mirdc.org.tw/TechServiceDetail?ID=08e217fb-4215-4617-afe1-855e17a1ce7f&MCode=T11&MID=de1aecb7-4329-4f4a-83b0-2f2ede2e7f60 |publisher=Metal Industries Research & Development Centre |access-date=28 August 2026}}</ref>
+
+=== Green Energy Technology ===
+The green energy industry focuses on the energy transition, net-zero emission, and the circular economy by developing technologies related to renewable energy, the hydrogen economy, energy efficiency, and energy storage. Notable examples include:
+
+* '''Case 1: Key Technologies for Advanced Geothermal Development'''
+: This energy technology is used for heat extraction and heat exchange in geothermal energy development. It combines domestically produced carbon steel with acid-resistant titanium tubing to create corrosion-resistant composite pipes for geothermal extraction and heat-exchange equipment. The system uses a closed-loop heat-extraction design and a spiral coaxial pipe for subsurface heat exchange, reducing geothermal scaling and impacts on groundwater. The technology has been demonstrated at the Wanli Fairyland Hot Spring Resort and at a geothermal demonstration site in eastern Taiwan.<ref name="geothermal">{{cite web |title=Key Technologies for Advanced Geothermal Development |url=https://www.mirdc.org.tw/NewsDetail?Cate=b09529a0-424d-48a3-914c-7b03cfbfd4d6&ID=7ecd624e-a48a-4dfe-be8d-1d45b6ea7ef5&MCode=N02&MID=5826c8de-2b85-4437-980f-abb1ef5819b8 |publisher=Metal Industries Research & Development Centre |language=zh |access-date=28 August 2026}}</ref>
+
+* '''Case 2: Self-Recuperative Smart Combustion System'''
+: This energy management technology is designed for medium- and high-temperature thermal processing. It integrates self-recuperative burners, AI-based combustion control, and intelligent monitoring and diagnostics. The system recovers waste heat from high-temperature flue gas and automatically adjusts combustion parameters to improve heat-exchange efficiency and temperature-control stability. Its modular design supports fuels including natural gas, hydrogen, and ammonia, and combines cloud computing-based monitoring with anomaly alerts for equipment supervision and process energy management. The technology has been introduced at Yingjie Foundry, Mingshi Metal, and Taihui Aluminium.<ref name="thermomind" />
+
+* '''Case 3: Industrial Applications of Low- and Zero-Carbon Combustion and Key Technologies for High-Pressure Hydrogen Transport and Storage'''
+: This energy technology is intended for industrial combustion and hydrogen transport and storage. It integrates high-pressure hydrogen storage, hydrogen-blended and pure-hydrogen burners, and safety monitoring. Hydrogen-resistant materials, high-integrity sealing modules, and combustion-control mechanisms improve stability and safety under high-temperature and high-pressure conditions. The technology includes high-pressure hydrogen storage systems, variable-ratio hydrogen-blended burners, and integrated industrial-furnace control systems for industrial combustion and backup power equipment. A 15 MPa high-pressure hydrogen storage system has been deployed at Meida Foods, while Hengfeng Industrial has adopted a combustion process using a 25% hydrogen blend.<ref name="hydrogen-alliance">{{cite web |title=Industrial Applications of Hydrogen Combustion and High-Pressure Hydrogen Transport and Storage Technology Alliance |url=https://strategy.mirdc.org.tw/index.php?id=310&index=9&lang=en&option=module&task=pageinfo |publisher=Metal Industries Research & Development Centre |access-date=28 August 2026}}</ref>
+
+=== Emerging Cross-Domain Applications ===
+The Metal Industries Research & Development Centre identifies cross-domain technology integration as a development direction. Through emerging-industry and cross-domain value-added platforms, it combines artificial intelligence, big data, and innovation-service capabilities to develop related industrial technologies and applications.<ref name="techfields" />
+
+==== Smart Manufacturing and Supply Chain Digital Transformation ====
+* '''Metal fastener smart manufacturing technology:''' A digital and automated manufacturing approach for the fastener industry that addresses reliance on manual operations and limited real-time information. The technology includes rapid-forming design for fasteners, die-guidance systems, and in-line process-quality sensing modules for product development, die adjustment, and quality inspection. It also uses cloud computing to integrate process information for volume production and supply chain management. The approach has also been extended to metal stamping, forging, and die-casting applications, and has been introduced at companies including Sheh Fung Screws.<ref name="techfields" /><ref name="edison2026" />
+* '''Smart stamping manufacturing technology:''' A digital-manufacturing approach for metalworking and stamping-die industries. A demonstration setting incorporates servo presses, industrial robotic arms, 3D measurement, and process-information integration for die development, production management, and quality monitoring. The technology includes virtual die trials, die-data management, and online process monitoring, and has been introduced at companies including Ho Hsin.<ref name="techfields" />
+
+==== Smart Disaster Response and Automated Inspection ====
+* '''RTurb UAV Inspection System:''' An intelligent inspection technology for wind power equipment maintenance. It enables close-range inspection while a wind turbine is operating and uses AI image recognition to identify blade damage, with the aim of improving inspection efficiency and reducing maintenance costs.<ref name="techfields" />
+* '''Integrated Heterogeneous Communication for Cooperative VTOL-UAV Rescue Systems:''' A smart collaborative technology for disaster search and rescue that integrates 5G communications, drones, AI image recognition, visible-light imaging, and thermal imaging. It supports real-time image transmission and identification of people in distress in complex terrain. The technology has undergone more than one hundred system-performance tests, has been trial-manufactured with Yuan Ling, and has been field-tested in Taiwan and on [[Mount Fuji]] in Japan.<ref name="techfields" />
+
+== Key International Collaborations (2023–2026) ==
+
+=== Metal Materials and Products ===
+* '''[[Dassault Systèmes]], France (2026):''' The parties signed a memorandum of understanding to introduce digital twin technologies and the 3DEXPERIENCE platform. Their initial collaboration focuses on high-pressure hydrogen-material and component life analysis to support the development of durable and safe equipment within Taiwan’s hydrogen-energy supply chain.<ref name="sparkey">{{cite web |title=MIRDC Launches the Sparkey Program to Cultivate Cross-Disciplinary R&D Talent and Foster New Opportunities for International Collaboration |url=https://www.mirdc.org.tw/EN/NewsDetail?Cate=dbb5248d-c031-42fb-8759-704ec1430e19&ID=dfb29a56-19dc-4f08-827e-e9b6f1a82821&MCode=EN01&MID=5f36d17f-1eab-4b19-82a8-936cf66c27d3 |publisher=Metal Industries Research & Development Centre |date=25 May 2026 |access-date=2 October 2026}}</ref>
+* '''CETIM, France (2025–2026):''' The parties are collaborating on next-generation thermoplastic-composite hydrogen storage vessels. The work applies automated fibre-placement technology, high-pressure hydrogen fatigue testing, and material-analysis models to support lightweight vessel structures and safety research.<ref name="sparkey" />
+* '''[[University of British Columbia]], Canada (2023–2024):''' The parties collaborated on an international project on advanced manufacturing for thin-metal bipolar plates for hydrogen applications. The project focuses on thin-gauge processes for metal bipolar plates used in fuel cells, with the stated aim of reducing battery size, weight, and manufacturing cost in support of hydrogen commercialisation and net zero emissions goals.<ref name="ar2024" />
+
+=== High-Value Precision Products ===
+* '''SUSS, Germany (2026):''' The parties signed a memorandum of understanding on high-precision exposure alignment and positioning control, with work directed toward high-precision positioning solutions for advanced packaging and nanoscale manufacturing.
+* '''ECM Technologies, France (2024):''' The parties signed a memorandum of understanding and established an Asia-Pacific Vacuum Heat Treatment Synergy R&D Centre. The work concerns carburising-process simulation for thin gears used in reducers and precision-particle (SMAP) analysis for global electric vehicle and semiconductor applications.<ref name="ar2024" />
+* '''TOYO, Japan (2024):''' MIRDC and TOYO signed a technical memorandum of understanding to advance micro-particle shot polish. The process may be introduced before heat treatment to improve carburising diffusion and reduce carburising heat-treatment time.<ref name="ar2024" />
+
+=== Medical Devices and Care ===
+The following medical-device and care-related collaborations are reported in the cited materials.<ref name="commercial-times" />
+* '''NoetherTech and [[Mayo Clinic]], United States (2024–2025):''' Collaboration on a Next-generation Multi-indication Repetitive Transcranial Magnetic Stimulation System. The work integrates treatment-prescription technology and clinical research and was approved for a Long COVID treatment study.<ref name="snn" />
+* '''ClearMind Biomedical, United States (2025):''' Strategic integration of a Precise 3D Magnetic Tracking-guided ICH Surgical Navigation System, together with clinical collaboration with hospitals in Taiwan, to support minimally invasive treatment technologies.<ref name="moea-edison2025" /><ref name="inside-ich" />
+* '''Medical Alley Association, United States (2024):''' Collaboration on a Taiwan CDMO technology-diffusion and business-matching seminar, including support for Taiwanese companies participating in MD&M exhibitions.<ref name="ar2024" />
+
+=== High-Value Equipment ===
+* '''AI HAYABUSA, Japan (2024):''' The parties signed a letter of intent and established an Artificial Intelligence Systems Laboratory to develop industrial AI modules, including object-image analysis, machine learning, and generative artificial intelligence for recognition and prediction in automated manufacturing lines.<ref name="ar2024" />
+* '''[[Fraunhofer Society|Fraunhofer]] IPA and IWS, Germany (2023–2024):''' The parties collaborated on an international project on adaptive autonomous mobile-robot welding for large structures. The project focuses on intelligent welding automation for large ship hulls, steel structures, and offshore wind power environments.<ref name="ar2024" />
+
+=== Green Energy Technologies ===
+* '''[[DNV (company)|DNV]], Norway (2024):''' The National Energy Storage System Testing Centre established by MIRDC received DNV laboratory recognition, enabling testing and certification services for energy-storage products under international requirements.<ref name="ar2024" />
+* '''[[SINTEF]], Norway, and Offshore Wind Innovation Hub, United Kingdom (2024):''' The three parties collaborated on offshore-wind-farm operations and maintenance, including intelligent underwater unmanned vehicles and operator technologies.<ref name="ar2024" />
+* '''Powertech Labs, Canada (2024):''' The parties signed a memorandum of understanding on safety-testing technologies for hydrogen transport and storage, with joint development of hydrogen-related products and support for domestic supply-chain development.<ref name="ar2024" />
+* '''[[National Research Council (Canada)|National Research Council Canada]] (2023–2024):''' Joint development of hydrothermal-liquefaction methane-production technology. The process uses high-pressure hydrothermal liquefaction to convert biomass feedstock into smaller molecules, with the stated aim of improving bioenergy methane-production efficiency and shortening reaction time.<ref name="ar2024" />
+
+== Organization ==
+Metal Industries Research & Development Centre (MIRDC) is governed by a board of directors as its highest governing body, with a chairperson, supervisors and an audit office. Its management structure includes an executive director, deputy executive directors, committees and an industrial safety and health office. MIRDC comprises the following operational and administrative departments:<ref name="sustain2023">{{cite report |title=2023 Sustainability Report, Section 1.1: Organizational Structure |url=https://www.mirdc.org.tw/download/%E9%87%91%E5%B1%AC%E5%B7%A5%E6%A5%AD%E7%A0%94%E7%A9%B6%E7%99%BC%E5%B1%95%E4%B8%AD%E5%BF%832023%E5%B9%B4%E6%B0%B8%E7%BA%8C%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf |publisher=Metal Industries Research & Development Centre |language=zh |access-date=8 October 2026}}</ref><ref name="ar2024" />
+* Aerospace Science & Technology Industry Development Dept.
+* Maritime Innovation & Industry Promotion Dept.
+* Medical Devices R&D Service Dept.
+* Intelligence & System R&D Service Dept.
+* Service Innovation & Development Dept.
+* Industrial Upgrading Service Dept.
+* Micro/Meso Mechanical Manufacturing R&D Dept.
+* Metal Processing R&D Dept.
+* Energy & Agile System Dept.
+* General Administration Dept.
+* Accounting Dept.
+* Planning & Promotion Dept.<ref name="sustain2023" />
+
+=== Former and Current Leadership ===
+
+==== Chairpersons ====
+{| class="wikitable"
+|-
+! Name !! Assumed office !! Left office
+|-
+| Wu Chung-chun || September 2026 || Incumbent<ref name="cna-wu">{{cite press release |title=Wu Chung-chun Takes Office as MIRDC Chairperson, Joining Industry, Academia and Research to Advance Metal Technology |url=https://www.cna.com.tw/postwrite/chi/445480 |publisher=Central News Agency |date=30 September 2026 |language=zh |access-date=8 October 2026}}</ref>
+|-
+| Liu Chia-ju || August 2025 || September 2026<ref name="moea-roster">{{cite web |title=Roster of Directors and Supervisors of Government-Funded Foundations under the Ministry of Economic Affairs (September 2025) |url=https://serv.gcis.nat.gov.tw/jsm/download/4-9.%E7%B6%93%E6%BF%9F%E9%83%A8%E4%B8%BB%E7%AE%A1%E6%94%BF%E5%BA%9C%E6%8D%90%E5%8A%A9%E4%B9%8B%E8%B2%A1%E5%9C%98%E6%B3%95%E4%BA%BA%E8%91%A3%E7%9B%A3%E4%BA%8B%E5%90%8D%E5%86%8A%28114%E5%B9%B49%E6%9C%88%29.pdf |publisher=Ministry of Economic Affairs |date=September 2025 |language=zh |access-date=8 October 2026}}</ref>
+|-
+| Lin Ren-yi || July 2016 || July 2025
+|-
+| Tsai Ming-chi || July 2015 || July 2016
+|-
+| Huang Chi-chuan || September 2008 || July 2015
+|-
+| Tsai Chien-hsing || February 2007 || August 2008
+|-
+| Wu Chien-kuo || November 2003 || February 2007
+|-
+| Lin Shui-mu || March 1999 || October 2003
+|-
+| Su Nan-cheng || June 1990 || February 1999
+|-
+| Wang Chien-shien || March 1990 || June 1990
+|-
+| Chi Shih-chi || November 1983 || March 1990
+|-
+| Chou Mao-po || October 1967 || November 1983
+|-
+| Shao Yi-chou || October 1964 || October 1967
+|-
+| Kao Si-chin || October 1963 || October 1964
+|}
+
+==== Executive Directors ====
+MIRDC’s highest-ranking administrative officer was formerly titled “General Manager.” Since 1997, the officeholders have been listed under the title “President.”<ref name="ar2024" />
+
+===== Executive Directors (since 1997) =====
+{| class="wikitable"
+|-
+! Name !! Assumed office !! Left office
+|-
+| Lai Yung-hsiang || July 2023 || Incumbent<ref name="ar2024" />
+|-
+| Lin Chih-lung (acting) || June 2022 || July 2023
+|-
+| Lin Chiu-feng || July 2016 || June 2022
+|-
+| Chen Chin-ming (acting) || February 2016 || July 2016
+|-
+| Fu Ho-chung || February 2010 || January 2016
+|-
+| Kuo Hsing-chia || April 2007 || February 2010
+|-
+| Chung Tzu-chiang (acting) || January 2007 || April 2007
+|-
+| Huang Wen-hsing || January 2004 || January 2007
+|-
+| Chung Tzu-chiang (acting) || October 2003 || January 2004
+|-
+| Yao Shih-feng || January 1997 || October 2003
+|}
+
+===== General Managers (before 1997) =====
+{| class="wikitable"
+|-
+! Name !! Assumed office !! Left office
+|-
+| Liang Chun-cheng || October 1990 || December 1996
+|-
+| Lin Ming-te (acting) || June 1990 || October 1990
+|-
+| Li Fang-chung || February 1986 || May 1990
+|-
+| Wang Ta-lun || November 1983 || January 1986
+|-
+| Chi Shih-chi || October 1963 || November 1983
+|}
+
+== References ==
+{{reflist}}

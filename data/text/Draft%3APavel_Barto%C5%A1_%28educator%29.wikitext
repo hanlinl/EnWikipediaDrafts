@@ -1,0 +1,75 @@
+{{AfC submission|d|ai|u=~2026-65954-75|ns=118|decliner=TurquoiseGoose|declinets=20261220223539|ts=20261220010040}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>ChatGPT was used for preliminary research, locating sources, and formatting citations. The submitted article was written independently by a human editor, with AI used for proofreading.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-65954-75|~2026-65954-75]] ([[User talk:~2026-65954-75|talk]]) 01:00, 20 December 2026 (UTC)}}
+
+----
+{{Short description|Czech educator and broadcaster}}
+{{Draft topics|europe|stem}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Use dmy dates|date=December 2026}}
+{{Infobox person
+ | name = Pavel Bartoš
+ | birth_date = 1982<ref name="mlp" />
+ | occupation = Educator, radio presenter
+}}
+
+'''Pavel Bartoš''' (born 1982) is a Czech educator and radio presenter. He has served as director of Evropská akademie vzdělávání, a [[Prague]] institution that offers vocational and distance education.<ref name="mlp" /><ref name="mediar25" /><ref name="lupa" /> He and Petr Žáček founded both the academy and EDU Rádio, an educational radio station that began broadcasting in 2026.<ref name="mediar26" /><ref name="cro" />
+
+== Career ==
+In December 2008, Bartoš became technical director of Mach3net, where he led a team building [[Fiber-optic communication|fibre-optic networks]] in northern Bohemia. In 2011 he became a managing director of Česká data, where he worked on [[IPTV]] and streaming services.<ref name="inside" />
+
+Bartoš and Žáček established Evropská akademie vzdělávání in 2021.<ref name="mediar26" /> The academy runs a vocational secondary school in Prague and maintains a collection of recorded lectures for its [[distance education]] courses.<ref name="lupa" /><ref name="mediar25" /> Bartoš has taught information technology and written a textbook on computer hardware.<ref name="mlp" /><ref name="hardware" /> He co-wrote a physics textbook for secondary schools with Radek Mařík.<ref name="physics" />
+
+=== EDU Rádio ===
+Žáček told ''Médiář'' that Bartoš had proposed starting an educational radio station. The two began work on the project in January 2025.<ref name="mediar26" /> They set up EDU Rádio s.r.o. as equal partners.<ref name="lupa" /> In September 2025, the Czech broadcasting regulator granted the company an eight-year digital radio licence.<ref name="rrtv" />
+
+From the academy's archive, Bartoš selected lectures that listeners could follow without seeing slides or demonstrations.<ref name="lupa" /><ref name="inside" /> He also developed two programs for the station. Presenters use eStudio to select and sequence recordings, while eCast records the audio stream and relays it to the broadcast operator.<ref name="inside" />
+
+EDU Rádio began broadcasting on 1 April 2026, both online and on [[Digital Audio Broadcasting|DAB+]] in Prague and the [[Central Bohemian Region]]. Its schedule included 20-minute lessons on subjects such as mathematics, chemistry and economics.<ref name="cro" /> Bartoš has hosted ''Akademické vlny'' and ''Zeptejte se doktora''.<ref name="management" />
+
+== Research ==
+In 2024, Bartoš co-authored a study of how students at Slovak universities perceived their institutions' social responsibility.<ref name="jipd" /> Conference proceedings published in 2025 listed his affiliation as the Department of School Didactics at DTI University in [[Dubnica nad Váhom]], Slovakia.<ref name="dti" />
+
+Bartoš co-authored a study of how vocational students used mobile devices in [[experiential learning]].<ref name="mobile" /> Dewi Triantini and colleagues cited the study in a paper on a mobile application for teaching electrical installation.<ref name="triantini" /> Tongxin Zhang and Wenhua Wei cited it in their discussion of student motivation and engagement.<ref name="zhang" />
+
+With Kateřina Bočková and David Anthony Procházka, Bartoš examined the use of [[artificial intelligence]] in managing projects funded by Slovakia's KEGA and VEGA grant programmes.<ref name="kvg" /> In a 2025 [[systematic review]] of 20 studies on project risk management, Peterson Carlos Zimmermann Mai and colleagues summarised the team's findings on predicting risks and allocating resources.<ref name="mai" /> In 2026, N. S. N. Manzini and C. Marnewick cited the study in their discussion of automating administrative tasks.<ref name="manzini" />
+
+In 2026, Bartoš and colleagues compared completion rates among adults in two secondary education programmes, one using conventional distance learning and the other a [[Student-centered learning|student-centred approach]].<ref name="retention" /> In a separate study of 357 people learning to program online, Bartoš evaluated a tutoring system that combined teachers' recommendations with feedback from a [[large language model]]. Learners who received this support made slightly larger gains between tests, although the difference in adjusted final scores was not statistically significant.<ref name="springer" />
+
+== Selected books ==
+* ''Počítačový hardware: nejen pro střední školy'' (2024). {{ISBN|978-80-909393-8-7}}.<ref name="hardware" />
+* ''Fyzika: pro střední školy a střední odborná učiliště'' (2025), with Radek Mařík. {{ISBN|978-80-53051-12-5}}.<ref name="physics" />
+* ''Pedagogika a didaktika v teorii a praxi pro učitele a lektory'' (2025), with Blanka Moravová. {{ISBN|978-80-53051-32-3}}.<ref name="teaching" />
+
+== References ==
+<references>
+<ref name="mlp">{{cite web |title=Bartoš, Pavel |url=https://www.mlp.cz/katalog/osoba/bartos-pavel/5168296 |website=Městská knihovna v Praze |language=cs}}</ref>
+<ref name="mediar25">{{cite news |last=Potůček |first=Jan |title=Vzniká Edu rádio, první české soukromé vzdělávací rádio |work=Médiář |date=5 September 2025 |url=https://www.mediar.cz/vznika-edu-radio-prvni-ceske-soukrome-vzdelavaci-radio/ |language=cs}}</ref>
+<ref name="lupa">{{cite news |last=Rožánek |first=Filip |title=V dubnu začne vysílat EDU Rádio. Rodičům chce ušetřit za doučování |work=Lupa.cz |date=16 February 2026 |url=https://www.lupa.cz/clanky/dab-plus-edu-radio-vzdelavani-skolstvi/ |language=cs}}</ref>
+<ref name="mediar26">{{cite news |last=Potůček |first=Jan |title=Vzdělávací Edu rádio odstartuje na Apríla, za mikrofon pustí i studenty a učitele |work=Médiář |date=12 March 2026 |url=https://www.mediar.cz/vzdelavaci-edu-radio-odstartuje-na-aprila-za-mikrofon-pusti-i-studenty-a-ucitele/ |language=cs}}</ref>
+<ref name="cro">{{cite news |last=Polák |first=Lukáš |title=EDU Rádio zahajuje vysílání, v DAB+ pokryje hlavní město a střední Čechy |work=Digitální rádio |publisher=Český rozhlas |date=1 April 2026 |url=https://digital.rozhlas.cz/edu-radio-zahajuje-vysilani-v-dab-pokryje-hlavni-mesto-a-stredni-cechy-9605134 |language=cs}}</ref>
+<ref name="inside">{{cite news |author=MediaInside Redakce |title=Pavel Bartoš: Muž, který technicky propojil vzdělávání s digitálním éterem EDU Rádia |work=MediaInside |date=17 December 2026 |url=https://mediainside.cz/clanek/pavel-bartos-muz-ktery-technicky-propojil-vzdelavani-s-digitalnim-eterem-edu-radia |language=cs}}</ref>
+<ref name="hardware">{{cite web |title=Počítačový hardware: nejen pro střední školy |url=https://www.mlp.cz/katalog/titul/pocitacovy-hardware/5082027 |website=Městská knihovna v Praze |language=cs}}</ref>
+<ref name="physics">{{cite web |title=Fyzika: pro střední školy a střední odborná učiliště |url=https://www.mlp.cz/katalog/titul/fyzika/5216472 |website=Městská knihovna v Praze |language=cs}}</ref>
+<ref name="rrtv">{{cite report |author=Rada pro rozhlasové a televizní vysílání |title=Rozhodnutí o udělení licence |id=RRTV/10764/2025-pec |url=https://rrtv.gov.cz/files/lic/l3496.pdf |page=1 |date=23 September 2025 |language=cs}}</ref>
+<ref name="management">{{cite web |title=Od online kurzu k rozhlasovému vysílání. Jak dostat vzdělávání do éteru |website=Management News |date=14 December 2026 |url=https://www.managementnews.cz/manazer/rizeni-firmy-id-147972/od-online-kurzu-k-rozhlasovemu-vysilani-jak-dostat-vzdelavan-id-4569186 |language=cs}}</ref>
+<ref name="jipd">{{cite journal |last1=Porubčanová |first1=Dáša |last2=Bursová |first2=Janka |last3=Vaľko |first3=Michal |last4=Bartoš |first4=Pavel |title=Perception of university social responsibility through the eyes of students: Comparative analysis of values, organisational efficiency, and educational process in Slovak universities |journal=Journal of Infrastructure, Policy and Development |year=2024 |volume=8 |issue=12 |article-number=8786 |doi=10.24294/jipd.v8i12.8786 |url=https://www.enpress-publisher.com/journal/JIPD/8/12/10.24294/jipd.v8i12.8786}}</ref>
+<ref name="dti">{{cite book |title=Bezpečné a podporujúce edukačné prostredie |type=Conference proceedings |publisher=Vysoká škola DTI |location=Dubnica nad Váhom |year=2025 |page=84 |isbn=978-80-8222-066-0 |url=https://www.dti.sk/data/files/file-1743406569-67ea45e967907.pdf#page=84 |language=sk}}</ref>
+<ref name="mobile">{{cite journal |last1=Luptáková |first1=Iveta D. |last2=Hanuliaková |first2=Jana |last3=Žido |first3=Lukáš |last4=Bartoš |first4=Pavel |title=M-Learning and Experiential Learning in Vocational Education |journal=Emerging Science Journal |year=2025 |volume=8 |issue=Special issue |pages=298–310 |doi=10.28991/ESJ-2024-SIED1-017 |url=https://ijournalse.org/index.php/ESJ/article/view/2887}}</ref>
+<ref name="triantini">{{cite journal |last1=Triantini |first1=Dewi |last2=Supriyadi |first2=Edy |last3=Abubakari |first3=Mussa Saidi |title=Development of Freeware-Mobile Application for Learning Electrical Installation in Vocational High Schools |journal=Jurnal Edukasi Elektro |year=2025 |volume=9 |issue=1 |pages=25–38 |doi=10.21831/jee.v9i1.84201 |url=https://jurnal.uny.ac.id/index.php/jee/article/download/84201/23663/244040#page=2}} See pp. 26–27, reference 19.</ref>
+<ref name="zhang">{{cite journal |last1=Zhang |first1=Tongxin |last2=Wei |first2=Wenhua |title=Developing social and emotional competence in higher vocational education: effects on employability and perceptions of decent work |journal=Frontiers in Psychology |year=2026 |volume=17 |article-number=1786673 |doi=10.3389/fpsyg.2026.1786673 |doi-access=free |url=https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1786673/full}} Section 2.4.</ref>
+<ref name="kvg">{{cite journal |last1=Bočková |first1=Kateřina |last2=Procházka |first2=David Anthony |last3=Bartoš |first3=Pavel |title=The Role of Artificial Intelligence in Managing Scientific Research Projects Funded by KEGA and VEGA Grant Schemes |journal=Journal of Ecohumanism |year=2025 |volume=4 |issue=1 |pages=1448–1476 |doi=10.62754/joe.v4i1.5960 |url=https://www.ceeol.com/search/article-detail?id=1378574}}</ref>
+<ref name="mai">{{cite journal |last1=Mai |first1=Peterson Carlos Zimmermann |last2=de Souza |first2=Claudio Alexandre |last3=Dechechi |first3=Eduardo Cesar |title=Aplicação da Inteligência Artificial Generativa no Gerenciamento de Riscos de Projeto: Revisão Sistemática da Literatura |journal=Revista Pleiade |year=2025 |volume=19 |issue=49 |pages=88–101 |doi=10.32915/pleiade.v19i49.1204 |url=https://pleiade.uniamerica.br/index.php/pleiade/article/download/1204/1408/3709#page=7 |language=pt}} Tables 3 and 6, entry 20, pp. 94 and 98.</ref>
+<ref name="manzini">{{cite journal |last1=Manzini |first1=N. S. N. |last2=Marnewick |first2=C. |title=Beyond the Hype: Challenges, Mitigation Strategies, and Value Realisation in AI-Enabled Project Management |journal=South African Journal of Industrial Engineering |year=2026 |volume=37 |issue=3 |pages=214–228 |doi=10.7166/37-3-3612 |url=https://sajie.journals.ac.za/pub/article/download/3612/1449/16200#page=9}} Section 5.1, p. 222, reference 31.</ref>
+<ref name="retention">{{cite journal |last1=Bartoš |first1=Pavel |last2=Bočková |first2=Kateřina |last3=Pagáčová |first3=Katarína |last4=Stacho |first4=Martin |title=Student-Centric Learning as Educational Management Reform: Evidence of Social Retention Change in Adult Secondary Education |journal=Journal of Cultural Analysis and Social Change |year=2026 |volume=11 |issue=1 |pages=2880–2894 |doi=10.64753/jcasc.v11i1.4594 |url=https://jcasc.com/index.php/jcasc/article/view/4594}}</ref>
+<ref name="springer">{{cite journal |last=Bartoš |first=Pavel |title=Adaptive large language model scaffolding supports online programming education through learning analytics and knowledge tracing |journal=Discover Education |date=17 September 2026 |volume=5 |article-number=943 |doi=10.1007/s44217-026-02172-8 |url=https://link.springer.com/article/10.1007/s44217-026-02172-8}}</ref>
+<ref name="teaching">{{cite web |title=Pedagogika a didaktika v teorii a praxi pro učitele a lektory |url=https://www.mlp.cz/katalog/titul/pedagogika-a-didaktika-v-teorii-a-praxi-pro-ucitele-a-lektory/5216473 |website=Městská knihovna v Praze |language=cs}}</ref>
+</references>
+
+{{DEFAULTSORT:Bartos, Pavel}}
+[[:Category:1982 births]]
+[[:Category:Living people]]
+[[:Category:Czech educators]]

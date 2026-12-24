@@ -1,0 +1,53 @@
+{{AfC submission|||u=Wvndr lvst|ns=118|ts=20261013211139}} <!-- Do not remove this line! -->
+{{AfC submission|d|nn|u=Wvndr lvst|ns=118|decliner=Sulfurboy|declinets=20261013202900|ts=20261013202426}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=This draft was declined because of lack of suitable references giving substantial coverage of the subject. Between that decline and this resubmission eight references have been removed, and one added. That one is a report of one incident, not substantial coverage of the "hub". [[User:JBW|JBW]] ([[User talk:JBW|talk]]) 22:10, 14 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://chatgpt.com/share/e/6ace936c-3224-832e-961b-b00f4ab91147</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Wvndr lvst|Wvndr lvst]] ([[User talk:Wvndr lvst|talk]]) 20:24, 13 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Wvndr lvst|Wvndr lvst]] ([[User talk:Wvndr lvst|talk]]) 15:58, 6 October 2026 (UTC)}}
+
+----
+
+{{Short description|ASU Department}}
+{{Draft topics|libraries-and-information}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+The '''Map and Geospatial Hub''' is a traditional map library and modern [[geographic information system]] (GIS) center within the [[Arizona State University]] Library system. Located in [[Charles Trumbull Hayden Library|Hayden Library]] on the university's Tempe campus, the Hub provides access to cartographic materials, aerial imagery, geospatial datasets, GIS software, and more.<ref>{{Cite web |last=Carolina |first=By David Cowen, Professor Emeritus, University of South |date=2024-07-10 |title=A tour of exemplary university GIS support programs |url=https://storymaps.arcgis.com/stories/db29f9878510478491af32cb7fe3791b |access-date=2026-11-03 |website=ArcGIS StoryMaps |language=en}}</ref>
+==History==
+The Hub was established in the fall of 2016 through the consolidation of the library's map collection and geospatial technology expansion.<ref>{{Cite web |last=Johnson |first=Nakiesha |date=2019-11-27 |title=ASU Library Map And Geospatial Hub Relocating, Giving Away Maps |url=https://www.kjzz.org/2019-11-27/content-1330161-asu-library-map-and-geospatial-hub-relocating-giving-away-maps |access-date=2026-10-13 |website=KJZZ |language=en}}</ref> Originally located in Noble Library, it later moved to a dedicated space on the third floor of Hayden Library as part of the early 2020 renovation.<ref>{{cite news |last=Sadeghi |first=Mackenzie |title=A student's guide to the renovated Hayden Library |url=https://www.statepress.com/article/2019/09/sp-community-hayden-library-rennovation |work=The Arizona State Press |date=September 24, 2019 |access-date=October 6, 2026}}</ref>
+
+==Collections and services==
+The Hub's physical collection includes approximately 56,000 maps, over 21,000 aerial images<ref>{{Cite web |date=2022-02-03 |title=Aerial Photography |url=https://waml.org/resources/toolbox/collections/aerial-photography/ |access-date=2026-10-15 |website=Western Association of Map Libraries |language=en-US}}</ref>, as well as various atlases, globes, microfiche, brochures and books covering cartography, GIS, and related subjects. Its geographic strengths are Arizona, the Phoenix metropolitan area, the American Southwest, and northwestern Mexico, although the collection has worldwide coverage.<ref>{{Cite web |title=Net Neutrality: Access to Information and Reliance on an Open Internet |url=https://www.arl.org/access-to-information-and-reliance-on-an-open-internet/ |access-date=2026-10-15 |website=Association of Research Libraries |language=en-US}}</ref> The unit also hosts GIS workshops and assists with spatial analysis, geospatial data acquisition, cartography, visualization, and geographic storytelling.<ref>{{Cite web |title=Map and Geospatial Hub, ASU Library |url=https://www.eventbrite.com/o/map-and-geospatial-hub-asu-library-30956274609 |access-date=2026-10-15 |website=www.eventbrite.com |language=en}}</ref>
+
+Staff use both proprietary and open-source GIS tools in research support, workshops, and digital projects. In 2021, ''[[American Libraries]]'' outlined the Hub's use of [[QGIS]] for projects including 3D printing of terrain models and construction of a three-dimensional model of ASU's Tempe campus from [[lidar]] data.<ref>{{cite magazine |last=Smith |first=Carrie |title=On the Map: GIS software for spatial humanities and interactive exhibits |url=https://americanlibrariesmagazine.org/2021/09/01/on-the-map-gis-software/ |magazine=American Libraries |date=September 1, 2021 |access-date=October 6, 2026}}</ref>
+
+Beginning in 2027, the Hub will host one of two replica "Fliers & Explorers Globes" loaned to ASU by the [[American Geographical Society]]. Staff also plan to build a digital twin of the Globe and a 3D interactive web portal to make its history publicly accessible.<ref>{{Cite web |date=2026-09-29 |title=Historic explorers globe charts course for ASU {{!}} ASU News |url=https://news.asu.edu/20260929-arts-humanities-and-education-historic-explorers-globe-charts-course-asu |access-date=2026-10-15 |website=news.asu.edu |language=en}}</ref>
+
+==Digital projects==
+The Hub operates '''ASU GeoData''', an online portal for discovering and downloading geospatial datasets, maps, and aerial imagery.<ref>{{Cite web |title=Getting Orthophotos & Aerial Imagery |url=https://www.pima.gov/1931/Getting-Orthophotos-Aerial-Imagery |access-date=2026-10-15 |website=www.pima.gov |language=en}}</ref> It also developed the '''Map and Geospatial Hub 3D Explorer''', a browser-based digital twin of the physical library that allows users to search for materials and locate individual items by drawer.<ref>{{Cite web |title=mapgeoasu - Overview |url=https://github.com/mapgeoasu |access-date=2026-10-15 |website=GitHub |language=en}}</ref> 
+
+==Awards==
+The 3D Explorer received the 2022 Special Achievement in GIS (SAG) Award from [[Esri]], which listed the Hub among that year's winners in the libraries and museums category.<ref>{{cite web |title=2022 SAG Award Winners |url=https://events.esri.com/conference/sagList/?fa=Detail&SID=7424 |website=Esri |access-date=October 6, 2026}}</ref> The project also received Arizona State University's 2022 President's Award for Innovation.<ref>{{cite web |title=Map and Geospatial Hub 3D Explorer Wins 2022 ASU President's Award for Innovation |url=https://lib.asu.edu/news/map-and-geospatial-hub-3d-explorer-wins-2022-asu-presidents-award-innovation |website=ASU Library |publisher=Arizona State University |date=December 20, 2022 |access-date=October 6, 2026}}</ref> In 2026 Arizona State University received the SAG Award in Higher Education from [[Esri]], of which the Hub's GIS contributions helped achieve.<ref>{{Cite web |title=Special Achievement in GIS Award |url=https://events.esri.com/conference/sagList/index.cfm?fa=Detail&SID=10156 |access-date=2026-10-06 |website=events.esri.com}}</ref>
+
+==Programs and exhibitions==
+The Hub organized the '''Mapping Grand Canyon Conference''', held at ASU February 28 through March 1, 2019. The two-day public conference examined the art, science, history, and practice of Grand Canyon cartography through presentations, map competitions, demonstrations, exhibitions, and hands-on activities. As an official [[Grand Canyon National Park]] centennial event, it coincided with the park's 100th anniversary and the 150th anniversary of [[John Wesley Powell]]'s first expedition through the Grand Canyon.<ref>{{cite journal |last=Wilhelm |first=Karina |title=Mapping Grand Canyon Conference: An Overview |url=https://waml.org/waml-information-bulletin/volume-50-number-2/mapping-grand-canyon-conference-an-overview/ |journal=WAML Information Bulletin |publisher=Western Association of Map Libraries |volume=50 |issue=2 |date=July 2019 |access-date=October 6, 2026}}</ref><ref>{{Cite web |last=Young |first=Lauren J. |date=2019-02-07 |title=Unfolding Stories In Maps Of The Grand Canyon |url=https://www.sciencefriday.com/articles/unfolding-stories-in-maps-of-the-grand-canyon/ |access-date=2026-10-15 |website=Science Friday |language=en-US}}</ref>
+
+In 2022, the Hub led '''Dutton's Atlas: How Cartography Helped the Canyon Become Grand''', a research and public-engagement project marking the 140th anniversary of the ''1882 Tertiary History of the Grand Cañon District'' by [[Clarence Dutton]]. The project included a digitized atlas, online and physical exhibitions, and the '''Dutton's Atlas Symposium''', held at Hayden Library and online on October 22, 2022. Organized with support from Arizona Humanities, the symposium featured presentations on the atlas's historical, geographical, and sociocultural significance.<ref>{{cite web |title=Dutton's Atlas Symposium and Exhibit |url=https://azhydrosoc.org/duttons-atlas-symposium-and-exhibit/ |website=Arizona Hydrological Society |date=2022 |access-date=October 6, 2026}}</ref>
+
+Recurring yearly events the Hub engages with include '''GIS Day''' and '''ASU Library Day''', which occur on the third Wednesday of November and the second Wednesday of September respectively.<ref>{{Cite web |title=GIS Day: November 18, 2026 {{!}} Global Celebration of Geography & Maps |url=https://www.gisday.com/content/other-domains/gis-day/en-us/overview |access-date=2026-10-13 |website=www.gisday.com |language=en-us}}</ref>
+
+==External links==
+{{Coord|33.4195|-111.9340|display=title}}
+
+[[:Category:Arizona State University]]
+[[:Category:Map collections]]
+[[:Category:Geographic information systems]]
+[[:Category:Libraries in Arizona]]
+[[:Category:Organizations established in 2016]]
+[[:Category:2016 establishments in Arizona]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

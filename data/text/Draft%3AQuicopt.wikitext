@@ -1,0 +1,62 @@
+{{AfC submission|d|ai|u=OlSchmidt|ns=118|decliner=Theroadislong|declinets=20261012141210|ts=20261012140109}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We have zero interest in what quicopt.com has to say about itself, [[WP:TNT]] is required please re-write without the use of AI. [[User:Theroadislong|Theroadislong]] ([[User talk:Theroadislong|talk]]) 14:15, 12 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The draft was written with Claude (Anthropic) via Claude Code. Claude researched sources, structured the article after existing optimization-software articles, and wrote the wikitext. I reviewed all statements against the cited sources; every citation was opened and checked. I am co-founder of Quicopt; paid editing is disclosed on my user page.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:OlSchmidt|OlSchmidt]] ([[User talk:OlSchmidt|talk]]) 14:01, 12 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:OlSchmidt|OlSchmidt]] ([[User talk:OlSchmidt|talk]]) 13:44, 12 October 2026 (UTC)}}
+
+----
+
+{{Short description|Mathematical optimization software}}
+{{Draft topics|media|computing}}
+{{AfC topic|product}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox software
+| name                   = Quicopt
+| developer              = [[Forschungszentrum Jülich]] (Quicopt project)
+| released               = {{Start date and age|2026|07|01}}
+| latest release version = 0.4.0 (Python client)
+| latest release date    = {{Start date and age|2026|08|03}}
+| programming language   = Clients: [[Python (programming language)|Python]], [[Julia (programming language)|Julia]], [[Ruby (programming language)|Ruby]], [[R (programming language)|R]]
+| operating system       = [[Cross-platform]]
+| genre                  = [[Mathematical optimization]] software
+| license                = Clients: [[Apache License]] 2.0; solver service: [[Proprietary software|proprietary]]
+| website                = {{URL|https://quicopt.com}}
+}}
+
+'''Quicopt''' is a [[mathematical optimization]] solver developed as a spin-off project at [[Forschungszentrum Jülich]], Germany.<ref name="imprint">{{cite web |url=https://quicopt.com/imprint |title=Imprint |website=quicopt.com |access-date=2026-10-12}}</ref> It is offered as a hosted service accessed through open-source client libraries for [[Python (programming language)|Python]], [[Julia (programming language)|Julia]], [[Ruby (programming language)|Ruby]] and [[R (programming language)|R]].<ref name="github">{{cite web |url=https://github.com/Quicopt |title=Quicopt |website=GitHub |access-date=2026-10-12}}</ref> The solver handles linear, quadratic, mixed-integer and nonlinear optimization problems as well as quadratic and higher-order binary problems ([[Quadratic unconstrained binary optimization|QUBO]], PUBO/HUBO) through a single interface.<ref name="docs">{{cite web |url=https://quicopt.com/developer |title=Quicopt Developer Hub |website=quicopt.com |access-date=2026-10-12}}</ref>
+
+== History ==
+Quicopt originated at the Peter Grünberg Institute (PGI-12, Institute for Quantum Computing Analytics) of Forschungszentrum Jülich and was founded by Olaf Schmidt and Tim Bode.<ref>{{cite web |url=https://quicopt.com |title=Quicopt |website=quicopt.com |access-date=2026-10-12}}</ref> Its developers have published research on quantum and mean-field optimization algorithms, including work in ''[[PRX Quantum]]''<ref>{{cite journal |last1=Misra-Spieldenner |first1=Aditi |last2=Bode |first2=Tim |last3=Schuhmacher |first3=Peter K. |last4=Stollenwerk |first4=Tobias |last5=Bagrets |first5=Dmitry |last6=Wilhelm |first6=Frank K. |title=Mean-field approximate optimization algorithm |journal=PRX Quantum |volume=4 |article-number=030335 |year=2023 |issue=3 |doi=10.1103/PRXQuantum.4.030335 |arxiv=2303.00329 |bibcode=2023PRXQ....4c0335M }}</ref> and ''[[Physical Review A]]''.<ref>{{cite journal |last1=Bode |first1=Tim |last2=Ramesh |first2=Krishnanand Mallayya |last3=Stollenwerk |first3=Tobias |title=Quantum combinatorial optimization beyond the variational paradigm: simple schedules for hard problems |journal=Physical Review A |volume=111 |article-number=032411 |year=2025 |issue=3 |doi=10.1103/PhysRevA.111.032411 |arxiv=2411.07646 |bibcode=2025PhRvA.111c2411B }}</ref> The algorithms used in the solver are described as quantum-inspired: classical software whose design draws on principles from quantum computing.<ref name="docs" />
+
+The first public release of the Python client was published on [[Python Package Index|PyPI]] in July 2026.<ref name="pypi">{{cite web |url=https://pypi.org/project/quicopt/ |title=quicopt |website=Python Package Index |date=3 August 2026 |access-date=2026-10-12}}</ref> In 2026, Quicopt won Forschungszentrum Jülich's Endeavours Award in the ''Ventures'' category.<ref>{{cite web |url=https://www.fz-juelich.de/en/innovation/endeavours-award/ |title=Endeavours Award |publisher=Forschungszentrum Jülich |access-date=2026-10-12}}</ref>
+
+== Features ==
+Quicopt supports the following problem classes:<ref name="docs" />
+* [[Linear programming]] (LP) and [[quadratic programming]] (QP)
+* [[Integer programming|Mixed-integer linear]] and quadratic programming (MILP, MIQP)
+* [[Nonlinear programming]] (NLP) and mixed-integer nonlinear programming (MINLP, with binary integer variables)
+* Quadratic and higher-order unconstrained binary optimization (QUBO, PUBO/HUBO)
+* Scenario-based [[stochastic programming]] (since client version 0.4.0)<ref name="pypi" />
+
+For each solution, the solver reports whether a global optimality certificate was obtained or whether the result is heuristic.<ref name="docs" />
+
+== Interfaces ==
+The client libraries are published as open-source software under the [[Apache License]] 2.0.<ref name="github" /> The Python client is installed via [[pip (package manager)|pip]]; the R client is distributed through r-universe. Models can be formulated with the modeling libraries [[Pyomo]] and PuLP (Python) and [[JuMP]] (Julia).<ref name="docs" /> A free tier for evaluation is operated on infrastructure of Forschungszentrum Jülich.<ref>{{cite web |url=https://quicopt.com/terms |title=Terms of Use |website=quicopt.com |access-date=2026-10-12}}</ref>
+
+== Performance ==
+The developer publishes benchmark results together with the raw data.<ref name="bench">{{cite web |url=https://github.com/Quicopt/Benchmarks |title=Quicopt Benchmarks |website=GitHub |access-date=2026-10-12}}</ref> On the Gset instances of the [[Maximum cut|maximum-cut problem]], Quicopt reaches a median of 99.98% of the best known value; on [[Independent set (graph theory)|maximum independent set]] instances, the median is 100%. On the low-autocorrelation binary sequences (LABS) problem from the Quantum Optimization Benchmarking Library (QOBLIB),<ref>{{cite journal |last1=Koch |first1=Thorsten |last2=Bernal Neira |first2=David E. |last3=Chen |first3=Ying |last4=Cortiana |first4=Giorgio |last5=Egger |first5=Daniel J. |last6=Heese |first6=Raoul |last7=Hegade |first7=Narendra N. |last8=Gomez Cadavid |first8=Alejandro |last9=Huang |first9=Rhea |last10=Itoko |first10=Toshinari |last11=Kleinert |first11=Thomas |last12=MacIel Xavier |first12=Pedro |last13=Mohseni |first13=Naeimeh |last14=Montanez-Barrera |first14=Jhon A. |last15=Nakano |first15=Koji |last16=Nannicini |first16=Giacomo |last17=o'Meara |first17=Corey |last18=Pauckert |first18=Justin |last19=Proissl |first19=Manuel |last20=Ramesh |first20=Anurag |last21=Schicker |first21=Maximilian |last22=Shimada |first22=Noriaki |last23=Takeori |first23=Mitsuharu |last24=Valls |first24=Víctor |last25=Van Bulck |first25=David |last26=Woerner |first26=Stefan |last27=Zoufal |first27=Christa |arxiv=2504.03832 |title=The Quantum Optimization Benchmarking Library |journal=Nature Computational Science |year=2026 |volume=6 |issue=6 |pages=653–671 |doi=10.1038/s43588-026-00991-1 |pmid=42343114 |pmc=13293884 }}</ref> the solver matched the proven optimum for all 65 instances with known optima (N ≤ 66).<ref name="bench" /> These results have not been independently verified.
+
+== External links ==
+* {{Official website|https://quicopt.com}}
+* [https://github.com/Quicopt Quicopt on GitHub]
+* [https://quicopt.com/developer Developer documentation]
+
+== References ==
+{{Reflist}}
+
+[[:Category:Mathematical optimization software]]
+[[:Category:Free mathematics software]]

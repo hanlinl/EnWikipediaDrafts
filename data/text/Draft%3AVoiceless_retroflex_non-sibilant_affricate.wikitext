@@ -1,0 +1,125 @@
+{{AfC submission|d|ai|u=Ethan IPA lover 2015|ns=118|decliner=Gurkubondinn|declinets=20261223120423|ts=20261223115412}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://copilot.microsoft.com/</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Ethan IPA lover 2015|Ethan IPA lover 2015]] ([[User talk:Ethan IPA lover 2015|talk]]) 11:54, 23 December 2026 (UTC)}}
+
+----
+{{Short description|Voiced retroflex non-sibilant affricate.}}
+{{AI-generated|reason=[[Special:Diff/1392978767]]|date=December 2026}}
+{{Draft topics|stem}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+`{{Infobox IPA
+| above = Voiceless retroflex non-sibilant affricate
+| ipa symbol = ʈ͡ɻ̝̊
+| decimal1 = 648
+| decimal2 = 865
+| decimal3 = 635
+| decimal4 = 797
+| ipa symbol2 = ʈ͡ɻ̝̊
+| sound = https://commons.wikimedia.org/wiki/File:Voiced_retroflex_non-sibilant_affricate!.ogg
+| ipa number = 105 433 152 429 402B
+| note1 = 778 (combining ring above)
+| unicode = U+0288 U+0361 U+027B U+031D U+030A
+| note2 label = Voiced counterpart
+| note2 = ɖ͡ɻ̝
+| note1 label = Additional decimal
+}}
+
+== Description ==
+The '''voiceless retroflex non-sibilant affricate''' is a consonantal sound represented by ⟨ʈ͡ɻ̝̊⟩ in the International Phonetic Alphabet.<ref name="Nicolaidis2009-1">{{Cite journal |last=Nicolaidis |first=Katerina |date=2009-07-10 |title=New URL for the IPA website |url=https://doi.org/10.1017/s0025100309003971 |journal=Journal of the International Phonetic Association |volume=39 |issue=2 |pages=263–263 |doi=10.1017/s0025100309003971 |issn=0025-1003}}</ref>
+
+It begins with a voiceless retroflex stop and releases into a voiceless retroflex non-sibilant fricative.<ref>{{Cite journal |last=Nicolaidis |first=Katerina |date=2009-07-10 |title=New URL for the IPA website |url=https://doi.org/10.1017/s0025100309003971 |journal=Journal of the International Phonetic Association |volume=39 |issue=2 |pages=263–263 |doi=10.1017/s0025100309003971 |issn=0025-1003}}</ref>
+
+Unlike the voiceless retroflex sibilant affricate [ʈ͡ʂ], it does not produce strong sibilant hissing. [[Voiceless retroflex affricate|[en.wikipedia.org]]]
+
+== Features ==
+
+# '''Manner of articulation:''' Non-sibilant affricate. Airflow is completely blocked before being released through a narrow constriction.
+# '''Place of articulation:''' Retroflex. The tongue tip is curled upwards or backwards.
+# '''Phonation:''' Voiceless. The vocal folds do not vibrate.
+# '''Oral consonant:''' Air escapes through the mouth rather than the nose.
+# '''Central consonant:''' Air passes along the centre of the tongue.
+# '''Airstream mechanism:''' Pulmonic egressive. Air is pushed out from the lungs.
+
+These are the phonetic properties implied by the transcription [ʈ͡ɻ̝̊]. [[Voiceless dental non-sibilant affricate|[en.wikipedia.org]]], [simple.wikipedia.org]<ref>{{Cite journal |date=2012-01-26 |title=IPA chart |url=https://doi.org/10.1017/cbo9781139060714.027 |journal=Phonetics |pages=281–281 |doi=10.1017/cbo9781139060714.027}}</ref>
+
+== Pronunciation ==
+To produce the sound:
+
+# Curl the tongue tip backwards.
+# Make a complete retroflex closure [ʈ].
+# Release into [ɻ̝̊], producing friction.
+# Keep the vocal folds from vibrating.
+
+The result is a short affricate with non-sibilant friction.
+
+'''Important:''' “trsh” is only an informal pronunciation approximation, not an official IPA spelling.
+
+== Occurrence ==
+I couldn't verify a documented language example specifically using [ʈ͡ɻ̝̊].<ref name="Nicolaidis2009-1" details="I wanted to make the voiced retroflex non-sibilant affricate." />
+
+The related '''voiceless retroflex sibilant affricate [ʈ͡ʂ]''' occurs in languages including Mandarin Chinese and Polish, but it is a different sound. [[Voiceless retroflex affricate|[en.wikipedia.org]]]<ref>{{Cite journal |last=Nicolaidis |first=Katerina |date=2009-07-10 |title=New URL for the IPA website |url=https://doi.org/10.1017/s0025100309003971 |journal=Journal of the International Phonetic Association |volume=39 |issue=2 |pages=263–263 |doi=10.1017/s0025100309003971 |issn=0025-1003}}</ref>
+
+For a Wikipedia article, avoid claiming that [ʈ͡ɻ̝̊] occurs in a particular language without a reliable linguistic source.
+{| class="wikitable"
+|+
+!Language
+!Dialect
+!Word
+!Meaning
+!IPA
+!Notes
+|-
+|Afrikaans
+|Some dialects
+|trek
+|pull
+|/ʈ͡ɻ̝̊ɛk/   
+|Afrikaans can have /ʈ͡ɻ̝̊/ like sounds.
+|-
+|English
+|Profound hearing loss
+|tree
+|tree
+|/ʈ͡ɻ̝̊iː/
+|Profound hearing loss can sometimes affect speech and specific sounds.
+|-
+|Mapudungun
+|Some dialects
+|tripa
+|to go out
+|/ʈ͡ɻ̝̊ipa/
+|Mapudungun is associated with these retroflex sounds
+|-
+|Nlaka
+|Interior Salish
+|spéʔec
+|bear
+|/speʔeʈ͡ɻ̝̊/
+|Nlaka interferes with t͡s, t͡ʃ and t͡ɬ.
+|}
+
+`
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->== References ==
+<references />
+
+== Further reading ==
+
+* International Phonetic Association.
+
+  [https://www.internationalphoneticassociation.org/content/chart
+  The IPA Chart].
+
+* Schwartz, Geoffrey (2023).
+
+  "All TRs are not created equal:
+  L1 and L2 perception of English cluster affrication".
+  ''Journal of Linguistics'', 59(3).
+  {{doi|10.1017/S0022226722000275}}
+
+* [[Voiceless alveolar affricate]]
+{{reflist}}

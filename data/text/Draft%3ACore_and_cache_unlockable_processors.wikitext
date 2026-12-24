@@ -1,0 +1,112 @@
+{{AfC submission|d|ai|u=Aviatespecialist|ns=118|decliner=Gurkubondinn|declinets=20261127170354|ts=20261127133130}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Asked AI to help me identify grammar mistakes and incorrect info that i typed.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Aviatespecialist|Aviatespecialist]] ([[User talk:Aviatespecialist|talk]]) 13:31, 27 November 2026 (UTC)}}
+
+----
+
+{{Short description|Processors with unlockable cores and cache}}
+{{Draft topics|computing}}
+{{AfC topic|other}}
+
+'''Core and cache unlockable processors''' are processors with factory disabled cores or cache that are able to be unlocked with a motherboard with a '''certain compatible chipset''' or a '''dedicated motherboard controller chip''' and a certain '''BIOS''' with the unlocking feature (e.g., [[ASRock]] UCC).<ref name="www.cpu-world.com-1">{{Cite web |title=CPU-World: Microprocessor news, benchmarks, information and pictures |url=https://www.cpu-world.com/ |access-date=2026-11-27 |website=www.cpu-world.com}}</ref>
+
+== Background ==
+These processors, mainly AMD processors from 2009 to 2011 that vary from the low-end '''Sempron''' processors to the high-end '''Phenom II''', came with '''more cores''' and potentially, even '''more L3 cache''' than advertised, usually disabled due to defects in a single core or the company striving to meet budget needs. There are essentially no more consumer-based processors that have '''core and cache unlocking,''' because many chip manufacturing companies now choose to use laser technology to disable the hidden core '''physically,''' letting no electric current through, thus effectively rendering the hidden core useless. The same applies to cache unlocking, as manufacturers now use advanced techniques to disable extra cache at the hardware level. '''Core and cache unlockable processors''' were made because chip manufacturing companies back then prioritised '''cost-efficiency''' by disabling the number of cores and cache which were '''defective or unstable at normal clock speeds''' (Silicon binning). This practice caused the rise of odd-numbered core processors, such as the '''AMD Athlon II X3 445''' processor, with '''one''' disabled core.<ref name="Toms_Hardware2026-1">{{Cite web |date=2026-11-27 |title=Tom's Hardware: For The Hardcore PC Enthusiast |url=https://www.tomshardware.com/ |access-date=2026-11-27 |website=Tom's Hardware |language=en}}</ref>
+
+== Silicon binning ==
+'''Silicon binning''' (or '''product binning''') is the semiconductor manufacturing practice of testing finished processor dies on a silicon wafer and sorting them into different product tiers based on their functional capabilities and clock speed stability. Because microscopic manufacturing defects frequently occur across a wafer, a quad-core die such as AMD's ''Deneb'' might have one faulty core or an unstable section of L3 cache while its remaining cores operate normally. Rather than discarding the partially defective die, AMD disabled the faulty core or cache block and sold the chip as a lower-tier triple-core [[Athlon II|Athlon II X3]] or cache-reduced [[Phenom II|Phenom II X4 800-series]] processor. Furthermore, when market demand for budget dual-core or triple-core models exceeded the supply of partially defective chips, AMD also disabled fully functional cores on intact dies to meet lower-tier inventory quotas—which allowed enthusiasts to re-enable healthy, defect-free cores through motherboard firmware.<ref name="Toms_Hardware2026-1" />
+
+== List of AMD unlockable processors (core and cache) ==
+Unlocking success depended on individual silicon quality and stepping codes printed on the CPU heatspreader (such as <code>AC</code> for Deneb, <code>AD</code> for Propus, <code>AE</code> for Regor, and <code>CB</code> for Thuban).<ref name="www.cpu-world.com-1" />
+
+=== Sempron ===
+
+* [[Sempron]] '''130''' (1 core, 1 MB L2, ''Sargas'' / ''Regor'' die) – unlocks 2nd core to become an '''Athlon II X2 4300e'''.
+* '''Sempron 140''' (1 core, 1 MB L2, ''Sargas'' / ''Regor'' die) – unlocks 2nd core to become an '''Athlon II X2 4400e''' (or X2 440).
+* '''Sempron 145''' (1 core, 1 MB L2, ''Sargas'' / ''Regor'' die) – unlocks 2nd core to become an '''Athlon II X2 445'''.
+* '''Sempron 150''' (1 core, 1 MB L2, ''Sargas'' / ''Regor'' die) – unlocks 2nd core to become an '''Athlon II X2 450'''.
+
+=== Athlon X2 (K10-based) ===
+
+* [[Athlon 64 X2|Athlon X2]] '''5000+ (45 nm)''' (2 cores, no L3, ''Deneb'' die) – unlocks 3rd and 4th cores plus 6 MB L3 cache to become a '''Phenom FX-5000 Quad-Core'''.
+* '''Athlon X2 5200+ (45 nm)''' (2 cores, no L3, ''Deneb'' die) – unlocks 3rd and 4th cores plus 6 MB L3 cache to become a '''Phenom FX-5200 Quad-Core'''.
+* '''Athlon X2 6500 / 7450 / 7550 / 7750 BE / 7850 BE''' (2 cores, 2 MB L3, 65 nm ''Kuma'' / ''Agena'' die) – rarely unlocks 3rd and/or 4th cores to become a '''Phenom X3''' or '''Phenom X4'''.
+
+=== Athlon II ===
+[[File:AMD_Athlon_II_X4_630_1.jpg|right|thumb|An AMD Athlon II X4 630 processor; select ''Deneb''-based batches of this model could unlock 6 MB of disabled L3 cache]]
+'''Single-core Athlon II (100 series):'''
+
+* [[Athlon II]] '''160u / 170u''' (1 core, 1 MB L2, ''Regor'' die) – unlocks 2nd core to become an '''Athlon II X2 260u / 270u'''.
+
+'''Dual-core Athlon II X2 (200 series):'''
+
+* '''Athlon II X2 210e / 215 / 220''' (select ''Deneb''/''Propus''-harvested batches only; 2 cores, no L3) – unlocks 3rd and 4th cores (and 6 MB L3 cache on ''Deneb'' dies).
+
+'''Triple-core Athlon II X3 (400 series):'''
+
+* '''Athlon II X3 400e / 405e / 415e / 420e''' (3 cores, no L3, ''Propus'' or ''Deneb'' die) – unlocks 4th core (and 6 MB L3 cache on ''Deneb'' dies) to become an '''Athlon II X4 600e–620e''' or '''Phenom II X4 B05e–B20e'''.
+* '''Athlon II X3 425 / 435 / 440 / 445 / 450 / 455 / 460''' (3 cores, no L3, ''Propus'' or ''Deneb'' die) – unlocks 4th core (and 6 MB L3 cache on ''Deneb'' dies) to become an '''Athlon II X4''' or '''Phenom II X4 B25–B60'''.
+
+'''Quad-core Athlon II X4 (600 series):'''
+
+* '''Athlon II X4 620 / 630 / 635 / 640 / 645''' (select ''Deneb''-harvested batches; 4 cores, no L3) – unlocks 6 MB L3 cache to become a '''Phenom II X4 920–945'''.
+* '''Athlon II X4 640 (Zosma/Thuban batch, stepping <code>CB</code>)''' (4 cores, no L3, ''Thuban'' die) – unlocks 5th and 6th cores plus 6 MB L3 cache to become a '''Phenom II X6 1405T'''.
+
+=== Phenom II ===
+[[File:AMD_Phenom_II_x2_550.jpg|right|thumb|An AMD Phenom II X2 550 processor, which could often have its two disabled cores unlocked via motherboard firmware]]
+'''Dual-core Phenom II X2 (500 series):'''
+
+* [[Phenom II]] '''X2 545 / 550 / 550 BE / 555 BE / 560 BE / 565 BE / 570 BE''' (2 cores, 6 MB L3, ''Callisto'' / ''Deneb'' die) – unlocks 3rd and/or 4th cores to become a '''Phenom II X3''' or '''Phenom II X4 B45–B70'''.
+* '''Phenom II X2 B53 / B55 / B57 / B59''' (business-class; 2 cores, 6 MB L3, ''Deneb'' die) – unlocks 3rd and 4th cores to become a '''Phenom II X4'''.
+
+'''Triple-core Phenom II X3 (700 series):'''
+
+* '''Phenom II X3 700e / 705e / 710 / 715 BE / 720 / 720 BE / 740 BE''' (3 cores, 6 MB L3, ''Heka'' / ''Deneb'' die) – unlocks 4th core to become a '''Phenom II X4 05e–40'''.
+* '''Phenom II X3 B73 / B75 / B77''' (business-class; 3 cores, 6 MB L3, ''Deneb'' die) – unlocks 4th core to become a '''Phenom II X4'''.
+
+'''Quad-core Phenom II X4 (800 and 900T series):'''
+
+* '''Phenom II X4 805 / 810 / 820 / 830''' (4 cores, 4 MB L3, ''Deneb'' die) – unlocks the remaining 2 MB of L3 cache (6 MB total). (Note: The Phenom II X4 840 and 850 were Propus-based with no L3 cache to unlock.)
+* '''Phenom II X4 960T BE / 970 BE (OEM Zosma batch) / 840T''' (4 cores, 6 MB L3, ''Zosma'' / ''Thuban'' die) – unlocks 5th and 6th cores to become a '''Phenom II X6 1605T / 1705T / 1405T'''.
+
+=== Original Phenom (65 nm K10) ===
+Before the 45 nm Phenom II lineup launched, a small number of first-generation 65 nm triple-core Phenom processors could unlock a fourth core on SB750 motherboards, though success rates were much lower than with 45 nm chips:
+
+* [[List of AMD Phenom processors|Phenom]] '''X3 8450 / 8550 / 8650 / 8750 / 8750 BE / 8850 BE''' (3 cores, 2 MB L3, 65 nm ''Toliman'' / ''Agena'' die) – occasionally unlocks the 4th core to become a '''Phenom X4'''.
+
+=== Opteron (Server / Workstation) ===
+A few single-socket AM3 server processors shared the exact same 45 nm ''Deneb'' and ''Thuban'' silicon as desktop Phenom II chips and could be unlocked on consumer AM3 motherboards:
+
+* [[Opteron]] '''1381 / 1385 / 1389''' (4 cores, 6 MB L3, ''Suzuka'' / ''Deneb'' die) – normally sold as quad-cores, though rare OEM ''Thuban''-derived engineering/stepping batches could unlock up to 6 cores.
+
+== Other manufacturers ==
+Unlike AMD's 2009–2011 K10 processors, no other x86 desktop manufacturer supported free, BIOS-based core or cache unlocking, as competitors permanently severed disabled silicon at the factory. However, a few non-BIOS or non-PC exceptions occurred across other companies:
+
+=== Intel ===
+
+* '''No BIOS core or cache unlocking:''' Intel permanently disables unused cores and L3 cache via laser cutting or on-die [[EFuse|eFuses]], preventing motherboard firmware from re-enabling them.
+* [[Intel Upgrade Service]] '''(2010–2011):''' Intel briefly tested paid, software-based feature unlocking on select processors—most notably the '''[[Pentium (brand)#Westmere-based Pentiums|Pentium G6951]]''' (and later select Sandy Bridge models such as the '''Core i3-2312M''' and '''Pentium G622'''). Purchasing a $50 physical upgrade card provided a software key that enabled [[Hyper-Threading]] and unlocked 1 MB of additional L3 cache (from 3 MB to 4 MB).<ref>{{Cite web |date=2026-11-27 |title=AnandTech Forums: Technology, Hardware, Software, and Deals |url=https://forums.anandtech.com/ |access-date=2026-11-27 |website=AnandTech Forums: Technology, Hardware, Software, and Deals |language=en-US}}</ref>
+
+=== IBM, Sony, and Toshiba (STI) ===
+
+* '''Cell Broadband Engine (PlayStation 3):''' Designed with 8 Synergistic Processing Elements (SPEs), the PlayStation 3's Cell processor shipped with 1 SPE permanently disabled at the factory to improve wafer yields and 1 SPE reserved for the system hypervisor, leaving 6 available to games. On jailbroken consoles running custom firmware (such as OtherOS++), users could unlock the 7th hypervisor-reserved SPE via software exploits, though the 8th factory-disabled SPE remained permanently locked.
+
+=== Motorola ===
+
+* '''Motorola 68LC040 and 68EC040 (1990s):''' Sold as lower-cost variants of the [[Motorola 68040]] with the floating-point unit (FPU) or memory management unit (MMU) disabled, early production batches used full 68040 dies where the disabled units were not physically severed, allowing occasional unofficial workarounds before later revisions permanently disabled the circuitry.
+
+== Rare factory exceptions ==
+Unlike K10-era processors, modern AMD [[Zen (microarchitecture)|Zen]] processors have disabled cores permanently fused off at the hardware level and cannot be unlocked via BIOS. However, a notable factory exception occurred in late 2017:
+
+* [[Ryzen|Ryzen 5]] '''1600 and 1600X (2017):''' Advertised as 6-core, 12-thread processors, a small production batch manufactured in Penang, Malaysia during week 36 of 2017 (batch code <code>1736PGT</code> / <code>1736SUS</code>) shipped with all 8 cores and 16 threads already enabled out of the box. Rather than being user-unlockable via firmware, these chips left the factory without their two extra cores disabled due to a binning or packaging oversight.<ref>{{Cite web |title=TechPowerUp |url=https://www.techpowerup.com/ |access-date=2026-11-27 |website=TechPowerUp |language=en}}</ref>
+
+== See also ==
+
+* [[Product binning]]
+* [[Overclocking]]
+* [[List of AMD Phenom processors]]
+* [[List of AMD Athlon II processors]]
+* [[List of AMD Sempron processors]]
+
+== References ==
+{{Reflist}}

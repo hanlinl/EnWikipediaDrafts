@@ -1,0 +1,72 @@
+{{AfC submission|d|ai|u=OCD738|ns=118|decliner=Wikipedian12512|declinets=20261213031114|ts=20261119123931}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=The LLM link doesn’t go anywhere.  Cheers, <sub>[[Wikipedia:Wiki Workers United solidarity|In solidarity]]</sub> [[User:Wikipedian12512|Wikipedian12512]] ([[User talk:Wikipedian12512|Talking is fine]] &#124; [[Special:contributions/Wikipedian12512|contribs]]) 03:11, 13 December 2026 (UTC)}}
+
+{{AfC comment|1=<!-- Template:Addhat-->
+The title of this draft either has been disambiguated or will require disambiguation if accepted.
+
+If this draft has been disambiguated (renamed), submitters and reviewers are asked to consider whether the current title is the best possible disambiguation, and, if necessary, move (rename) this draft.
+
+If this draft is accepted, a hatnote will need to be added to the primary page to refer to this page.  If there is already a hatnote on the primary page, please review whether a disambiguation page is in order instead.  Please do not edit the hatnote on the primary page or insert a hatnote onto the primary page unless you are accepting this draft.
+
+The primary page that the hatnote should be added to is [[Edgar King]].
+
+You may ask for advice about hatnotes at [[WP:TEA|the Teahouse]]. [[User:Bobby Cohn|Bobby Cohn]]&nbsp;🍁 ([[User talk:Bobby Cohn|talk]]) 13:16, 19 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://chatgpt.com/c/6afd4bee-089c-83ea-8916-80ab40fd018a</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:OCD738|OCD738]] ([[User talk:OCD738|talk]]) 12:39, 19 November 2026 (UTC)}}
+
+----
+{{Short description|General Edgar King, Chief Surgeon at Pearl Harbor when the attack happened. }}
+{{Draft topics|biography|north-america|military-and-warfare}}
+{{AfC topic|bdp}}
+
+{{Infobox military person
+| name = Edgar King
+| birth_date = {{Birth date|1884|8|1}}
+| death_date = {{Death date and age|1970|10|17|1884|8|1}}
+| allegiance = United States
+| branch = [[United States Army]]
+| serviceyears = 1907–1946
+| rank = [[Brigadier general (United States)|Brigadier general]]
+| battles = [[World War II]]
+| awards = [[Army Distinguished Service Medal]]<br>[[Legion of Merit]]
+| spouse = Susan Nickerson Moody
+| children = 2
+}}
+
+'''Edgar King''' (August 1, 1884 – October 17, 1970) was a [[United States Army]] physician and [[brigadier general]] who served in the [[United States Army Medical Corps]] during [[World War II]]. He was chief surgeon of the Hawaiian Department during the [[attack on Pearl Harbor]] on December 7, 1941.<ref name="ArmyHistory">{{cite book |title=The Medical Department: Medical Service in the War Against Japan |publisher=United States Army Center of Military History |url=https://history.army.mil/Portals/143/Images/Publications/Publication%20By%20Title%20Images/M%20Pdf/medical-dpt-japan.pdf}}</ref>
+
+== Early life and family ==
+King was born on August 1, 1884, the son of Lilburn King and Minnie Childress. He graduated from the [[University of Arkansas]] in 1906 and the Army Medical School in 1907.<ref name="MedicalNews">{{cite journal |title=General King Awarded Legion of Merit |url=https://digirepo.nlm.nih.gov/ext/dw/101624968X9/PDF/101624968X9.pdf}}</ref>
+
+King married Susan Nickerson Moody, with whom he had two daughters.
+
+== Military career ==
+King served as a career officer in the United States Army Medical Corps, with assignments in the Philippines, China, the Panama Canal Zone, and the United States. He was promoted to lieutenant colonel on June 15, 1927, and colonel on June 15, 1933.
+
+In August 1939, King became chief surgeon of the Hawaiian Department. During 1940 and 1941, he oversaw preparations for a possible military emergency, including the expansion of medical facilities, acquisition of personnel, and development of emergency medical plans.<ref name="ArmyHistory"/>
+
+During the Japanese attack on Pearl Harbor on December 7, 1941, King was responsible for coordinating the Army's medical response in Hawaii. His responsibilities subsequently included medical services for military personnel and civilians in the territory.<ref name="ArmyHistory"/>
+
+King was promoted to brigadier general in the Army of the United States on October 25, 1942. He subsequently served as chief surgeon of United States Army Forces in the Central Pacific Area and Pacific Ocean Areas.
+
+King received the [[Army Distinguished Service Medal]] for his service following the attack on Pearl Harbor and the [[Legion of Merit]] for his work organizing and supporting medical units involved in operations in the Gilbert, Marshall, and Mariana Islands.<ref name="MedicalNews"/><ref>{{cite news |title=Brig. Gen. King Is Decorated |work=The New York Times |date=January 5, 1943 |url=https://www.nytimes.com/1943/01/05/archives/brig-gen-king-is-decorated.html}}</ref>
+
+He retired from the Army on January 31, 1946.
+
+== Death ==
+King died on October 17, 1970, at the age of 86.
+
+== References ==
+{{reflist}}
+
+{{DEFAULTSORT:King, Edgar}}
+{{Draft categories|
+[[Category:1884 births]]
+[[Category:1970 deaths]]
+[[Category:United States Army generals]]
+[[Category:United States Army Medical Corps officers]]
+[[Category:United States Army generals of World War II]]
+[[Category:Recipients of the Distinguished Service Medal (US Army)]]
+[[Category:Recipients of the Legion of Merit]]
+}}

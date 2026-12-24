@@ -1,0 +1,147 @@
+{{AfC submission|d|corp|u=Leia198|ns=118|decliner=Rht bd|declinets=20261112211525|ts=20261112104921}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Based on routine coverages like Partnership,  fundraising.  No independent sources to establish the notability. [[User:Rht bd|Rht bd]] ([[User talk:Rht bd|talk]]) 21:15, 12 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>ChatGPT was used to format a supplied article into wikitext and convert its existing references. Two minor punctuation and grammar corrections were made; the article was not rewritten.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Leia198|Leia198]] ([[User talk:Leia198|talk]]) 10:49, 12 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Leia198|Leia198]] ([[User talk:Leia198|talk]]) 10:36, 12 November 2026 (UTC)}}
+
+----
+
+{{Short description|Telecommunications software company}}
+{{Draft topics|software|business-and-economics|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox company
+| name = Mobileum
+| type = Private
+| industry = Telecommunications
+| founded = 2001
+| hq_location = Cupertino, California, United States
+| key_people = Mike Salfity, CEO
+| owner = Private equity
+| website = https://www.mobileum.com/
+}}
+
+== Company ==
+
+Mobileum is an analytics software vendor for the telecommunications industry that is headquartered in Cupertino, California. The company sells its software to mobile operators, satellite-based connectivity providers, MVNE/MVNOs, cable operators, mobile money operators, enterprises, and regulatory organizations. Some notable customers include Rakuten.<ref>[https://www.frontier-enterprise.com/rakuten-group-rings-up-mobileum-for-analytics/ Staff writer. Rakuten group rings up Mobileum for analytics. Frontier Enterprise.]</ref>, 3 Hong Kong<ref>[https://www.economymagazine.it/3-hong-kong-selects-mobileum-to-support-advanced-roaming-services/ 3 Hong Kong Selects Mobileum to Support Advanced Roaming Services. Economy Magazine.]</ref>, Telkomsel<ref>[https://www.telecomtv.com/content/ai/indonesia-s-telkomsel-targets-new-data-revenue-stream-with-mobileum-53808/ Ray Le Maistre. Indonesia’s Telkomsel targets new data revenue stream with Mobileum. TelecomTV.]</ref>, Megafon<ref>[https://www.telecompaper.com/news/megafon-picks-raid-revenue-assurance-platform-from-mobileum--1326448 News editor. Megafon picks RAID revenue assurance from Mobileum. Telecom Paper.]</ref>, BNET<ref>[https://developingtelecoms.com/telecom-technology/telecom-revenue-billing/11340-bnet-selects-mobileum-for-next-generation-revenue-assurance.html James Barton. BNET taps Mobileum for next generation revenue assurance. Developing Telecoms.]</ref>, Mobily Business<ref>[https://saudishopper.com.sa/en/mobily-business-improves-customer-experience-and-operational-efficiency-with-mobileum-credit-and-collections-solution/ Zamil Safwan. Mobily Business Improves Customer Experience and Operational Efficiency with Mobileum Credit and Collections Solution. Saudi ICT Shopper News.]</ref>, Grameenphone<ref>[https://www.tbsnews.net/economy/corporates/grameenphone-partners-mobileum-enhance-customer-experience-and-security-ai Grameenphone partners with Mobileum to enhance customer experience and security with AI-powered risk management solutions. The Business Standard.]</ref>, Smartfren<ref>[https://developingtelecoms.com/telecom-technology/customer-management/13587-smartfren-boosts-cem-in-indonesia-with-mobileum.html James Barton. Smartfren boosts CEM in Indonesia with Mobileum. Developing Telecoms.]</ref>, NTT Communications<ref>[https://autotechinsight.spglobal.com/news/5274426/mobileum-partners-with-ntt-com-for-integrated-connected-car-platform ATI News Team. Mobileum partners with NTT Com for integrated connected car platform. S&P Global.]</ref>, Audi<ref>[https://autotechinsight.spglobal.com/news/5261597/audi-deploys-mobileums-connected-car-testing-solution Audi deploys Mobileum's connected car testing solution. S&P Global.]</ref>, Spark New Zealand<ref>[https://www.reseller.co.nz/article/2069528/spark-taps-mobileum-to-protect-customers-from-known-scams.html Spark taps Mobileum to protect customers from known scams. Reseller.]</ref>, Saudi Telecom Company<ref>[https://www.enterprisesecuritymagapac.com/stc--and-mobileum STC & Mobileum AI based signaling fraud prevention. Enterprise Security APAC Magazine.]</ref> .
+
+== Current operations ==
+
+As of March 2025, Mobileum has 1,800 employees based in their global offices in Australia, Germany, Greece, India, Japan, Portugal, Singapore, UK, US, and United Arab Emirates. Mike Salfity is CEO and President of Mobileum.
+
+== Products and services ==
+
+Mobileum’s business includes technology research and development, software development, and software solutions delivered on-premises or as Software-as-a-Service (SaaS). It also provides managed services to support its customer deployments.
+
+Mobileum develops telecom analytics software for mobile roaming, network security, subscriber protection, telecom/phone fraud management and revenue assurance, domestic and international connectivity testing, data monetization, and subscriber customer intelligence<ref>[https://roaming.kaleidointelligence.com/champion-vendors-2023-press-release/ New Kaleido scores and champion roaming vendors announced for 8 product categories. Kaleido Intelligence.]</ref>. As of March 2026, 214 patents<ref>[https://patents.justia.com/assignee/mobileum-inc Patents assigned to Mobileum. JUSTIA Patents.]</ref> have been granted across its product portfolio.
+
+=== Roaming management ===
+
+Operators use Mobileum’s roaming management solutions to monetize their roaming services<ref>[https://www.juniperresearch.com/press/juniper-research-announces-winners-of-telco-innovation-2024-awards/ Juniper Research announces winners of telco innovation 2024 awards. Juniper Research.]</ref>. Its solutions include steering of roaming, MVNO roaming, traveler engagement, IoT packet printing, roaming analytics, roaming traffic and policy management, roaming campaign management, voice policy control, roaming exposure function (REF), policy control and charging rules function (PCRF), and GTP traffic routing (GTP Proxy).
+
+=== Network security management ===
+
+Communications service providers use Mobileum’s cross protocol signaling firewalls, voice and SMS firewalls to protect their networks and subscribers<ref>[https://roccoresearch.com/product/signalling-firewall-market-impact-report-2023/ Signalling firewall market impact report 2023. Rocco Research.]</ref> by identifying and mitigating scam, spam, location tracking, denial of service, and other attack vectors<ref>[https://www.reseller.co.nz/article/2069528/spark-taps-mobileum-to-protect-customers-from-known-scams.html Rob O’Neill. Spark taps Mobileum to protect customers from known scams. Reseller.]</ref>.
+
+=== Risk management ===
+
+Mobileum’s risk management platform (RAID) encompasses revenue assurance, telecom fraud management, and business assurance solutions. Telecom operators use Mobileum’s fraud management capabilities<ref>[https://www.thefastmode.com/technology-solutions/47849-mobileum-ai-fraud-detection-strengthens-5g-security-at-grameenphone Ray Sharma. Mobileum AI Fraud Detection Stregthens 5G Security at Grameenphone. The Fast Mode.]</ref> to counter roaming fraud, bypass fraud, SIP fraud, International Revenue Share Fraud (IRSF) and Wangiri fraud, robocalling and CLI spoofing, prepaid and subscription fraud, wholesale fraud, and SIM box detection. Mobileum’s revenue assurance products include usage assurance, rating and billing assurance, provisioning assurance, and prepaid balance validation. Mobileum’s business assurance products also support enterprises outside of the telecoms sector<ref>[https://www.telecoms.com/enterprise-telecoms/wedo-unveils-major-diversification-with-raid-launch Scott Bicheno. WeDo unveils major diversification with RAID launch. Telecoms.com]</ref> and cover partner incentive assurance, cost and margin assurance, and mobile money assurance.
+
+=== Testing, monitoring and assurance ===
+
+Mobile operators use Mobileum’s network testing and monitoring products to validate the quality of service (QoS) and quality of experience (QoE) of domestic and international networks and services before deployment and during commercial operation<ref>[https://www.gartner.com/en/documents/5912275 Market Guide for CSP Service and Network Assurance Solutions. Gartner. Retrieved 9 March 2026.]</ref>. It features GlobalRoamer®, dsTest and SITE, testing solutions which enable real-time, GSMA-compliant active testing to validate their core networks in the lab and in production phases and endorse network performance and roaming coverage and quality for 2G, 3G, LTE, CSFB, VoLTE, 5G, IoT, and emergency services.
+
+=== Customer experience management ===
+
+Mobileum’s deep network analytics software enables operators to use network data to improve customer experience, increase revenue and comply with telecom regulatory mandates. It supports multiple approaches to data collection, including a DPI-based probing platform (DNA) and probeless methods, in which records from different data sources are ingested, processed, filtered, enriched, and distributed to data consumers. The portfolio also includes an AI-based visualization, reporting, customer experience management (CEM), and data monetization platform that integrates with third-party systems.
+
+=== Data insights and monetization ===
+
+Mobileum's Data Insights and Monetization products process subscriber and network data to support customer analytics functions including subscriber segmentation, customer churn prediction, marketing campaigns, and competitive intelligence.
+
+== Technology partnerships and industry contributions ==
+
+Mobileum has established partnerships with leading telecommunications companies and organizations. It is an active participant in industry associations, including co-authoring and contributing to many industry standards, such as the GSMA IR.81 and FS.20. In 2026, Mobileum was appointed as the verification partner for the GSMA Industry Services’s launch of VOLTIS (Voice over LTE Interoperability and Testing Service) 5G Extension Verification Program<ref>[https://app.dealroom.co/news/feed/mobileum-partners-with-gsma-to-launch-voltis-5g-extension-for-global-roaming-verification Mobileum partners with GSMA to launch VOLTIS 5G extension for global roaming verification. Dealroom]</ref>.
+
+=== Technology partners ===
+
+* AWS (Amazon Web Services)
+* Google Cloud
+* Microsoft Azure
+* Napatech
+* Oracle
+
+=== Business partners ===
+
+* Airlinq
+* Apate
+* Comfone
+* Digis Squared
+* Ericsson
+* GMS<ref>[https://pipelinepub.com/news/12553 Mobileum and GMS partner to protect against Smishing and Spam. Pipeline Magazine.]</ref>
+* iBasis<ref>[https://www.telecompaper.com/news/ibasis-mobileum-partner-on-roaming-network-services-based-on-analytics--1294903 iBasis and Mobileum partner on roaming and network services based on analytics. Telecompaper.]</ref>
+* Sparkle<ref>[https://www.gsma.com/membership/resources/sparkle-and-mobileum-partner-to-provide-enhanced-connectivity-and-roaming-solutions-2/ Sparkle and Mobileum partner to provide enhanced connectivity and roaming solutions. GSMA.]</ref>
+* VoerEir
+* NOHOLD<ref>[https://www.telecompaper.com/news/mobileum-nohold-get-together-to-deliver-telecoms-focused-ai-support-system-product--1546786 News editor. Mobileum, Nohold get together to deliver telecoms-focused AI support system product. Telecompaper.]</ref>
+
+== History ==
+
+Founded in 2001 as Roamware, the company rebranded to Mobileum in 2014. Mobileum has expanded through several acquisitions throughout its history.
+
+=== 2001 ===
+
+Mobileum and Unwired Soft merged to create Roamware.
+
+=== 2009-2014 ===
+
+* 2009: Roamware acquired Macalla Software.{{cn}}
+* 2012: Roamware acquired ADECEF, Unify and IPCom<ref>[https://www.lightreading.com/oss-bss-cx/roamware-buys-adecef Roamware buys ADECEF. Light Reading.]</ref>.
+* 2014: Roamware divested Globetouch and rebranded to Mobileum.
+
+=== 2016 ===
+
+Audax PE acquired Mobileum<ref>[https://www.privateequitywire.co.uk/audax-private-equity-acquires-mobileum/ Audax Private Equity acquires Mobileum. Private Equity Wire]</ref>.
+
+=== 2017 ===
+
+Mobileum acquired Evolved Intelligence<ref>[https://www.mobileworldlive.com/network-tech/mobileum-strikes-deal-for-evolved-intelligence/ Kavit Majithia. Mobileum strikes deal for Evolved Intelligence. Mobile World Live.]</ref>.
+
+=== 2019 ===
+
+Mobileum acquired WeDo Technologies<ref>[https://www.lightreading.com/security/mobileum-parachutes-into-new-ballgame-with-70m-wedo-takeover Iain Morris. Mobileum parachutes into ‘new ballgame’ with $70M WeDo takeover. Light Reading.]</ref>.
+
+=== 2020 ===
+
+Mobileum acquired SIGOS<ref>[https://www.mobileworldlive.com/network-tech/mobileum-targets-5g-and-iot-push-with-sigos-takeover/ Yanitsa Boyadzhieva. Mobileum targets 5G and IoT push with SIGOS takeover. Mobile World Live.]</ref>.
+
+=== 2021 ===
+
+Mobileum acquired Developing Solutions and Niometrics<ref>[https://tracxn.com/d/acquisitions/acquisitions-by-mobileum/__jIly3S9ZiXTMgWm9IwIhGUbmMgxwhXoRcLgm-gAa-Cc List of Mobileum’s acquisitions. Tracxn.]</ref>.
+
+=== 2022 ===
+
+HIG Capital bought a majority stake in the company from Audax<ref>[https://mergr.com/transaction/audax-private-equity-exits-mobileum Audax Private Equity exits Mobileum. Mergr]</ref>.
+
+=== 2024 ===
+
+In September 2024, Mobileum announced that it had completed its financial restructuring to trim $530m debt<ref>[https://www.law360.com/bankruptcy-authority/articles/1861340/tech-firm-mobileum-enters-ch-11-to-trim-over-500m-debt Clara Geoghegan. Tech firm Mobileum enters Ch. 11 to trim over $500M debt. Law360.]</ref>. It announced a new ownership group consisting of Mobileum’s top three lenders<ref>[https://www.mobileworldlive.com/network-tech/mobileum-exits-chapter-11-bankruptcy-protection/ Mike Robuck, Mobileum exits Chapter 11 bankruptcy protection. Mobile World Live.]</ref>.
+
+== 2022 sale legal dispute ==
+
+In 2023, HIG Capital and Audax engaged in legal action against each other regarding HIG’s acquisition of Mobileum from Audax<ref>[https://www.transacted.io/audax-countersues-hig-capital-mobileum Sam Hillier, Audax Group Countersues H.I.G. Capital After Mobileum Fraud Claims. Transacted.]</ref>. As of February 2025, litigation between the two private equity companies continues in the Delaware Court<ref>[https://www.axios.com/2025/02/24/private-equity-feud-hig-audax Dan Primack, Private equity feud inchers closer to court. Axios.]</ref>
+
+== Awards and recognition ==
+
+Mobileum has been recognized by Deloitte Wireless Fast 500 Companies<ref>[https://www.v-empower.com/news/Deloitte_Fast_500_2007.pdf 2007 Technology Fast 500. Deloitte.]</ref>. Its technology has been recognized annually by Frost & Sullivan<ref>[https://www.frost.com/wp-content/uploads/2020/04/Mobileum-Award-Write-Up.pdf Telecom roaming test and security – Global. Best Practices Award 2019. Frost and Sullivan.]</ref>, Gartner<ref>[https://www.gartner.com/en/documents/5912275 Market Guide for CSP Service and Network Assurance Solutions. Gartner. Retrieved 9 March 2026.]</ref>, Juniper Research<ref>[https://www.juniperresearch.com/press/juniper-research-unveils-2025-telco-innovation-awards-winners/ Juniper Research aunveils 2025’s telco innovation award winners. Juniper Research]</ref>, Kaleido Intelligence<ref>[https://iot-now.com/2025/11/19/154227-cellusys-comfone-mobileum-orange-wholesale-syniverse-and-telna-ranked-1-champion-roaming-vendors-by-kaleido-intelligence/ Cellusys, Comfone, Mobileum, Orange Wholesale, Syniverse and Telna ranked number 1 champion roaming vendors by Kaleido Intelligence. IOTNow.]</ref>, and Rocco Research<ref>[https://rocco.group/the-leading-vendors-in-network-security-monetisation-2025/ The leading vendors in network security and monetization 2025. Rocco Research.]</ref> since 2017.
+
+== External links ==
+
+* [https://www.mobileum.com/ Mobileum Official Website]
+* [https://www.linkedin.com/company/mobileum/ Mobileum on LinkedIn]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

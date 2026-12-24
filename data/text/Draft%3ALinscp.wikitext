@@ -1,0 +1,83 @@
+{{AfC submission|d|corp|u=HendrikUlmer|ns=118|decliner=AriuCH|declinets=20261022000436|ts=20261021233208}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used VSCode GitHub Copilot to review my text.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:HendrikUlmer|HendrikUlmer]] ([[User talk:HendrikUlmer|talk]]) 23:32, 21 October 2026 (UTC)}}
+
+----
+
+{{Short description|Cross-platform file manager and file-transfer client}}
+{{Draft topics|software|computing|technology}}
+{{AfC topic|stem}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox software
+| name                   = linscp
+| developer              = Eduardo Correia
+| released               = {{Start date|2026|10|19}}
+| programming language   = C++
+| operating system       = [[Linux]], [[Microsoft Windows]]
+| genre                  = File manager, file-transfer client
+| license                = [[GNU General Public License]] version 3
+| website                = {{URL|https://linscp.org/}}
+| repo                   = {{URL|https://github.com/99ecarvalho/linscp}}
+}}
+
+'''linscp''' (''Linux Secure Copy'') is a cross-platform [[file manager]] and [[SSH File Transfer Protocol]] (SFTP), [[File Transfer Protocol]] (FTP), [[WebDAV]], [[Amazon S3]], and [[Secure copy protocol]] (SCP) client for [[Linux]] and [[Microsoft Windows]]. Its source code is publicly available on [https://github.com/99ecarvalho/linscp GitHub].<ref name="readme" /> The software is distributed under the [[GNU General Public License]], version 3.<ref name="overview">{{cite web |title=linscp |url=https://linscp.org/ |website=linscp.org |access-date=21 October 2026}}</ref>
+
+==Program==
+linscp transfers files between a local computer and remote [[server (computing)|servers]]. It also provides tools to browse and manage remote files, compare directories, and synchronize their contents. SFTP and SCP connections use the [[Secure Shell]] (SSH) protocol.<ref name="overview" />
+
+The application provides two graphical layouts. Its Commander layout displays local and remote files in side-by-side panels, while the Explorer layout displays the remote files with a folder tree. The client can queue transfers and edit remote files using an internal or external editor.<ref name="overview" />
+
+The separate '''linscp-cli''' console client supports scripting and automation. The graphical and console clients share sites, settings and scripts across Linux and Windows. The project distributes packages for 64-bit Linux and for 64-bit Windows 10 and 11.<ref name="readme">{{cite web |title=linscp |url=https://github.com/99ecarvalho/linscp#readme |website=GitHub |access-date=21 October 2026}}</ref>
+
+linscp uses [[WinSCP]]'s core for sessions, transfers, scripting and messages, with an interface built using [[Qt (software)|Qt]]. Its SSH, SFTP and SCP support uses components from [[PuTTY]]; FTP and FTPS use [[FileZilla]]'s FTP engine; WebDAV uses [[neon (software)|neon]]; and Amazon S3 support uses [[libs3]]. [[OpenSSL]] provides [[TLS]] and cryptographic functions. linscp is an independent project and is not affiliated with or endorsed by WinSCP.<ref name="credits">{{cite web |title=Licence and credits |url=https://linscp.org/manual/about/license-and-credits/ |website=linscp |access-date=21 October 2026}}</ref><ref name="readme" />
+
+==Features==
+* Support for SFTP and SCP over SSH, FTP and FTPS, WebDAV, and Amazon S3-compatible storage.
+* Commander and Explorer graphical layouts.
+* A site manager for saved connections, session URLs, and imports from PuTTY and KiTTY sessions, OpenSSH configuration, FileZilla, and WinSCP INI files.<ref name="imports">{{cite web |title=Site Manager |url=https://linscp.org/manual/connecting/site-manager/ |website=linscp |access-date=21 October 2026}}</ref>
+* Queued and resumable transfers, transfer presets, and speed limits.
+* Preservation of file modification timestamps during transfers.<ref name="timestamps">{{cite web |title=Transfer settings |url=https://linscp.org/manual/transfers/transfer-settings/ |website=linscp |access-date=21 October 2026}}</ref>
+* Directory comparison and synchronization, including keeping a remote directory up to date.
+* Remote file editing with automatic upload after saving.
+* Command-line automation through linscp-cli, including script generation from a session.
+* SSH password, public-key, keyboard-interactive, and Kerberos authentication; support for Pageant and OpenSSH agents; host-key and TLS-certificate checks; and an optional master password for saved passwords.<ref name="auth">{{cite web |title=Authentication |url=https://linscp.org/manual/connecting/authentication/ |website=linscp |access-date=21 October 2026}}</ref>
+* Windows integration with File Explorer, including Send To uploads, drag and drop, the local file context menu, URL handlers, and a taskbar jump list.<ref name="shell">{{cite web |title=Windows shell integration |url=https://linscp.org/manual/integration/windows-shell/ |website=linscp |access-date=21 October 2026}}</ref>
+* A .NET assembly for C# and PowerShell that can control linscp-cli on Linux and Windows.<ref name="dotnet">{{cite web |title=WinSCP .NET assembly and PowerShell |url=https://linscp.org/manual/scripting/dotnet-assembly/ |website=linscp |access-date=21 October 2026}}</ref>
+* Interface translations in 53 languages and a portable mode.<ref name="readme" />
+
+==History==
+The first published pre-release, version 0.2.0, appeared on 15 October 2026.<ref>{{cite web |title=linscp 0.2.0 |url=https://github.com/99ecarvalho/linscp/releases/tag/v0.2.0 |website=GitHub |access-date=21 October 2026}}</ref> The first official release, version 0.7.0, was published on 19 October 2026.<ref>{{cite web |title=linscp 0.7.0 |url=https://github.com/99ecarvalho/linscp/releases/tag/v0.7.0 |website=GitHub |access-date=21 October 2026}}</ref>
+
+==See also==
+{{Portal|Free and open-source software}}
+* [[Comparison of file managers]]
+* [[Comparison of file transfer protocols]]
+* [[Comparison of file synchronization software]]
+* [[Comparison of SSH clients]]
+
+==References==
+{{Reflist}}
+
+==External links==
+* [https://linscp.org/ Official website]
+* {{GitHub|99ecarvalho/linscp}}
+* [https://linscp.org/manual/ User manual]
+
+{{Cryptographic software}}
+{{File managers}}
+
+{{DEFAULTSORT:Linscp}}
+[[:Category:Cryptographic software]]
+[[:Category:Data synchronization]]
+[[:Category:Free file managers]]
+[[:Category:Free file transfer software]]
+[[:Category:Free FTP clients]]
+[[:Category:Free multilingual software]]
+[[:Category:Free software programmed in C++]]
+[[:Category:Orthodox file managers]]
+[[:Category:Portable software]]
+[[:Category:SSH File Transfer Protocol clients]]
+[[:Category:Utility software for Linux]]
+[[:Category:Utility software for Windows]]
+[[:Category:Software using the GNU General Public License]]

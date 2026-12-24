@@ -1,0 +1,37 @@
+{{AfC submission|d|event|u=Benjamin-Vieracker10|ns=118|reviewer=Cheese240|reviewts=20261203210016|decliner=Cheese240|declinets=20261203211057|ts=20260929132901}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=The first source doesn't pass [[WP:SELFPUBLISH]] and while the second source is reliable this siege is barely talked about. [[User:Cheese240|<span style="color:#706C00; font-family: Cinzel, serif; letter-spacing:0.05em;">Cheese240</span>]] ([[User talk:Cheese240#top|talk]])    21:10, 3 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikihttps://chatgpt.com/share/6abbbcee-7108-83eb-8ba9-9758bdde556a
+I used it for sources</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Benjamin-Vieracker10|Benjamin-Vieracker10]] ([[User talk:Benjamin-Vieracker10|talk]]) 13:29, 29 September 2026 (UTC)}}
+
+----
+{{Draft topics|western-europe|military-and-warfare}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+The siege of the Plassenburg was a military engagement during the war of the 4th coalition between french-bavarian forces against a local prussian garrison. The siege lasted from October 10th to Novemeber 25th and ended with a french victory after the garrison capitulated.<ref>{{Cite web |url=http://www.starks-historische-spurensuche.de/plassenburg/Plassenburgzeitung/content/1806_Kapitulation%20Plassenburg.html |access-date=2026-09-29 |website=www.starks-historische-spurensuche.de}}</ref> The fortress was subsequently demilitarised on oders from Napoleon personally<ref>{{Cite web |last=Bayreuth |first=Verlagsgruppe Hof, Coburg, Suhl |title=Napoleon auf der Plassenburg: Feldherr und Frauenheld - Nordbayerischer Kurier |url=https://www.kurier.de/inhalt.napoleon-auf-der-plassenburg-feldherr-frauenheld-fette-ratte.38ebc3cc-3034-41b3-9224-8dc398f952e1.html |access-date=2026-09-29 |website=www.kurier.de |language=de}}</ref>
+
+{{Infobox military conflict
+| conflict          = Siege of the Plassenburg(1806)
+| location          = Kulmbach
+| part_of           = War of the 4th coalition
+| combatant1        = Bavaria
+| combatant1b       = 
+| combatant2        = Prussia
+| strength1         = ~2000
+| strength2         = 620 soliders, 18 offciers
+400-800 civilians as workforce
+| units1            = 1 Battalion, 6th Regiment(later)
+| units2            = local garrison
+| casualties1       = unknown, probably light
+| casualties2       = entire garrison surrenderd
+| image             = Plassenburg, Kulmbach from Rehturm.jpg
+| caption           = The Plassenburg today
+| result            = Franco-bavarian victory
+}}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

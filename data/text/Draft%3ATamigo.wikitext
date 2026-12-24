@@ -1,0 +1,62 @@
+{{AfC submission|d|ai|u=MPinkepank|ns=118|decliner=ChrysGalley|declinets=20261202101925|reason2=corp|ts=20261202100816}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Two problems, one is solvable, the other probably is not solvable. AI text must not enter Wikipedia, and clearly it has here. I appreciate the AI declaration, but under [[WP:NOLLM]] AI is banned and the usage here is not covered by the two exceptions. But the article can be rewritten from scratch, by purely human endeavour.
+Under [[WP:NCORP]] businesses need to show corporate depth and for SaaS companies, founded not that long ago and not particularly big, that is usually an impossible task. This is because, as here, the sources all relate to corporate trivia and mostly not reliable independent sources either. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 10:19, 2 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (an AI assistant by Anthropic) to research sources and draft the text. I am employed by tamigo (conflict of interest).</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:MPinkepank|MPinkepank]] ([[User talk:MPinkepank|talk]]) 10:08, 2 December 2026 (UTC)}}
+
+----
+{{Short description|Danish workforce management software company}}
+{{Draft topics|business-and-economics|stem}}
+{{AfC topic|org}}
+
+<!-- PRE-SUBMISSION NOTES (delete before submitting)
+ 1. COI: Author is employed by tamigo. Disclose on user page and on the draft talk page with {{Connected contributor}}.
+ 2. NOTABILITY (WP:NCORP) is NOT yet established. Independent, in-depth sources still needed. Current sources: one press release (Viking Growth), one paywalled trade report (PEI), one newsletter (NordicTech). Company/investor pages are primary and can only support basic facts.
+ 3. Items marked TBD need an independent source before inclusion.
+-->
+{{Infobox company
+| name = tamigo
+| type = Private
+| industry = [[Workforce management]] software
+| founded = 2006
+| founder = Jakob Toftgaard
+| hq_location_city = [[Copenhagen]]
+| hq_location_country = Denmark
+| key_people = Jakob Toftgaard ([[Chief executive officer|CEO]])
+| products = Cloud-based workforce management platform (web and mobile app)
+| num_employees = 100+ (2026)<ref name="vg2026"/>
+| homepage = {{URL|https://www.tamigo.com}}
+}}
+
+'''tamigo''' is a Danish [[software as a service]] company that develops a cloud-based [[workforce management]] platform, with a web application and a mobile app. It is headquartered in [[Copenhagen]], Denmark.<ref name="vg2026">{{cite press release |title=Accel-KKR acquires European workforce management solution tamigo, a Viking Growth portfolio company |publisher=Viking Growth |via=Mynewsdesk |date=24 March 2026 |url=https://www.mynewsdesk.com/no/viking-growth/pressreleases/accel-kkr-acquires-european-workforce-management-solution-tamigo-a-viking-growth-portfolio-company-3429599 |access-date=2 December 2026}}</ref>
+
+== History ==
+tamigo was founded in 2006 by Jakob Toftgaard.<ref name="vg2026"/><ref name="nordictech">{{cite web |title=Viking Growth exits Tamigo as Accel-KKR builds Nordic HR |website=NordicTech |date=25 March 2026 |url=https://nordictech.news/p/viking-growth-tamigo-exit-accel-kkr-nordic-hr |access-date=2 December 2026}}</ref> The company describes its origins as a request from a planner at the Danish restaurant chain Sticks'n'Sushi.<ref name="about">{{cite web |title=About us |publisher=tamigo |url=https://www.tamigo.com/about-us |access-date=2 December 2026}}</ref> <!-- primary source; replace with independent source if possible -->
+
+In December 2019, the Norwegian investor Viking Venture (renamed Viking Growth in 2025) made an investment in tamigo and became a minority shareholder.<ref name="vg2019">{{cite web |title=Viking Growth invests in workforce management company tamigo |publisher=Viking Growth |date=5 December 2019 |url=https://vikinggrowth.com/news/viking-growth-invests-in-workforce-management-company-tamigo |access-date=2 December 2026}}</ref><ref name="nordic9">{{cite web |title=tamigo raised 9.3 million euro from Viking Ventures |website=Nordic9 |date=3 December 2019 |url=https://nordic9.com/news/tamigo-raised-9-3-million-euro-from-viking-ventures-news8795179920/ |access-date=2 December 2026}}</ref><ref name="pen">{{cite web |title=Viking Venture invests in workforce management company tamigo |website=private-equitynews.com |date=5 December 2019 |url=https://www.private-equitynews.com/news/viking-venture-invests-in-workforce-management-company-tamigo/ |access-date=2 December 2026}}</ref> <!-- TBD: investment amount not stated in text. Nordic9 reports EUR 9.3m; FinSMEs body says "not disclosed". Add only if a reliable source is consistent. -->
+
+In March 2026, Accel-KKR announced it had acquired a significant stake in the company from Viking Growth; financial terms were not disclosed.<ref name="vg2026"/><ref name="pei">{{cite news |last=Rose |first=Sophie |title=Viking Growth exits Tamigo to Accel-KKR |work=PEI Private Equity |date=25 March 2026 |url=https://www.privateequityinternational.com/viking-growth-exits-tamigo-to-accel-kkr/ |access-date=2 December 2026}}</ref>
+
+<!-- TBD - needs independent source: June 2025 acquisition of former resellers in Benelux, Norway and Spain (only tamigo's own press release found; it is inconsistent about "resellers" vs "subsidiaries"). -->
+
+== Products ==
+tamigo offers a platform that integrates employee scheduling, time and attendance, HR administration, financial simulation and internal communication.<ref name="vg2026"/> It targets shift-based businesses such as retail and hospitality chains.<ref name="nordictech"/> <!-- TBD: independent source for target segment beyond company statements -->
+
+== Operations ==
+As of 2026, tamigo was reported to have more than 400,000 users across about 1,500 companies in more than 20 countries.<ref name="vg2026"/> <!-- TBD: independent customer/user figures; currently from investor press release, attribute or replace -->
+
+== Industry analyst coverage ==
+In January 2026, tamigo was among the 21 vendors covered in the ''IDC MarketScape: Europe, Middle East, and Africa AI-Enabled Workforce Management and Compliance 2025–2026 Vendor Assessment''.<ref name="idc">{{cite web |last=Lykkegaard |first=Bo |title=IDC MarketScape: Europe, Middle East, and Africa AI-Enabled Workforce Management and Compliance 2025–2026 Vendor Assessment |publisher=IDC |date=January 2026 |url=https://my.idc.com/getdoc.jsp?containerId=EUR153005725 |access-date=2 December 2026}}</ref> <!-- TBD: add tamigo's positioning/assessment from the full report; only the vendor list was verifiable (paywalled). -->
+
+== See also ==
+* [[Workforce management]]
+
+== References ==
+{{Reflist}}
+
+[[:Category:Software companies of Denmark]]
+[[:Category:Companies based in Copenhagen]]
+[[:Category:Workforce management software]]
+[[:Category:Companies established in 2006]]
+[[:Category:Software companies established in 2006]]

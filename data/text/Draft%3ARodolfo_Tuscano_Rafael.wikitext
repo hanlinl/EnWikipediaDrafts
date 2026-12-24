@@ -1,0 +1,58 @@
+{{AfC submission|d|bio|u=Rtrafaelmd|ns=118|decliner=Jishara|declinets=20261014212917|reason2=ai|ts=20261014082826}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Unfortunately we don't accept articles where text was written by AI. Furthermore no sources support notability. Let me know if you have any questions or would like any advice. [[User:Jishara|Jishara (please ping upon response)]] ([[User talk:Jishara|talk]]) 21:29, 14 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to draft the text from my own curricula vitae and the facts I supplied, and to format it in wikitext. I reviewed and corrected every statement before publishing.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Rtrafaelmd|Rtrafaelmd]] ([[User talk:Rtrafaelmd|talk]]) 08:28, 14 October 2026 (UTC)}}
+
+----
+
+{{Short description|Filipino family physician and medical educator}}
+{{Draft topics|biography|southeast-asia|medicine-and-health}}
+{{AfC topic|blp}}
+
+{{Infobox medical person
+| name             = Rodolfo Tuscano Rafael
+| honorific_suffix = M.D., FPAFP, FPAAB
+| image            = Rodolfo T. Rafael 2026.png
+| caption          = Rafael in 2026
+| birth_date       = {{birth date and age|1967|7|24}}
+| birth_place      = Tabugoc, [[Pandan, Catanduanes]], Philippines
+| education        = [[Far Eastern University]] (B.S. Biology)<br />[[Our Lady of Fatima University]] (M.D.)
+| profession       = Physician
+| field            = [[Family medicine]], [[medical informatics]]
+| work_institutions = [[Lyceum-Northwestern University]]
+| spouse           = Amelyn U. Ramos-Rafael
+}}
+
+'''Rodolfo Tuscano Rafael''' (born 24 July 1967) is a Filipino [[family physician]] and medical educator. He is a professor at the College of Medicine of [[Lyceum-Northwestern University]] – Dr. Francisco Q. Duque Medical Foundation in [[Dagupan]], [[Pangasinan]], where he chairs the department of research and biostatistics, evidence-based medicine and medical informatics. He developed the Family-Oriented Electronic Medical Record adopted by the Philippine Academy of Family Physicians.
+
+== Early life and education ==
+Rafael was born in Tabugoc, [[Pandan, Catanduanes]]. He earned a Bachelor of Science in Biology from [[Far Eastern University]] in 1987 and a Doctor of Medicine from [[Our Lady of Fatima University]] in 1993, and completed his internship at the [[National Kidney and Transplant Institute|National Kidney Institute]] in 1993–1994.
+
+== Career ==
+Rafael has practised as a family physician in Pangasinan since 1996. He became a diplomate of the Philippine Academy of Family Physicians (PAFP) in 2012 and a fellow in 2015, and a fellow of the Philippine Association of Academic Biochemists in 2022. He served as president of the PAFP Pangasinan Chapter from 2006 to 2008.
+
+He joined the faculty of the Lyceum-Northwestern University College of Medicine in 2002, teaching physiology, biochemistry and medical informatics. He heads the college's Medical Education Unit, is a member of the university research ethics committee, and has been president of the university's faculty club since 2015.
+
+=== Medical informatics ===
+Rafael developed the PAFP Family-Oriented Electronic Medical Record, which the Academy adopted as its official electronic medical record for family physicians. He presented the system as a plenary speaker at the PAFP's 51st annual convention in 2012. He is a member of the WONCA Informatics Working Party and the Philippine Medical Informatics Society.
+
+== Selected publications ==
+* {{cite journal |last1=Bautista |first1=L. G. |last2=Santos |first2=D. G. E. |last3=Haque |first3=G. A. Jr. |last4=Veluchamy |first4=A. V. |last5=Santos |first5=J. E. |last6=Rafael |first6=R. T. |title=In vivo genotoxicity testing of ''Sesbania grandiflora'' (Katuray) flower methanol extract |journal=International Journal of Pharma Medicine and Biological Sciences |volume=11 |issue=1 |pages=14–19 |year=2022 |doi=10.18178/ijpmbs.11.1.14-19}}
+
+== Awards ==
+* Most Outstanding Family Physician in Pangasinan, conferred by the Pangasinan Medical Society upon selection by the PAFP Pangasinan Chapter, at the Society's centennial induction ceremonies in Dagupan on 18 July 2026
+
+== References ==
+{{reflist}}
+
+<!-- INDEPENDENT SOURCES NEEDED: Before submission, add citations (<ref>...</ref>) from newspapers, PAFP or Pangasinan Medical Society publications, university announcements, or conference programmes that confirm the statements above. Wikipedia reviewers decline biographies without them. -->
+
+{{DEFAULTSORT:Rafael, Rodolfo Tuscano}}
+{{Draft categories|
+[[Category:1967 births]]
+[[Category:Living people]]
+[[Category:People from Catanduanes]]
+[[Category:Far Eastern University alumni]]
+[[Category:Our Lady of Fatima University alumni]]
+}}

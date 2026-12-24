@@ -1,0 +1,93 @@
+{{AfC submission|d|bio|u=~2026-66394-38|ns=118|decliner=Spiderone|declinets=20261224120011|reason2=ai|ts=20261224114722}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help organize the article structure, improve the wording, and format the references in wiki markup. I provided the biographical information and source links, and I am responsible for checking the accuracy of the content and references before submission.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-66394-38|~2026-66394-38]] ([[User talk:~2026-66394-38|talk]]) 11:47, 24 December 2026 (UTC)}}
+
+----
+{{Short description|Kurdish media professional and web developer}}
+{{Draft topics|biography|internet-culture}}
+{{AfC topic|blp}}
+
+<nowiki>{{Infobox person</nowiki>
+ <code>| name              = Nhêl Xelîl Kemal
+ <nowiki>|</nowiki> image             = Nhel Xelil - IT - نھێل خەلیل.jpg
+ <nowiki>|</nowiki> caption           = Nhêl Xelîl Kemal
+ <nowiki>|</nowiki> birth_date        = <nowiki>{{Birth date and age|1998|8|18}}</nowiki>
+ <nowiki>|</nowiki> birth_place       = <nowiki>[[Duhok]]</nowiki>, <nowiki>[[Kurdistan Region]]</nowiki>, <nowiki>[[Iraq]]</nowiki>
+ <nowiki>|</nowiki> nationality       = Kurdish
+ <nowiki>|</nowiki> education         = Diploma in Computer Science and Information Technology (IT), Rend Institute, Duhok
+ <nowiki>|</nowiki> occupation        = Media professional<nowiki><br></nowiki>Director<nowiki><br></nowiki>Web developer
+ <nowiki>|</nowiki> known_for         = XaniAI<nowiki><br></nowiki>Kurdish geographical names on <nowiki>[[Google Maps]]</nowiki>
+ <nowiki>|</nowiki> residence         = <nowiki>[[Duhok]]</nowiki>, <nowiki>[[Kurdistan Region]]</nowiki>
+ <nowiki>|</nowiki> other_names       = Nhel Xelil
+ <nowiki>|</nowiki> website           = <nowiki>{{URL|https://nhelxelil.net|Official website}}</nowiki>
+ }}
+ 
+ <nowiki>'''</nowiki>Nhêl Xelîl Kemal<nowiki>'''</nowiki> (born 18 August 1998), also known as <nowiki>'''</nowiki>Nhel Xelil<nowiki>'''</nowiki>, is a Kurdish digital media professional, media production manager, and web developer based in <nowiki>[[Duhok]]</nowiki>, <nowiki>[[Kurdistan Region]]</nowiki>, <nowiki>[[Iraq]]</nowiki>. His work has included digital media, information technology, and Kurdish digital projects.
+ 
+ <nowiki>== Early life and education ==</nowiki>
+ 
+ Nhêl Xelîl Kemal was born on 18 August 1998 in Duhok, Kurdistan Region, Iraq. He obtained a diploma in computer science and information technology (IT) from Rend Institute in Duhok.
+ 
+ <nowiki>== Professional activities ==</nowiki>
+ 
+ <nowiki>=== Media and broadcasting ===</nowiki>
+ 
+ Kemal has worked in digital media, content production, and social media management. His professional activities have included working with <nowiki>[[Radio Duhok]]</nowiki> and contributing to the development of the station's digital presence.<nowiki><ref name="radioduhok">{{cite web
+  |title=About Radio Duhok
+  |url=https://radioduhok.com/about-radio-duhok/
+  |publisher=Radio Duhok
+  |access-date=24 December 2026
+ }}</ref></nowiki>
+ 
+ He has also participated in media projects at Navenda Xanî ya Rewşenbîrî û Ragihandinê (Xanî Centre for Culture and Media).
+ 
+ <nowiki>=== XaniAI ===</nowiki>
+ 
+ Kemal contributed to the technical development and web hosting of the XaniAI platform.<nowiki><ref name="xaniai">{{cite web
+  |title=XaniAI
+  |url=https://navendaxani.com/xani-ai/
+  |publisher=Navenda Xanî ya Rewşenbîrî û Ragihandinê
+  |access-date=24 December 2026
+ }}</ref></nowiki>
+ 
+ The project operates under the umbrella of Navenda Xanî ya Rewşenbîrî û Ragihandinê and aims to promote the use of artificial intelligence in the Kurdish language, particularly the Badini dialect.
+ 
+ <nowiki>=== Kurdish geographical names on Google Maps ===</nowiki>
+ 
+ In December 2026, Kemal's efforts to preserve and restore Kurdish geographical names on <nowiki>[[Google Maps]]</nowiki> were covered by Kurdish media outlets.
+ 
+ The subject was featured in a video report published by <nowiki>''</nowiki>Bizav<nowiki>''</nowiki>.<nowiki><ref name="bizav">{{cite web
+  |title=Video report about Kurdish geographical names on Google Maps
+  |url=https://www.facebook.com/share/v/1Ef5TEBadR/
+  |publisher=Bizav
+  |language=ku
+  |access-date=24 December 2026
+ }}</ref></nowiki>
+ 
+ It was also covered in a video report by <nowiki>''</nowiki>Kurdistan TV<nowiki>''</nowiki>.<nowiki><ref name="ktv">{{cite web
+  |title=Video report about Kurdish geographical names on Google Maps
+  |url=https://www.facebook.com/share/v/19vBJ53G5P/
+  |publisher=Kurdistan TV
+  |language=ku
+  |access-date=24 December 2026
+ }}</ref></nowiki>
+ 
+ <nowiki>== Publications ==</nowiki>
+ 
+ Kemal has published articles on information technology and media in the newspaper <nowiki>''</nowiki>Evro<nowiki>''</nowiki>. Some of his articles are available on the Calaméo platform.
+ 
+ <nowiki>== References ==</nowiki>
+ 
+ <nowiki><references /></nowiki>
+ 
+ <nowiki>== External links ==</nowiki>
+ 
+ <nowiki>*</nowiki> <nowiki>[https://xaniai.com XaniAI]</nowiki>
+ <nowiki>*</nowiki> <nowiki>[https://nasname.org/a/3 Nasname]</nowiki>
+ <nowiki>*</nowiki> <nowiki>[https://radioduhok.com Radio Duhok]</nowiki>
+ <nowiki>*</nowiki> <nowiki>[https://nhelradio.site Nhel Radio]</nowiki>
+ <nowiki>*</nowiki> <nowiki>[https://nhelxelil.net Official website]</nowiki>
+ 
+ <nowiki>[[:Category:Living people]]</nowiki>
+ <nowiki>[[:Category:1998 births]]</nowiki>
+ <nowiki>[[:Category:Kurdish people]]</nowiki></code>

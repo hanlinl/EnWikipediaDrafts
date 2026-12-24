@@ -1,0 +1,60 @@
+{{AfC submission|d|corp|u=Talat at BIOR|ns=118|reviewer=Operator 16|reviewts=20261012121652|decliner=Operator 16|declinets=20261012132327|reason2=ai|ts=20261012101447}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Hi Talat, I wanted to thank you for your submission. I do have to decline it at this time but there is a path to improving this to get it approved. 
+
+First things first, per [[WP:NEWLLM]] nothing can be outright written with an LLM on here anymore so all the generated text has to go. You can still use it to copyedit and such just not whole cloth prose. The issue you here is that rewriting what you already have doesn't fix the notability problem. This leads me to my second point.
+
+Second, this institute doesn't meet [[WP:NCORP]], which says "only a small percentage of the world's organizations meet the requirements for a Wikipedia article" Y'all will need some independent, reliable sources like BBC or something for citations. If there are no independent sources getting an article stood up about this topic might be untenable. I do understand that primary sources can be very valuable but due to the topic, independent coverage is necessary. If this type of coverage doesn’t exist yet, the draft can’t be accepted however it’s written. 🌴[[User:Operator 16|<span style="color:#6B8E4E;font-weight:bold">Operator 16</span>]] ([[User talk:Operator 16|<span style="color:#6B8E4E">talk</span>]]) 13:23, 12 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Declared use of AI. This draft was written with Claude (an AI assistant) operated by a BIOR staff member, who directed it, has declared the paid connection on the user page and the draft talk page, and reviewed the draft before submitting. The assistant drafted the wiki markup from sources it opened and checked on 12 October 2026 (Companies House, HRZone, Recruiter, Hunt Scanlon Media, Onrec, the Department for Education end-point assessment register, Skills England and Find a Tender). No reference was invented; each one resolves to the page cited. No chat transcript link is available, which is why this description is given instead. Corrections are welcome.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Talat at BIOR|Talat at BIOR]] ([[User talk:Talat at BIOR|talk]]) 10:14, 12 October 2026 (UTC)}}
+
+----
+
+{{Short description|British professional body for recruitment}}
+{{Draft topics|business-and-economics|stem}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove this line before article has been created. -->
+
+{{Infobox organization
+| name          = The British Institute of Recruiters
+| abbreviation  = BIOR
+| former_name   = Institute of Recruiters (2012–2017)
+| formation     = {{start date and age|2011|03|23}}
+| type          = [[Professional association]]
+| status        = [[Private company limited by guarantee]]
+| headquarters  = [[Manchester]], England
+| region_served = United Kingdom
+| leader_title  = Director-General
+| leader_name   = Azmat Mohammed
+| website       = {{URL|https://ior.org}}
+}}
+
+'''The British Institute of Recruiters''' ('''BIOR''') is a [[professional association|professional body]] for the [[recruitment]] industry in the United Kingdom, based in [[Manchester]].<ref name="CH">{{cite web |title=The British Institute of Recruiters, company number 07575583 |url=https://find-and-update.company-information.service.gov.uk/company/07575583 |website=Companies House |publisher=UK Government |access-date=12 October 2026}}</ref><ref name="HRZone2011">{{cite news |title=Institute of Recruiters launched |url=https://hrzone.com/institute-of-recruiters-launched/ |work=HRZone |date=2 June 2011 |access-date=12 October 2026}}</ref> Incorporated as a company limited by guarantee on 23 March 2011, it launched on 1 June 2011 as the Institute of Recruiters before adopting its current name on 9 May 2017.<ref name="CH"/><ref name="HRZone2011"/><ref name="Recruiter2017">{{cite news |title=Institute of Recruiters seeks chartered status with name change |url=https://recruiter.co.uk/news/2017/04/institute-recruiters-seeks-chartered-status-name-change |work=Recruiter |date=April 2017 |access-date=12 October 2026}}</ref>
+
+== History ==
+The organisation’s June 2011 launch received good coverage in trade publications such as Personnel Today, HR Zone, and Recruiter, which noted discussions surrounding industry standards and new professional bodies.<ref name="PersonnelToday2011">{{cite news |title=Institute of Recruiters ready to bare its teeth |url=https://www.personneltoday.com/hr/institute-of-recruiters-ready-to-bare-its-teeth/ |work=Personnel Today |date=9 June 2011 |access-date=22 October 2026}}</ref><ref name="HRZone2011"/><ref name="RecruiterComment2011">{{cite news |title=Editor's comment |url=https://www.recruiter.co.uk/news/2012/09/editors-comment6 |work=Recruiter |access-date=22 October 2026}}</ref> In April 2012, the Department for Business, Innovation and Skills (BIS) quoted the institute’s Director-General in its announcement of the ''Taking on an Employee'' toolkit.<ref name="BIS2012">{{cite press release |title=Online tool simplifies hiring demands for first-time employers |url=https://www.gov.uk/government/news/online-tool-simplifies-hiring-demands-for-first-time-employers |publisher=Department for Business, Innovation and Skills |date=25 April 2012 |access-date=12 October 2026}}</ref> In December 2012, ''Recruiter'' reported on industry responses following a call by the institute regarding membership fees.<ref name="RecruiterFees2012">{{cite news |title=Recruitment trade bodies answer IOR fee-freeze call |url=https://www.recruiter.co.uk/news/2012/12/recruitment-trade-bodies-answer-ior-fee-freeze-call |work=Recruiter |date=December 2012 |access-date=22 October 2026}}</ref>
+
+In May 2013, Lord Young’s report ''Growing Your Business'' cited extensive engagement with the institute, referencing its guide ''Your First Employee''.<ref name="Young2013">{{cite report |author=Lord Young |title=Growing Your Business: A report on growing micro businesses |publisher=Department for Business, Innovation and Skills |id=BIS/13/729 |date=May 2013 |pages=37, 48, 52 |url=https://assets.publishing.service.gov.uk/media/5a7ac926e5274a34770e71d1/bis-13-729-growing-your-business-a-report-on-growing-micro-businesses.pdf |access-date=12 October 2026}}</ref> In May 2014, ''HR Magazine'' reported on the institute’s plans for HR qualifications.<ref name="HRMagazine2014">{{cite news |title=New institute to offer alternative HR qualification |url=https://www.hrmagazine.co.uk/content/news/new-institute-to-offer-alternative-hr-qualification |work=HR Magazine |date=27 May 2014 |access-date=22 October 2026}}</ref> In April 2017, the institute announced its name change alongside an intention to seek [[Royal charter|chartered status]]; a September 2026 update to that report clarified that it is not chartered and is no longer pursuing it.<ref name="Recruiter2017"/> Policy Connect also named the institute in its September 2017 written evidence to a parliamentary inquiry.<ref name="PolicyConnect2017">{{cite web |title=Education and Skills Team, Policy Connect – Written evidence (HFV0076): The economics of higher, further and technical education |url=https://committees.parliament.uk/writtenevidence/80980/html/ |publisher=UK Parliament |date=21 September 2017 |access-date=12 October 2026}}</ref>
+
+== Activities ==
+BIOR offers membership options for recruitment businesses, individual recruiters, and in-house recruiters through its STAR programme.<ref name="BIORBusiness">{{cite web |title=Recruiter certification |url=https://ior.org/recruiter-certification |website=British Institute of Recruiters |access-date=22 October 2026}}</ref><ref name="BIORPersonal">{{cite web |title=Personal certification |url=https://ior.org/personal-certification |website=British Institute of Recruiters |access-date=22 October 2026}}</ref><ref name="ST1421">{{cite web |title=Recruiter (ST1421), version 1.0 |url=https://skillsengland.education.gov.uk/apprenticeships/st1421-v1-0 |website=Skills England |publisher=UK Government |access-date=12 October 2026}}</ref> According to the institute and trade reports, membership includes a certification assessment evaluating adherence to UK recruitment law and its code of conduct, alongside a public verification service.<ref name="BIORBusiness"/><ref name="BIORVerify">{{cite web |title=Verify membership and certification |url=https://ior.org/verify |website=British Institute of Recruiters |access-date=22 October 2026}}</ref><ref name="Onrec2026">{{cite news |title=BIOR introduces live membership badges linked to public verification |url=https://www.onrec.com/news/product-company-news/bior-introduces-live-membership-badges-linked-to-public-verification |work=Onrec |date=9 October 2026 |access-date=12 October 2026}}</ref> The organisation publishes a Code of Professional and Ethical Conduct with a formal complaints procedure.<ref name="BIORCode">{{cite web |title=Code of Professional and Ethical Conduct |url=https://ior.org/code-professional-ethical-conduct |website=British Institute of Recruiters |access-date=22 October 2026}}</ref>
+
+== Apprenticeships and qualifications ==
+The institute is registered on the UK Register of Learning Providers (UKRLP 10044645) and is recognised by the Department for Education as an end-point assessment organisation (EPA0202), covering 37 standards as of October 2026, including levels ranging from Recruitment Resourcer to Senior Leader.<ref name="UKRLP">{{cite web |title=Provider details for THE BRITISH INSTITUTE OF RECRUITERS, UKPRN 10044645 |url=https://ukrlp.education.gov.uk/search/provider/10044645 |website=UK Register of Learning Providers |publisher=Department for Education |access-date=12 October 2026}}</ref><ref name="EPAO">{{cite web |title=The British Institute of Recruiters |url=https://find-epao.apprenticeships.education.gov.uk/courses/190/assessment-organisations/epa0202 |website=Find an end-point assessment organisation |publisher=Department for Education |access-date=12 October 2026}}</ref> It is also recognised by Ofqual as an awarding organisation under the name Summit Qualifications UK (RN6063).<ref name="Ofqual">{{cite web |title=Summit Qualifications UK (RN6063) |url=https://find-a-qualification.services.ofqual.gov.uk/organisations/RN6063 |website=Find a regulated awarding organisation |publisher=Ofqual |access-date=12 October 2026 |quote=Legal name: The British Institute of Recruiters. Known as: Summit Qualifications UK.}}</ref> Apprenticeship standards such as the Recruiter standard (ST1421) align with BIOR designations, while the retired Recruitment consultant standard (ST0320) historically referenced professional registration with the institute.<ref name="ST1421"/><ref name="ST0320">{{cite web |title=Recruitment consultant (ST0320), version 1.0 (retired) |url=https://skillsengland.education.gov.uk/apprenticeships/st0320-v1-0 |website=Skills England |publisher=UK Government |access-date=12 October 2026}}</ref>
+
+== Recognition in public procurement ==
+The 2022 National Framework for Staffing Solutions—procured by Red Kite Learning Trust through Pagabo with an estimated value of £750 million—required tendering agencies to hold certification with one of four named accreditation bodies, which included BIOR.<ref name="FTS2022">{{cite web |title=National Framework for Staffing Solutions, contract notice 2022/S 000-024978 |url=https://www.find-tender.service.gov.uk/Notice/024978-2022 |website=Find a Tender |publisher=UK Government |date=6 September 2022 |access-date=12 October 2026}}</ref>
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://ior.org}}
+
+{{Draft categories|
+[[Category:Professional associations based in the United Kingdom]]
+[[Category:Recruitment]]
+[[Category:Organisations based in Manchester]]
+[[Category:2011 establishments in the United Kingdom]]
+}}

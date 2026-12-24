@@ -1,0 +1,75 @@
+{{AfC submission|d|corp|u=SpectrumObserver|ns=118|reviewer=Sulfurboy|reviewts=20261125222633|decliner=Sulfurboy|declinets=20261125223112|reason2=ai|ts=20261125214837}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The information used in this draft was provided by MSSA and supported by cited sources. Microsoft Copilot was used to assist with editing for organization and neutrality. All factual information and references were reviewed prior to submission.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:SpectrumObserver|SpectrumObserver]] ([[User talk:SpectrumObserver|talk]]) 21:48, 25 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:SpectrumObserver|SpectrumObserver]] ([[User talk:SpectrumObserver|talk]]) 21:27, 25 November 2026 (UTC)}}
+
+----
+
+{{AI-generated|date=November 2026}}
+
+{{Short description|Non-profit industry association}}
+{{Draft topics|technology}}
+{{AfC topic|org}}
+
+'''Mobile Satellite Services Association''' ('''MSSA''') is an international nonprofit industry association established in 2024 to support the development and deployment of satellite communications in licensed mobile satellite service (MSS) spectrum bands for consumer, commercial, civil, and government applications.<ref>Fierce Network – Satellite players form MSSA to advance D2D ecosystem.</ref><ref>Satellite Today – New industry organization Mobile Satellite Services Association focuses on direct-to-device services.</ref>
+
+== History ==
+
+MSSA was established in February 2024 by satellite industry stakeholders to coordinate technical, regulatory, and industry activities related to mobile satellite services and direct-to-device communications.<ref>Fierce Network – Satellite players form MSSA to advance D2D ecosystem.</ref>
+
+Founding members included Viasat, Terrestar Solutions, Ligado Networks, Omnispace, and Yahsat, which later became part of Space42 following its merger with Bayanat.<ref>Space42 – Bayanat and Yahsat shareholders approve merger to create Space42.</ref>
+
+The association was formed amid increasing industry interest in integrating terrestrial and non-terrestrial communications networks and expanding direct-to-device satellite connectivity services.<ref>SpaceNews – Satellite operators join forces to chase direct-to-smartphone opportunity.</ref>
+
+== Activities ==
+
+MSSA serves as a forum for collaboration among satellite operators, mobile network operators, equipment vendors, device manufacturers, and other communications stakeholders.<ref>Satellite Today – MSSA releases recommendations for NTN satellite architecture development.</ref>
+
+Its activities include the development of technical recommendations for satellite-terrestrial interoperability, participation in regulatory and spectrum policy proceedings, coordination of industry positions related to non-terrestrial networks and direct-to-device communications, and engagement with standards and industry organizations.
+
+== Publications ==
+
+=== Spectrum Management Considerations for Direct-to-Device Services ===
+
+On 27 August 2025, MSSA published ''Spectrum Management Considerations for Direct-to-Device Services'', a white paper addressing spectrum-management considerations associated with direct-to-device satellite communications and mobile satellite services.<ref>SpaceWatch Global – MSSA Releases Inaugural White Paper on Direct-to-Device (D2D) Satellite Services.</ref>
+
+=== MSS Reference Architecture ===
+
+On 19 November 2025, MSSA published ''MSS Reference Architecture Version 1.0'', providing recommendations for interoperability among satellite systems, mobile network operators, devices, and terrestrial communications infrastructure.<ref>Satellite Today – MSSA releases recommendations for NTN satellite architecture development.</ref>
+
+On 2 September 2026, MSSA published ''MSS Reference Architecture Version 2.0'', expanding the framework to address architectural and service-related challenges associated with evolving non-terrestrial network systems and satellite-terrestrial interoperability.<ref>5G Telecoms – MSSA Delivers NTN Reference Architecture Updates.</ref>
+
+== Regulatory and policy activities ==
+
+MSSA participates in regulatory proceedings concerning mobile satellite services, non-terrestrial networks, direct-to-device communications, and satellite spectrum policy.
+
+The association has submitted comments and filings to telecommunications regulators and governmental bodies concerning mobile satellite spectrum and NTN deployment.<ref>Federal Register – Notice Pursuant to the National Cooperative Research and Production Act of 1993; Mobile Satellite Services Association.</ref>
+
+== Industry collaborations and standards participation ==
+
+MSSA has collaborated with organizations including GSMA, the European Space Agency (ESA), the 5G Automotive Association (5GAA), and the Global Certification Forum (GCF)...<ref>Electronics Weekly – MSSA-GSMA Partner for Scalable 3GPP IoT Services.</ref><ref>Satellite Today – MSSA and ESA Partner on 5G and 6G NTN for Direct-to-Device Services.</ref><ref>everythingRF – Mobile Satellite Services Association and 5GAA Partner to Advance Terrestrial–Non-Terrestrial Network Integration.</ref>
+
+In 2024, MSSA joined the Inter-American Telecommunication Commission (CITEL) of the Organization of American States.<ref>Advanced Television – MSSA Joins CITEL.</ref>
+
+In September 2026, MSSA and GCF signed a memorandum of understanding supporting certification and interoperability efforts for non-terrestrial network technologies.<ref>IoT Now – GCF, MSSA memorandum of understanding on NTN certification interoperability.</ref>
+
+In October 2026, MSSA joined the 3rd Generation Partnership Project (3GPP) as a Market Representation Partner (MRP).<ref>3GPP – MSSA Joins 3GPP as a Market Representation Partner.</ref><ref>Satcom Digital – MSSA joins 3GPP as a Market Representation Partner.</ref>
+
+== Organization ==
+
+MSSA operates through committees and working groups focused on technical, regulatory, strategic, and ecosystem-related issues associated with mobile satellite services and non-terrestrial networking.
+
+The association is chaired by Mark Dankberg, chief executive officer of Viasat.<ref>Runway Girl Network – One-on-One with the Mobile Satellite Services Association (MSSA).</ref>
+
+== See also ==
+
+* Mobile satellite service
+* Non-terrestrial network
+* Satellite communications
+* Direct-to-device communication
+* Internet of Things
+
+== References ==
+
+{{Reflist}}

@@ -1,0 +1,79 @@
+{{AfC submission|d|corp|u=CharlesAtToden|ns=118|decliner=Quid Est Squid|declinets=20261023183141|ts=20261023152158}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The account holder supplied the article text. An AI assistant checked linked sources, converted the supplied text to Wikipedia markup, inserted inline references, removed unsupported and name-restricted material, and applied the account holder’s company-classification and coverage corrections. Authorship of the supplied text has not been independently verified. The account holder is a Toden co-founder and has disclosed that affiliation. The references are company-controlled primary sources; independent significant coverage has not been established, and the corrected figure of 240 countries and regions is marked as needing a published citation.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:CharlesAtToden|CharlesAtToden]] ([[User talk:CharlesAtToden|talk]]) 15:21, 23 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:CharlesAtToden|CharlesAtToden]] ([[User talk:CharlesAtToden|talk]]) 15:20, 23 October 2026 (UTC)}}
+
+----
+
+{{Short description|Identity verification software company}}
+{{Draft topics|internet-culture|software|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''Toden''' is an identity verification and risk-management software company.<ref name="home">{{cite web |title=KYC & Identity Verification Platform |url=https://toden.co/ |website=Toden |access-date=2026-10-23}}</ref>
+
+Its platform combines Know Your Customer (KYC), Know Your Business (KYB), biometric authentication, anti-money laundering (AML) screening, fraud detection, transaction monitoring and automated risk decisioning. These services are delivered through application programming interfaces (APIs), software development kits (SDKs) and a web-based management platform.<ref name="platform">{{cite web |title=The Platform: trust infrastructure for digital businesses |url=https://toden.co/platform |website=Toden |access-date=2026-10-23}}</ref>
+
+== Products and services ==
+
+=== Identity verification ===
+
+Toden provides Know Your Customer (KYC) infrastructure that enables businesses to verify individuals using government-issued identity documents, official records and biometric authentication.<ref name="identity">{{cite web |title=Identity Verification (KYC) |url=https://toden.co/products/identity-verification |website=Toden |access-date=2026-10-23}}</ref>
+
+The platform supports identity document and facial verification across 240 countries and regions.{{citation needed|date=October 2026}} Government database verification is available in Nigeria, Ghana, Kenya, South Africa and Côte d'Ivoire.<ref name="identity" />
+
+Through facial deduplication technology, Toden can identify potential matches between newly submitted biometric records and identities previously verified within the same customer's organisation. This capability is designed to support the detection of repeated registrations, identity misuse and certain forms of multi-account fraud.<ref name="face">{{cite web |title=Face Search |url=https://toden.co/products/face-search |website=Toden |access-date=2026-10-23}}</ref>
+
+=== Business verification ===
+
+Toden's Know Your Business (KYB) services enable organisations to verify companies and assess the identities of individuals associated with them.<ref name="business">{{cite web |title=Business Verification (KYB) |url=https://toden.co/products/business-verification |website=Toden |access-date=2026-10-23}}</ref>
+
+The system combines company registry searches, corporate documentation checks, director verification, beneficial ownership assessment and compliance screening.<ref name="business" />
+
+=== Risk intelligence and fraud prevention ===
+
+The system combines information from customer identities, devices, network activity, transactions, behavioural patterns and compliance screening results to support risk assessment.<ref name="platform" />
+
+Its capabilities include transaction risk scoring, device and IP intelligence, suspicious activity detection, cryptocurrency wallet screening, sanctions screening, politically exposed person (PEP) screening and adverse-media monitoring.<ref name="risk">{{cite web |title=Risk Intelligence |url=https://toden.co/products/risk-intelligence |website=Toden |access-date=2026-10-23}}</ref><ref name="platform" />
+
+The platform supports configurable decision rules that allow businesses to approve transactions, decline high-risk activities, request additional verification or refer cases for human review.<ref name="platform" />
+
+Toden also provides investigation and case management tools that record alerts, evidence, decisions and reviewer actions. These records can help businesses with compliance reviews and preparing suspicious activity reports.<ref name="platform" />
+
+=== Automated compliance and continuous monitoring ===
+
+The platform supports ongoing sanctions and watchlist screening, transaction monitoring, activity-based alerts, customer re-verification and risk-based investigation workflows.<ref name="home" />
+
+Its visual workflow builder allows compliance and risk teams to configure verification steps and decision policies without modifying their application's source code.<ref name="platform" />
+
+== Technology ==
+
+The company provides SDKs for React, React Native and Flutter, alongside hosted verification sessions, server-side APIs and signed webhooks.<ref name="docs">{{cite web |title=Toden KYC and identity verification documentation |url=https://docs.toden.co/get-started/overview |website=Toden |access-date=2026-10-23}}</ref>
+
+The platform also incorporates audit trails, configurable access controls and data protection mechanisms for handling sensitive identity and financial information.<ref name="privacy">{{cite web |title=Privacy Policy |url=https://toden.co/legal/privacy |website=Toden |access-date=2026-10-23}}</ref>
+
+== International coverage ==
+
+NFC chip verification supports documents issued by up to 138 countries, according to the company's developer documentation.<ref name="docs" />
+
+In Africa, Toden provides government-record verification in five markets: Nigeria, Ghana, Kenya, South Africa and Côte d'Ivoire.<ref name="identity" />
+
+The platform also supports business registry verification in multiple international jurisdictions, although the depth of available information differs by market.<ref name="business" />
+
+== Business model ==
+
+Its pricing is primarily usage-based, allowing customers to pay for individual verification, screening and risk management components.<ref name="home" />
+
+The modular model enables businesses to select specific services, such as identity verification, business checks, biometric authentication or transaction monitoring, rather than purchasing a fixed combination of products.<ref name="platform" />
+
+Toden also provides a sandbox environment for developers to test integrations before processing live verification requests.<ref name="docs" />
+
+== References ==
+
+{{reflist}}
+
+== External links ==
+
+* {{official website|https://toden.co/}}

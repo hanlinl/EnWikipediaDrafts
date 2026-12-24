@@ -1,0 +1,33 @@
+{{AfC submission|d|n|u=Ana Anči Perović|ns=118|decliner=AriuCH|declinets=20261028195559|reject=yes|ts=20261028172953}} <!-- Do not remove this line! -->
+{{AfC submission|d|lang|u=Ana Anči Perović|ns=118|decliner=AriuCH|declinets=20261027205605|small=yes|ts=20261027202546}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Koristila sam pomoć Gemini-a pri planiranju teksta za ovaj sajt</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Ana Anči Perović|Ana Anči Perović]] ([[User talk:Ana Anči Perović|talk]]) 17:29, 28 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Ana Anči Perović|Ana Anči Perović]] ([[User talk:Ana Anči Perović|talk]]) 20:17, 27 October 2026 (UTC)}}
+
+----
+
+{{Short description|Ovaj članak opisuje novi problem potrošača}}
+{{Draft topics|food-and-drink}}
+{{AfC topic|other}}
+
+== <!-- Important, do not remove anything above this line before article has been created. --> ZAŠTO U KESICAMA OMILJENIH GRICKALICA DOBIJAMO SVE MANJE SADRŽAJA: NAUČNICI OTKRILI TAJNU FORMULU “TIHOG SAMANJIVANJA” ==
+Jeste li primijetili da kada otvorite vašu omiljenu [[grickalicu]] da obicno na dnu kesice ostane mnogo više praznog prostora nego ranije? Svi smo mislili da nam se pričinjava ili da [[fabrike]] samo štede na pakovanju, ali najnovija nezavisna istraživanja tržišta pokazuju da je riječ o sistematskom planu čiji je jedini cilj da nam daju manje, a da platimo <ref>{{Cite web |last=DOI desativado |first=DOI desativado |date=2023-10-11 |title=DOI desativado |url=https://doi.org/10.29327/7321905 |access-date=2026-10-27 |website=doi.org}}</ref>više.
+
+=== '''Šta kaže [[analiza]] “nestajuce gramaže”?''' ===
+U nedavnoj studiji koju su sprovele evropske [[institucije]] za zaštitu potrošača naučnici su uporedili staru fabričku specifikaciju [[grickalica]] sa ovim što se danas nalazi na rafovima. Ispostavilo se da proizvođači već godinama ne mijenjaju cijenu, niti da drastično smanjuju samu kesicu spolja, već primjenjuju metodu poznatu kao '''[[„mikro-skaliranje mase“]]'''.
+
+Istraživači tvrde da [[fabrike]] svake dvije godine tiho smanje količinu proizvoda u pakovanju tačno 5 do 8 [[gr]]. Pošto je ta razlika premala da bi je čovjek primijetio golim okom kada uzme kesicu u ruku, [[kupac]] nastavlja da plaća istu cijenu, nesvjestan da zapravo kupuje sve vazdušastiji I prazniji [[proizvod]].
+[[File:SnackfoodRackDF.JPG|thumb|[[Rafovi]] sa grickalicama]]
+
+==== '''Izjava koja je sve otkrila:''' ====
+[[Dr]] Marko Vasic, [[stručnjak]] za ekonomiju maloprodaje, objasnio je za stručne časopise kako [[fabrike]] uspijevaju da sakriju ovu prevaru:<ref>referenca se odnosi na izjavu stručnjaka</ref>
+
+''„Proizvođači su shvatili da bi naglo podizanje cijena odmah izazvalo revolt kod kupaca. Zbog toga se odlučuju za mnogo efikasniji metod – tiho smanjivanje gramaže unutar iste ambalaže. Kupac misli da kupuje isto pakovanje kao i prije pet godina, ali zapravo u prosjeku dobija i do 20% manje proizvoda po istoj cijeni. To je čist profit za fabrike, dok potrošač plaća 'prazan hod' ,“'' navodi se u izvještaju.
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist|grickalice
+pakovanja
+fabrike
+ekonomija|liststyle=lower-roman|group=#grickalice#ekonomija#fabrike#potrošači}}

@@ -1,0 +1,35 @@
+{{AfC submission|d|reason|Too much of this article does not match its sources. Also g-bosons (lower case g) are regular bosons, not the gauge G'-bosons considered in articles about monopoles. And the two references in the Macroquantum/Planck Black Holes" section have no relation to the sentences in that section.|u=Nextrixity|ns=118|decliner=StarryGrandma|declinets=20261118014113|ts=20261102204355}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiI used AI to help me find suitable resources prior to writing the page. I asked it only for resources related to naming of the g-boson, and then, once finished reading the relevant parts of the sources and writing relevent information, asked AI to style the sources so that it fits wikipedia's general style for sources to save time; I told it only to format the exact sources I used, and just to reclarify, the entire article was written only by myself. 
+The AI I used was Gemini Auto.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Nextrixity|Nextrixity]] ([[User talk:Nextrixity|talk]]) 20:43, 2 November 2026 (UTC)}}
+
+----
+
+{{Short description|Name for multiple theoretical particles}}
+{{Draft topics|physics}}
+{{AfC topic|stem}}
+
+The term '''g-boson''' does not refer to a singular [[particle]] or concept; rather, it is primarily used across three hypothetical particles in [[quantum physics]], [[particle physics]], and [[nuclear physics]]. Specifically, it refers to a theoretical particle in the [[Interacting boson model]] (IBM), an alternate name for a [[magnetic monopole]], and a microquantum [[black hole]]
+
+==Extension to the IBM==
+In [[nuclear physics]], the g-boson is considered an extension to the [[Interacting boson model]], a model which, put simply, combines protons and neutrons in the nucleus of atoms to predict complex behaviors, in larger nuclei (such as their shape).<ref name="ArimaIachello1981">{{cite journal |last1=Arima |first1=A. |last2=Iachello |first2=F. |date=1981 |title=The Interacting Boson Model |journal=[[Annual Review of Nuclear and Particle Science]] |volume=31 |issue=1 |pages=75–105 |doi=10.1146/annurev.ns.31.120181.000451 |bibcode=1981ARNPS..31...75A }}</ref>
+
+While the basic models (IBM1/IBM-I) use s-bosons (which construct sphereical nuclei, such as atomic nuclei with doubly [[magic numbers]] in their ground state) and d-bosons (which construct football-shaped nuclei, such as actinides and certain lanthanides), G-bosons allow for the construction of more complex, hexadecapole deformations.<ref name="sdgIBM">{{cite journal |last1=Luo |first1=F. |last2=Nomura |first2=K. |last3=Jolos |first3=R. V. |date=2024 |title=Microscopic description of hexadecapole collectivity in even-even rare-earth nuclei |journal=[[Physical Review C]] |volume=109 |issue=4 |article-number=044324 |doi=10.1103/PhysRevC.109.044324 |arxiv=2403.03393 }}</ref>
+
+==Dirac/Magnetic Monopoles==
+In [[Classical electromagnetism | Classical]] and [[Quantum electrodynamics]], a g-boson (also known as a gyon) refers to a shorthand name for a [[magnetic monopole]], a particle with a non-zero magnetic charge and a self sustaining net [[magnetic field]]. In modern physics, no [[magnetic monopoles]] are known to exist; all magnetics have a north and south pole, independent either north or south poles are not known to exist.<ref name="Dirac1931">{{cite journal |last=Dirac |first=Paul A. M. |date=1931 |title=Quantised singularities in the electromagnetic field |journal=[[Proceedings of the Royal Society A]] |volume=133 |issue=821 |pages=60–72 |doi=10.1098/rspa.1931.0130 |bibcode=1931RSPSA.133...60D }}</ref>
+
+The name g-boson comes from the symbol for magnetic charge, ''g''. Thus, a quanta of the isolated magnetic force has been coined "g-boson."<ref name="GyonDesignation">{{cite book |last=Shnir |first=Yakov M. |title=Magnetic Monopoles |publisher=[[Springer Science+Business Media]] |year=2005 |pages=43–47 |isbn=978-3-540-29082-7}}</ref>
+
+==Macroquantum/Planck Black Holes==
+In certain theoretical [[quantum gravity]] theories, the g-boson is defined as a stable, [[Planck length | planck-length]] sized quanta of spacetime.<ref name="Hawking1971">{{cite journal |last=Hawking |first=S. |date=1971 |title=Gravitationally collapsed objects of very low mass |journal=[[Monthly Notices of the Royal Astronomical Society]] |volume=152 |issue=1 |pages=75–78 |doi=10.1093/mnras/152.1.75 |doi-access=free }}</ref>
+
+Because these macroquantum black holes act like massive, stable, [[elementary particles]], they are also known as gravitation [[bosons]], hence the short form g-bosons. Due to the fact that it exists at the [[Planck mass]], it acts as a proposal for [[dark matter]].<ref name="PlanckDarkMatter">{{cite journal |last1=Carr |first1=Bernard |last2=Kuhnel |first2=Florian |last3=Sandstad |first3=Marit |date=2016 |title=Primordial Black Holes as Dark Matter |journal=[[Physical Review D]] |volume=94 |issue=8 |article-number=083504 |doi=10.1103/PhysRevD.94.083504 |arxiv=1607.06077 |bibcode=2016PhRvD..94h3504C }}</ref>
+
+See also
+*[[Interacting boson model]]
+*[[Magnetic monopole]]
+*[[Dark matter]]
+
+References
+{{Reflist}}

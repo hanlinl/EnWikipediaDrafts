@@ -1,0 +1,22 @@
+{{AfC submission|d|v|u=Junntian|ns=118|decliner=CF-501 Falcon|declinets=20261209020822|reason2=corp|ts=20261209020126}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (an AI assistant by Anthropic) to help draft the wikitext from the developer's website and notes provided by the team. I reviewed the text before submitting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Junntian|Junntian]] ([[User talk:Junntian|talk]]) 02:01, 9 December 2026 (UTC)}}
+
+----
+{{Short description|Music software development team}}
+{{Draft topics|media|technology}}
+{{AfC topic|org}}
+
+'''Asther Labs''' is a music software development team founded in Toronto, Canada, in 2026.<!-- TODO: add a published source for the founding year and location. Both were provided by the team and are not stated on astherlabs.ai. --> It develops '''SynthFlow''', a tool for generating editable synthesizer presets from text descriptions or reference audio.<ref name="synthflow">{{cite web |title=SynthFlow — Find a sound. Make it yours. |url=https://astherlabs.ai/ |website=Asther Labs |access-date=8 December 2026}}</ref>
+
+== SynthFlow ==
+SynthFlow is a synthesizer preset tool under development by Asther Labs. It offers two ways of generating a preset: ''Text-to-Preset'', in which the user describes a sound in natural language, and ''Audio-to-Preset'', in which the user supplies a reference recording. In both cases the result is an editable preset.<ref name="synthflow" />
+
+The developer's website lists [[Vital (synthesizer)|Vital]] and [[Serum (software synthesizer)|Serum 2]] as supported synthesizers. Both can be targeted with either generation method and can receive presets in their native preset formats. A JSON export is also listed.<ref name="synthflow" />
+
+The website shows a development-build workflow in which an audio clip from [[Ableton Live]] is imported as a reference, saved as a preset and opened in Vital. It also includes a Text-to-Preset demonstration that is labelled as recorded on 23 August 2026, and pre-recorded audio examples.<ref name="synthflow" />
+
+Asther Labs describes SynthFlow and its native plug-in as in development. Interested users can request beta access by email.<ref name="synthflow" />
+
+== References ==
+{{reflist}}

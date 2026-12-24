@@ -1,0 +1,60 @@
+{{AfC submission|d|ns|u=Heitikender|ns=118|decliner=Jishara|declinets=20261130144306|ts=20261130140234}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=No cited sources. Also, Reddit is not a usable source [[User:Jishara|Jishara (please ping upon response)]] ([[User talk:Jishara|talk]]) 14:43, 30 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I let it format the article like Wikipedia needs.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Heitikender|Heitikender]] ([[User talk:Heitikender|talk]]) 14:02, 30 November 2026 (UTC)}}
+
+----
+{{Draft topics|mathematics}}
+{{AfC topic|other}}
+
+{{Draft article}}
+{{Infobox number
+| number = 895912
+| divisor = 1, 2, 4, 8, 53, 106, 212, 424, 2113, 4226, 8452, 16904, 111989, 223978, 447956, 895912
+}}
+
+'''895912''' (eight hundred ninety-five thousand nine hundred twelve) is the [[natural number]] following 895911 and preceding 895913. According to an analysis posted on [[Reddit]], it was the smallest positive integer that did not appear in the body text of any [[English Wikipedia]] article at the time the analysis was made.
+
+== In mathematics ==
+895912 is an [[even number|even]] [[composite number]]. Its [[prime factorization]] is 2<sup>3</sup> × 53 × 2113.
+
+* It has 16 [[divisor]]s, whose sum is 1,712,340.
+* The sum of its proper divisors is 816,428, which is less than the number itself, making 895912 a [[deficient number]].
+* Its [[Euler's totient function|totient]] is 439,296.
+* Its [[digit sum]] is 34. It is not a [[harshad number]], since it is not divisible by 34.
+* It is not a [[self number]], since 895868 + 8 + 9 + 5 + 8 + 6 + 8 = 895912.
+* The nearest primes are 895903 and 895913.
+
+=== In other bases ===
+{| class="wikitable"
+! Base !! Representation
+|-
+| [[Binary number|Binary]] || 11011010101110101000
+|-
+| [[Ternary numeral system|Ternary]] || 1200111221221
+|-
+| [[Octal]] || 3325650
+|-
+| [[Duodecimal]] || 372574
+|-
+| [[Hexadecimal]] || DABA8
+|}
+
+== Absence from Wikipedia ==
+A Reddit user, posting in the communities ''Dull Men's Club'' and ''Banana for Scale'', reported counting the positive integers that occur in the body text of English Wikipedia articles, checking numbers up to 100,000,000. The smallest number not found in any article was 895,912.{{citation needed}}
+
+The author described the following method and limitations:
+* The body of an article was taken to be the text between the title and the references, notes or further reading sections.
+* The data came from an offline copy of Wikipedia that was not fully up to date.
+* Decimals were rounded.
+* Numbers written with a comma as the decimal separator were excluded.
+
+The result has not been independently verified and applies only to the copy of Wikipedia that was analysed.
+
+== Self-reference ==
+If the number appears in the body of a Wikipedia article, it no longer has the property described above, and the distinction passes to the next missing number. The situation resembles the [[interesting number paradox]], in which the smallest uninteresting number becomes interesting for that reason.
+
+== See also ==
+* [[Interesting number paradox]]
+* [[Deficient number]]

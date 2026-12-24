@@ -1,0 +1,49 @@
+{{AfC submission|d|bio|u=DRAEZNOK|ns=118|decliner=Dan arndt|declinets=20261011010710|ts=20261011004418}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Wikipedia doesn’t support the posting of [[WP:AUTOBIO|personal autobiographies]]. Clearly [[WP:SELFPROMOTION]]. [[User:Dan arndt|Dan arndt]] ([[User talk:Dan arndt|talk]]) 01:07, 11 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help organize the draft, develop some initial biographical wording, format the infobox and headings, and understand Wikipedia's editing and citation tools. I provided my artist details, official website, and music profile links. I am reviewing the text and checking factual claims and references. I never took AI's words, only gathered the styling to create my entire Wiki page which is my own wording/work.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:DRAEZNOK|DRAEZNOK]] ([[User talk:DRAEZNOK|talk]]) 00:44, 11 October 2026 (UTC)}}
+
+----
+
+{{Short description|Independent musical artist}}
+{{Draft topics|music}}
+{{AfC topic|blp}}
+
+{{Infobox person
+| name               = DRAEZNOK
+| image              = AI-modified portrait of Yevhenko Zorian Mirev (DRAEZNOK).jpg
+| caption            = AI-modified monochrome portrait of Yevhenko Zorian Mirev, known professionally as DRAEZNOK.
+| birth_name         = Yevhenko Zorian Mirev
+| birth_date         = {{Birth date and age|1996|3|22}}
+| occupation         = Artist
+| years_active       = 2026-present
+| website            = https://draeznok.pages.dev/
+| module             = {{Infobox musical artist
+| embed = yes
+| background = solo_singer
+| genre = {{hlist|Dark pop|Alternative trap}}
+| instrument = Vocals
+}}
+}}
+
+'''DRAEZNOK''' is the artist identity of Yevhenko Zorian Mirev (born 22 March 1996 in Russia), an independent musical artist whose work explores dark pop and alternative trap.<ref>{{Cite web |title=Identity |url=https://draeznok.pages.dev/identity/ |access-date=2026-10-11 |website=DRAEZNOK |language=en}}</ref>
+
+Blending atmospheric production, emotional vocals, and personal storytelling, DRAEZNOK's music explores themes of identity, inner conflict, isolation, and transformation. The project combines dark melodies and haunting soundscapes with emotionally driven performances, creating a sound centered on personal expression and experiences that are often difficult to articulate.
+
+DRAEZNOK's artistic identity is built around the relationship between sound, emotion, and self-expression. Through dark musical textures and introspective themes, the project seeks to explore the tension between vulnerability and strength, as well as the process of navigating personal change.
+
+The artist maintains an official website at [https://Draeznok.pages.dev https://draeznok.pages.dev/], alongside music profiles where listeners can discover releases and follow the project's development.
+
+== Musical style ==
+DRAEZNOK describes the project's musical direction as a blend of dark pop and alternative trap. Its stated artistic focus includes atmospheric production, emotional vocals, dark melodies, and introspective storytelling, with recurring themes of identity, isolation, inner conflict, and transformation.<ref>{{Cite web |title=DRAEZNOK |url=https://soundcloud.com/draeznok |access-date=2026-10-11 |website=SoundCloud |language=en}}</ref>
+
+== References ==
+<references />
+
+== External links ==
+
+* [https://draeznok.pages.dev/ Official website]
+* [https://soundcloud.com/draeznok DRAEZNOK on SoundCloud]
+* [https://draeznok.bandcamp.com/ DRAEZNOK on Bandcamp]
+* [https://audiomack.com/draeznok DRAEZNOK on Audiomack]

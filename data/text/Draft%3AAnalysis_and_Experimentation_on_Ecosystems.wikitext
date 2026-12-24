@@ -1,0 +1,59 @@
+{{AfC submission|d|nn|u=Scicomfin|ns=118|decliner=Avgeekamfot|declinets=20261209194801|reason2=ai|ts=20261208210933}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Scicomfin|ns=118|decliner=Kisseran|declinets=20261208171905|small=yes|ts=20261208165337}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used AI to summon information, prompting it to use only the selected reference sources online, and corrected any mistakes it made.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Scicomfin|Scicomfin]] ([[User talk:Scicomfin|talk]]) 16:53, 8 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Scicomfin|Scicomfin]] ([[User talk:Scicomfin|talk]]) 16:50, 8 December 2026 (UTC)}}
+
+----
+{{Short description|AnaEE-ERIC is a non-profit research network focused on experimental ecoystem research}}
+{{Draft topics|europe|stem}}
+{{AfC topic|stem}}
+
+{{Multiple issues|
+{{AI-generated|date=December 2026}}
+{{COI|date=December 2026}}
+}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+AnaEE-ERIC is the landmark [[European Research Infrastructure Consortium]] dedicated to experimental ecosystem research. The main mission is to provide research services to the scientific community and beyond through TransNational Access (TNA), Virtual Access (VA) or direct access.
+
+Its members benefit from training, collaboration opportunities, technical development and knowledge exchange. Each member country brings its unique perspective and services to the community.
+
+=== Structure ===
+AnaEE-ERIC is a European Research Infrastructure Consortium, a specific legal form that facilitates the establishment and operation of Research Infrastructures with European interest. It was established as an ERIC in February 2022.<ref name="AnaEE-ERIC_–_European_Research_Infrastructures_Consortium_Statutes_20222022-1">{{Citation |title=AnaEE-ERIC – European Research Infrastructures Consortium Statutes 2022/C 88/01 |date=2022 |url=https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022Y0224(01)&qid=1796762042033 |access-date=2026-12-08 |language=en}}</ref>
+
+The ERIC had seven full members when founded: France, Denmark, Italy, the Czech Republic, Bulgaria, Finland, and the International Centre for Advanced Mediterranean Agronomic Studies (CIHEAM), with Belgium as an observer member. In November 2026, at the 11th Assembly of Members in Madrid, Belgium joined as a full member. The following entities are affiliated through the member states<ref>{{Cite web |title=our network – AnaEE-ERIC |url=https://www.anaee.eu/our-network/ |access-date=2026-12-08 |website=www.anaee.eu}}</ref>: 
+
+* '''Belgium:''' [[University of Antwerp|University of ANTWERP]], [[Hasselt University|Hasselt University ,]] [[University of Liège|University of Liége]]
+* '''Bulgaria:''' Institute of Soil Science “Nikola Poushkarov'''”'''
+* '''CIHEAM:''' International Centre for Advanced Mediterranean Agronomic Studies 
+* '''Czech Republic''': [[:cs:Ústav_výzkumu_globální_změny_Akademie_věd_České_republiky|Czech Globe]]
+* '''Denmark:''' [[Aarhus University|Aarhus]] [[Aarhus University|University]], [[University of Copenhagen]], [[Roskilde University|Roskilde university]], [[Technical University of Denmark]]
+* '''Finland:''' [[University of Eastern Finland|University of]] [[University of Eastern Finland|Eastern Finland]], [[University of Helsinki]], [[University of Turku]], [[University of Oulu]], [[Natural Resources Institute Finland]]
+* '''France:''' [[Paris Sciences et Lettres University]], [[École normale supérieure (Paris)|Ecole normale supérieure]], [[French National Centre for Scientific Research]] , [[University of Rennes 1|University of Rennes]], [[Grenoble Alpes University|Grenoble]] [[Grenoble Alpes University|Alpes University]]
+* '''Italy:''' [[National Research Council (Italy)|Italian National Research Council]] , Council for Agricultural Research and Economics 
+
+==== Assembly of Members ====
+Its main governing body is the Assembly of Members (AoM), represented by two individuals per member; one with a scientific, and one with an administrative expertise.<ref name="AnaEE-ERIC_–_European_Research_Infrastructures_Consortium_Statutes_20222022-1" />
+
+==== Specialised centres ====
+The '''Central Hub''' (CH) in France is responsible for the organization’s coordination, administration and communication. It also coordinates the activities of the three Service Centres. The '''Technology Centre''' (TC) in Denmark supports AnaEE facilities and staff in mastering new techniques and staying updated with cutting-edge technologies to enhance understanding of processes. The '''Data and Modelling Centre''' (DMC) in Italy streamlines the process of data discovery, facilitates access to datasets, promotes their use, and encourages sharing across the scientific community. The '''Interface and Synthesis Centre''' (ICS) in Czech Republic is responsible for science impact and supports its outreach by building relationships with a variety of stakeholders. It prepares synthesis and opinion papers, keeps track of emergig societal needs in order for AnaEE to answer to demands from the society, economy, and policy makers in a timely manner.<ref name="AnaEE-ERIC_–_European_Research_Infrastructures_Consortium_Statutes_20222022-1" />
+
+=== Services ===
+The around 60 services of the distributed ERIC covers all European climate zones, from the sub-arctic to the Tropical, and the '''experimental facilities''' allows to simulate the behaviour of different ecosystems under various pressures, in order to discover ecosystem responses, and test mitigation and adaptation measures. The experimental services are completed by '''analytical tools''' for advanced biological, physical and chemical analyses of samples  such as soil and plants. The '''modelling services''' give access to existing, state of the art, climate models and software facilities for model development to improve data analysis and synthesis. It allows for making predictions of the ecosystem responses to global changes beyond the findings from specific experiments.<ref>{{Cite web |title=AnaEE-ERIC {{!}} RI Portfolio |url=https://ri-portfolio.esfri.eu/portfolio-editions/2026-edition/catalogue/anaee-eric/ |access-date=2026-12-08 |website=ri-portfolio.esfri.eu}}</ref>
+
+AnaEE-ERIC’s unique service provision and experimental approach, makes it possible for to run simultaneous research projects on several facilities of the same type (for example a food production field across a geographic gradients) or synergetic experiments that combine different platform types but working on the same question, something that a single sited facility could not offer.<ref name="www.anaee.eu-1">{{Cite web |title=Governance documents – AnaEE-ERIC |url=https://www.anaee.eu/governance-documents/ |access-date=2026-12-08 |website=www.anaee.eu}}</ref>
+
+=== Impact ===
+AnaEE-ERICs activities and main goals directly supports many important Green Deal objectives in Europe such as the Climate Ambition strategy (2030/2050), Farm to Fork Strategy and Zero Pollution Ambition by assessing climate change impact which assist in evaluating mitigation policies. AnaEE-ERIC’s goals are also in line with five of the [[Sustainable Development Goals]] (SDG) from the 2030 agenda adopted by all the United Nations Member States in 2015.<ref>{{Cite web |title=Anaee for SDG & EGD – AnaEE-ERIC |url=https://www.anaee.eu/sdgegd/ |access-date=2026-12-08 |website=www.anaee.eu}}</ref>
+
+=== Access ===
+Users can apply directly to AnaEE-ERIC for access, the application will be revied by the facility managers and assessed by the ERIC. The user also gets training on how to use the facility, and expert advice from the managers. <ref name="www.anaee.eu-1" />
+
+Another gateway may be the transnational access calls, through so-called INFRA-SERV projects, that offer funding to researchers to enable free access to resources or facilities. It can be virutal access (data or samples transmitted online), or physical access to use a facility like the [[ecotron]] in Uhasselt (AnaEE Belgium). The different projects have a start- and end date and run under different thematics such as AgroServ (solutions for the Agroecological Transition) or AQUASERV (sustainable fisheries), Microbes4Climate (microoragnisms) and IRISCC (Climate Change Risks).<ref>{{Cite web |title=Transnational & virtual access in Horizon Europe SERV projects - European Research Executive Agency |url=https://rea.ec.europa.eu/publications/transnational-virtual-access-horizon-europe-serv-projects_en |access-date=2026-12-08 |website=rea.ec.europa.eu |language=en}}</ref><ref>{{Cite web |title=Apply and access – AnaEE-ERIC |url=https://www.anaee.eu/apply-and-access/ |access-date=2026-12-08 |website=www.anaee.eu}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

@@ -1,0 +1,93 @@
+{{AfC submission|d|bio|u=Maheep1|ns=118|decliner=Cheese240|declinets=20261022195736|ts=20261022180203}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=You have done a great job so far, but two of the references are his patents, and the last one is a paper written by him (which is not accepted as a reliable source by Wikipedia), and the rest are bare URLs. Only the first one can be used as a reliable source, but that alone is not enough. Thanks [[User:Cheese240|<span style="color:#706C00; font-family: Cinzel, serif; letter-spacing:0.05em;">Cheese240</span>]] ([[User talk:Cheese240#top|talk]])    19:57, 22 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Google Translate was used for translation assistance, and Grammarly was used for proofreading, grammatical corrections, and language refinement.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Maheep1|Maheep1]] ([[User talk:Maheep1|talk]]) 18:02, 22 October 2026 (UTC)}}
+
+----
+
+{{Short description|Indian young innovator and Inventor}}
+{{Draft topics|technology}}
+{{AfC topic|blp}}
+
+{{Infobox person
+| name = Maheep Purohit
+| image = Maheep P.jpg
+| alt = Portrait of Maheep Purohit
+| caption = Purohit in 2026
+| birth_date = {{Birth date and age|2007|12|23}}
+| nationality = Indian
+| occupation = Inventor
+| known_for = Adaptive Intelligent Pipeline Integrity System (AIPIS)
+}}
+
+'''Maheep Purohit''' is an Indian inventor from [[Bikaner]], [[Rajasthan]], associated with the development of the Adaptive Intelligent Pipeline Integrity System (AIPIS), a proposed artificial intelligence-based approach to pipeline monitoring.<ref name="AIM2026">{{cite news
+|last=Pradhan
+|first=Prachi
+|title=Meet the 18-Year-Old Who Patented AI System That Predicts Pipeline Failures
+|work=Analytics India Magazine
+|date=31 July 2026
+|url=https://analyticsindiamag.com/ai-features/meet-the-18-year-old-who-patented-ai-system-that-predicts-pipeline-failures/
+|access-date=22 October 2026
+}}</ref> Indian patent number 594587 for AIPIS was granted on 7 July 2026, with Purohit named as inventor and JJP TECH as patentee.<ref name="PatentGrant">{{cite web
+|title=Patent Certificate: Patent No. 594587, Application No. 202511031293
+|website=Intellectual Property India
+|publisher=The Patent Office, Government of India
+|date=7 July 2026
+|url=https://iprsearch.ipindia.gov.in/RQStatus/PDF_Viewer.aspx?AppNo=MjAyNTExMDMxMjkz&FullPath=LVBhdGVudENlcnRpZmljYXRlMDctMDctMjAyNi5wZGY=
+|access-date=22 October 2026
+}}</ref> ''Analytics India Magazine'' reported the patent achievement when Purohit was 18 years old.<ref name="AIM2026" />
+
+== Background ==
+
+According to ''Analytics India Magazine'', Purohit began exploring artificial intelligence applications in industrial infrastructure at approximately 15 years of age. The publication reported that he had completed Class 12 by July 2026.<ref name="AIM2026" />
+
+== Adaptive Intelligent Pipeline Integrity System ==
+
+Purohit is named as the inventor of ''Adaptive Intelligent Pipeline Integrity System (AIPIS) with Contextual Self-Learning Distributed Artificial Intelligence and Hybrid Sensor Arrays for Real-Time Predictive Pipeline Management''. Indian patent application 202511031293 was filed on 30 March 2025 and published in ''The Patent Office Journal'' on 18 April 2025, with JJP TECH named as applicant.<ref name="PatentJournal">{{cite journal
+|title=Adaptive Intelligent Pipeline Integrity System (AIPIS) with Contextual Self-Learning Distributed Artificial Intelligence and Hybrid Sensor Arrays for Real-Time Predictive Pipeline Management
+|journal=The Patent Office Journal
+|issue=16/2025
+|date=18 April 2025
+|page=36817
+|publisher=Office of the Controller General of Patents, Designs and Trade Marks
+|url=https://client2021.nsllegal.com/Public/JPatent/PJ_18Apr2025.pdf
+}}</ref> The patent was granted on 7 July 2026.<ref name="PatentGrant" />
+
+AIPIS proposes using hybrid sensor arrays and distributed artificial intelligence to analyse pipeline operating conditions and identify abnormalities that may indicate leaks or developing faults. Its intended applications include pipelines carrying water, petroleum products and industrial fluids.<ref name="PatentJournal" />
+
+A report in the Bikaner edition of ''[[Dainik Bhaskar]]'' on 22 September 2025 discussed the proposed system and its use in monitoring risks associated with the transportation of fluids.<ref name="Bhaskar2025">{{cite news
+|title=स्टार्टअप: AIPIS से लगेगा तरल पदार्थों के परिवहन खतरों का पूर्वानुमान
+|work=Dainik Bhaskar
+|date=22 September 2025
+|location=Bikaner, Rajasthan
+|language=hi
+}}</ref> Journalist Atul Acharya also described AIPIS and its intended industrial applications in a ''[[Rajasthan Patrika]]'' feature.<ref name="Patrika">{{cite news
+|last=Acharya
+|first=Atul
+|title=रिसाव से पहले आगाह करेगा छात्र का एआई सिस्टम
+|work=Rajasthan Patrika
+|language=hi
+}}</ref>
+
+In July 2026, ''Analytics India Magazine'' reported that an AIPIS software prototype incorporated [[XGBoost]] for prediction and anomaly detection and included a monitoring dashboard. The publication described controlled testing and plans to seek operational pilot collaborations.<ref name="AIM2026" />
+
+== Other research ==
+
+Purohit authored a preprint titled ''Epistemic Weight Engine (EWE): A Framework for Signal-Reliability-Weighted Learning in Artificial Neural Systems, with Multi-Dataset Experimental Evaluation'', posted on [[SSRN]] in March 2026.<ref name="SSRN2026">{{cite web
+|last=Purohit
+|first=Maheep
+|title=Epistemic Weight Engine (EWE): A Framework for Signal-Reliability-Weighted Learning in Artificial Neural Systems, with Multi-Dataset Experimental Evaluation
+|website=SSRN
+|date=31 March 2026
+|url=https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6386459
+|access-date=22 October 2026
+}}</ref> The manuscript proposes an approach to weighting machine-learning training samples according to assessments of information reliability and impact.<ref name="SSRN2026" />
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [https://scholar.google.com/citations?user=08kvXk4AAAAJ Google Scholar profile]
+* [https://www.linkedin.com/in/maheeppurohit/ LinkedIn profile]
+* [https://www.instagram.com/purohit.maheep/ Instagram profile]

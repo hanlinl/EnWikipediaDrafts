@@ -1,0 +1,128 @@
+{{AfC submission|d|ai|u=Maddzinha|ns=118|decliner=Sulfurboy|declinets=20261203071305|ts=20261203015252}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Maddzinha|ns=118|decliner=ChrysGalley|declinets=20261119101104|reason2=npov|small=yes|ts=20261118151915}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>For this version, I drafted a neutral rewrite, took out his website, and edited it myself. I also double-checked the references.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Maddzinha|Maddzinha]] ([[User talk:Maddzinha|talk]]) 01:52, 3 December 2026 (UTC)}}
+
+{{AfC comment|1=There are so many examples of [[WP:AIATTR]] that this would not survive AFD. We can't accept AI assisted drafts, see [[WP:NOLLM]]. In addition this is highly promotional in tone (which may be AI again) and not meeting [[WP:NPOV]]. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 10:11, 19 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>ChatGPT assisted in transferring and formatting a pre-prepared, source-cited biography draft, checking the Wikipedia preview, and correcting a duplicated edit. Reviewers should verify claims against the cited sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Maddzinha|Maddzinha]] ([[User talk:Maddzinha|talk]]) 15:19, 18 November 2026 (UTC)}}
+
+----
+{{Short description|Brazilian cardiac surgeon }}
+{{Draft topics|stem}}
+{{AfC topic|blp}}
+
+{{Use dmy dates|date=December 2026}}
+{{Infobox medical person
+| name = José Pedro da Silva
+| image =
+| caption =
+| birth_date = {{birth year and age|1947}}
+| birth_place = [[Pirajuí]], [[São Paulo (state)|São Paulo]], Brazil
+| education = Faculdade de Ciências Médicas e Biológicas de Botucatu, now part of [[São Paulo State University]] (MD, 1973)<br />[[University of São Paulo]] (PhD, 2008)
+| known_for = Cone reconstruction of the tricuspid valve for [[Ebstein's anomaly]]
+| profession = [[Cardiothoracic surgery|Cardiothoracic surgeon]]
+| field = [[Cardiac surgery]], [[Congenital heart defect|congenital heart surgery]]
+| work_institutions = [[Beneficência Portuguesa de São Paulo]]<br />[[UPMC Children's Hospital of Pittsburgh]]<br />[[University of Pittsburgh]]
+| spouse = Luciana da Fonseca da Silva<ref name="upmc-history" />
+}}
+
+'''José Pedro da Silva''' (born 1947) is a Brazilian [[cardiothoracic surgery|cardiothoracic surgeon]]. He devised the cone reconstruction procedure (also called the cone procedure or cone repair), an operation that repairs the [[tricuspid valve]] in children and adults with [[Ebstein's anomaly]].<ref name="silva2007" /><ref name="mayo2019" /> São Paulo was the base of his career until 2016, when he moved to [[UPMC Children's Hospital of Pittsburgh]].<ref name="chp2016" /><ref name="pitt" />
+
+== Early life and education ==
+Born in 1947 to a family of farm workers in [[Pirajuí]], a town in the interior of São Paulo state, da Silva studied medicine at the Faculdade de Ciências Médicas e Biológicas de [[Botucatu]] and graduated in 1973. The school became part of [[São Paulo State University]] (UNESP) in 1976.<ref name="amsp" /><ref name="sampi2007" /><ref name="cremesp" />
+
+His residency was at the Instituto de Assistência Médica ao Servidor Público Estadual (IAMSPE) in São Paulo, where he completed cardiovascular surgery in 1976.<ref name="pitt" /><ref name="amsp" /> From 1977 to 1980 he was at the [[Cleveland Clinic]] in Ohio. Both his UPMC and University of Pittsburgh biographies credit the Cleveland Clinic as the place where his interest in Ebstein's anomaly started.<ref name="amsp" /><ref name="upmc-bio" /><ref name="pitt" />
+
+In 2008 he received a doctorate from the [[University of São Paulo]]. His thesis was prepared at the Instituto do Coração (InCor) and reported results of the cone technique.<ref name="incor2008" /><ref name="thesis2008" />
+
+== Career ==
+=== Brazil ===
+At [[Beneficência Portuguesa de São Paulo]], da Silva joined the cardiovascular surgery service in 1980. Four years later he headed a surgical team of his own.<ref name="amsp" />
+
+Over those years the team put several operations into print. A 1989 paper laid out its method for repairing [[ventricular septal defect]]s soon after a heart attack.<ref name="vsd1989" /> Two years later, in 1991, came an account of four [[heart–lung transplant]]s, all done between 1988 and 1990.<ref name="hlt1991" /> The first of them, ''[[Istoé|IstoÉ]]'' reported in 2002, was Brazil's first heart–lung transplant.<ref name="istoe2002" /> Both the Academia de Medicina de São Paulo and a later ''IstoÉ'' article called it the first successful one in Latin America.<ref name="amsp" /><ref name="istoe2022" />
+
+The academy also credits him with Brazil's first [[heterotopic heart transplantation|heterotopic heart transplant]]. The team published its first cases in 1995.<ref name="amsp" /><ref name="htx1995" /> Twenty years on, in 2015, one of its heterotopic patients was on national television: a teenager, featured in a report on TV Globo's ''[[Fantástico]]''.<ref name="g1-2015" />
+
+For some patients with [[transposition of the great arteries]], the group used pulmonary root translocation from 1994 onward, as an alternative to the [[Rastelli procedure]].<ref name="prt2000" /><ref name="prt2012" />
+
+=== Pittsburgh ===
+Da Silva moved to Children's Hospital of Pittsburgh of UPMC in March 2016 to set up a valve surgery center.<ref name="chp2016" /> He is a professor of cardiothoracic surgery at the [[University of Pittsburgh]].<ref name="pitt" /> Named after him, the Da Silva Center for Ebstein's Anomaly is directed by his wife, Luciana da Fonseca da Silva. She is also a cardiac surgeon, and the two operate together.<ref name="upmc-bio" /><ref name="medicinasa2018" /><ref name="upmc-history" /><ref name="upmc-staff" />
+
+Among the authors of the [[American Association for Thoracic Surgery]] (AATS) expert consensus documents on Ebstein's anomaly, issued in 2024 and 2025, was da Silva.<ref name="aats2024" /><ref name="aats2025" />
+
+== Cone reconstruction ==
+In Ebstein's anomaly, the tricuspid valve leaflets sit lower than normal in the [[right ventricle]], and the valve leaks. A repair existed by the 1970s, introduced by Gordon K. Danielson at the [[Mayo Clinic]].<ref name="mayo2019" /> Even in 2009, valve replacement was still the usual fix for the condition, according to ''[[Folha de S.Paulo]]''. The paper also noted a drawback for younger patients. A child given a new valve would often need that one replaced too, years down the line.<ref name="folha2009" />
+
+Da Silva told ''Folha de S.Paulo'' that he designed the cone to avoid this. The Academia de Medicina de São Paulo gives the same reason.<ref name="folha2009" /><ref name="amsp" />
+
+By his own account, given in a 2026 lecture, da Silva learned Danielson's repair at the Cleveland Clinic. His second patient treated with that repair was left with a leaking valve. In 1989 he began developing a different technique.<ref name="lecture2026" /> The first operation took place in 1993, on a patient UPMC describes as a 12-year-old girl who later had two children.<ref name="upmc-history" />
+
+The surgeon detaches the displaced leaflets, rotates them, and stitches them into a cone. Then the cone is reattached at the normal level of the valve ring. Da Silva has called it a modification of [[Alain Carpentier]]'s technique.<ref name="silva2007" /><ref name="silva2012" />
+
+Results were published in 2004, covering 21 patients operated on between 1993 and 2002.<ref name="silva2004" /> A 2007 paper in ''[[The Journal of Thoracic and Cardiovascular Surgery]]'' reported on forty patients; one died in hospital, and none needed valve replacement at midterm follow-up.<ref name="silva2007" /> In 2011 there was a longer follow-up of 52 patients.<ref name="silva2011" />
+
+During the late 2000s the technique spread to other centers. In 2009 ''Folha de S.Paulo'' reported that surgeons from the German Heart Centre Munich had traveled to São Paulo to learn the procedure.<ref name="folha2009" /> At the Mayo Clinic, Joseph Dearani adopted a modified version, and Mayo later published results from 235 cone repairs performed between 2007 and 2015.<ref name="mayo2019" /><ref name="holst2018" /> Writing in the ''European Journal of Cardio-Thoracic Surgery'' in 2015, a Munich group referred to "Da Silva's cone repair".<ref name="lange2015" /> A later Munich study found less regurgitation after the cone than after older repairs. The cone group had been followed for a shorter time.<ref name="burri2020" />
+
+Mayo Clinic surgeons, in a 2019 review, called cone reconstruction "the modern approach" to repair.<ref name="holst2019" /> A 2026 review described it as the standard of care.<ref name="deng2026" /> The 2025 AATS consensus document stated that the procedure had "revolutionized surgical management" of the condition.<ref name="aats2025" /> However, reviews also note limits: surgeons need substantial experience with the operation, and it does not suit every patient.<ref name="holst2018" /><ref name="linnenbank2025" />
+
+== Selected publications ==
+* {{cite journal |vauthors=da Silva JP, Baumgratz JF, da Fonseca L, Afiune JY, Franchi SM, Lopes LM, Magalhães DM, Vila JH |title=Anomalia de Ebstein: resultados com a reconstrução cônica da valva tricúspide |trans-title=Ebstein's anomaly: results of the conic reconstruction of the tricuspid valve |journal=Arquivos Brasileiros de Cardiologia |year=2004 |volume=82 |issue=3 |pages=212–216 |doi=10.1590/s0066-782x2004000300002 |pmid=15073647 |language=pt |doi-access=free}}
+* {{cite journal |vauthors=da Silva JP, Baumgratz JF, da Fonseca L, Franchi SM, Lopes LM, Tavares GM, Soares AM, Moreira LF, Barbero-Marcial M |title=The cone reconstruction of the tricuspid valve in Ebstein's anomaly. The operation: early and midterm results |journal=The Journal of Thoracic and Cardiovascular Surgery |year=2007 |volume=133 |issue=1 |pages=215–223 |doi=10.1016/j.jtcvs.2006.09.018 |pmid=17198815}}
+* {{cite journal |vauthors=da Silva JP, da Silva LF, Moreira LF, Lopez LM, Franchi SM, Lianza AC, Baumgratz JF, Tavares GM |title=Cone reconstruction in Ebstein's anomaly repair: early and long-term results |journal=Arquivos Brasileiros de Cardiologia |year=2011 |volume=97 |issue=3 |pages=199–208 |doi=10.1590/s0066-782x2011005000084 |pmid=21830001 |doi-access=free}}
+* {{cite journal |vauthors=da Silva JP, da Silva LF |title=Ebstein's anomaly of the tricuspid valve: the cone repair |journal=Seminars in Thoracic and Cardiovascular Surgery: Pediatric Cardiac Surgery Annual |year=2012 |volume=15 |issue=1 |pages=38–45 |doi=10.1053/j.pcsu.2012.01.008 |pmid=22424507}}
+* {{cite journal |vauthors=da Silva JP, Baumgratz JF, da Fonseca L |title=Pulmonary root translocation in transposition of great arteries repair |journal=The Annals of Thoracic Surgery |year=2000 |volume=69 |issue=2 |pages=643–645 |doi=10.1016/s0003-4975(99)01387-9 |pmid=10735726}}
+* {{cite journal |vauthors=Da Silva JP, Viegas M, Castro-Medina M, Da Fonseca Da Silva L |title=The Da Silva cone operation after the Starnes procedure for Ebstein's anomaly: new surgical strategy and initial results |journal=JTCVS Techniques |year=2020 |volume=3 |pages=281–283 |doi=10.1016/j.xjtc.2020.05.011 |pmid=34317899 |pmc=8302946}}
+
+== References ==
+{{Reflist|refs=
+<ref name="upmc-bio">{{cite web |title=José da Silva, MD |url=https://www.chp.edu/our-services/heart/cardiothoracic-surgery/da-silva-center/da-silva |website=Da Silva Center for Ebstein's Anomaly |publisher=UPMC Children's Hospital of Pittsburgh |access-date=17 November 2026}}</ref>
+<ref name="upmc-history">{{cite web |title=The Cone Procedure (Tricuspid Valve): history |url=https://www.chp.edu/our-services/heart/cardiothoracic-surgery/da-silva-center/cone-procedure-history |publisher=UPMC Children's Hospital of Pittsburgh |access-date=17 November 2026}}</ref>
+<ref name="upmc-staff">{{cite web |title=Providers & Staff |url=https://www.chp.edu/our-services/heart/cardiothoracic-surgery/da-silva-center/doctors-staff |website=Da Silva Center for Ebstein's Anomaly |publisher=UPMC Children's Hospital of Pittsburgh |access-date=17 November 2026}}</ref>
+<ref name="pitt">{{cite web |title=Jose Da Silva, MD |url=https://ctsurgery.pitt.edu/people/jose-da-silva-md |website=Department of Cardiothoracic Surgery |publisher=University of Pittsburgh |access-date=17 November 2026}}</ref>
+<ref name="chp2016">{{cite press release |title=Pioneering Heart Surgeon Joins Children's Hospital of Pittsburgh of UPMC to Establish Center for Valve Therapy |url=https://www.chp.edu/media/news/031616-center-valve-therapy |publisher=Children's Hospital of Pittsburgh of UPMC |date=16 March 2016 |access-date=17 November 2026}}</ref>
+<ref name="cremesp">{{cite web |title=Guia Médico: José Pedro da Silva, CRM-SP 20828 |url=https://guiamedico.cremesp.org.br/ |publisher=Conselho Regional de Medicina do Estado de São Paulo (CREMESP) |language=pt |access-date=17 November 2026 |quote=Escola: Univ Est Paulista Julio de Mesquita Filho; ano de conclusão: 1973}}</ref>
+<ref name="amsp">{{cite web |last=Begliomini |first=Helio |title=José Pedro da Silva |url=https://www.academiamedicinasaopaulo.org.br/membros-academicos/jose-pedro-da-silva/ |website=Academia de Medicina de São Paulo |language=pt |access-date=17 November 2026}}</ref>
+<ref name="incor2008">{{cite web |title=Egressos – Teses 2008 |url=https://pgcirurgia.incor.usp.br/index.php/egressos-teses-2008/ |publisher=Programa de Pós-Graduação em Cirurgia Torácica e Cardiovascular, InCor, Faculdade de Medicina da Universidade de São Paulo |language=pt |access-date=17 November 2026}}</ref>
+<ref name="thesis2008">{{cite thesis |last=da Silva |first=José Pedro |title=Nova técnica cirúrgica para a correção da anomalia de Ebstein: resultados imediatos e em longo prazo |degree=Doctorate |publisher=Universidade de São Paulo |year=2008 |doi=10.11606/t.5.2008.tde-28012009-154640 |language=pt}}</ref>
+<ref name="folha2009">{{cite news |last=Bassette |first=Fernanda |title=Cirurgia brasileira trata defeito em válvula cardíaca |url=https://www1.folha.uol.com.br/fsp/saude/sd2209200901.htm |newspaper=Folha de S.Paulo |date=22 September 2009 |language=pt |access-date=17 November 2026}}</ref>
+<ref name="istoe2002">{{cite magazine |last=Chaim |first=Célia |title=Brava gente |url=https://revista.istoe.com.br/21811_bravagente |magazine=IstoÉ |date=1 May 2002 |language=pt |access-date=17 November 2026 |quote=Em 1988, fez o primeiro transplante cardiopulmonar do país}}</ref>
+<ref name="lecture2026">{{cite AV media |people=da Silva, José Pedro (speaker) |title=The Contemporary Cone Repair Results and Research in Pittsburgh |medium=Lecture, 6th Annual Da Silva Center for Ebstein's Anomaly Symposium |url=https://www.youtube.com/watch?v=_TshpiWWTWc |publisher=MassivePGH (YouTube) |date=8 June 2026 |time=3:07 |access-date=17 November 2026}}</ref>
+<ref name="istoe2022">{{cite magazine |title=Cardiologista brasileiro faz sucesso nos EUA com cirurgias reparadoras |url=https://revista.istoe.com.br/dr-coracao |magazine=IstoÉ |date=12 August 2022 |language=pt |access-date=17 November 2026}}</ref>
+<ref name="sampi2007">{{cite news |title=Médico cria técnica inédita para desobstruir válvula de coração |url=https://sampi.net.br/bauru/noticias/2530805/regional/2007/01/medico-cria-tecnica-inedita-para-desobstruir-valvula-de-coracao |work=Sampi (Bauru) |date=28 January 2007 |language=pt |access-date=17 November 2026}}</ref>
+<ref name="g1-2015">{{cite news |title=Após ter 70 paradas cardíacas, menina vive com dois corações |url=https://g1.globo.com/fantastico/noticia/2015/02/incrivel-historia-da-menina-que-vive-com-dois-coracoes.html |work=Fantástico |publisher=G1 / TV Globo |date=1 February 2015 |language=pt |access-date=17 November 2026}}</ref>
+<ref name="medicinasa2018">{{cite news |title=José Pedro da Silva, cirurgião cardíaco da BP, dá nome a nova ala do hospital infantil de Pittsburgh |url=https://medicinasa.com.br/jose-pedro-da-silva-da-nome-a-nova-ala-do-hospital-infantil-de-pittsburgh/ |work=Medicina S/A |date=22 November 2018 |language=pt |access-date=17 November 2026}}</ref>
+<ref name="mayo2019">{{cite web |title=Cone reconstruction for Ebstein anomaly |url=https://www.mayoclinic.org/medical-professionals/cardiovascular-diseases/news/cone-reconstruction-for-ebstein-anomaly/mac-20466360 |website=Mayo Clinic – Cardiovascular Diseases and Cardiac Surgery |date=3 August 2019 |access-date=17 November 2026}}</ref>
+<ref name="silva2004">{{cite journal |vauthors=da Silva JP, Baumgratz JF, da Fonseca L, Afiune JY, Franchi SM, Lopes LM, Magalhães DM, Vila JH |title=Anomalia de Ebstein: resultados com a reconstrução cônica da valva tricúspide |journal=Arquivos Brasileiros de Cardiologia |year=2004 |volume=82 |issue=3 |pages=212–216 |doi=10.1590/s0066-782x2004000300002 |pmid=15073647 |language=pt |doi-access=free}}</ref>
+<ref name="silva2007">{{cite journal |vauthors=da Silva JP, Baumgratz JF, da Fonseca L, Franchi SM, Lopes LM, Tavares GM, Soares AM, Moreira LF, Barbero-Marcial M |title=The cone reconstruction of the tricuspid valve in Ebstein's anomaly. The operation: early and midterm results |journal=The Journal of Thoracic and Cardiovascular Surgery |year=2007 |volume=133 |issue=1 |pages=215–223 |doi=10.1016/j.jtcvs.2006.09.018 |pmid=17198815}}</ref>
+<ref name="silva2011">{{cite journal |vauthors=da Silva JP, da Silva LF, Moreira LF, Lopez LM, Franchi SM, Lianza AC, Baumgratz JF, Tavares GM |title=Cone reconstruction in Ebstein's anomaly repair: early and long-term results |journal=Arquivos Brasileiros de Cardiologia |year=2011 |volume=97 |issue=3 |pages=199–208 |doi=10.1590/s0066-782x2011005000084 |pmid=21830001 |doi-access=free}}</ref>
+<ref name="silva2012">{{cite journal |vauthors=da Silva JP, da Silva LF |title=Ebstein's anomaly of the tricuspid valve: the cone repair |journal=Seminars in Thoracic and Cardiovascular Surgery: Pediatric Cardiac Surgery Annual |year=2012 |volume=15 |issue=1 |pages=38–45 |doi=10.1053/j.pcsu.2012.01.008 |pmid=22424507}}</ref>
+<ref name="vsd1989">{{cite journal |vauthors=da Silva JP, Cascudo MM, Baumgratz JF, Vila JH, Macruz R |title=Postinfarction ventricular septal defect. An efficacious technique for early surgical repair |journal=The Journal of Thoracic and Cardiovascular Surgery |year=1989 |volume=97 |issue=1 |pages=86–89 |doi=10.1016/S0022-5223(19)35129-3 |pmid=2911199}}</ref>
+<ref name="hlt1991">{{cite journal |vauthors=Da Silva JP, Vila JH, Cascudo MM, Baumgratz JF, Gauze Filho T, Deininger MO |display-authors=etal |title=Transplante cardiopulmonar: experiência clínica inicial |trans-title=Heart-lung transplantation: initial clinical experience |journal=Arquivos Brasileiros de Cardiologia |year=1991 |volume=57 |issue=2 |pages=103–108 |pmid=1823767 |language=pt}}</ref>
+<ref name="htx1995">{{cite journal |vauthors=da Silva JP, Cascudo MM, Baumgratz JF, Vila JH, de Almeida AB, Leite WF |display-authors=etal |title=Transplante cardíaco heterotópico: experiência clínica inicial |trans-title=Heterotopic heart transplantation: initial clinical experience |journal=Arquivos Brasileiros de Cardiologia |year=1995 |volume=64 |issue=6 |pages=541–545 |pmid=8561674 |language=pt}}</ref>
+<ref name="prt2000">{{cite journal |vauthors=da Silva JP, Baumgratz JF, da Fonseca L |title=Pulmonary root translocation in transposition of great arteries repair |journal=The Annals of Thoracic Surgery |year=2000 |volume=69 |issue=2 |pages=643–645 |doi=10.1016/s0003-4975(99)01387-9 |pmid=10735726}}</ref>
+<ref name="prt2012">{{cite journal |vauthors=da Silva JP, da Silva LF, Lopes LM, Moreira LF, Caneo LF, Franchi SM |display-authors=etal |title=Pulmonary root translocation in malposition of great arteries repair allows right ventricular outflow tract growth |journal=The Journal of Thoracic and Cardiovascular Surgery |year=2012 |volume=143 |issue=6 |pages=1292–1298 |doi=10.1016/j.jtcvs.2011.11.027 |pmid=22154787}}</ref>
+<ref name="lange2015">{{cite journal |vauthors=Lange R, Burri M, Eschenbach LK, Badiu CC, da Silva JP, Nagdyman N |display-authors=etal |title=Da Silva's cone repair for Ebstein's anomaly: effect on right ventricular size and function |journal=European Journal of Cardio-Thoracic Surgery |year=2015 |volume=48 |issue=2 |pages=316–320 |doi=10.1093/ejcts/ezu472 |pmid=25535206}}</ref>
+<ref name="burri2020">{{cite journal |vauthors=Burri M, Mrad Agua K, Cleuziou J, Beran E, Nagdyman N, Kühn A |display-authors=etal |title=Cone versus conventional repair for Ebstein's anomaly |journal=The Journal of Thoracic and Cardiovascular Surgery |year=2020 |volume=160 |issue=6 |pages=1545–1553 |doi=10.1016/j.jtcvs.2020.05.032 |pmid=32711971}}</ref>
+<ref name="holst2018">{{cite journal |vauthors=Holst KA, Dearani JA, Said S, Pike RB, Connolly HM, Cannon BC |display-authors=etal |title=Improving results of surgery for Ebstein anomaly: where are we after 235 cone repairs? |journal=The Annals of Thoracic Surgery |year=2018 |volume=105 |issue=1 |pages=160–168 |doi=10.1016/j.athoracsur.2017.09.058 |pmid=29174783}}</ref>
+<ref name="holst2019">{{cite journal |vauthors=Holst KA, Connolly HM, Dearani JA |title=Ebstein's anomaly |journal=Methodist DeBakey Cardiovascular Journal |year=2019 |volume=15 |issue=2 |pages=138–144 |doi=10.14797/mdcj-15-2-138 |pmid=31384377 |pmc=6668741}}</ref>
+<ref name="deng2026">{{cite journal |vauthors=Deng MX, Howell AJ, Honjo O, Friedberg MK |title=Biventricular remodeling and function after Cone repair of Ebstein anomaly: a review |journal=International Journal of Cardiology Congenital Heart Disease |year=2026 |volume=23 |article-number=100649 |doi=10.1016/j.ijcchd.2025.100649 |pmid=41567992 |pmc=12818238}}</ref>
+<ref name="aats2024">{{cite journal |vauthors=Konstantinov IE, Chai P, Bacha E, Caldarone CA, Da Silva JP, Da Fonseca Da Silva L |display-authors=etal |title=The American Association for Thoracic Surgery (AATS) 2024 expert consensus document: management of neonates and infants with Ebstein anomaly |journal=The Journal of Thoracic and Cardiovascular Surgery |year=2024 |volume=168 |issue=2 |pages=311–324 |doi=10.1016/j.jtcvs.2024.04.018 |pmid=38685467}}</ref>
+<ref name="aats2025">{{cite journal |collaboration=AATS Expert Consensus Panel |vauthors=Chai P, Konstantinov IE, da Fonseca da Silva L, Qureshi M, Wackel P, Knott-Craig C |display-authors=etal |title=The American Association for Thoracic Surgery (AATS) 2025 expert consensus document: management of Ebstein anomaly in children and adults |journal=The Journal of Thoracic and Cardiovascular Surgery |year=2025 |volume=170 |issue=1 |pages=1–16 |doi=10.1016/j.jtcvs.2025.03.014 |pmid=40317284}}</ref>
+<ref name="linnenbank2025">{{cite journal |vauthors=Linnenbank P, Biermann D, Schneider EP, Hüners I, Lang N, Stute F |display-authors=etal |title=A staged biventricular approach combining the Starnes and cone procedures in Ebstein's anomaly: a case report and literature review |journal=Children |year=2025 |volume=12 |issue=6 |article-number=782 |doi=10.3390/children12060782 |doi-access=free |pmid=40564740 |pmc=12191472}}</ref>
+}}
+
+== External links ==
+* [https://www.chp.edu/our-services/heart/cardiothoracic-surgery/da-silva-center/da-silva Profile at UPMC Children's Hospital of Pittsburgh]
+* [https://ctsurgery.pitt.edu/people/jose-da-silva-md Profile at the University of Pittsburgh Department of Cardiothoracic Surgery]
+* {{ORCID|0000-0003-3462-4762}}
+* [http://lattes.cnpq.br/8507993128729455 Currículo Lattes] (CNPq, in Portuguese)
+
+{{Authority control}}
+
+{{DEFAULTSORT:Silva, Jose Pedro da}}
+[[:Category:1947 births]]
+[[:Category:Living people]]
+[[:Category:Brazilian cardiac surgeons]]
+[[:Category:University of São Paulo alumni]]
+[[:Category:University of Pittsburgh faculty]]

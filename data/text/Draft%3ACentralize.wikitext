@@ -1,0 +1,41 @@
+{{AfC submission|d|corp|u=Farreachwiki|ns=118|decliner=Silvers Rayleigh|declinets=20261113050910|ts=20261113045344}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Farreachwiki|ns=118|decliner=EndTheWikiEditor|declinets=20261113041523|small=yes|ts=20261113032356}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=The style of Core Capabilities and System Integrations sections makes it appear to be LLM generated. Please ensure this article adheres to [[WP:MOS]] in these sections. Additionally, it appears you have a [[WP:COI]] with this subject based on your user page - please read up on this policy so you can accurately disclose if you do have one. Finally, ensure that MOS is kept to by removing all external links in the article's body. Let me know if you have any questions! [[User:EndTheWikiEditor|End]] ([[User talk:EndTheWikiEditor|talk]]) 04:15, 13 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Spell check and to find credible sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Farreachwiki|Farreachwiki]] ([[User talk:Farreachwiki|talk]]) 03:23, 13 November 2026 (UTC)}}
+
+{{Draft topics|internet-culture|software|business-and-economics|technology}}
+{{AfC topic|product}}
+----
+
+{{Short description|Account mapping software compay in San Francisco, California.}}
+{{Infobox company
+| name = Centralize
+| logo = Centralize-company-logo.png
+| type = [[Privately held company|Private]]
+| industry = {{Unbulleted list|Technology|Software-as-a-service}}
+| founded = {{Start date and age|2023}}
+| founder = {{Unbulleted list|Rachit Kataria|William Wang}}
+| hq_location_city = [[San Francisco, California]]
+| hq_location_country = [[United States]]
+| products = {{Unbulleted list|Account Mapping|Business Relationship Intelligence|B2B Contact Enrichment}}
+| website = https://www.usecentralize.com/
+}}
+
+Centralize is a U.S. software company based in [[San Francisco|San Francisco, California]].<ref name="Salesforce_Ventures-1">{{Cite web |title=Welcome, Centralize! |url=https://salesforceventures.com/perspectives/welcome-centralize/ |access-date=2026-11-13 |website=Salesforce Ventures |language=en-US}}</ref> The company develops collaborative business relationship- and account-mapping software for sales teams. Its platform integrates with [[Customer relationship management|customer relationship management (CRM)]] systems, email services, calendars, and other sales tools to automatically generate [[Organizational chart|organizational charts]] and identify buying-committee [[Stakeholder (corporate)|stakeholders]].<ref name="Azevedo2026-1">{{Cite web |last=Azevedo |first=Mary Ann |date=2026-07-29 |title=Exclusive: Former Meta And Slack Engineers Raise $15M For New Startup Centralize To Build A ‘Deal GPS’ For Enterprise Sales |url=https://news.crunchbase.com/sales-marketing/centralize-enterprise-sales-gtm-startup-funding-slack-meta-alums/ |access-date=2026-11-13 |website=Crunchbase News |language=en-US}}</ref>
+
+== History ==
+Centralize was founded in 2023 by software engineers Rachit Kataria and William Wang.<ref name="Azevedo2026-1" /><ref>{{Cite web |title=Y Combinator |url=https://www.ycombinator.com/founders/will-wang |access-date=2026-11-13 |website=Y Combinator |language=en}}</ref> The founders developed the platform to improve workflow inefficiencies in enterprise sales, specifically the reliance on static diagrams, spreadsheets, and manual data entry to map buying committees during complex sales cycles.<ref>{{Cite web |title=Centralize: The relationship intelligence platform for enterprise revenue |url=https://www.ycombinator.com/companies/centralize |access-date=2026-11-13 |website=Y Combinator |language=en}}</ref><ref name="Salesforce_Ventures-1" />
+
+In early 2024, Centralize participated in the [[Y Combinator]] accelerator program as part of its Winter 2024 (W24) cohort.<ref>{{Cite web |title=Meet the YC Winter 2024 Batch |url=https://www.ycombinator.com/blog/meet-the-yc-winter-2024-batch |access-date=2026-11-13 |website=Y Combinator |language=en}}</ref> Following the accelerator program, the company raised a total of $19 million in venture capital funding.<ref name="Azevedo2026-1" /><ref name="FinSMEs2026-1">{{Cite web |last=FinSMEs |date=2026-07-29 |title=Centralize Raises $19M in Total Funding |url=https://www.finsmes.com/2026/07/centralize-raises-19m-in-total-funding.html |access-date=2026-11-13 |website=FinSMEs |language=en-US}}</ref> The funding rounds were led by New Enterprise Associates (NEA),<ref>{{Cite web |title=Centralize |url=https://www.nea.com/portfolio/centralize |access-date=2026-11-13 |website=NEA |language=en}}</ref> with additional participation from [[Salesforce]] Ventures,<ref name="Salesforce_Ventures-1" /> [[Y Combinator]], 20SALES, Ritual Capital, and Adverb Ventures.<ref name="Azevedo2026-1" /><ref name="FinSMEs2026-2">{{Cite web |last=FinSMEs |date=2026-07-29 |title=Centralize Raises $19M in Total Funding |url=https://www.finsmes.com/2026/07/centralize-raises-19m-in-total-funding.html |access-date=2026-11-13 |website=FinSMEs |language=en-US}}</ref> Individual angel investors included [[Stewart Butterfield]], co-founder of [[Slack (software)|Slack]], along with several enterprise software executives.<ref name="dealroom.co2026-1">{{Cite web |date=2026-08-19 |title=Centralize raises $19M to put relationships at the centre of CRM {{!}} Dealroom News |url=https://dealroom.co/news/145724-centralize-raises-19m-to-put-relationships-at-the-centre-of-crm/ |access-date=2026-11-13 |website=dealroom.co |language=en}}</ref>
+
+== Operations and Market Position ==
+Centralize operates under a [[Software as a service|software-as-a-service (SaaS)]] model. It offers self-serve individual accounts alongside enterprise subscriptions.<ref>{{Cite web |title=Centralize Pricing |url=https://www.usecentralize.com/pricing |access-date=2026-11-13 |website=www.usecentralize.com |language=en}}</ref> According to its website, the platform holds [[System and organization controls|SOC]] 2 Type II security certification for data protection and access governance.<ref>{{Cite web |title=Centralize {{!}} Relationship Workspace for Enterprise Deal Teams |url=https://www.usecentralize.com/ |access-date=2026-11-13 |website=www.usecentralize.com |language=en}}</ref>
+
+The company's software is used primarily by enterprise sales teams in the technology and financial sectors. Notable reported customers include [[Amplitude, Inc.|Amplitude]], [[ElevenLabs]], [[Webflow]], and [[Brex]].<ref name="dealroom.co2026-1" /><ref name="www.usecentralize.com-2" details="Logo included on homepage graphic of customers.">{{Cite web |title=Centralize {{!}} Relationship Workspace for Enterprise Deal Teams |url=https://www.usecentralize.com/ |access-date=2026-11-13 |website=www.usecentralize.com |language=en}}</ref><ref name="FinSMEs2026-1" />
+
+Within the sales technology landscape, Centralize operates in the relationship intelligence sector alongside products such as [[LinkedIn]] Sales Navigator, [[ZoomInfo]], and Backstory (formerly People.ai), while distinguishing its core focus on an automated collaborative workspace and stakeholder mapping rather than bulk contact reselling.<ref name="dealroom.co2026-1" />
+[[:Category:Sales]]
+[[:Category:Companies]]
+[[:Category:Software]]

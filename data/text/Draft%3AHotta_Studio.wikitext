@@ -1,0 +1,192 @@
+{{AfC submission|d|corp|u=Kaweck|ns=118|decliner=HitroMilanese|declinets=20261026090812|ts=20261025205543}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=See [[WP:CORPDEPTH]]. [[User:HitroMilanese|<b style="color:Green; font-family:Times New Roman">Hitro</b>]][[User Talk:HitroMilanese|<b style="color:#FF00FF; font-family:courier; font-size:small"> talk</b>]] 09:08, 26 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used AI to translate the Russian-language article about the studio into English. Here is the chat history: https://app.aika-ai.com/share/VKQICOFuqpEoiJ65LBOPx</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Kaweck|Kaweck]] ([[User talk:Kaweck|talk]]) 20:55, 25 October 2026 (UTC)}}
+
+----
+
+{{Short description|Chinese video game developer}}
+{{Draft topics|internet-culture|video-games}}
+{{AfC topic|org}}
+
+{{Company
+| name                  = Hotta Studio
+| logo                  = Hottalogo.jpg
+| native_name           = 苏州幻塔网络科技有限公司
+| type                  = [[Privately held company|Private]] (subsidiary studio)
+| founded               = 9 November 2018
+| founders              = Kee Zhang
+| location              = {{flag|China}}, [[Suzhou]], [[Jiangsu]]
+| key_people            = Kee Zhang, Yang Lei
+| industry              = [[Video game industry|Video games]]
+| products              = ''[[Tower of Fantasy]]'',<br>''[[Neverness to Everness]]''
+| num_employees         = 500 (2026)
+| parent                = [[Perfect World Games]]
+| subsidiaries          = Hottagames Co., Ltd.
+| website               = [http://www.hottagames.com/ hottagames.com]
+}}
+
+'''Hotta Studio''' is a Chinese video game developer based in [[Suzhou]], [[Jiangsu]], [[China]]. It is wholly owned by [[Perfect World]] (完美世界股份有限公司, SZSE: 002624). The studio specializes in developing [[free-to-play]] open-world [[action RPG]]s with anime-inspired aesthetics for mobile platforms, PC, and consoles. It is best known for creating ''[[Tower of Fantasy]]'' (幻塔) and ''[[Neverness to Everness]]'' (异环).
+
+The name "Hotta" is a phonetic transliteration of the Chinese 幻塔 (''huàn tǎ'', "phantom tower"), the title of the studio's debut game. In international markets, the company also operates under the trade name '''Hottagames Co., Ltd.''', which is used for contracts with overseas partners and press materials.
+
+== History ==
+
+=== Origins and founding (2018) ===
+
+The studio's founder and long-standing head is '''Zhang Yu''' (张御, also known as '''Kee Zhang'''). Before founding Hotta Studio, Zhang Yu worked for many years at [[Snail Games]], where he led Black Gold Studio (黑金工作室). Under his leadership, projects included ''[[Voyage Century]]'' (航海世纪), the first three entries in the ''[[Taichi Panda]]'' (太极熊猫) series, and the Chinese localization of ''[[Lineage 2]]''. Zhang Yu has around 19 years of professional experience in game development.<ref name="UE-ToF-interview">[https://www.unrealengine.com/developer-interviews/tower-of-fantasy-leverages-unreal-engine-to-bring-open-world-action-to-mobile-pc-and-playstation Tower of Fantasy leverages Unreal Engine to bring open world action to mobile, PC and PlayStation] {{webarchive|url=https://web.archive.org/web/20260713164115/https://www.unrealengine.com/developer-interviews/tower-of-fantasy-leverages-unreal-engine-to-bring-open-world-action-to-mobile-pc-and-playstation}} {{ref|Per Chinese Wikipedia, 幻塔 development began in 2018. The studio was formed after Kee Zhang joined Perfect World.}}</ref>.
+
+In 2018, having decided to focus on developing next-generation open-world games, Zhang Yu left Snail Games and joined [[Perfect World]]. There, he was tasked with establishing a completely new in-house studio, and the team that would later become known as Hotta Studio was founded<ref name="NamuWiki">[https://en.namu.wiki/w/Hotta%20Studio Hotta Studio]</ref>. The project was initially launched as a game under a codename derived from 幻塔 (''huàn tǎ'', "phantom tower"), which later also gave the studio its name. The legal entity, 苏州幻塔网络科技有限公司, was registered in Suzhou in November 2018<ref name="BaiduHuanta">{{Cite web |url=https://baike.baidu.com/item/%E8%8B%8F%E5%B7%9E%E5%B9%BB%E5%A1%94%E7%BD%91%E7%BB%9C%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/51536048 |title=苏州幻塔网络科技有限公司 |archive-date=2022-10-13 |access-date=2026-09-11 |archive-url=https://web.archive.org/web/20221013122353/https://baike.baidu.com/item/%E8%8B%8F%E5%B7%9E%E5%B9%BB%E5%A1%94%E7%BD%91%E7%BB%9C%E7%A7%91%E6%8A%80%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8/51536048 |url-status=live }}</ref>.
+
+=== Development of ''Tower of Fantasy'' (2018–2021) ===
+
+Development of ''[[Tower of Fantasy]]'' began in 2018, almost immediately after the studio was founded. The project was [[Perfect World]]'s response to the success of [[miHoYo]]'s ''[[Genshin Impact]]''. Perfect World viewed the rapidly growing anime-style open-world [[gacha game|gacha RPG]] market as a strategic priority and funded several parallel in-house projects, one of which was Hotta Studio's ''Tower of Fantasy''<ref name="zhWiki-ToF">{{Cite web |url=https://zh.wikipedia.org/wiki/%E5%B9%BB%E5%A1%94 |title=幻塔 |archive-date=2026-08-07 |access-date=2026-09-11 |archive-url=https://web.archive.org/web/20260807233045/https://zh.wikipedia.org/wiki/%E5%B9%BB%E5%A1%94 |url-status=live }}</ref>.
+
+From the outset, the team focused on:
+
+* '''An open world''' with large-scale locations and vertical traversal, including parkour and flying vehicles;
+* '''Multiplayer features''', including co-op dungeons and PvP zones, distinguishing it from ''Genshin Impact'' and its primarily single-player focus;
+* '''A science-fantasy setting''' combining science fiction and fantasy, which was unconventional for Chinese [[gacha game|gacha games]];
+* '''A weapon system''' instead of a traditional character-based system: players obtain weapons, each with a unique combat style<ref name="ToF-Weapons">{{Cite web |url=https://toweroffantasy.fandom.com/wiki/Weapons |title=Tower of Fantasy — Weapons |archive-date=2026-02-18 |access-date=2026-05-09 |archive-url=https://web.archive.org/web/20260218210201/https://toweroffantasy.fandom.com/wiki/Weapons |url-status=live }}</ref>.
+
+The game was first publicly showcased at '''ChinaJoy 2020''', where concept trailers featuring anime-inspired art direction were presented. The first closed beta test (''CBT-1'') took place on '''28 October 2020'''. The results were mixed: the game's overall architecture and design received positive assessments, but its execution was criticized. In response, the studio published what it called a "list of issues to fix" (头秃清单), an initial document containing hundreds of optimization tasks<ref name="Aggro-ZhangYu">[https://baijiahao.baidu.com/s?id=1863044756225920058 专访幻塔制作人张御：杨受德是个狠人，对话还原一个真实的Hotta Studio]</ref>.
+
+After CBT-1, Zhang Yu and his team worked intensively to improve the game. The second closed beta test (''CBT-2'') took place on '''15 April 2021''' and showed a marked improvement in quality. The "List of Issues to Fix 2.0" contained 30% more items than the first version. The third closed beta test (''CBT-3'') was held on '''15 July 2021''' and added the Simulacra system (SSR Simulacra) to the game<ref name="Aggro-ZhangYu" />.
+
+=== Chinese and global release of ''Tower of Fantasy'' ===
+
+On '''16 December 2021''', ''[[Tower of Fantasy]]'' entered public beta in mainland China for iOS and Android. Revenue on the first day was approximately '''50 million yuan''', and exceeded '''500 million yuan''' (5亿) in the first month, while the number of new users surpassed 10 million<ref name="PW-Investor">[https://web.archive.org/web/20220305053635/http://notice.10jqka.com.cn/api/pdf/fb900faf62d1691a.pdf 完美世界2022年1月投资者关系活动记录]</ref>.
+
+Following the success of CBT-3, [[Perfect World]] increased its investment in the project. The studio's staff grew to around 200 people, and funding for marketing and server infrastructure was increased. In January 2022, Perfect World officially announced plans for a global release in mid-2022<ref name="PW-Investor" />.
+
+The global release of ''[[Tower of Fantasy]]'' for iOS, Android, and PC took place on '''11 August 2022'''. The international publisher was '''Level Infinite''', the global publishing brand owned by [[Tencent]]. Pre-registrations exceeded '''4 million''' players. Despite strong interest, the launch was marred by serious technical problems: the servers could not handle the influx of players, leaving many users unable to log in during the first few days. Players also reported lag, crashes, and visual bugs. The team had warned in advance about "shortcomings and bugs", but the scale of the problems exceeded expectations<ref name="WCCF-ToF-Launch">[https://wccftech.com/tower-of-fantasy-drops-today-but-the-genshin-likes-devs-warn-of-bugs-and-shortcomings/ Tower of Fantasy Drops Today, But the Genshin-Like's Devs Warn of Bugs and Shortcomings]</ref>.
+
+The game launched on [[Steam]] on 20 October 2022 and on the [[Epic Games Store]] in May 2023. It was released for [[PlayStation 4]] and [[PlayStation 5]] on '''8 August 2023'''.
+
+In December 2022, ''[[Tower of Fantasy]]'' received a '''Google Play Best of 2022''' award in the "Best Game of 2022: Inspiring" category and was also included in the Google Play 2022 Best list as a "Best Game for Tablets (Global)".
+
+The game's total revenue for 2022 exceeded '''3 billion yuan''' (30亿); by 2024, its cumulative global revenue had reached '''4 billion yuan''' (40亿)<ref name="YoYiPutao">[https://www.yoyiputao.com/ 完美世界2023—2024年度报告分析]</ref>.
+
+=== Development of ''Neverness to Everness'' ===
+
+After completing two phases of urban content development (Mirroria / 镜都) for ''[[Tower of Fantasy]]'', the Hotta Studio team had gained considerable experience in creating urban environments. Building on that experience, it decided to develop an entirely new project.
+
+On '''16 July 2024''', Hotta Studio officially announced its second major project, ''[[Neverness to Everness]]'' (异环, pinyin ''Yìhuán'', literally "Strange Ring"). Unlike ''[[Tower of Fantasy]]'', the new project uses '''Unreal Engine 5''' instead of [[Unreal Engine]] 4, marking a complete technological transition: the studio retrained its staff from UE4 specialists to UE5 engineers<ref name="UE-NTE-interview">{{Cite web |url=https://www.unrealengine.com/developer-interviews/crafting-the-urban-open-world-of-nte-neverness-to-everness-with-ue5-across-pc-playstation-5-and-mobile |title=Crafting the urban open world of NTE: Neverness to Everness with UE5 across PC, PlayStation 5, and mobile |archive-date=2026-05-03 |access-date=2026-05-09 |archive-url=https://web.archive.org/web/20260503143002/https://www.unrealengine.com/developer-interviews/crafting-the-urban-open-world-of-nte-neverness-to-everness-with-ue5-across-pc-playstation-5-and-mobile |url-status=live }}</ref>.
+
+The announcement revealed that the game had been in development for a substantial period. Its first closed beta test in China took place in November 2024, the global closed beta test was held in July 2025, and the final global beta test took place in February 2026.
+
+== Games ==
+
+{| class="wikitable"
+! Year !! Title !! Platforms !! Engine !! Status
+|-
+| 2021 (China) / 2022 (global) || [[Tower of Fantasy]] (幻塔) || iOS, Android, PC, PS4, PS5 || [[Unreal Engine]] 4 (4.26) || Released, supported
+|-
+| 2026 || [[Neverness to Everness]] (异环) || iOS, Android, PC, PS5 || [[Unreal Engine]] 5 || Released
+|}
+
+== Structure ==
+
+=== Corporate ownership ===
+
+Hotta Studio is an '''internal studio''' within [[Perfect World]], rather than an independent developer. Its ownership structure is as follows:
+
+'''Perfect World Investment & Holding Group''' (完美世界控股集团有限公司)
+→ '''Perfect World Co., Ltd.''' (完美世界股份有限公司, SZSE: 002624) — a publicly traded company listed on the [[Shenzhen Stock Exchange]], founded in 2004 by entrepreneur Chi Yufeng (池宇峰)
+→ '''Perfect World Games''' (完美世界游戏有限责任公司) — the gaming division
+→ '''Suzhou Huanta Network Technology Co., Ltd.''' (苏州幻塔网络科技有限公司) — a legal entity registered in Suzhou in November 2018; it serves as the developer and holder of licenses and intellectual property rights<ref name="BaiduHuanta" />
+→ '''Hottagames Co., Ltd.''' — an international operating entity used for contracts with overseas partners (including Epic Games and Sony Interactive Entertainment), streamers, and the press, as well as an English-language brand name<ref name="NamuWiki" />.
+
+=== Key personnel ===
+
+* '''Zhang Yu (张御) / Kee Zhang''' — producer and director of ''[[Tower of Fantasy]]'' and producer of ''[[Neverness to Everness]]''. Before the studio was founded, he led Black Gold Studio at [[Snail Games]] for many years. He is known as a leader deeply involved in game design and visual direction<ref name="UE-ToF-interview" /><ref name="Aggro-ZhangYu" />.
+
+* '''Yang Lei (杨磊) / Yang Lei''' — executive producer of ''[[Neverness to Everness]]''. He became a meme among players after being seen reading from a teleprompter during a pre-launch livestream, earning the nickname "Reading AI" (读稿AI). However, he showed considerably more energy and enthusiasm when discussing game optimization<ref name="Aggro-ZhangYu" />.
+
+=== Staff size ===
+
+Exact staffing figures for different periods have not been publicly disclosed, but indirect estimates include:
+
+* '''2018–2019:''' A compact R&D team estimated at around 50–80 people, mostly veterans from [[Snail Games]] and other [[Perfect World]] studios<ref name="UE-ToF-interview" />.
+* '''2021 (''Tower of Fantasy'' peak):''' Around '''200 people''' worked directly on ''[[Tower of Fantasy]]'' after [[Perfect World]] increased investment ahead of the Chinese release.
+* '''2024–2026 (''NTE''):''' Hotta Studio likely expanded its workforce for a project of UE5's scale. A joint technical interview with Epic Games in April 2026 demonstrates the team's high level of specialization and indicates that work continued after ''Tower of Fantasy''<ref name="UE-NTE-interview" />.
+
+=== Intellectual property ===
+
+According to corporate registry data, Suzhou Huanta Network Technology has 21 trademark applications, 33 patents (covering inventions related to game mechanics, server architecture, and user interfaces), and 16 software copyright registrations<ref name="BaiduHuanta" />.
+
+== ''Neverness to Everness'' ==
+
+'''Neverness to Everness''' (Chinese: 异环, pinyin ''Yìhuán'', literally "Strange Ring"; abbreviated '''NTE''') is a free-to-play open-world [[action RPG]] developed by Hotta Studio using [[Unreal Engine]] 5. It was released in China on '''23 April 2026''' and internationally on '''29 April 2026''' for PC, [[PlayStation 5]], iOS, and Android.
+
+=== Setting ===
+
+The game takes place in the fictional modern metropolis of Hethereau, where supernatural anomalies coexist with everyday urban life. Players take on the role of an "Appraiser", the first unlicensed anomaly hunter, and investigate paranormal phenomena across the city.
+
+The game world has been described as a "supernatural urban open world", combining elements of detective noir, supernatural everyday life, and anime aesthetics. Some reviewers have compared the game to "anime GTA".
+
+=== Combat system ===
+
+NTE features a real-time system that allows players to switch between a team of four characters (''Espers''). Each character has unique abilities that synergize with the others. Characters are classified using two systems: Esper types (Lakshana, Cosmos, Anima, Incantation, Chaos, and Psyche) and class types (gas, solid, liquid, plasma, and synthesis). Combat includes mechanics such as ''perfect dodge'', ''parry'', and aerial combat. Racing and vehicle customization mechanics, including rainy-night street races, have also been confirmed.
+
+The game includes housing and interior customization systems. Non-player characters (''NPCs'') behave realistically and react to their surroundings. A ''first-person mode'', which initially appeared as a bug during beta testing, was officially added after positive feedback from the community.
+
+=== Technical features ===
+
+The game was developed using '''Unreal Engine 5''', with support for '''NVIDIA DLSS''' and '''ray tracing''' on PC. Hotta Studio worked closely with '''Epic Games''' to optimize the engine for mobile devices; many of the studio's custom optimization solutions were incorporated into later UE5 releases.
+
+For mobile optimization, the priority was '''stable performance at 90 FPS''' (Apple had requested 120 FPS, but the studio prioritized stability). All visual effects—including attack animations, weather effects, particles, and water splashes—have three quality levels: low, medium, and high. The developers noted that the main technical challenge was rendering dense urban environments simultaneously: the density of objects rendered at once in the city is significantly higher than in comparable rural or open-world projects.
+
+=== Financial performance ===
+
+On its first day of release, ''[[Neverness to Everness]]'' generated '''100 million yuan''' (1亿) in revenue across all platforms. This was estimated to equal approximately '''one-third''' of its estimated development budget of around 300 million yuan<ref name="Automaton-NTE">{{Cite web |url=https://automaton-media.com/en/news/open-world-anime-rpg-neverness-to-everness-hits-14-million-globally-on-day-one-led-by-japan-and-us/ |title=NTE makes back one third of its development budget in a single day |archive-date=2026-05-11 |access-date=2026-05-09 |archive-url=https://web.archive.org/web/20260511221502/https://automaton-media.com/en/news/open-world-anime-rpg-neverness-to-everness-hits-14-million-globally-on-day-one-led-by-japan-and-us/ |url-status=live }}</ref>.
+
+== Incidents ==
+
+=== Asset theft in ''Tower of Fantasy'' promotional materials ===
+
+In December 2021, shortly before the Chinese release of ''[[Tower of Fantasy]]'', one of the game's promotional videos was found to contain '''stolen weapon and material assets''' from [[miHoYo]]'s ''[[Honkai Impact 3rd]]''. Hotta Studio issued an official '''letter of apology''' (致歉信), explaining that the video had been produced by an '''outsourced production studio''' without proper internal review. The studio accepted responsibility for failing to thoroughly review outsourced content.
+
+=== Server overload during the global launch of ''Tower of Fantasy'' ===
+
+On '''11 August 2022''', the day of ''[[Tower of Fantasy]]''{{'s}} global release, the servers were overwhelmed by the influx of players: more than 4 million pre-registered users attempted to log in. A significant number of players '''were unable to connect''' during the first few days after launch, while those who got in reported severe lag, crashes, and unstable connections.
+
+=== Controversy over AI-generated art in ''Neverness to Everness'' ===
+
+A few days after ''[[Neverness to Everness]]'' launched on 29 April 2026, players identified and publicly raised concerns about '''assets suspected of being generated by generative AI''', including background elements in the game world and promotional posters. The most high-profile incident involved well-known [[VTuber]] streamer '''Ironmouse''', who publicly '''terminated her contract''' with the studio on 4 May 2026. She stated that representatives of Hotta Studio had '''assured her team that the game contained no generative AI''' ("They had told my people that there's literally no AI in it"), which proved not to be true. According to available information, Ironmouse's contract explicitly prohibited the '''use of generative AI'''<ref name="Notebookcheck-AI">[https://www.notebookcheck.net/NTE-Neverness-to-Everness-faces-AI-backlash.1290818.0.html NTE: Neverness to Everness faces AI backlash]</ref><ref name="GosuGamers-AI">{{Cite web |url=https://www.gosugamers.net/entertainment/news/78384-ironmouse-pulls-out-of-streaming-neverness-to-everness-over-ai-concerns-days-after-launch |title=Ironmouse pulls out of streaming Neverness to Everness over AI concerns days after launch |archive-date=2026-05-18 |access-date=2026-05-09 |archive-url=https://web.archive.org/web/20260518190436/https://www.gosugamers.net/entertainment/news/78384-ironmouse-pulls-out-of-streaming-neverness-to-everness-over-ai-concerns-days-after-launch |url-status=live }}</ref>.
+
+Hotta Studio officially acknowledged using AI tools in a "small number" of background assets and promised to rework the disputed elements. Community reaction was mixed: some players considered the studio's response adequate, while others noted that only the two most widely publicized assets had been addressed and that the extent of possible AI use might have been broader<ref name="Notebookcheck-AI" /><ref name="GosuGamers-AI" />.
+
+== Technology ==
+
+=== Game engines ===
+
+* '''''Tower of Fantasy''''': a modified version of [[Unreal Engine]] 4 (version 4.26)<ref name="Baidu-ToF-Engine">[https://baike.baidu.com/item/幻塔/51536048 幻塔]</ref>
+* '''''Neverness to Everness''''': [[Unreal Engine]] 5
+
+=== Patents and technological solutions ===
+
+Hotta Studio's patents (33 in total, according to corporate registry data) include technologies related to game mechanics. One notable patent is '''"Character Climbing Method and Apparatus"''', which describes an algorithm for detecting obstacles, emitting a detection ray, and evaluating whether climbing is possible<ref name="PatentGuru">[https://www.patentguru.com/assignee/suzhou-huanta-network-technology-co-ltd Suzhou Huanta Network Technology Co., Ltd. patents]</ref>
+
+== Reception ==
+
+{| class="wikitable"
+! Game !! Metacritic !! Other ratings
+|-
+| [[Tower of Fantasy]] || 62/100 (''mixed'') || Google Play Best of 2022 — "Best Game of 2022: Inspiring"; Google Play 2022 Best — "Best Tablet Game (Global)"; 17173.com — 8.7/10
+|-
+| [[Neverness to Everness]] || 76/100 || Gameliner — 70/100; The Otaku's Study — 8/10
+|}
+
+== Notes ==
+{{Reflist}}
+
+== External links ==
+* [https://nte.perfectworld.com/ Official ''Neverness to Everness'' website]
+* [https://www.toweroffantasy-global.com Official ''Tower of Fantasy'' website]
+
+[[:Category:Perfect World]]
+[[:Category:Chinese video game developers]]
+[[:Category:Companies established in 2018]]
+[[:Category:Companies based in Suzhou]]

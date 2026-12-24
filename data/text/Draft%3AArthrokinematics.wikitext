@@ -1,0 +1,46 @@
+{{Short description|Arthrokinematics}}
+{{Draft topics|stem}}
+{{AfC topic|stem}}
+{{AfC submission|||ts=20261029224356|u=SPT to DPT|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Help with code bc I'm a physical therapy studen with little to no tech knowledge!</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:SPT to DPT|SPT to DPT]] ([[User talk:SPT to DPT|talk]]) 22:43, 29 October 2026 (UTC)}}
+{{AfC submission|d|nn|u=SPT to DPT|ns=118|decliner=Sulfurboy|declinets=20261029055356|ts=20261029045459}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude to help me with code/formatting, as I am more knowledgeable in the subject at hand then I am in technology! That said, I hope to get better and learn more so I can contribute to public information about the field of physical therapy :)</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:SPT to DPT|SPT to DPT]] ([[User talk:SPT to DPT|talk]]) 04:54, 29 October 2026 (UTC)}}
+
+----
+
+
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''Arthrokinematics''' ({{IPAc-en|ˌ|ɑːr|θ|r|oʊ|ˌ|k|ɪ|n|ɪ|ˈ|m|æ|t|ɪ|k|s}}; from [[Ancient Greek]] {{lang|grc|ἄρθρον}} ({{transliteration|grc|árthron}}) 'joint'<ref>{{cite web |title=Arthro- |url=https://www.merriam-webster.com/dictionary/arthro- |access-date=October 28, 2026 |website=Merriam-Webster.com Dictionary |publisher=Merriam-Webster}}</ref> and {{lang|grc|κίνημα}} ({{transliteration|grc|kínēma}}) 'motion')<ref>{{cite web |title=Kinematics |url=https://www.merriam-webster.com/medical/kinematics |access-date=October 28, 2026 |website=Merriam-Webster.com Medical Dictionary |publisher=Merriam-Webster}}</ref> is a concept in [[biomechanics]] that describes accessory movements happening between the [[Joint|articulating surfaces]] of a joint during osteokinematic motion. While articulating surfaces may be flat, most have a degree of curvature and can be classified as convex or concave. A joint surface may contain both a convex and concave component. This is found in [[Saddle joint|saddle joints]], with the [[sternoclavicular joint]] being an example. The interactions between concave and convex articulating surfaces are essential for the maintenance of alignment and congruency at joints. The three fundamental arthrokinematic motions are generally referred to as roll, spin, and glide.<ref name="neumann">{{cite book |last=Neumann |first=Donald A. |title=Kinesiology of the Musculoskeletal System: Foundations for Rehabilitation |publisher=Mosby |year=2017 |isbn=9780323287531 |edition=3rd |pages=7–9}}</ref>
+
+Arthrokinematic motions allow for larger osteokinematic motions such as flexion and extension. Whereas osteokinematic motion can be examined visually, arthrokinematic motion is assessed by feel. Both movement types are considered branches of [[kinematics]]. As such, these motions are studied without regard to the forces that may cause joint movement.<ref name="maffey2">{{cite book |last=Maffey |first=Lorrie L. |title=Scientific Foundations and Principles of Practice in Musculoskeletal Rehabilitation |publisher=Saunders Elsevier |year=2007 |isbn=9781416002505 |editor1-last=Magee |editor1-first=David J. |series=Musculoskeletal Rehabilitation Series |location=St. Louis, MO |pages=488, 492–494 |chapter=Arthrokinematics and Mobilization of Musculoskeletal Tissue: The Principles |editor2-last=Zachazewski |editor2-first=James E. |editor3-last=Quillen |editor3-first=William S.}}</ref>
+
+Arthrokinematics can be altered by joint injury and immobilization. Restricted movement between articular surfaces can lead to decreased range of motion and joint function. Clinicians apply an understanding of arthrokinematics when using [[joint mobilization]] to restore normal joint motion.<ref name="loudon1996">{{cite journal |last1=Loudon |first1=Janice K. |last2=Bell |first2=Stephania L. |year=1996 |title=The foot and ankle: an overview of arthrokinematics and selected joint techniques |journal=Journal of Athletic Training |volume=31 |issue=2 |pages=173–178 |pmc=1318451}}</ref>{{rp|173–174}}
+
+== Arthrokinematic motions ==
+The three fundamental arthrokinematic movements occur between the articulating surfaces of a joint. While different names are used, the following are often utilized for illustrative purposes.<ref name="neumann" />
+
+=== Roll ===
+Multiple points of one articulating surface are in contact with multiple points of another articular surface. This motion is alternatively called a rock. A common analogy to understand this motion is that of a tire being rolled along a road.<ref name="neumann" />
+
+=== Slide ===
+A single point of one articulating surface is in contact with multiple points of another articular surface. This motion is alternatively called a glide. A common analogy to understand this motion is that of a tire skidding along an icy road with rotation.<ref name="neumann" />
+
+=== Spin ===
+A single point of one articulating surface rotates on a single point of another articular surface. A common analogy to understand this motion is that of a top being spun on a table.<ref name="neumann" />
+
+== Convex-Concave Rule ==
+Convex articulating surfaces are defined by an outward curved surface, whereas concave articulating surfaces are defined by a rounding inward.<ref name="mw-convex">{{cite web |title=Convex |url=https://www.merriam-webster.com/dictionary/convex |access-date=October 28, 2026 |website=Merriam-Webster.com Dictionary |publisher=Merriam-Webster}}</ref><ref name="mw-concave">{{cite web |title=Concave |url=https://www.merriam-webster.com/dictionary/concave |access-date=October 28, 2026 |website=Merriam-Webster.com Dictionary |publisher=Merriam-Webster}}</ref> Convex and concave surfaces often articulate, as the relationship allows for an increase in joint congruency, surface area in contact, and the guidance of motions between bones.
+
+To allow for continued joint congruency, a roll is often accompanied by a concurrent slide. Without an accompanying slide, a rolling articular surface has the potential to roll out of contact with the other articulating surface. This incongruency can lead to joint pathology. The direction of the accompanying slide can be determined based on if the convex or concave articular surface is doing the rolling.<ref name="neumann" />
+
+=== Convex on Concave ===
+When a convex articular surface is rolling on a concave articular surface, the accompanying slide occurs in the opposite direction. For example, if a bone is rolling anteriorly, a concurrent posterior slide must occur to maintain joint congruency.<ref name="neumann" />
+
+=== Concave on Convex ===
+When a concave articular surface is rolling on a convex articular surface, the accompanying slide occurs in the same direction. For example, if a bone is rolling anteriorly, a concurrent anterior slide must occur to maintain joint congruency.<ref name="neumann" />
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

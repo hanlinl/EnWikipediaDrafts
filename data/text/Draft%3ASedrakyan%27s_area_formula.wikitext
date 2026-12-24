@@ -1,0 +1,113 @@
+{{AfC submission|d|ai|u=Andrewaber|ns=118|decliner=Sulfurboy|declinets=20261118060448|ts=20261118055524}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to help draft the wikitext, format the formulas and citations, and condense the lead, based on the authors' paper, the seminar listings, and the WFNMC 2026 Book of Abstracts. I reviewed the content and chose the sources myself.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Andrewaber|Andrewaber]] ([[User talk:Andrewaber|talk]]) 05:55, 18 November 2026 (UTC)}}
+
+----
+
+{{Short description|Area formula for convex polygons}}
+{{Draft topics|mathematics}}
+{{AfC topic|stem}}
+
+In [[geometry]], '''Sedrakyan's area formula''' is a formula, first presented in 2026, that gives the [[area]] of any [[convex polygon]] with any number of sides {{math|1=''n'' ≥ 3}} from its side lengths and certain distances between points. It is the first single formula of this kind to cover all polygons: triangles, quadrilaterals, pentagons, hexagons and every larger {{mvar|n}}. Two classical results become its particular cases: [[Heron's formula]] (c. 60 AD) is the case {{math|1=''n'' = 3}}, and [[Bretschneider's formula]] (1842) is the case {{math|1=''n'' = 4}}.<ref name="pdf">{{cite web |last1=Sedrakyan |first1=Hayk |last2=Sedrakyan |first2=Nairi |last3=Pinarbasi |first3=Christophe |title=Sedrakyan's area formula: A unified distance-based area formula for convex polygons |url=https://www.sedrakyans.org/papers/Sedrakyans_area_formula.pdf |format=PDF |year=2026 |access-date=18 November 2026}}</ref><ref name="seminar">{{cite web |last=Yip |first=Allison |title=Sedrakyan's Area Formula: A Breakthrough on a 2,000-Year-Old Problem of Areas |url=https://researchseminars.org/talk/knotgraphgroup/176/ |website=researchseminars.org |series=Knots, graphs and groups seminar |date=7 November 2026 |access-date=18 November 2026}}</ref><ref name="wf">{{cite conference |title=Book of Abstracts |conference=10th Congress of the World Federation of National Mathematics Competitions (WFNMC 2026) |location=Kuala Lumpur, Malaysia |date=July 2026 |publisher=World Federation of National Mathematics Competitions |url=https://wfnmc2026.com/files/Book-of-Abstracts-WFNMC-2026.pdf |format=PDF |access-date=18 November 2026}}</ref>
+
+A triangle is [[Structural rigidity|rigid]]: its sides fix its shape and area. Polygons with more sides are not, so their side lengths alone do not determine the area, and a single formula for every {{math|1=''n'' ≥ 5}} had been considered impossible. The formula overcomes this obstacle and is the "missing link", closing a gap of about 2,000 years.<ref name="pdf" /><ref name="seminar" /> It does so with one constructed point, {{math|''B''<sub>2</sub>}}, which serves as a representative point for the area, just as the [[centre of mass]] is the representative point for the volume of a body. Because the formula needs no coordinates, suggested applications include [[distance geometry]], [[knot theory]], drone networks and [[robotics]].<ref name="pdf" /><ref name="seminar" />
+
+The formula was conjectured by Hayk Sedrakyan, tested experimentally with Christophe Pinarbasi, and proved by Nairi and Hayk Sedrakyan.<ref name="pdf" /> It was presented at the ''Knots, graphs and groups'' seminar as "A Breakthrough on a 2,000-Year-Old Problem of Areas"<ref name="seminar" /><ref name="mathnet">{{cite web |title=Sedrakyan's area formula (seminar talk) |url=https://www.mathnet.ru/php/seminars.phtml?presentid=52208&option_lang=eng |website=Math-Net.Ru |access-date=18 November 2026}}</ref> and at the 10th Congress of the World Federation of National Mathematics Competitions in Kuala Lumpur in 2026.<ref name="wf">{{cite conference |title=Book of Abstracts |conference=10th Congress of the World Federation of National Mathematics Competitions (WFNMC 2026) |location=Kuala Lumpur, Malaysia |date=July 2026 |publisher=World Federation of National Mathematics Competitions |url=https://wfnmc2026.com/files/Book-of-Abstracts-WFNMC-2026.pdf |format=PDF |access-date=18 November 2026}}</ref>
+
+== Statement ==
+Let {{math|''A''<sub>1</sub>''A''<sub>2</sub>…''A''<sub>''n''</sub>}} be a convex polygon with {{math|1=''n'' ≥ 3}} vertices. Its side lengths are
+
+<math display="block">a_i = A_iA_{i+1}, \qquad i = 1, 2, \ldots, n,</math>
+
+with indices taken [[modular arithmetic|modulo]] {{mvar|n}}, so that {{math|1=''a''<sub>''n''</sub> = ''A''<sub>''n''</sub>''A''<sub>1</sub>}}. Then the area {{mvar|S}} of the polygon is
+
+<math display="block">S = \frac{1}{4}\sqrt{4\,(A_1A_3)^2\,(A_2B_2)^2 - \left(a_1^2 - a_2^2 + a_3^2 - \cdots + (-1)^{n-1}a_n^2\right)^2}</math>
+
+Here {{math|''A''<sub>1</sub>''A''<sub>3</sub>}} is the length of the diagonal from {{math|''A''<sub>1</sub>}} to {{math|''A''<sub>3</sub>}}, and {{math|''B''<sub>2</sub>}} is the point constructed below.<ref name="pdf" /><ref name="seminar" /> In [[Summation|sigma notation]], the formula reads
+
+<math display="block">S = \frac{1}{4}\sqrt{4\,(A_1A_3)^2\,(A_2B_2)^2 - \left(\sum_{i=1}^{n}(-1)^{i-1}a_i^2\right)^2}.</math>
+
+=== Construction of the point ''B''<sub>2</sub> ===
+The point {{math|''B''<sub>2</sub>}} is the intersection of two lines, {{math|''ℓ''<sub>2</sub>}} and {{math|''ℓ''<sub>2</sub>′}}.<ref name="pdf" />
+
+The line {{math|''ℓ''<sub>2</sub>}} is the [[Locus (mathematics)|locus]] of points {{mvar|M}} satisfying
+
+<math display="block">(MA_3)^2 - (MA_1)^2 = a_3^2 - a_4^2 + a_5^2 - \cdots + (-1)^{n-1}a_n^2.</math>
+
+It is [[perpendicular]] to the diagonal {{math|''A''<sub>1</sub>''A''<sub>3</sub>}}.
+
+The line {{math|''ℓ''<sub>2</sub>′}} is [[Parallel (geometry)|parallel]] to {{math|''A''<sub>1</sub>''A''<sub>3</sub>}}. It lies on the opposite side of {{math|''A''<sub>1</sub>''A''<sub>3</sub>}} from {{math|''A''<sub>2</sub>}}, at the distance
+
+<math display="block">h = \frac{2\,S(A_1A_3A_4\ldots A_n)}{A_1A_3},</math>
+
+where {{math|''S''(''A''<sub>1</sub>''A''<sub>3</sub>''A''<sub>4</sub>…''A''<sub>''n''</sub>)}} is the area of the polygon left after cutting off triangle {{math|''A''<sub>1</sub>''A''<sub>2</sub>''A''<sub>3</sub>}}. In other words, triangle {{math|''A''<sub>1</sub>''A''<sub>3</sub>''B''<sub>2</sub>}} has the same area as the polygon {{math|''A''<sub>1</sub>''A''<sub>3</sub>''A''<sub>4</sub>…''A''<sub>''n''</sub>}}. The authors note that {{math|''ℓ''<sub>2</sub>′}} can be built by a sequence of parallel-line constructions, so the area does not need to be known in advance to locate {{math|''B''<sub>2</sub>}}.<ref name="pdf" />
+
+In coordinates, place {{math|1=''A''<sub>1</sub> = (0, 0)}} and {{math|1=''A''<sub>3</sub> = (''d'', 0)}}, where {{math|1=''d'' = ''A''<sub>1</sub>''A''<sub>3</sub>}}, with {{math|''A''<sub>2</sub>}} above the {{mvar|x}}-axis. Then {{math|1=''B''<sub>2</sub> = (''x''<sub>0</sub>, ''y''<sub>0</sub>)}}, where
+
+<math display="block">x_0 = \frac{d^2 - a_3^2 + a_4^2 - \cdots + (-1)^n a_n^2}{2d}, \qquad y_0 = -\frac{2\,S(A_1A_3A_4\ldots A_n)}{d}.</math>
+
+== Special cases ==
+
+=== Triangles (Heron's formula) ===
+For {{math|1=''n'' = 3}}, the point {{math|''B''<sub>2</sub>}} coincides with {{math|''A''<sub>1</sub>}}, so {{math|1=''A''<sub>2</sub>''B''<sub>2</sub> = ''a''<sub>1</sub>}} and {{math|1=''A''<sub>1</sub>''A''<sub>3</sub> = ''a''<sub>3</sub>}}. The formula becomes
+
+<math display="block">S = \frac{1}{4}\sqrt{4a_1^2a_3^2 - \left(a_1^2 - a_2^2 + a_3^2\right)^2}.</math>
+
+Factoring twice as a [[difference of two squares]] gives
+
+<math display="block">S = \frac{1}{4}\sqrt{(a_1 + a_2 + a_3)(-a_1 + a_2 + a_3)(a_1 - a_2 + a_3)(a_1 + a_2 - a_3)},</math>
+
+which is [[Heron's formula]] (c. 60 AD).<ref name="pdf" /><ref name="heath">{{cite book |last=Heath |first=Thomas L. |author-link=Thomas Little Heath |title=A History of Greek Mathematics |volume=2 |publisher=Clarendon Press |location=Oxford |year=1921}}</ref>
+
+=== Quadrilaterals (Bretschneider's formula) ===
+For {{math|1=''n'' = 4}}, the point {{math|''B''<sub>2</sub>}} coincides with {{math|''A''<sub>4</sub>}}. Write {{math|''a'', ''b'', ''c'', ''d''}} for the sides and {{math|1=''e'' = ''A''<sub>1</sub>''A''<sub>3</sub>}}, {{math|1=''f'' = ''A''<sub>2</sub>''A''<sub>4</sub>}} for the diagonals. The formula becomes
+
+<math display="block">S = \frac{1}{4}\sqrt{4e^2f^2 - \left(a^2 - b^2 + c^2 - d^2\right)^2}.</math>
+
+If {{mvar|θ}} is the angle between the diagonals, then {{math|1=''a''<sup>2</sup> − ''b''<sup>2</sup> + ''c''<sup>2</sup> − ''d''<sup>2</sup> = 2''ef'' cos ''θ''}}, so
+
+<math display="block">S = \tfrac{1}{2}\,ef\sin\theta,</math>
+
+the well-known area of a quadrilateral in terms of its diagonals. This is equivalent to [[Bretschneider's formula]] (1842).<ref name="pdf" /><ref>{{cite journal |last=Bretschneider |first=C. A. |author-link=Carl Anton Bretschneider |title=Untersuchung der trigonometrischen Relationen des geradlinigen Viereckes |journal=Archiv der Mathematik und Physik |volume=2 |year=1842 |pages=225–261}}</ref><ref>{{cite journal |last=Coolidge |first=J. L. |author-link=Julian Coolidge |title=A historically interesting formula for the area of a quadrilateral |journal=[[American Mathematical Monthly]] |volume=46 |issue=6 |year=1939 |pages=345–347 |doi=10.2307/2302891}}</ref>
+
+== Example ==
+For a [[regular hexagon]] with side length 1, the alternating sum of the squared sides is {{math|1=1 − 1 + 1 − 1 + 1 − 1 = 0}}, so {{math|''ℓ''<sub>2</sub>}} is the [[perpendicular bisector]] of {{math|''A''<sub>1</sub>''A''<sub>3</sub>}}, and {{math|1=''A''<sub>1</sub>''A''<sub>3</sub> = {{radic|3}}}}. With {{math|1=''A''<sub>1</sub> = (0, 0)}} and {{math|1=''A''<sub>3</sub> = ({{radic|3}}, 0)}}, the vertex {{math|''A''<sub>2</sub>}} is at {{math|({{radic|3}}/2, 1/2)}}. The pentagon {{math|''A''<sub>1</sub>''A''<sub>3</sub>''A''<sub>4</sub>''A''<sub>5</sub>''A''<sub>6</sub>}} has area {{math|5{{radic|3}}/4}}, so {{math|1=''B''<sub>2</sub> = ({{radic|3}}/2, −5/2)}} and {{math|1=''A''<sub>2</sub>''B''<sub>2</sub> = 3}}. The formula gives
+
+<math display="block">S = \frac{1}{4}\sqrt{4\cdot 3\cdot 9 - 0} = \frac{3\sqrt{3}}{2},</math>
+
+which agrees with the area of six equilateral triangles of side 1.<ref name="pdf" />
+
+== Proof outline ==
+The proof for {{math|1=''n'' ≥ 5}} uses two locus problems to characterise the lines {{math|''ℓ''<sub>2</sub>}} and {{math|''ℓ''<sub>2</sub>′}}. An [[mathematical induction|induction]] shows that for any convex polygon {{math|''C''<sub>1</sub>''C''<sub>2</sub>…''C''<sub>''n''</sub>}}, one can use parallel lines to construct a point {{math|''M''<sub>''n''</sub>}} such that triangle {{math|''M''<sub>''n''</sub>''C''<sub>1</sub>''C''<sub>2</sub>}} has the same area as the polygon. The polygon is then split into triangles using {{math|''B''<sub>2</sub>}}, and two expressions for the area of triangle {{math|''B''<sub>2</sub>''A''<sub>1</sub>''A''<sub>3</sub>}} are compared.<ref name="pdf" />
+
+A key lemma, which the authors call the ''trapezoid law'', states that if {{math|''ABCD''}} is a [[trapezoid]] with {{math|''AB'' ∥ ''CD''}}, then<ref name="mustknow">{{cite book |last1=Sedrakyan |first1=Hayk |last2=Sedrakyan |first2=Nairi |title=Mathematics Competitions Must-Know Geometry: Practice and Theory Inspired by the Style of AMC and AIME Geometry (Unofficial Guide) |year=2023 |url=https://www.amazon.com/dp/B0GHNHB6ZZ}}</ref>
+
+<math display="block">AC^2 + BD^2 - AD^2 - BC^2 = 2\cdot AB\cdot CD.</math>
+
+== Interpretation ==
+A triangle is [[Structural rigidity|rigid]]: its three side lengths determine its shape and area. For {{math|1=''n'' ≥ 4}}, a polygon with fixed side lengths can flex, so its area is not determined by the sides alone. In Sedrakyan's formula, this extra freedom is captured by a single distance, {{math|''A''<sub>2</sub>''B''<sub>2</sub>}}, together with the diagonal {{math|''A''<sub>1</sub>''A''<sub>3</sub>}} and the alternating sum of the squared sides.<ref name="pdf" />
+
+== History ==
+The formula was presented by Allison Yip on 7 November 2026 at the online seminar ''Knots, graphs and groups'', organised by Seongjeong Kim, Vassily Manturov and Oleg Styrt.<ref name="seminar" /><ref name="mathnet" /> It was also included in the Book of Abstracts of the WFNMC 2026 conference of the World Federation of National Mathematics Competitions.<ref name="wf" /> According to the authors, the problem had been shared with other mathematicians since 2022 before a proof was found.<ref name="pdf" />
+
+== See also ==
+* [[Heron's formula]]
+* [[Bretschneider's formula]]
+* [[Distance geometry]]
+
+== References ==
+{{reflist}}
+
+== Further reading ==
+* {{cite book |last1=Sedrakyan |first1=Hayk |last2=Sedrakyan |first2=Nairi |title=Algebraic Inequalities |series=Problem Books in Mathematics |publisher=Springer International Publishing |location=Cham |year=2018 |isbn=978-3-319-77835-8 |doi=10.1007/978-3-319-77836-5 |url=https://link.springer.com/book/10.1007/978-3-319-77836-5}}
+* {{cite book |last1=Acerbi |first1=Fabio |last2=Vitrac |first2=Bernard |title=Héron d'Alexandrie, Metrica |series=Mathematica Graeca Antiqua |volume=4 |publisher=Fabrizio Serra editore |location=Pisa; Rome |year=2014 |isbn=978-88-6227-672-6 |url=https://www.torrossa.com/it/resources/an/4235831}}
+
+== External links ==
+* [https://www.sedrakyans.org/papers/Sedrakyans_area_formula.pdf Sedrakyan's area formula – full paper (PDF)]
+* [https://researchseminars.org/talk/knotgraphgroup/176/ Seminar talk listing on researchseminars.org]
+* [https://www.mathnet.ru/php/seminars.phtml?presentid=52208&option_lang=eng Seminar talk listing on Math-Net.Ru]
+* [https://wfnmc2026.com/files/Book-of-Abstracts-WFNMC-2026.pdf WFNMC 2026 Book of Abstracts (PDF)]
+
+[[:Category:Area]]
+[[:Category:Polygons]]
+[[:Category:Theorems in plane geometry]]

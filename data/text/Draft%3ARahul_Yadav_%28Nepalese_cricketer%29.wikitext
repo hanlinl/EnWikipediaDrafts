@@ -1,0 +1,36 @@
+{{AfC submission|d|bio|u=RockingName|ns=118|decliner=Vestrian24Bio|declinets=20261117104651|ts=20261115124229}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI assistant to help format the wikitext and citations, and verified all facts against ESPNcricinfo, The Kathmandu Post, and Ratopati.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:RockingName|RockingName]] ([[User talk:RockingName|talk]]) 12:42, 15 November 2026 (UTC)}}
+
+----
+
+{{Short description|Nepalese cricketer (born 2010)}}
+{{Draft topics|biography|sports|south-asia}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox cricketer
+| name               = Rahul Yadav
+| fullname           = Rahul Yadav
+
+| birth_date         = {{birth date and age|2010|5|24|df=y}}
+| birth_place        = [[Chandrapur, Nepal|Chapur]], [[Rautahat District]], Nepal
+| batting            = Right-handed
+| bowling            = Right-arm medium
+| role               = Bowler
+| club1              = Janakpur Bolts
+| clubyear1          = 2026–present
+| source             = https://espncricinfo.com
+| date               = 15 November 2026
+}}
+
+'''Rahul Yadav''' (born 24 May 2010) is a Nepalese cricketer.<ref name="cricinfo">{{cite web |title=Rahul Yadav Profile - Cricket Player Nepal |url=https://espncricinfo.com |website=ESPNcricinfo |access-date=15 November 2026}}</ref> He plays as a right-arm medium bowler for the [[Janakpur Bolts]] in the [[Nepal Premier League]].<ref name="kp">{{cite news |title=Could Rahul Yadav be Nepali cricket’s next big thing? |url=https://kathmandupost.com/cricket/2026/10/28/could-rahul-yadav-be-nepali-cricket-s-next-big-thing |work=The Kathmandu Post |date=28 October 2026 |access-date=15 November 2026}}</ref>
+
+== Career ==
+Hailing from Chapur in [[Rautahat District]], Yadav was selected by the Janakpur Bolts ahead of the 2026 [[Nepal Premier League]] through the franchise's regional Talent Hunt program.<ref name="kp" /><ref name="ratopati">{{cite news |title=16-Year-Old Rahul Yadav Emerges as Star Bowler in Nepal Premier League |url=https://english.ratopati.com/story/85195/from-talent-hunt-to-npl-rahul-even-moeen-ali-was-impressed |work=Ratopati |date=31 October 2026 |access-date=15 November 2026}}</ref>
+
+He made his Twenty20 debut on 27 October 2026 against the Karnali Yaks at the [[Tribhuvan University International Cricket Ground]] in Kirtipur, taking a wicket with his first delivery and finishing with bowling figures of 2/15 in four overs.<ref name="kp" /><ref name="cricinfo" /> In his second match against the Kathmandu Gurkhas, he took 4/31 in four overs and was named Player of the Match.<ref name="ratopati" /> During the 2026 season, he took 12 wickets across seven matches.<ref name="cricinfo" />
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

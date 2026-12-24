@@ -1,0 +1,79 @@
+{{AfC submission|d|e|u=Taayllaw|ns=118|decliner=Z. Patterson|declinets=20261031021802|reject=yes|ts=20261031011329}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://chatgpt.com/share/6ae5409a-f2a8-83e9-868e-43115e58ef74?ogimg=plain</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Taayllaw|Taayllaw]] ([[User talk:Taayllaw|talk]]) 01:13, 31 October 2026 (UTC)}}
+
+----
+
+{{Short description|My Aunty }}
+{{Draft topics|africa|stem}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''<big>Mrs Eduma Eno-obong E</big><big>ssien</big>'''
+
+{{Infobox officeholder
+| name               = Eduma Eno-obong Essien
+| office             = Rector, Federal Polytechnic, Ukana
+| image              = 
+| image_size         = 
+| caption            = 
+| predecessor        = 
+| successor          = 
+| term_start         = February 2023
+| term_end           = 
+| party              = 
+| birth_name         = Eduma Ntuen Umana
+| birth_date         = 16-1-1967
+| birth_place        = Ikot Offiong, [[Ikot Ekpene]] Local Government Area of [[Akwa Ibom State]]
+| death_date         = 
+| death_place        = 
+}}
+
+== Usage ==
+Note: This template is for use on articles about '''individual people'''. For the infobox for use on articles about offices/positions, see [[Template:Infobox official post]].
+
+Paste the code for the relevant office and then add the [[Template:Infobox officeholder#Personal data|personal data]] to the bottom. There are no required fields and some fields will not appear when others are in use. For instructions on how to implement multiple terms, see [[Template:Infobox officeholder/example#Multiple terms|this page]]. For advice on alt text, see ''[[Wikipedia:Alternative text for images]]''.
+
+The parameter <syntaxhighlight lang="wikitext" inline style="display: none;" /><code>&#x7C;order=</code> is used in conjunction with <syntaxhighlight lang="wikitext" inline style="display: none;" /><code>&#x7C;office=</code> to state that the officeholder is the ''n''th holder of the office, for example "42nd President of the United States". This should only be used when there is a well-established use of such numbering in reliable sources. Do not add numbers simply based on a Wikipedia list of holders of the office, because (1) the list may not be accurate and (2) even with a definite list, different numbering systems could be applied (as to how various categories of "irregular" officeholders should be counted, and as to the counting of those serving for multiple non-consecutive periods) making the numbers arbitrary; and even where such issues are not yet present, they are bound to be in the future, making this unsustainable. Per [[WP:SEAOFBLUE]], it is not recommended to wikilink <syntaxhighlight lang="wikitext" inline style="display: none;" /><code>&#x7C;order=</code> to a list of officeholders, even if such a list exists.
+
+If <syntaxhighlight lang="wikitext" inline style="display: none;" /><code>&#x7C;order=</code> is not specified, the value of <syntaxhighlight lang="wikitext" inline style="display: none;" /><code>&#x7C;office=</code> can be [[Help:Link#Wikilinks|wikilinked]] in the usual way, for example, "<code><nowiki>[[Ministry of Defence (Singapore)|Minister for Defence]]</nowiki></code>". However, if <syntaxhighlight lang="wikitext" inline style="display: none;" /><code>&#x7C;order=</code> is specified together with <syntaxhighlight lang="wikitext" inline style="display: none;" /><code>&#x7C;office=</code>, the value of <syntaxhighlight lang="wikitext" inline style="display: none;" /><code>&#x7C;office=</code> is automatically linked to a Wikipedia article of the same name, whether such an article exists or not. Wikilinking cannot be used to redirect the link elsewhere, but a [[Wikipedia:Piped link|piped link]] can be created like this: "<code>Ministry of Defence (Singapore)<nowiki>{{!}}</nowiki>Minister for Defence</code>" (note that the double square brackets have been omitted).
+
+When both a start and an end term are given, you can instead specify the complete term using the parameters <syntaxhighlight lang="wikitext" inline style="display: none;" /><code>&#x7C;term=</code>, <syntaxhighlight lang="wikitext" inline style="display: none;" /><code>&#x7C;term2=</code>, etc. This can be helpful for complicated terms that cannot be given as simple starting or ending dates, or if you prefer something other than the default term separator (an en dash, with spaces around it if the start or end is not a simple integer date).
+
+Where a politician was redistricted into a new district, you can use <syntaxhighlight lang="wikitext" inline style="display: none;" /><code>&#x7C;prior_term=</code> to indicate which district(s) they were in before. This saves space in the infobox by not generating a completely new office each time redistricting happens. If you do this, it is recommended that you list the person who preceded the subject when the subject first took office and the person who succeeded the subject when the subject last left office. Where the use of "same district number" is used for determining "predecessor" and "successor" in any office, but where the area is so altered as to make such a "predecessor" or "successor" of little or no biographical value, the word "redistricted" should be used rather than using names of officeholders whose connection is accidental by virtue of district number, but unrelated to any election contests between officeholders.
+
+Please do not re-purpose any fields to add decorative images, icons or flags. Template:Infobox viceroy styles or the like can be used for this. [[WP:INFOBOXFLAG]] applies here.
+
+Per consensus in [[Wikipedia:Village pump (proposals)/Archive 175#RfC: Interim use of successor in Infobox officeholder|this RfC]], the infobox for an incumbent officeholder should not mention an [[-elect|elected or designated]] successor, or the end date of the term, until the successor takes office.
+
+=== General office ===
+For examples of this code in use, see [[Template:Infobox officeholder/example#General office|Template:Infobox officeholder/example §&nbsp;General office]].
+{| class="wikitable"
+! colspan="2" |&#x7B;&#x7B;&#x7B;honorific_prefix&#x7D;&#x7D;&#x7D;
+
+&#x7B;&#x7B;&#x7B;name&#x7D;&#x7D;&#x7D;
+
+&#x7B;&#x7B;&#x7B;honorific_suffix&#x7D;&#x7D;&#x7D;
+|-
+| colspan="2" |&#x7B;&#x7B;&#x7B;native_name&#x7D;&#x7D;&#x7D;
+|-
+| colspan="2" |[[File:&#x7B;&#x7B;&#x7B;image&#x7D;&#x7D;&#x7D;<nowiki>|</nowiki>&#x7B;&#x7B;&#x7B;image_size&#x7D;&#x7D;&#x7D;<nowiki>|alt=</nowiki>&#x7B;&#x7B;&#x7B;alt&#x7D;&#x7D;&#x7D;<nowiki>|upright=</nowiki>&#x7B;&#x7B;&#x7B;image_upright&#x7D;&#x7D;&#x7D;]]
+&#x7B;&#x7B;&#x7B;caption&#x7D;&#x7D;&#x7D;
+|-
+| colspan="2" |
+|-
+! colspan="2" |&#x7B;&#x7B;&#x7B;order&#x7D;&#x7D;&#x7D;&#x20;[[&#x7B;&#x7B;&#x7B;office&#x7D;&#x7D;&#x7D;]]
+|-
+| colspan="2" |'''&#x7B;&#x7B;&#x7B;status&#x7D;&#x7D;&#x7D;'''
+|}
+<code>Rector Frederal Polytechnic Ukana</code>
+is a [[Nigerian]] educational administrator. He is the pioneer Rector of the Federal Polytechnic, Ukana in [[Ukana]] Local Government Area of [[Akwa ibom state|Essien Udim]], [[Nigeria]]. 
+
+Biographay
+
+she attended the Army Children School, Sobi Barracks, Ilorin where she obtained her First School Leaving Certificate in July 1977. She then proceeded to Command Secondary School, Ibadan in 1977 and graduated in 1982 with a West Africa Examination Certificate in Sciences. Later, she got admission to the University of Ilorin where she studied Statistics and obtained a Bachelor of Science degree in July 1987. Not yet done with the pursuit of academic laurels, she went back to the University of Ilorin for her post-graduate studies and in June 1990, she obtained a Master's of Science (MSc) degree in Statistics. She is presently a PhD scholar at the Akwa Ibom State University, Mkpatenin, Akwa Ibom State.  Eduma Essien rose through the ranks to the acme of her career as a Chief Lecturer in January 2011. At the institution, she has held notable positions of responsibility, some of which include: Head, Department of Statistics/Computer Science - (1998 - 2005); Head, Department of Pre-ND Science - (2007 - 2010); Head, Department of Statistics - (2010 - 2015); Dean, School of Applied Sciences - (2010 - 2012); Director, Academic Planning.Mrs Eduma Essien is also a certified member of the Nigerian Statistical Association (MNSA), now renamed Chartered Institute of Statisticians of Nigeria (CISCON). Fellow, Institute of Corporate Administration (FCAI). Associate member, 
+
+References
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

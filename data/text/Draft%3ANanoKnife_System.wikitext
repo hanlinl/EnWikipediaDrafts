@@ -1,0 +1,72 @@
+{{AfC submission|d|ai|u=Secoope|ns=118|decliner=Sulfurboy|declinets=20261207023642|reason2=exists|details2=Nanoknife|ts=20261207005436}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=How does this differ in scope from [[Nanoknife]] sufficient enough to warrant an individual article? [[User:Bobby Cohn|Bobby Cohn]]&nbsp;🍁 ([[User talk:Bobby Cohn|talk]]) 02:05, 7 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to assist with revising and organizing the article based on my research and selected references.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Secoope|Secoope]] ([[User talk:Secoope|talk]]) 00:54, 7 December 2026 (UTC)}}
+
+----
+{{Short description|Medical device for tissue ablation}}
+{{Draft topics|medicine-and-health}}
+{{AfC topic|product}}
+
+The '''NanoKnife System''' is a medical device that uses [[irreversible electroporation]] (IRE) to ablate [[soft tissue]]. The system was developed by AngioDynamics and consists of an electrical pulse generator and electrodes that deliver energy to a defined treatment area.<ref name="NanoKnife">{{cite web |title=The NanoKnife System |url=https://nanoknife.com/ |publisher=AngioDynamics}}</ref> The system provides a [[minimally invasive procedure|minimally invasive]] approach to tissue ablation through the insertion of electrodes rather than the surgical removal of tissue.<ref name="Maryland">{{cite web |title=NanoKnife IRE |url=https://www.umms.org/ummc/health-services/imaging/interventional-radiology/cancer/nanoknife |publisher=University of Maryland Medical Center}}</ref>
+
+The use of NanoKnife for prostate tissue ablation in patients with intermediate-risk [[prostate cancer]] has been an area of interest for clinical investigators. This research has specifically focused on evaluating the safety and effectiveness of the technology as a form of focal therapy, as well as its impact on patient quality of life.<ref name="Preserve2026">{{cite journal |last=George |first=A. K. |display-authors=etal |title=Irreversible Electroporation for Prostate Tissue Ablation in Patients with Intermediate-risk Prostate Cancer: Results from the PRESERVE Trial |journal=European Urology |year=2026 |volume=89 |issue=1 |pages=57–68 |doi=10.1016/j.eururo.2025.06.003 |pmid=40685282 }}</ref>
+
+== Mechanism of action ==
+
+Irreversible electroporation acts on the [[lipid bilayer|phospholipid bilayer]] of the [[cell membrane]], which regulates the movement of substances in and out of the cell. Maintaining this barrier is essential for cellular [[homeostasis]] because it allows the cell to regulate its internal environment.
+
+When a cell is exposed to an external [[electric field]], the electrical potential across its membrane changes. If the electric field strength is high enough, openings known as pores can form within the phospholipid bilayer. These pores increase [[membrane permeability]] and interfere with the cell's ability to regulate the movement of ions and other molecules across the membrane.<ref name="LeeHealth">{{cite web |title=NanoKnife Technologies |url=https://www.leehealth.org/our-services/uro-oncology-urologic-oncology/nanoknife-technologies |publisher=Lee Health}}</ref> This can result in the cell losing its ability to maintain the conditions necessary for normal cellular function.
+
+[[Electroporation]] is classified as either reversible or irreversible, depending on the conditions of the electrical exposure. During reversible electroporation, the membrane is temporarily disrupted but can recover once the electric field is removed. However, during irreversible electroporation, the extent of cellular damage prevents recovery and ultimately results in [[cell death]]. The strength and duration of the electrical pulses are two major factors in determining whether the effects are irreversible.
+
+IRE differs from typical thermal ablation methods, which destroy tissue through extreme temperatures. Techniques such as [[radiofrequency ablation]] and [[cryoablation]] rely on heating and freezing, respectively. In contrast, the primary mechanism of IRE is the electrical disruption of cellular function.<ref name="Maryland" /> However, the delivery of electrical energy can still generate heat depending on the conditions of treatment.
+
+== Procedure ==
+
+Before the procedure begins, [[medical imaging]] is used to evaluate the size and location of the tissue requiring ablation. Physicians also consider the anatomical features of the treatment area to determine the appropriate placement of the electrodes.<ref name="Maryland" />
+
+Thin probes are then inserted within or around the treatment area. Imaging techniques, such as [[medical ultrasound|ultrasound]] or [[CT scan|computed tomography]] (CT), are used to guide the placement of these probes.<ref name="Maryland" /> The number of probes used and their arrangement depend on the size and geometry of the tissue requiring ablation. The positioning of the electrodes is important because it influences the distribution of the electric field throughout the tissue.
+
+Once the electrodes are in position, they are connected to the NanoKnife generator, which delivers a controlled series of short electrical pulses.<ref name="NanoKnife" /> The treatment parameters can be adjusted based on the arrangement of the electrodes and the characteristics of the treatment area. The electrodes are removed following the procedure.
+
+== Clinical applications ==
+
+One of the primary areas of clinical research involving NanoKnife is prostate cancer. The technology has been investigated as a form of focal therapy, which involves treating the region of the prostate containing cancer rather than treating the entire gland.<ref name="Preserve2024">{{cite journal |last=George |first=A. K. |display-authors=etal |title=A Description and Safety Overview of Irreversible Electroporation for Prostate Tissue Ablation in Intermediate-Risk Prostate Cancer Patients: Preliminary Results from the PRESERVE Trial |journal=Cancers |year=2024 |volume=16 |issue=12 |page=2178 |doi=10.3390/cancers16122178 |doi-access=free |pmid=38927884 |pmc=11201469 }}</ref>
+
+Since portions of the prostate remain untreated, identifying the location and extent of the cancer is an important factor when determining whether a patient is a suitable candidate for focal therapy. Following treatment, patients continue to undergo clinical evaluations to monitor for the presence or recurrence of cancer. These evaluations can include medical imaging, tissue [[biopsy|biopsies]], and measurements of [[prostate-specific antigen]] (PSA) levels.<ref name="Preserve2026" />
+
+In addition to prostate cancer, IRE has been investigated for the treatment of tumors in other organs, including the [[pancreas]] and [[liver]].<ref name="Maryland" /> The application of this technology varies depending on the size and location of the tumor, as well as the anatomical characteristics of the organ being treated.
+
+== Advantages and patient outcomes ==
+
+A potential advantage of NanoKnife is its ability to preserve nearby anatomical structures, including [[blood vessel]]s, nerves, and ducts.<ref name="LeeHealth" /> Certain structural components of the tissue may remain intact following ablation, although this does not eliminate the possibility of injury to surrounding tissue.
+
+The prostate is located near nerves and other anatomical structures involved in urinary and sexual function, making their preservation an important consideration during treatment. Damage to these structures can affect a patient's quality of life following treatment. Clinical studies have therefore evaluated changes in urinary and sexual function in addition to the effectiveness of tissue ablation.
+
+In the PRESERVE trial, researchers evaluated changes in sexual and urinary function through patient-reported outcomes at 12 months following treatment.<ref name="Preserve2026" />
+
+Despite these potential advantages, patients can still experience complications following the procedure. [[Adverse event]]s reported in clinical studies have included [[urinary retention]] and abdominal pain.<ref name="Preserve2024" /> Additionally, IRE does not exclusively affect cancer cells, meaning that healthy cells exposed to a sufficient electric field can also experience irreversible damage.
+
+== PRESERVE trial ==
+
+The PRESERVE trial evaluated the safety and effectiveness of the NanoKnife System in 121 patients with intermediate-risk prostate cancer. Participants had cancer that was confined to the prostate. The trial followed a prospective, single-arm [[clinical trial|study design]], meaning that all participants received the treatment being investigated rather than being divided into separate treatment and control groups.<ref name="Preserve2026" />
+
+Preliminary results published in 2024 reported a median reduction in PSA levels of 67.6% at six months among patients with available data. PSA is a protein produced by the prostate, and changes in its concentration can be used to monitor a patient's response to treatment. The preliminary study reported grade 3 adverse events but no grade 4 or higher adverse events at the time of this analysis.<ref name="Preserve2024" />
+
+Additional results published in 2026 evaluated the effectiveness of treatment through tissue biopsies collected at 12 months. The study reported a negative biopsy rate of 71% within the treated area. This means that cancer was not detected in the tissue samples collected from the region that underwent ablation. However, this measurement does not account for the potential presence of cancer in untreated regions of the prostate.<ref name="Preserve2026" />
+
+A limitation of the PRESERVE trial is the absence of a comparison group. Although the results provide information regarding patient outcomes following IRE, they do not establish whether NanoKnife is more effective than other prostate cancer treatments. The 12-month follow-up period also limits the ability to evaluate long-term cancer recurrence.
+
+== See also ==
+
+* [[Irreversible electroporation]]
+* [[Electroporation]]
+* [[Prostate cancer]]
+* [[Radiofrequency ablation]]
+* [[Cryoablation]]
+
+== References ==
+
+{{reflist}}

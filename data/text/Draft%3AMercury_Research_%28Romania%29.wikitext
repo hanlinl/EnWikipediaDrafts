@@ -1,0 +1,46 @@
+{{Short description|Romanian market research company}}
+{{Draft topics|media|eastern-europe}}
+{{AfC topic|org}}
+{{AfC submission|||ts=20261125114048|u=AndreiLG|ns=118}}
+{{AfC submission|d|corp|u=AndreiLG|ns=118|decliner=Sulfurboy|declinets=20261124214643|ts=20261124153601}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=AndreiLG|ns=118|decliner=Kisseran|declinets=20261124123740|small=yes|ts=20261124102157}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Following the reviewer's feedback, I revised the sections where AI assistance had been used and made further changes throughout the article to improve accuracy, readability and neutrality.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:AndreiLG|AndreiLG]] ([[User talk:AndreiLG|talk]]) 15:36, 24 November 2026 (UTC)}}
+
+----
+
+
+
+{{Distinguish|Mercury Research}}
+{{Use dmy dates|date=November 2026}} {{Use British English|date=November 2026}}
+{{Infobox company
+| name = Mercury Research
+| type = [[Privately held company|Private]]
+| industry = [[Market research]], [[opinion poll]]ing
+| founded = {{Start date and age|1994|df=yes}}
+| hq_location_city = [[Bucharest]]
+| hq_location_country = Romania
+| key_people = Ioan Simu (general manager)<ref name="hotnews2026"/>
+| website = {{URL|https://mercury.ro|mercury.ro}}
+}}
+'''Mercury Research''' is a Romanian market research and public opinion polling company based in [[Bucharest]]. It was founded in 1994 by Barry Mulligan and initially operated as a consultancy for firms seeking to invest in Romania. Its development was financed through its own operations, with investments in staff training, licences for research products and research equipment.<ref name="capital2006">{{cite news |url=https://www.capital.ro/cercetare-de-piata-locala-cu-bani-din-strainatate-23953.html |title=Cercetare de piață locală cu bani din străinătate |trans-title=Local market research with money from abroad |work=Capital |date=29 May 2006 |language=ro}}</ref> By 2011, its research activities included telephone and online surveys.<ref>{{cite news |url=https://www.wall-street.ro/articol/Companii/106165/cat-costa-un-studiu-de-cercetare.html |title=Cât costă un studiu de cercetare? |trans-title=How much does a research study cost? |work=Wall-Street.ro |date=11 July 2011 |language=ro}}</ref>
+
+== Research activities ==
+In 2012, Mercury Research conducted a study for [[Intel]] on social media use and online behaviour among Romanian consumers.<ref>{{cite news |url=https://www.romania-insider.com/news/study-romanians-spend-half-hour-a-day-on-social-networks-tweak-online-persona-to-appear-smarter-prettier-cooler |title=Study: Romanians spend half hour a day on social networks, tweak online persona to appear smarter, prettier, cooler |work=Romania Insider |date=10 October 2012}}</ref> In 2014, it carried out a survey for the animal welfare organisation [[Four Paws|Vier Pfoten]] on public attitudes towards stray dogs in Romania.<ref>{{cite news |url=https://www.romania-insider.com/news/over-60-of-romanians-disagree-with-stray-dogs-euthanasia-but-only-7-would-adopt-one-study-shows |title=Over 60% of Romanians disagree with stray dogs euthanasia, but only 7% would adopt one, study shows |work=Romania Insider |date=23 May 2014}}</ref>
+
+Mercury Research conducted the Romanian Radio Audience Study (''Studiul de Audiență Radio'', SAR) with IMAS until 2023.<ref>{{cite web |url=https://www.radioiasi.ro/wp-content/uploads/2016/11/raportRR2011.pdf |title=Raport executiv – Audiența Radio Iași, valul III 2011 |trans-title=Executive report – Radio Iași audience, wave III 2011 |publisher=Radio Iași |language=ro}}</ref><ref>{{cite news |url=https://www.forbes.ro/exclusiv-cine-asculta-radio-in-prime-time-380518 |title=Exclusiv. Cine ascultă radio în prime time? |trans-title=Exclusive: Who listens to radio during prime time? |last=Barbu |first=Petre |work=Forbes România |date=13 March 2024 |language=ro}}</ref><ref>{{cite news |url=https://romania-actualitati.ro/news-in-english/radio-romania-news-attracts-the-highest-number-of-listeners-in-bucharest-and-has-the-highest-market-share-nationally-urban-rural-and-in-bucharest-id187539.html |title=Radio Romania News attracts the highest number of listeners in Bucharest and has the highest market share nationally, urban, rural and in Bucharest |work=Radio România Actualități |date=16 January 2024}}</ref> In June 2023, Mercury Research and the Romanian Institute for Evaluation and Strategy (IRES) were selected to conduct the study for the 2024–2027 period.<ref>{{cite press release |url=https://www.audienta-radio.ro/default.aspx?id=14 |title=Comunicat de presă 30 iunie 2023 |trans-title=Press release of 30 June 2023 |publisher=Asociația pentru Radio Audiență |date=30 June 2023 |language=ro}}</ref>
+
+The company also conducts consumer surveys in Romania as part of the European Commission's Joint Harmonised Programme of Business and Consumer Surveys.<ref>{{cite web |url=https://economy-finance.ec.europa.eu/economic-forecast-and-surveys/business-and-consumer-surveys/methodology-business-and-consumer-surveys/partner-institutes_en |title=Partner institutes |publisher=European Commission}}</ref>
+
+In 2026, a study by Mercury Research found that Romanians save an average of 19 hours per month by using artificial intelligence.<ref name="hotnews2026">{{cite news|url=https://hotnews.ro/ai-si-locurile-de-munca-cat-timp-economisesc-romanii-cu-inteligenta-artificiala-si-unde-apare-riscul-pierderii-jobului-ce-se-intampla-in-alte-tari-2367033 |title=AI și locurile de muncă. Cât timp economisesc românii cu inteligența artificială și unde apare riscul pierderii jobului / Ce se întâmplă în alte țări|trans-title=AI and jobs: how much time Romanians save with artificial intelligence and where the risk of job loss appears. What is happening in other countries |last=Gheorghe |first=Ștefania |work=HotNews.ro |date=9 October 2026 |language=ro}}</ref>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+
+* {{Official website|https://mercury.ro}}
+{{Draft categories|[[Category:Market research companies]]
+[[Category:Companies based in Bucharest]]
+[[Category:1994 establishments in Romania]]
+}}

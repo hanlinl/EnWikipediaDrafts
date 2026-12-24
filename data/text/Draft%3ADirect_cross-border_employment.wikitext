@@ -1,0 +1,299 @@
+{{AI-generated|date=December 2026}}
+{{AfC submission|d|ai|u=Otrebor77|ns=118|decliner=Sulfurboy|declinets=20261224100925|ts=20261224100739}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow AI usage such as you disclosed and is present in this draft. Please see [[WP:NOLLM]] . This draft will need to be fully re-written, not merely re-phrased, using your own words and citing sources that you check before it should be submitted again. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 10:09, 24 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used OpenAI’s ChatGPT to conduct bibliographical research and identify institutional and professional sources. After drafting the article with the assistance of AI, I reviewed it and used ChatGPT to assist with the translation into British English. ChatGPT also formatted the text, references and internal links in accordance with Wikipedia’s wikitext syntax.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Otrebor77|Otrebor77]] ([[User talk:Otrebor77|talk]]) 10:07, 24 December 2026 (UTC)}}
+
+----
+{{Short description|Direct hiring by foreign employers}}
+{{Draft topics|business-and-economics|politics-and-government}}
+{{AfC topic|soc}}
+
+In '''direct cross-border employment''', a worker enters into an employment contract directly with a company based in a country other than the one in which the worker habitually works.<ref name="DCE-WB">{{cite report
+ |url=https://documents1.worldbank.org/curated/en/099112026211538804/pdf/P509096-3274730d-a2cb-49a4-ba75-122b9e1c42a6.pdf#page=19
+ |title=Virtual Labor Mobility: Bringing Opportunities Home – A Report on Cross-Border Online Work
+ |publisher=World Bank Group
+ |year=2026
+ |at=Section 1.2, pp. 5–6, figure 1.4
+}}</ref>
+
+In some jurisdictions, foreign companies can employ staff directly without setting up a local [[subsidiary]] or opening a [[branch office]], provided they comply with the applicable national legislation.
+
+Companies use this arrangement when expanding abroad, recruiting skilled workers internationally or managing cross-border [[remote work]]. Digital technology and remote working have made it easier for people to work for employers abroad while continuing to live in their home country.<ref name="DCE-WB" /><ref name="DCE-ELA">{{cite report
+ |author=European Labour Authority
+ |url=https://www.ela.europa.eu/sites/default/files/2026-12/ELA-report-new-forms-or-work.pdf#page=83
+ |title=Challenges in applying EU social security coordination to cross-border remote work
+ |year=2026
+ |at=Section 4.7.3.1
+ |doi=10.2883/4429580
+}}</ref><ref name="DCE-Modes">{{cite web
+ |last1=Conradi
+ |first1=Ulrike
+ |last2=James
+ |first2=Roger
+ |url=https://ogletree.com/insights-resources/blog-posts/considerations-when-employing-workers-in-a-country-where-the-company-currently-has-no-employees/
+ |title=Considerations When Employing Workers in a Country Where the Company Currently Has No Employees
+ |website=Ogletree Deakins
+ |date=20 March 2024
+}}</ref>
+
+== Characteristics of the employment relationship ==
+
+In a direct employment arrangement, the foreign company and the worker enter into an [[employment contract]]. As the employer, the company organises and directs the employee's work and exercises disciplinary powers within the limits of the applicable law.
+
+The employer may engage local professionals or intermediaries to run [[payroll]], handle social security and insurance obligations and prepare statutory employment documents. Outsourcing these tasks does not in itself make the service provider the employer.<ref name="DCE-ELA" /><ref name="DCE-Modes" />
+
+=== Other forms of international employment and contracting ===
+
+Companies can also engage workers abroad through a local subsidiary, an [[Employer of Record|employer of record]] (EOR), [[business process outsourcing]] (BPO) or contracts with self-employed workers.
+
+Under an EOR arrangement, a third party formally employs the worker on behalf of the client company and handles the associated employment obligations. The client company generally manages the employee's day-to-day work.<ref name="DCE-WB" /><ref name="DCE-Modes" />
+
+When a local subsidiary hires the employee, that subsidiary is the employer. It belongs to the same corporate group and is incorporated under the laws of the country where the employee works.
+
+In [[self-employment]], the individual organises their own work, subject to the criteria for determining employment status under the applicable law.<ref name="DCE-Modes" />
+
+In its 2026 report ''Virtual Labor Mobility: Bringing Opportunities Home'', the [[World Bank]] distinguishes direct hiring by foreign firms from employment through an EOR, business process outsourcing and work arranged through online platforms.<ref name="DCE-WB" />
+
+== Historical background ==
+
+Companies employed workers in other countries before the widespread use of digital technology for remote work.
+
+In France, for example, the Social Security Financing Act for 2004 established the ''Centre national des firmes étrangères'' (CNFE). The centre served foreign companies that employed one or more people in France without having an establishment there.<ref name="DCE-France2016">{{cite report
+ |url=https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/PLFSS/2018/ANNEXE_3B/PLFSS-2018-ANNEXE_3B.pdf#page=43
+ |title=Projet de loi de financement de la sécurité sociale pour 2018 – Annexe 3b
+ |trans-title=Social security financing bill for 2018 – Annex 3b
+ |publisher=Sécurité sociale
+ |at=Section 1.5.3.1, p. 43
+ |language=fr
+}}</ref>
+
+According to figures published with the French social security financing bill for 2018, the number of accounts registered with the CNFE rose from 7,464 on 31 December 2014 to 7,841 on 31 December 2016. In 2016, more than 87% of the employers concerned reported between one and three employees. Most were based in Germany, the United Kingdom or Belgium.<ref name="DCE-France2016" />
+
+The subsequent growth of remote work gave employers access to more distant labour markets. The [[European Labour Authority]] identified the need to recruit skilled staff as one reason for establishing long-term cross-border remote working arrangements, particularly in sectors where employers compete for specialist skills.<ref name="DCE-ELA" />
+
+== Law governing the employment contract ==
+
+Cross-border employment raises questions about which country's law governs the employment contract and which protections apply to the employee. The employer may be based in one country, the employee may work in another and the parties may choose the law of a third country to govern their contract.<ref name="DCE-RomeI">{{cite web
+ |url=https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32008R0593
+ |title=Regolamento (CE) n. 593/2008 sulla legge applicabile alle obbligazioni contrattuali (Roma I)
+ |trans-title=Regulation (EC) No 593/2008 on the law applicable to contractual obligations (Rome I)
+ |website=EUR-Lex
+ |date=17 June 2008
+ |at=Article 8
+ |language=it
+}}</ref>
+
+=== European Union ===
+
+In the [[European Union]], Article 8 of Regulation (EC) No 593/2008, the [[Rome I Regulation]], governs the law applicable to individual employment contracts.
+
+The parties may choose the law governing the contract. Their choice cannot deprive the employee of the protection afforded by mandatory provisions of the law that would otherwise apply.
+
+If the parties have not chosen a governing law, the contract is generally governed by the law of the country in which or, failing that, from which the employee habitually works. If that country cannot be identified, the governing law is that of the country where the business establishment that hired the employee is located.
+
+If the circumstances as a whole show that the employment contract is more closely connected with another country, the law of that country applies.<ref name="DCE-RomeI" />
+
+The spread of cross-border telework has prompted legal debate about how to identify an employee's habitual place of work, how far national labour laws extend beyond a country's borders and how effectively those laws protect employees working across borders.<ref name="DCE-Rosin">{{cite journal
+ |last=Rosin
+ |first=Annika
+ |url=https://journals.sagepub.com/doi/full/10.1177/20319525241251435
+ |title=Cross-border telework and the applicable labour law: The role of different connecting factors in determining objectively applicable law
+ |journal=European Labour Law Journal
+ |year=2024
+ |volume=15
+ |issue=4
+ |doi=10.1177/20319525241251435
+}}</ref><ref name="DCE-Place">{{cite book
+ |last=de le Court
+ |first=Alexandre
+ |editor-last=López López
+ |editor-first=Julia
+ |chapter=Cross-Border Remote Workers and the Virtual Place of Work: New Pressure on the Territorial Application of Labour Law
+ |chapter-url=https://www.cambridge.org/core/books/remote-work-and-labor-institutions/crossborder-remote-workers-and-the-virtual-place-of-work/33A166585C6596DD3E0CE7ED819BC998
+ |title=Remote Work and Labor Institutions
+ |publisher=Cambridge University Press
+ |year=2026
+ |pages=116–132
+ |doi=10.1017/9781009597029.008
+}}</ref>
+
+== Social security ==
+
+The criteria for determining which country's social security legislation applies to an employee can differ from those used to identify the law governing the employment contract.<ref name="DCE-Place" /><ref name="DCE-Coord">{{cite web
+ |url=https://europa.eu/youreurope/business/hiring-managing-staff/social-security-health/paying-contributions/index_it.htm
+ |title=Pagamento dei contributi previdenziali
+ |trans-title=Paying social security contributions
+ |website=Your Europe
+ |publisher=European Commission
+ |language=it
+}} {{cite web
+ |url=https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32004R0883
+ |title=Regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale
+ |trans-title=Regulation (EC) No 883/2004 on the coordination of social security systems
+ |website=EUR-Lex
+ |date=29 April 2004
+ |at=Articles 11–13
+ |language=it
+}}</ref>
+
+In the European Union, Regulation (EC) No 883/2004 provides that a person is subject to the social security legislation of only one member state at a time. Employees are generally covered by the legislation of the state in which they work. Special rules apply, among other cases, to employees temporarily posted to another member state and to those who normally work in two or more member states.<ref name="DCE-Coord" />
+
+=== Obligations of foreign employers ===
+
+Article 21 of Regulation (EC) No 987/2009 addresses employers whose registered office or place of business is outside the member state responsible for the employee's social security coverage.
+
+Such employers must fulfil the obligations imposed by the legislation applicable to their employees, including the payment of social security contributions, on the same terms as employers based in that state.
+
+An employer with no place of business in the competent member state and an employee may agree that the employee will pay contributions on the employer's behalf. The employer must notify the competent institution of the agreement and retains its underlying obligations.<ref name="DCE-EU21">{{cite web
+ |url=https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32009R0987
+ |title=Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale
+ |trans-title=Regulation (EC) No 987/2009 laying down the procedure for implementing Regulation (EC) No 883/2004 on the coordination of social security systems
+ |website=EUR-Lex
+ |date=16 September 2009
+ |at=Article 21
+ |language=it
+}}</ref>
+
+== Identification of the employer ==
+
+Identifying the employer can be particularly important when several parties are involved in managing a cross-border employment relationship.
+
+The [[Court of Justice of the European Union]] considered this question in its judgment of 16 July 2020 in ''AFMB and Others'' (Case C-610/18). The case concerned international lorry drivers living in the Netherlands who had signed employment contracts with a company based in Cyprus while continuing to work for Dutch transport companies.<ref name="DCE-Case">{{cite web
+ |url=https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A62018CJ0610
+ |title=Sentenza della Corte (Grande Sezione) del 16 luglio 2020, AFMB e altri, C-610/18
+ |trans-title=Judgment of the Court (Grand Chamber) of 16 July 2020, AFMB and Others, C-610/18
+ |website=EUR-Lex
+ |publisher=Court of Justice of the European Union
+ |date=16 July 2020
+ |at=ECLI:EU:C:2020:565, paragraphs 61 and 75 and operative part
+ |language=it
+}}</ref><ref name="DCE-Moves">{{cite web
+ |url=https://employment-social-affairs.ec.europa.eu/policies-and-activities/moving-working-europe/network-legal-experts-moves/z-social-security-coordination-faqs/z-social-security-coordination-faqs-e_en
+ |title=A-Z on social security coordination (FAQs) – E
+ |publisher=European Commission
+ |at=Question 25.2.1
+}}</ref>
+
+For the purpose of determining which social security legislation applied to the drivers, the Court considered three questions.
+
+* Who exercised actual authority over the drivers?
+* Who bore the cost of their wages?
+* Who had the power to dismiss them?
+
+The Court held that identifying the employer for the purposes of the social security provisions at issue required an examination of how the employment relationship worked in practice. The designation of the employer in the contract was not conclusive.<ref name="DCE-Case" /><ref name="DCE-Moves" />
+
+== National arrangements ==
+
+=== Italy ===
+
+A foreign company may employ staff directly in Italy without an Italian subsidiary, branch or representative office, subject to the applicable administrative, employment, social security and insurance requirements.
+
+The foreign employer may appoint a social security representative (''rappresentante previdenziale'') resident in Italy to act on its behalf in dealings with the [[National Institute for Social Security (Italy)|National Institute for Social Security]] (''Istituto nazionale della previdenza sociale'', INPS) and, where applicable, the [[Istituto nazionale per l'assicurazione contro gli infortuni sul lavoro|National Institute for Insurance against Accidents at Work]] (INAIL).<ref name="DCE-Italy">{{cite report
+ |url=https://www.fondazionenazionalecommercialisti.it/system/files/imce/inf-per/informativa-periodica_20211201.pdf#page=19
+ |title=Commercialista del lavoro. Informativa periodica n. 9/2021
+ |trans-title=Employment and payroll bulletin, no. 9/2021
+ |publisher=Fondazione Nazionale dei Commercialisti
+ |date=1 December 2021
+ |at=p. 19, “Rappresentante previdenziale”
+ |language=it
+}}</ref>
+
+Where Italian social security legislation applies, the foreign employer is responsible for registration with the competent institutions, payroll calculations, social security contributions and mandatory employment notifications. Local service providers may carry out these tasks on its behalf. The foreign company remains the employer and retains its contractual obligations towards the employee.<ref name="DCE-Italy" /><ref name="DCE-ISYHiring">{{cite web
+ |url=https://www.isy.tax/blog/hire-employees-italy-without-local-entity.html
+ |title=How to Hire Employees in Italy Without a Local Entity
+ |website=ISY Tax & Law
+ |date=3 July 2026
+ |at=“Option 4: Social security representative and employer registration” (updated 19 December 2026)
+}}</ref>
+
+An individual or a legal entity may act as the social security representative. In some circumstances, the employee may take on this role. Under the terms of the mandate, the representative may assume joint and several liability with the foreign employer for social security contributions.
+
+The role of the social security representative is legally distinct from that of a withholding agent (''sostituto d'imposta''). Whether the foreign company has a permanent establishment in Italy for tax purposes is assessed separately.<ref name="DCE-ItalyNT">{{cite news
+ |url=https://ntpluslavoro.ilsole24ore.com/art/contributi-garantiti-un-rappresentante-se-l-impresa-non-e-pe-AEY1coSB
+ |title=Contributi garantiti da un rappresentante se l’impresa non è «Pe»
+ |trans-title=Social security contributions guaranteed by a representative where the company has no permanent establishment
+ |work=NT+ Lavoro
+ |publisher=Il Sole 24 Ore
+ |date=18 April 2022
+ |language=it
+}}</ref>
+
+=== France ===
+
+Foreign companies without an establishment in France may employ workers covered by the French social security system.
+
+[[URSSAF|Urssaf Alsace]] processes social security declarations and collects contributions from these employers through its ''Service firmes étrangères''. For activities covered by the agricultural scheme, the ''Mutualité sociale agricole'' (MSA) d'Alsace performs the corresponding functions.<ref name="DCE-France">{{cite web
+ |url=https://www.cleiss.fr/employeurs/empl_etranger_embaucheenfrance.html
+ |title=Employeur établi à l’étranger vous embauchez un salarié en France pour le faire travailler en France
+ |trans-title=Hiring an employee in France to work in France as an employer based abroad
+ |publisher=Centre des liaisons européennes et internationales de sécurité sociale
+ |at=“Si votre société n’a pas d’établissement en France”
+ |language=fr
+}}</ref>
+
+France has also introduced simplified procedures for some of the formalities associated with hiring and employing staff through a foreign company.<ref name="DCE-France2016" />
+
+=== New Zealand ===
+
+New Zealand tax rules specifically address employees of overseas employers. A person living in New Zealand whose overseas employer is not required to register as an employer there may have to register with the [[Inland Revenue Department (New Zealand)|Inland Revenue Department]] as an ''IR56 worker'' and account for tax on their employment income.
+
+The employee does not have to register as an IR56 worker if the overseas employer registers voluntarily in New Zealand or arranges for a third party to manage the employee's employment-related tax obligations.<ref name="DCE-NZ">{{cite web
+ |url=https://www.ird.govt.nz/roles/ir56-workers/employees-of-overseas-employers
+ |title=New Zealand-based employee of an overseas employer
+ |publisher=Inland Revenue Department (New Zealand)
+}}</ref>
+
+== Tax implications and permanent establishment ==
+
+Directly employing someone who works in a country other than the company's country of tax residence does not automatically create a [[permanent establishment]] for income tax purposes.
+
+The assessment depends on domestic legislation, applicable [[tax treaty|double taxation treaties]] and the circumstances in which the enterprise conducts its business. Relevant factors include whether the enterprise has a fixed place of business at its disposal, the nature of the employee's work, the authority granted to the employee and the employee's role in the enterprise's commercial activities.<ref name="DCE-OECD">{{cite report
+ |url=https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/the-2025-update-to-the-oecd-model-tax-convention_c7031e1b/5798080f-en.pdf#page=15
+ |title=The 2025 Update to the OECD Model Tax Convention
+ |publisher=OECD
+ |date=November 2025
+ |at=Commentary on Article 5, paragraphs 44.1–44.21
+}}</ref>
+
+=== Remote work and permanent establishment ===
+
+In November 2025, the [[OECD|Organisation for Economic Co-operation and Development]] (OECD) updated the Commentary on Article 5 of its Model Tax Convention. The update addresses the circumstances in which an employee's home or another location used for remote work across borders may constitute a place of business of a foreign enterprise.
+
+Under the Commentary, an employee's home would generally not be considered a place of business of the enterprise if the employee worked there for less than 50% of their total working time for the enterprise in any twelve-month period beginning or ending in the fiscal year concerned.
+
+If the employee works from home for 50% or more of that time, the assessment depends on the facts and circumstances of the case.<ref name="DCE-OECD" />
+
+One important consideration is whether the enterprise has a commercial reason for the employee to work in that particular country. For example, the employee's presence there may facilitate dealings with customers, suppliers or other businesses.
+
+According to the Commentary, allowing an employee to work from their country of residence solely to recruit or retain that person does not in itself constitute such a commercial reason.<ref name="DCE-OECD" />
+
+For an employee working in Italy for a foreign company, relevant activities may include developing a local customer base, managing relationships with Italian customers and suppliers, providing services at their premises and taking part in negotiating and concluding commercial contracts.
+
+Under the applicable domestic law and tax treaty, it may also be necessary to consider whether the employee acts as a dependent agent of the enterprise and thereby creates a permanent establishment. This question is distinct from whether the enterprise has a fixed place of business.<ref name="DCE-OECD" /><ref name="DCE-ISYPE">{{cite web
+ |url=https://www.isy.tax/blog/remote-employee-italy-permanent-establishment-risk.html
+ |title=Remote Employees in Italy: Permanent Establishment Risk
+ |website=ISY Tax & Law
+ |date=24 July 2026
+ |at=“The commercial reason test” and “Why sales and contract authority require a separate review” (updated 26 September 2026)
+}}</ref>
+
+The employment and social security obligations arising from a direct hire and the existence of a permanent establishment for tax purposes are therefore assessed under different legal criteria.<ref name="DCE-EU21" /><ref name="DCE-ItalyNT" /><ref name="DCE-OECD" />
+
+== See also ==
+
+* [[Employer of Record]]
+* [[Employment]]
+* [[Remote work]]
+* [[Secondment]]
+* [[Self-employment]]
+* [[Conflict of laws|Private international law]]
+* [[Rome I Regulation]]
+* [[Permanent establishment]]
+* [[Double taxation]]
+* [[Social insurance]]
+
+== References ==
+
+{{reflist}}

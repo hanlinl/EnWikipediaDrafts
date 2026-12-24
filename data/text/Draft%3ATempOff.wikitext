@@ -1,0 +1,42 @@
+{{AfC submission|d|n|u=Chaiteayorkie|ns=118|decliner=Sulfurboy|declinets=20261118013722|reason2=e|reject=yes|ts=20261118013443}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Holywatering|ns=118|decliner=Nil NZ|declinets=20261117043131|reason2=corp|small=yes|ts=20261117042445}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Not notable and multiple AI submissions. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 01:37, 18 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used AI to pull the articles for me and I used it to cite bc I dont know how to cite things. Thank you!</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Chaiteayorkie|Chaiteayorkie]] ([[User talk:Chaiteayorkie|talk]]) 01:34, 18 November 2026 (UTC)}}
+
+----
+
+{{Short description|Dental instrument}}
+{{Draft topics|medicine-and-health}}
+{{AfC topic|other}}
+
+'''TempOff''' is a dental instrument used for the removal of temporary crowns and provisionals. The instrument was developed by American dentist David Fyffe, DDS, and is distributed by ArtCraft Dental.<ref name="DPR">{{cite web |last=Goff |first=Stan |title=ArtCraft Dental's Instruments Designed to Make Temporary Crown Removing, Extractions More Efficient |website=Dental Products Report |date=June 3, 2024 |url=https://www.dentalproductsreport.com/view/artcraft-dental-s-instruments-designed-to-make-temporary-crown-removing-extractions-more-efficient}}</ref>
+
+== History ==
+
+TempOff was developed by Dr. Fyffe. TempOff is an instrument for removing temporary crowns. In August 2008, Dr. Fyffe filed a United States patent application titled ''Dental Crown Remover''. The application was published in February 2010.<ref name="Patent">{{cite patent |country=US |number=20100047740 |status=application |title=Dental crown remover |inventor=David Fyffe |pubdate=2010-02-25 |url=https://patents.google.com/patent/US20100047740A1/en}}</ref>
+
+== Design and function ==
+
+TempOff is a forceps-style dental instrument featuring four sharp points of contact designed to engage temporary crowns higher up. TempOff is mean to engage the temporary crown in the upper third, away from the weaker margins near the gingival line.<ref name="Glazer">{{cite web |last=Glazer |first=Howard S. |title=I have it—you need it! VivaDent Aerosol Reduction Gel, Retraction Paste, TempOff Temporary Crown Remover |website=Dental Economics |date=November 15, 2024 |url=https://www.dentaleconomics.com/science-tech/article/55242180/i-have-ityou-need-it-vivadent-aerosol-reduction-gel-retraction-paste-tempoff-temporary-crown-remover}}</ref>
+
+The instrument has two opposing beaks, each with two contact points. This design helps stabalize the restoration while allowing the operator to apply rocking or twisting movements during removal.<ref name="Patent"/>
+
+By engaging in the upper third of the temporary crown rather than directly onto the underlying prepared tooth, all the force is transfered to the temporary, not the tooth. Once engaged, the movement is intended to disrupt the temporary cement bond and the temporary crown breaks free.<ref name="DPR"/>
+
+== Coverage in dental publications ==
+
+In October 2024, dentist Joshua Austin discussed TempOff in his ''Pearls for Your Practice'' column in ''Dental Economics''. Austin described using the instrument for provisional restoration removal.<ref name="Austin">{{cite web |last=Austin |first=Joshua |title=Pearls for Your Practice: Parkley Scrubs, VursaWedges by BurtonBands, and TempOff by Art Craft Dental |website=Dental Economics |date=October 15, 2024 |url=https://www.dentaleconomics.com/science-tech/article/55137938/pearls-for-your-practice-parkley-scrubs-vursawedges-by-burtonbands-and-tempoff-by-art-craft-dental}}</ref>
+
+In November 2024, dentist Howard Glazer wrote about TempOff in his column in ''Dental Economics''. Glazer discussed the instrument's four-prong design and its key to positioning Tempoff away from the weaker gingival margins of temporary restorations.<ref name="Glazer"/>
+
+A 2026 independant review published by ''Dental Reviewed'' examined the instrument's design, clinical applications and limitations.<ref name="Reviewed">{{cite web |title=TempOff: Temporary Crown Remover Review |website=Dental Reviewed |date=July 1, 2026 |url=https://dentalreviewed.com/reviews/tempoff-review}}</ref>
+
+The instrument has also been discussed in ''Dental Products Report'' and ''Dentistry Today''.<ref name="DPR"/><ref name="DT">{{cite web |title=ArtCraft Highlights Innovative TempOff Instrument |website=Dentistry Today |date=June 25, 2026 |url=https://www.dentistrytoday.com/artcraft-highlights-innovative-tempoff-instrument/}}</ref>
+
+== References ==
+
+{{reflist}}
+
+[[:Category:Dental equipment]]

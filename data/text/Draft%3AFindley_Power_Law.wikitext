@@ -1,0 +1,49 @@
+{{Short description|Empirical model for plastic creep}}
+{{Draft topics|stem}}
+{{AfC topic|stem}}
+{{AfC submission|||ts=20261122234733|u=Zzachko|ns=2}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://claude.ai/share/894b6241-707b-4ac6-9cf3-74c4d903cf55</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Zzachko|Zzachko]] ([[User talk:Zzachko|talk]]) 23:47, 22 November 2026 (UTC)}}
+The '''Findley Power''' Law is an empirical model for the [[Creep (deformation)|creep]] behavior of polymers under constant stress and above their [[Glass transition|glass transition temperature]]. This model was first proposed by William N. Findley in 1960 <ref name="Findley2012-1">{{Cite book |last=Findley |first=W. N. |url=https://books.google.com/books?id=BUR4rWCQ-gsC&q=power&pg=PR3 |title=Creep And Relaxation Of Nonlinear Viscoelastic Materials With An Introduction To Linear Viscoelasticity |date=2012-12-02 |publisher=Elsevier |isbn=978-0-444-60192-6 |language=en}}</ref>, and can be used to extrapolate short-term, nonlinear [[Viscoelasticity|viscoelastic]] creep strain testing data to long-term creep behavior.
+
+== Overview ==
+Given material-dependent parameters <math>\epsilon^0</math>, <math>\epsilon^+</math>, and <math>n</math>, creep strain (<math>\epsilon</math>) as a function of temperature is modeled as
+
+<math>\epsilon = \epsilon^{0} + \epsilon^{+}t^{n}</math>
+
+where the slope and intercept of the log-log plot of <math>(\epsilon - \epsilon^0)</math> vs. time yields the stress-independent coefficients <math>n</math> and ''<math>m</math>'', respectively <ref name="EftekhariFatemi2016-1">{{Cite journal |last1=Eftekhari |first1=Mohammadreza |last2=Fatemi |first2=Ali |date=2016-07-15 |title=Creep behavior and modeling of neat, talc-filled, and short glass fiber reinforced thermoplastics |url=https://www.sciencedirect.com/science/article/abs/pii/S1359836816304164?fr=RR-2&ref=pdf_download&rr=a5ea47c12d542ced |journal=Composites Part B: Engineering |language=en-US |volume=97 |doi=10.1016/j.compo |doi-broken-date=23 November 2026 |issn=1359-8368}}</ref>''.'' The coefficients <math>\epsilon^0</math> and <math>\epsilon^+</math> are stress and temperature dependent, and the coefficient <math>n</math> has been found to have temperature dependence of varying degrees depending on the material<ref name="Findley2012-1" /><ref name="EftekhariFatemi2016-1" />. Initial creep strain rate <math>\epsilon^0</math> can be estimated using the [[Ramberg–Osgood relationship|Ramberg-Osgood]] equation, which has been used to estimate the tensile stress-strain response of polymers<ref name="AmjadiFatemi2021-1">{{Cite journal |last1=Amjadi |first1=Mohammad |last2=Fatemi |first2=Ali |date=2021-02-01 |title=Creep behavior and modeling of high-density polyethylene (HDPE) |url=https://www.sciencedirect.com/science/article/pii/S0142941820322601 |journal=Polymer Testing |volume=94 |article-number=107031 |doi=10.1016/j.polymertesting.2020.107031 |issn=0142-9418}}</ref>. 
+[[File:Findley_power_law_fit.png|thumb|(a) Findley power model fit of simulated creep data (b) log-log plot used for determining intercept and coefficient variables]]
+
+== Uses ==
+The Findley Power Law has been used to model the creep behavior of plastics, as well as their composites. Eftekhari et al. found that the model gave reasonable agreement to the creep response of reinforced thermoplastics at a variety of different temperatures and stresses across short-term experiments of 1-3 days<ref name="EftekhariFatemi2016-1" />. Similarly, for high-density polyethylene, the model was able to reasonably fit the observed experimental creep strain data; however, the [[Time-temperature superposition model|time-stress superposition principle]] (TSS) outperformed Findley in terms of data fitting, and Findley proved particularly inferior in predicting the lowest-tested temperature creep strain<ref name="AmjadiFatemi2021-1" />. 
+
+Asyraf et al. used the Findley model to capture the creep behavior of glass-fiber reinforced polymer composites for the specific application of brace arms in network towers, and when compared against other creep models found that Findley was most successful<ref>{{Cite journal |last1=Asyraf |first1=Muhammad Rizal Muhammad |last2=Ishak |first2=Mohamad Ridzwan |last3=Sapuan |first3=Salit Mohd |last4=Yidris |first4=Noorfaizal |date=February 2021 |title=Utilization of Bracing Arms as Additional Reinforcement in Pultruded Glass Fiber-Reinforced Polymer Composite Cross-Arms: Creep Experimental and Numerical Analyses |journal=Polymers |language=en |publisher=Multidisciplinary Digital Publishing Institute |volume=13 |issue=4 |pages=620 |doi=10.3390/polym13040620 |doi-access=free |pmid=33669491 |pmc=7922202 |issn=2073-4360}}</ref>.
+
+== Limitations ==
+Findley's power law is an empirical fit, with no direct underlying physical mechanism. It is generally used to described primary creep, and may not be the most suitable model for describing secondary creep<ref>{{Cite journal |last1=Rech |first1=Julian |last2=Ramakers-van Dorp |first2=Esther |last3=Möginger |first3=Bernhard |last4=Hausnerova |first4=Berenika |date=November 2022 |title=Modeling of Creep Behavior of Particulate Composites with Focus on Interfacial Adhesion Effect |journal=International Journal of Molecular Sciences |language=en |publisher=Multidisciplinary Digital Publishing Institute |volume=23 |issue=22 |article-number=14120 |doi=10.3390/ijms232214120 |doi-access=free |pmid=36430596 |pmc=9698975 |issn=1422-0067}}</ref>. Other viscoelastic creep models based on springs and dashpot assumptions, such [[Burgers material|Burgers]] or [[Kelvin–Voigt material|Kelvin-Voigt]], may give better fits depending on the testing parameters and material systems. The Burgers and Kelvin-Voigt models have the additional benefit of using parameters that can be tied back to the elastic and viscoelastic response of the material<ref>{{Cite journal |last1=Yan |first1=Xin |last2=Deng |first2=Xiaoxu |last3=Liao |first3=Jingwen |last4=Zhong |first4=Jinyi |date=November 2025 |title=Tensile Creep Behavior of PP/CF Wet-Laid Nonwoven Composite: Short-Term and Long-Term Creep Behavior |journal=Applied Sciences |language=en |publisher=Multidisciplinary Digital Publishing Institute |volume=15 |issue=22 |article-number=12167 |doi=10.3390/app152212167 |doi-access=free |issn=2076-3417}}</ref>, but vary in extrapolation efficacy, especially when test data is short. Therefore, model choice depends on loading conditions, material, and time range of interest.
+
+The following table summarizes the differences in model behavior and parameters, which can be used to determine which model may be most suitable for creep-data fitting and extrapolation.
+{| class="wikitable"
+|+Model Comparison
+!Model
+!Creep Form
+!Parameters
+!Limit behavior
+|-
+|Findley
+|Empirical
+|3
+|Continues to rise
+|-
+|Burgers
+|Instantaneous; delayed; viscous flow
+|4
+|Linear
+|-
+|Kevin-Voigt
+|Exponential to limit
+|2
+|Levels at finite strain
+|}
+
+==References==
+{{Reflist}}

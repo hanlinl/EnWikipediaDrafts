@@ -1,0 +1,112 @@
+{{AfC submission|d|nn|u=Drmilli50|ns=118|decliner=SunDawn|declinets=20261215044231|reason2=ai|ts=20261215021557}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Drmilli50|ns=118|decliner=Sulfurboy|declinets=20261215020523|small=yes|ts=20261215020115}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>AI was only used for spell correction and grammar.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Drmilli50|Drmilli50]] ([[User talk:Drmilli50|talk]]) 02:15, 15 December 2026 (UTC)}}
+
+----
+{{Short description|This is an article on Deep Brain Reorienting}}
+{{Draft topics|medicine-and-health}}
+{{AfC topic|other}}
+
+{{AI-generated|date=December 2026}}
+
+<!-- EDIT BELOW THIS LINE -->
+
+= Deep Brain Reorienting =
+'''Deep Brain Reorienting (DBR)''' is an emerging trauma-focused psychotherapeutic approach studied primarily in relation to post-traumatic stress disorder (PTSD). DBR is a bottom-up approach informed by neuroscientific models of orienting, arousal/ shock and affective responding.[1][2]
+
+Developed by psychiatrist Frank M. Corrigan, DBR focuses on early physiological responses to perceived threat that are hypothesized to precede conscious emotional appraisal and narrative processing.[1][3]
+
+DBR has been discussed in academic literature on neuroscience-informed psychotherapy, somatic-oriented therapies and dissociation. Its clinical effectiveness and proposed neurobiological mechanisms remain subjects of ongoing research.[4][5][6]
+
+== History and development ==
+The theoretical foundations of DBR were described by Corrigan and Christie-Sands in a 2020 article in ''Medical Hypotheses'', which explored the potential relevance of brainstem systems involved in orienting, affective responding and attachment to trauma psychotherapy.[1]
+
+The approach was subsequently elaborated in the academic textbook ''Deep Brain Reorienting: Understanding the Neuroscience of Trauma, Attachment Wounding, and DBR Psychotherapy'', authored by Corrigan, Young and Christie-Sands and published by Routledge.[3]
+
+== Conceptual and neurobiological framework ==
+DBR conceptualizes some trauma-related symptoms as being associated with persistent patterns of early shock and pain rather than exclusively with explicit autobiographical memory processes.
+
+DBR's theoretical framework draws on neurobiological models of rapid subcortical processing in response to perceived threat.
+
+Published descriptions of DBR identify a hypothesized sequence of responses comprising:
+
+* Orienting response
+* Orienting tension
+* Shock
+* Affective response
+
+The model emphasizes the temporal relationship between these responses and proposes that aspects of this sequence may persist or become reactivated following traumatic experiences.[1][3]
+
+Brain structures discussed in the theoretical literature include the superior colliculus, locus coeruleus and periaqueductal gray, which are implicated in orienting, arousal and defensive responding.
+
+The specific relationship between these structures and the therapeutic processes proposed by DBR remains incompletely established.
+
+== Clinical applications ==
+DBR has primarily been investigated as a psychotherapeutic intervention for PTSD.
+
+The approach has also been discussed in relation to developmental trauma, attachment-related difficulties and dissociative presentations.[3][4]
+
+In a chapter published in the 2025 edited academic volume ''Somatic-Oriented Therapies: Embodiment, Trauma, and Polyvagal Perspectives'', psychologist Ken Benau described the application of DBR in a clinical case involving relational trauma, structural dissociation and psychological integration.[4]
+
+These applications are predominantly documented in theoretical and case-based literature rather than controlled clinical trials.
+
+A 2026 review of neuroscience-informed PTSD interventions discussed DBR alongside neurofeedback, virtual reality–based therapies and non-invasive brain stimulation as emerging approaches that could potentially complement established treatments.[5]
+
+== Research and evidence ==
+
+=== Randomized controlled research ===
+An interim analysis of a randomized controlled trial published in the ''European Journal of Psychotraumatology'' in 2023 examined DBR in 54 adults with PTSD.[2]
+
+Participants were randomly allocated to eight sessions of videoconference-based DBR or a wait-list control condition. PTSD symptom severity was assessed using the Clinician-Administered PTSD Scale for DSM-5 (CAPS-5).
+
+The investigators reported greater reductions in PTSD symptom severity in the DBR group, with improvements maintained at three-month follow-up.
+
+The full trial findings were published in ''Nature Mental Health'' in December 2026. The expanded study involved 124 randomized participants and incorporated clinical outcome assessments and neuroimaging investigations.[6]
+
+The researchers reported greater improvements in PTSD symptoms following DBR than in the wait-list control group.
+
+The 2023 and 2026 publications originate from the same registered clinical trial and therefore do not represent independent replication.
+
+=== Neuroimaging research ===
+The 2026 study also investigated treatment-associated changes in functional brain connectivity using ultra-high-field 7-tesla functional magnetic resonance imaging (fMRI).[6]
+
+The investigators reported alterations in functional connectivity involving brainstem, cerebellar and cortical networks following DBR treatment.
+
+These findings contribute to research examining the neural correlates of trauma-focused psychotherapy. However, treatment-associated connectivity changes do not independently establish the specific mechanisms proposed by the DBR theoretical model.
+
+== Relationship to other psychotherapies ==
+DBR has been described as placing greater emphasis on early physiological responses associated with perceived threat and less emphasis on detailed verbal recounting of traumatic experiences.[3]
+
+It is discussed within the broader category of neuroscience-informed and body-oriented psychotherapies.
+
+Direct comparative evidence between DBR and established trauma-focused interventions, including [[eye movement desensitization and reprocessing]] (EMDR) and trauma-focused [[Cognitive behavioral therapy|cognitive behavioural therapies]], remains limited.
+
+== Limitations ==
+Although randomized clinical research has reported reductions in [[Post-traumatic stress disorder|PTSD]] symptoms following DBR, the principal trial used a wait-list control rather than an active [[psychotherapy]] comparator.[2][6]
+
+Consequently, its relative effectiveness compared with established PTSD treatments remains undetermined.
+
+Independent replication, longer-term follow-up and further investigation of its proposed mechanisms are required.
+
+Evidence supporting applications beyond PTSD, including [[complex trauma]] and [[Dissociative disorder|dissociative]] presentations, remains predominantly theoretical or case-based.
+
+DBR continues to be investigated as an emerging psychotherapeutic approach.
+
+== See also ==
+
+* [[Post-traumatic stress disorder]]
+* [[Complex post-traumatic stress disorder]]
+* [[Somatic psychology]]
+* [[Eye movement desensitization and reprocessing]]
+* [[Dissociation (psychology)]]
+* Neurobiology of post-traumatic stress disorder
+
+== References ==
+
+# Corrigan, F. M., & Christie-Sands, J. (2020). An innate brainstem self-other system involving orienting, affective responding, and polyvalent relational seeking: Some clinical implications for a “Deep Brain Reorienting” trauma psychotherapy approach. ''Medical Hypotheses'', 136, 109502. <nowiki>https://doi.org/10.1016/j.mehy.2019.109502</nowiki>
+# Kearney, B. E., et al. (2023). A randomized controlled trial of Deep Brain Reorienting: A neuroscientifically guided treatment for post-traumatic stress disorder. ''European Journal of Psychotraumatology'', 14(2), 2240691. <nowiki>https://doi.org/10.1080/20008066.2023.2240691</nowiki>
+# Corrigan, F. M., Young, H., & Christie-Sands, J. (2025). ''Deep Brain Reorienting: Understanding the Neuroscience of Trauma, Attachment Wounding, and DBR Psychotherapy''. Routledge. ISBN 9781032556260.
+# Benau, K. (2025). The Eyes (I's) Have It: Deep Brain Reorienting, Structural Dissociation, and Integration. In H. Grassmann, M. Stupiggia, & S. W. Porges (Eds.), ''Somatic-Oriented Therapies: Embodiment, Trauma, and Polyvagal Perspectives''. W. W. Norton & Company.
+# Jetly, R., et al. (2026). Augmenting evidence-based PTSD psychotherapy with neuroscientifically informed interventions: A mind-body-brain approach. ''Journal of Military, Veteran and Family Health''. <nowiki>https://doi.org/10.3138/jmvfh-2025-0024</nowiki>
+# Kearney, B. E., et al. (2026). Reversal of cerebrocerebellar and brainstem network alterations following Deep Brain Reorienting therapy in PTSD: A randomized controlled trial using 7-T fMRI. ''Nature Mental Health''. <nowiki>https://doi.org/10.1038/s44220-026-00756-9</nowiki>

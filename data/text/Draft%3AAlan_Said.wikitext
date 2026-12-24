@@ -1,0 +1,48 @@
+{{AfC submission|d|prof|u=Mlfix|ns=118|decliner=DoubleGrazing|declinets=20261110134230|ts=20261110101306}} <!-- Do not remove this line! -->
+{{AfC submission|d|bio|u=Mlfix|ns=118|decliner=Theroadislong|declinets=20261110095115|small=yes|ts=20261110085455}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Mlfix|ns=118|decliner=MSK|declinets=20261109203256|small=yes|ts=20261108210920}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Please do not resubmit without any attempt at addressing the reasons for the earlier decline.
+
+The sources clearly do not satisfy general notability per [[WP:GNG]], so we're left considering [[WP:NPROF]]. There, one possibility could be #6 of NPROF and the chair of the steering committee. However, I don't believe that meets the definition of {{tq|"major academic institution or major academic society"}}, given that we're talking about ''an event series of'' an academic society (whether major or not, I offer no comment on), rather than an academic society itself.
+
+If Said were widely acknowledged as an initiator of a major new concept or model, that would be another obvious route to notability, but it seems the closest we get is that he has contributed to the [[accuracy barrier]]; it isn't obvious to me that this alone would satisfy NPROF #1. His ''h''-index, per Google Scholar, of 32, again perhaps suggests possible future notability rather than clinches it here and now. [[User:DoubleGrazing|DoubleGrazing]] ([[User talk:DoubleGrazing|talk]]) 13:42, 10 November 2026 (UTC)}}
+
+{{AfC comment|1=re-submitting without any improvement is disruptive and pointless. [[User:Theroadislong|Theroadislong]] ([[User talk:Theroadislong|talk]]) 11:27, 10 November 2026 (UTC)}}
+
+{{AfC comment|1=You will have to rewrite the draft from scratch, by hand; trivial rephasing doesn't change the fact that the underlying text is AI-generated. [[User:MSK|<span style="color:#ff00ff">m</span>]][[Special:Contributions/MSK|<span style="color:#aa22aa">s</span>]][[User talk:MSK|<span style="color:#aa66aa">k</span>]] 20:32, 9 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>ChatGPT was used for language correction in an early draft. It has since been rewritten without the use of AI</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Mlfix|Mlfix]] ([[User talk:Mlfix|talk]]) 21:09, 8 November 2026 (UTC)}}
+
+----
+
+{{Short description|Computer scientist}}
+{{Draft topics|stem}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox scientist
+| name = Alan Said
+| image =
+| caption =
+| fields = [[Computer science]], [[recommender systems]]
+| workplaces = [[University of Gothenburg]]
+| education = [[Technische Universität Berlin]], [[Chalmers University of Technology]]
+| known_for = Research on the [[accuracy barrier]] and recommender-system evaluation
+}}
+
+'''Alan Said''' is a [[computer scientist]] and professor at the [[University of Gothenburg]], [[Sweden]]. His research focuses on [[recommender systems]] evaluation and reproducibility.<ref>{{cite web |title=Alan Said |url=https://www.gu.se/en/about/find-staff/alansaid |publisher=University of Gothenburg |access-date=8 November 2026}}</ref> Said is the incumbent chair of the steering committee of the [[ACM Conference on Recommender Systems]](RecSys).<ref>{{cite web |title=Steering Committee |url=https://recsys.acm.org/steering-committee/ |publisher=ACM RecSys |access-date=8 November 2026}}</ref>
+
+== Research ==
+Said's early research explored the limits of prediction accuracy in recommender systems due to inconsistencies in user ratings. This work created a mathematical characterization of these limits, building on the concept of the ''magic barrier'' introduced by Herlocker et al. in 2004.<ref>{{cite journal |last1=Herlocker |first1=Jonathan L. |last2=Konstan |first2=Joseph A. |last3=Terveen |first3=Loren G. |last4=Riedl |first4=John T. |title=Evaluating collaborative filtering recommender systems |journal=ACM Transactions on Information Systems |volume=22 |issue=1 |pages=5–53 |year=2004 |doi=10.1145/963770.963772}}</ref> The paper introducing the mathematical characterization received the Best Paper Award at the 2012 [[International Conference on User Modeling, Adaptation, and Personalization]] (UMAP).<ref>{{cite web |title=Best Paper Awards |url=https://um.org/awards/best-paper-awards |publisher=User Modeling Inc.}}</ref>
+
+Later work on natural noise in recommender systems, classified this work as the ''accuracy barrier'', distinguishing it from the original concept of the magic barrier, with a more direct applicatio to recommender systems.<ref>{{cite journal |last1=Al Jurdi |first1=Wissam |last2=Bou Abdo |first2=Jacques |last3=Demerjian |first3=Jacques |last4=Makhoul |first4=Abdallah |title=Critique on Natural Noise in Recommender Systems |journal=ACM Transactions on Knowledge Discovery from Data |volume=15 |issue=5 |year=2021 |article-number=75 |doi=10.1145/3447780}}</ref>
+
+== References ==
+{{Reflist}}
+
+[[:Category:Living people]]
+[[:Category:Computer scientists]]
+[[:Category:Academics from Gothenburg]]
+[[:Category:Academic staff of the University of Gothenburg]]

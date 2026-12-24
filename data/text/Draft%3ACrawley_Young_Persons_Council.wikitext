@@ -1,0 +1,65 @@
+{{AfC submission|d|ai|u=Wojtekmu11111|ns=118|decliner=ChrysGalley|declinets=20261003182925|ts=20261003155115}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Thanks for disclosing your AI usage, but the words here are nearly directly lifted from the Claude script, albeit with some extra text added manually. Under [[WP:NOLLM]] this goes too far: LLM is not allowed with 2 exceptions which do not apply here. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 18:29, 3 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://claude.ai/share/71e6902a-7cc4-4037-93c5-350beae88605</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Wojtekmu11111|Wojtekmu11111]] ([[User talk:Wojtekmu11111|talk]]) 15:51, 3 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Wojtekmu11111|Wojtekmu11111]] ([[User talk:Wojtekmu11111|talk]]) 15:48, 3 October 2026 (UTC)}}
+
+----
+
+{{Short description|Youth council in Crawley, West Sussex, England}}
+{{Draft topics|northern-europe}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Use British English|date=October 2026}}
+ {{Use dmy dates|date=October 2026}}
+{{Infobox organization
+| name                     = Crawley Young Persons Council
+| abbreviation             = CYPC
+| type                     = Youth council
+| region_served            = [[Crawley]], West Sussex, England
+| leader_title             = Chair
+| leader_name              = Harini Senthil
+| parent_organization      = [[Crawley Borough Council]] (supporting body)
+| website                  = {{URL|https://cypc.co.uk}}
+| purpose                  = Youth representation
+| membership               = Young people aged 11 to 25
+}}
+The '''Crawley Young Persons Council''' ('''CYPC''') is the elected youth council for [[Crawley]], a town in [[West Sussex]], England. It represents young people aged 11 to 25 who live or attend school in the town and is supported by [[Crawley Borough Council]].
+
+== Membership and elections ==
+Young people aged 11 to 25 who live or attend school in Crawley can nominate themselves for a seat on the council.<ref name="cbc">{{cite web |title=Young people |url=https://crawley.gov.uk/culture/play-and-young-people/young-people |access-date=3 October 2026 |publisher=Crawley Borough Council}}</ref> Elections are held every two years, and the council meets once a month at the Town Hall or at another venue in the town centre.<ref name="wscc">{{cite web |title=District Youth Councils |url=https://www.westsussex.gov.uk/education-children-and-families/your-space/youth-voice/district-youth-councils/overview |access-date=3 October 2026 |publisher=West Sussex County Council}}</ref>
+
+The council's activities are organised with the support of officers from Crawley Borough Council's Community Development team.<ref name="yqt">{{cite news |date=19 March 2026 |title=Crawley Young Persons Council hosts fourth annual Youth Question Time |url=https://www.sussexexpress.co.uk/community/crawley-young-persons-council-hosts-fourth-annual-youth-question-time-6034645 |access-date=3 October 2026 |work=SussexWorld}}</ref>
+
+== Activities ==
+
+=== Youth Question Time ===
+The council holds an annual Youth Question Time at [[The Hawth]] theatre in Crawley, inviting 10 to 15 students from each secondary school in the town. The event consists of morning workshops followed by a question-and-answer panel with local decision makers.<ref name="yqt" />
+
+The fourth event was held on 16 March 2026. Its workshops covered county lines and knife crime, mental health and anxiety, online safety and artificial intelligence, and the cost of living. The panel included the Leader of Crawley Borough Council, Michael Jones, and representatives of [[Sussex Police]] and local youth organisations.<ref name="yqt" />
+
+=== Junior Citizen ===
+The council is one of the organisations that supports Crawley Borough Council's Junior Citizen scheme, a life-skills event for Year 6 pupils. The 33rd event, held in 2025, was attended by more than 1,600 pupils from 24 schools.<ref>{{cite web |date=2025 |title=Over 1,600 local children learnt life skills at the 33rd Junior Citizen event |url=https://crawley.gov.uk/council-information/news-and-events/latest-news/2025/over-1600-local-children-learnt-life-skills-33rd-junior-citizen-event |access-date=3 October 2026 |publisher=Crawley Borough Council}}</ref>
+
+=== Parliament visit ===
+In April 2025, members of the council visited the [[Palace of Westminster|Houses of Parliament]] for a tour and a meeting with [[Peter Lamb (politician)|Peter Lamb]], the Member of Parliament for [[Crawley (UK Parliament constituency)|Crawley]].<ref>{{cite web |title=Crawley Young Person's Council trip to Parliament |url=https://www.hazelwick.org/parents/carers/latest-news/crawley-young-persons-council-trip-to-parliament |access-date=3 October 2026 |publisher=Hazelwick School}}</ref>
+
+== See also ==
+
+* [[Youth council]]
+* [[UK Youth Parliament]]
+
+== References ==
+{{reflist}}
+
+== External links ==
+
+* {{Official website|https://cypc.co.uk}}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

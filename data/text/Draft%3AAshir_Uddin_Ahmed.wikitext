@@ -1,0 +1,172 @@
+{{AfC submission|d|prof|u=Sani0073003|ns=118|decliner=Sulfurboy|declinets=20261210080511|reason2=npov|ts=20261210075053}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Notability not established under [[WP:NPROF]] and there's entirely too much fluff here. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 08:05, 10 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used google translate and browser based translation to translate some Japanese article as I can't read Japanese.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Sani0073003|Sani0073003]] ([[User talk:Sani0073003|talk]]) 07:50, 10 December 2026 (UTC)}}
+
+----
+{{Short description|Bangladeshi-born Japanese computer scientist and writer}}
+{{Draft topics|east-asia}}
+{{AfC topic|blp}}
+
+{{Infobox scientist
+| name              = Ashir Ahmed
+| native_name       = アシル・アハメッド
+| native_name_lang  = ja
+| image             = <!-- Add only a freely licensed photo uploaded to Wikimedia Commons -->
+| birth_name        = Ahmed Uddin Ashir
+| birth_date        = {{birth date and age|1970|12|30|df=y}}
+| birth_place       = [[Sylhet]], Bangladesh
+| fields            = [[Health informatics]], [[telemedicine]], [[Information and communications technology for development|ICT for development]], [[social business]]
+| workplaces        = [[Kyushu University]]<br />Grameen Communications<br />[[NTT Communications]]<br />[[Avaya]]
+| known_for         = Portable Health Clinic<br />''Japan Kahini''
+| awards            = AEA Social Business Award (2022)<br />Japan Entrepreneur Award, Social Business Division (2024)
+| website           = {{URL|https://socialtech.ait.kyushu-u.ac.jp}}
+| alma_mater        = [[Tohoku University]] (MSc, PhD)<br />[[University of Yamanashi]]<br />Oita National College of Technology
+}}
+
+'''Ashir Ahmed''' (full name '''Ahmed Uddin Ashir''', also written '''Ashir Uddin Ahmed'''; {{langx|ja|アシル・アハメッド}}) is a Bangladeshi-born computer scientist and writer who lives and works in Japan.<ref name="kyu">{{cite web |title=AHMED UDDIN ASHIR |url=https://hyoka.ofc.kyushu-u.ac.jp/html/100021357_en.html |access-date=10 December 2026 |website=Kyushu University Researcher Database |publisher=Kyushu University}}</ref><ref name="pure">{{cite web |title=Ashir Uddin Ahmed |url=https://kyushu-u.elsevierpure.com/en/persons/ashir-uddin-ahmed |access-date=10 December 2026 |website=Kyushu University Pure |publisher=Kyushu University}}</ref> He is an associate professor in the Faculty of Information Science and Electrical Engineering at [[Kyushu University]] and director of the Global Communication Center (GCC) at Grameen Communications in Bangladesh.<ref name="kyu" /><ref name="st">{{cite web |title=Faculty: Dr. Ashir Ahmed |url=https://socialtech.ait.kyushu-u.ac.jp/faculty/ |access-date=10 December 2026 |website=SocialTech Lab |publisher=Kyushu University}}</ref><ref name="jf">{{cite web |date=8 November 2019 |title=Ashir Ahmed: Tackling Poverty through Technology and Reverse Innovation |url=https://asiawa.jpf.go.jp/en/culture/features/f-ah-soil-ashir-ahmed/ |access-date=10 December 2026 |website=Asia Hundreds |publisher=The Japan Foundation}}</ref> He is best known as the academic lead of the Portable Health Clinic (PHC), a low-cost telehealth system that Kyushu University and Grameen Communications developed together for villages with few or no doctors.<ref name="yokota2018">{{cite journal |last1=Yokota |first1=Fumihiko |last2=Biyani |first2=Madhu |last3=Islam |first3=Rafiqul |last4=Ahmed |first4=Ashir |display-authors=etal |year=2018 |title=Lessons learned from co-design and co-production in a Portable Health Clinic research project in Jaipur District, India (2016–2018) |journal=Sustainability |volume=10 |issue=11 |pages=4148 |doi=10.3390/su10114148 |doi-access=free}}</ref><ref name="islam2021">{{cite journal |last1=Islam-Maruf |first1=Rafiqul |last2=Ahmed |first2=Ashir |display-authors=etal |year=2021 |title=Portable Health Clinic as a Telemedicine System with Appropriate Technologies for Unreached Communities |journal=Studies in Health Technology and Informatics |publisher=IOS Press |doi=10.3233/SHTI210028}}</ref> Among Bengali readers he is also known for ''Japan Kahini'' ("Japan Stories"), a ten-volume series of books about ordinary life in Japan.<ref name="jk1">{{cite web |title=জাপান কাহিনি ১ম খণ্ড |trans-title=Japan Kahini, vol. 1 |url=https://www.rokomari.com/book/96007/japan-kahini-1st-part |access-date=10 December 2026 |website=Rokomari |language=bn}}</ref><ref name="jk10">{{cite web |title=জাপান কাহিনি – দশম খণ্ড |trans-title=Japan Kahini, vol. 10 |url=https://www.rokomari.com/book/377532/japan-kahini-10th-part |access-date=10 December 2026 |website=Rokomari |language=bn}}</ref>
+
+== Early life and education ==
+According to the author note printed in his books, Ahmed was born in [[Sylhet]] on 30 December 1970 but grew up in Ekhlaspur, a village in Matlab, [[Chandpur District]], where he also went to primary school. He later attended [[Comilla Zilla School]] and [[Dhaka College]], and studied at the [[Bangladesh University of Engineering and Technology]] (BUET).<ref name="jk4">{{cite book |last=Ahmed |first=Ashir |title=জাপান কাহিনি, চতুর্থ খণ্ড |publisher=Oitijjhya |year=2018 |location=Dhaka |page=<!-- add page number of the author note --> |language=bn |trans-title=Japan Kahini, vol. 4 |chapter=About the author}}</ref>
+
+He then moved to Japan. He studied electrical and electronic engineering at the Oita National College of Technology (1989–1992) and at the [[University of Yamanashi]] (1992–1994), before entering the Graduate School of Information Sciences at [[Tohoku University]] in [[Sendai]]. He finished the master's course there in 1996 and received his PhD in information science in 1999.<ref name="jglobal">{{cite web |title=Ahmed Ashir |url=https://jglobal.jst.go.jp/ |access-date=10 December 2026 |website=J-GLOBAL |publisher=Japan Science and Technology Agency}}<!-- Replace url with the direct link to his J-GLOBAL researcher record --></ref><ref name="st" /><ref name="kyu" />
+
+The earliest ''Japan Kahini'' stories come from these student years. The publisher of the first volume describes its short pieces as the record of a student who kept being surprised by a culture very unlike the one he had left.<ref name="jk1" />
+[[File:Tohoku_University(Katahira_north_gate).JPG|thumb|Tohoku University in Sendai, where Ahmed completed his doctorate in 1999]]
+
+== Career ==
+
+=== Telecommunications ===
+After his doctorate Ahmed worked in network engineering. He was a visiting researcher on the JGN project of Japan's [[Ministry of Internal Affairs and Communications]] in 2001, a member of technical staff at [[Avaya]]'s research and development centre from 2001 to 2003, and a manager at the IP Architecture Center of [[NTT Communications]] from 2003 to 2006.<ref name="jglobal" /><ref name="st" /><ref name="kyu" /> In 2008 he co-authored a chapter in the ''SIP Handbook'' on the Session Initiation Protocol.<ref name="kyubooks">{{cite web |title=List of Books: Ashir Ahmed |url=https://hyoka.ofc.kyushu-u.ac.jp/search/details/K003912/bookList_e.html |access-date=10 December 2026 |publisher=Kyushu University Academic Staff Educational and Research Activities Database}}</ref> Four Japanese patents on call control and communication systems, filed during his NTT years, list him as an inventor.<ref name="jglobal" />
+
+=== Move to development work ===
+Ahmed has said that, working in telecommunications, he kept noticing how few people the industry's products actually reached. In 2006, the year [[Muhammad Yunus]] received the [[Nobel Peace Prize]], he met Yunus in Tokyo. He resigned from NTT the next day and decided to go to Bangladesh, so that the technology he and his colleagues were building would reach people there and elsewhere.<ref name="jf" />
+
+In 2007 he joined Kyushu University as a research associate professor under the Kyushu University Research Superstar Program, a scheme funded by Japan's [[Ministry of Education, Culture, Sports, Science and Technology|science ministry]] to recruit young researchers; its members were later attached to the university's Institute for Advanced Study.<ref name="jglobal" /><ref name="ssp">{{cite web |title=The Kyushu University Research Superstar Program |url=https://www.kyushu-u.ac.jp/f/1397/ssp.pdf |access-date=10 December 2026 |publisher=Kyushu University |language=ja}}</ref> In July 2007 Kyushu University and Grameen Communications signed a joint research agreement, which became the basis for most of his later work.<ref name="sbrc">{{cite web |title=History |url=https://sbrc.kyushu-u.ac.jp/en/history.html |access-date=10 December 2026 |publisher=Kyushu University Yunus & Shiiki Social Business Research Center}}</ref><ref name="yokota2018" /> Since April 2011 he has been an associate professor in the Faculty of Information Science and Electrical Engineering.<ref name="kyu" /> He has described his week as split between two countries: teaching at Kyushu University on weekdays and running the Global Communication Center at Grameen Communications at weekends.<ref name="jf" />
+
+Ahmed is founder and chief technology officer of SocialTech Japan, a company that develops technology for social problems on a social business model. He is a core member of the Kyushu University Yunus & Shiiki Social Business Research Center, where he has helped Japanese companies start social businesses such as Grameen Euglena and Grameen SunPower, and since 2017 he has organised the International Conference on Healthcare, SDGs and Social Business.<ref name="st" /><ref name="kyu" />
+[[File:West_Zone_2_Kyushu_University_Ito_Campus_20130717.jpg|thumb|West Zone 2 building on Kyushu University's Ito campus, home of Ahmed's SocialTech Lab]]
+
+== Portable Health Clinic ==
+The Portable Health Clinic is a remote healthcare system built by a Kyushu University team that includes Ahmed, the physician Naoki Nakashima, Takuzo Osugi and Rafiqul Islam, working with Grameen Communications.<ref name="jglobal" /><ref name="islam2021" /><ref name="yokota2018" /> A trained health worker carries a briefcase of medical sensors to a patient's home, records basic measurements, and uploads them to a server. A computer triage scheme sorts patients into colour-coded risk groups, and those at higher risk are connected to a doctor at a call centre, who can issue an electronic prescription.<ref name="islam2021" /><ref name="nohara2015">{{cite journal |last1=Nohara |first1=Yasunobu |display-authors=etal |year=2015 |title=Health checkup and telemedical intervention program for preventive medicine in developing countries: verification study |journal=Journal of Medical Internet Research |volume=17 |issue=1 |pages=e2 |doi=10.2196/jmir.3705 |doi-access=free}}</ref>
+
+The aim was a clinic that was portable and affordable. An early chapter by the team describes a kit expected to cost under US$300, a sum a village entrepreneur could borrow from a [[microfinance]] lender such as [[Grameen Bank]], and light enough for a female health worker to carry.<ref name="kyubooks" /> In a 2013 presentation Ahmed framed this worker as a "Village Healthcare Lady", a micro-entrepreneur selling preventive checkups door to door.<ref name="fc2013">{{cite web |last=Ahmed |first=Ashir |year=2013 |title=Portable Health Clinic: Preventive Healthcare Service at your Doorstep |url=https://future-city.go.jp/pdf/H25Internationalforum_3rd/sub2_ahmed_en.pdf |access-date=10 December 2026 |publisher=Future City Initiative International Forum, Cabinet Office of Japan}}</ref>
+
+The design changed along the way. In 2009 the team planned a booth-shaped clinic, one per community, much like a telephone booth; after considering local customs they turned it into something a health worker could carry to people's homes. The first field trial, in 2010, provided 377 health checkups in Ekhlaspur in Chandpur District,<ref name="phc">{{cite web |title=History |url=https://portablehealth.clinic/ |access-date=10 December 2026 |website=Portable Health Clinic}}</ref> the village where Ahmed had spent his childhood.<ref name="jk4" /> From 2011 [[Toyota]] funded the project, and PHC equipment with a satellite antenna was fitted into a car so that it could travel from village to village.<ref name="phc" />
+
+The system later added a focus on [[Non-communicable disease|non-communicable diseases]], then modules for maternal and child health, eye care, pathology and, in 2020, [[COVID-19]].<ref name="phc" /><ref name="islam2020">{{cite journal |last1=Ahmed |first1=Ashir |display-authors=etal |year=2020 |title=Redesigning Portable Health Clinic platform as a remote healthcare system to tackle COVID-19 pandemic situation in unreached communities |journal=International Journal of Environmental Research and Public Health |volume=17 |issue=13 |pages=4709 |doi=10.3390/ijerph17134709 |doi-access=free}}</ref><ref name="mch2021">{{cite journal |year=2021 |title=Portable health clinic for sustainable care of mothers and newborns in rural Bangladesh |journal=Computer Methods and Programs in Biomedicine |volume=207 |pages=106156}}</ref> After starting in Bangladesh in 2010, it was piloted in India, Pakistan, Thailand, Cambodia, Malaysia, Indonesia, Nepal, China and Liberia.<ref name="phc" /><ref name="yokota2018" /> In Africa, the team began a maternal and child health service in Zambia, signed a basic agreement with Sudan at the [[Tokyo International Conference on African Development|TICAD 9]] conference in 2025, and in 2026 started a pilot of antenatal checkups for pregnant women in conflict-affected Sudan with the Japanese NGO Rocinantes.<ref name="kuh2025">{{cite report |url=https://plaza.umin.ac.jp/imed/en/src/img/report/report_2025e.pdf |title=Annual Report 2025 |year=2025 |publisher=International Medical Department, Kyushu University Hospital |access-date=10 December 2026}}</ref><ref name="sudan">{{cite press release |title=Kyushu University pilots telemedicine program to support pregnant women in conflict-affected Sudan |date=28 July 2026 |publisher=Kyushu University |url=https://www.kyushu-u.ac.jp/en/notices/view/537 |access-date=10 December 2026}}</ref>
+
+By about 2018 the project had archived 39,549 health checkup records from 32 locations in Bangladesh,<ref name="kakenrep">{{cite report |url=https://kaken.nii.ac.jp/file/KAKENHI-PROJECT-18K11529/18K11529seika.pdf |title=Concept Design and Implementation of Personalized Triage to Reduce Healthcare Data Errors in Human Assisted Remote Healthcare Systems: Final research report (KAKENHI 18K11529) |last=Ahmed |first=Ashir |year=2021 |publisher=Japan Society for the Promotion of Science |access-date=10 December 2026}}</ref> and by April 2020 it had served more than 43,000 people there.<ref name="phc" /> The project's website reports a cumulative total of 427,982 across its services (non-communicable disease checkups, maternal and child health, tele-eye care, tele-pathology and a virtual blood bank) from 2010 to 2026.<ref name="gphc">{{cite web |title=Portable Health Clinic (PHC): Statistics |url=https://gphchealth.com/ |website=Portable Health Clinic |publisher=Kyushu University and Grameen Communications |access-date=10 December 2026}}</ref> In October 2026 Kyushu University and the security company Cipher Core signed a joint research agreement to prepare a preventive healthcare pilot in Bangladesh built around the PHC system, with a formal agreement with the country's Ministry of Health and Family Welfare still under preparation.<ref name="nm2026">{{cite news |date=29 October 2026 |title=Kyushu University and Cipher Core join forces to launch preventive healthcare pilot in Bangladesh |url=https://www.news-medical.net/news/20261029/Kyushu-University-and-Cipher-Core-join-forces-to-launch-preventive-healthcare-pilot-in-Bangladesh.aspx |access-date=10 December 2026 |work=News-Medical}}</ref>
+[[File:Grameen.JPG|thumb|Grameen Bank Bhaban in Mirpur, Dhaka. Grameen Communications, Ahmed's partner organisation, belongs to the same group.]]
+
+== Other projects ==
+Besides PHC, Ahmed's laboratory and the GCC have worked on GramCar, a ride-sharing scheme developed with Toyota for rural and urban women; GramClean, a community cleaning initiative; and GramWeb, a platform for village websites.<ref name="st" /><ref name="jf" /> The Yunus & Shiiki Social Business Research Center reports that GramWeb hosts about 85,000 village websites.<ref name="sbrcres">{{cite web |title=Research |url=https://sbrc.kyushu-u.ac.jp/en/research.html |access-date=10 December 2026 |publisher=Kyushu University Yunus & Shiiki Social Business Research Center}}</ref>
+
+GramAgri, later called iFarM, grew out of an "ICT-enabled project to improve the income of BOP farmers" that Ahmed led with Kazuo Ogata of Kyushu University's Institute of Tropical Agriculture. The project was funded under the [[Japan International Cooperation Agency]]'s grassroots technical cooperation programme from 2010 and used rural telecentres to send farming advice to smallholders and link them to urban buyers.<ref name="jica2010">{{cite press release |title=情報通信技術を活用したバングラデシュ農民所得向上プロジェクトを開始 |date=18 August 2010 |publisher=Kyushu University |url=https://www.kyushu-u.ac.jp/f/2131/ |language=ja |access-date=10 December 2026 |trans-title=Kyushu University starts project to raise Bangladeshi farmers' income using ICT}}<!-- Full PDF link is very long; Kyushu University press release of 18 Aug 2010 --></ref><ref name="ifarm">{{cite journal |last1=Ahmed |first1=Ashir |last2=Ahmed |first2=Mansur |last3=Ozaki |first3=Akinori |display-authors=etal |year=2015 |title=iFarM: ICT based Farming and Marketing Platform: A Case Study of JICA Grass-roots Technical Cooperation Project in Bangladesh |journal=Research for Tropical Agriculture |volume=8 |issue=1 |pages=15–20 |hdl=2324/7232244}}</ref>
+
+== Writing ==
+
+=== ''Japan Kahini'' ===
+''Japan Kahini'' began as short stories that Ahmed posted on [[Facebook]]. When friends urged him to publish them, he doubted that writing from Facebook belonged in a book. He showed two pieces to the educator [[Abdullah Abu Sayeed]], who read them in front of him, marked the spelling and grammar mistakes, and then told him the writing was excellent; that, Ahmed writes, gave him the courage to go ahead.<ref name="jk6">{{cite book |last=Ahmed |first=Ashir |title=জাপান কাহিনি, ৬ষ্ঠ খণ্ড |publisher=Oitijjhya |year=2020 |isbn=978-984-776-597-6 |location=Dhaka |language=bn |trans-title=Japan Kahini, vol. 6 |chapter=Preface}}</ref>
+
+The series reached its tenth volume in 2024.<ref name="jglobal" /><ref name="jk10" /> The stories are short, often funny, and written in a conversational Bengali. The jacket text of the series lists its range of subjects: suicide in Japan, belief in ghosts, funeral customs, caste and prejudice, superstition, social education, language and the media. It argues that the books show Japan not as a tourist would see it but as a foreigner who has lived there for many years and been shaped by it.<ref name="jk7">{{cite web |title=জাপান কাহিনি – ৭ম খণ্ড |trans-title=Japan Kahini, vol. 7 |url=https://www.rokomari.com/book/213982/japan-kahini |access-date=10 December 2026 |website=Rokomari |language=bn}}</ref> The fourth volume also includes stories from Bangladesh and Greece.<ref name="jk4b">{{cite web |title=জাপান কাহিনি ৪র্থ খণ্ড |trans-title=Japan Kahini, vol. 4 |url=https://www.rokomari.com/book/157653 |access-date=10 December 2026 |website=Rokomari |language=bn}}</ref> Selections for children and teenagers have also been published.
+{| class="wikitable"
+!Volume
+!Publisher
+!Year
+!ISBN
+|-
+|''Japan Kahini'', vol. 1
+|Oitijjhya
+|2015
+|
+|-
+|''Japan Kahini'', vol. 2
+|Oitijjhya
+|2016
+|978-984-776-262-3
+|-
+|''Japan Kahini'', vol. 3
+|Oitijjhya
+|2017
+|
+|-
+|''Japan Kahini'', vol. 4
+|Oitijjhya
+|2018
+|
+|-
+|''Japan Kahini'', vol. 5
+|Oitijjhya
+|2019
+|
+|-
+|''Japan Kahini'', vol. 6
+|Oitijjhya
+|2020
+|978-984-776-597-6
+|-
+|''Japan Kahini'', vol. 7
+|Oitijjhya
+|2021
+|978-984-776-690-4
+|-
+|''Japan Kahini'', vol. 8
+|Oitijjhya
+|2022
+|
+|-
+|''Japan Kahini'', vol. 9
+|Oitijjhya
+|2023
+|
+|-
+|''Japan Kahini'', vol. 10
+|Oitijjhya
+|2024
+|
+|}
+
+=== Other major books ===
+
+* {{cite book |title=BOPを変革する情報通信技術: バングラデシュの挑戦 |publisher=Shukosha |year=2009 |isbn=978-4-904213-06-3 |editor1=Ashir Ahmed |location=Fukuoka |trans-title=ICT Transforming the BOP: The Challenge of Bangladesh |editor2=Takuzo Osugi}}
+* ''グラミンのソーシャル・ビジネス 増補改訂版'' (''Grameen's Social Business'', enlarged revised edition), 2017.
+* {{cite book |title=Mobile Technologies for Delivering Healthcare in Remote, Rural or Developing Regions |publisher=IET |year=2020 |editor1=Pradeep Kumar Ray |editor2=Naoki Nakashima |editor3=Ashir Ahmed |editor4=Soong-Chul Ro |editor5=Yasuhiro Soshino}}
+
+== Views ==
+Ahmed's research centres on what he calls frugal technology: tools affordable and simple enough to meet social goals in unreached communities.<ref name="st" /> In talks he has argued that many deaths in developing countries come from a lack of correct information in the right place rather than a lack of money or technology. His example is childhood diarrhoea: in a survey he cites, 35 percent of mothers interviewed said they would withhold fluids from a child with diarrhoea, the opposite of what the child needs.<ref name="jf" />
+
+He treats the mobile phone as basic infrastructure in developing countries, on which services such as healthcare can be built, and he is an advocate of [[reverse innovation]], the idea that solutions proven in poor countries can later travel to rich ones. He cites the spread of the Grameen Bank model to the United States and Japan as an example.<ref name="jf" /> Speaking of PHC in 2026, he said the team had "combined advanced technology with an understanding of local culture".<ref name="nm2026" />
+
+== Awards ==
+
+* 2011 – Best Paper Award, International Association for Development of the Information Society<ref name="jglobal" />
+* 2013 – Social System Innovation Award, International Society for Telemedicine & eHealth<ref name="jglobal" />
+* 2019 – PTC Innovation Award, Pacific Telecommunications Council<ref name="stawards2">{{cite web |title=Awards |url=https://socialtech.ait.kyushu-u.ac.jp/awards/ |access-date=10 December 2026 |website=SocialTech Lab |publisher=Kyushu University}}</ref>
+* 2021 – Vision Hacker Award (SDG 3), ETIC with the [[Gates Foundation|Bill & Melinda Gates Foundation]]<ref name="kyu" />
+* 2021 – Ministry of Economy, Trade and Industry Award, 5th Value Design Contest<ref name="jglobal" />
+* 2022 – Abundance 360 Impact Award<ref name="kyu" />
+* 2022 – AEA Social Business Award, Asian Entrepreneurship Award, received by SocialTech Japan<ref name="aea">{{cite press release |title=OUI Inc., the Japanese Startup of a Smartphone-based Ophthalmic Diagnostic Medical Device, Wins First Prize at AEA2022 Innovation Awards |date=31 October 2022 |publisher=Asian Entrepreneurship Award Steering Committee, via Business Wire |url=https://www.businesswire.com/news/home/20221031005324/en/ |access-date=10 December 2026}}</ref><ref name="stawards">{{cite web |title=Awards and honors |url=https://app.socialtech.ait.kyushu-u.ac.jp/achievements/awards |access-date=10 December 2026 |website=SocialTech Lab |publisher=Kyushu University}}</ref>
+* 2024 – Social Business Division Award, 9th Japan Entrepreneur Award<ref name="kyu" /><ref name="stawards" />
+
+== Selected publications ==
+
+* {{cite journal |last1=Nohara |first1=Yasunobu |display-authors=etal |year=2015 |title=Health checkup and telemedical intervention program for preventive medicine in developing countries: verification study |journal=Journal of Medical Internet Research |volume=17 |issue=1 |pages=e2 |doi=10.2196/jmir.3705 |doi-access=free}}
+* {{cite journal |last1=Yokota |first1=Fumihiko |display-authors=etal |year=2018 |title=Lessons learned from co-design and co-production in a Portable Health Clinic research project in Jaipur District, India (2016–2018) |journal=Sustainability |volume=10 |issue=11 |pages=4148 |doi=10.3390/su10114148 |doi-access=free}}
+* {{cite journal |last1=Hossain |first1=Nazmul |last2=Yokota |first2=Fumihiko |last3=Sultana |first3=Nazneen |last4=Ahmed |first4=Ashir |year=2019 |title=Factors influencing rural end-users' acceptance of e-health in developing countries: a study on Portable Health Clinic in Bangladesh |journal=Telemedicine and e-Health |volume=25 |issue=3 |pages=221–229}}
+* {{cite journal |last1=Ahmed |first1=Ashir |display-authors=etal |year=2020 |title=Redesigning Portable Health Clinic platform as a remote healthcare system to tackle COVID-19 pandemic situation in unreached communities |journal=International Journal of Environmental Research and Public Health |volume=17 |issue=13 |pages=4709 |doi=10.3390/ijerph17134709 |doi-access=free}}
+* {{cite journal |year=2021 |title=Portable health clinic for sustainable care of mothers and newborns in rural Bangladesh |journal=Computer Methods and Programs in Biomedicine |volume=207 |pages=106156}}
+* {{cite journal |year=2024 |title=Concept of Micro Healthcare Entrepreneurship (MHE) to Facilitate Universal Health Coverage (UHC): Prospects and Challenges |journal=Sustainability |volume=16 |issue=6}}
+
+== References ==
+{{reflist}}
+
+== External links ==
+
+* [https://socialtech.ait.kyushu-u.ac.jp SocialTech Lab, Kyushu University]
+* [https://portablehealth.clinic Portable Health Clinic]
+* [https://nrid.nii.ac.jp/nrid/1000030457444 Ashir Ahmed in the KAKEN researcher database]
+* [https://kyushu-u.elsevierpure.com/en/persons/ashir-uddin-ahmed Publications list on Kyushu University Pure]
+
+{{DEFAULTSORT:Ahmed, Ashir}}

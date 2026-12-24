@@ -1,0 +1,124 @@
+{{AfC submission|d|ai|u=Rmiller47|ns=118|decliner=Sulfurboy|declinets=20261204190858|ts=20261204190257}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI assistant (Claude, by Anthropic) to locate and organize published sources, check each citation against its source, and prepare an initial draft and structure. I then revised the text myself. I led the S2RV project at Ford and have declared this conflict of interest on my user page.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Rmiller47|Rmiller47]] ([[User talk:Rmiller47|talk]]) 19:02, 4 December 2026 (UTC)}}
+
+----
+{{Short description|2003 Ford safety concept vehicle}}
+{{Draft topics|transportation|engineering}}
+{{AfC topic|stem}}
+
+'''Bold text'''
+
+{{Infobox automobile
+| name         = Ford S<sup>2</sup>RV
+| manufacturer = [[Ford Motor Company]]
+| aka          = Smart, Safe Research Vehicle
+| production   = 2003 (concept vehicle)
+| class        = [[Concept car]]
+| body_style   = 4-door [[sport utility vehicle|SUV]]
+| related      = [[Ford Explorer]]
+}}
+
+The '''Ford S<sup>2</sup>RV''' ('''Smart, Safe Research Vehicle''') is a [[concept car|concept vehicle]] built by [[Ford Motor Company]] in 2003 on the [[Ford Explorer]] sport utility vehicle. Ford built it to demonstrate how safety systems, voice command and control, vehicle electronics and the [[human–machine interface]] could be combined in one drivable vehicle.<ref name="trailerlife" /><ref name="ap-aanews" /> It brought together driver-warning and collision-avoidance features with [[telematics]], including a wireless proximity warning between vehicles and navigation that used traffic data from surrounding vehicles.<ref name="trailerlife" /><ref name="ford-pr" /> The driver interacted with these systems through voice control, a reconfigurable instrument display and reconfigurable switches.<ref name="fordauthority" /> ''[[Popular Science]]'' gave it the Grand Award in the Automotive Tech category of its 2003 "Best of What's New" awards.<ref name="popsci-pr" /><ref name="popsci-mag" />
+
+== Development ==
+The S<sup>2</sup>RV was designed and built by Ford Research and Advanced Engineering in [[Dearborn, Michigan]] and was unveiled at the company's centennial celebration in June 2003.<ref name="trailerlife" /> The project was led by Ron Miller, project leader for intelligent vehicle technologies at Ford Research and Advanced Engineering.<ref name="trailerlife" /><ref name="ap-aanews" /> An [[Associated Press]] report in July 2003 described the vehicle as a single 2002 Explorer fitted with at least six telematics and accident-avoidance systems.<ref name="ap-vindicator" />
+
+Ford presented the S<sup>2</sup>RV as a demonstration of technology and not as a production proposal, while saying that many of its features were expected to appear in later vehicles.<ref name="trailerlife" />
+
+== Features ==
+Ford grouped the vehicle's systems into "smart" features, covering telematics and convenience, and "safe" features, covering hazard detection and driver warning.<ref name="trailerlife" /> Voice control and touch screens were used to operate both groups.<ref name="trailerlife" />
+
+=== Smart features ===
+* Voice control of vehicle functions<ref name="trailerlife" /><ref name="popsci-mag" />
+* A reconfigurable instrument display, on which the driver could choose the gauges shown and their layout, colors and fonts<ref name="trailerlife" /><ref name="ford-pr" /><ref name="ford-film" />
+* Reconfigurable switches that the user could arrange to reach telematics and other functions<ref name="popsci-mag" /><ref name="ford-pr" /><ref name="ford-film" />
+* Hands-free telephone operation over [[Bluetooth]]<ref name="worktruck2004" /><ref name="fordauthority" />
+* Tire-pressure and tire-temperature monitoring<ref name="trailerlife" /><ref name="ap-detnews" />
+* A passive entry system<ref name="trailerlife" />
+* SmartNAV, a navigation function that recalculated the route when traffic congestion was detected ahead, using data from surrounding vehicles, and that could hold incoming phone calls when traffic conditions were demanding<ref name="trailerlife" />
+
+=== Safe features ===
+* Active [[Automotive night vision|night vision]], in which infrared laser light illuminated the road ahead and the image was shown on a [[head-up display]]<ref name="ford-pr" /><ref name="ford-report" /><ref name="fordauthority" />
+* Adaptive headlights that steered their beams into a turn<ref name="worktruck2004" /><ref name="fordauthority" />
+* TrafficView, cameras mounted in the side-view mirrors that gave the driver a view around large vehicles ahead, shown on a display in the instrument cluster<ref name="worktruck2004" /><ref name="ford-report" />
+* A stereo pair of cameras above the rear-view mirror that classified objects ahead, calculated their distance and judged whether they were on a collision path<ref name="popsci-mag" /><ref name="ap-aanews" /><ref name="ford-film" />
+* A rear-collision warning system that detected a vehicle closing from behind, alerted the driver and showed the rear view in the instrument cluster<ref name="blindspot2004" /><ref name="trailerlife" /><ref name="popsci-mag" /><ref name="ford-film" />
+* A backup aid, using a camera in the rear bumper to show low objects behind the vehicle while reversing<ref name="ford-film" />
+* A wireless proximity warning system between equipped vehicles, demonstrated at an intersection, where it warned the driver of a vehicle crossing ahead<ref name="trailerlife" /><ref name="ford-pr" /><ref name="ford-film" />
+* Motorized seat-belt tensioners that tightened the belts when a collision appeared imminent, accompanied by an audible warning<ref name="popsci-mag" /><ref name="ap-aanews" /><ref name="ford-pr" />
+
+In a demonstration described by the Associated Press, a camera near the rear-view mirror tracked a car ahead and displayed it on a dashboard monitor with a box drawn around it; as the gap closed, the box changed from green to red, the seat belts tightened and a synthesized voice gave a warning.<ref name="ap-aanews" />
+
+== Reception ==
+''Popular Science'' named the S<sup>2</sup>RV the Grand Award winner for Automotive Tech in its 16th annual "Best of What's New" list, published in the December 2003 issue, which recognized 100 innovations across 12 categories.<ref name="popsci-pr" /> The magazine described the vehicle as a showcase for car-safety innovations.<ref name="popsci-pr" />
+
+The vehicle and its collision-warning demonstration were covered by the Associated Press in a story carried by newspapers including ''[[The Ann Arbor News]]'' and ''[[The Detroit News]]'' in July and August 2003.<ref name="ap-aanews" /><ref name="ap-detnews" /> The recreational-vehicle magazine ''[[Trailer Life]]'' also profiled it.<ref name="trailerlife" />
+
+In October 2003 Jim Mateja of the ''[[Chicago Tribune]]'' reported on driving the vehicle, noting that its seat belts tightened abruptly as a warning, and quoted Miller as saying that each of the systems being tested was in Ford's product plans.<ref name="tribune2003" />
+
+On television, [[WFLD]] (Fox Chicago) devoted a segment of its 9 p.m. newscast to the vehicle, in which reporter Danielle Serino drove it and Miller demonstrated the seat-belt pretensioning, tire monitoring, TrafficView cameras, pre-crash warning display and adaptive headlights.<ref name="wfld2003" />
+
+A 2026 retrospective by the enthusiast site Ford Authority noted that most of the features shown on the S<sup>2</sup>RV have since become common on production vehicles.<ref name="fordauthority" />
+
+== Related patents ==
+
+Ford researchers who worked on the vehicle's systems were granted United States patents on technologies of the kinds it demonstrated, including:
+
+{| class="wikitable"
+! Feature area !! U.S. patent !! Title
+|-
+| rowspan="3" | View around a lead vehicle (TrafficView) || 6,250,766 || Vehicle image acquisition and display assembly
+|-
+| 6,357,883 || Vehicle image acquisition and display assembly
+|-
+| 6,559,761 || Display system for vehicle environment awareness
+|-
+| Night vision || 6,725,139 || Steerable night vision system
+|-
+| Adaptive headlights || 7,156,542 || Vehicle headlight system having digital beam-forming optics
+|-
+| Rear-collision warning || 6,831,572 || Rear collision warning system
+|-
+| rowspan="2" | Collision threat assessment and countermeasures || 6,442,484 || Method and apparatus for pre-crash threat assessment using spheroidal partitioning
+|-
+| 6,658,355 || Method and apparatus for activating a crash countermeasure
+|-
+| rowspan="2" | Wireless proximity warning || 6,707,378 || Inter-vehicle wireless communication and warning system
+|-
+| 6,813,561 || Relative positioning for vehicles using GPS enhanced with Bluetooth range finding
+|-
+| Voice control with collision warning || 7,188,012 || Adaptive voice control and vehicle collision warning and countermeasure system
+|}
+
+== See also ==
+* [[Ford Explorer]]
+* [[Advanced driver-assistance system]]
+* [[Collision avoidance system]]
+* [[Telematics]]
+
+== References ==
+{{Reflist|refs=
+<ref name="ford-report">{{cite report |title=Ford Motor Company Corporate Citizenship Report |publisher=Ford Motor Company |page=41 |url=https://www.aeca.es/old/comisiones/rsc/biblioteca_memorias_rsc/memorias_empresariales/ford.pdf#page=43}}</ref>
+<ref name="ap-vindicator">{{cite news |last=Porretto |first=John |title=High-tech devices alert drivers to avoid accidents, other danger |work=The Vindicator |agency=Associated Press |date=July 27, 2003 |url=https://vindyarchives.com/news/2003/jul/27/high-tech-devices-alert-drivers-to-avoid/}}</ref>
+<ref name="worktruck2004">{{cite news |title=New Technology Helps Prevent Accidents Caused by Blind Spots |work=Work Truck |date=March 29, 2004 |url=https://www.worktruckonline.com/news/new-technology-helps-prevent-accidents-caused-by-blind-spots}}</ref>
+<ref name="blindspot2004">{{cite news |title=Don't look now, but the blind spot might get some glasses |work=Los Angeles Times |agency=Chicago Tribune |date=March 17, 2004 |url=https://www.latimes.com/archives/la-xpm-2004-mar-17-hy-blind17-story.html}}</ref>
+<ref name="popsci-pr">{{cite press release |title=Popular Science Names Top Tech Innovations of 2003; 12 Grand Award Winners Lead the Pack in the Best of What's New Awards |publisher=Popular Science |date=November 6, 2003 |url=https://www.theautochannel.com/news/2003/11/06/172312.html |via=The Auto Channel}}</ref>
+<ref name="popsci-mag">{{cite magazine |title=Best of What's New 2003: Ford S2RV |magazine=Popular Science |date=December 2003}}</ref>
+<ref name="ap-aanews">{{cite news |last=Porretto |first=John |title=Smart cars can sense danger |work=The Ann Arbor News |agency=Associated Press |date=July 31, 2003}}</ref>
+<ref name="ap-detnews">{{cite news |last=Porretto |first=John |title='Smart' vehicles warn drivers of danger |work=The Detroit News |agency=Associated Press |date=August 6, 2003}}</ref>
+<ref name="trailerlife">{{cite magazine |last=Martinez |first=Jake |title=Ford's S2RV Concept Vehicle Is Smart, Safe |magazine=Trailer Life |date=c. 2003 |url=https://rv.com/archive/fords-s2rv-concept-vehicle-is-smart-safe/}}</ref>
+<ref name="ford-pr">{{cite press release |title=S2RV – Ford Smart Safe Research Vehicle: The Latest in Telematics and Accident Avoidance |publisher=Ford Motor Company |date=July 21, 2003 |url=https://www.ford-trucks.com/articles/07-21-2003-s2rv-ford-smart-safe-research-vehicle-the-latest-in-telematics-and-accident-avoidance/ |via=Ford-Trucks.com}}</ref>
+<ref name="ford-film">{{cite AV media |title=Ford S2RV Research Vehicle 2003 |medium=Technology research film |publisher=Ford Motor Company |date=2003 |url=https://www.youtube.com/watch?v=glCeU082VdM |via=King Rose Archives}}</ref>
+<ref name="tribune2003">{{cite news |last=Mateja |first=Jim |title=Ford concept comes with bit of tough love |newspaper=Chicago Tribune |date=October 30, 2003 |url=https://www.chicagotribune.com/2003/10/30/ford-concept-comes-with-bit-of-tough-love/}}</ref>
+<ref name="wfld2003">{{cite AV media |people=Serino, Danielle (reporter) |title=The Bottom Line: Playing It Safe |medium=Television news segment |publisher=WFLD (Fox Chicago) |location=Chicago |date=October 2003}}</ref>
+<ref name="fordauthority">{{cite web |title=Ford Explorer Concept Vehicle Feature Safety Tech We Now Take For Granted |website=Ford Authority |last=Purcell |first=Alexandra |date=September 26, 2026 |url=https://fordauthority.com/2026/09/ford-explorer-concept-vehicle-feature-safety-tech-we-now-take-for-granted/}}</ref>
+}}
+
+== External links ==
+* [https://www.youtube.com/watch?v=glCeU082VdM ''Ford S2RV Research Vehicle 2003''], an 11-minute Ford Motor Company technology research film, posted by King Rose Archives
+
+{{Ford Motor Company}}
+[[:Category:Ford concept vehicles]]
+[[:Category:Ford Explorer]]
+[[:Category:Cars introduced in 2003]]

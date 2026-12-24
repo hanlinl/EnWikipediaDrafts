@@ -1,0 +1,71 @@
+{{AfC submission|d|ns|u=Bhatakeed|ns=118|reviewer=FlammablePizza|reviewts=20261117155131|decliner=FlammablePizza|declinets=20261117155347|reason2=adv|ts=20261117150149}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://chatgpt.com/share/e/6afc6c54-4aa8-83ec-90e9-04b5b21de47a</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Bhatakeed|Bhatakeed]] ([[User talk:Bhatakeed|talk]]) 15:01, 17 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Bhatakeed|Bhatakeed]] ([[User talk:Bhatakeed|talk]]) 14:58, 17 November 2026 (UTC)}}
+
+----
+
+{{Short description|Kashmiri-language writing application}}
+{{Draft topics|media|stem}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+= Koshur Editor =
+'''Koshur Editor''' is a digital writing application developed by '''Akeed Hussain Bhat''' to facilitate writing, editing, and creating content in the Kashmiri language. The application is designed for Kashmiri-speaking users, including poets, writers, students, teachers, researchers, and educational institutions.
+
+The application supports Kashmiri text creation using the Perso-Arabic script and provides tools intended to make digital writing in Kashmiri more accessible across different devices.
+
+== Background and development ==
+Koshur Editor was developed by Akeed Hussain Bhat as an independent software project to address challenges associated with writing and creating digital content in the Kashmiri language.
+
+Although Kashmiri has a longstanding literary tradition, dedicated digital writing tools for the language have historically been less widely available than those for many other languages.
+
+The application aims to facilitate the creation, editing, and preservation of Kashmiri-language written material through digital technology.
+
+== Features ==
+
+=== Kashmiri text editing ===
+Koshur Editor enables users to write, edit, and format text in Kashmiri using the Perso-Arabic script. It is intended for literary, educational, and general writing purposes.
+
+=== Speech-to-text and translation ===
+The application incorporates speech-to-text and language translation features using technologies developed by '''AI4Bharat''', a research initiative at the Indian Institute of Technology Madras (IIT Madras).
+
+=== Text-to-speech ===
+Koshur Editor includes an independently developed text-to-speech feature that converts written Kashmiri text into spoken audio.
+
+=== Gulmarg Nastaleeq font ===
+The application supports the Gulmarg Nastaleeq font, providing a typographic style suited to Kashmiri writing in the Perso-Arabic script.
+
+=== Cross-platform availability ===
+Koshur Editor is available for Android, iOS, Windows, and macOS, allowing users to create and edit Kashmiri-language content on mobile devices and computers.
+
+== Educational and literary applications ==
+Koshur Editor is intended for literary, educational, and general communication activities.
+
+Poets and writers can use the application to prepare literary compositions, while students and teachers can use it for Kashmiri-language educational material, assignments, and other written content.
+
+The application also provides a digital writing environment for individuals and institutions involved in Kashmiri-language documentation and literary activities.
+
+== Digital language preservation ==
+Koshur Editor was developed with the objective of facilitating the use of Kashmiri in digital environments and supporting the creation of Kashmiri-language written material.
+
+The application is intended to support the continued use of Kashmiri in literature, education, and digital communication.
+
+== See also ==
+
+* Kashmiri language
+* Kashmiri literature
+* Nastaliq
+* Language technology
+* Speech recognition
+* Text-to-speech
+
+== External links ==
+
+* Koshur Editor – Official website https://koshureditor.com
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

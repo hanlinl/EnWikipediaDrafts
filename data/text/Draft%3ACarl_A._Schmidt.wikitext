@@ -1,0 +1,67 @@
+{{Short description|American planetary scientist (born 1981)}}
+{{Infobox scientist
+| name              = Carl A. Schmidt
+| birth_date        = {{birth year and age|1981}}
+| field             = [[Planetary science]]
+| education         = [[University of Colorado]] (BA)<br />[[Boston University]] (MA, PhD)
+| workplaces        = [[Boston University]]<br />[[Queen's University Belfast]]
+| known_for         = Planetary exospheres; [[2026 SpaceX lunar impact|VLT observations of the 2026 lunar impact]]
+}}
+
+'''Carl A. Schmidt''' (born 1981)<ref name="WGSBN"/> is an American [[planetary science|planetary scientist]] who studies [[exosphere]]s, the extremely thin atmospheres of bodies such as [[Mercury (planet)|Mercury]], the [[Moon]] and the [[Galilean moons]] of [[Jupiter]]. He is a research assistant professor of astronomy at [[Boston University]]<ref name="BUprofile" /> and is also affiliated with [[Queen's University Belfast]].<ref name="SkyTel" /> In August 2026 he led the [[Very Large Telescope]] observations that detected gas released when a [[Falcon 9]] rocket stage [[2026 SpaceX lunar impact|struck the Moon]].<ref name="CNN" />
+
+== Education ==
+Schmidt earned his B.A. at [[University of Colorado]] in 2005, his M.A. at [[Boston University]] in 2008 and his Ph.D. at [[Boston University]] in 2013. He was a post-doc at the [[University of Virginia]] and [[CNRS]]/LATMOS, where he maintains a joint appointment.<ref>{{Cite web |url=https://www.bu.edu/csp/profiles/carl-schmidt/ |title=Carl Schmidt |publisher=bu.edu |accessdate=December 23, 2026}}</ref>
+
+== Research ==
+=== Mercury and the Moon ===
+As a graduate student, Schmidt worked on observations of the long tail of sodium atoms that escapes from Mercury, made with a Boston University telescope at [[McDonald Observatory]] in Texas.<ref name="Schmidt2009"/><ref name="SpaceNews2010"/> In 2010 he presented a comparison of these observations with images of a tail-like feature recorded by the two [[STEREO]] spacecraft.<ref name="Boyle2010"/><ref name="ScienceDaily2010" /> He later modelled the rate at which sodium escapes from the planet.<ref name="Escape2012" />
+ 
+Schmidt is science lead for the Rapid Imaging Planetary Spectrograph, an instrument developed at the Center for Space Physics.<ref name="CSPinstruments" /> In 2020 he was lead author of a paper reporting his observations of Mercury's sodium in twilight.<ref name="RIPS2020" /> He was also a co-author of a long-term study of the Moon's sodium tail, published in 2021.<ref name="MoonTail" />
+ 
+=== Moons of Jupiter ===
+In 2023, Schmidt was lead author of one of two companion papers on visible-light [[aurora]]e on Jupiter's four largest moons. His paper dealt with [[Io (moon)|Io]]; the other, led by [[Katherine de Kleer]] of the [[California Institute of Technology]], covered [[Europa (moon)|Europa]], [[Ganymede (moon)|Ganymede]] and [[Callisto (moon)|Callisto]].<ref name="SpaceDaily" /><ref name="Io2023" /> The Io study found that sodium emission fades in Jupiter's shadow alongside sulfur dioxide changes, while oxygen emission does not.<ref name="AASNova" />
+ 
+Schmidt was a co-author of a 2026 study, led by Boston University graduate student Emma Lovett, which found that the sodium around Europa stays nearly constant even when volcanic activity on Io increases. The authors concluded that the sodium most likely comes from Europa's [[Europa (moon)#Subsurface ocean|subsurface ocean]].<ref name="SkyTel" /><ref name="UniverseToday" />
+ 
+=== 2026 rocket impact on the Moon ===
+{{Main|2026 SpaceX lunar impact}}
+On 5 August 2026 the spent upper stage of a Falcon 9 rocket struck the Moon near [[Einstein (crater)|Einstein crater]]. Schmidt led observations with the Very Large Telescope in Chile,<ref name="CNN" /> which recorded sodium and lithium in a plume tens of kilometres in size for five to ten minutes after the impact.<ref name="Globe" /> The collision itself was not seen, and Schmidt told the [[Associated Press]] that he was "100% certain" the observations showed signs of it.<ref name="AP" /> [[Los Alamos National Laboratory]] cited the observations as confirmation that the impact had occurred.<ref name="LANL" />
+ 
+== Selected publications ==
+* {{cite journal |last1=Schmidt |first1=Carl A. |last2=Wilson |first2=Jody K. |last3=Baumgardner |first3=Jeffrey |last4=Mendillo |first4=Michael |year=2010 |title=Orbital effects on Mercury's escaping sodium exosphere |journal=Icarus |volume=207 |issue=1 |pages=9–16 |doi=10.1016/j.icarus.2009.10.017 |bibcode=2010Icar..207....9S }}
+* {{cite journal |last=Schmidt |first=Carl A. |year=2013 |title=Monte Carlo modeling of north-south asymmetries in Mercury's sodium exosphere |journal=Journal of Geophysical Research: Space Physics |volume=118 |issue=7 |pages=4564–4571 |doi=10.1002/jgra.50396 |bibcode=2013JGRA..118.4564S }}
+* {{cite journal |last=Schmidt |first=Carl A. |year=2022 |title=Doppler-Shifted Alkali D Absorption as Indirect Evidence for Exomoons |journal=Frontiers in Astronomy and Space Sciences |volume=9 |article-number=801873 |doi=10.3389/fspas.2022.801873 |doi-access=free |arxiv=2202.13815 |bibcode=2022FrASS...901873S }}
+* {{cite journal |last1=Schmidt |first1=Carl |display-authors=etal |year=2023 |title=Io's Optical Aurorae in Jupiter's Shadow |journal=The Planetary Science Journal |volume=4 |issue=2 |article-number=36 |doi=10.3847/PSJ/ac85b0 |doi-access=free |arxiv=2302.10849 |bibcode=2023PSJ.....4...36S }}
+
+== References ==
+
+{{reflist|refs=
+<ref name="WGSBN">{{cite web |title=WGSBN Bulletin, Vol. 6, #10 |url=https://www.wgsbn-iau.org/files/Bulletins/V006/WGSBNBull_V006_010.pdf |publisher=Working Group for Small Bodies Nomenclature |date=6 July 2026 |access-date=24 December 2026}}</ref><ref name="BUprofile">{{cite web |title=Carl Schmidt |url=https://www.bu.edu/hic/profile/carl-schmidt |publisher=Boston University |access-date=23 December 2026}}</ref><ref name="Schmidt2009">{{cite journal |last1=Schmidt |first1=Carl A. |last2=Wilson |first2=Jody K. |last3=Baumgardner |first3=Jeffrey |last4=Mendillo |first4=Michael |date=2010 |title=Orbital effects on Mercury's escaping sodium exosphere |journal=Icarus |volume=207 |issue=1 |pages=9–16 |doi=10.1016/j.icarus.2009.10.017 |url=https://ntrs.nasa.gov/citations/20100037201 |access-date=24 December 2026}}</ref><ref name="SpaceNews2010">{{cite news |author=SpaceRef |title=Mercury's Comet-like Tail Spotted by Solar Satellites |work=SpaceNews |date=23 September 2010 |url=https://spacenews.com/mercurys-comet-like-tail-spotted-by-solar-satellites/ |access-date=24 December 2026}}</ref>
+<ref name="Boyle2010">{{cite news |last=Boyle |first=Alan |title=Probe spots Mercury's curious tail |work=NBC News |date=23 September 2010 |url=https://www.nbcnews.com/science/cosmic-log/probe-spots-mercurys-curious-tail-flna6c10403681|access-date=24 December 2026}}</ref><ref name="ScienceDaily2010">{{cite web |title=Mercury's comet-like appearance spotted by satellites looking at the Sun |url=https://www.sciencedaily.com/releases/2010/09/100922081748.htm |website=ScienceDaily |date=September 2010 |access-date=23 December 2026}}</ref>
+<ref name="Escape2012">{{cite journal |last1=Schmidt |first1=Carl A. |last2=Baumgardner |first2=Jeffrey |last3=Mendillo |first3=Michael |last4=Wilson |first4=Jody K. |year=2012 |title=Escape rates and variability constraints for high-energy sodium sources at Mercury |journal=Journal of Geophysical Research: Space Physics |volume=117 |issue=A3 |article-number=2011JA017217 |doi=10.1029/2011JA017217 |bibcode=2012JGRA..117.3301S }}</ref>
+<ref name="CSPinstruments">{{cite web |title=Instrumentation |url=https://www.bu.edu/csp/research-in-the-csp/instrumentation/ |publisher=Boston University Center for Space Physics |access-date=23 December 2026}}</ref>
+<ref name="RIPS2020">{{cite journal |last1=Schmidt |first1=Carl A. |last2=Baumgardner |first2=Jeffrey |last3=Moore |first3=Luke |last4=Bida |first4=Thomas A. |last5=Swindle |first5=Ryan |last6=Lierle |first6=Patrick |year=2020 |title=The Rapid Imaging Planetary Spectrograph: Observations of Mercury's Sodium Exosphere in Twilight |journal=The Planetary Science Journal |volume=1 |issue=1 |article-number=4 |doi=10.3847/PSJ/ab76c9 |doi-access=free |bibcode=2020PSJ.....1....4S }}</ref>
+<ref name="MoonTail">{{cite journal |last1=Baumgardner |first1=Jeffrey |last2=Luettgen |first2=Sarah |last3=Schmidt |first3=Carl |display-authors=etal |year=2021 |title=Long-Term Observations and Physical Processes in the Moon's Extended Sodium Tail |journal=Journal of Geophysical Research: Planets |volume=126 |issue=3 |article-number=e2020JE006671 |doi=10.1029/2020JE006671 |bibcode=2021JGRE..12606671B }}</ref>
+<ref name="SpaceDaily">{{cite news |title=New aurorae detected on Jupiter's four largest moons |url=https://spacedaily.com/new-aurorae-detected-on-jupiters-four-largest-moons-999/ |work=SpaceDaily |date=10 February 2023 |access-date=23 December 2026}}</ref>
+<ref name="Io2023">{{cite journal |last1=Schmidt |first1=Carl |display-authors=etal |year=2023 |title=Io's Optical Aurorae in Jupiter's Shadow |journal=The Planetary Science Journal |volume=4 |issue=2 |article-number=36 |doi=10.3847/PSJ/ac85b0 |doi-access=free |arxiv=2302.10849 |bibcode=2023PSJ.....4...36S }}</ref>
+<ref name="AASNova">{{cite web |last=Lefever |first=Roel |title=Pizza Aurorae: Northern (and/or Southern) Lights on Io |url=https://aasnova.org/2023/07/25/pizza-aurorae-northern-and-or-southern-lights-on-io/ |website=AAS Nova |date=25 July 2023 |access-date=23 December 2026}}</ref>
+<ref name="SkyTel">{{cite magazine |last=Barbuzano |first=Javier |title=Sodium Vapor Around Europa Hints at Its Ocean |url=https://skyandtelescope.org/astronomy-news/sodium-vapor-around-europa-hints-at-its-ocean/ |magazine=Sky & Telescope |date=24 November 2026 |access-date=23 December 2026}}</ref>
+<ref name="UniverseToday">{{cite web |last=Williams |first=Matthew |title=New Research Reveals Europa's Sodium Cloud Originated from its Interior Ocean |url=https://www.universetoday.com/articles/new-research-reveals-europas-sodium-cloud-originated-from-its-interior-ocean |website=Universe Today |date=23 November 2026 |access-date=23 December 2026}}</ref>
+<ref name="CNN">{{cite news |last=Strickland |first=Ashley |title=A SpaceX rocket collided with the moon. Here's what to know |url=https://www.cnn.com/2026/08/04/science/spacex-rocket-moon-impact |work=CNN |date=6 August 2026 |access-date=23 December 2026}}</ref>
+<ref name="Globe">{{cite news |title=If a rocket stage crashes into the moon and no one sees it, did it really crash? |url=https://www.bostonglobe.com/2026/08/05/nation/4-ton-spacex-rocket-stage-hit-moon-almost-no-one-saw-it/ |work=The Boston Globe |date=5 August 2026 |access-date=23 December 2026}}</ref>
+<ref name="AP">{{cite news |last=Dunn |first=Marcia |title=Scientists are certain a wayward SpaceX rocket slammed into the moon as predicted |url=https://abc7.com/post/scientists-are-certain-wayward-spacex-rocket-slammed-moon-predicted/19631910/ |agency=Associated Press |work=ABC7 |date=5 August 2026 |access-date=23 December 2026}}</ref>
+<ref name="LANL">{{cite press release |title=Monitoring a lunar impact in real time |url=https://www.lanl.gov/media/news/0805-lunar-impact |publisher=Los Alamos National Laboratory |date=5 August 2026 |access-date=23 December 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://carlschmidt.science/}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Schmidt, Carl A.}}
+[[Category:Living people]]
+[[Category:1981 births]]
+[[Category:21st-century American physicists]]
+[[Category:Boston University alumni]]
+[[Category:University of Colorado alumni]]

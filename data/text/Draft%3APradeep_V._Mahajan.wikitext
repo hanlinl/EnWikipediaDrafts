@@ -1,0 +1,67 @@
+{{AfC submission|d|ai|u=Somesh at VSP|ns=118|decliner=Sulfurboy|declinets=20261207184945|ts=20261207171656}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Somesh at VSP|ns=118|decliner=S0091|declinets=20261207160902|small=yes|ts=20261207150952}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=As already advised this needs to be re-written from scratch. We do not allow submissions that are just rephrased LLM generations. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 18:49, 7 December 2026 (UTC)}}
+
+{{AfC comment|1=This will need to be rewritten without AI assistance.  [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 16:09, 7 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The draft text was written with Claude (Anthropic's AI assistant), working from news articles and other sources that I collected. I then reviewed it, and every statement is cited to the listed references. The chat transcript contains private client information, so I have not shared it.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Somesh at VSP|Somesh at VSP]] ([[User talk:Somesh at VSP|talk]]) 15:09, 7 December 2026 (UTC)}}
+
+----
+{{Short description|Indian surgeon and regenerative medicine practitioner}}
+{{Draft topics|biography|south-asia|stem}}
+{{AfC topic|blp}}
+
+{{Use dmy dates|date=December 2026}}
+{{Use Indian English|date=December 2026}}
+{{Infobox medical person
+| name          = Pradeep V. Mahajan
+| image         = Pradeep V. Mahajan.jpg
+| caption       = Mahajan in 2026
+| birth_date    = c. 1960
+| birth_place   =
+| education     = Marathwada University (MS, General Surgery)<br>University of Vienna (Diploma, Urology)
+| profession    = Surgeon
+| field         = [[Regenerative medicine]]
+| work_institutions = StemRx Hospital & Research Centre, Navi Mumbai
+| known_for     = Cell-based therapy
+| awards        = Voice of Media Maharashtra Bhushan Award (2023)
+}}
+
+'''Pradeep Mahajan''' (also published as '''Pradeep V. Mahajan''') is an Indian surgeon and [[regenerative medicine]] practitioner based in [[Navi Mumbai]]. He is the founder, chairman, and managing director of StemRx Bioscience Solutions and StemRx Hospital & Research Centre.<ref name="ians2024">{{cite news |title=Scientist Pradeep Mahajan's stem-cell research earns him 'Maharashtra Bhushan Award' |agency=[[Indo-Asian News Service|IANS]] |date=1 March 2024 |url=https://www.lokmattimes.com/national/scientist-pradeep-mahajans-stem-cell-research-earns-him-maharashtra-bhushan-award/ |work=[[Lokmat Times]]}}</ref>
+
+== Education ==
+Pradeep Mahajan earned his MS in general surgery from [[Marathwada University]] and completed a diploma in urology at the [[University of Vienna]] in Austria.<ref name="emed">{{cite web |title=Speaker profile: Pradeep Mahajan |url=https://www.emedevents.com/speaker-profile/pradeep-mahajan |website=eMedEvents}}</ref>
+
+== Career ==
+Pradeep Mahajan has been involved with the Stem Cell Society of India (SCSI), where he served as joint secretary<ref name="emed" /> and was also listed as treasurer during the society's 3rd annual national conference in June 2016.<ref name="bs_jun2016">{{cite news |title=New policies can help India excel in stem cell therapy |newspaper=[[Business Standard]] |agency=[[Indo-Asian News Service|IANS]] |date=18 June 2016 |url=https://www.business-standard.com/article/news-ians/new-policies-can-help-india-excel-in-stem-cell-therapy-116061800574_1.html}}</ref> He was additionally on the editorial board as an associate editor for the society's publication, the ''Indian Journal of Stem Cell Therapy''.<ref name="ijsct_ed">{{cite journal |title=Editorial board |journal=Indian Journal of Stem Cell Therapy |volume=2 |issue=1 |publisher=Stem Cell Society (India) |date=April 2016}}</ref>
+
+On 19 April 2016, he appeared on the [[Zee 24 Taas]] health programme ''Hello Doctor'' to talk about [[cerebral palsy]].<ref name="zee24">{{cite episode |title=Hello Doctor: Dr Pradeep Mahajan on Cerebral Palsy |network=[[Zee 24 Taas]] |date=19 April 2016}}</ref> At the International Conference on Regenerative Medicine and Stem Cells in November 2016, Pradeep Mahajan called on regulators, universities, industry, and researchers to work together on setting national standards for [[mesenchymal stem cell]] treatments.<ref name="bs_nov2016">{{cite news |title='Need to increase pace of research in regenerative medicine' |newspaper=[[Business Standard]] |agency=[[Indo-Asian News Service|IANS]] |date=26 November 2016 |url=https://www.business-standard.com/amp/article/news-ians/need-to-increase-pace-of-research-in-regenerative-medicine-116112600799_1.html}}</ref> In 2017, he spoke with ''ETHealthworld'' in two interviews about cell-based therapy in India and its potential to reduce treatment costs.<ref name="et2017_1">{{cite news |title=Cell based therapy is gaining momentum: Dr Pradeep V Mahajan |work=[[The Economic Times|ETHealthworld]] |year=2017 |url=https://health.economictimes.indiatimes.com/news/industry/cell-based-therapy-is-gaining-momentum-dr-pradeep-v-mahajan/60229606}}</ref><ref name="et2017_2">{{cite news |title=Cell technologies can reduce the cost by one tenth of the conventional medicine: Dr Pradeep Mahajan |work=[[The Economic Times|ETHealthworld]] |date=12 September 2017 |url=https://health.economictimes.indiatimes.com/news/industry/cell-technologies-can-reduce-the-cost-by-one-tenth-of-the-conventional-medicine-dr-paradeep-maharjan/60455983}}</ref>
+
+In 2021, the [[Maharashtra University of Health Sciences]] (MUHS), Nashik, approved a two-year research-based fellowship course in regenerative medicine and stem cell therapy at Pradeep Mahajan's hospital in Navi Mumbai.<ref name="biospec_muhs">{{cite news |title=MUHS, Nashik to conduct fellowship course in regenerative medicine |work=BioSpectrum India |date=3 August 2021 |url=https://biospectrumindia.com/article/pdf/19291}}</ref>
+
+During the [[COVID-19 pandemic in India]], Pradeep Mahajan offered an outpatient treatment for COVID-19 and post-COVID patients using an inhaled mist of stem cells and freeze-dried platelets. His work on this treatment was reported by IANS in 2021 and 2024.<ref name="tribune2021">{{cite news |title=Maha scientist's 'stem-cell' remedy kills Covid naturally |newspaper=[[The Tribune (Chandigarh)|The Tribune]] |agency=[[Indo-Asian News Service|IANS]] |year=2021 |url=https://www.tribuneindia.com/news/schools/maha-scientists-stem-cell-remedy-kills-covid-naturally-250804}}</ref><ref name="ians2024" />
+
+In 2022, the government of the [[Kurdistan Region]] invited Pradeep Mahajan to [[Erbil]] to advise on rehabilitation care for wounded [[Peshmerga]] veterans. At a meeting with Ministry of Peshmerga officials and the Indian Consul General, he outlined care plans combining cell-based therapy, [[artificial intelligence]], and [[bionics|bionic devices]].<ref name="deccan2022">{{cite news |title=Renowned Mumbai doctor plans stem cell therapy for wounded Kurdish soldiers |newspaper=[[Deccan Herald]] |agency=[[Indo-Asian News Service|IANS]] |date=September 2022 |url=https://www.deccanherald.com/science-and-environment/renowned-mumbai-doctor-plans-stem-cell-therapy-for-wounded-kurdish-soldiers-1142030.html}}</ref>
+
+== Awards ==
+* 2021 – Received the European Global Health & Pharma Award from the UK-based healthcare publication Global Health & Pharma.<ref name="ghp2021">{{cite news |title=Dr Pradeep Mahajan of StemRx conferred with European Global Health & Pharma Award |work=BioSpectrum India |date=21 June 2021 |url=https://biospectrumindia.com/news/16/18973/dr-pradeep-mahajan-of-stemrx-conferred-with-european-global-health-pharma-award.html}}</ref>
+* 2023 – Received the Maharashtra Bhushan Award from the journalists' organisation Voice of Media (presented in 2024) for his work in regenerative medicine.<ref name="ians2024" /><ref name="bs2024">{{cite news |title=Dr Pradeep Mahajan receives Maharashtra Bhushan Award 2024 for work in Regenerative Medicine |work=BioSpectrum India |date=27 February 2024 |url=https://www.biospectrumindia.com/news/66/24277/dr-pradeep-mahajan-receives-maharashtra-bhushan-award-2024-for-work-in-regenerative-medicine.html}}</ref><ref name="kp2024">{{cite news |title=महाराष्ट्र भूषण पुरस्कार जाहीर: विजयकुमार यादव, डॉ. प्रदीप महाजन, धर्मवीर भारती, राणा सूर्यवंशी, राहुल पापळ यांचा समावेश |trans-title=Maharashtra Bhushan awards announced |work=Kushal Prashasak |date=February 2024 |page=4 |language=mr}}</ref>
+
+== Selected publications ==
+* {{cite journal |last1=Mahajan |first1=Pradeep V. |last2=Mishra |first2=Prabhu |last3=Bandre |first3=Anurag |last4=Subramanian |first4=Swetha |last5=Menon |first5=Manu |last6=Desai |first6=Neetin |date=April 2016 |title=A novel cell based treatment for avascular necrosis of femoral head – a case report |journal=Indian Journal of Stem Cell Therapy |volume=2 |issue=1 |pages=21–24}}
+* {{cite journal |last1=Mahajan |first1=Pradeep V. |last2=Subramanian |first2=Swetha |last3=Danke |first3=Amit |last4=Kumar |first4=Anand |date=30 August 2016 |title=Neurogenic Bladder Repair Using Autologous Mesenchymal Stem Cells |journal=Case Reports in Urology |publisher=Hindawi |volume=2016 |article-number=2539320 |doi=10.1155/2016/2539320 |doi-access=free |pmc=5021461 |pmid=27656308}}
+* {{cite journal |last1=Mahajan |first1=Pradeep V. |last2=Subramanian |first2=Swetha |last3=Parab |first3=Siddhesh C. |last4=Mahajan |first4=Sanskruti |date=25 June 2021 |title=Autologous Minimally Invasive Cell-Based Therapy for Meniscal and Anterior Cruciate Ligament Regeneration |journal=Case Reports in Orthopedics |publisher=Hindawi |volume=2021 |article-number=6614232 |doi=10.1155/2021/6614232 |doi-access=free |pmc=8253646 |pmid=34258092}}
+
+== References ==
+{{reflist}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Mahajan, Pradeep V.}}
+[[:Category:Living people]]
+[[:Category:Indian surgeons]]
+[[:Category:Medical doctors from Mumbai]]
+[[:Category:People from Navi Mumbai]]
+[[:Category:Marathwada University alumni]]
+[[:Category:University of Vienna alumni]]

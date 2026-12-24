@@ -1,0 +1,38 @@
+{{AfC submission|d|ai|u=Tangcaiyin2|ns=118|decliner=Kisseran|declinets=20261125173300|reason2=nn|ts=20261125154843}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Openai  to translate from Chinese</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Tangcaiyin2|Tangcaiyin2]] ([[User talk:Tangcaiyin2|talk]]) 15:48, 25 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I am a member of the CoralDB development team and a co-author of the paper describing the database. I disclose this relationship as a conflict of interest and am submitting this draft through Articles for Creation for independent review. <!--Comment automatically added by the Article Wizard--> [[User:Tangcaiyin2|Tangcaiyin2]] ([[User talk:Tangcaiyin2|talk]]) 15:39, 25 November 2026 (UTC)}}
+
+----
+
+{{Short description|multi-omics database for stony corals}}
+{{Draft topics|stem}}
+{{AfC topic|stem}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''CoralDB''' is an integrated functional and evolutionary multi-omics database for [[Scleractinia|stony corals]]. It brings together molecular, taxonomic and phenotypic information on corals and their associated organisms, with facilities for searching, downloading and analysing data.<ref name="Tang2026">Tang, C., Chen, X., Han, W., et al. (2026). "CoralDB: a comprehensive functional and evolutionary multi-omics database for stony corals". ''Nucleic Acids Research'', gkag1210. [https://doi.org/10.1093/nar/gkag1210 https://doi.org/10.1093/nar/gkag1210].</ref><ref name="CoralDBWebsite">CoralDB database website: [https://www.coraldb.net https://www.coraldb.net].</ref>
+
+== Development and publication ==
+CoralDB was developed by researchers at the [[SANYA Oceanographic Laboratory, Ocean University of China,]] and collaborating institutions. A paper describing the database's development, resources and analytical functions, titled "CoralDB: a comprehensive functional and evolutionary multi-omics database for stony corals", was published online in ''[[Nucleic Acids Research]]'' on 19 November 2026.<ref name="Tang2026" />
+
+== Data resources ==
+The database's initial description in 2026 reported taxonomic records for 1,727 stony coral species. Molecular data were available for 414 species, representing all families within Scleractinia.<ref name="Tang2026" />
+
+Genomic resources include assemblies, gene families, searchable gene records, BUSCO genes, functional annotations, transposable elements, transcription factor classifications and genes of unknown function, referred to as "dark genes". The bulk transcriptome collection contains 14,672 RNA-seq datasets from 170 species. Public single-cell transcriptomic data from seven species are organised into nine interactive cell atlases comprising 136,967 cells.<ref name="Tang2026" />
+
+Other modules contain proteomic datasets and analysis results, DNA methylation and miRNA-seq data, and metabolomic records. Natural products and biosynthetic gene clusters are also included.<ref name="Tang2026" />
+
+Resources concerning the coral [[holobiont]] include 1,004 metagenomic datasets and 12 reference genomes of symbiotic dinoflagellates, alongside information on symbiont composition, microbial abundance, ITS2 sequences and primers for symbiont detection. The database also contains 1,312 skeletal trait records and 128 germplasm resources. An [[application programming interface]] (API) provides programmatic access to downloadable data.<ref name="Tang2026" />
+
+== Main features ==
+CoralDB offers search interfaces, interactive visualisation and online analysis tools. Its JBrowse genome browser displays multiple omics datasets against shared reference genome coordinates, enabling users to examine gene structures alongside expression and regulatory information.<ref name="Tang2026" />
+
+Comparative resources allow users to browse cross-species pan-gene sets, inspect macro- and microsynteny, and examine phylogenetic trees based on [[ultraconserved element]]s (UCEs). Sequence analysis tools include [[BLAST]] searches, primer design, nucleotide sequence translation, sequence alignment, [[open reading frame]] prediction and phylogenetic tree construction. PhyloFinder supports alignment and tree construction using cytochrome c oxidase subunit I (COI) sequences, while a separate module provides 2b-RAD data analysis.<ref name="Tang2026" />
+
+== Demonstration ==
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist|30em}}

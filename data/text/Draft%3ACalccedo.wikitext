@@ -1,0 +1,51 @@
+{{AfC submission|d|n|u=Ihanna1|ns=118|decliner=Sulfurboy|declinets=20261212090249|reason2=e|reject=yes|ts=20261212084703}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Ihanna1|ns=118|decliner=ChrysGalley|declinets=20261211164425|reason2=nn|small=yes|ts=20261211144450}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=LLM usage. Not notable. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 09:02, 12 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://chatgpt.com/uc/6b1d0980-47c8-83ea-82a0-3d2a55b83755</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Ihanna1|Ihanna1]] ([[User talk:Ihanna1|talk]]) 08:47, 12 December 2026 (UTC)}}
+
+{{AfC comment|1=AI wording must not appear in drafts, Talk or mainspace, though I appreciate that you have explained why this is. The other issue is that all the sourcing, bar one, is to github, so in essence self-published. See [[WP:YFA]] - we need reliable sources for all articles of this sort, to establish notability and to establish verification. Both are missing and many facts are stated here without any source to back them up. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 16:44, 11 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT (OpenAI) to assist in preparing this draft. The AI tool helped with structuring the article, improving the wording, writing the short description, and formatting sections about Calccedo and related Java mathematical expression libraries. I provided the project information and reviewed the generated content. The article will be checked and edited to ensure accuracy, neutrality, and compliance with Wikipedia's policies.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Ihanna1|Ihanna1]] ([[User talk:Ihanna1|talk]]) 14:44, 11 December 2026 (UTC)}}
+
+----
+{{Short description|Java-based mathematical expression parser and evaluator}}
+{{Draft topics|software|computing|technology}}
+{{AfC topic|stem}}
+
+= Calccedo =
+'''Calccedo''' is a Java-based calculation engine and software framework designed to evaluate mathematical expressions and allow developers to extend its calculation capabilities through custom operations, variables, constants, and functions. The project was started in 2018.
+
+== History ==
+Calccedo was started in 2018 as a Java library for developers building applications that require mathematical calculations and expression evaluation. The project subsequently introduced Calccedo V2, which expanded the framework's customization capabilities and introduced additional methods for defining mathematical semantics and injecting custom functions.
+
+== Features ==
+Calccedo provides several features for mathematical expression evaluation and customization:
+
+* '''Mathematical expression evaluation:''' Supports arithmetic operations, including addition, subtraction, multiplication, division, modulo, exponentiation, and square roots.
+* '''Trigonometric functions:''' Includes sine, cosine, tangent, and their inverse functions.
+* '''Hyperbolic functions:''' Supports hyperbolic sine, cosine, and tangent.
+* '''Custom semantics:''' Allows developers to define custom mathematical operations and override their default evaluation.
+* '''Variables:''' Supports defining variables and using them in mathematical expressions.
+* '''Constants:''' Allows developers to define custom constants.
+* '''Function injection:''' Enables developers to integrate custom Java methods into the calculation engine.
+* '''Expression tracing:''' Provides an option for enabling detailed calculation tracing.
+
+== Technical implementation ==
+Calccedo is implemented in Java and provides the <code>CalccedoHandler</code> class as an interface for working with the calculation engine.
+
+Developers can evaluate expressions using the <code>calculate()</code> method and extend the engine through methods such as <code>addSemantic()</code>, <code>addVariable()</code>, <code>addConstant()</code>, and <code>injectFunction()</code>.
+
+The project provides Maven installation instructions through JitPack.
+
+== Availability ==
+The project's source code is hosted on GitHub, and its documentation is available through GitHub Pages.<ref name="calccedo2026-1">{{Citation |last=calccedo |title=calccedo/Calccedo-v2.0 |url=https://github.com/calccedo/Calccedo-v2.0 }}</ref>
+
+== Related software ==
+
+Other software libraries provide mathematical expression parsing and evaluation capabilities, including:
+
+* '''[[mXparser]]''' – An open-source mathematical expression parser and evaluator available for Java and several other programming languages. It supports mathematical functions, user-defined arguments, constants, recursive functions, and calculus operations.<ref>{{cite web |title=mXparser – Math Expression Evaluator |url=https://mathparser.org/ |website=MathParser.org }}</ref>
+
+* '''[[exp4j]]''' – A lightweight Java library for evaluating mathematical expressions. It supports variables, built-in mathematical functions, and user-defined operators and functions. It uses Dijkstra's shunting-yard algorithm to parse expressions.<ref>{{cite web |title=exp4j – A tiny math expression evaluator |url=https://www.objecthunter.net/exp4j/ |website=}}</ref>

@@ -1,0 +1,114 @@
+{{AfC submission|d|ai|u=Llas77|ns=118|decliner=Sulfurboy|declinets=20261210102340|ts=20261209094854}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow AI usage such as you disclosed and is present in this draft. Please see [[WP:NOLLM]] . This draft will need to be fully re-written, not merely re-phrased, using your own words and citing sources that you check before it should be submitted again. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 10:23, 10 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used AI to extract the most relevant information from Miquel's own CV</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Llas77|Llas77]] ([[User talk:Llas77|talk]]) 09:48, 9 December 2026 (UTC)}}
+
+----
+{{Short description|Spanish theoretical and computational chemist}}
+{{Draft topics|chemistry}}
+{{AfC topic|blp}}
+
+{{title language|es|italic=no}}
+{{Use dmy dates|date=October 2026}}
+{{Infobox scientist
+| name              = {{langr|es|Miquel Solà i Puig}}
+| birth_date        = {{birth date and age|1964|1|11|df=y}}
+| birth_place       = {{langr|es|Fonteta}}, {{langrlink|es|Baix Empordà}}, Catalonia, Spain
+| fields            = [[Theoretical chemistry]], [[computational chemistry]]
+| workplaces        = [[University of Girona]]
+| thesis_year       = 1991
+| doctoral_advisor  = {{ubl|{{langr|es|Joan Bertran}}|{{langr|es|Agustí Lledós}}}}
+| known_for         = Research on [[aromaticity]] and the reactivity of [[fullerene]]s
+| awards            = ICREA Academia (2009, 2014, 2024)<br />Fellow of the [[Royal Society of Chemistry]] (2023)<br />Medal of the RSEQ (2025)
+}}
+
+'''{{langr|es|Miquel Solà i Puig}}''' (born 11 January 1964) is a Spanish chemist who works in theoretical and computational chemistry. He has been a professor in the Department of Chemistry of the [[University of Girona]] (UdG) since 1994 and is a researcher at its Institute of Computational Chemistry and Catalysis (IQCC). His research deals mainly with [[aromaticity]], the nature of the [[chemical bond]], and the mechanisms of organic and organometallic reactions, including reactions of [[fullerene]]s. In 2025, he was awarded the [[Royal Spanish Society of Chemistry]]'s (RSEQ) Medal, the society's highest institutional distinction.<ref name="udg2025" /><ref name="rseqprofile" />
+
+== Education ==
+{{langr|es|Solà}} studied chemistry at the [[Autonomous University of Barcelona]] (UAB) and graduated in 1986 with the university's extraordinary award for the degree. He completed his doctorate at the same university under {{langr|es|Joan Bertran}} and {{langr|es|Agustí Lledós}} and received his PhD in 1991. The thesis won the UAB extraordinary doctoral award and the Sant Albert prize of the {{langr|es|Collegi Oficial de Químics de Catalunya}}.<ref name="rseqprofile" /><ref name="icrea" />
+
+== Career ==
+Following his Phd, he then held postdoctoral positions with {{langrlink|es|Evert Jan Baerends}} in Amsterdam in 1994 and with [[Tom Ziegler (chemist)|Tom Ziegler]] in [[Calgary]] in 1995.<ref name="udg2025" /> The UdG appointed him associate professor (''profesor titular'') in 1997 and full professor in 2003.<ref name="icrea" />
+
+At the UdG he has directed the Institute of Computational Chemistry (2004–2007 and 2023–2024), the Department of Chemistry (2007–2010) and the School of Doctoral Studies (2010–2014 and 2018–2022).<ref name="rseqprofile" /> Since 2009 he has also co-led DiMoCat, a research group on the design and molecular modelling of reactions catalysed by transition metals.<ref name="dimocat" />
+
+Outside the university, he was an associate coordinator for chemistry at the Spanish State Research Agency (AEI) from 2015 to 2018 and coordinator of the sciences area at the Catalan funding agency AGAUR from 2014 to 2019.<ref name="anales2024" /> He has served on the editorial boards of ''Frontiers in Chemistry'', ''[[Theoretical Chemistry Accounts]]'', ''[[ACS Omega]]'' and Chemical Science and he has been associated editor of ''{{langr|es|Anales de Química}}''.<ref name="anales2024" />
+
+== Research ==
+{{langr|es|Solà}} uses quantum chemical calculations, mostly based on [[density functional theory]]. His work has followed four main lines: aromaticity; the analysis of chemical bonding through [[energy decomposition analysis]] and measures of electron delocalization; the mechanisms of organic and organometallic reactions, especially those of fullerenes and [[endohedral fullerene|endohedral metallofullerenes]]; and tests of reactivity principles from conceptual density functional theory.<ref name="icrea" /><ref name="udgrsc" /> 
+
+=== Aromaticity ===
+Much of his work concerns aromaticity. He has developed electronic indicators of aromaticity, such as para-delocalization index, and used them to study forms of aromaticity beyond benzene-like rings: three-dimensional aromaticity, aromaticity in excited states, metalloaromaticity and multiple aromaticity.<ref name="icrea" /><ref name="udgrsc" /> In 2022 he reviewed the electron-counting rules used to predict aromaticity, starting from [[Hückel's rule]], in a Perspective for ''[[Nature Chemistry]]''.<ref name="natchem" /> The {{langr|es|Societat Catalana de Química}} published a Catalan translation the following year.<ref name="rscq" />
+
+Together with {{langr|es|Jordi Poater}}, {{langr|es|Clara Viñas}} and {{langr|es|Francesc Teixidor}} he has studied aromaticity in [[boron cluster]]s such as [[carborane]]s, including how far their three-dimensional aromaticity survives changes in structure.<ref name="jacs2020" /> ''[[Chemistry World]]'' has reported several of his group's studies: a 2020 paper extending [[Baird's rule]] of excited-state aromaticity to all-metal systems,<ref name="cwbaird" /> a 2021 paper on an aromatic circuit with an odd number of carbon atoms in a warped [[nanographene]],<ref name="cwnanographene" /> and a 2022 study with Henrik Ottosson on when three-dimensional conjugated macrocycles are truly 3D-aromatic.<ref name="cw3d" />
+
+He co-wrote the book ''Aromaticity and Antiaromaticity: Concepts and Applications'' (Wiley, 2022) with Alexander Boldyrev, Michał Cyrański, Tadeusz Krygowski and Gabriel Merino.<ref name="book" /> In 2023 he edited the ''[[Chemical Science (journal)|Chemical Science]]'' themed collection "Emerging Frontiers in Aromaticity" with Israel Fernández and Gabriel Merino.<ref name="chemsci2023" />
+
+=== Fullerenes and charge transfer ===
+A second line of work deals with fullerenes and related carbon nanostructures. His group has used calculations to predict which bonds of fullerene and endohedral metallofullerene cages react in cycloadditions.<ref name="icrea" /> With Anton Stasyuk, Olga Stasyuk and Alexander Voityuk he has studied photoinduced electron transfer in host–guest complexes of fullerenes and carbon nanohoops, systems of interest for organic solar cells.<ref name="acr2024" /> ''Chemistry World'' covered their 2020 proposal that [[cyclo(18)carbon|cyclo[18]carbon]] can act as the smallest all-carbon electron acceptor.<ref name="cwcyclocarbon" />
+
+=== Reaction mechanisms ===
+Solà has also studied the mechanisms of reactions catalysed by transition metals, often together with experimental groups. With {{langr|es|Anna Roglans}} and {{langr|es|Anna Pla-Quintana}} he wrote a 2021 review in ''[[Chemical Reviews]]'' of mechanistic studies of transition-metal-catalysed [2+2+2] cycloadditions.<ref name="chemrev" />
+
+== Awards and honours ==
+* 1991: Sant Albert prize, {{langr|es|Collegi Oficial de Químics de Catalunya}}<ref name="rseqprofile" />
+* 2001: Distinction for the Promotion of University Research, young researcher category, {{langrlink|es|Generalitat de Catalunya}}<ref name="icrea" />
+* 2009, 2014 and 2024: ICREA Academia prize<ref name="chemcomm" />
+* 2013: Bruker Prize in Physical Chemistry, RSEQ<ref name="rseqprofile" />
+* 2019: Honorary member of the Polish Chemical Society<ref name="anales2024" />
+* 2019: Invited lecturer at the 25th [[Solvay Conference]] on Chemistry<ref name="solvay" />
+* 2023: Fellow of the [[Royal Society of Chemistry]]<ref name="udgrsc" />
+* 2025: Medal of the Royal Spanish Society of Chemistry, presented in Valencia on 16 October 2025<ref name="udg2025" /><ref name="rseqceremony" />
+
+For his 60th birthday in 2024, ''[[Chemistry – A European Journal]]'' published a special collection, "Frontiers in Chemical Bonding and Aromaticity", with more than 30 papers by former students, collaborators and colleagues.<ref name="udg60" />
+
+== Science communication ==
+Outside of his scientific contributions, {{langr|es|Solà}} writes about chemistry in Catalan for {{langr|es|Divulcat}}, the science outreach site of the {{langrlink|es|Enciclopèdia Catalana}}, in a column titled {{lang|es|Prohibit per simetria}} ("Forbidden by symmetry").<ref name="divulcat" /> He has also commented on new research for the Science Media Centre España, for example on a 2024 ''[[Science (journal)|Science]]'' study of molecules that break [[Bredt's rule]].<ref name="smc" />
+
+== References ==
+{{reflist|refs=
+<ref name="rseqprofile">{{cite journal |title=Miquel Solà Puig, Medalla de la RSEQ 2025 |journal=Anales de Química de la RSEQ |volume=121 |issue=2 |year=2025 |pages=96–114 |doi=10.62534/rseq.aq.2046 |language=es}}</ref>
+<ref name="rseqceremony">{{cite journal |title=Entrega de Premios y Distinciones de la RSEQ 2025 |journal=Anales de Química de la RSEQ |volume=121 |issue=4 |year=2025 |pages=353–363 |doi=10.62534/rseq.aq.2106 |language=es}}</ref>
+<ref name="udg2025">{{cite web |title=Miquel Solà receives the 2025 RSEQ Medal |url=https://www.udg.edu/ca/instituts/quimica-computacional-i-catalisi/detall-noticies/eventid/53171 |publisher=Institut de Química Computacional i Catàlisi, Universitat de Girona |date=2 May 2025 |access-date=16 October 2026}}</ref>
+<ref name="icrea">{{cite web |title=Miquel Solà |url=https://memoir.icrea.cat/2016/?p=2763 |website=ICREA Memoir 2016 |publisher=ICREA |access-date=16 October 2026}}</ref>
+<ref name="anales2024">{{cite journal |last=Solà |first=Miquel |title=Reflexiones en torno a la gestión de los grupos de investigación |journal=Anales de Química de la RSEQ |volume=120 |year=2024 |pages=131–133 |doi=10.62534/rseq.aq.1995 |language=es}}</ref>
+<ref name="udgrsc">{{cite web |title=Miquel Solà new Fellow of the Royal Society of Chemistry |url=https://www.udg.edu/ca/instituts/quimica-computacional-i-catalisi/detall-noticies/eventid/39981 |publisher=Universitat de Girona |date=8 January 2024 |access-date=16 October 2026}}</ref>
+<ref name="udg60">{{cite web |title=Special Collection in Chemistry – A European Journal for the 60th birthday of Prof. Miquel Solà |url=https://www.udg.edu/en/instituts/quimica-computacional-i-catalisi/detall-noticies/eventid/44111 |publisher=Universitat de Girona |date=4 June 2024 |access-date=16 October 2026}}</ref>
+<ref name="chemcomm">{{cite journal |last1=Solà |first1=Miquel |last2=Muñoz-Castro |first2=Alvaro |title=Aromaticity of all-metal clusters |journal=Chemical Communications |volume=61 |year=2025 |pages=14280–14291 |doi=10.1039/D5CC03842A}}</ref>
+<ref name="dimocat">{{cite web |title=Our team |url=http://www.dimocat.com/our-team/ |publisher=DiMoCat, Universitat de Girona |access-date=16 October 2026}}</ref>
+<ref name="natchem">{{cite journal |last=Solà |first=Miquel |title=Aromaticity rules |journal=Nature Chemistry |volume=14 |year=2022 |pages=585–590 |doi=10.1038/s41557-022-00961-w}}</ref>
+<ref name="rscq">{{cite journal |last=Solà |first=Miquel |title=Projecte Articles Mirall. Les regles de l'aromaticitat |journal=Revista de la Societat Catalana de Química |issue=22 |year=2023 |pages=92–100 |doi=10.2436/20.2003.01.149 |language=ca}}</ref>
+<ref name="jacs2020">{{cite journal |last1=Poater |first1=J. |last2=Viñas |first2=C. |last3=Bennour |first3=I. |last4=Escayola |first4=S. |last5=Solà |first5=M. |last6=Teixidor |first6=F. |title=Too persistent to give up: aromaticity in boron clusters survives radical structural changes |journal=Journal of the American Chemical Society |volume=142 |year=2020 |pages=9396–9407 |doi=10.1021/jacs.0c02228}}</ref>
+<ref name="cwbaird">{{cite news |title=Baird's rule of aromaticity extended to all-metal systems |url=https://www.chemistryworld.com/news/bairds-rule-of-aromaticity-extended-to-all-metal-systems/4012473.article |work=Chemistry World |publisher=Royal Society of Chemistry |access-date=16 October 2026}}</ref>
+<ref name="cwnanographene">{{cite news |title=Warped nanographene at odds with aromaticity |url=https://www.chemistryworld.com/news/warped-nanographene-at-odds-with-aromaticity/4013349.article |work=Chemistry World |publisher=Royal Society of Chemistry |access-date=16 October 2026}}</ref>
+<ref name="cw3d">{{cite news |title=It's not enough to be 3D and aromatic to be 3D aromatic |url=https://www.chemistryworld.com/news/its-not-enough-to-be-3d-and-aromatic-to-be-3d-aromatic/4015722.article |work=Chemistry World |publisher=Royal Society of Chemistry |access-date=16 October 2026}}</ref>
+<ref name="cwcyclocarbon">{{cite news |title=Ring of pure carbon takes on negative charge |url=https://www.chemistryworld.com/news/ring-of-pure-carbon-takes-on-negative-charge/4010844.article |work=Chemistry World |publisher=Royal Society of Chemistry |access-date=16 October 2026}}</ref>
+<ref name="book">{{cite book |last1=Solà |first1=Miquel |last2=Boldyrev |first2=Alexander I. |last3=Cyrański |first3=Michał K. |last4=Krygowski |first4=Tadeusz M. |last5=Merino |first5=Gabriel |title=Aromaticity and Antiaromaticity: Concepts and Applications |publisher=John Wiley & Sons |location=Hoboken |year=2022 |isbn=978-1-119-08589-8}}</ref>
+<ref name="chemsci2023">{{cite journal |last1=Solà |first1=Miquel |last2=Fernández |first2=Israel |last3=Merino |first3=Gabriel |title=Emerging frontiers in aromaticity |journal=Chemical Science |volume=14 |year=2023 |pages=9628–9629 |doi=10.1039/d3sc90163g}}</ref>
+<ref name="acr2024">{{cite journal |last1=Stasyuk |first1=O. A. |last2=Voityuk |first2=A. A. |last3=Stasyuk |first3=A. J. |last4=Solà |first4=M. |title=Photoinduced electron transfer in inclusion complexes of carbon nanohoops |journal=Accounts of Chemical Research |volume=57 |year=2024 |pages=37–46 |doi=10.1021/acs.accounts.3c00488}}</ref>
+<ref name="chemrev">{{cite journal |last1=Roglans |first1=A. |last2=Pla-Quintana |first2=A. |last3=Solà |first3=M. |title=Mechanistic studies of transition-metal-catalyzed [2+2+2] cycloaddition reactions |journal=Chemical Reviews |volume=121 |year=2021 |pages=1894–1979 |doi=10.1021/acs.chemrev.0c00062}}</ref>
+<ref name="solvay">{{cite book |last=Solà |first=Miquel |chapter=Excited state aromaticity for the design of new functional materials |editor1-last=Wüthrich |editor1-first=K. |editor2-last=Weckhuysen |editor2-first=B. |editor3-last=Rongy |editor3-first=L. |editor4-last=De Wit |editor4-first=A. |title=Computational Modeling: From Chemistry to Materials to Biology. Proceedings of the 25th Solvay Conference on Chemistry |publisher=World Scientific |location=Singapore |year=2021 |pages=81–86 |doi=10.1142/9789811228216_0009}}</ref>
+<ref name="divulcat">{{cite web |title=Miquel Solà |url=https://www.enciclopedia.cat/divulcat/Miquel-Sola |website=Divulcat |publisher=Enciclopèdia Catalana |language=ca |access-date=16 October 2026}}</ref>
+<ref name="smc">{{cite web |title=Reacción a "Consiguen romper una regla centenaria de Química Orgánica, la regla de Bredt" |url=https://sciencemediacentre.es/miquel-sola-regla-de-bredt |publisher=Science Media Centre España |language=es |access-date=16 October 2026}}</ref>
+}}
+
+== External links ==
+* {{ORCID|0000-0002-1917-7450}}
+* {{Google Scholar id|wwh9fP4AAAAJ}}
+* [http://www.dimocat.com/ DiMoCat research group]
+
+{{Authority control}}
+
+{{DEFAULTSORT:Sola Puig, Miquel}}
+{{draft categories|
+[[Category:1964 births]]
+[[Category:Living people]]
+[[Category:People from Baix Empordà]]
+[[Category:Spanish chemists]]
+[[Category:Computational chemists]]
+[[Category:Theoretical chemists]]
+[[Category:Autonomous University of Barcelona alumni]]
+[[Category:Academic staff of the University of Girona]]
+[[Category:Fellows of the Royal Society of Chemistry]]
+}}

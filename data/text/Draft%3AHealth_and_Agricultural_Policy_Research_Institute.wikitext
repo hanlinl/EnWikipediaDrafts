@@ -1,0 +1,68 @@
+{{Short description|Research institute in Ho Chi Minh City, Vietnam}}
+{{Draft topics|southeast-asia}}
+{{AfC topic|other}}
+{{AfC submission|||ts=20261105160645|u=Haytea|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help gather all the relevant sources for the article and also run a few rounds to fact check them.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Haytea|Haytea]] ([[User talk:Haytea|talk]]) 16:06, 5 November 2026 (UTC)}}
+{{AfC submission|d|ai|u=Haytea|ns=118|decliner=Kisseran|declinets=20261105134304|ts=20261104105803}} <!-- Do not remove this line! -->
+
+{{Infobox organization
+| name             = Health and Agricultural Policy Research Institute
+| native_name      = Viện Nghiên cứu Chính sách Nông nghiệp và Sức khỏe
+| native_name_lang = vi
+| abbreviation     = HAPRI
+| formation        = {{start date and age|2019|11|13}}<ref name="about" />
+| type             = University research institute
+| purpose          = Health economics, agricultural policy research
+| headquarters     = 279 Nguyễn Tri Phương, [[Ho Chi Minh City]], Vietnam
+| leader_title     = Director
+| leader_name      = Võ Tất Thắng<ref name="sgt2020" /><ref name="bnews2026" />
+| parent_organization = [[University of Economics Ho Chi Minh City]]
+| website          = {{URL|https://www.hapri.org}}<br />{{URL|https://hapri.ueh.edu.vn}}
+}}
+ 
+The '''Health and Agricultural Policy Research Institute''' ('''HAPRI'''; Vietnamese: ''Viện Nghiên cứu Chính sách Nông nghiệp và Sức khỏe'') is a research institute in [[Ho Chi Minh City]], Vietnam. It studies [[health economics]] and [[agricultural economics]].<ref name="uehcollege" /><ref name="sgt2020" />
+
+== History ==
+HAPRI launched on 16 June 2020 at the [[University of Economics Ho Chi Minh City]] (UEH).<ref name="sgt2020" /><ref name="dndt2020" /><ref name="thpl2020" /><ref name="vnexpress2020" />
+
+During the [[COVID-19 pandemic]] in 2020, HAPRI collected subnational data on cases, recoveries and deaths in six Southeast Asian countries. The data fed an interactive tracking map published by [[HERE Technologies]], and HAPRI made it openly available.<ref name="here2020" /><ref name="dantri2020" />
+
+== Research ==
+=== Mango labour skills ===
+The [[Australian Centre for International Agricultural Research]] (ACIAR) funded a project on the skills of mango farmers and workers in Vietnam's export sector. HAPRI and the [[Vietnam National University of Agriculture]] were the main partners. The project was managed through the [[University of New England (Australia)|University of New England]]'s John Dillon Fellowship program.<ref name="mango2023" />
+
+=== Pangasius food loss ===
+ACIAR and Canada's [[International Development Research Centre]] co-funded a project on food loss in the [[Pangasiidae|pangasius]] value chain in Cambodia, Laos and Vietnam.<ref name="aciarproject" /><ref name="aciarnews2023" /> HAPRI carried out the project with the [[National University of Laos]], Cambodia's [[Royal University of Agriculture]] and the University of New England.<ref name="aciarproject" /> [[An Giang University]] also collaborated.<ref name="aciarblog2023" /> ACIAR lists the project period as April 2023 to June 2026 and the budget as A$1,441,700.<ref name="aciarproject" />
+
+=== Trade and household nutrition ===
+Vietnam's National Foundation for Science and Technology Development (NAFOSTED) funded a project led by Võ Tất Thắng on trade liberalisation and Vietnamese household nutrition.<ref name="nafosted2020" /> HAPRI-affiliated researchers published related results in ''Food Security'' in 2025.<ref name="foodsec2025" />
+
+== References ==
+{{reflist|refs=
+<ref name="about">{{cite web |title=About us |url=https://www.hapri.org/about-us |website=Health and Agricultural Policy Research Institute |access-date=2026-11-04}}</ref>
+<ref name="uehcollege">{{cite web |title=Viện Nghiên cứu Chính sách Nông nghiệp & Sức khỏe |url=https://ueh.edu.vn/college/hapri |publisher=University of Economics Ho Chi Minh City |language=vi |access-date=2026-11-04}}</ref>
+<ref name="sgt2020">{{cite news |author=Mỹ Dung |title=Việt Nam có viện nghiên cứu đầu tiên trong lĩnh vực kinh tế sức khỏe |url=https://tuoitre.vn/saigontimes/viet-nam-co-vien-nghien-cuu-dau-tien-trong-linh-vuc-kinh-te-suc-khoe-106205118.htm |work=Thời báo Kinh tế Sài Gòn |via=Tuổi Trẻ |date=2020-06-16 |language=vi |access-date=2026-11-04}}</ref>
+<ref name="dndt2020">{{cite news |author=Thịnh Châu |title=Trường ĐH Kinh tế TP.HCM ra mắt 3 Viện nghiên cứu |url=https://doanhnghiepvadautu.info.vn/truong-dh-kinh-te-tphcm-ra-mat-3-vien-nghien-cuu.html |work=Doanh nghiệp & Đầu tư |date=2020-06-16 |language=vi |access-date=2026-11-04}}</ref>
+<ref name="thpl2020">{{cite news |author=Mai Chi |title=Trường ĐH Kinh tế TPHCM ra mắt 3 viện nghiên cứu mới |url=https://thuonghieuvaphapluat.vn/truong-dh-kinh-te-tphcm-ra-mat-3-vien-nghien-cuu-moi-d32837.html |work=Thương hiệu & Pháp luật |date=2020-06-17 |language=vi |access-date=2026-11-04}}</ref>
+<ref name="vnexpress2020">{{cite news |author=Thế Đan |title=Trường ĐH Kinh tế TP HCM ra mắt 3 viện mới |url=https://vnexpress.net/truong-dh-kinh-te-tp-hcm-ra-mat-3-vien-moi-4116313.html |work=[[VnExpress]] |date=2020-06-16 |language=vi |access-date=2026-11-04}}</ref>
+<ref name="here2020">{{cite web |title=Viện Nghiên cứu chính sách nông nghiệp và sức khỏe (HAPRI - UEH) hợp tác dữ liệu với HERE Technologies trong cuộc chiến chống lại COVID-19 |url=https://www.ueh.edu.vn/khoa-hoc/vien-nghien-cuu-chinh-sach-nong-nghiep-va-suc-khoe-hapri-ueh-hop-tac-du-lieu-voi-here-technologies-trong-cuoc-chien-chong-lai-covid-19-55696 |publisher=University of Economics Ho Chi Minh City |date=2020-05-14 |language=vi |access-date=2026-11-04}}</ref>
+<ref name="dantri2020">{{cite news |author=Trường Thịnh |title=Bản đồ Covid-19 thế giới: Dự án gắn nghiên cứu và thực tiễn |url=https://dantri.com.vn/doi-song/ban-do-covid-19-the-gioi-du-an-gan-nghien-cuu-va-thuc-tien-20200619163458915.htm |work=Dân Trí |date=2020-06-19 |language=vi |access-date=2026-11-04}}</ref>
+<ref name="mango2023">{{cite web |title=HAPRI surveyed mango farms for export opportunities in Son La province |url=https://gogreen.ueh.edu.vn/en/the-impact-ranking/sdgs-item/1535-collaboration-for-shared-land-ecosystems |website=UEH Green Campus |publisher=University of Economics Ho Chi Minh City |access-date=2026-11-04}}</ref>
+<ref name="aciarproject">{{cite web |title=Food Loss in the Pangasius Catfish Value Chain of the Mekong River Basin |url=https://www.aciar.gov.au/project/cs-2020-209 |publisher=Australian Centre for International Agricultural Research |date=2025-08-05 |access-date=2026-11-04}}</ref>
+<ref name="aciarnews2023">{{cite web |title=Tackling food loss in the Mekong catfish value chain |url=https://www.aciar.gov.au/media-search/news/tackling-food-loss-mekong-catfish-value-chain |publisher=Australian Centre for International Agricultural Research |date=2023-04-24 |access-date=2026-11-04}}</ref>
+<ref name="aciarblog2023">{{cite web |title=Catfish analysis targets food loss in the Mekong Basin |url=https://www.aciar.gov.au/media-search/blogs/catfish-analysis-targets-food-loss-mekong-basin |publisher=Australian Centre for International Agricultural Research |date=2023-12-11 |access-date=2026-11-04}}</ref>
+<ref name="nafosted2020">{{cite web |title=Danh mục đề tài nghiên cứu cơ bản thuộc lĩnh vực khoa học xã hội và nhân văn do Quỹ Phát triển khoa học và công nghệ Quốc gia tài trợ (đợt 2 năm 2020) |trans-title=List of basic-research projects in the social sciences and humanities funded by the National Foundation for Science and Technology Development (round 2, 2020) |url=https://nafosted.gov.vn/wp-content/uploads/2020/08/QD-danh-muc-2020-dot-2-PL-v5-Final-2.pdf |publisher=National Foundation for Science and Technology Development |date=2020-08-03 |type=Annex to Decision No. 106/QĐ-HĐQL-NAFOSTED |page=2 |language=vi |archive-url=https://web.archive.org/web/20200929144359/https://nafosted.gov.vn/wp-content/uploads/2020/08/QD-danh-muc-2020-dot-2-PL-v5-Final-2.pdf |archive-date=2020-09-29 |url-status=dead |access-date=2026-11-04}}</ref>
+<ref name="foodsec2025">{{cite journal |last1=Vo |first1=Thang T. |last2=Tran |first2=Phu-Duyen T. |last3=Nguyen |first3=Dinh X. |last4=Truong |first4=Thiet-Ha |title=Trade liberalization and nutrition transition: how export influences households' macronutrient consumption in Vietnam |journal=Food Security |volume=17 |issue=4 |pages=905–933 |date=2025 |doi=10.1007/s12571-025-01555-3}}</ref>
+<ref name="bnews2026">{{cite news |author=Công Mạo |title=Giảm thất thoát, tăng giá trị ngành cá tra Đồng bằng sông Cửu Long |url=https://bnews.vn/giam-that-thoat-tang-gia-tri-nganh-ca-tra-dong-bang-song-cuu-long/419746.html |work=Bnews |publisher=Vietnam News Agency |date=2026-05-05 |language=vi |access-date=2026-11-04}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://www.hapri.org}}
+* [https://hapri.ueh.edu.vn HAPRI website on the University of Economics Ho Chi Minh City domain]
+
+{{Authority control}}
+
+[[:Category:Research institutes in Vietnam]]
+[[:Category:Health economics]]
+[[:Category:Agricultural research institutes]]
+[[:Category:Organizations established in 2019]]

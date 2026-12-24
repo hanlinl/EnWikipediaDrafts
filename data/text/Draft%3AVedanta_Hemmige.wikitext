@@ -1,0 +1,104 @@
+{{Short description|Indian freedom fighter, socialist politician, and journalist}}
+{{Draft topics|biography|south-asia}}
+{{AfC topic|bdp}}
+{{AfC submission|||ts=20261215052538|u=JeetheshD|ns=118}}
+{{AI-generated|date=December 2026}}
+{{AfC submission|d|ai|u=JeetheshD|ns=118|decliner=Sulfurboy|declinets=20261208085217|ts=20261208045504}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=JeetheshD|ns=118|decliner=EaglesFan37|declinets=20261203232008|small=yes|ts=20261202063323}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow the usage of AI to generate draft content. Please see [[WP:NOLLM]] . This draft will need to be fully re-written, not merely re-phrased, using your own words and citing sources that you check before it should be submitted again. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 08:52, 8 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiI used Google Gemini strictly to translate biographical details from a Kannada newspaper profile (''"Horatagara Vedanta Hemmige Ondu Nenapu"'' by Dr. Koodli Gururaj) into neutral English and to format the Wikitext syntax, infobox, and {{cite news}} templates. All factual claims in the draft are derived directly from the cited Kannada and English news sources (The New Indian Express, The Times of India, Deccan Herald, Star of Mysore, The Hans India, and Mysuru Mithra) and Karnataka Legislative Council records, which I have personally verified.
+
+Summary of prompts and workflow:
+
+Provided verified English newspaper obituaries and Karnataka Legislative Council records to structure a neutral biography of former Krishnaraja MLA Vedanta Hemmige using standard Wikipedia infobox and citation templates.
+
+Provided the Kannada text of Dr. Koodli Gururaj's biographical column and asked the AI to translate the historical milestones (early education, freedom struggle, Emergency detention, municipal and assembly career, and civic journalism) into encyclopedic English.
+
+Requested Wikitext formatting assistance for placing Wikimedia Commons photographs and captions into the relevant sections.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:JeetheshD|JeetheshD]] ([[User talk:JeetheshD|talk]]) 06:33, 2 December 2026 (UTC)}}
+
+----
+
+
+{{Use dmy dates|date=November 2026}}
+{{Use Indian English|date=November 2026}}
+{{Infobox officeholder
+| name               = Vedanta Hemmige
+| image              = Vedanta Hemmige portrait.jpg
+| caption            = Vedanta Hemmige
+| birth_date         = {{Birth date|1928|12|28|df=y}}
+| birth_place        = [[Hemmige]], [[Tirumakudalu Narasipur|T. Narasipur]], [[Kingdom of Mysore]] (now [[Karnataka]], India)
+| death_date         = {{Death date and age|2011|05|04|1928|12|28|df=y}}
+| death_place        = [[Mysore]], Karnataka, India
+| office             = Member of the [[Karnataka Legislative Assembly]]
+| constituency       = [[Krishnaraja Assembly constituency|Krishnaraja]]
+| term_start         = 1985
+| term_end           = 1989
+| party              = [[Janata Party]]
+| other_party         = [[Janata Dal]]<br>[[Janata Dal (United)]]<br>[[Indian National Congress]]
+| spouse             = Lakshmi Devamma (m. ?; d. 2007)
+| children           = 4 (1 son, 3 daughters)
+| education         = [[National Institute of Engineering]]
+| profession         = Politician, journalist, freedom fighter
+}}
+
+'''Vedanta Hemmige''' (28 December 1928 – 4 May 2011) was an Indian independence activist, socialist politician, and journalist from [[Karnataka]].<ref name="NIE2011">{{cite news |title=Karnataka: Vedanta Hemmige passes away |url=https://www.newindianexpress.com/states/karnataka/2011/May/06/karnataka-vedanta-hemmige-passes-away-250691.html |work=[[The New Indian Express]] |date=6 May 2011 |access-date=30 November 2026}}</ref><ref name="TOI2011">{{cite news |last=Aravind |first=H. M. |title=Former MLA and freedom fighter Vedanta Hemmige is dead |url=https://timesofindia.indiatimes.com/former-mla-and-freedom-fighter-vedanta-hemmige-is-dead-the-district-administration-paid-its-last-respects-extending-state-police-honour-at-the-freedom-fighters-memorial-the-82-year-old-leader-breathed-his-last-at-his-residence-in-kuvempunagar-born-on-december-28-1928-he-was-active-in-social-activities-till-he-died-he-represented-the-citys-krishnaraja-assembly-segment-for-a-term-in-1980s-and-was-jailed-during-emergency-a-socialist-leader-hemmige-was-close-to-samajwadi-leaders-including-j-h-patel-and-shantaveri-gopalgowda/articleshow/8170193.cms |work=[[The Times of India]] |date=5 May 2011 |access-date=30 November 2026}}</ref><ref name="DH2011">{{cite news |title=City loses its priceless gem in socialist Hemmige's death|url=https://www.deccanherald.com/content/159270/city-loses-its-priceless-gem.html |work=[[Deccan Herald]] |date=6 May 2011 |access-date=30 November 2026}}</ref> He served on the Mysuru Municipal Council for roughly 15 years and represented the [[Krishnaraja Assembly constituency|Krishnaraja]] constituency in the [[Karnataka Legislative Assembly]] from 1985 to 1989.<ref name="NIE2011" /><ref name="Gururaj2026">{{cite news |last=Gururaj |first=Koodli |title=ಹೋರಾಟಗಾರ ವೇದಾಂತ ಹೆಮ್ಮಿಗೆ ಒಂದು ನೆನಪು (Activist Vedanta Hemmige: A Remembrance) |language=kn |date=May 2026}}</ref> He took part in the Indian independence movement, the ''Mysuru Chalo'' agitation, the [[Goa liberation movement]], the [[Kagodu Satyagraha]], and protests against [[The Emergency (India)|the Emergency]].<ref name="TOI2011" /><ref name="Gururaj2026" />
+
+== Early life and education ==
+[[File:Vedanta Hemmige in mythological stage costume.jpg|thumb|right|Vedanta Hemmige enacting the role of [[Duryodhana]] alongside [[D. T. Jayakumar]] during Legislators' Day]]
+Vedanta Hemmige was born on 28 December 1928 in [[Hemmige]] village in [[Tirumakudalu Narasipur|T. Narasipur]] taluk of the [[Kingdom of Mysore]] (now in Mysore district, Karnataka).<ref name="NIE2011" /><ref name="Gururaj2026" /><ref name="DH2011" /> His parents were Singaramma and Vedanta Rangachar (Doddarangachar), a Sanskrit scholar who served as a priest at the Mysore Palace.<ref name="NIE2011" /><ref name="Gururaj2026" /><ref name="DH2011" /> Leaving his orthodox household in his youth, he moved to Mysuru, where he studied with community support at Dalavayi Middle School, Banumaiah School, and Maharaja's High School.<ref name="Gururaj2026" /><ref name="DH2011" /> He later earned a diploma in civil engineering from the [[National Institute of Engineering]] in Mysuru.<ref name="NIE2011" /><ref name="DH2011" /> He also acted in mythological stage productions, including portraying [[Duryodhana]] during Legislators' Day.<ref name="Gururaj2026" />
+
+After Indian independence, Hemmige was offered a government post, but police intelligence filed adverse reports regarding his participation in political agitations. He declined the job to continue working in public movements and journalism.<ref name="Gururaj2026" />
+{{clear}}
+
+== Freedom struggle and socialist activism ==
+[[File:Vedanta Hemmige addressing gathering with Morarji Desai and H. D. Deve Gowda in Mysuru.jpg|thumb|left|Vedanta Hemmige (left) addressing a gathering with Prime Minister Morarji Desai (centre) and H. D. Deve Gowda (right) in Mysuru]]
+Following [[Mahatma Gandhi]]'s call during the independence movement, Hemmige joined nationalist protests in Mysuru led by Tagadur Ramachandra Rao and M. N. Jois, during which he was subjected to police lathi charges and imprisonment.<ref name="TOI2011" /><ref name="Gururaj2026" /> After August 1947, he joined the ''Mysuru Chalo'' agitation demanding responsible government in the princely state of Mysore and was jailed until the state acceded to democratic rule.<ref name="Gururaj2026" /> He was also imprisoned during his participation in the [[Goa liberation movement]].<ref name="Gururaj2026" />
+
+Hemmige became active in the Indian socialist (Samajwadi) movement, following the ideas of [[Ram Manohar Lohia]] and [[Jayaprakash Narayan]].<ref name="Gururaj2026" /> He was arrested while participating alongside Lohia in the [[Kagodu Satyagraha]] agrarian protest.<ref name="Gururaj2026" /> During [[The Emergency (India)|the Emergency]] (1975–1977), he joined Jayaprakash Narayan's ''Sampoorna Kranti'' (Total Revolution) movement and was detained under the [[Maintenance of Internal Security Act]] (MISA).<ref name="TOI2011" /><ref name="Gururaj2026" /> Over the course of his political work, he collaborated with socialist and Janata leaders such as [[Shantaveri Gopalgowda]], [[Asoka Mehta]], [[Madhu Dandavate]], [[Ramakrishna Hegde]], [[J. H. Patel]], [[S. R. Bommai]], [[H. D. Deve Gowda]], Khadri Shamanna, and [[D. Javaregowda]].<ref name="NIE2011" /><ref name="TOI2011" /><ref name="Gururaj2026" /><ref name="DH2011" />
+
+In post-independence Mysuru, Hemmige and fellow socialists opposed royal privileges during state-sponsored [[Mysore Dasara]] processions.<ref name="Gururaj2026" /><ref name="DH2011" /> During a Dasara ''Jamboo Savari'' procession on Sayyaji Rao Road, Hemmige and his associates wore burqas to get past police cordons and staged a black-flag protest before being beaten by bystanders and arrested.<ref name="Gururaj2026" /> He also took part in the Kannada language movement and agitations over [[Kaveri River water dispute|Cauvery river water rights]].<ref name="Gururaj2026" />
+{{clear}}
+
+== Political and civic career ==
+[[File:Vedanta Hemmige with Ramakrishna Hegde and Shakuntala Hegde at First World Kannada Conference in Mysuru.jpg|thumb|right|Vedanta Hemmige (left) accompanying Chief Minister Ramakrishna Hegde (centre) and Shakuntala Hegde (right) during the First World Kannada Conference in Mysuru]]
+Before entering state politics, Hemmige served for about 15 years as an elected member of the Mysuru Municipal Council.<ref name="Gururaj2026" /> He also headed several civic, labour, and cooperative organisations, serving as president of the Mysore Urban Planning Authority, [[Bharat Sevadal]], the Mysore District Freedom Fighters' Association (later becoming its honorary president), cooperative societies, and trade unions.<ref name="Gururaj2026" /><ref name="DH2011" />
+
+After contesting earlier assembly elections from [[Mysore City South Assembly constituency|Mysore City South]] and Krishnaraja, Hemmige won the [[Krishnaraja Assembly constituency|Krishnaraja]] seat in the [[1985 Karnataka Legislative Assembly election]] on a [[Janata Party]] ticket, serving as an MLA until 1989.<ref name="NIE2011" /><ref name="SOM2018">{{cite news |title=K.R. Constituency: Seven contenders for ticket in BJP waiting for Amit Shah's arrival tonight |url=https://starofmysore.com/k-r-constituency-seven-contenders-for-ticket-in-bjp-waiting-for-amit-shahs-arrival-tonight/ |work=[[Star of Mysore]] |date=29 March 2018 |access-date=30 November 2026}}</ref><ref name="DH2011" /> Despite belonging to the ruling party, he often criticized his own government's policies in the Assembly; when Chief Minister Ramakrishna Hegde questioned his public criticism, Hemmige replied that wrongdoing was wrong regardless of party, leading Hegde to call him "the opposition within our own party".<ref name="Gururaj2026" />
+
+Hemmige contested the Krishnaraja constituency again as a [[Janata Dal]] candidate in 1989 and 1994.<ref name="Hans2023">{{cite news |title=Brahmins pitching for new candidate at Krishnaraja constituency |url=https://www.thehansindia.com/karnataka/brahmins-pitching-for-new-candidate-at-krishnarajaconstituency-784843 |work=[[The Hans India]] |date=25 February 2023 |access-date=30 November 2026}}</ref><ref name="Gururaj2026" /> After Ramakrishna Hegde was expelled from the Janata Dal, Hemmige backed Hegde and became the Mysuru city president of the [[Janata Dal (United)]]. In his later years, he joined the [[Indian National Congress]].<ref name="Gururaj2026" />
+{{clear}}
+
+== Civic preservation and journalism ==
+[[File:Vedanta Hemmige handing over cheque to Rajashekar Koti in Mysuru.jpg|thumb|right|Vedanta Hemmige (centre) handing over a cheque to ''Andolana'' editor [[Rajashekar Koti]] (left) during an initiative supporting small newspapers in Mysuru]]
+Hemmige helped establish the Freedom Fighters' Memorial at Subbarayanakere Ground in Mysuru.<ref name="Gururaj2026" /><ref name="DH2011" /> When the Mysuru City Corporation proposed building a commercial complex on the ground, Hemmige and other freedom fighters led protests that forced the civic body to drop the plan.<ref name="Gururaj2026" />
+
+Hemmige also worked as a journalist in Mysuru, supported local small-newspaper initiatives, and edited several periodicals, including ''Sidilu'', ''Gharshane'', ''Aruna'', ''Varthaman'', and the Kannada ayurveda weekly ''Vaidya Vartha''.<ref name="NIE2011" /><ref name="Gururaj2026" /><ref name="DH2011" />
+{{clear}}
+
+== Personal life and death ==
+[[File:Vedanta Hemmige with Siddaramaiah and Bhargavi Hemmige.jpg|thumb|right|Vedanta Hemmige (centre) conversing with [[Siddaramaiah]] alongside his daughter-in-law Bhargavi Hemmige]]
+While hospitalized earlier in his life, Hemmige met Lakshmi Devamma, a nurse who treated him.<ref name="Gururaj2026" /> Because he came from an orthodox [[Sri Vaishnavism|Sri Vaishnava]] landowning family, his inter-caste marriage to Lakshmi Devamma drew strong opposition from his relatives and caused his father to break off contact with him.<ref name="Gururaj2026" /> Lakshmi Devamma died in 2007.<ref name="NIE2011" /><ref name="DH2011" /> They had one son, Deshikan Hemmige, and three daughters, and lived at "Indraprastha" on New Kantharaj Urs Road in the T. K. Layout / Kuvempunagar area of Mysuru.<ref name="NIE2011" /><ref name="DH2011" /> His daughter-in-law, Bhargavi Hemmige, also accompanied him in his public and civic activities.
+
+Hemmige died on 4 May 2011 at his home in Mysuru, aged 82, after a brief illness and hospitalization.<ref name="TOI2011" /><ref name="DH2011" /> The Mysuru district administration accorded him state police honours at Freedom Fighters' Memorial Park at Subbarayanakere, and he was cremated at Harishchandra Ghat at the foot of [[Chamundi Hills]].<ref name="NIE2011" /><ref name="TOI2011" /><ref name="DH2011" /> In June 2011, the [[Karnataka Legislative Council]] passed formal obituary tributes to him.<ref name="KLC2013">{{cite report |title=Karnataka Legislative Council: A Review 2008 to 2013 |publisher=Karnataka Legislature Secretariat |url=https://kla.kar.nic.in/assembly/research/lc_review_2008-13.pdf |access-date=30 November 2026}}</ref>
+{{clear}}
+
+== Legacy ==
+Two traffic circles in Mysuru were named after him: '''Vedanta Hemmige Circle''' near [[Ballal Circle]] and another circle on JLB Road near SDM College.<ref name="MM2020">{{cite news |title=ವೇದಾಂತ ಹೆಮ್ಮಿಗೆ ವೃತ್ತದಲ್ಲಿ 2 ಕಿರು ಉದ್ಯಾನ ಲೋಕಾರ್ಪಣೆ |url=https://mysurumithra.com/2-minor-garden-opening-in-vedanta-hampi-circle/ |work=Mysuru Mithra |language=kn |date=20 September 2020 |access-date=30 November 2026}}</ref><ref name="DH2011" />
+
+== References ==
+{{Reflist}}
+
+{{DEFAULTSORT:Hemmige, Vedanta}}
+[[:Category:1928 births]]
+[[:Category:2011 deaths]]
+[[:Category:People from Mysore district]]
+[[:Category:Indian independence activists from Karnataka]]
+[[:Category:Janata Party politicians]]
+[[:Category:Janata Dal politicians]]
+[[:Category:Janata Dal (United) politicians]]
+[[:Category:Indian National Congress politicians from Karnataka]]
+[[:Category:Karnataka MLAs 1985–1989]]
+[[:Category:Kannada-language journalists]]
+[[:Category:Trade unionists from Karnataka]]

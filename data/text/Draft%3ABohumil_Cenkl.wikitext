@@ -1,0 +1,91 @@
+{{AfC submission|d|ai|u=Michal63|ns=118|decliner=Sulfurboy|declinets=20261123013409|ts=20261123013207}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Draft prepared with research assistance at my request, entirely from published sources cited in the draft.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Michal63|michal63]] ([[User talk:Michal63|talk]]) 01:32, 23 November 2026 (UTC)}}
+
+----
+
+{{Short description|Czech-American mathematician}}
+{{Draft topics|biography|stem}}
+{{AfC topic|bdp}}
+
+{{Infobox scientist
+| name          = Bohumil Cenkl
+| birth_date    = {{birth date|1934|12|19|df=y}}
+| birth_place   = [[Bohunovice]], [[Czechoslovakia]]
+| death_date    = {{death date and age|2006|5|4|1934|12|19|df=y}}
+| death_place   = [[Waban, Massachusetts]], United States
+| nationality   = Czech-American
+| fields        = [[Geometry]], [[algebraic topology]]
+| workplaces    = [[Northeastern University]]
+| alma_mater    = [[Charles University]]<br />[[Czechoslovak Academy of Sciences]]
+| known_for     = Cenkl–Porter (tame) de Rham complex
+}}
+
+'''Bohumil Cenkl''' (19 December 1934 – 4 May 2006) was a Czech-American mathematician, a professor of mathematics at [[Northeastern University]] in Boston. Working in [[geometry]] and [[algebraic topology]], he is known for the filtered [[de Rham complex]] he constructed with Richard D. Porter — called the '''Cenkl–Porter complex''' or ''tame de Rham complex'' — which extends the methods of [[rational homotopy theory]] so as to retain information about [[torsion (algebra)|torsion]] in the [[homotopy groups]] of a space, and for related work on the [[Lazard ring|Lazard completion]] of the [[fundamental group]].
+
+== Early life and education ==
+Cenkl was born on 19 December 1934 in [[Bohunovice]], in what was then [[Czechoslovakia]], the son of Bohumil Cenkl and Hermina Vaclavkova.<ref name="ssdi">{{cite web |title=Cenkl Family History |website=SortedByName |url=https://sortedbyname.com/letter_c/cenkl.html |access-date=2026-11-22}}</ref><ref name="svu">{{cite journal |journal=Zprávy SVU |title=Zprávy SVU (SVU News) |issue=4/2004 |date=2004 |url=https://files.scriptum.cz/scriptum/zpravy-svu/news_2004_4_txt.pdf |publisher=Czechoslovak Society of Arts and Sciences}}</ref> He studied in Prague and defended his candidate dissertation, ''Plocha v prostoru s projektivní konexí'' ("A surface in a space with projective connection"), at the Faculty of Mathematics and Physics of [[Charles University]] on 6 December 1961.<ref>{{cite journal |title=Obhajoby disertačních prací kandidátů věd |journal=Časopis pro pěstování matematiky |volume=87 |issue=3 |date=1962 |pages=386–388 |url=https://dml.cz/manakin/bitstream/handle/10338.dmlcz/117437/CasPestMat_087-1962-3_16.pdf}}</ref> He received the [[RNDr.]] degree from Charles University in 1967 and the [[DrSc|Dr.Sc.]] degree from the [[Czechoslovak Academy of Sciences]] in 1968.<ref name="svu" />
+
+His earliest papers, published from 1960 in Prague journals, concerned classical [[differential geometry]]: surfaces in spaces with a projective connection, congruences of lines, and the theory of [[elliptic operator|elliptic differential operators]].<ref>{{cite journal |last=Cenkl |first=Bohumil |title=A surface in a space with projective connexion |journal=Commentationes Mathematicae Universitatis Carolinae |volume=1 |issue=4 |date=1960 |pages=28–33 |url=http://dml.cz/dmlcz/104882}}</ref><ref>{{cite journal |last=Cenkl |first=Bohumil |title=The elliptic differential operators |journal=Commentationes Mathematicae Universitatis Carolinae |volume=8 |issue=2 |date=1967 |pages=175–197 |url=https://eudml.org/doc/16206}}</ref>
+
+== Career ==
+By the late 1970s Cenkl was a professor of mathematics at [[Northeastern University]] in Boston, Massachusetts, where he spent the remainder of his career.<ref name="svu" /> His work there was supported in part by the [[National Science Foundation]], including a grant on "Complexes of the De Rham Types" (1977–1981).<ref>{{cite web |title=NSF Award — Complexes of the De Rham Types |website=National Science Foundation awards database |url=http://data.nber.org/nsf-awards/data/1977/7704945.xml |access-date=2026-11-22}}</ref> Most of his later research was carried out jointly with his Northeastern colleague Richard D. Porter.
+
+In 2004 he took part in the World Congress of the [[Czechoslovak Society of Arts and Sciences]] (SVU), speaking on "From Olomouc to Olomouc" in a symposium in which Czech and Slovak scientists abroad recounted their lives and careers.<ref>{{cite journal |journal=Zprávy SVU |title=Zprávy SVU (SVU News) |issue=3/2004 |date=2004 |url=https://www.svu2000.org/publications/news03-2004.pdf |publisher=Czechoslovak Society of Arts and Sciences}}</ref>
+
+== Research ==
+=== The Cenkl–Porter de Rham complex ===
+[[Dennis Sullivan]]'s rational homotopy theory models a space by a commutative [[differential graded algebra]] of polynomial differential forms with rational coefficients. Because the coefficients are rational, such models cannot see torsion in homotopy or cohomology. Following a filtered construction of [[Henri Cartan]] and W. Miller, Cenkl and Porter built a refinement that keeps track of denominators in a controlled way.
+
+To a [[simplicial complex]] ''X'' they associated a commutative differential graded algebra ''T''(''X'') of "tame" polynomial differential forms, together with a filtration ''T''<sup>*,''q''</sup>(''X'') whose ''q''-th stage is a module over the ring '''Q'''<sub>''q''</sub> = '''Z'''[1/2, …, 1/''q''] (the rationals with the primes up to ''q'' inverted). They proved a [[de Rham theorem]] for this complex: integration of forms induces an isomorphism ''H''<sup>''p''</sup>(''T''<sup>*,''q''</sup>(''X'')) ≅ ''H''<sup>''p''</sup>(''X''; '''Q'''<sub>''q''</sub>) in every degree, not merely in degrees below ''q'' as in the Cartan–Miller theory, and the isomorphism respects the product structure.<ref name="mejias">{{cite journal |last=Mejias |first=Luis Fernando |title=The de Rham theorem for the noncommutative complex of Cenkl and Porter |journal=International Journal of Mathematics and Mathematical Sciences |volume=30 |issue=11 |date=2002 |pages=667–696 |doi=10.1155/S016117120200769X |url=http://emis.maths.tcd.ie/journals/HOA/IJMMS/Volume30_11/613828.pdf}}</ref><ref>{{cite journal |last1=Cenkl |first1=Bohumil |last2=Porter |first2=Richard |title=de Rham theorem with cubical forms |journal=Pacific Journal of Mathematics |volume=112 |issue=1 |date=1984 |pages=35–48 |doi=10.2140/PJM.1984.112.35}}</ref> A free model built from ''T''(''X'') recovers most of the torsion in the homotopy groups of ''X'', and the construction yields equivalences between homotopy categories of certain finite [[CW complex]]es and algebraic homotopy categories of commutative differential graded algebras — and of differential graded [[Lie algebra]]s — over the integers, extending the dictionary of rational homotopy theory beyond rational coefficients.<ref name="mejias" /><ref>{{cite journal |last1=Cenkl |first1=Bohumil |last2=Porter |first2=Richard |title=Algebraic categories and the homotopy theory of some C.W. complexes |journal=Astérisque |volume=113–114 |date=1984 |pages=173–178 |url=https://www.numdam.org/item/AST_1984__113-114__173_0.pdf}}</ref>
+
+Applying the complex to the fundamental group, Cenkl and Porter computed its [[Lazard ring|Lazard completion]] — a completion, finer than the classical [[Malcev completion]], that retains torsion information — from the tame de Rham complex by [[Chen Hongzhe|K. T. Chen]]'s method of iterated integrals.<ref>{{cite journal |last1=Cenkl |first1=Bohumil |last2=Porter |first2=Richard |title=Lazard completion of a group and free differential graded algebra models over subrings of the rationals |journal=Topology |volume=23 |issue=4 |date=1984 |pages=445–457 |doi=10.1016/0040-9383(84)90005-3 }}</ref> In a solo 1989 paper he constructed Steenrod and Pontryagin–Thom power operations directly in the de Rham complex, showing that the [[commutative cochains problem]] has no solution over the integers; the paper is cited in historical accounts of that problem.<ref>{{cite journal |last=Cenkl |first=Bohumil |title=Cohomology operations from higher products in the de Rham complex |journal=Pacific Journal of Mathematics |volume=140 |issue=1 |date=1989 |pages=21–33 |doi=10.2140/pjm.1989.140.21 |url=https://projecteuclid.org/journals/pacific-journal-of-mathematics/volume-140/issue-1/Cohomology-operations-from-higher-products-in-the-de-Rham-complex/pjm/1102647247.short}}</ref><ref>{{cite web |last=Baez |first=John |author-link=John Baez |title=This Week's Finds in Mathematical Physics (Week 288) |website=University of California, Riverside |url=https://math.ucr.edu/home/baez/twf_html/week288.html |access-date=2026-11-22}}</ref>
+
+The complex has continued to be used and extended by other authors: Luis Fernando Mejias constructed a [[noncommutative geometry|noncommutative]] version of the Cenkl–Porter complex in the sense of [[Alain Connes]] and proved the corresponding de Rham theorem for it.<ref name="mejias" /> Cenkl's separate work on residues of [[holomorphic foliation]]s produced an algorithm for computing [[Baum–Bott residue]]s at singularities of unexpected dimension, which later authors have applied and generalised.<ref>{{cite journal |last1=Corrêa |first1=Maurício |last2=Lourenço |first2=Fernando |title=Determination of Baum-Bott residues of higher codimensional foliations |journal=Asian Journal of Mathematics |volume=23 |issue=3 |date=2019 |pages=527–538 |doi=10.4310/AJM.2019.v23.n3.a8 |arxiv=1612.05787}}</ref>
+
+=== Nilmanifolds and cyclic homology ===
+With Porter, Cenkl also studied the correspondence between [[nilmanifold]]s and nilpotent Lie algebras over the integers, giving spectral sequences computing the integral cohomology of a nilmanifold and a construction of a nilmanifold from a Lie algebra with rational basis — a construction still cited in work on nilpotent Lie groups.<ref>{{cite journal |last1=Cenkl |first1=Bohumil |last2=Porter |first2=Richard |title=Nilmanifolds and associated Lie algebras over the integers |journal=Pacific Journal of Mathematics |volume=193 |issue=1 |date=2000 |pages=5–29 |doi=10.2140/pjm.2000.193.5}}</ref><ref>{{cite arXiv |last=Amann |first=Manuel |title=On quasi-isometric nilpotent Lie groups |year=2017 |eprint=1710.04542 |class=math.GR}}</ref> With Micheline Vigué-Poirrier he computed [[Hochschild homology|Hochschild]] and [[cyclic homology]] for cochain algebras associated to nilmanifolds.<ref>{{cite book |last1=Cenkl |first1=Bohumil |last2=Vigué-Poirrier |first2=Micheline |chapter=Hochschild and cyclic homology of an almost commutative cochain algebra associated to a nilmanifold |title=Algebraic Topology: New Trends in Localization and Periodicity |series=Progress in Mathematics |volume=136 |publisher=Birkhäuser |date=1996 |pages=69–85}}</ref>
+
+== Personal life ==
+In 1968 Cenkl came to the United States, arriving first in [[Princeton, New Jersey]], with his wife Jirina (Gina) and their five-year-old son Michal; the family settled in [[Waban, Massachusetts]], a village of [[Newton, Massachusetts|Newton]], where their younger son Pavel was born.<ref name="gazette">{{cite news |title=Bohumil Cenkl, 72, Was Artist and Math Professor |newspaper=Vineyard Gazette |date=19 May 2006 |url=https://vineyardgazette.com/obituaries/2006/05/19/bohumil-cenkl-72-was-artist-and-math-professor/ |access-date=2026-11-22}}</ref> Known as "Mila", he was also a painter: he spent part of the year at Harthaven in [[Oak Bluffs]] on [[Martha's Vineyard]], where he painted and exhibited, and the family also kept a seasonal home in [[Mittersill, New Hampshire]].<ref name="gazette" /><ref>{{cite news |title=Paid Notice: Deaths — CENKL, BOHUMIL |newspaper=The New York Times |date=7 May 2006 |url=https://www.nytimes.com/2006/05/07/classified/paid-notice-deaths-cenkl-bohumil-o-waban.html |access-date=2026-11-22}}</ref> He died on 4 May 2006, aged 71, and was buried in [[Newton Cemetery]] in Newton.<ref name="ssdi" /><ref>{{cite web |title=Bohumil Cenkl (1934–2006): Grave Location in Newton, MA |website=PeopleLegacy |url=https://peoplelegacy.com/bohumil_cenkl-1H3n4i1 |access-date=2026-11-22}}</ref>
+
+== Selected publications ==
+* "A surface in a space with projective connexion", ''Commentationes Mathematicae Universitatis Carolinae'' 1:4 (1960), 28–33.
+* "On the local map of manifolds", ''Commentationes Mathematicae Universitatis Carolinae'' 4:1 (1963), 15–28.
+* "Réseaux semiconjugués sur une surface dans l'espace à connexion projective à quatre dimensions", ''Czechoslovak Mathematical Journal'' 13:4 (1963), 492–506.
+* "The elliptic differential operators", ''Commentationes Mathematicae Universitatis Carolinae'' 8:2 (1967), 175–197.
+* "Cohomology groups associated with the ∂∂̄-operator", ''Pacific Journal of Mathematics'' 39 (1971), 351–369.
+* "On a connection with torsion zero", ''Commentationes Mathematicae Universitatis Carolinae'' 13 (1972).
+<!-- CHECK BEFORE SUBMITTING: AMS lists an English version, "Affine connections with zero torsion", Proc. Sympos. Pure Math. 23 (1973), MR 0339206. Keep only one of the two entries unless both are confirmed as distinct papers. -->
+* (with Richard Porter) "Complétion de Lazard des groupes par des formes différentielles", ''Comptes rendus de l'Académie des Sciences, Paris'' 288 (1979), Série A, 445–447.
+* (with Richard Porter) "Cup-i product and higher homotopies in the de Rham complex", ''Publicacions Matemàtiques'' 26:3 (1982).
+* (with Richard Porter) "Differential forms and torsion in the fundamental group", ''Advances in Mathematics'' 48 (1983), 189–204.
+* (with Richard Porter) "de Rham theorem with cubical forms", ''Pacific Journal of Mathematics'' 112:1 (1984), 35–48.
+* (with Richard Porter) "Lazard completion of a group and free differential graded algebra models over subrings of the rationals", ''Topology'' 23:4 (1984), 445–457.
+<!-- CHECK BEFORE SUBMITTING: end page 457 taken from the journal issue; verify against the printed issue or publisher listing. -->
+* (with Richard Porter) "Algebraic categories and the homotopy theory of some C.W. complexes", ''Astérisque'' 113–114 (1984), 173–178.
+* (with Richard Porter) "Cohomology of nilmanifolds", in ''Algebraic Topology — Rational Homotopy'', Lecture Notes in Mathematics 1318, Springer, 1988.
+* "Cohomology operations from higher products in the de Rham complex", ''Pacific Journal of Mathematics'' 140:1 (1989), 21–33.
+* (with Richard Porter) "Algorithm for the computation of the cohomology of ℑ-groups", Lecture Notes in Mathematics 1509, Springer, 1992, 79–94.
+* (with Micheline Vigué-Poirrier) "The cyclic homology of P(G)", in ''Proceedings of the Winter School "Geometry and Topology"'', Circolo Matematico di Palermo, 1993, 195–199.
+* "Cohomologie d'intersection modérée. Un théorème de de Rham", ''Pacific Journal of Mathematics'' 169 (1995), 235–289.
+* (with Micheline Vigué-Poirrier) "Hochschild and cyclic homology of an almost commutative cochain algebra associated to a nilmanifold", in ''Algebraic Topology: New Trends in Localization and Periodicity'', Progress in Mathematics 136, Birkhäuser, 1996, 69–85.
+* (with Richard Porter) "Nilmanifolds and associated Lie algebras over the integers", ''Pacific Journal of Mathematics'' 193:1 (2000), 5–29.
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [https://msp.org/index/ail.php?jpath=pjm&l=C Bohumil Cenkl in the Pacific Journal of Mathematics author index] (Mathematical Sciences Publishers)
+
+{{DEFAULTSORT:Cenkl, Bohumil}}
+[[:Category:1934 births]]
+[[:Category:2006 deaths]]
+[[:Category:20th-century Czech mathematicians]]
+[[:Category:Czech emigrants to the United States]]
+[[:Category:Northeastern University faculty]]
+[[:Category:Algebraic topologists]]
+[[:Category:Differential geometers]]
+[[:Category:Charles University alumni]]
+[[:Category:People from Waban, Massachusetts]]
+[[:Category:Burials at Newton Cemetery]]

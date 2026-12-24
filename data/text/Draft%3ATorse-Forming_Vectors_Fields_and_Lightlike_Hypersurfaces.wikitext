@@ -1,0 +1,205 @@
+{{Short description|Vector field on a (semi-)Riemannian manifold whose covariant derivative is a combination of the identity and a rank-one term}}
+{{Draft topics|physics}}
+{{AfC topic|stem}}
+{{AfC submission|||ts=20261207184808|u=Charlesaveved|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Use of  Google Translate to help translate originally from French.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Charlesaveved|Charlesaveved]] ([[User talk:Charlesaveved|talk]]) 18:48, 7 December 2026 (UTC)}}
+{{AfC submission|T}}
+
+In [[differential geometry]], a '''torse-forming vector field''' is a [[vector field]] <math>K</math> on a [[Riemannian manifold|(semi-)Riemannian manifold]] <math>(\bar M,\bar g)</math> whose [[covariant derivative]] with respect to the [[Levi-Civita connection]] is a combination of the identity and a term proportional to <math>K</math> itself. The notion was introduced by [[Kentaro Yano]] in 1944.<ref name="Yano1944">{{cite journal |last=Yano |first=Kentaro |title=On the torse-forming directions in Riemannian spaces |journal=Proceedings of the Imperial Academy |volume=20 |issue=6 |pages=340–345 |year=1944}}</ref> Torse-forming fields and their special cases (concircular, concurrent, recurrent, torqued) are used in the theory of [[submanifold]]s, in [[general relativity]] and in [[cosmology]].<ref name="Mihai2013">{{cite journal |last1=Mihai |first1=Adela |last2=Mihai |first2=Ion |title=Torse forming vector fields and exterior concurrent vector fields on Riemannian manifolds and applications |journal=Journal of Geometry and Physics |volume=73 |pages=200–208 |year=2013 |doi=10.1016/j.geomphys.2013.06.002 |bibcode=2013JGP....73..200M }}</ref><ref>{{cite journal |last1=Capozziello |first1=Salvatore |last2=Mantica |first2=Carlo Alberto |last3=Molinari |first3=Luca Guido |title=Cosmological perfect fluids in higher-order gravity |journal=General Relativity and Gravitation |volume=52 |issue=4 |page=36 |year=2020 |doi=10.1007/s10714-020-02690-2 |arxiv=1908.10176 |bibcode=2020GReGr..52...36C }}</ref> They have also been used to study null (lightlike) hypersurfaces of [[Lorentzian manifold]]s, where they constrain both the geometry of the hypersurface and the curvature of the ambient space.<ref name="KA2026" />
+
+== Definition ==
+Let <math>\bar\nabla</math> be the Levi-Civita connection of a semi-Riemannian manifold <math>(\bar M,\bar g)</math>. A vector field <math>K</math> on <math>\bar M</math> is ''torse-forming'' if there exist a smooth function <math>\Psi</math> and a [[differential form|1-form]] <math>\mu</math> such that
+
+<math display="block">\bar\nabla_U K = \Psi\,U + \mu(U)\,K</math>
+
+for every vector field <math>U</math>. The function <math>\Psi</math> is called the ''conformal scalar'' and <math>\mu</math> the ''generating form''.<ref name="Mihai2013" /> The vector field <math>W</math> dual to <math>\mu</math>, defined by <math>\mu(U)=\bar g(U,W)</math>, is the ''generating vector field''.
+
+=== Special cases ===
+{| class="wikitable"
+! Name !! Condition !! Equation
+|-
+| Closed conformal (concircular) || <math>\mu = 0</math> || <math>\bar\nabla_U K = \Psi U</math>
+|-
+| Concurrent || <math>\mu = 0</math>, <math>\Psi</math> a non-zero constant || <math>\bar\nabla_U K = \Psi U</math>
+|-
+| Recurrent || <math>\Psi = 0</math>, <math>\mu \neq 0</math> || <math>\bar\nabla_U K = \mu(U)K</math>
+|-
+| Parallel || <math>\Psi = 0</math>, <math>\mu = 0</math> || <math>\bar\nabla K = 0</math>
+|-
+| Torqued || <math>\mu(K) = 0</math> || <math>\bar\nabla_U K = \Psi U + \mu(U)K</math>
+|}
+
+A '''torqued vector field''' is a nowhere-zero torse-forming field with <math>\mu(K)=0</math>; it is ''proper'' if it is not concircular, that is, if <math>\mu\neq0</math>. Torqued fields were introduced and classified by [[Bang-Yen Chen]].<ref name="Chen2017">{{cite journal |last=Chen |first=Bang-Yen |title=Classification of torqued vector fields and its applications to Ricci solitons |journal=Kragujevac Journal of Mathematics |volume=41 |issue=2 |pages=239–250 |year=2017 |doi=10.5937/KgJMath1702239C }}</ref>
+
+If <math>K</math> is a [[null vector]] field, then <math>0=U\,\bar g(K,K)=2\Psi\,\bar g(U,K)</math> for all <math>U</math>, hence <math>\Psi=0</math> and <math>K</math> is recurrent.<ref name="KA2026" />
+
+== Basic properties ==
+Let <math>\bar M</math> have dimension <math>n+2</math>. Put <math>\theta=\bar g(K,K)</math> and let <math>\gamma=\bar g(\,\cdot\,,K)</math> be the 1-form metrically dual to <math>K</math>. For a torse-forming field <math>K</math> the following hold:<ref name="KA2026" />
+
+* <math>d\gamma(U,V)=\mu(U)\gamma(V)-\mu(V)\gamma(U)</math>.
+* <math>(\mathcal L_K\bar g)(U,V)=2\Psi\,\bar g(U,V)+\mu(U)\gamma(V)+\mu(V)\gamma(U)</math>.
+* <math>\operatorname{div}K=(n+2)\Psi+\mu(K)</math>.
+* <math>\operatorname{grad}\theta=2\Psi K+2\theta W</math>.
+* <math>\operatorname{Ric}(K,K)=(n+1)\bigl(\Psi\mu(K)-\bar g(\operatorname{grad}\Psi,K)\bigr)</math>.
+
+If <math>K</math> is torqued and <math>U\perp K</math>, then <math>\Psi\mu(U)-U(\Psi)=d\mu(U,K)</math> and <math>\operatorname{Ric}(U,K)=(n+2)\bigl(\Psi\mu(U)-U(\Psi)\bigr)</math>.<ref name="KA2026" />
+
+On a [[Lorentzian manifold]], if <math>K</math> is nowhere null and has constant length, then <math>\gamma</math> is closed and <math>\Psi^2=\theta\,\mu(W)</math>. If moreover <math>K</math> is torqued, then either <math>K</math> is parallel or <math>W</math> is lightlike. If <math>K</math> is torqued, then either <math>K</math> is null recurrent or <math>W</math> is lightlike.<ref name="KA2026" />
+
+=== Torqued fields on special manifolds ===
+* On a twisted product <math>I\times_f F</math>, every torqued vector field has the form <math>K=\Psi f\,\partial_t</math>, where <math>t</math> is an arc-length parameter on <math>I</math> and <math>\Psi</math> is a non-zero function on <math>F</math>.<ref name="Chen2017" />
+* On an [[Einstein manifold]], every torqued vector field has the form <math>K=\Phi Z</math>, where <math>Z</math> is a concircular vector field and <math>Z(\Phi)=0</math>; conversely, every field of this form is torqued.<ref name="Chen2017" />
+
+== Examples ==
+* In [[Euclidean space]] or [[Minkowski space]] the [[position vector]] field <math>x</math> satisfies <math>\bar\nabla_U x=U</math>, so it is concurrent.
+* On a [[generalized Robertson–Walker spacetime]] <math>I\times_\psi H</math> with metric <math>-du^2+\psi(u)^2g_H</math>, the field <math>\psi\,\partial_u</math> is a timelike closed conformal vector field with conformal factor <math>\psi'</math>.<ref name="KA2026" /><ref>{{cite journal |last1=Mantica |first1=Carlo Alberto |last2=Molinari |first2=Luca Guido |title=Generalized Robertson–Walker spacetimes – a survey |journal=International Journal of Geometric Methods in Modern Physics |volume=14 |year=2017 |issue=3 |pages=1730001–1730029 |doi=10.1142/S021988781730001X |arxiv=1612.07021 |bibcode=2017IJGMM..1430001M }}</ref>
+* On Minkowski space <math>\mathbb R^4_1</math> with metric <math>g_0=-dt^2+dx_1^2+dx_2^2+dx_3^2</math>, consider the conformal metric <math>g=e^{2t}g_0</math>. The field <math>K=e^{-t}\partial_t</math> is torse-forming for <math>g</math> with <math>\Psi=-e^{-t}</math> and generating vector field <math>W=e^{-t}K</math>.<ref name="KA2026" />
+
+== Null hypersurfaces and the rigging technique ==
+A hypersurface <math>M</math> of a semi-Riemannian manifold is ''null'' (or ''lightlike'') if the metric induced on it is degenerate. Its normal bundle then lies inside its tangent bundle, and the usual methods for non-degenerate submanifolds fail. The classical approach of Duggal and Bejancu fixes a null section and a screen distribution (or a null transversal section) on <math>M</math>, which introduces two independent arbitrary choices.<ref>{{cite book |last1=Duggal |first1=Krishan L. |last2=Bejancu |first2=Aurel |title=Lightlike Submanifolds of Semi-Riemannian Manifolds and Applications |publisher=Kluwer Academic |location=Dordrecht |year=1996}}</ref>
+
+The '''rigging technique''' of Gutiérrez and Olea instead fixes a single vector field.<ref name="GO2016">{{cite journal |last1=Gutiérrez |first1=Manuel |last2=Olea |first2=Benjamín |title=Induced Riemannian structures on null hypersurfaces |journal=Mathematische Nachrichten |volume=289 |pages=1219–1236 |year=2016 |issue=10 |doi=10.1002/mana.201400355 |arxiv=1207.1030 }}</ref> A ''rigging'' for a null hypersurface <math>M\subset\bar M</math> of dimension <math>n+1</math> is a vector field <math>E</math>, defined on an open set containing <math>M</math>, that is nowhere tangent to <math>M</math>. Write <math>\alpha=\bar g(E,\cdot)</math> and let <math>\omega</math> be the pullback of <math>\alpha</math> to <math>M</math>. A rigging determines:
+
+* a non-degenerate ''rigged metric'' <math>\tilde g</math> on <math>M</math>, the pullback of <math>\bar g+\alpha\otimes\alpha</math>;
+* the unique null ''rigged vector field'' <math>\xi</math>, with <math>\bar g(E,\xi)=1</math>, which spans the radical distribution <math>TM^\perp</math>;
+* the ''screen distribution'' <math>S(E)=\ker\omega</math>, so that <math>TM=S(E)\oplus_{\text{orth}}\operatorname{span}(\xi)</math>;
+* the unique null transversal vector field <math>N=E-\tfrac12\bar g(E,E)\,\xi</math>, with <math>\bar g(N,\xi)=1</math>.
+
+These give the splitting
+
+<math display="block">\begin{aligned}
+T\bar M|_M &= TM\oplus\operatorname{span}(N)\\
+&=\bigl(S(E)\oplus\operatorname{span}(\xi)\bigr)\oplus\operatorname{span}(N).
+\end{aligned}</math>
+
+A null hypersurface equipped with a rigging is called '''normalized''' and written <math>(M,E)</math>.<ref name="GO2016" />
+
+=== Gauss and Weingarten formulas ===
+Let <math>P</math> be the projection of <math>TM</math> onto <math>S(E)</math>. For <math>U,V\in\Gamma(TM)</math>,
+
+<math display="block">\begin{aligned}
+\bar\nabla_U V &= \nabla_U V + B(U,V)\,N,\\
+\bar\nabla_U N &= -A_N U + \tau(U)\,N,\\
+\nabla_U PY &= \nabla^*_U PY + C(U,PY)\,\xi,\\
+\nabla_U \xi &= -A^*_\xi U - \tau(U)\,\xi.
+\end{aligned}</math>
+
+Here <math>B</math> and <math>C</math> are the second fundamental forms of <math>M</math> and of the screen distribution, <math>A_N</math> and <math>A^*_\xi</math> are the corresponding shape operators, and <math>\tau(U)=\bar g(\bar\nabla_U N,\xi)</math>. The induced connection <math>\nabla</math> is not metric: <math>(\nabla_U g)(V,Z)=B(U,V)\omega(Z)+B(U,Z)\omega(V)</math>. The form <math>C</math> is in general not symmetric, since <math>C(U,V)-C(V,U)=\omega([U,V])</math> for <math>U,V</math> in the screen.<ref name="KA2026" />
+
+=== Umbilicity and screen quasi-conformality ===
+<math>(M,E)</math> is ''totally umbilic'' (respectively ''totally geodesic'') if <math>B=\beta g</math> for a function <math>\beta</math> (respectively <math>B=0</math>). The screen distribution is ''totally umbilic'' (respectively ''totally geodesic'') if <math>C(U,PV)=\lambda\,g(U,V)</math> (respectively <math>A_N=0</math>).
+
+Atindogbé and Duggal introduced null hypersurfaces with a ''conformal screen'', where the two shape operators are proportional.<ref>{{cite journal |last1=Atindogbé |first1=Cyriaque |last2=Duggal |first2=Krishan L. |title=Conformal screen on lightlike hypersurfaces |journal=International Journal of Pure and Applied Mathematics |volume=11 |pages=421–442 |year=2004}}</ref> Navarro, Palmas and Solís extended this notion.<ref name="NPS2020">{{cite journal |last1=Navarro |first1=Matías |last2=Palmas |first2=Oscar |last3=Solís |first3=Didier A. |title=Null screen quasi-conformal hypersurfaces in semi-Riemannian manifolds and applications |journal=Mathematische Nachrichten |volume=293 |pages=1534–1553 |year=2020 |issue=8 |doi=10.1002/mana.201800494 |arxiv=1810.03735 }}</ref> A normalized null hypersurface has a '''quasi-conformal screen distribution''' if
+
+<math display="block">A_N U=\kappa\,A^*_\xi U+\sigma\,PU</math>
+
+for some functions <math>\kappa,\sigma</math>, equivalently <math>C(U,PV)=\kappa B(U,PV)+\sigma g(PU,PV)</math>. For <math>\sigma=0</math> the screen is ''conformal''. A quasi-conformal screen distribution is integrable.<ref name="NPS2020" />
+
+=== Examples ===
+* In a generalized Robertson–Walker spacetime <math>I\times_\psi H</math>, the timelike closed conformal field <math>E=\psi\,\partial_u</math> can serve as a rigging for any null hypersurface. Then <math>\tau=0</math> and <math>A_N U=\tfrac12\psi^2A^*_\xi U-\psi' PU</math>, so the hypersurface is screen quasi-conformal.<ref name="KA2026" />
+* The null cone <math>-(u^0)^2+\sum_{i=1}^{n+1}(u^i)^2=0</math>, <math>u^0\neq0</math>, of Minkowski space <math>\mathbb R^{n+2}_1</math> is a normalized null hypersurface with rigging <math>E=-\tfrac1{u^0}\partial_{u^0}</math>. Its rigged vector field <math>\xi</math> is the position vector field, which is concurrent, so <math>A^*_\xi U=-U</math> on the screen and <math>A_N U=\tfrac{1}{2(u^0)^2}A^*_\xi U</math>: the cone has a conformal screen.<ref name="KA2026" />
+
+== Torse-forming fields on normalized null hypersurfaces ==
+Let <math>K</math> be a torse-forming field on <math>\bar M</math> and <math>(M,E)</math> a normalized null hypersurface. Along <math>M</math>, <math>K</math> decomposes as
+
+<math display="block">K=K^S+a\,\xi+b\,N,</math>
+
+where <math>K^S\in\Gamma(S(E))</math>, <math>a=\bar g(K,N)</math> and <math>b=\bar g(K,\xi)</math>. Comparing this decomposition with the torse-forming equation gives, for <math>U</math> tangent to <math>M</math>:<ref name="KA2026" />
+
+<math display="block">\begin{aligned}
+\nabla^*_U K^S &= a\,A^*_\xi U+b\,A_N U+\Psi\,PU+\mu(U)K^S,\\
+\Psi\,\omega(U)+a\,\mu(U) &= C(U,K^S)+U(a)-a\,\tau(U),\\
+b\,\mu(U) &= B(U,K^S)+U(b)+b\,\tau(U).
+\end{aligned}</math>
+
+Taking <math>U=\xi</math> gives the first-order equation <math>b\bigl(\tau(\xi)-\mu(\xi)\bigr)+\xi(b)=0</math>. If the screen is quasi-conformal, one also has <math>\Psi+a\bigl(\tau(\xi)+\mu(\xi)\bigr)-\xi(a)=0</math>. For a timelike <math>K</math> with <math>b</math> constant along the integral curves of <math>\xi</math>, this yields <math>\tau(\xi)=\mu(\xi)</math> and, when the screen is quasi-conformal, <math>\Psi=\xi(a)-2a\,\tau(\xi)</math>.<ref name="KA2026" />
+
+=== Position of ''K'' relative to the hypersurface ===
+Specializing the three equations above gives the following cases.<ref name="KA2026" />
+
+{| class="wikitable"
+! Position of <math>K</math> !! Consequences
+|-
+| <math>K\in\operatorname{span}(\xi)</math> || <math>a\,A^*_\xi U+\Psi\,PU=0</math>
+|-
+| <math>K\in S(E)</math> || <math>\nabla^*_U K=\Psi PU+\mu(U)K</math>, <math>C(U,K)=\Psi\,\omega(U)</math>, <math>B(U,K)=0</math>
+|-
+| <math>K\in\operatorname{span}(N)</math> || <math>b\,A_N=0</math>, <math>b\,\mu(U)=U(b)+b\,\tau(U)</math>
+|-
+| <math>K\in\operatorname{span}(\xi)\oplus\operatorname{span}(N)</math> || <math>a\,A^*_\xi U+b\,A_N U+\Psi PU=0</math>
+|}
+
+=== Local structure ===
+The following results are due to Kemajou Mbiakop and Abboang Aveved.<ref name="KA2026" /> In each, <math>c_\xi</math> denotes a null curve tangent to <math>TM^\perp=\operatorname{span}(\xi)</math> and <math>L</math> a leaf of the screen distribution <math>S(E)</math>.
+
+* '''Torse-forming field along <math>\xi</math> or <math>N</math>.''' Let <math>K\neq0</math> be torse-forming. If <math>K\in\operatorname{span}(\xi)</math>, then <math>M</math> is totally umbilic. If <math>K\in\operatorname{span}(N)</math>, then <math>M</math> is totally screen geodesic and locally a product <math>c_\xi\times L</math>; in this case there is no proper totally screen umbilic null hypersurface.
+* '''Torse-forming field tangent to the screen.''' If <math>K\in S(E)</math>, then <math>M</math> cannot be a proper totally umbilic or a proper totally screen umbilic null hypersurface.
+* '''Torse-forming rigging.''' Suppose <math>K</math> is nowhere tangent to <math>M</math> and <math>\bar g(K,K)\neq0</math>. Taking <math>E=K</math> as the rigging gives <math>A_N=-\tfrac12\bar g(E,E)A^*_\xi-\Psi P</math>, so the screen is quasi-conformal with <math>\kappa=-\tfrac12\bar g(E,E)</math> and <math>\sigma=-\Psi</math>; hence <math>M</math> is locally a product <math>c_\xi\times L</math>.
+* '''Triple product.''' Let <math>(M,E)</math> be screen quasi-conformal in a Lorentzian manifold, and let <math>K\neq0</math> be torse-forming and tangent to <math>S(E)</math>. If the generating vector field <math>W</math> is tangent to <math>\operatorname{span}(\xi)\oplus\operatorname{span}(N)</math>, then <math>M</math> is locally a triple product <math>c_\xi\times c_K\times M'</math>, where <math>c_K</math> is a curve in the line bundle spanned by <math>K</math> and <math>M'</math> is an <math>(n-1)</math>-dimensional leaf of the orthogonal complement of <math>K</math> in the screen. The proof uses [[Georges de Rham|de Rham]]'s decomposition theorem.<ref>{{cite journal |last=de Rham |first=Georges |title=Sur la réductibilité d'un espace de Riemann |journal=Commentarii Mathematici Helvetici |volume=26 |pages=328–344 |year=1952 |doi=10.1007/BF02564308 }}</ref>
+* '''Torqued fields and warped products.''' Let <math>(M,E)</math> have integrable screen distribution in a Lorentzian manifold, and let <math>K</math> be a torqued vector field tangent to <math>S(E)</math>. Then <math>M</math> is locally a triple product <math>c_\xi\times I\times_f M'</math>, where <math>f</math> is a non-zero function on an open interval <math>I</math> with arc length <math>t</math>, <math>K=\sqrt\theta\,\partial_t</math>, and <math>M'</math> is a semi-Riemannian manifold of dimension <math>n-1</math>. The proof shows that the leaves of the distribution orthogonal to <math>\partial_t</math> are totally umbilic and applies the warped product criterion of O'Neill.<ref name="ONeill1983">{{cite book |last=O'Neill |first=Barrett |title=Semi-Riemannian Geometry with Applications to Relativity |publisher=Academic Press |year=1983}}</ref><ref>{{cite journal |last1=Fernández-López |first1=Manuel |last2=García-Río |first2=Eduardo |last3=Kupeli |first3=Demir N. |last4=Ünal |first4=Bülent |title=A curvature condition for a twisted product to be a warped product |journal=Manuscripta Mathematica |volume=106 |issue=2 |pages=213–217 |year=2001 |doi=10.1007/s002290100204 }}</ref>
+
+== Compact null hypersurfaces ==
+These results ask whether the rigging can be chosen torse-forming together with prescribed geometric properties.<ref name="KA2026" />
+
+* On a simply connected compact normalized null hypersurface of a Lorentzian manifold with a torse-forming rigging <math>E</math>, the generating vector field <math>W</math> cannot be the rigged vector field of <math>M</math>. (If it were, <math>\omega</math> would be closed, hence exact on a simply connected manifold, and the potential function would have a critical point on the compact hypersurface, contradicting the unit length of its gradient for the rigged metric.)
+
+=== Quasi-constant curvature ===
+A manifold has ''quasi-constant curvature'' in the sense of Chen and Yano if its curvature tensor satisfies
+
+<math display="block">\begin{aligned}
+g\bigl(R(U,V)Z,T\bigr) ={}& s\bigl\lbrace g(V,Z)g(U,T)-g(U,Z)g(V,T)\bigr\rbrace\\
+&+t\bigl\lbrace g(U,T)\vartheta(V)\vartheta(Z)-g(U,Z)\vartheta(V)\vartheta(T)\\
+&\qquad+g(V,Z)\vartheta(U)\vartheta(T)-g(V,T)\vartheta(U)\vartheta(Z)\bigr\rbrace
+\end{aligned}</math>
+
+for smooth functions <math>s,t</math> and the 1-form <math>\vartheta=g(\cdot,\zeta)</math> dual to a nowhere-vanishing ''curvature vector field'' <math>\zeta</math>.<ref>{{cite journal |last=Chen |first=Bang-Yen |title=Hypersurfaces of a conformally flat space |journal=Tensor (N.S.) |volume=26 |pages=318–322 |year=1972}}</ref> If <math>\zeta</math> is nowhere tangent to a null hypersurface <math>M</math>, it can be taken as a rigging, and <math>M</math> is then called a ''<math>\zeta</math>-rigging null hypersurface''.<ref>{{cite journal |last=Kemajou Mbiakop |first=Théophile |title=Null hypersurface normalized by the curvature vector field in a Lorentzian manifold of quasi-constant curvature |journal=Acta Mathematica Universitatis Comenianae |volume=94 |issue=2 |pages=87–104 |year=2025 |url=https://geodesic.mathdoc.fr/item/AMUC_2025_94_2_a3/}}</ref>
+
+For such hypersurfaces with a torse-forming curvature vector field <math>\zeta</math>, Kemajou Mbiakop and Abboang Aveved prove:<ref name="KA2026" />
+
+* If the ambient space is simply connected, <math>M</math> is totally umbilic and the generating vector field of <math>\zeta</math> is the rigged vector field of <math>M</math>, then the rigged Riemannian manifold <math>(M,\tilde g)</math> is locally isometric to a warped product <math>(\mathbb R\times L,\,dr^2+f^2h)</math>, where <math>L</math> is the leaf of <math>S(\zeta)</math> through a point and <math>h</math> is a metric conformal to the metric induced on the leaf. The decomposition is global if <math>M</math> is simply connected and <math>\xi</math> is complete.
+* If the ambient space has <math>t\ge0</math> along <math>M</math> and <math>M</math> is simply connected and compact, then <math>M</math> is totally geodesic and the screen distribution is totally umbilic with factor <math>\sigma=-\Psi</math>.
+* If the ambient space is a 4-dimensional Lorentzian manifold with <math>t\ge0</math> along <math>M</math> and <math>M</math> is compact with finite [[fundamental group]], then the normalization cannot be torse-forming. (Otherwise <math>M</math> would carry a totally geodesic codimension-one foliation, which forces an infinite fundamental group by a theorem of Johnson and Whitt.)<ref>{{cite journal |last1=Johnson |first1=D. L. |last2=Whitt |first2=L. B. |title=Totally geodesic foliations |journal=Journal of Differential Geometry |volume=15 |pages=225–235 |year=1980 |issue=2 |doi=10.4310/jdg/1214435492 |bibcode=1980JDGeo..1535492J }}</ref>
+
+== Ricci solitons on the screen distribution ==
+A '''Ricci soliton''' is a triple <math>(M,V,g)</math> satisfying
+
+<math display="block">\mathcal L_V g+\operatorname{Ric}=\Lambda g,</math>
+
+where <math>\Lambda</math> is a constant and <math>V</math> is the ''potential field''. The soliton is ''shrinking'', ''steady'' or ''expanding'' according to whether <math>\Lambda>0</math>, <math>\Lambda=0</math> or <math>\Lambda<0</math>. Ricci solitons attracted wide attention after their role in [[Grigori Perelman|Perelman]]'s proof of the [[Poincaré conjecture]].<ref>{{cite arXiv |last=Perelman |first=Grisha |title=The entropy formula for the Ricci flow and its geometric applications |eprint=math/0211159 |year=2002 }}</ref>
+
+For a normalized null hypersurface <math>(M,E)</math> with integrable screen distribution, let <math>L</math> be a leaf with metric <math>g_L</math> and Ricci tensor <math>\operatorname{Ric}_L</math>, and take the screen component <math>K^S</math> of a torse-forming field <math>K</math> as potential field. The leaf is a Ricci soliton if
+
+<math display="block">\mathcal L_{K^S}\,g_L+2\operatorname{Ric}_L=2\Lambda\,g_L.</math>
+
+By the formula for <math>\nabla^*_UK^S</math> above, this holds if and only if, for <math>U,V</math> tangent to <math>L</math>,
+
+<math display="block">\begin{aligned}
+\operatorname{Ric}_L(U,V) ={}& (\Lambda-\Psi)\,g_L(U,V)-a\,B(U,V)-b\,C(U,V)\\
+&-\tfrac12\bigl\lbrace\gamma(U)\mu(V)+\gamma(V)\mu(U)\bigr\rbrace.
+\end{aligned}</math>
+
+If <math>aB+bC=\eta\,g_L</math> for a function <math>\eta</math> (a quasi-conformal screen), this becomes
+
+<math display="block">\operatorname{Ric}_L=(\Lambda-\Psi-\eta)\,g_L-\tfrac12\bigl\lbrace\gamma\otimes\mu+\mu\otimes\gamma\bigr\rbrace,</math>
+
+and the scalar curvature of the leaf is <math>n(\Lambda-\Psi-\eta)-g_L(K^S,W^S)</math>, where <math>W^S</math> is the screen component of <math>W</math>.<ref name="KA2026" />
+
+'''Theorem.''' Let <math>K</math> be a torse-forming vector field on a Lorentzian manifold of dimension <math>n+2\ge5</math>, let <math>(M,E)</math> be a normalized null hypersurface, and suppose <math>(L,g_L,K^S,\Lambda)</math> is a Ricci soliton with <math>aB+bC=\eta\,g_L</math>, where the generating vector field <math>W</math> is a rigging. Then:<ref name="KA2026" />
+# <math>\Psi+\eta</math> is constant and equal to <math>\Lambda</math>;
+# <math>M</math> is locally <math>c_\xi\times I\times_{f(t)}M'</math>, a null curve times a warped product, where <math>M'</math> is an [[Einstein manifold|Einstein]] manifold of dimension <math>n-2</math>.
+
+== See also ==
+* [[Ricci soliton]]
+* [[Generalized Robertson–Walker spacetime]]
+* [[Warped product]]
+* [[Lorentzian manifold]]
+
+== References ==
+{{reflist|refs=
+<ref name="KA2026">{{cite journal |last1=Kemajou Mbiakop |first1=Théophile |last2=Abboang Aveved |first2=Charles |year=2026 |title=Torse-forming vector fields and normalized null hypersurfaces |journal=International Journal of Maps in Mathematics |volume=9 |issue=1 |pages=160–180 |issn=2636-7467 |url=https://www.simadp.com/journalmim/article/view/429}}</ref>
+}}
+
+[[:Category:Differential geometry]]
+[[:Category:Riemannian geometry]]
+[[:Category:Lorentzian manifolds]]
+[[:Category:Vector calculus]]

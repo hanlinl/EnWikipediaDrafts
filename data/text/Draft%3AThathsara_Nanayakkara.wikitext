@@ -1,0 +1,65 @@
+{{AfC submission|d|bio|u=Realcoder007|ns=118|decliner=Sulfurboy|declinets=20261126061256|reason2=ai|ts=20261126060909}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help draft and refine the article and improve its grammar. I reviewed the draft after making these changes.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Realcoder007|Realcoder007]] ([[User talk:Realcoder007|talk]]) 06:09, 26 November 2026 (UTC)}}
+
+----
+
+{{Short description|Scientist}}
+{{Draft topics|biography|south-asia|stem}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''Thathsara Nanayakkara''' is a Sri Lankan chartered engineer whose work spans electrical and electronic engineering and biomedical engineering.<ref name="EngCouncil2026" />
+
+== Education ==
+Nanayakkara earned a Bachelor of Science in Engineering with honours in electrical and electronic engineering from General Sir John Kotelawala Defence University in Sri Lanka and a Master of Engineering in biomedical engineering from Pukyong National University in South Korea.<ref name="EngCouncil2026" />
+
+== Career in engineering ==
+Nanayakkara joined the Institution of Engineering and Technology (IET) as an undergraduate in 2016 and participated in its Young Professionals' Sri Lanka Network. In November 2024, the IET reported that he was the youngest IET-registered Chartered Engineer in Sri Lanka.<ref name="IET2024" /> An IET career profile identified him as the officer commanding the Sri Lanka Army's Electrical Mechanical Engineering Workshop.<ref name="IETCareer" />
+
+Nanayakkara was a finalist for the Paul Fletcher Medal at the 2024 IET Achievement Awards.<ref name="Lankadeepa2024" /><ref name="Morning2024" /> He served as an International Professional Registration Adviser, helping engineers prepare applications for chartered status.<ref name="Morning2024" />
+
+== Biomedical engineering research ==
+At Pukyong National University, Nanayakkara has worked on wearable systems, AI-based gait analysis, medical imaging, and connected medical devices for mobility assessment and health monitoring.<ref name="EngCouncil2026" />
+
+== References ==
+{{Reflist|refs=
+<ref name="EngCouncil2026">{{cite web
+ |title=Thathsara Nanayakkara CEng AEng MIET AMIE(SL) MIEEE
+ |url=https://www.engc.org.uk/news-and-insights/case-studies/thathsara-nanayakkara
+ |website=Engineering Council
+ |date=29 September 2026
+}}</ref>
+
+<ref name="IET2024">{{cite web
+ |title=Meet Sri Lanka’s Youngest Chartered Engineer
+ |url=https://www.theiet.org/membership/member-news/member-news-november-2024-issue/meet-sri-lanka-s-youngest-chartered-engineer
+ |website=Institution of Engineering and Technology
+ |date=November 2024
+}}</ref>
+
+<ref name="IETCareer">{{cite web
+ |title=Thathsara Nanayakkara
+ |url=https://www.theiet.org/career/professional-registration/chartered-engineer/meet-the-members-ceng/thathsara-nanayakkara
+ |website=Institution of Engineering and Technology
+}}</ref>
+
+<ref name="Lankadeepa2024">{{cite news
+ |title=ශ්‍රී ලංකාවට ආඩම්බරයක් ගෙනා පොඩි වයසේ ලොකු ඉංජිනේරුවා
+ |trans-title=The young engineer who made Sri Lanka proud
+ |url=https://www.lankadeepa.lk/sunday/thaksalawa/ශර-ලකවට-ආඩමබරයක-ගන-පඩ-වයස-ලක-ඉජනරව/55-664119
+ |work=Sunday Lankadeepa
+ |date=30 December 2024
+ |language=si
+}}</ref>
+
+<ref name="Morning2024">{{cite news
+ |first=Naveed
+ |last=Rozais
+ |title=Engineering is collaborative problem-solving: Thathsara Nanayakkara
+ |url=https://www.themorning.lk/articles/8IebDQWJvWAugYHVua3a
+ |work=The Sunday Morning
+ |date=22 December 2024
+}}</ref>
+}}

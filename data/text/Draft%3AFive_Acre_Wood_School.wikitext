@@ -1,0 +1,58 @@
+{{AfC submission|d|ai|u=JaxonMay1|ns=118|decliner=Theroadislong|declinets=20261113231111|ts=20261113192534}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Jaxonmay|ns=118|decliner=Kisseran|declinets=20261011210110|small=yes|ts=20261011173301}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=It's quite obviously AI-generated, contrary to the AI disclosure. [[User:Kisseran|Kisseran]] ([[User talk:Kisseran|talk]]) 21:01, 11 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I just asked gemini to fix punctuation and tidy the site up ive did most of the writing myself</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Jaxonmay|Jaxonmay]] ([[User talk:Jaxonmay|talk]]) 17:33, 11 October 2026 (UTC)}}
+
+----
+
+{{Draft topics|education}}
+{{AfC topic|org}}
+
+{{Infobox school
+| name         = Five Acre Wood School
+| type         = State special district school
+| principal    = Peggy Murphy
+| head         = Tim Williams
+| address      = Boughton Lane, Loose, Maidstone, Kent, ME15 9QF
+| country      = England
+| coordinates  = {{coord|51.2486|N|0.5342|E|region:GB_type:edu|display=inline,title}}
+| local_authority = Kent County Council
+| urn          = 118972
+| age_range    = 2–19
+| enrolment    = 870+
+| staff        = 500+
+| website      = {{URL|https://fiveacrewood.co.uk}}
+}}
+
+'''Five Acre Wood School''' is a co-educational special educational needs (SEN) school based in [[Maidstone]], [[Kent]], England, taking pupils from ages two to nineteen.<ref>{{cite web |title=Five Acre Wood School |url=https://www.goodschoolsguide.co.uk/uk-schools/profile/five-acre-wood-school |website=The Good Schools Guide |accessdate=13 November 2026}}</ref> It caters to children with a range of complex learning difficulties. With over 800 pupils and a staff count of over 500, it is one of the largest special schools of its kind in the UK.<ref name="ITVMeridian">{{cite news |title=Inside the UK's largest SEN School in Kent, nominated as one of the world's best |url=https://www.itv.com/news/meridian/2026-06-25/inside-the-uks-largest-sen-school-nominated-as-one-of-the-worlds-best |work=ITV News Meridian |date=25 June 2026 |accessdate=13 November 2026}}</ref>
+
+In June 2026, the school was named as a top 10 finalist for the [[World's Best School Prizes|World's Best School Prize for Innovation]], recognised for its practical approaches to vocational training and life skills.<ref name="ITVMeridian" /><ref>{{cite news |last1=Ng |first1=Ellie |title=North London school named among 'World's Best' gets surprise congratulatory message from Harry Styles |url=https://www.mylondon.news/news/north-london-news/north-london-school-named-among-34182904 |work=MyLondon |agency=Press Association |date=25 June 2026 |accessdate=13 November 2026}}</ref>
+
+== Campuses and Satellites ==
+The school operates across several sites in Kent:
+
+* '''Boughton Lane (Main Site):''' Located south of Maidstone in Loose, this campus shares a site with a secondary academy and a primary free school, primarily serving younger pupils and those with severe needs.
+* '''Oxford Road Site:''' Located in Shepway, it hosts specialized learning programs (known as the R.E.A.D.Y. and A.P.P.L.Y. curriculums) for Key Stage 4 students.
+* '''Snodland and St Katherine's Satellites:''' Smaller provision units embedded within mainstream school grounds.
+
+== Vocational Facilities ==
+Five Acre Wood has gained media attention for several unconventional on-site learning environments funded through donations and local charities:
+
+* '''The "FAWrient Express":''' A hospitality training setup built inside a retired 64-foot railway buffet carriage, brought to the school via motorway and hoisted onto the playground to teach catering and customer service.
+* '''The "7 FAW 7" Airplane Library:''' A school library housed inside a section of a decommissioned [[Airbus A319]] fuselage, complete with a mock-up cockpit and reading stations.<ref>{{cite news |title=Kent's Five Acre Wood School turns Airbus 319 into library |url=https://www.bbc.co.uk/news/articles/c51wn0zv41xo |work=BBC News |date=4 April 2024 |accessdate=13 November 2026}}</ref>
+* '''On-Site Businesses:''' Facilities include an operational student-run coffee roastery, a retail shop, an internal radio station, and a record label.
+* '''The Lifeboat Space:''' A retired maritime lifeboat retrofitted to serve as a quiet, therapeutic area for students.
+
+== Culture and Media ==
+The school has an active signing choir involving students and staff. In June 2026, alongside their World's Best School shortlisting, the choir released a charity cover of "[[The Climb (song)|The Climb]]" featuring vocals from Rachel Francis.<ref>{{cite web |title=Five Acre Wood School Celebrates World's Best School Prize Shortlisting |url=https://www.fiveacrewood.co.uk/five-acre-wood-school-releases-sixth-single-as-school-celebrates-worlds-best-school-prize-shortlisting/ |publisher=Five Acre Wood School |accessdate=11 October 2026 |date=25 June 2026}}</ref>
+
+In September 2026, the school's curriculum and funding pressures were featured in a mini-documentary broadcast by ITV Meridian, reported by journalist Joe Coshan.<ref>{{cite news |title=SEN school facing £700k funding gap to feature in documentary |url=https://www.kentonline.co.uk/maidstone/news/sen-school-facing-700k-funding-gap-to-feature-in-documentar-345169/ |work=KentOnline |date=16 September 2026 |accessdate=13 November 2026}}</ref><ref>{{cite news |last1=Leader De Saxe |first1=Oliver |title=Jobs at risk at Five Acre Wood School in Maidstone over funding |url=https://www.kentlive.news/news/kent-news/jobs-risk-five-acre-wood-10930035 |work=Kent Live |date=22 April 2026 |accessdate=13 November 2026}}</ref>
+
+== References ==
+{{Reflist}}
+
+[[:Category:Special schools in Kent]]
+[[:Category:Educational institutions established in the 20th century]]
+[[:Category:Maidstone]]

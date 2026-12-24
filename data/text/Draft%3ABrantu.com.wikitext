@@ -1,0 +1,95 @@
+{{AfC submission|d|e|u=~2026-58700-63|ns=118|decliner=Athanelar|declinets=20261106115922|reject=yes|ts=20261106093403}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Wikipedia is [[WP:NOPROMO|not the place to promote your company]], especially not with [[WP:NOLLM|AI generated content]]. [[User:Athanelar|Athanelar]] ([[User talk:Athanelar|talk]]) 11:59, 6 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://chatgpt.com/share/6aed9efd-6524-83eb-96f3-552c64588444</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-58700-63|~2026-58700-63]] ([[User talk:~2026-58700-63|talk]]) 09:34, 6 November 2026 (UTC)}}
+
+----
+
+{{Short description|Swedish and Egyptian e-commerce company}}
+{{Draft topics|northern-africa|business-and-economics}}
+{{AfC topic|other}}
+
+{{Infobox company
+| name = Brantu
+| type = Privately held
+| industry = Fashion e-commerce
+| founded = 2016
+| founders = Fredrik Granström, Mohamed Rizk
+| defunct = 2024
+| hq_location_city = Cairo
+| hq_location_country = Egypt
+| area_served = Egypt
+| website = {{URL|https://www.brantu.com}}
+}}
+
+'''Brantu''' was a Swedish and Egyptian e-commerce company founded in 2016 by entrepreneurs '''Fredrik Granström''' and '''Mohamed Rizk'''. Originally established as an e-commerce venture builder with operations in Stockholm and Cairo, the company later launched an online fashion marketplace targeting Egyptian consumers.<ref name="MENA2018">{{cite web
+ |last=Paracha
+ |first=Zubair Naeem
+ |title=Cairo-based Brantu raises $1.2 million for its ecommerce venture Elprices
+ |url=https://www.menabytes.com/brantu-seed/
+ |website=MENAbytes
+ |date=29 May 2018
+}}</ref>
+
+The company received backing from Swedish and Egyptian investors, including LU Holding, Helhjärtad Finans and Sawari Ventures. Brantu ceased operations in 2024, according to a retrospective report published by Launch Base Africa.<ref name="Closure">{{cite web
+ |title=Out of Style: Why North Africa's Venture-Backed Fashion Startups Are Disappearing
+ |url=https://launchbaseafrica.com/2025/07/07/out-of-style-why-north-africas-venture-backed-fashion-startups-are-disappearing/
+ |website=Launch Base Africa
+ |date=7 July 2025
+}}</ref>
+
+== History ==
+
+=== Founding and early development ===
+
+Brantu was established in late 2016 by Swedish entrepreneur Fredrik Granström and Egyptian entrepreneur Mohamed Rizk, initially focusing on developing digital commerce ventures in emerging markets. In September 2017, Brantu received investment from LU Holding, Lund University's investment company. The Swedish business publication ''Rapidus'' reported on the investment and the company's early operations in Egypt.<ref name="Rapidus">{{cite news
+ |title=LU Holding går in i två studentbolag
+ |url=https://rapidus.se/2017/09/11/lu-holding-gar-in-i-tva-studentbolag/
+ |work=Rapidus
+ |date=11 September 2017
+ |language=sv
+}}</ref> The company's first major venture was '''Elprices''', a price-comparison platform connecting Egyptian consumers with physical and online retailers. In 2018, Brantu raised US$1.2 million in seed financing from Swedish investment firm Helhjärtad Finans AB to support its e-commerce operations.<ref name="MENA2018" />
+
+=== Fashion marketplace and expansion ===
+
+Following the discontinuation of Elprices in early 2019, Granström and Rizk shifted the company's focus to fashion e-commerce.The Brantu fashion marketplace launched in July 2019, offering women's clothing, footwear and accessories from domestic and international brands. By November 2020, Brantu reported more than 20,000 users and products from approximately 70 brands.<ref name="MENA2020">{{cite web
+ |last=Paracha
+ |first=Zubair Naeem
+ |title=Egypt's Brantu raises seven-figure Series A for its fashion ecommerce platform
+ |url=https://www.menabytes.com/brantu-series-a/
+ |website=MENAbytes
+ |date=1 November 2020
+}}</ref> In November 2020, Brantu secured a seven-figure US-dollar Series A investment led by Egyptian venture capital firm Sawari Ventures. The financing was intended to support customer acquisition and expansion into additional product categories.<ref name="DisruptAfrica">{{cite web
+ |last=Jackson
+ |first=Tom
+ |title=Egyptian fashion e-commerce startup Brantu raises 7-figure Series A funding round
+ |url=https://disruptafrica.com/2020/11/05/egyptian-fashion-e-commerce-startup-brantu-raises-7-figure-series-a-funding-round/
+ |website=Disrupt Africa
+ |date=5 November 2020
+}}</ref>
+
+=== Economic challenges and closure ===
+
+Between 2022 and 2024, Egypt experienced substantial economic challenges, including currency depreciation, high inflation and declining consumer purchasing power. A 2024 analysis by ''Entrepreneur Middle East'' described how the devaluation of the Egyptian pound affected startups through reduced access to funding, pressure on valuations and increased operating costs.<ref name="Currency">{{cite web
+ |last=Raman
+ |first=Ashok
+ |title=The Impact Of Egypt's Currency Devaluation On Its Local Startups
+ |url=https://mena.entrepreneur.com/news-and-trends/the-impact-of-egypts-currency-devaluation-on-its-local/476269
+ |website=Entrepreneur Middle East
+ |date=28 June 2024
+}}</ref> In July 2025, Launch Base Africa reported that Brantu had ceased operations in 2024 after raising more than US$3.2 million in total funding. The publication identified competition, rising customer acquisition costs, reduced venture capital availability and macroeconomic pressures as broader challenges facing North African fashion startups.<ref name="Closure" />
+
+== References ==
+
+{{Reflist}}
+
+== External links ==
+
+* [https://www.brantu.com/ Official website]
+
+[[:Category:Online retailers]]
+[[:Category:Fashion websites]]
+[[:Category:Companies established in 2016]]
+[[:Category:Companies disestablished in 2024]]
+[[:Category:Defunct online companies]]

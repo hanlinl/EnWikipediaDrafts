@@ -1,0 +1,41 @@
+{{AfC submission|d|ai|u=Sami141215|ns=118|decliner=Equivalent-Text2598|declinets=20261213211732|ts=20261213152706}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=AI, seems to be used against the [[WP:NOLLM]] policy. AI content cannot be within an article as well as my concern by it "structuring" the draft. I think that there is a high chance of this being LLM generated. [[GPTZero]] scans come back as a 100% chance and even [[Panagram]] comes back as over 50% of this text being AI generated. [[User:Equivalent-Text2598|Equivalent-Text2598]] ([[User talk:Equivalent-Text2598|talk]]) 21:17, 13 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used an AI assistant to help organize draft structure, format wikitext citations, and review source neutrality; all facts and links were checked against our sources</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Sami141215|Sami141215]] ([[User talk:Sami141215|talk]]) 15:27, 13 December 2026 (UTC)}}
+
+----
+{{Short description|Bangladeshi-American nonprofit organization in the Washington metropolitan area}}
+{{Draft topics|north-america}}
+{{AfC topic|org}}
+
+{{Infobox organization
+| name                     = Bangladesh Association of America, Inc.
+| formation                = 1972
+| abbreviation             = BAAI
+| type                     = [[501(c)(3) organization|501(c)(3)]] nonprofit organization
+| location                 = [[Washington metropolitan area]], United States
+| region_served            = Washington, D.C., Maryland, and Virginia
+| website                  = {{URL|https://www.baai-dc.org/}}
+}}
+'''Bangladesh Association of America, Inc.''' ('''BAAI''') is a [[501(c)(3) organization|501(c)(3)]] nonprofit cultural and community organization serving the [[Bangladeshi Americans|Bangladeshi-American]] community in the [[Washington metropolitan area]] (Washington, D.C., Maryland, and Virginia).<ref name="baai-site">{{cite web |title=Bangladesh Association of America, Inc. |url=https://www.baai-dc.org/ |access-date=December 13, 2026 |website=baai-dc.org}}</ref>
+
+== History ==
+Established in the early 1970s following the [[Bangladesh Liberation War|independence of Bangladesh]], BAAI is among the earliest Bangladeshi immigrant organizations formed in the United States.<ref name="tf2023">{{cite journal |year=2023 |title=The emergence of new immigrant organisations in the USA |journal=South Asian Diaspora |doi=10.1080/19438192.2023.2241282}}</ref>
+
+== Activities and community programs ==
+BAAI organizes cultural, educational, sports, and charitable initiatives across Northern Virginia, Maryland, and Washington, D.C.
+
+* '''Cultural programming:''' The association hosts seasonal cultural observances and conferences, including the 21st North America Nazrul Conference in Annandale, Virginia, alongside a Children and Youth Talent Hunt competition in music, dance, and recitation.<ref name="nb-nazrul">{{cite news |date=September 2026 |title=নজরুল সম্মেলন উপলক্ষে বাই’র শিশু ও কিশোর-কিশোরীদের প্রতিভা অন্বেষণ প্রতিযোগিতা অনুষ্ঠিত |url=https://news-bangla.com/new/?p=8730 |access-date=December 13, 2026 |newspaper=News Bangla |language=bn}}</ref>
+* '''Community outreach:''' Since 2017, BAAI has organized annual Thanksgiving-season meal distributions for unhoused residents at the Embry Rucker Community Shelter in [[Reston, Virginia]].<ref name="nb-shelter">{{cite news |date=December 2026 |title=ভার্জিনিয়ার সেল্টারে BAAI’র আয়োজনে দুস্থদের মাঝে সফল খাদ্য বিতরণ কর্মসূচী |url=https://news-bangla.com/new/?p=7427 |access-date=December 13, 2026 |newspaper=News Bangla |language=bn}}</ref>
+* '''Sports:''' The organization hosts community sporting events, including the BAAI Volleyball Tournament at Van Dyck Park in [[Fairfax, Virginia]].<ref name="nb-volleyball">{{cite news |date=November 2026 |title=সফল আয়োজনে BAAI ভলিবল টুর্নামেন্ট ২০২৬ অনুষ্ঠিত |url=https://news-bangla.com/new/?p=9251 |access-date=December 13, 2026 |newspaper=News Bangla |language=bn}}</ref>
+
+== Governance ==
+BAAI is governed by an elected board of directors serving two-year terms, overseen by an independent election commission.<ref name="nb-election">{{cite news |date=December 2026 |title=বাই’র নতুন কমিটিঃ তাহমিদ সভাপতি- ফ্যান্সী সাধারন সম্পাদক |url=https://news-bangla.com/new/?p=9472 |access-date=December 13, 2026 |newspaper=News Bangla |language=bn}}</ref>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+
+* {{Official website|https://www.baai-dc.org/}}

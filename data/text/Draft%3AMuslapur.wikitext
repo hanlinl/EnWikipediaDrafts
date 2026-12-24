@@ -1,0 +1,89 @@
+{{AfC submission|d|ai|u=~2026-66440-81|ns=118|decliner=Equivalent-Text2598|declinets=20261223105129|ts=20261223071550}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Amvresh|ns=118|decliner=Kisseran|declinets=20261223070025|small=yes|ts=20261223060323}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Please do not resubmit without adressing previous issues. If you carry on to do this it will be seen as disruptive and your draft will be rejected. [[User:Equivalent-Text2598|Equivalent-Text2598]] ([[User talk:Equivalent-Text2598|talk]]) 10:51, 23 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://censusindia.gov.in/census.website/data/data-visualizations/PopulationSearch_PCA_Indicators</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-66440-81|~2026-66440-81]] ([[User talk:~2026-66440-81|talk]]) 07:15, 23 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Meta AI to help draft the article structure and format Census data. I verified population data from Census of India 2011.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Amvresh|Amvresh]] ([[User talk:Amvresh|talk]]) 06:03, 23 December 2026 (UTC)}}
+
+----
+{{Short description|Village in Karnataka}}
+{{Draft topics|south-asia}}
+{{AfC topic|geo}}
+
+{{Draft article|nomove=yes}}
+{{Use dmy dates|date=June 2026}}
+{{Use Indian English|date=June 2026}}
+{{Infobox settlement
+| name = Muslapur
+| native_name = ಮುಸಲಾಪುರ
+| native_name_lang = kn
+| type = Village
+| pushpin_map = India Karnataka
+| pushpin_label_position = right
+| pushpin_caption = Location in Karnataka, India
+| coordinates = {{coord|15.5266|76.3225|display=inline,title}}
+| subdivision_type = Country
+| subdivision_name = {{flag|India}}
+| subdivision_type1 = [[States and territories of India|State]]
+| subdivision_name1 = [[Karnataka]]
+| subdivision_type2 = [[List of districts of India|District]]
+| subdivision_name2 = [[Koppal district|Koppal]]
+| subdivision_type3 = [[Taluks of Karnataka|Taluk]]
+| subdivision_name3 = [[Gangawati]]
+| government_type = [[Panchayati raj (India)|Panchayat raj]]
+| governing_body = Gram panchayat
+| unit_pref = Metric
+| area_total_km2 = 4.75
+| population_total = 2371
+| population_as_of = 2011
+| demographics_type1 = Languages
+| demographics1_title1 = Official
+| demographics1_info1 = [[Kannada]]
+| time_zone1 = [[Indian Standard Time|IST]]
+| utc_offset1 = +5:30
+| postal_code_type = [[Postal Index Number|PIN]]
+| postal_code = 583283
+| registration_plate = KA-37
+| website = {{URL|https://karnataka.gov.in}}
+| iso_code = [[ISO 3166-2:IN|IN-KA]]
+}}
+
+'''Muslapur''' is a village in [[Gangawati]] taluk of [[Koppal district]] in the Indian state of [[Karnataka]]. It is governed by a [[Gram panchayat]] under the [[Panchayati raj (India)|Panchayat raj]] system. Its Census village code is 601571.
+
+== Geography ==
+Muslapur is located in [[Gangawati]] taluk of [[Koppal district]], [[Karnataka]], at {{coord|15.5266|76.3225|display=inline}}. The village covers a total geographical area of 474.56 hectares (4.75 km²). It is located about 30 km from [[Gangawati]].
+
+== Demographics ==
+As per the [[2011 Census of India]], Muslapur had a total population of 2,371, comprising 1,219 males and 1,152 females, living in 437 households. The sex ratio was 945 females per 1,000 males. The literacy rate was 57.7%.
+
+== Administration ==
+Muslapur is governed by Muslapur [[Gram panchayat]]. The village falls under [[Gangawati]] taluk and [[Koppal district]] administration. It falls under Kanakagiri Assembly Constituency and Koppal Parliamentary Constituency.
+
+== Language ==
+[[Kannada]] is the official language and the most widely spoken language in Muslapur.
+
+== Economy ==
+The economy of Muslapur is primarily agrarian, as is typical of rural villages in [[Koppal district]]. Agriculture and agricultural labour are the main sources of livelihood for most working residents.
+
+== Transport ==
+Muslapur is connected by road to [[Gangawati]] and neighbouring villages. The nearest major town and transport hub is [[Gangawati]].
+
+== See also ==
+* [[Koppal district]]
+* [[Gangawati]]
+* [[List of villages in Koppal district]]
+
+== References ==
+{{reflist}}
+* {{cite web |title=Population Search - Primary Census Abstract Indicators, Census of India 2011 |url=https://censusindia.gov.in/census.website/data/data-visualizations/PopulationSearch_PCA_Indicators |publisher=[[Office of the Registrar General and Census Commissioner, India]] |access-date=23 December 2026}}
+* {{cite book |title=District Census Handbook, Koppal, Part XII-B - Village and Town Wise Primary Census Abstract (PCA) |series=Census of India 2011, Karnataka, Series-30 |publisher=Directorate of Census Operations, Karnataka |year=2014 |url=https://censusindia.gov.in/census.website/data/handbooks |access-date=23 December 2026}}
+
+{{Koppal district}}
+{{Karnataka}}
+
+[[:Category:Villages in Koppal district]]
+[[:Category:Gangawati taluk]]
+
+{{Drafts moved from mainspace|date=December 2026}}

@@ -1,0 +1,45 @@
+{{AfC submission|d|ai|u=MatthewOnBoard|ns=118|decliner=Sulfurboy|declinets=20261210100132|ts=20261209121533}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow AI usage such as you disclosed and is present in this draft. Please see [[WP:NOLLM]] . This draft will need to be fully re-written, not merely re-phrased, using your own words and citing sources that you check before it should be submitted again. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 10:01, 10 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I wrote the initial draft and used ChatGPT for wording suggestions, help finding possible references, and help formatting the ship infobox.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:MatthewOnBoard|MatthewOnBoard]] ([[User talk:MatthewOnBoard|talk]]) 12:15, 9 December 2026 (UTC)}}
+
+----
+{{Short description|Hotel barge in Ireland}}
+{{Draft topics|northern-europe|transportation}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox ship
+| section1 = {{Infobox ship/career
+ | name = ''Shannon Princess''
+ | renamed = ''Goldsmith'' (original name); ''Shannon Princess II'' (recorded in 2006)<ref name="GoldsmithLaunch" /><ref name="Shannon2006" />
+ | builder = Michael Barrett, Lakeside Marina, County Westmeath, Ireland<ref name="GoldsmithLaunch">{{cite news |last=MacConnell |first=Sean |title=Celebration as giant vessel of the inland waterways is built and launched in Athlone |url=https://www.irishtimes.com/news/celebration-as-giant-vessel-of-the-inland-waterways-is-built-and-launched-in-athlone-1.132048 |work=The Irish Times |date=5 February 1998}}</ref>
+ | launched = 1998<ref name="GoldsmithLaunch" />
+ | operator = [[European Waterways]]<ref name="ShannonBrochure" />
+ | acquired = December 2024 by European Waterways<ref name="EW2025" />
+ | route = [[River Shannon]] and its lakes, Ireland<ref name="ShannonBrochure" />
+ }}
+| section2 = {{Infobox ship/characteristics
+ | type = [[Hotel barge]], originally a day excursion vessel<ref name="IrishWaterways" />
+ | length = About 33 m<ref name="Shannon2006">{{cite news |last=Brantingham |first=Barney |title=Traveling the River Shannon |url=https://www.independent.com/posts/traveling-river-shannon |work=Santa Barbara Independent |date=17 October 2006}}</ref>
+ | capacity = 10 passengers<ref name="ShannonBrochure" />
+ | crew = 5
+ }}
+}}
+
+'''''Shannon Princess''''' is an Irish passenger vessel operating as a [[hotel barge]] on the [[River Shannon]]. Built in 1998 as the motor vessel ''Goldsmith'', she was originally used for day excursions on [[Lough Ree]]. She was later converted for overnight cruises and was operating as ''Shannon Princess II'' by 2006. European Waterways acquired the vessel in December 2024.<ref>{{Cite web |last=Macconnell |first=Sean |title=Celebration as giant vessel of the inland waterways is built and launched in Athlone |url=https://www.irishtimes.com/news/celebration-as-giant-vessel-of-the-inland-waterways-is-built-and-launched-in-athlone-1.132048 |access-date=2026-12-09 |website=The Irish Times |language=en}}</ref><ref>{{Cite web |date=2006-10-17 |title=Traveling the River Shannon |url=https://www.independent.com/posts/traveling-river-shannon |access-date=2026-12-09 |website=Santa Barbara Independent |language=en}}</ref><ref name="European_Waterways-1">{{Cite web |title=Shannon Princess |url=https://www.europeanwaterways.com/fleet/shannon-princess/ |access-date=2026-12-09 |website=European Waterways |language=en-GB}}</ref><ref name="EW2025">{{cite report |author=European Waterways Limited |title=Annual report and financial statements for the year ended 31 December 2025 |url=https://find-and-update.company-information.service.gov.uk/company/01296047/filing-history/MzU0MjU1OTI1NmFkaXF6a2N4/document#page=5 |via=Companies House |at=Directors' report}}</ref>
+
+== History ==
+Michael Barrett designed and built ''Goldsmith'' for passenger excursions on the Shannon. The hull was assembled at the harbour at [[Glasson, County Westmeath|Glasson]], where Barrett and his wife ran the Lakeside Hotel and Marina. The vessel was launched into Lough Ree in early 1998. At the time, ''The Irish Times'' reported a length of 105 feet and described Barrett's plans to carry groups of up to 200 people.<ref name="Irish_waterways_history2009-1">{{Cite web |date=2009-05-07 |title=Non-WI workboats |url=https://irishwaterwayshistory.com/about/irish-inland-waterways-vessels/non-wi-workboats/ |access-date=2026-12-09 |website=Irish waterways history |language=en}}</ref>
+
+According to European Waterways, Ruairí Gibbons bought ''Goldsmith'' in 2003 and returned her to the marina for conversion into a hotel barge. She replaced an earlier ''Shannon Princess'', a separate vessel that later operated on the Thames as ''African Queen''.<ref name="Irish_waterways_history2009-1" /> In 2006, Barney Brantingham reported on a cruise through the [[Shannon Callows]] aboard ''Shannon Princess II'', with Gibbons as owner and captain. Brantingham described the barge as 107 feet long, with five cabins accommodating ten passengers.
+
+European Waterways acquired the vessel in December 2024, and cruised for the full 2025 season.<ref name="EW2025" />
+
+== Passenger service ==
+''Shannon Princess'' operates overnight cruises on the River Shannon and its [[Loch|lakes]] between Glasson and [[Killaloe, County Clare|Killaloe]]. She accommodates ten passengers in five en-suite cabins, and has a crew of five.<ref name="European_Waterways-1" />
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

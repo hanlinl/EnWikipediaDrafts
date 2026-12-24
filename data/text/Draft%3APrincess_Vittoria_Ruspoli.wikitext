@@ -1,0 +1,36 @@
+{{AfC submission|d|blank|u=Bluebirdhistorylover2000|ns=118|decliner=DoubleGrazing|declinets=20261209065419|reason2=context|ts=20261209062252}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Just an infobox? [[User:DoubleGrazing|DoubleGrazing]] ([[User talk:DoubleGrazing|talk]]) 06:54, 9 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>translated the french wikipedia to english while using gemini ai to teach me how to make a whole infobox but made entirely by me</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Bluebirdhistorylover2000|Bluebirdhistorylover2000]] ([[User talk:Bluebirdhistorylover2000|talk]]) 06:22, 9 December 2026 (UTC)}}
+
+----
+{{Draft topics|architecture|southern-europe}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox royalty
+| name            = Vittoria Ruspoli
+| title           = Duchess of San Lorenzo Nuovo
+| image           = Duchesse de San Lorenzo Dampierre née Princesse Ruspoli.jpg
+| caption         = Princess Vittoria Ruspoli in 1913
+| birth_name      = Ipsycrathea ''Vittoria'' Elisabetta Emily Ruspoli
+| birth_date      = {{birth date|1892|12|31|df=y}}
+| birth_place     = [[Rome]], [[Kingdom of Italy]]
+| death_date      = {{death date and age|1982|1|13|1892|12|31|df=y}}
+| death_place     = [[Rome]], [[Italy]]
+| spouse          = {{marriage|[[Roger de Dampierre, 2nd Duke of San Lorenzo Nuovo|Roger de Dampierre]]|14 December 1912|1930|end=div}}
+| issue           = * [[Emanuela de Dampierre]]
+* Richard de Dampierre, 3rd Duke of San Lorenzo Nuovo
+* Béatrice de Dampierre, Countess Miani di Angoris
+| house           = [[House of Ruspoli|Ruspoli]]<br/>[[House of Dampierre|Dampierre]] <small>(by marriage)</small>
+| father          = [[Emanuele Ruspoli, 1st Prince of Poggio Suasa]]
+| mother          = Josephine Mary Curtis
+| religion        = [[Catholic Church|Roman Catholicism]]
+| coat_of_arms    = Arms of the house of Ruspoli.svg
+}}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

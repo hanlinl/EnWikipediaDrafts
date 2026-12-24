@@ -1,0 +1,105 @@
+{{AI-generated|date=December 2026}}
+{{AfC submission|d|ai|u=Amie He|ns=118|decliner=Sulfurboy|declinets=20261207234633|ts=20261207160009}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow the usage of AI to generate draft content. Please see [[WP:NOLLM]] . This draft will need to be fully re-written, not merely re-phrased, using your own words and citing sources that you check before it should be submitted again. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 23:46, 7 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) for research support: finding and checking sources, formatting citation templates, explaining Wikipedia policies and markup, and checking my draft for errors.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Amie He|Amie He]] ([[User talk:Amie He|talk]]) 16:00, 7 December 2026 (UTC)}}
+
+----
+{{Short description|Swiss food waste technology company}}
+{{Draft topics|western-europe|business-and-economics|stem}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = Kitro
+| logo =
+| type = [[Privately held company|Private]] ([[Société anonyme|SA]])
+| industry = [[Food technology]]
+| founded = {{Start date and age|2017|11}}<ref name="letemps2018" />
+| founders = Naomi MacKenzie<br />Anastasia Hofmann
+| hq_location_city = [[Zürich]]
+| hq_location_country = Switzerland
+| area_served = Worldwide
+| key_people = Naomi MacKenzie and Anastasia Hofmann (co-CEOs)
+| products = Kitro Tare (food waste tracking system)
+| website = {{URL|https://www.kitro.ch|kitro.ch}}
+}}
+'''Kitro''' (stylised as '''KITRO''') is a Swiss sustainability tech company that builds an automated system for measuring [[food waste]] in commercial kitchens. It was founded in 2017 by Naomi MacKenzie and Anastasia Hofmann and is based in [[Zürich]].<ref name="blick" /> Its system, the '''Kitro Tare''' (stylised as '''KITRO TARE'''), combines a weighing scale, a camera, and image-recognition software to record what a kitchen throws away without staff entering any data.<ref name="innosuisse" /><ref name="wef" /> The company's customers range from hotels, restaurants, and canteens to the maritime and care sector.<ref name="blick" /><ref name="cruiseindustrynews2026" /> 
+
+== History ==
+Naomi MacKenzie and Anastasia Hofmann met while studying at the EHL Hospitality Business School in [[Lausanne]], where they saw large amounts of still-edible food being discarded in professional kitchens.<ref name="innosuisse" /><ref name="wef" /> They founded Kitro in 2017,<ref name="letemps2018" /> deriving the name from the English phrase "kitchen hero."<ref name="bilanzprofile" /> Though registered in Lausanne as Kitro SA, the Kitro headquarters have since moved to Zurich.<ref name="zefix" /><ref name="tagesanzeiger2023" /> 
+
+According to MacKenzie, an early prototype was mounted on a wall above the bin but repeatedly fell into it, after which the company redesigned the hardware to be mobile and easier to set up.<ref name="mettler" /> From July 2019 to August 2021, Kitro continued to develop its image-recognition software in an innovation project with the School of Engineering of the [[Zurich University of Applied Sciences]] (ZHAW), supported by the Swiss innovation agency [[Innosuisse]].<ref name="zhaw" /><ref name="innosuisse" /><ref name="zhawproject" /> In January 2020, Kitro devices were installed at eight locations during the [[World Economic Forum]] Annual Meeting in [[Davos]], including the Congress Centre and the media village.<ref name="wef" /> 
+
+Despite COVID-19 closures cutting revenue, Kitro moved into the medical sector<ref name="bilanzprofile" /> and by November 2022, around 100 Kitro Tares were in use – most of them in Switzerland and others in Germany, Italy, Greece, and the United Kingdom.<ref name="innosuisse" /> The company completed a further funding round in November 2024, the amount of which was not disclosed.<ref name="venturekick" /> In February 2025, ''[[Blick]]'' reported that 320 devices were in use and that the company had more than 20 employees.<ref name="blick" /> In June 2026, the company stated that it was active in more than 500 kitchens in over 40 countries, with a focus on expansion in Europe, North America and the Iberian Peninsula.<ref name="hospitalitynet" />
+
+== Technology ==
+With Kitro, the kitchen's waste bin stands on the stainless-steel scale of the Kitro Tare and its camera photographs the contents of the bin from above.<ref name="kitroguide" /><ref name="satw" /><ref name="waste360" /> Each time food is thrown away, the system records the added weight, which triggers an image and logs the time.<ref name="wef" /><ref name="blick" /><ref name="satw" /> Image-recognition software then classifies the waste by type of food, distinguishes edible from inedible items, and estimates whether the waste came from food preparation or from guests' plates.<ref name="blick" /><ref name="kitrosolution" /> 
+
+The data is shown to customers in an online dashboard. Each customer is also assigned a food waste expert, who reviews the data with the kitchen team and helps set reduction targets.<ref name="innosuisse" /><ref name="kitrosolution" />
+
+== Research and evaluation ==
+Kitro took part in LOWINFOOD, a research project funded by the European Union's [[Horizon 2020]] programme, which tested its devices in kitchens in Germany, Switzerland and Greece.<ref name="lowinfood" /> A peer-reviewed study of these installations by researchers from [[Harokopio University]] and [[Münster University of Applied Sciences]] was published in ''Waste Management'' in 2025.<ref name="sigala2025" /><ref name="restaurantbusiness" /> It covered a holiday-resort restaurant and a business caterer in Germany, a hotel in Switzerland and two hotels in Greece. Food waste per meal fell by between 23% and 51% at four of the five sites and rose by 13% at the Swiss hotel, while the cost of wasted food per meal fell by up to 39%.<ref name="sigala2025" /><ref name="movetheneedle" />
+
+An earlier analysis of luxury hotels using the system found an average reduction in food waste of 28%, or 4.7 tonnes in total.<ref name="innosuisse" /> The company states that customers reduce their edible food waste by up to 60% and their food costs by 2–8%.<ref name="kitrotare" /><ref name="hospitalitynet" /> A 2020 case study of the company was co-written by the founders with EHL researcher Carlos Martin-Rios.<ref name="martinrios2020" />
+
+In 2025, Kitro representatives were interviewed for research on artificial intelligence in hospitality food waste management, alongside representatives from similar solutions Leanpath and Winnow.<ref name="clark2025" />
+
+== Operations ==
+Customers include hotels of the [[Hyatt]] and [[Four Seasons Hotels and Resorts|Four Seasons]] groups, canteens at [[École Polytechnique Fédérale de Lausanne|EPFL]], hospitals, ski resorts and golf courses.<ref name="blick" /><ref name="innosuisse" /> 
+
+In Germany, MHP Hotel AG has used the system since 2023; three of its hotels that measured for at least twelve months cut their avoidable food waste by an average of 29%.<ref name="hogapage-mhp" /> The Munich-based Platzl Hotels also introduced it in their kitchens.<ref name="hogapage-platzl" /> In June 2026, the Portuguese hotel group Vila Galé began measuring with Kitro.<ref name="jornaleconomico2026" />
+
+Outside the hotel sector, Stadtspital Waid in Zurich roughly halved its food waste after implementing the solution,<ref name="tagesanzeiger2023" /> and in April 2026 Kitro was first tested onboard Fred. Olsen's Bolette.<ref name="cruiseindustrynews2026" />
+
+== Recognition ==
+In its founding year, Kitro won a Venture Kick start-up award.<ref name="venturekick" /> One year later, in 2018, followed the "Premiere" category win of Milestone, a Swiss tourism award.<ref name="htr2018" /> In January 2019, the system received the "Efficient Solution" label from the [[Solar Impulse Foundation]].<ref name="solarimpulse" /> 
+
+In 2022, Kitro was named one of the TOP 100 Swiss Startups.<ref name="venturekick" /> Recent awards (November 2026) include "Pioneer of the Year" for Naomi MacKenzie at the Digital Economy Award 2026,<ref name="netzwoche2026" /> the Hotel Innovation Award 2026 presented to Kitro and MHP Hotel AG at the 196+ forum in Vienna,<ref name="tageskarte2026" /> as well as a Solar Impulse Foundation Pioneer Award for Kitro in collaboration with [[Hyatt]].<ref name="startupticker2026" />
+
+== See also ==
+* [[Food loss and waste]]
+
+== References ==
+{{Reflist|refs=
+<ref name="zefix">{{cite web |title=Kitro SA |website=Zefix |publisher=[[Federal Office of Justice]] |url=https://www.zefix.ch/en/search/entity/list/firm/1326816 |access-date=7 December 2026}}</ref>
+<ref name="blick">{{cite news |last=Wagner |first=Susanne |title=Zwei Frauen gegen Foodwaste |work=[[Blick]] |date=21 February 2025 |url=https://www.blick.ch/life/wissen/klima/schweizer-start-up-zwei-frauen-gegen-foodwaste-id20612986.html |language=de |access-date=7 December 2026}}</ref>
+<ref name="wef">{{cite web |last=Fleming |first=Sean |title=This AI rubbish bin will help fight food waste at Davos |publisher=[[World Economic Forum]] |date=17 January 2020 |url=https://www.weforum.org/stories/climate-action/ai-bin-trash-food-waste-davos-2020/ |access-date=7 December 2026}}</ref>
+<ref name="innosuisse">{{cite web |title=Less food waste thanks to artificial intelligence |publisher=[[Innosuisse]] |date=22 November 2022 |url=https://www.innosuisse.admin.ch/en/less-food-waste-thanks-to-artificial-intelligence |access-date=7 December 2026}}</ref>
+<ref name="sigala2025">{{cite journal |last1=Sigala |first1=Evangelia G. |last2=Gerwin |first2=Paula |last3=Chroni |first3=Christina |last4=Abeliotis |first4=Konstadinos |last5=Strotmann |first5=Christina |last6=Lasaridi |first6=Katia |title=Reducing food waste in the HORECA sector using AI-based waste-tracking devices |journal=Waste Management |volume=198 |pages=77–86 |year=2025 |doi=10.1016/j.wasman.2025.02.044 |pmid=40024032 |bibcode=2025WaMan.198...77S }}</ref>
+<ref name="clark2025">{{cite journal |last1=Clark |first1=Quintana M. |last2=Kanavikar |first2=Disha Basavaraja |last3=Clark |first3=Jason |last4=Donnelly |first4=Patrick J. |title=Exploring the potential of AI-driven food waste management strategies used in the hospitality industry for application in household settings |journal=Frontiers in Artificial Intelligence |volume=7 |article-number=1429477 |date=23 January 2025 |doi=10.3389/frai.2024.1429477 |doi-access=free |pmid=39917546 |pmc=11799730}}</ref>
+<ref name="lowinfood">{{cite web |title=Food Service Consumption |publisher=LOWINFOOD |url=https://lowinfood.eu/value-chains/food-service-consumption/ |access-date=7 December 2026}}</ref>
+<ref name="restaurantbusiness">{{cite news |title=AI cameras are watching restaurant bins – and cutting food waste by half |work=Restaurant Business |url=https://www.restaurantbusiness.com.au/ai-cameras-are-watching-restaurant-bins-and-cutting-food-waste-by-half/ |access-date=7 December 2026}}</ref>
+<ref name="movetheneedle">{{cite web |title=How hotels use AI to cut food waste at the buffet |work=Move the Needle |date=12 November 2026 |url=https://www.movetheneedle.news/brands/how-hotels-use-ai-to-cut-food-waste-at-the-buffet/ |access-date=7 December 2026}}</ref>
+<ref name="zhaw">{{cite web |title=Tackling food waste with artificial intelligence |date=31 August 2021 |publisher=[[Zurich University of Applied Sciences]] |url=https://www.zhaw.ch/en/about-us/news/news-releases/news-detail/event-news/tackling-food-waste-with-artificial-intelligence |access-date=7 December 2026}}</ref>
+<ref name="solarimpulse">{{cite web |title=KITRO: Simplifying food waste management for commercial kitchens |publisher=Solar Impulse Foundation |url=https://solarimpulse.com/solutions-explorer/Kitro |access-date=7 December 2026}}</ref>
+<ref name="venturekick">{{cite web |title=KITRO secures funding to advance food waste reduction efforts |publisher=Venture Kick |date=27 November 2024 |url=https://www.venturekick.ch/KITRO-secures-funding-to-advance-food-waste-reduction-efforts |access-date=7 December 2026}}</ref>
+<ref name="mettler">{{cite web |title=KITRO and METTLER TOLEDO Unite for a Sustainable Future |publisher=[[Mettler Toledo]] |url=https://www.mt.com/ca/en/home/library/stories/industrial-scales/transforming-food-waste-into-valuable-data.html |access-date=7 December 2026}}</ref>
+<ref name="hospitalitynet">{{cite press release |title=AI Food Waste Scale-Up KITRO Accelerates International Growth Amid New Regulatory Push |publisher=Kitro |via=Hospitality Net |date=10 June 2026 |url=https://www.hospitalitynet.org/news/4132907/ai-food-waste-scale-up-kitro-accelerates-international-growth-amid-new-regulatory-push |access-date=7 December 2026}}</ref>
+<ref name="kitroguide">{{cite web |title=The complete guide to automated food waste tracking |publisher=Kitro |date=8 October 2026 |url=https://www.kitro.ch/resources/automated-food-waste-tracking-guide |access-date=7 December 2026}}</ref>
+<ref name="kitrosolution">{{cite web |title=Solution |publisher=Kitro |url=https://www.kitro.ch/solution |access-date=7 December 2026}}</ref>
+<ref name="kitrotare">{{cite web |title=The food waste solution for modern kitchens |publisher=Kitro |url=https://www.kitro.ch/tare-en |access-date=7 December 2026}}</ref>
+<ref name="martinrios2020">{{cite journal |last1=Martin-Rios |first1=Carlos |last2=Hofmann |first2=Anastasia |last3=Mackenzie |first3=Naomi |title=Sustainability-Oriented Innovations in Food Waste Management Technology |journal=Sustainability |volume=13 |issue=1 |page=210 |date=28 December 2020 |doi=10.3390/su13010210 |doi-access=free |bibcode=2020Sust...13..210M }}</ref>
+<ref name="hogapage-mhp">{{cite news |last=Giokas |first=Karoline |title=MHP Hotels reduzieren Lebensmittelverschwendung um 29 Prozent |work=HOGAPAGE |date=1 December 2026 |url=https://www.hogapage.de/nachrichten/wirtschaft/hotellerie/mhp-hotels-reduzieren-lebensmittelverschwendung-um-29-prozent/ |language=de |access-date=7 December 2026}}</ref>
+<ref name="hogapage-platzl">{{cite news |title=Platzl Hotels setzen auf KI gegen Lebensmittelabfälle |work=HOGAPAGE |date=3 June 2026 |url=https://www.hogapage.de/nachrichten/wirtschaft/gastronomie/platzl-hotels-setzen-auf-ki-gegen-lebensmittelabf%C3%A4lle/ |language=de |access-date=7 December 2026}}</ref>
+<ref name="letemps2018">{{cite news |title=Kitro, la start-up qui veut limiter le gaspillage alimentaire |work=[[Le Temps]] |date=19 September 2018 |url=https://www.letemps.ch/economie/kitro-startup-veut-limiter-gaspillage-alimentaire |language=fr |access-date=7 December 2026}}</ref>
+<ref name="tagesanzeiger2023">{{cite news |title=Dank ihrem Food-Waste-Tesla muss das Spital nur noch halb so viele Lebensmittel wegwerfen |work=[[Tages-Anzeiger]] |date=5 May 2023 |url=https://www.tagesanzeiger.ch/die-frauen-hinter-dem-food-waste-tesla-602926409222 |url-access=subscription |language=de |access-date=7 December 2026}}</ref>
+<ref name="satw">{{cite web |title=Less food waste thanks to automatic image recognition |work=Technology Outlook |publisher=Swiss Academy of Engineering Sciences |date=29 November 2023 |url=https://technology-outlook.satw.ch/en/showcases/less-food-waste-thanks-to-automatic-image-recognition |access-date=7 December 2026}}</ref>
+<ref name="bilanzprofile">{{cite web |title=Naomi MacKenzie |work=[[Bilanz]] |url=https://www.bilanz.ch/people/naomi-mackenzie-0 |language=de |access-date=7 December 2026}}</ref>
+<ref name="waste360">{{cite news |title=AI Tech Assessing Food Waste Installed at Elizabethtown College, Pa. |work=Waste360 |date=11 October 2023 |url=https://www.waste360.com/food-waste/ai-tech-assessing-food-waste-installed-elizabethtown-college-pa |access-date=7 December 2026}}</ref>
+<ref name="cruiseindustrynews2026">{{cite news |title=Fred. Olsen Testing AI-Powered Food Waste Reduction Onboard |work=Cruise Industry News |date=3 April 2026 |url=https://cruiseindustrynews.com/cruise-news/2026/04/fred-olsen-testing-ai-powered-food-waste-reduction-onboard/ |access-date=7 December 2026}}</ref>
+<ref name="jornaleconomico2026">{{cite news |title=Kitro e Vila Galé unem-se para reduzir desperdício alimentar com inteligência artificial |work=Jornal Económico |date=17 June 2026 |url=https://jornaleconomico.sapo.pt/noticias/kitro-e-vila-gale-unem-se-para-reduzir-desperdicio-alimentar-com-inteligencia-artificial/ |language=pt |access-date=7 December 2026}}</ref>
+<ref name="netzwoche2026">{{cite news |title=Das sind die Gewinner der Digital Economy Awards |work=Netzwoche |date=20 November 2026 |url=https://www.netzwoche.ch/news/2026-11-20/das-sind-die-gewinner-der-digital-economy-awards |language=de |access-date=7 December 2026}}</ref>
+<ref name="zhawproject">{{cite web |title=FWA: Visual Food Waste Analysis for Sustainable Kitchens |publisher=[[Zurich University of Applied Sciences]] |url=https://www.zhaw.ch/en/research/research-database/project-detailview/projektid/3006 |access-date=7 December 2026}}</ref>
+<ref name="htr2018">{{cite news |title=Premieren auf ganzer Linie |work=htr hotelrevue |date=14 November 2018 |url=https://www.htr.ch/story/premieren-auf-ganzer-linie-22167.html |language=de |access-date=7 December 2026}}</ref>
+<ref name="tageskarte2026">{{cite news |title=MHP und Kitro gewinnen Hotel Innovation Award 2026 |work=Tageskarte |date=1 December 2026 |url=https://www.tageskarte.io/hotellerie/detail/mhp-und-kitro-gewinnen-hotel-innovation-award-2026.html |language=de |access-date=7 December 2026}}</ref>
+<ref name="startupticker2026">{{cite news |title=Cash and recognition for Swiss startups |work=Startupticker.ch |date=2 December 2026 |url=https://www.startupticker.ch/en/news/cash-and-recognition-for-swiss-startups |access-date=7 December 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://www.kitro.ch}}
+
+[[:Category:Technology companies of Switzerland]]
+[[:Category:Swiss companies established in 2017]]
+[[:Category:Technology companies established in 2017]]
+[[:Category:Food waste]]

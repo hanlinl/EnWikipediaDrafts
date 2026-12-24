@@ -1,0 +1,587 @@
+{{AfC submission|d|ai|u=ALM238|ns=118|decliner=Kisseran|declinets=20261121095152|ts=20261118150250}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: 
+{{Hidden begin}}
+I have a writeup about the MFHEA where I work and want to create a wikipedia page. I have read through the guidelines about bias and content, but don't know how to convert it into 'wikitext'. can you guide me with what needs to be in there, then convert it to wiki text?
+
+I’ll check whether Wikipedia already has an article on MFHEA, since that changes whether you’re creating a page or improving one.
+
+It doesn’t look like MFHEA has an English Wikipedia article yet. A university directory listing for MFHEA records its Wikipedia article as not available, so you’d be creating one rather than editing one. I don’t see your writeup in this chat, so here’s the guidance and a ready-made wikitext template first. Paste the writeup (or tell me where it is in your Google Drive) and I’ll convert it. 
+unirank
+
+Before you write: the two rules that sink most organisation articles
+gg
+1. You have a conflict of interest, and possibly a paid one. Because you work at MFHEA, Wikipedia’s conflict-of-interest guideline applies. If writing the article is part of your job, Wikimedia’s Terms of Use count it as paid editing, and you must disclose that. Do this on your user page before you edit, for example with <nowiki>{{Paid|employer=Malta Further and Higher Education Authority}}</nowiki>. Don’t publish the page directly. Instead, create it as a draft and submit it through Articles for Creation (AfC) so an independent reviewer approves it. Undisclosed employee-written articles are usually deleted quickly.
+
+2. Notability comes from independent sources, not MFHEA’s own. The article needs significant coverage in reliable sources that MFHEA doesn’t control. Good examples are Times of Malta, MaltaToday, The Malta Independent, Eurydice, Cedefop, ENQA and academic papers. You can cite mfhea.mt and the Laws of Malta for basic facts such as dates and legal basis, but those sources alone won’t prove notability. Aim for at least three or four independent sources with real coverage of MFHEA.
+
+What belongs in the article
+Lead: two or three neutral sentences on what MFHEA is, its legal basis and when it was set up.
+Infobox: name, founding date, predecessor bodies, headquarters, head, website.
+History: the line from the Malta Qualifications Council (2005) through the NCHE and NCFHE (2012) to MFHEA. The official timeline says the NCFHE took over both the Malta Qualifications Council and the National Commission for Higher Education, and MFHEA launched on 8 January 2021 under the revised Education Act. 
+mfhea
+mfhea
+Legal basis and functions: licensing, accreditation, quality assurance, recognition of qualifications and the Malta Qualifications Framework. For the legal basis, Eurydice notes that MFHEA regulates these institutions under Chapter 607 of the Laws of Malta. 
+europa
+Governance: board, chief executive, committees. Keep this factual and avoid praise.
+International affiliations: ENQA and similar bodies, each with a source.
+Reception or controversies: include this if independent coverage exists, critical coverage too. A balanced article is more likely to be accepted.
+
+Leave out: the tagline, mission and vision statements, phrases like “independent, transparent”, contact details and social-media links. Also don’t run the text through MFHEA’s brand voice. Wikipedia needs a flat encyclopaedic tone, which is close to the opposite of comms copy.
+
+Wikitext template
+
+The parts in CAPITALS are placeholders I’ll fill from your writeup:
+
+wikitext
+{{Infobox government agency
+| name               = Malta Further and Higher Education Authority
+| native_name        = 
+| formed             = {{start date|2021|01|01|df=y}}
+| preceding1         = National Commission for Further and Higher Education
+| jurisdiction       = [[Malta]]
+| headquarters       = [[Ħamrun]], Malta
+| chief1_name        = NAME
+| chief1_position    = Chief Executive Officer
+| website            = {{URL|https://mfhea.mt}}
+}}
+
+The '''Malta Further and Higher Education Authority''' ('''MFHEA''') is the 
+public body responsible for licensing, accreditation and quality assurance of 
+[[further education|further]] and [[higher education]] in [[Malta]]. It was 
+established in 2021 under the Malta Further and Higher Education Authority Act 
+(Chapter 607 of the Laws of Malta), replacing the National Commission for 
+Further and Higher Education.<nowiki><ref name="eurydice">{{cite web 
+|title=Higher education |website=Eurydice |publisher=European Commission 
+|url=https://eurydice.eacea.ec.europa.eu/national-education-systems/malta/higher-education 
+|access-date=18 November 2026}}</ref></nowiki>
+
+<pre>
+== History ==
+TEXT, with a <ref>...</ref> after each claim.
+
+== Functions ==
+TEXT
+
+== Governance ==
+TEXT
+
+== International affiliations ==
+TEXT
+
+== See also ==
+* [[Education in Malta]]
+* [[List of universities in Malta]]
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://mfhea.mt}}
+
+[[:Category:Education in Malta]]
+[[:Category:Government agencies of Malta]]
+[[:Category:Higher education accreditation]]
+[[:Category:Government agencies established in 2021]]
+Wikitext basics you’ll see above
+Bold is written '''text'''.
+Headings are written == Heading ==.
+Links to other Wikipedia articles are written [[Article name]], or [[Article|shown text]] to show different text.
+Citations go in.<ref>{{cite web|...}}</ref> or {{cite news|...}} for newspapers. To reuse one, name it once with <ref name="x"> and reuse it with <ref name="x" />
+The reference list is generated automatically by {{reflist}}.
+
+I’ve left out the logo on purpose. It’s a non-free image, so it has to be uploaded separately with a fair-use rationale after the draft is accepted.
+
+Send over the writeup and I’ll turn it into finished wikitext. I’ll also flag any sentences that read as promotional and any claims that still need an independent source.
+
+MFHEA wiki article.txt
+TXT
+
+ok so I think I have it all, can you convert it without changing the text? as in, format but don't change any words if you think something needs to be changed let me know and I will consider
+
+Here’s your writeup converted to wikitext with the wording unchanged. A short list of what I did change for formatting is underneath, followed by the issues I’d suggest you consider.
+
+wikitext
+{{Short description|Regulator of further and higher education in Malta}}
+{{Use dmy dates|date=November 2026}}
+{{Use British English|date=November 2026}}
+{{Infobox government agency
+| name              = Malta Further & Higher Education Authority
+| formed            = {{start date|2021|1|1|df=y}}
+| preceding1        = National Commission for Further and Higher Education (2012–2020)
+| jurisdiction      = Malta
+| headquarters      = Triq J. Abela Scolaro, [[Ħamrun]]
+| budget            = €3.07 million (total income, 2025)<ref name="ar2025" />
+| chief1_name       = Edward Woods
+| chief1_position   = Chairperson
+| chief2_name       = James Perry Maia
+| chief2_position   = Chief Executive Officer
+| parent_department = Ministry for Education and Sport
+| website           = {{URL|https://mfhea.mt}}
+}}
+
+The '''Malta Further & Higher Education Authority''' ('''MFHEA''') is the statutory body responsible for regulating [[further education]] and [[higher education]] in [[Malta]]. Its responsibilities include licensing education providers, accrediting programmes against the Malta Qualifications Framework (MQF), conducting external quality assurance audits, and recognising qualifications through the Malta Qualifications Recognition Information Centre (MQRIC), Malta's ENIC-NARIC centre.<ref name="eurydice-he" /><ref name="mfhea-mqric" /> It also serves as Malta's national coordination point for the [[European Qualifications Framework]].<ref name="eurydice-nqf" />
+
+The authority was established on 1 January 2021 under the Further and Higher Education Act (Chapter 607 of the Laws of Malta), replacing the National Commission for Further and Higher Education (NCFHE).<ref name="um-qa" /><ref name="cedefop-vet" /> In 2024, its application to join the [[European Quality Assurance Register for Higher Education]] (EQAR) was rejected. The decision was subsequently criticised by political parties and student organisations in Malta and other countries.<ref name="esu-2026" /><ref name="indy-pn" />
+
+== History ==
+The MFHEA's institutional roots lie in two earlier bodies: the Malta Qualifications Council (MQC), established in 2005, and the National Commission for Higher Education (NCHE). The NCHE was set up in 2006 to advise the government.<ref name="enqa-review-2024" /><ref name="businessnow-cuschieri" /> The two organisations were brought together administratively in 2010 and then operated as one body under the name NCHE-MQC.<ref name="enqa-review-2024" />
+
+In 2012, the National Commission for Further and Higher Education (NCFHE) was created under Article 64 of the Education Act (Chapter 327), through Act XIII of 2012. It took over the responsibilities previously held by the MQC and NCHE.<ref name="um-qa" /><ref name="enqa-review-2024" />
+
+The NCFHE was later reconstituted as the MFHEA under the Further and Higher Education Act, which took effect on 1 January 2021.<ref name="um-qa" /><ref name="cedefop-vet" /> The new authority was formally launched on 8 January 2021 at a ceremony held at the [[Mediterranean Conference Centre]] in [[Valletta]]. It was inaugurated by Education Minister [[Justyne Caruana]].<ref name="tom-2021-setup" /><ref name="businessnow-2021" /> The [[University of Malta]] has noted that the changes also brought an expanded regulatory role for the authority.<ref name="um-qa" />
+
+In July 2024, the authority and the Ministry for Education launched Malta's National Strategic Action Plan for Further and Higher Education 2022–2030. The plan is organised around seven pillars, including governance, quality assurance, internationalisation and adult learning.<ref name="tom-2024-strategy" />
+
+Rose Anne Cuschieri, who had previously served as director for educational services at the Secretariat for Catholic Education, became the authority's first chief executive. In August 2025 it was announced that she would step down on 10 September 2025 on reaching pensionable age.<ref name="tom-2025-ceo-step-down" /> In October 2025, the Ministry for Education announced that James Perry Maia would succeed her. Before his appointment, Perry Maia had worked as an accreditation officer at the NCFHE and as a deputy director at [[Malta College of Arts, Science and Technology|MCAST]].<ref name="tom-2025-perry-maia" />
+
+During 2025, the authority began reorganising its licensing, accreditation and quality assurance department into separate units for Higher Education and Further Education. It said this change followed recommendations in the 2023–24 ENQA external review. The review advised that further education should not be assessed against the full set of European standards designed for higher education.<ref name="ar2025" />
+
+== Legal basis ==
+The MFHEA's work is governed by the Further and Higher Education Act (Cap. 607).<ref name="eurydice-he" /> Its regulatory responsibilities are further defined in the Further and Higher Education (Licensing, Accreditation and Quality Assurance) Regulations (Subsidiary Legislation 607.03), which apply to public and private providers.<ref name="um-qa" /> Under these regulations, institutions offering further or higher education in or from Malta are required to hold a licence issued by the authority.<ref name="mfhea-licences" /> The MQRIC operates under the Mutual Recognition of Qualifications Act (Chapter 451).<ref name="ar2023" />
+
+An Advisory Committee, established under Article 18 of Cap. 607, provides advice to the authority. Its membership includes representatives from public and private education providers, students, employers, civil society and trade unions.<ref name="ar2025" />
+
+== Functions ==
+=== Licensing and accreditation ===
+The authority issues provider licences across five categories: University, Higher Education Institution, Further Education Institution, Further Education Centre, and Tuition Centre.<ref name="mfhea-licences" /> It also accredits individual programmes and assigns each one a level on the MQF. The authority maintains a public register listing licensed providers and accredited programmes.<ref name="eurydice-he" /><ref name="mfhea-register" /> Three public institutions, the University of Malta, the Malta College of Arts, Science and Technology (MCAST) and the Institute of Tourism Studies (ITS), have self-accrediting status, subject to defined limits.<ref name="eurydice-he" />
+
+In 2025, the authority accredited 140 higher education programmes at MQF levels 5–8 and 100 further education programmes at levels 1–4.<ref name="ar2025" /> It published new Programme Accreditation Standards for Higher Education in July 2025, and began piloting them in 2026.<ref name="ar2025" /> In May 2025, the ''[[Times of Malta]]'' reported that, alongside the University of Malta, two licensed universities and almost 70 higher education institutions were registered with the authority.<ref name="tom-2025-eqar" />
+
+The MFHEA has taken licensing action in several cases, including revoking or restricting licences. In August 2025, it revoked the temporary licence held by the International European University (IEU). The Ukrainian institution had been licensed in 2023 to operate from [[Gżira]] in the context of the [[Russian invasion of Ukraine]]. The licence was renewed in 2024 subject to the institution passing financial and institutional audits. It was later revoked following an external quality assurance audit.<ref name="mfhea-announcements" /><ref name="lovin-2024" /><ref name="tom-2025-ieu" /> Prospective students told the ''Times of Malta'' that they were due tuition fee refunds after their visa applications were refused. The Malta Competition and Consumer Affairs Authority also confirmed that it had received complaints about the institution.<ref name="tom-2025-ieu" /> In May 2026, the Court of Appeal upheld the authority's December 2024 decision to revoke the licence of ICOM Educational Ltd.<ref name="mfhea-announcements" />
+
+In December 2025, the authority granted university status to MED.E.A, an online institution that had previously operated as Pegaso International. The decision followed an appeal in which a panel overturned an earlier expert panel's recommendation that the application be refused.<ref name="mfhea-announcements" /><ref name="mfhea-medea-appeal" /> The news site ''The Shift'' published criticism of the decision.<ref name="shift-2026" />
+
+=== Quality assurance ===
+The MFHEA carries out external quality assurance audits of licensed education providers. These audits examine, among other areas, the arrangements each institution has in place to monitor and maintain its own quality standards.<ref name="eurydice-qa-adult" /> The process is based on the National Quality Assurance Framework for Further and Higher Education, published in 2015, and involves peer review panels selected by the authority.<ref name="eurydice-qa-adult" /> The University of Malta and the Institute of Tourism Studies have both undergone audits under this framework.<ref name="um-sar-2023" /><ref name="its-sar-2026" />
+
+=== Qualifications framework and recognition ===
+Malta introduced the MQF in 2007, and the MFHEA is the authority responsible for its implementation.<ref name="mfhea-mqf" /> The framework has eight levels and is aligned with the European Qualifications Framework and the Qualifications Framework of the European Higher Education Area.<ref name="mfhea-mqf" /><ref name="cedefop-nqf" />
+
+The MQRIC is responsible for recognising foreign and local academic qualifications and does so in line with the [[Lisbon Recognition Convention]].<ref name="ar2023" /><ref name="cedefop-nqf" /> Recognition statements may be used for further study, employment, tax rebates and scholarships, as well as for single permit, visa and citizenship applications submitted through Jobsplus.<ref name="mfhea-mqric" /> In 2025, the MQRIC received 16,177 applications. Around 11,350 were submitted by non-EU nationals, with India accounting for the largest number from any one country.<ref name="ar2025" /> A separate unit deals with the recognition of professional qualifications under EU Directive 2005/36/EC.<ref name="mfhea-mqric" />
+
+The authority also oversees the validation of non-formal and informal learning, with assessments based on National Occupational Standards.<ref name="businessnow-2021" /><ref name="cedefop-nqf" />
+
+=== Research and statistics ===
+In collaboration with the National Statistics Office, the authority compiles annual further and higher education statistics from student and graduate data that licensed providers are required to submit, a function previously carried out by the NCFHE.<ref name="mfhea-stats" /><ref name="cedefop-nqaf" /> The MFHEA coordinates Malta's national administration of the EUROSTUDENT and EUROGRADUATE surveys, which examine students' social and economic circumstances and graduates' outcomes.<ref name="eurydice-mobility" /> The authority also led the preparation of the National Strategic Action Plan for Further and Higher Education 2022–2030.<ref name="eurydice-nqf" /><ref name="mfhea-nsap" />
+
+== International cooperation ==
+The MFHEA takes part in European cooperation through the [[Bologna Process]], the [[Council of Europe]]'s Platform on Ethics, Transparency and Integrity in Education (ETINED), and EQAVET. It hosted the [[European Association for Quality Assurance in Higher Education|ENQA]] General Assembly and a European Consortium for Accreditation event in 2024, and the 9th ETINED Plenary in 2025.<ref name="ar2025" /><ref name="eurydice-mobility" /><ref name="enqa-ga-2024" /><ref name="eca-2024" /><ref name="coe-etined-2025" />
+
+For the 2024–2027 period, the authority co-chairs the Bologna Process Working Group on Fundamental Values with Romania and the Thematic Peer Group on Social Dimension with Latvia and the [[European Students' Union]].<ref name="ehea-wgfv" /><ref name="ehea-tpgd" /> Malta hosted meetings of the Fundamental Values group in June 2025, in Ħamrun, and in October 2026, the fifth meeting of the Social Dimension group in October 2026, and the fourth meeting of the Thematic Peer Group on Qualifications Frameworks, held in [[Sliema]] in October 2026.<ref name="ehea-wgfv-2" /><ref name="ehea-wgfv-5" /><ref name="ehea-tpgd-meetings" /><ref name="ehea-tpga-4" /> In 2026 the authority also hosted a peer learning activity of the Fundamental Values group, at which the Rector of the University of Malta gave a keynote address on institutional autonomy.<ref name="um-rector-2026" />
+
+The MFHEA has also taken part in exchanges with other European quality assurance agencies, including AQU Catalunya and Andorra's AQUA. It is a partner in RAISE-UP, an [[Erasmus Programme|Erasmus+]] project on generative AI in education, and coordinates EVOLVE, a [[Horizon Europe]] staff exchange focused on skills forecasting, micro-credentials and recognition of prior learning.<ref name="aqu-2023" /><ref name="alto-2026" /><ref name="um-ai-2026" /><ref name="cyens-raiseup" /><ref name="cordis-evolve" /><ref name="cip-evolve" />
+
+== ENQA and EQAR ==
+The MFHEA and its predecessor have held affiliate status with the European Association for Quality Assurance in Higher Education (ENQA) since 2014.<ref name="enqa-tor-2023" /> On 14 April 2023, the authority applied to be included on the EQAR register and also sought full membership of ENQA. Both applications were based on an external review coordinated by ENQA.<ref name="esu-2026" /><ref name="enqa-tor-2023" /> ENQA's Agency Review Committee validated the review panel's report on 26 March 2024.<ref name="enqa-arc-2024" />
+
+On 11 October 2024, EQAR's Register Committee rejected the application, concluding that the authority was partially compliant with several of the Standards and Guidelines for Quality Assurance in the European Higher Education Area (ESG).<ref name="esu-2026" /><ref name="mt-2025-eqar-comments" /> The ''Times of Malta'' reported that the assessment found the authority fully compliant with six of the 13 standards. It also said that the assessment raised questions about the board's independence: its members are nominated by the Education Minister and appointed by the [[Prime Minister of Malta|Prime Minister]]. The report also referred to the absence of clearly defined goals in the authority's strategic plan.<ref name="tom-2025-eqar" /> In November 2024 the then education minister, [[Clifton Grima]], told parliament that the authority had not been admitted as a full ENQA member either.<ref name="shift-2024" /> The authority's appeal to EQAR was rejected on 14 March 2025.<ref name="esu-2026" />
+
+The decision drew wider attention in May 2025, when the ''Times of Malta'' reported concerns among private higher education institutions. Some institutions said their graduates were experiencing difficulties obtaining recognition of their qualifications abroad. The newspaper reported that the University of Malta, MCAST and ITS were not affected.<ref name="tom-2025-eqar" /> In response, the MFHEA said that EQAR registration was voluntary and that it continued to hold ENQA affiliate status. It also stated that ENQA's review had found the authority met the independence requirement, while EQAR's assessment of that issue differed despite being based on the same review.<ref name="indy-enqa" /><ref name="mt-2025-setback" /> EQAR stated that its decision was based on an independent external review and an assessment by its Register Committee.<ref name="mt-2025-eqar-comments" /><ref name="eqar-statement" /> In response to a parliamentary question, Grima said that no standard had been failed outright and that Malta's public accreditation system should qualify for EQAR registration.<ref name="tom-2025-grima" />
+
+The [[Nationalist Party (Malta)|Nationalist Party]] and Momentum described the outcome as damaging to Malta's education sector.<ref name="tom-2025-eqar" /><ref name="indy-momentum" /> The Malta Chamber of SMEs represents several private institutions. It cautioned against undermining confidence in licensed private providers and said the review process had improved local quality assurance standards.<ref name="tom-2025-smes" /> Editorials published by the ''Times of Malta'' argued that the authority needed greater independence.<ref name="tom-editorial-2025" /><ref name="tom-editorial-2026" /> In June 2026, the European Students' Union adopted a resolution proposed by the Maltese student council KSU. The resolution called on the government and the MFHEA to publish an action plan, strengthen the independence of quality assurance decisions and submit a new application to EQAR.<ref name="esu-2026" />
+
+== Governance ==
+The authority is overseen by a board chaired by Edward Woods, who previously held the same role at the NCFHE.<ref name="ar2025" /> It also has a Quality Assurance Committee, which has been chaired by Mateja Farrugia since July 2024.<ref name="ar2025" /> Government funding provides the authority with €1.2 million annually. Most of its remaining income comes from fees for licensing, accreditation, audits and qualification recognition.<ref name="ar2025" /><ref name="ar2023" />
+
+{| class="wikitable"
+|+ Selected activity figures
+! Year !! Total income !! MQRIC recognition applications !! Provider licences issued
+|-
+| 2022 || €2.00 million || – || –
+|-
+| 2023 || €2.45 million || 11,858 || 26
+|-
+| 2024 || €2.83 million || 12,570 || 40
+|-
+| 2025 || €3.07 million || 16,177 || 13
+|}
+Sources: MFHEA annual reports for 2023, 2024 and 2025.<ref name="ar2025" /><ref name="ar2023" /><ref name="ar2024" /> A dash means no figure was reported.
+
+== References ==
+{{reflist|refs=
+<ref name="eurydice-he">{{cite web |title=Malta: Higher education |website=Eurydice |url=https://eurydice.eacea.ec.europa.eu/national-education-systems/malta/higher-education |access-date=16 October 2026}}</ref>
+<ref name="mfhea-mqric">{{cite web |title=Malta Qualifications Recognition Information Centre (MQRIC) |publisher=Malta Further and Higher Education Authority |url=https://mfhea.mt/academic-qualifications/ |access-date=18 November 2026}}</ref>
+<ref name="eurydice-nqf">{{cite web |title=Malta: National qualifications framework |website=Eurydice |url=https://eurydice.eacea.ec.europa.eu/eurypedia/malta/national-qualifications-framework |access-date=16 October 2026}}</ref>
+<ref name="um-qa">{{cite web |title=The importance of quality assurance |publisher=University of Malta |url=https://www.um.edu.mt/about/qualityassurance/theimportanceofqa/ |access-date=19 October 2026}}</ref>
+<ref name="cedefop-vet">{{cite web |title=Malta: VET in Europe |publisher=Cedefop |url=https://www.cedefop.europa.eu/en/node/145653 |access-date=23 October 2026}}</ref>
+<ref name="esu-2026">{{cite web |title=Resolution calling on MFHEA to restore its European quality assurance status and protect students' right to recognition |publisher=European Students' Union |date=2026 |url=https://esu-online.org/policies/resolution-calling-on-mfhea-to-restore-its-european-quality-assurance-status-and-protect-students-right-to-recognition/ |access-date=29 October 2026}}</ref>
+<ref name="indy-pn">{{cite news |title=Government must shoulder responsibility for yet another failure in education - PN |work=The Malta Independent |date=12 May 2025 |url=https://www.independent.com.mt/articles/2025-05-12/local-news/Government-must-shoulder-responsibility-for-yet-another-failure-in-education-PN-6736270052 |access-date=29 October 2026}}</ref>
+<ref name="ar2025">{{cite report |title=Annual Report 2025 |publisher=Malta Further and Higher Education Authority |date=2026 |url=https://mfhea.mt/wp-content/uploads/2026/06/Annual-Report-2025-Full.pdf |access-date=15 October 2026}}</ref>
+<ref name="enqa-review-2024">{{cite report |last1=Volkova |first1=T. |last2=Solheim |first2=L. L. |last3=Ciolfi |first3=A. |last4=Zamfir |first4=A.-S. |title=ENQA Agency Review 2024: Malta Further and Higher Education Authority (MFHEA) |publisher=ENQA |date=2024 |url=https://backend.deqar.eu/reports/EQAR/04_MFHEA_external_review_report.pdf |access-date=18 November 2026}}</ref>
+<ref name="businessnow-cuschieri">{{cite news |title=We can contribute to shaping the future of education on a global level - Dr Rose Anne Cuschieri |work=BusinessNow.mt |url=https://businessnow.mt/we-can-contribute-to-shaping-the-future-of-education-on-a-global-level-dr-rose-anne-cuschieri/ |access-date=5 November 2026}}</ref>
+<ref name="tom-2021-setup">{{cite news |title=Further and Higher Education Authority set up |work=Times of Malta |date=8 January 2021 |url=https://timesofmalta.com/article/further-and-higher-education-authority-set-up.843660 |access-date=28 September 2026}}</ref>
+<ref name="businessnow-2021">{{cite news |title=New regulator for higher education to ensure highest standards |work=BusinessNow.mt |date=January 2021 |url=https://businessnow.mt/new-regulator-for-higher-education-to-ensure-highest-standards |access-date=4 November 2026}}</ref>
+<ref name="tom-2024-strategy">{{cite news |last=Magri |first=G. |title=New strategy to tackle trends and challenges in higher education |work=Times of Malta |date=17 July 2024 |url=https://timesofmalta.com/article/new-strategy-tackle-trends-challenges-higher-education.1095471 |access-date=30 September 2026}}</ref>
+<ref name="tom-2025-ceo-step-down">{{cite news |last=Borg |first=N. |title=Education regulator CEO to step down after reaching pensionable age |work=Times of Malta |date=12 August 2025 |url=https://timesofmalta.com/article/education-regulator-ceo-step-reaching-pensionable-age.1114549 |access-date=12 October 2026}}</ref>
+<ref name="tom-2025-perry-maia">{{cite news |title=James Perry Maia appointed CEO of Malta Further and Higher Education Authority |work=Times of Malta |date=14 October 2025 |url=https://timesofmalta.com/article/james-perry-maia-ceo-malta-further-higher-education-authority.1117835 |access-date=12 October 2026}}</ref>
+<ref name="mfhea-licences">{{cite web |title=Provider accreditation (licensing) |publisher=Malta Further and Higher Education Authority |url=https://mfhea.mt/provider-licenses/ |access-date=10 November 2026}}</ref>
+<ref name="ar2023">{{cite report |title=Annual Report 2023 |publisher=Malta Further and Higher Education Authority |date=2024 |url=https://mfhea.mt/wp-content/uploads/2025/01/MFHEA-Annual-Report-2023.pdf |access-date=18 November 2026}}</ref>
+<ref name="mfhea-register">{{cite web |title=List of licensed providers and accredited programmes |publisher=Malta Further and Higher Education Authority |url=https://mfhea.mt/list-of-licensed-providers-and-accredited-programmes/ |access-date=10 November 2026}}</ref>
+<ref name="tom-2025-eqar">{{cite news |last=Borg |first=N. |title=Malta's higher education regulator rejected by European quality register |work=Times of Malta |date=12 May 2025 |url=https://timesofmalta.com/article/malta-higher-education-regulator-rejected-european-quality-register.1109534 |access-date=4 October 2026}}</ref>
+<ref name="mfhea-announcements">{{cite web |title=Announcements |publisher=Malta Further and Higher Education Authority |url=https://mfhea.mt/resources/announcements/ |access-date=8 November 2026}}</ref>
+<ref name="lovin-2024">{{cite news |title=Malta renews wartime temporary license to Ukrainian university for a second year |work=Lovin Malta |date=2024 |url=https://lovinmalta.com/news/malta-renews-wartme-temporary-license-to-ukrainian-university-for-a-second-year |access-date=2 November 2026}}</ref>
+<ref name="tom-2025-ieu">{{cite news |last=Cummings |first=J. |title=My life is ruined, unbelievable this happened in an EU country |work=Times of Malta |date=15 August 2025 |url=https://timesofmalta.com/article/my-life-ruined-students-international-european-university-mfhea.1114682 |access-date=13 October 2026}}</ref>
+<ref name="mfhea-medea-appeal">{{cite report |title=Report of the Appeals Board Panel on a re-validation of the application from MED.E.A. for a licence to operate as a university in Malta |publisher=Malta Further and Higher Education Authority |url=https://mfhea.mt/wp-content/uploads/2026/01/MEDEA-2025-Appeals-Panel-Report.pdf |access-date=7 November 2026}}</ref>
+<ref name="shift-2026">{{cite news |title=University licence issued after initial refusal, raising questions about regulatory process |work=The Shift |date=14 January 2026 |url=https://theshiftnews.com/2026/01/14/university-licence-issued-after-initial-refusal-raising-questions-about-regulatory-process/ |access-date=1 November 2026}}</ref>
+<ref name="eurydice-qa-adult">{{cite web |title=Malta: Quality assurance in adult education and training |website=Eurydice |url=https://eurydice.eacea.ec.europa.eu/national-education-systems/malta/quality-assurance-adult-education-and-training |access-date=16 October 2026}}</ref>
+<ref name="um-sar-2023">{{cite report |title=Self-Assessment Report |publisher=University of Malta |date=2023 |url=https://secure.um.edu.mt/media/um/docs/about/qualityassurance/Self-AssessmentReport.pdf |access-date=19 October 2026}}</ref>
+<ref name="its-sar-2026">{{cite report |title=Self-Assessment Report: Programme Audit Follow-up |publisher=Institute of Tourism Studies |date=2026 |url=https://mfhea.mt/wp-content/uploads/2026/05/Programme-Audit-Follow-up.pdf |access-date=18 November 2026}}</ref>
+<ref name="mfhea-mqf">{{cite web |title=Malta Qualifications Framework |publisher=Malta Further and Higher Education Authority |url=https://mfhea.mt/malta-qualifications-framework/ |access-date=11 November 2026}}</ref>
+<ref name="cedefop-nqf">{{cite web |title=Malta: National qualifications framework |publisher=Cedefop |url=https://www.cedefop.europa.eu/en/tools/nqfs-online-tool/countries/malta-2024 |access-date=18 November 2026}}</ref>
+<ref name="mfhea-stats">{{cite web |title=Further and Higher Education Statistics |publisher=Malta Further and Higher Education Authority |url=https://mfhea.mt/fhe-statistics/ |access-date=18 November 2026}}</ref>
+<ref name="cedefop-nqaf">{{cite web |title=The National quality assurance framework |publisher=Cedefop |url=https://www.cedefop.europa.eu/en/tools/timeline-vet-policies-europe/search/28420 |access-date=18 November 2026}}</ref>
+<ref name="eurydice-mobility">{{cite web |title=Malta: Mobility and internationalisation |website=Eurydice |url=https://eurydice.eacea.ec.europa.eu/eurypedia/malta/mobility-and-internationalisation |access-date=16 October 2026}}</ref>
+<ref name="mfhea-nsap">{{cite web |title=Launch of the National Strategic Action Plan for Further and Higher Education |publisher=Malta Further and Higher Education Authority |url=https://mfhea.mt/launch-of-the-national-strategic-action-plan-for-further-and-higher-education/ |access-date=12 November 2026}}</ref>
+<ref name="enqa-ga-2024">{{cite web |title=2024 ENQA General Assembly, 23–25 October 2024, St. Julian's, Malta |publisher=European Association for Quality Assurance in Higher Education |url=https://www.enqa.eu/events/2024-enqa-general-assembly-23-25-october-2024-st-julians-malta/ |access-date=27 October 2026}}</ref>
+<ref name="eca-2024">{{cite web |title=Members' seminar and training in Malta |publisher=European Consortium for Accreditation |date=2024 |url=https://ecahe.eu/members-seminar-and-training-in-malta/ |access-date=27 October 2026}}</ref>
+<ref name="coe-etined-2025">{{cite web |title=9th ETINED Plenary spotlights open school data and integrity in education |publisher=Council of Europe |date=2025 |url=https://www.coe.int/en/web/ethics-transparency-integrity-in-education/-/9th-etined-plenary-spotlights-open-school-data-and-integrity-in-education |access-date=28 October 2026}}</ref>
+<ref name="ehea-wgfv">{{cite web |title=Working group on Fundamental Values |publisher=European Higher Education Area |url=https://ehea.info/working-group/working-group-on-fundamental-values/ |access-date=31 August 2026}}</ref>
+<ref name="ehea-tpgd">{{cite web |title=Thematic Peer Group D on Social Dimension (TPG D on SD) |publisher=European Higher Education Area |url=https://ehea.info/page-TPG-D-on-SD |access-date=3 September 2026}}</ref>
+<ref name="ehea-wgfv-2">{{cite web |title=2nd Working Group on Fundamental Values meeting, Hamrun (Malta), 16–17 June 2025 |publisher=European Higher Education Area |url=https://ehea.info/page.php?id=809 |access-date=31 August 2026}}</ref>
+<ref name="ehea-wgfv-5">{{cite web |title=5th Working Group on Fundamental Values meeting |publisher=European Higher Education Area |url=https://ehea.info/event/5th-working-group-on-fundamental-values-meeting/ |access-date=18 November 2026}}</ref>
+<ref name="ehea-tpgd-meetings">{{cite web |title=Thematic Peer Group D on Social Dimension meetings 2024–2027 |publisher=European Higher Education Area |url=https://ehea.info/wg-meeting/thematic-peer-group-d-on-social-dimension-meetings-2024-2027/ |access-date=18 November 2026}}</ref>
+<ref name="ehea-tpga-4">{{cite web |title=4th Thematic Peer Group A on Qualification Frameworks meeting |publisher=European Higher Education Area |url=https://ehea.info/event/4th-thematic-peer-group-a-on-qualification-frameworks-meeting/ |access-date=18 November 2026}}</ref>
+<ref name="um-rector-2026">{{cite web |title=Rector's keynote on institutional autonomy |publisher=University of Malta |date=2026 |url=https://www.um.edu.mt/newspoint/people/2026/rectorskeynoteoninstitutionalautonomy.html |access-date=18 November 2026}}</ref>
+<ref name="aqu-2023">{{cite web |title=Malta Further and Higher Education Authority delegation visits AQU Catalunya |publisher=AQU Catalunya |date=2023 |url=https://www.aqu.cat/en/About-us/What-we-do/News/news/Malta-Further-and-Higher-Education-Authority-delegation-visits-AQU-Catalunya |access-date=16 September 2026}}</ref>
+<ref name="alto-2026">{{cite news |title=Malta's Education Authority visits Andorra to study AQUA quality model |work=Alto |date=27 July 2026 |url=https://www.alto.ad/politics/2026/07/malta-delegation-aqua-andorra-higher-education |access-date=18 November 2026}}</ref>
+<ref name="um-ai-2026">{{cite web |title=UM hosts European workshop on responsible AI in education |publisher=University of Malta |date=2026 |url=https://www.um.edu.mt/newspoint/discuss/2026/umhostseuropeanworkshoponresponsibleaiineducation.html |access-date=22 October 2026}}</ref>
+<ref name="cyens-raiseup">{{cite web |title=RAISE-UP - ERASMUS-EDU-2025-PI-FORWARD-DIGITAL-AI |publisher=Cyprus Interaction Lab, CYENS |url=https://www.cyprusinteractionlab.com/raise-up-erasmus-edu-2025-pi-forward-digital-ai-details/ |access-date=22 October 2026}}</ref>
+<ref name="cordis-evolve">{{cite web |title=EVOLVE: European Vision for Optimising Learning, Validation and Employment (project 101299970) |publisher=European Commission |url=https://cordis.europa.eu/project/id/101299970 |access-date=20 September 2026}}</ref>
+<ref name="cip-evolve">{{cite web |title=EVOLVE |publisher=Citizens in Power |url=https://citizensinpower.org/activity/evolve/ |access-date=20 September 2026}}</ref>
+<ref name="enqa-tor-2023">{{cite report |title=External review of Malta Further and Higher Education Authority (MFHEA) by ENQA: Tripartite terms of reference |publisher=European Association for Quality Assurance in Higher Education |date=2023 |url=https://www.enqa.eu/wp-content/uploads/00_Tripartite_Terms_of_Reference_MFHEA_final.pdf |access-date=25 October 2026}}</ref>
+<ref name="enqa-arc-2024">{{cite web |title=Statement on validation of the external review report of MFHEA |publisher=ENQA Agency Review Committee |date=2024 |url=https://www.enqa.eu/wp-content/uploads/ARC-letter-full-report-validated_MFHEA.pdf |access-date=25 October 2026}}</ref>
+<ref name="mt-2025-eqar-comments">{{cite news |title=European higher education register comments on rejection of Maltese authority |work=MaltaToday |date=May 2025 |url=https://www.maltatoday.com.mt/news/national/134987/european_higher_education_register_comments_on_rejection_of_maltese_authority |access-date=29 October 2026}}</ref>
+<ref name="shift-2024">{{cite news |title=Higher Education regulator denied European register membership |work=The Shift |date=28 November 2024 |url=https://theshiftnews.com/2024/11/28/higher-education-regulator-denied-european-register-membership/ |access-date=18 November 2026}}</ref>
+<ref name="indy-enqa">{{cite news |title=Malta Further & Higher Education Authority says it still holds the status of affiliate with ENQA |work=The Malta Independent |date=12 May 2025 |url=https://www.independent.com.mt/articles/2025-05-12/local-news/Malta-Further-Higher-Education-Authority-says-it-still-holds-the-status-of-affiliate-with-ENQA-6736270054 |access-date=29 October 2026}}</ref>
+<ref name="mt-2025-setback">{{cite news |title=Malta's higher education regulator clarifies 'setback' in bid for European recognition |work=MaltaToday |date=12 May 2025 |url=https://www.maltatoday.com.mt/news/national/134924/maltas_higher_education_regulator_clarifies_setback_in_bid_for_european_recognition |access-date=29 October 2026}}</ref>
+<ref name="eqar-statement">{{cite web |title=EQAR statement on the outcome of MFHEA's application |publisher=European Quality Assurance Register for Higher Education |date=2025 |url=https://www.eqar.eu/eqar-statement-on-the-outcome-of-mfheas-application/ |access-date=29 October 2026}}</ref>
+<ref name="tom-2025-grima">{{cite news |last=Borg |first=E. |title=Grima says MFHEA deserves European listing despite falling short |work=Times of Malta |date=19 May 2025 |url=https://timesofmalta.com/article/grima-says-mfhea-deserves-european-listing-despite-falling-short.1109976 |access-date=4 October 2026}}</ref>
+<ref name="indy-momentum">{{cite news |title=Rejection of Malta's higher education regulator by EU quality register 'a damaging blow' - Momentum |work=The Malta Independent |date=12 May 2025 |url=https://www.independent.com.mt/articles/2025-05-12/local-news/Rejection-of-Malta-s-higher-education-regulator-by-EU-quality-register-a-damaging-blow-Momentum-6736270048 |access-date=29 October 2026}}</ref>
+<ref name="tom-2025-smes">{{cite news |title=SMEs warns against 'unnecessary doubts' following MFHEA rejection |work=Times of Malta |date=23 May 2025 |url=https://timesofmalta.com/article/smes-warns-unnecessary-doubts-following-mfhea-rejection.1110238 |access-date=4 October 2026}}</ref>
+<ref name="tom-editorial-2025">{{cite news |title=Editorial: Upping our educational standards |work=Times of Malta |date=17 May 2025 |url=https://timesofmalta.com/article/editorial-upping-educational-standards.1109803 |access-date=4 October 2026}}</ref>
+<ref name="tom-editorial-2026">{{cite news |title=Editorial: Safeguarding standards in education |work=Times of Malta |date=9 October 2026 |url=https://timesofmalta.com/article/editorial-safeguarding-standards-education.1135272 |access-date=10 October 2026}}</ref>
+<ref name="ar2024">{{cite report |title=Annual Report 2024 |publisher=Malta Further and Higher Education Authority |date=2025 |url=https://mfhea.mt/wp-content/uploads/2026/06/MFHEA-AnnualReport2024-1.pdf |access-date=23 September 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://mfhea.mt}}
+
+{{Draft categories|
+[[:Category:Education in Malta]]
+[[:Category:Government agencies of Malta]]
+[[:Category:Government agencies established in 2021]]
+[[:Category:2021 establishments in Malta]]
+}}
+Formatting changes I made (no wording changes)
+Lead: I removed the section numbers and the “Overview” heading. On Wikipedia, the opening paragraphs sit above the first heading and have no title.
+Infobox: “Key facts” is now the infobox.
+The predecessor note went into the “preceding” field.
+“Total income” went into the budget field. The infobox will label it “Annual budget”, which is why I kept “(total income, 2025)” next to the figure.
+Table: I dropped the “Table 1.” label because Wikipedia doesn’t number tables.
+Dashes: number ranges (2012–2020, levels 5–8) now use en dashes, which is Wikipedia’s style.
+References: your Harvard-style list is now citation templates. Each source is defined once in the reference list and reused by name. Every title, date and access date is as you gave it.
+Small additions (no prose):
+Wikilinks to existing articles.
+Italics for newspaper names.
+A short description, which is new wording, so change it if you like.
+Date and spelling templates.
+Categories, wrapped so they stay inactive while the page is a draft.
+The official-website link.
+Before submitting: click “Show preview” and unlink anything that shows as a red link.
+Things I’d suggest you consider
+The lead’s criticism sentence may misstate the sources. It says “the decision was subsequently criticised”. But the PN and the ESU resolution criticise the government and MFHEA, not EQAR’s decision. Something like “The outcome was subsequently criticised…” would match the sources better. Also, the PN article (indy-pn) is only cited in the lead. The PN sentence in the body should carry it too, since the lead is meant to summarise cited body content.
+The name of Cap. 607 doesn’t match your own source. You call it the “Further and Higher Education Act”. Eurydice, your reference 1, describes it as Chapter 607 of the Laws of Malta – Malta Further and Higher Education Authority Act. Worth checking the exact title on legislation.mt and using it consistently. 
+europa
+“&” or “and” in the name. The statute and most of your sources say “and”, and Wikipedia’s style guide prefers “and” in titles and running text. I’d title the draft “Malta Further and Higher Education Authority”. Whichever you choose, use it in both the title and the lead.
+The ministry name is inconsistent. The infobox says “Ministry for Education and Sport”, but the body says “Ministry for Education” twice. Check the current official name.
+One sentence in International cooperation is garbled: “…in June 2025, in Ħamrun, and in October 2026, the fifth meeting of the Social Dimension group in October 2026…”. “October 2026” appears twice. Also, your reference 40 is titled “5th Working Group on Fundamental Values meeting”, so the “fifth meeting” may belong to the Fundamental Values group rather than the Social Dimension group.
+Acronyms are used before they’re spelled out. ENQA appears in History before it’s expanded in the last sections. MCAST appears in History before it’s spelled out in Functions.
+“€1.2 million annually” will date. Phrasing like “as of 2025” makes clear which year the figure is from.
+“The report also referred to…” in the EQAR section is ambiguous, because the paragraph mentions both the Times of Malta article and the assessment. Say which one you mean.
+Optional: Governance usually comes before controversy sections. Moving it up after Legal basis would read more naturally.
+
+On balance, this is a strong draft for a COI submission. The critical material is included and attributed, and MFHEA’s own statements are framed as “the MFHEA said”. Reviewers look for exactly that.
+
+When you’re ready, disclose your connection on your user page. Then paste this into Draft:Malta Further and Higher Education Authority and submit it for Articles for Creation review using the “Submit” button on the draft.
+
+{{Short description|Regulator of further and higher education in Malta}} {{Draft topics|education|europe}} {{AfC topic|org}} {{Use dmy dates|date=November 2026}} {{Use British English|date=November 2026}} {{Infobox government agency | name = Malta Further and Higher Education Authority
+
+PASTED
+
+I have made a couple of edits, can you run through the attached and make sure everything is still good. also check the wiki rules regarding ai use and make sure we are still inline
+
+The draft is in good shape technically. Every named reference is defined and every definition is used, so nothing will throw a citation error. A few link targets need checking, and most of the issues I flagged last time are still in the text. On AI use, your approach fits the rules as long as you make the remaining fixes yourself.
+
+Technical check
+
+Fine as is
+
+All 62 named references match up.
+The table syntax is correct and the per-cell citations are fine.
+“Malta Further and Higher Education Authority” is now used consistently in the title, lead and infobox.
+The {{Draft topics}} and {{AfC topic}} tags are harmless.
+The citation details you added (full author names, exact dates) are an improvement.
+
+Check in preview before submitting
+
+[[Momentum (political party)]] may land on a disambiguation page or the wrong party. Make sure it reaches the Maltese party’s article.
+[[University Students' Council (Malta)|KSU]]: check the article exists. It may be under the Maltese name.
+[[European Network of Information Centres|ENIC]]-NARIC: check the target exists. Linking only half the term also looks a little odd.
+Category:Higher education accreditation: check the category exists. It will show red in preview if not.
+The table’s dashes are now unexplained. You removed “A dash means no figure was reported.” Consider adding it back as a note under the table. Also confirm the 2023 annual report actually gives the 2022 income figure, since that cell cites it.
+enqa-review is dated 26 March 2024. That’s the date ENQA validated the report, which may differ from the date on the report’s own cover.
+EQAR is no longer linked anywhere. This is optional, but it has an article.
+
+Still open from my last list
+
+The lead still says “the decision was subsequently criticised”, but the critics targeted the government and MFHEA, not EQAR.
+The PN source (independent-pn) is still cited only in the lead, not in the body sentence about the PN.
+The Act is still named “Further and Higher Education Act”, which may not match the statute’s actual title.
+The infobox’s “Ministry for Education and Sport” doesn’t match the body’s “Ministry for Education”.
+The International cooperation sentence still repeats “October 2026” and may attribute the fifth meeting to the wrong group.
+ENQA and MCAST are still used in History before they’re spelled out.
+“€1.2 million annually” has no year attached.
+“The report also referred to…” is still ambiguous about which report.
+Wikipedia’s AI rules
+
+What the rules say now
+
+Main guideline (March 2026): English Wikipedia prohibits using LLMs to generate or rewrite article content, with a few exceptions.
+The exception that applies to you: you may use an LLM to suggest refinements to your own writing and adopt some after review, provided the LLM doesn’t introduce content of its own.
+Editing policy (April 2026): using AI writing tools to create or rewrite articles, or to generate images, sources or comments, is generally prohibited, save for a few exceptions.
+Deletion: pages that are clearly entirely LLM-generated can be speedily deleted under criterion G15.
+Enforcement: stylistic signs alone aren’t enough for sanctions. Reviewers look at whether the text complies with content policy and at the editor’s recent edits.
+
+Where your draft stands
+
+Within the rules: the prose is yours and unchanged. My part was markup and reformatting the sources you’d already compiled. You’ve clearly reviewed and edited the result, which is what the exception requires.
+Make the remaining fixes yourself. I’ve pointed out problems, but write the corrected sentences in your own words. A COI draft will be read closely, and AI-rewritten sentences are exactly what the ban targets.
+Your original writeup: if any of it was drafted with an AI tool, that part would fall under the ban regardless of my formatting. Only you know whether that applies.
+Disclosure: the guideline text I read doesn’t explicitly require disclosing AI assistance. Still, I’d add a line to your edit summary or the draft’s talk page, next to your COI disclosure. Something like “Wikitext formatting done with an AI tool; all prose and sources written and checked by me.” Reviewers tend to respond well to that kind of openness.
+
+Sources:
+
+Wikipedia: Writing articles with large language models
+Meta-Wiki: AI policies by project
+DEV Community: Wikipedia bars LLM-written articles since March 2026
+
+what are the criteria for being able to create a wikipedia page. must I complete edits before? where is the link for creating and submitting a page?
+
+do I add Draft created by paid editor (MFHEA employee), see disclosure at User:ALM238 instead of what is there already or after it?
+
+Add it after what’s already there, so the summary reads:
+
+-- Draft creation using the [[WP:Article wizard]] -- Draft created by paid editor (MFHEA employee), see disclosure at User:ALM238
+
+Keep the wizard text, because it tags the edit as coming from the Article Wizard and makes it easier for reviewers to find. Then click Publish page.
+
+From the references visible in your screenshot, most of the sources are mfhea.mt, EHEA meeting pages, or partner and university announcements. Reviewers mainly look for coverage by independent media and reports. If you have Times of Malta, Malta Independent or Newsbook articles about MFHEA, cite them for the key facts, such as its establishment, its role and major decisions, before you submit in step 8. That’s the most common reason organisation drafts get declined.
+
+there are alot of other times references, if it gets flagged I will change it
+
+That works. If the independent sources are in there, you’re in a good position. If it gets declined, the decline box will tell you exactly what to fix, and you can resubmit.
+
+Next, add the tag to the draft’s Talk page (step 7), then click Submit the draft for review! (step 8).
+
+point 6 save the draft, I do not have an option for this
+
+Checking which button saves a draft.
+
+Publish page is the save button. You’re in the Draft namespace, so clicking it only saves the draft. Nothing goes live on Wikipedia, and it isn’t sent for review yet.
+
+Before you click, scroll to the top of the editor and check that the heading reads Creating Draft:Malta Further and Higher Education Authority. If it says Draft:, you’re fine. If there’s no Draft: prefix, stop and tell me.
+
+Your edit summary looks right. Click Publish page. If an hCaptcha appears, complete it. Once the draft is saved, go on to the Talk tab (step 7).
+
+on talk
+
+The Talk tab will probably be red, meaning the page doesn’t exist yet.
+
+Click Create source (top right). If you see “Add topic” or “Start a discussion” instead, ignore those and use Create source.
+Paste:
+<nowiki>{{Connected contributor (paid)|User1=ALM238|U1-employer=Malta Further and Higher Education Authority}}</nowiki>
+The preview should show a box saying ALM238 has been paid by MFHEA.
+Edit summary: Paid contributor disclosure
+Click Publish page.
+
+Then click the Draft tab (top left) to go back to the article and submit it for review (step 8).
+</pre>
+{{hidden end}} <!--Comment automatically added by the Submission Wizard--> [[User:ALM238|ALM238]] ([[User talk:ALM238|talk]]) 15:02, 18 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:ALM238|ALM238]] ([[User talk:ALM238|talk]]) 13:39, 18 November 2026 (UTC)}}
+
+----
+
+{{Short description|Regulator of further and higher education in Malta}}
+{{Draft topics|southern-europe|stem}}
+{{AfC topic|org}}
+
+{{Use dmy dates|date=November 2026}}
+{{Use British English|date=November 2026}}
+{{Infobox government agency
+| name               = Malta Further and Higher Education Authority
+| type               = Authority
+| logo               =
+| logo_caption       =
+| formed             = {{Start date|2021|01|01|df=y}}
+| preceding1         = National Commission for Further and Higher Education (2012–2020)
+| jurisdiction       = [[Malta]]
+| headquarters       = Triq J. Abela Scolaro, [[Ħamrun]]
+| budget             = €3.07 million (2025 total income)<ref name="ar2025" />
+| chief1_name        = Edward Woods
+| chief1_position    = Chairperson
+| chief2_name        = James Perry Maia
+| chief2_position    = Chief Executive Officer
+| parent_department  = Ministry for Education and Sport
+| website            = {{URL|https://mfhea.mt}}
+}}
+
+The '''Malta Further and Higher Education Authority''' ('''MFHEA''') is the statutory body responsible for regulating [[further education]] and [[higher education]] in [[Malta]]. Its responsibilities include licensing education providers, accrediting programmes against the Malta Qualifications Framework (MQF), conducting external [[quality assurance]] audits, and recognising qualifications through the Malta Qualifications Recognition Information Centre (MQRIC), Malta's [[European Network of Information Centres|ENIC]]-NARIC centre.<ref name="eurydice-he" /><ref name="mfhea-mqric" /> It also serves as Malta's national coordination point for the [[European Qualifications Framework]].<ref name="eurydice-nqf" />
+
+The authority was established on 1 January 2021 under the Further and Higher Education Act (Chapter 607 of the Laws of Malta), replacing the National Commission for Further and Higher Education (NCFHE).<ref name="um-qa" /><ref name="cedefop-2021" /> In 2024, its application to join the European Quality Assurance Register for Higher Education (EQAR) was rejected. The decision was subsequently criticised by political parties and student organisations in Malta and other countries.<ref name="esu-2026" /><ref name="independent-pn" />
+
+== History ==
+The MFHEA's institutional roots lie in two earlier bodies: the Malta Qualifications Council (MQC), established in 2005, and the National Commission for Higher Education (NCHE). The NCHE was set up in 2006 to advise the government.<ref name="enqa-review" /><ref name="businessnow-cuschieri" /> The two organisations were brought together administratively in 2010 and then operated as one body under the name NCHE-MQC.<ref name="enqa-review" />
+
+In 2012, the National Commission for Further and Higher Education (NCFHE) was created under Article 64 of the Education Act (Chapter 327), through Act XIII of 2012. It took over the responsibilities previously held by the MQC and NCHE.<ref name="enqa-review" /><ref name="um-qa" />
+
+The NCFHE was later reconstituted as the MFHEA under the Further and Higher Education Act, which took effect on 1 January 2021.<ref name="um-qa" /><ref name="cedefop-2021" /> The new authority was formally launched on 8 January 2021 at a ceremony held at the [[Mediterranean Conference Centre]] in [[Valletta]]. It was inaugurated by Education Minister [[Justyne Caruana]].<ref name="tom-2021" /><ref name="businessnow-launch" /> The University of Malta has noted that the changes also brought an expanded regulatory role for the authority.<ref name="um-qa" />
+
+In July 2024, the authority and the Ministry for Education launched Malta's National Strategic Action Plan for Further and Higher Education 2022–2030. The plan is organised around seven pillars, including governance, quality assurance, internationalisation and adult learning.<ref name="tom-strategy" />
+
+Rose Anne Cuschieri, who had previously served as director for educational services at the Secretariat for Catholic Education, became the authority's first chief executive. In August 2025 it was announced that she would step down on 10 September 2025 on reaching pensionable age.<ref name="tom-cuschieri" /> In October 2025, the Ministry for Education announced that James Perry Maia would succeed her. Before his appointment, Perry Maia had worked as an accreditation officer at the NCFHE and as a deputy director at MCAST.<ref name="tom-perry-maia" />
+
+During 2025, the authority began reorganising its licensing, accreditation and quality assurance department into separate units for Higher Education and Further Education. It said this change followed recommendations in the 2023–24 ENQA external review. The review advised that further education should not be assessed against the full set of European standards designed for higher education.<ref name="ar2025" />
+
+== Legal basis ==
+The MFHEA's work is governed by the Further and Higher Education Act (Cap. 607).<ref name="eurydice-he" /> Its regulatory responsibilities are further defined in the Further and Higher Education (Licensing, Accreditation and Quality Assurance) Regulations (Subsidiary Legislation 607.03), which apply to public and private providers.<ref name="um-qa" /> Under these regulations, institutions offering further or higher education in or from Malta are required to hold a licence issued by the authority.<ref name="mfhea-licensing" /> The MQRIC operates under the Mutual Recognition of Qualifications Act (Chapter 451).<ref name="ar2023" />
+
+An Advisory Committee, established under Article 18 of Cap. 607, provides advice to the authority. Its membership includes representatives from public and private education providers, students, employers, civil society and trade unions.<ref name="ar2025" />
+
+== Functions ==
+=== Licensing and accreditation ===
+The authority issues provider licences across five categories: University, Higher Education Institution, Further Education Institution, Further Education Centre, and Tuition Centre.<ref name="mfhea-licensing" /> It also accredits individual programmes and assigns each one a level on the MQF. The authority maintains a public register listing licensed providers and accredited programmes.<ref name="eurydice-he" /><ref name="mfhea-accredited" /> Three public institutions, the [[University of Malta]], the [[Malta College of Arts, Science and Technology]] (MCAST) and the Institute of Tourism Studies (ITS), have self-accrediting status, subject to defined limits.<ref name="eurydice-he" />
+
+In 2025, the authority accredited 140 higher education programmes at MQF levels 5–8 and 100 further education programmes at levels 1–4.<ref name="ar2025" /> It published new Programme Accreditation Standards for Higher Education in July 2025, and began piloting them in 2026.<ref name="ar2025" /> In May 2025, the ''[[Times of Malta]]'' reported that, alongside the University of Malta, two licensed universities and almost 70 higher education institutions were registered with the authority.<ref name="tom-eqar" />
+
+The MFHEA has taken licensing action in several cases, including revoking or restricting licences. In August 2025, it revoked the temporary licence held by the International European University (IEU). The Ukrainian institution had been licensed in 2023 to operate from [[Gżira]] in the context of the [[Russian invasion of Ukraine]]. The licence was renewed in 2024 subject to the institution passing financial and institutional audits. It was later revoked following an external quality assurance audit.<ref name="mfhea-announcements" /><ref name="lovin-ieu" /><ref name="tom-ieu" /> Prospective students told the ''Times of Malta'' that they were due tuition fee refunds after their visa applications were refused. The Malta Competition and Consumer Affairs Authority also confirmed that it had received complaints about the institution.<ref name="tom-ieu" /> In May 2026, the Court of Appeal upheld the authority's December 2024 decision to revoke the licence of ICOM Educational Ltd.<ref name="mfhea-announcements" />
+
+In December 2025, the authority granted university status to MED.E.A, an online institution that had previously operated as Pegaso International. The decision followed an appeal in which a panel overturned an earlier expert panel's recommendation that the application be refused.<ref name="mfhea-announcements" /><ref name="medea-appeal" /> The news site ''The Shift'' published criticism of the decision.<ref name="shift-medea" />
+
+=== Quality assurance ===
+The MFHEA carries out external quality assurance audits of licensed education providers. These audits examine, among other areas, the arrangements each institution has in place to monitor and maintain its own quality standards.<ref name="eurydice-qa" /> The process is based on the National Quality Assurance Framework for Further and Higher Education, published in 2015, and involves peer review panels selected by the authority.<ref name="eurydice-qa" /> The University of Malta and the Institute of Tourism Studies have both undergone audits under this framework.<ref name="um-sar" /><ref name="its-followup" />
+
+=== Qualifications framework and recognition ===
+Malta introduced the MQF in 2007, and the MFHEA is the authority responsible for its implementation.<ref name="mfhea-mqf" /> The framework has eight levels and is aligned with the European Qualifications Framework and the Qualifications Framework of the [[European Higher Education Area]].<ref name="mfhea-mqf" /><ref name="cedefop-nqf" />
+
+The MQRIC is responsible for recognising foreign and local academic qualifications and does so in line with the [[Lisbon Recognition Convention]].<ref name="cedefop-nqf" /><ref name="ar2023" /> Recognition statements may be used for further study, employment, tax rebates and scholarships, as well as for single permit, visa and citizenship applications submitted through Jobsplus.<ref name="mfhea-mqric" /> In 2025, the MQRIC received 16,177 applications. Around 11,350 were submitted by non-EU nationals, with India accounting for the largest number from any one country.<ref name="ar2025" /> A separate unit deals with the recognition of professional qualifications under EU Directive 2005/36/EC.<ref name="mfhea-mqric" />
+
+The authority also oversees the validation of non-formal and informal learning, with assessments based on National Occupational Standards.<ref name="cedefop-nqf" /><ref name="businessnow-launch" />
+
+=== Research and statistics ===
+In collaboration with the National Statistics Office, the authority compiles annual further and higher education statistics from student and graduate data that licensed providers are required to submit, a function previously carried out by the NCFHE.<ref name="mfhea-statistics" /><ref name="cedefop-tracking" /> The MFHEA coordinates Malta's national administration of the EUROSTUDENT and EUROGRADUATE surveys, which examine students' social and economic circumstances and graduates' outcomes.<ref name="eurydice-mobility" /> The authority also led the preparation of the National Strategic Action Plan for Further and Higher Education 2022–2030.<ref name="eurydice-nqf" /><ref name="mfhea-strategy" />
+
+== International cooperation ==
+The MFHEA takes part in European cooperation through the [[Bologna Process]], the [[Council of Europe]]'s Platform on Ethics, Transparency and Integrity in Education (ETINED), and EQAVET. It hosted the ENQA General Assembly and a European Consortium for Accreditation event in 2024, and the 9th ETINED Plenary in 2025.<ref name="ar2025" /><ref name="eurydice-mobility" /><ref name="enqa-ga2024" /><ref name="eca-2024" /><ref name="coe-etined" />
+
+For the 2024–2027 period, the authority co-chairs the Bologna Process Working Group on Fundamental Values with Romania and the Thematic Peer Group on Social Dimension with Latvia and the [[European Students' Union]].<ref name="ehea-wgfv" /><ref name="ehea-tpgd" /> Malta hosted meetings of the Fundamental Values group in June 2025, in Ħamrun, and in October 2026, the fifth meeting of the Social Dimension group in October 2026, and the fourth meeting of the Thematic Peer Group on Qualifications Frameworks, held in Sliema in October 2026.<ref name="ehea-wgfv-2" /><ref name="ehea-wgfv-5" /><ref name="ehea-tpgd-meetings" /><ref name="ehea-tpga" /> In 2026 the authority also hosted a peer learning activity of the Fundamental Values group, at which the Rector of the University of Malta gave a keynote address on institutional autonomy.<ref name="um-autonomy" />
+
+The MFHEA has also taken part in exchanges with other European quality assurance agencies, including AQU Catalunya and Andorra's AQUA. It is a partner in RAISE-UP, an Erasmus+ project on generative AI in education, and coordinates EVOLVE, a Horizon Europe staff exchange focused on skills forecasting, micro-credentials and recognition of prior learning.<ref name="aqu-2023" /><ref name="alto-2026" /><ref name="um-raiseup" /><ref name="cyens-raiseup" /><ref name="cordis-evolve" /><ref name="cip-evolve" />
+
+== ENQA and EQAR ==
+The MFHEA and its predecessor have held affiliate status with the [[European Association for Quality Assurance in Higher Education]] (ENQA) since 2014.<ref name="enqa-tor" /> On 14 April 2023, the authority applied to be included on the EQAR register and also sought full membership of ENQA. Both applications were based on an external review coordinated by ENQA.<ref name="esu-2026" /><ref name="enqa-tor" /> ENQA's Agency Review Committee validated the review panel's report on 26 March 2024.<ref name="enqa-arc" />
+
+On 11 October 2024, EQAR's Register Committee rejected the application, concluding that the authority was partially compliant with several of the Standards and Guidelines for Quality Assurance in the European Higher Education Area (ESG).<ref name="esu-2026" /><ref name="maltatoday-eqar" /> The ''Times of Malta'' reported that the assessment found the authority fully compliant with six of the 13 standards. It also said that the assessment raised questions about the board's independence: its members are nominated by the Education Minister and appointed by the Prime Minister. The report also referred to the absence of clearly defined goals in the authority's strategic plan.<ref name="tom-eqar" /> In November 2024 the then education minister, [[Clifton Grima]], told parliament that the authority had not been admitted as a full ENQA member either.<ref name="shift-2024" /> The authority's appeal to EQAR was rejected on 14 March 2025.<ref name="esu-2026" />
+
+The decision drew wider attention in May 2025, when the ''Times of Malta'' reported concerns among private higher education institutions. Some institutions said their graduates were experiencing difficulties obtaining recognition of their qualifications abroad. The newspaper reported that the University of Malta, MCAST and ITS were not affected.<ref name="tom-eqar" /> In response, the MFHEA said that EQAR registration was voluntary and that it continued to hold ENQA affiliate status. It also stated that ENQA's review had found the authority met the independence requirement, while EQAR's assessment of that issue differed despite being based on the same review.<ref name="independent-2025" /><ref name="maltatoday-clarifies" /> EQAR stated that its decision was based on an independent external review and an assessment by its Register Committee.<ref name="maltatoday-eqar" /><ref name="eqar-statement" /> In response to a parliamentary question, Grima said that no standard had been failed outright and that Malta's public accreditation system should qualify for EQAR registration.<ref name="tom-grima" />
+
+The [[Nationalist Party (Malta)|Nationalist Party]] and [[Momentum (political party)|Momentum]] described the outcome as damaging to Malta's education sector.<ref name="tom-eqar" /><ref name="independent-momentum" /> The Malta Chamber of SMEs represents several private institutions. It cautioned against undermining confidence in licensed private providers and said the review process had improved local quality assurance standards.<ref name="tom-smes" /> Editorials published by the ''Times of Malta'' argued that the authority needed greater independence.<ref name="tom-editorial-2025" /><ref name="tom-editorial-2026" /> In June 2026, the European Students' Union adopted a resolution proposed by the Maltese student council [[University Students' Council (Malta)|KSU]]. The resolution called on the government and the MFHEA to publish an action plan, strengthen the independence of quality assurance decisions and submit a new application to EQAR.<ref name="esu-2026" />
+
+== Governance ==
+The authority is overseen by a board chaired by Edward Woods, who previously held the same role at the NCFHE.<ref name="ar2025" /> It also has a Quality Assurance Committee, which has been chaired by Mateja Farrugia since July 2024.<ref name="ar2025" /> Government funding provides the authority with €1.2 million annually. Most of its remaining income comes from fees for licensing, accreditation, audits and qualification recognition.<ref name="ar2023" /><ref name="ar2025" />
+
+{| class="wikitable"
+|+ Selected activity figures
+! Year !! Total income !! MQRIC recognition applications !! Provider licences issued
+|-
+| 2022 || €2.00 million<ref name="ar2023" /> || – || –
+|-
+| 2023 || €2.45 million<ref name="ar2023" /> || 11,858<ref name="ar2023" /> || 26<ref name="ar2023" />
+|-
+| 2024 || €2.83 million<ref name="ar2024" /> || 12,570<ref name="ar2024" /> || 40<ref name="ar2024" />
+|-
+| 2025 || €3.07 million<ref name="ar2025" /> || 16,177<ref name="ar2025" /> || 13<ref name="ar2025" />
+|}
+
+== See also ==
+* [[Education in Malta]]
+
+== References ==
+{{reflist|refs=
+<ref name="ehea-wgfv">{{cite web |title=Working group on Fundamental Values |url=https://ehea.info/working-group/working-group-on-fundamental-values/ |publisher=European Higher Education Area |access-date=31 August 2026}}</ref>
+<ref name="ehea-wgfv-2">{{cite web |title=2nd Working Group on Fundamental Values meeting, Hamrun (Malta), 16–17 June 2025 |url=https://ehea.info/page.php?id=809 |publisher=European Higher Education Area |access-date=31 August 2026}}</ref>
+<ref name="ehea-wgfv-5">{{cite web |title=5th Working Group on Fundamental Values meeting |url=https://ehea.info/event/5th-working-group-on-fundamental-values-meeting/ |publisher=European Higher Education Area |access-date=18 November 2026}}</ref>
+<ref name="ehea-tpgd">{{cite web |title=Thematic Peer Group D on Social Dimension (TPG D on SD) |url=https://ehea.info/page-TPG-D-on-SD |publisher=European Higher Education Area |access-date=3 September 2026}}</ref>
+<ref name="ehea-tpgd-meetings">{{cite web |title=Thematic Peer Group D on Social Dimension meetings 2024–2027 |url=https://ehea.info/wg-meeting/thematic-peer-group-d-on-social-dimension-meetings-2024-2027/ |publisher=European Higher Education Area |access-date=18 November 2026}}</ref>
+<ref name="ehea-tpga">{{cite web |title=4th Thematic Peer Group A on Qualification Frameworks meeting |url=https://ehea.info/event/4th-thematic-peer-group-a-on-qualification-frameworks-meeting/ |publisher=European Higher Education Area |access-date=18 November 2026}}</ref>
+<ref name="um-autonomy">{{cite web |title=Rector's keynote on institutional autonomy |url=https://www.um.edu.mt/newspoint/people/2026/rectorskeynoteoninstitutionalautonomy.html |publisher=University of Malta |date=29 October 2026 |access-date=18 November 2026}}</ref>
+<ref name="aqu-2023">{{cite web |title=Malta Further and Higher Education Authority delegation visits AQU Catalunya |url=https://www.aqu.cat/en/About-us/What-we-do/News/news/Malta-Further-and-Higher-Education-Authority-delegation-visits-AQU-Catalunya |publisher=AQU Catalunya |date=24 February 2023 |access-date=16 September 2026}}</ref>
+<ref name="alto-2026">{{cite news |title=Malta's Education Authority visits Andorra to study AQUA quality model |url=https://www.alto.ad/politics/2026/07/malta-delegation-aqua-andorra-higher-education |work=Alto |date=27 July 2026 |access-date=18 November 2026}}</ref>
+<ref name="cordis-evolve">{{cite web |title=EVOLVE: European Vision for Optimising Learning, Validation and Employment (project 101299970) |url=https://cordis.europa.eu/project/id/101299970 |website=CORDIS |publisher=European Commission |access-date=20 September 2026}}</ref>
+<ref name="cip-evolve">{{cite web |title=EVOLVE |url=https://citizensinpower.org/activity/evolve/ |publisher=Citizens in Power |access-date=20 September 2026}}</ref>
+<ref name="ar2023">{{cite report |title=Annual Report 2023 |url=https://mfhea.mt/wp-content/uploads/2025/01/MFHEA-Annual-Report-2023.pdf |publisher=Malta Further and Higher Education Authority |year=2024 |access-date=18 November 2026}}</ref>
+<ref name="ar2024">{{cite report |title=Annual Report 2024 |url=https://mfhea.mt/wp-content/uploads/2026/06/MFHEA-AnnualReport2024-1.pdf |publisher=Malta Further and Higher Education Authority |year=2025 |access-date=23 September 2026}}</ref>
+<ref name="tom-2021">{{cite news |title=Further and Higher Education Authority set up |url=https://timesofmalta.com/article/further-and-higher-education-authority-set-up.843660 |work=Times of Malta |date=8 January 2021 |access-date=28 September 2026}}</ref>
+<ref name="tom-strategy">{{cite news |last=Magri |first=Giulia |title=New strategy to tackle trends and challenges in higher education |url=https://timesofmalta.com/article/new-strategy-tackle-trends-challenges-higher-education.1095471 |work=Times of Malta |date=17 July 2024 |access-date=30 September 2026}}</ref>
+<ref name="tom-eqar">{{cite news |last=Borg |first=Neville |title=Malta's higher education regulator rejected by European quality register |url=https://timesofmalta.com/article/malta-higher-education-regulator-rejected-european-quality-register.1109534 |work=Times of Malta |date=12 May 2025 |access-date=4 October 2026}}</ref>
+<ref name="tom-grima">{{cite news |last=Borg |first=Emma |title=Grima says MFHEA deserves European listing despite falling short |url=https://timesofmalta.com/article/grima-says-mfhea-deserves-european-listing-despite-falling-short.1109976 |work=Times of Malta |date=19 May 2025 |access-date=4 October 2026}}</ref>
+<ref name="tom-smes">{{cite news |title=SMEs warns against 'unnecessary doubts' following MFHEA rejection |url=https://timesofmalta.com/article/smes-warns-unnecessary-doubts-following-mfhea-rejection.1110238 |work=Times of Malta |date=23 May 2025 |access-date=4 October 2026}}</ref>
+<ref name="tom-editorial-2025">{{cite news |title=Editorial: Upping our educational standards |url=https://timesofmalta.com/article/editorial-upping-educational-standards.1109803 |work=Times of Malta |date=17 May 2025 |access-date=4 October 2026}}</ref>
+<ref name="tom-editorial-2026">{{cite news |title=Editorial: Safeguarding standards in education |url=https://timesofmalta.com/article/editorial-safeguarding-standards-education.1135272 |work=Times of Malta |date=9 October 2026 |access-date=10 October 2026}}</ref>
+<ref name="tom-cuschieri">{{cite news |last=Borg |first=Neville |title=Education regulator CEO to step down after reaching pensionable age |url=https://timesofmalta.com/article/education-regulator-ceo-step-reaching-pensionable-age.1114549 |work=Times of Malta |date=12 August 2025 |access-date=12 October 2026}}</ref>
+<ref name="tom-perry-maia">{{cite news |title=James Perry Maia appointed CEO of Malta Further and Higher Education Authority |url=https://timesofmalta.com/article/james-perry-maia-ceo-malta-further-higher-education-authority.1117835 |work=Times of Malta |date=14 October 2025 |access-date=12 October 2026}}</ref>
+<ref name="tom-ieu">{{cite news |last=Cummings |first=James |title='My life is ruined, unbelievable this happened in an EU country' |url=https://timesofmalta.com/article/my-life-ruined-students-international-european-university-mfhea.1114682 |work=Times of Malta |date=15 August 2025 |access-date=13 October 2026}}</ref>
+<ref name="ar2025">{{cite report |title=Annual Report 2025 |url=https://mfhea.mt/wp-content/uploads/2026/06/Annual-Report-2025-Full.pdf |publisher=Malta Further and Higher Education Authority |date=June 2026 |access-date=15 October 2026}}</ref>
+<ref name="eurydice-he">{{cite web |title=Malta: Higher education |url=https://eurydice.eacea.ec.europa.eu/national-education-systems/malta/higher-education |website=Eurydice |publisher=European Commission |access-date=16 October 2026}}</ref>
+<ref name="eurydice-qa">{{cite web |title=Malta: Quality assurance in adult education and training |url=https://eurydice.eacea.ec.europa.eu/national-education-systems/malta/quality-assurance-adult-education-and-training |website=Eurydice |publisher=European Commission |access-date=16 October 2026}}</ref>
+<ref name="eurydice-nqf">{{cite web |title=Malta: National qualifications framework |url=https://eurydice.eacea.ec.europa.eu/eurypedia/malta/national-qualifications-framework |website=Eurydice |publisher=European Commission |access-date=16 October 2026}}</ref>
+<ref name="eurydice-mobility">{{cite web |title=Malta: Mobility and internationalisation |url=https://eurydice.eacea.ec.europa.eu/eurypedia/malta/mobility-and-internationalisation |website=Eurydice |publisher=European Commission |access-date=16 October 2026}}</ref>
+<ref name="um-qa">{{cite web |title=The importance of quality assurance |url=https://www.um.edu.mt/about/qualityassurance/theimportanceofqa/ |publisher=University of Malta |access-date=19 October 2026}}</ref>
+<ref name="um-sar">{{cite report |title=Self-Assessment Report |url=https://secure.um.edu.mt/media/um/docs/about/qualityassurance/Self-AssessmentReport.pdf |publisher=University of Malta |date=January 2023 |access-date=19 October 2026}}</ref>
+<ref name="its-followup">{{cite report |title=Self-Assessment Report: Programme Audit Follow-up |url=https://mfhea.mt/wp-content/uploads/2026/05/Programme-Audit-Follow-up.pdf |publisher=Institute of Tourism Studies |date=February 2026 |access-date=18 November 2026}}</ref>
+<ref name="um-raiseup">{{cite web |title=UM hosts European workshop on responsible AI in education |url=https://www.um.edu.mt/newspoint/discuss/2026/umhostseuropeanworkshoponresponsibleaiineducation.html |publisher=University of Malta |year=2026 |access-date=22 October 2026}}</ref>
+<ref name="cyens-raiseup">{{cite web |title=RAISE-UP – ERASMUS-EDU-2025-PI-FORWARD-DIGITAL-AI |url=https://www.cyprusinteractionlab.com/raise-up-erasmus-edu-2025-pi-forward-digital-ai-details/ |publisher=Cyprus Interaction Lab, CYENS |access-date=22 October 2026}}</ref>
+<ref name="cedefop-2021">{{cite web |title=Malta: VET in Europe |url=https://www.cedefop.europa.eu/en/node/145653 |publisher=Cedefop |access-date=23 October 2026}}</ref>
+<ref name="cedefop-tracking">{{cite web |title=The National quality assurance framework |url=https://www.cedefop.europa.eu/en/tools/timeline-vet-policies-europe/search/28420 |publisher=Cedefop |access-date=18 November 2026}}</ref>
+<ref name="cedefop-nqf">{{cite web |title=Malta: National qualifications framework |url=https://www.cedefop.europa.eu/en/tools/nqfs-online-tool/countries/malta-2024 |publisher=Cedefop |access-date=18 November 2026}}</ref>
+<ref name="enqa-review">{{cite report |last1=Volkova |first1=Tatjana |last2=Solheim |first2=Luna Lee |last3=Ciolfi |first3=Alberto |last4=Zamfir |first4=Alexandra-Simona |title=ENQA Agency Review 2024: Malta Further and Higher Education Authority (MFHEA) |url=https://backend.deqar.eu/reports/EQAR/04_MFHEA_external_review_report.pdf |publisher=ENQA |date=26 March 2024 |access-date=18 November 2026}}</ref>
+<ref name="enqa-tor">{{cite report |title=External review of Malta Further and Higher Education Authority (MFHEA) by ENQA: Tripartite terms of reference |url=https://www.enqa.eu/wp-content/uploads/00_Tripartite_Terms_of_Reference_MFHEA_final.pdf |publisher=ENQA |date=March 2023 |access-date=25 October 2026}}</ref>
+<ref name="enqa-arc">{{cite web |title=Statement on validation of the external review report of MFHEA |url=https://www.enqa.eu/wp-content/uploads/ARC-letter-full-report-validated_MFHEA.pdf |publisher=ENQA Agency Review Committee |date=26 March 2024 |access-date=25 October 2026}}</ref>
+<ref name="enqa-ga2024">{{cite web |title=2024 ENQA General Assembly, 23–25 October 2024, St. Julian's, Malta |url=https://www.enqa.eu/events/2024-enqa-general-assembly-23-25-october-2024-st-julians-malta/ |publisher=ENQA |access-date=27 October 2026}}</ref>
+<ref name="eca-2024">{{cite web |title=Members' seminar and training in Malta |url=https://ecahe.eu/members-seminar-and-training-in-malta/ |publisher=European Consortium for Accreditation |year=2024 |access-date=27 October 2026}}</ref>
+<ref name="coe-etined">{{cite web |title=9th ETINED Plenary spotlights open school data and integrity in education |url=https://www.coe.int/en/web/ethics-transparency-integrity-in-education/-/9th-etined-plenary-spotlights-open-school-data-and-integrity-in-education |publisher=Council of Europe |date=6 November 2025 |access-date=28 October 2026}}</ref>
+<ref name="eqar-statement">{{cite web |title=EQAR statement on the outcome of MFHEA's application |url=https://www.eqar.eu/eqar-statement-on-the-outcome-of-mfheas-application/ |publisher=EQAR |date=May 2025 |access-date=29 October 2026}}</ref>
+<ref name="esu-2026">{{cite web |title=Resolution calling on MFHEA to restore its European quality assurance status and protect students' right to recognition |url=https://esu-online.org/policies/resolution-calling-on-mfhea-to-restore-its-european-quality-assurance-status-and-protect-students-right-to-recognition/ |publisher=European Students' Union |date=30 June 2026 |access-date=29 October 2026}}</ref>
+<ref name="independent-2025">{{cite news |title=Malta Further & Higher Education Authority says it still holds the status of affiliate with ENQA |url=https://www.independent.com.mt/articles/2025-05-12/local-news/Malta-Further-Higher-Education-Authority-says-it-still-holds-the-status-of-affiliate-with-ENQA-6736270054 |work=The Malta Independent |date=12 May 2025 |access-date=29 October 2026}}</ref>
+<ref name="independent-pn">{{cite news |title=Government must shoulder responsibility for yet another failure in education – PN |url=https://www.independent.com.mt/articles/2025-05-12/local-news/Government-must-shoulder-responsibility-for-yet-another-failure-in-education-PN-6736270052 |work=The Malta Independent |date=12 May 2025 |access-date=29 October 2026}}</ref>
+<ref name="independent-momentum">{{cite news |title=Rejection of Malta's higher education regulator by EU quality register 'a damaging blow' – Momentum |url=https://www.independent.com.mt/articles/2025-05-12/local-news/Rejection-of-Malta-s-higher-education-regulator-by-EU-quality-register-a-damaging-blow-Momentum-6736270048 |work=The Malta Independent |date=12 May 2025 |access-date=29 October 2026}}</ref>
+<ref name="maltatoday-eqar">{{cite news |title=European higher education register comments on rejection of Maltese authority |url=https://www.maltatoday.com.mt/news/national/134987/european_higher_education_register_comments_on_rejection_of_maltese_authority |work=MaltaToday |date=May 2025 |access-date=29 October 2026}}</ref>
+<ref name="maltatoday-clarifies">{{cite news |title=Malta's higher education regulator clarifies 'setback' in bid for European recognition |url=https://www.maltatoday.com.mt/news/national/134924/maltas_higher_education_regulator_clarifies_setback_in_bid_for_european_recognition |work=MaltaToday |date=12 May 2025 |access-date=29 October 2026}}</ref>
+<ref name="shift-2024">{{cite news |title=Higher Education regulator denied European register membership |url=https://theshiftnews.com/2024/11/28/higher-education-regulator-denied-european-register-membership/ |work=The Shift |date=28 November 2024 |access-date=18 November 2026}}</ref>
+<ref name="shift-medea">{{cite news |title=University licence issued after initial refusal, raising questions about regulatory process |url=https://theshiftnews.com/2026/01/14/university-licence-issued-after-initial-refusal-raising-questions-about-regulatory-process/ |work=The Shift |date=14 January 2026 |access-date=1 November 2026}}</ref>
+<ref name="lovin-ieu">{{cite news |title=Malta renews wartime temporary license to Ukrainian university for a second year |url=https://lovinmalta.com/news/malta-renews-wartme-temporary-license-to-ukrainian-university-for-a-second-year |work=Lovin Malta |year=2024 |access-date=2 November 2026}}</ref>
+<ref name="businessnow-launch">{{cite news |title=New regulator for higher education to ensure highest standards |url=https://businessnow.mt/new-regulator-for-higher-education-to-ensure-highest-standards |work=BusinessNow.mt |date=January 2021 |access-date=4 November 2026}}</ref>
+<ref name="businessnow-cuschieri">{{cite news |title=We can contribute to shaping the future of education on a global level – Dr Rose Anne Cuschieri |url=https://businessnow.mt/we-can-contribute-to-shaping-the-future-of-education-on-a-global-level-dr-rose-anne-cuschieri/ |work=BusinessNow.mt |access-date=5 November 2026}}</ref>
+<ref name="medea-appeal">{{cite report |title=Report of the Appeals Board Panel on a re-validation of the application from MED.E.A. for a licence to operate as a university in Malta |url=https://mfhea.mt/wp-content/uploads/2026/01/MEDEA-2025-Appeals-Panel-Report.pdf |publisher=Malta Further and Higher Education Authority |access-date=7 November 2026}}</ref>
+<ref name="mfhea-announcements">{{cite web |title=Announcements |url=https://mfhea.mt/resources/announcements/ |publisher=Malta Further and Higher Education Authority |access-date=8 November 2026}}</ref>
+<ref name="mfhea-licensing">{{cite web |title=Provider accreditation (licensing) |url=https://mfhea.mt/provider-licenses/ |publisher=Malta Further and Higher Education Authority |access-date=10 November 2026}}</ref>
+<ref name="mfhea-accredited">{{cite web |title=List of licensed providers and accredited programmes |url=https://mfhea.mt/list-of-licensed-providers-and-accredited-programmes/ |publisher=Malta Further and Higher Education Authority |access-date=10 November 2026}}</ref>
+<ref name="mfhea-mqf">{{cite web |title=Malta Qualifications Framework |url=https://mfhea.mt/malta-qualifications-framework/ |publisher=Malta Further and Higher Education Authority |access-date=11 November 2026}}</ref>
+<ref name="mfhea-mqric">{{cite web |title=Malta Qualifications Recognition Information Centre (MQRIC) |url=https://mfhea.mt/academic-qualifications/ |publisher=Malta Further and Higher Education Authority |access-date=18 November 2026}}</ref>
+<ref name="mfhea-statistics">{{cite web |title=Further and Higher Education Statistics |url=https://mfhea.mt/fhe-statistics/ |publisher=Malta Further and Higher Education Authority |access-date=18 November 2026}}</ref>
+<ref name="mfhea-strategy">{{cite web |title=Launch of the National Strategic Action Plan for Further and Higher Education |url=https://mfhea.mt/launch-of-the-national-strategic-action-plan-for-further-and-higher-education/ |publisher=Malta Further and Higher Education Authority |access-date=12 November 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://mfhea.mt}}

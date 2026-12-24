@@ -1,0 +1,151 @@
+{{AfC submission|d|corp|u=1234MV|ns=118|decliner=Stuartyeates|declinets=20261201072331|ts=20261130104231}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=1234MV|ns=118|decliner=Sulfurboy|declinets=20261116192139|small=yes|ts=20261116162448}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=[[WP:ORGTRIV]] and [[WP:CHURN]] do not denote notability. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 19:21, 16 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I wrote the initial draft then asked copilot to see if my draft was netrual enough. With its help i took out marketing terms to make it netural tone.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:1234MV|1234MV]] ([[User talk:1234MV|talk]]) 16:24, 16 November 2026 (UTC)}}
+
+----
+{{Short description|German high-tech company}}
+{{Draft topics|business-and-economics|stem}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = VERMES Microdispensing GmbH
+| type = [[Gesellschaft mit beschränkter Haftung|GmbH]]
+| industry = [[Microdispensing]]
+| predecessor = VERMES Technik
+| founded = 2010
+| hq_location_city = [[Holzkirchen, Upper Bavaria|Holzkirchen]], Bavaria
+| hq_location_country = Germany
+| key_people = Stefan Hirte (CEO)
+| products = Microdispensing systems
+| parent = ChaoZhou Three-Circle (Group) Co., Ltd.
+| num_employees = More than 200
+| website = {{URL|https://www.vermes.com/}}
+}}
+
+'''VERMES Microdispensing GmbH''' is a German manufacturer of [[microdispensing]] systems headquartered in [[Holzkirchen, Upper Bavaria|Holzkirchen]], Bavaria. The company develops contact-free dispensing systems for industrial applications, including electronics and semiconductor manufacturing, automotive production, medical technology and life-science applications.<ref name="Merkur2018">{{cite news
+ |last=Höger
+ |first=Andreas
+ |title=Keiner kann es feiner: Vermes baut sich neuen Firmensitz
+ |url=https://www.merkur.de/lokales/region-holzkirchen/otterfing-ort29238/keiner-kann-es-feiner-vermes-baut-sich-neuen-firmensitz-10182597.html
+ |work=Merkur
+ |date=30 August 2018
+ |language=de
+ |access-date=16 November 2026
+}}</ref>
+
+The company's historical origins date to VERMES Chemie, founded by Franz Vermes in [[Otterfing]] in 1946. The present VERMES Microdispensing GmbH became an independent company in 2010.
+
+== History ==
+
+=== Origins ===
+
+VERMES Chemie was founded by Franz Vermes in Otterfing, near Munich, in 1946.<ref name="Merkur2018" /> The business initially manufactured household chemical products and later specialized in inks, including industrially manufactured ballpoint-pen ink.<ref name="VermesHistory">{{cite web
+ |title=Our History
+ |url=https://www.vermes.com/company/history
+ |website=VERMES Microdispensing
+ |access-date=16 November 2026
+}}</ref>
+
+The business was acquired by the Woellner Group in 1976 and later operated as VERMES Technik.<ref name="VermesHistory" /> By the 1990s, the company had entered the field of micro dispensing technology. It introduced its first micro dispensing system in 2001.<ref name="Merkur2018" /><ref name="VermesHistory" />
+
+=== Establishment of VERMES Microdispensing ===
+
+On 1 May 2010, VERMES Microdispensing GmbH was established as an independent company following the separation of VERMES Technik from the Woellner Group. <ref>
+{{cite web
+ |title=OpenRegister
+ |url=https://openregister.de/company/DE-HRB-D2601-186400
+ |language=de
+ |access-date=16 November 2026
+}}</ref> 
+The new company assumed the products, employees and technical know-how of VERMES Technik.<ref>
+{{cite web
+ |title=Merkur.de
+ |url=https://www.merkur.de/lokales/region-holzkirchen/otterfing-ort29238/keiner-kann-es-feiner-vermes-baut-sich-neuen-firmensitz-10182597.html
+ |language=de
+ |access-date=30 August 2018
+}}</ref> It's shareholders at the time included Swiss equipment manufacturer Essemtec AG and German engineering company Promess Gesellschaft für Montage- und Prüfsysteme GmbH.
+
+In 2017, Chinese electronics and ceramics manufacturer ChaoZhou Three-Circle (Group) Co., Ltd. (CCTC) acquired shares in VERMES Microdispensing GmbH.<ref name="RWS2017">{{cite web
+ |title=S&P Capital IQ via MarketScreener
+ |url=https://in.marketscreener.com/quote/stock/CHAOZHOU-THREE-CIRCLE-GRO-22270213/news/ChaoZhou-Three-Circle-Co-Ltd-acquired-Vermes-Microdispensing-GmbH-from-Dispenser-Holding-AG-PROME-34906483/
+ |date=10 November 2017
+ |language=en
+ |access-date=16 November 2026
+}}</ref>
+
+In 2019, VERMES introduced dispensing systems based on a technology it calls Dynamic Shockwave Technology (DST).<ref>{{cite web
+ |title=New product: Vermes Microdispensing Jetting Valve System with DST
+ |url=https://www.intertronics.co.uk/2019/11/new-product-vermes-microdispensing-jetting-valve-system-with-dst/
+ |website=Intertronics
+ |date=26 November 2019
+ |access-date=16 November 2026
+}}</ref>
+
+In 2022, VERMES Microdispensing acquired Lerner Systems, a German company active in micro dispensing technology.<ref>{{cite web
+ |title=Lerner Systems gehört jetzt zu Vermes Microdispensing
+ |url=https://pitchbook.com/profiles/company/222194-71
+ |website=pitchbook
+ |date=2022
+ |language=de
+}}</ref>
+
+Stefan Hirte became managing director in 2023.<ref>{{cite web
+ |title=VERMES Microdispensing announce the appointment of a new Managing Director
+ |url=https://www.semiconductorpackagingnews.com/press/83392.html
+ |website=Semiconductor Packaging News
+ |access-date=16 November 2026
+}}</ref>
+
+== Technology and products ==
+
+VERMES Microdispensing develops systems for the contact-free dispensing of nano to sub nano quantities of liquids and viscous materials. Its Micro Dispensing System (MDS) products combine dispensing valves with electronic controllers and related components.
+
+The company has developed dispensing systems using piezoelectric actuators as well as other in-house designs. Its product families have included the MDS 1500, MDS 3000, MDS 3200 and MDS 3500 series.<ref name="VermesHistory" />
+
+VERMES introduced its Dynamic Shockwave Technology platform in 2019.<ref name="VermesHistory" /> The company subsequently developed a piezoelectric actuator platform called Piezo Xtreme 2 (PX2).<ref>{{cite web
+ |title=VERMES unveils Piezo Xtreme 2 jetting systems
+ |url=https://valve-world.net/vermes-unveils-piezo-xtreme-2-jetting-systems/
+ |website=Valve World
+ |date=11 December 2023
+ |access-date=16 November 2026
+}}</ref>
+
+The company's dispensing technology is used for industrial applications involving materials such as adhesives, silicones, greases and solvents.<ref name="RWS2017" />
+
+== Operations ==
+
+VERMES Microdispensing is headquartered in Holzkirchen, Bavaria. Plans for a new headquarters there were reported in 2018 as the company expanded beyond its former facilities in Otterfing.<ref name="Merkur2018" />
+
+The company has expanded internationally through subsidiaries and sales and service operations. It established subsidiaries in China, the United States, Malaysia and South Korea between 2013 and 2019, followed by an Indian subsidiary in 2023.<ref name="VermesHistory" />
+
+VERMES states that it employs more than 200 people worldwide, has five subsidiaries and works with more than 20 sales and service partners.<ref name="VermesAbout">{{cite web
+ |title=About us
+ |url=https://www.vermes.com/company/about-us
+ |website=VERMES Microdispensing
+ |access-date=16 November 2026
+}}</ref>
+
+== Research and intellectual property ==
+
+VERMES Microdispensing has filed patent applications covering aspects of dispensing systems, actuator modules, metering modules and piezoelectric actuator technology including metering systems, cooling systems for dispensing equipment and hermetically encapsulated piezoelectric actuators.<ref>{{cite web
+ |title=Patents Assigned to VERMES MICRODISPENSING GMBH
+ |url=https://patents.justia.com/assignee/vermes-microdispensing-gmbh
+ |website=Justia Patents
+ |access-date=16 November 2026
+}}</ref>
+
+== See also ==
+
+* [[Microdispensing]]
+* [[Piezoelectricity]]
+
+== References ==
+
+{{Reflist}}
+
+== External links ==
+
+* {{Official website|https://www.vermes.com/}}

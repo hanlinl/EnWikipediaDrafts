@@ -1,0 +1,79 @@
+{{AfC submission|d|ai|u=Imperialauth|ns=118|decliner=Sulfurboy|declinets=20261116015035|ts=20261115200017}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Fixed the parameter errors using Gemini Argon 4 for Code</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Imperialauth|Imperialauth]] ([[User talk:Imperialauth|talk]]) 20:00, 15 November 2026 (UTC)}}
+
+----
+
+{{Short description|River in Chhattisgarh and Odisha, India}}
+{{Draft topics|south-asia}}
+{{AfC topic|other}}
+
+{{Use dmy dates|date=November 2026}}
+{{Use Indian English|date=November 2026}}
+
+{{Infobox river
+| name               = Kelo River
+| native_name        = {{native name|hi|केलो नदी}}
+| image              = 
+| image_caption      = 
+| subdivision_type1  = Country
+| subdivision_name1  = [[India]]
+| subdivision_type2  = [[States and union territories of India|States]]
+| subdivision_name2  = [[Chhattisgarh]], [[Odisha]]
+| subdivision_type3  = [[List of districts in India|Districts]]
+| subdivision_name3  = [[Raigarh district|Raigarh]], [[Jharsuguda district|Jharsuguda]]
+| subdivision_type4  = Cities and towns
+| subdivision_name4  = [[Lailunga]], [[Gharghoda]], [[Tamnar]], [[Raigarh]]
+| length             = {{convert|112|km|mi|abbr=on}}<ref name="UPJOZ2023"/><ref name="JPL_EIA"/>
+| source1_location   = Ludeg Hills, [[Lailunga]], [[Raigarh district]], [[Chhattisgarh]]
+| source1_coordinates= {{coord|22|32|N|83|10|E|display=inline}}
+| mouth_location     = [[Mahanadi]], near Mahadevpali, [[Odisha]]
+| progression        = {{nowrap|[[Mahanadi]] → [[Bay of Bengal]]}}
+| river_system       = [[Mahanadi]] basin (left-bank tributary)
+| custom_label       = Major dam
+| custom_data        = Kelo Dam (Dilip Singh Judeo Project)
+}}
+
+The '''Kelo River''' is a left-bank tributary of the [[Mahanadi]] river flowing through the states of [[Chhattisgarh]] and [[Odisha]] in eastern [[India]].<ref name="UPJOZ2023">{{cite journal |last1=Jaiswal |first1=Peeyoosh Tiwari |last2=Jaiswal |first2=Prakash Kumar |last3=Sahu |first3=K. R. |last4=Pandey |first4=Pratibha |date=14 December 2023 |title=Study of Ichthyofaunal Biodiversity and Limnological Parameter in Kelo Dam of Raigarh, District – Raigarh C.G. |journal=Uttar Pradesh Journal of Zoology |volume=44 |issue=24 |pages=38–44 |doi=10.56557/upjoz/2023/v44i243807 |url=https://mbimph.com/index.php/UPJOZ/article/view/3807 |access-date=15 November 2026}}</ref> Originating in the Ludeg Hills of [[Lailunga]] in [[Raigarh district]], the river flows southwards through [[Gharghoda]], [[Tamnar]], and the city of [[Raigarh]] before entering Odisha and joining the Mahanadi near Mahadevpali.<ref name="JPL_EIA">{{cite report |title=Environmental Impact Assessment Report: 2400 MW Thermal Power Plant at Tamnar, Raigarh District, Chhattisgarh |publisher=Ministry of Environment, Forest and Climate Change |page=30 |url=https://environmentclearance.nic.in/ |access-date=15 November 2026}}</ref> Widely regarded as the "lifeline of Raigarh", the river serves as the primary water source for domestic consumption, agriculture, and industry in the region.<ref name="UPJOZ2023"/>
+
+== Course ==
+The Kelo River rises at approximately {{coord|22|32|N|83|10|E}} in the Ludeg Hills on the western part of [[Lailunga]] in [[Raigarh district]], [[Chhattisgarh]].<ref name="JPL_EIA"/> From its source in the forested uplands of northern Raigarh, it flows generally north-to-south through the blocks of Lailunga, [[Gharghoda]], and [[Tamnar]], bisecting the [[Mand-Raigarh Coalfield]] belt.<ref name="Kanahi2024">{{cite web |title=Kanahi Ram Patel vs Union of India (Appeal No. 13/2022/EZ) |url=https://indiankanoon.org/doc/88994683/ |website=National Green Tribunal |date=15 January 2024 |access-date=15 November 2026}}</ref>
+
+Entering the plains near Danot village approximately {{convert|8|km|mi|abbr=on}} north of [[Raigarh]] on the Raigarh–[[Ambikapur]] State Highway—the river is impounded by the Kelo Dam.<ref name="UPJOZ2023"/> Downstream of the reservoir, the Kelo passes directly through the urban center of Raigarh city. It then continues southward past Kanaktora along the Chhattisgarh–Odisha border before crossing into [[Odisha]] and merging into the left bank of the [[Mahanadi]] near the village of Mahadevpali.<ref name="JPL_EIA"/><ref name="CGSEP2020"/> Depending on seasonal channel measurements, the total length of the river is reported between {{convert|90|and|112|km|mi|abbr=on}}.<ref name="UPJOZ2023"/><ref name="JPL_EIA"/>
+
+== Tributaries and basin ==
+The Kelo sub-basin forms part of the upper [[Mahanadi]] catchment area, situated between the [[Mand River]] basin to the west and the [[Ib River]] basin to the east. Along its middle course in Gharghoda and Tamnar tehsils, the river is fed by several seasonal forest streams ({{lang|hi|nallas}}), including the Koledga and Rajha streams, which drain the undulating Archean and Gondwana rock formations of Raigarh district.<ref name="JPL_EIA"/> Because the river is predominantly rain-fed, roughly 80% of its surface runoff occurs during the southwest monsoon between June and September.
+
+== Kelo Major Irrigation Project ==
+The '''Kelo Major Irrigation Project''', officially named the '''Late [[Dilip Singh Judeo]] Project''', is a multipurpose reservoir and canal system constructed across the Kelo River at Danot village near Raigarh.<ref name="UPJOZ2023"/><ref name="CSE_Kelo">{{cite report |title=Kelo Major Irrigation Project: Socio-Economic Survey and Resettlement & Rehabilitation Plan |publisher=Water Resources Department, Government of Chhattisgarh / Centre for Science and Environment |url=https://www.cseindia.org/content/downloadreports/1625 |access-date=15 November 2026}}</ref>
+
+=== Technical specifications ===
+The project comprises a composite masonry and earthen dam structure along with two earthen saddle dams on the left bank:<ref name="CSE_Kelo"/>
+* '''Main dam:''' Consists of a masonry overflow spillway section spanning {{convert|142|m|ft|abbr=on}} (from RD 70 m to RD 212 m), flanked by {{convert|25|m|ft|abbr=on}} non-overflow masonry sections and {{convert|45|m|ft|abbr=on}} earthen dam sections on both the left and right flanks.
+* '''Saddle dams:''' Saddle Dam No. 1 measures {{convert|282|m|ft|abbr=on}} in length with a maximum height of {{convert|14.81|m|ft|abbr=on}}, while Saddle Dam No. 2 spans {{convert|910|m|ft|abbr=on}} with a maximum height of {{convert|9.10|m|ft|abbr=on}}.
+* '''Canal network:''' A {{convert|26.62|km|mi|abbr=on}} main canal originates on the right flank of the river to irrigate a gross command area (GCA) of {{convert|28000|ha|acre|abbr=on}} and a culturable command area (CCA) of {{convert|24366|ha|acre|abbr=on}} across Raigarh and [[Janjgir–Champa district|Janjgir–Champa]] districts.<ref name="CSE_Kelo"/>
+
+In addition to agricultural irrigation, the reservoir allocates {{convert|4.44|e6m3|e6cuft|abbr=on}} of water annually for potable supply to Raigarh town and {{convert|4.44|e6m3|e6cuft|abbr=on}} for regional industrial use.<ref name="CSE_Kelo"/> The construction of the reservoir submerged {{convert|1313|ha|acre|abbr=on}} of land—including {{convert|361.90|ha|acre|abbr=on}} of forest land—affecting 21 settlements, with major submergence in the villages of Danot, Lakha, Ujjalpur, Gerwani, and Chandbauna.<ref name="CSE_Kelo"/> Adjacent to the dam, the Chhattisgarh Water Resources Department developed an ecological garden and recreational area covering {{convert|10.50|ha|acre|abbr=on}} below the main dam and inspection bungalow.<ref name="CGWRD2017">{{cite web |title=Expression of Interest for Thematic Development and Beautification of Areas Below the Kelo Dam, Raigarh |url=https://cgwrd.in/announcement?download=1267&start=100 |website=Chhattisgarh Water Resources Department |date=23 December 2017 |access-date=15 November 2026}}</ref>
+
+== Ecology and biodiversity ==
+The upper catchment of the Kelo River passes through tropical dry deciduous forests rich in [[Shorea robusta|sal]] ({{lang|la|Shorea robusta}}), [[Terminalia elliptica|saja]], and [[Madhuca longifolia|mahua]]. A 2021–2022 limnological and ichthyofaunal survey conducted in the Kelo Dam reservoir recorded 22 species of freshwater fish, confirming that water quality parameters within the upstream reservoir remained within permissible limits for aquaculture and biodiversity.<ref name="UPJOZ2023"/>
+
+== Environmental issues ==
+Downstream of the Kelo Dam, the river faces severe environmental degradation caused by untreated municipal sewage from Raigarh town, illegal sand mining, and industrial effluents from coal mines, sponge iron plants, and thermal power stations operating across the Raigarh–Tamnar industrial corridor.<ref name="CGSEP2020">{{cite report |title=State Environment Plan for Chhattisgarh |publisher=Chhattisgarh Environment Conservation Board (CECB) |date=December 2020 |url=https://www.enviscecb.org/assets/pdfs/orders/STATE%20ENVIRONMENT%20PLAN%20_FINAL.pdf |access-date=15 November 2026}}</ref><ref name="DTE2021">{{cite news |last=Ramanathan |first=Soundaram |date=30 June 2021 |title=Industrial pollution in rural Raigarh: NGT appoints new head to oversight committee |url=https://www.downtoearth.org.in/pollution/industrial-pollution-in-rural-raigarh-ngt-appoints-new-head-to-oversight-committee-77715 |work=Down To Earth |access-date=15 November 2026}}</ref>
+
+The [[Central Pollution Control Board]] (CPCB) and the Chhattisgarh Environment Conservation Board (CECB) have designated the {{convert|15|km|mi|abbr=on}} stretch of the Kelo River from Raigarh to Kanaktora as a polluted river stretch (Priority V), citing elevated biochemical oxygen demand (BOD) and fly ash contamination.<ref name="CGSEP2020"/> Following petitions by local residents regarding fly ash dumping and water contamination in the Kelo basin, the [[National Green Tribunal]] (NGT) mandated quarterly water quality and bioassay monitoring by the State Pollution Control Board, along with protective embankments along mining leases bordering the river.<ref name="Kanahi2024"/><ref name="DTE2021"/>
+
+== See also ==
+* [[Mahanadi]]
+* [[Mand River]]
+* [[Ib River]]
+* [[List of rivers of India]]
+
+== References ==
+{{Reflist}}
+
+[[:Category:Rivers of Chhattisgarh]]
+
+[[:Category:Rivers of Odisha]]
+
+[[:Category:Raigarh district]]

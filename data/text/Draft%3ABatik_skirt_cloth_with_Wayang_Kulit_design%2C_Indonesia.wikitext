@@ -1,0 +1,49 @@
+{{AfC submission|d|nn|u=Imacat|ns=118|decliner=SunDawn|declinets=20261206135840|ts=20261206094233}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=I have not seen concrete proof that this particular work is notable enough for an article. [[User:SunDawn|<span style="color:orange; background-color:black;">&maltese; '''SunDawn''' &maltese;</span>]] [[User talk:SunDawn|<span style="color:white; background-color:#2a3f7a;">Contact me!</span>]] 13:58, 6 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowiki* Translation from Chinese Wikipedia
+* Translation review
+* Reference checker
+* Link checker
+* Category checker</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Imacat|Imacat]] ([[User talk:Imacat|talk]]) 09:42, 6 December 2026 (UTC)}}
+
+----
+{{Short description|Indonesian batik textile}}
+{{Draft topics|visual-arts|southeast-asia}}
+{{AfC topic|other}}
+
+{{Infobox artwork
+| title            = Batik skirt cloth with Wayang Kulit design, Indonesia
+| other_language_1 = Chinese
+| other_title_1    = {{lang|zh-Hant|印尼皮影戲紋蠟染裙布}}
+| image            = 印尼 皮影戲紋蠟染裙布.png
+| year             = Early 20th century
+| type             = [[Batik]] skirt cloth
+| height_metric    = 208
+| width_metric     = 84
+| metric_unit      = cm
+| imperial_unit    =
+| dimensions_ref   = <ref name="npm-da" />
+| museum           = [[National Palace Museum]]
+| accession        = {{lang|zh-Hant|南購織000513N000000000}}
+}}
+'''Batik skirt cloth with Wayang Kulit design, Indonesia''' ({{langx|zh-Hant|印尼皮影戲紋蠟染裙布}}) is an Indonesian [[batik]] skirt cloth made in the early 20th century and decorated with characters from the [[wayang kulit]] shadow puppet theatre. It is held by the [[National Palace Museum]] in Taiwan under the accession number {{lang|zh-Hant|南購織000513N000000000}}, and measures 208 centimetres (82 in) in height and 84 centimetres (33 in) in width.<ref name="npm-da">{{Cite web |title=印尼 皮影戲紋蠟染裙布 |trans-title=Indonesia: Batik skirt cloth with Wayang Kulit design |url=https://digitalarchive.npm.gov.tw/Collection/Detail/25?dep=X |website=故宮典藏資料檢索 |trans-website=National Palace Museum Collection Search |publisher=National Palace Museum |language=zh-hant |access-date=2026-12-04}}</ref>
+
+== Design ==
+Shadow puppet theatre is an important traditional form of drama in Indonesia, and its characters are often turned into batik patterns.<ref name="npm-south">{{Cite web |title=織光顯影：亞洲織品的物質交流與故事流轉 |trans-title=Light and Shadow in Textiles: Material Exchange and the Circulation of Stories in Asian Textiles |url=https://south.npm.gov.tw/ExhibitionsDetailC003110.aspx?Cond=176c8367-b382-40d9-a462-412f512e97cf&appname=Exhibition3112&State=0 |website=Southern Branch of the National Palace Museum |publisher=National Palace Museum |language=zh-hant |access-date=2026-12-04}}</ref> The motifs on this cloth are taken from the Indian epic the ''[[Mahabharata]]'', which tells of the war between two branches of a family, the [[Pandava]]s and the [[Kaurava]]s, and also explores the awakening of the spirit; it has had a profound influence on religious and philosophical thought in Indonesia.<ref name="npm-south" />
+
+In the second row from the left of the cloth are [[Mount Meru]] and a [[tree of life]], an image that can be used in shadow plays to open a performance, to mark a change of scene and to close the play, and which also symbolises nature. Above them is [[Arjuna]] riding a chariot, whose hair knot and pointed nose portray him as a young warrior. At the lower right, [[Bhima]] and, on the left, [[Hanuman]] are paternal half-brothers; Bhima is shown as a tall figure with one hand on his hip, expressing his valiant and combative character.<ref name="npm-south" />
+
+== Exhibition ==
+On 1 August 2026, the [[Southern Branch of the National Palace Museum]] opened an exhibition of Asian textiles titled "Light and Shadow in Textiles: Material Exchange and the Circulation of Stories in Asian Textiles" ({{lang|zh-Hant|織光顯影：亞洲織品的物質交流與故事流轉}}),<ref name="npm-south" /> divided into two sections, "Splendid Radiance: Where Gold Meets Textile" ({{lang|zh-Hant|華麗燦光：金與織物的交會}}) and "Radiance of Wisdom: The Circulation of Timeless Stories" ({{lang|zh-Hant|智慧靈光：永恆故事的流轉}}).<ref>{{Cite news |author=呂妍庭 |title=一塊布看見亞洲文明 故宮南院「織光顯影」展出珍貴館藏 |trans-title=Seeing Asian civilisation in a piece of cloth: Southern Branch of the National Palace Museum shows precious holdings in "Light and Shadow in Textiles" |url=https://www.ctee.com.tw/news/20260801700470-431401 |work=[[Commercial Times]] |date=2026-08-01 |language=zh-hant |access-date=2026-12-04}}</ref> The cloth was displayed in Gallery S304 of the Southern Branch during the first phase of the exhibition, from 1 August to 1 November 2026.<ref name="npm-south" />
+
+== References ==
+{{Reflist}}
+
+[[:Category:Collection of the National Palace Museum]]
+[[:Category:Indonesian art]]
+[[:Category:Batik]]
+[[:Category:Textiles]]
+[[:Category:Mahabharata]]
+[[:Category:Wayang]]

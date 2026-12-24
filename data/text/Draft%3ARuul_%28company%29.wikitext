@@ -1,0 +1,57 @@
+{{AfC submission|d|corp|u=SidarG|ns=118|decliner=Avgeekamfot|declinets=20261110212535|ts=20261110121107}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to help find sources and to produce an initial draft of the wikitext, including the citation templates. I then checked every sentence against the cited sources myself and rewrote the text in my own words. All references are real and were verified manually.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:SidarG|SidarG]] ([[User talk:SidarG|talk]]) 12:11, 10 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:SidarG|SidarG]] ([[User talk:SidarG|talk]]) 11:46, 10 November 2026 (UTC)}}
+
+----
+
+{{Short description|Freelance invoicing and payments company}}
+{{Draft topics|northern-europe|business-and-economics}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->Freelance invoicing and payments company
+{{Infobox company
+| name = Ruul
+| former_name = Rimuut
+| type = [[Privately held company|Private]]
+| industry = [[Financial technology]]
+| founded = {{start date|2017}} in [[Tallinn]], Estonia
+| founders = Esen Bulut<br />Mert Bulut
+| hq_location_city = [[Malmö]]
+| hq_location_country = Sweden
+| products = Invoicing and payment services for freelancers
+| website = {{URL|ruul.io}}
+}}
+'''Ruul''' (formerly '''Rimuut''') is a [[financial technology]] company that provides invoicing and payment collection services for [[Freelancer|freelancers]]. It was founded in 2017 in Estonia by siblings Esen Bulut and Mert Bulut, and is headquartered in [[Malmö]], Sweden.<ref name="webrazzi2020" /><ref name="techleap" />
+
+== History ==
+The company was founded in 2017 under the name Rimuut by Esen Bulut and Mert Bulut.<ref name="webrazzi2020" /><ref name="sabah2020" /> The idea originated in [[Istanbul]], and the company was first incorporated in [[Tallinn]], Estonia.<ref name="techleap" /> Its initial focus was on freelancers and businesses in the [[European Union]].<ref name="webrazzi2020" />
+
+In 2020, Rimuut placed third at Webrazzi Arena, a startup competition organised by the Turkish technology news site Webrazzi.<ref name="webrazzi2020" /> According to figures reported that year, the company had served more than 30,000 freelancers and 3,000 businesses in over 70 countries since its founding, and had grown by 300 percent in 2019.<ref name="webrazzi2020" /><ref name="sabah2020" />
+
+In September 2022, Rimuut rebranded as Ruul. According to the company, the new name is derived from the term "self-rule".<ref name="webrazzi2022" /> The company later moved its headquarters to Malmö, Sweden.<ref name="techleap" />
+
+== Services ==
+Ruul allows freelancers to invoice business clients without establishing a company of their own.<ref name="webrazzi2020" /> The company describes its role as that of an "agent of record": it contracts with the freelancer and acts as the legal counterparty to the transaction, issuing the invoice to the client in its own name, collecting the payment and then paying the freelancer.<ref name="ruulsupport" /> Freelancers undergo [[know your customer]] checks and client businesses undergo equivalent business verification. According to the company, freelancers are paid within one business day after the client's payment is received.<ref name="webrazzi2020" /> The company earns revenue through commissions on transactions.<ref name="webrazzi2020" />
+
+Freelancers can issue one-off, recurring or subscription invoices, and clients can pay by card or bank transfer through a payment link without creating a Ruul account.<ref name="howitworks">{{cite web |title=What is Ruul and how does it work? |url=https://ruul.io/support/new-to-ruul/how-ruul-works |website=Ruul |access-date=10 November 2026}}</ref> Payouts can be received by bank transfer or in [[cryptocurrency]]; the company introduced cryptocurrency payouts in partnership with [[Binance]] in January 2024.<ref name="about">{{cite web |title=About us |url=https://ruul.io/about-us |website=Ruul |access-date=10 November 2026}}</ref> As of 2025, Ruul operated in 190 markets.<ref name="techcabal">{{cite news |title=MiniPay, Ruul target freelancers in emerging markets with stablecoin payments |url=https://techcabal.com/2025/11/25/minipay-ruul-stablecoin-payments/ |work=TechCabal |date=25 November 2025 |access-date=10 November 2026}}</ref>
+
+In November 2025, Ruul announced an integration with MiniPay, a [[stablecoin]] wallet owned by [[Opera (company)|Opera]] and built on the Celo blockchain. Through the integration, freelancers can invoice clients in dollars, euros or other currencies, with clients paying by card, [[Single Euro Payments Area|SEPA]] or [[ACH Network|ACH]] transfer, and receive the proceeds as dollar-pegged stablecoins in their MiniPay wallet. The funds can then be withdrawn to mobile money services such as [[M-Pesa]] without a foreign bank account.<ref name="techcabal" /> Co-founder Mert Bulut said the company was targeting freelancers in LATAM, Africa and the APAC region, where local currencies are often unstable.<ref name="techcabal" />
+
+Ruul also provides services to businesses that work with independent contractors, including contractor onboarding, individual or bulk payments in the contractor's preferred currency, and an [[application programming interface]] that allows other platforms to embed its agent-of-record service.<ref name="howitworks" /> As of 2026, the company charged a 5 percent commission per transaction, with additional fees for cryptocurrency payouts and early payouts, and no subscription fees.<ref>{{cite web |title=Pricing |url=https://ruul.io/pricing |website=Ruul |access-date=10 November 2026}}</ref>
+
+As of 2020, the most common types of work invoiced through the platform were software development, creative services and digital marketing.<ref name="sabah2020" />
+
+[[:Category:Financial technology companies]] [[:Category:Payment service providers]] [[:Category:Financial services companies established in 2017]] [[:Category:Companies based in Malmö]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->{{reflist|refs=<ref name="webrazzi2020">{{cite web |last=Ulukan |first=Gözde |date=23 October 2020 |title=Freelance çalışanlar için faturalandırma ve ödeme alma servisi: Rimuut |trans-title=Rimuut: an invoicing and payment collection service for freelancers |url=https://webrazzi.com/2020/10/23/freelance-calisanlar-icin-fatura-kesme-ve-odeme-alma-servisi-rimuut/ |website=Webrazzi |language=tr |access-date=10 November 2026}}</ref>
+<ref name="sabah2020">{{cite news |last=Sırt |first=Timur |date=30 October 2020 |title=Bağımsız profesyoneller ihracat kapısını aralıyor |trans-title=Independent professionals open the door to exports |url=https://www.sabah.com.tr/yazarlar/sirt/2020/10/30/bagimsiz-profesyoneller-ihracat-kapisini-araliyor |work=[[Sabah (newspaper)|Sabah]] |language=tr |access-date=10 November 2026}}</ref>
+<ref name="webrazzi2022">{{cite web |date=26 September 2022 |title=Rimuut'un yeni marka kimliği Ruul oldu |trans-title=Rimuut's new brand identity is Ruul |url=https://webrazzi.com/2022/09/26/rimuut-un-yeni-marka-kimligi-ruul-oldu/ |website=Webrazzi |language=tr |access-date=10 November 2026}}</ref>
+<ref name="ruulsupport">{{cite web |date=8 July 2026 |title=Why did I get an invoice from Ruul? |url=https://ruul.io/support/new-to-ruul/why-did-i-get-an-invoice-from-ruul |website=Ruul |access-date=10 November 2026}}</ref>
+<ref name="techleap">{{cite web |date=August 2024 |title=Ruul's journey from Istanbul to Malmö, via Tallinn |url=https://finder.techleap.nl/news/note/ruul-s-journey-from-istanbul-to-malm-via-tallinn |website=Techleap Finder |access-date=10 November 2026}}</ref>}}{{reflist}}
+<ref name="howitworks">{{cite web |title=What is Ruul and how does it work? |url=https://ruul.io/support/new-to-ruul/how-ruul-works |website=Ruul |access-date=10 November 2026}}</ref>
+<ref name="about">{{cite web |title=About us |url=https://ruul.io/about-us |website=Ruul |access-date=10 November 2026}}</ref>
+<ref name="techcabal">{{cite news |title=MiniPay, Ruul target freelancers in emerging markets with stablecoin payments |url=https://techcabal.com/2025/11/25/minipay-ruul-stablecoin-payments/ |work=TechCabal |date=25 November 2025 |access-date=10 November 2026}}</ref>
+<ref name="pricing">{{cite web |title=Pricing |url=https://ruul.io/pricing |website=Ruul |access-date=10 November 2026}}</ref>

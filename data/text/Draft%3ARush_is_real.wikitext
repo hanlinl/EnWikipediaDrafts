@@ -1,0 +1,66 @@
+{{AfC submission|d|ai|u=Fro$tiK|ns=118|decliner=Theroadislong|declinets=20261111171246|ts=20261111151541}} <!-- Do not remove this line! -->
+{{AfC submission|d|adv|u=Fro$tiK|ns=118|decliner=Theroadislong|declinets=20261104213956|reason2=ai|small=yes|ts=20261104124955}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>In preparing this draft, I disclose that AI assistance was used as follows: I used an AI assistant to format the wikitext and ensure that the citations to sources were formatted correctly.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Fro$tiK|Fro$tiK]] ([[User talk:Fro$tiK|talk]]) 15:15, 11 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI assistant to format the wikitext and ensure that the citations to sources were formatted correctly.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Fro$tiK|Fro$tiK]] ([[User talk:Fro$tiK|talk]]) 12:49, 4 November 2026 (UTC)}}
+
+----
+
+{{Short description|Multiplayer shooter video game, in development}}
+{{Draft topics|internet-culture|video-games}}
+{{AfC topic|media}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Use mdy dates|date=November 2026}}
+{{Infobox video game 
+| title         = Rush is Real
+| image         = 
+| alt           = 
+| caption       = 
+| developer     = Nomion
+| publisher     = Nomion
+| director      = Jean Tyulegenov 
+| producer      = Dmitri Ogorodnikov
+| artist        = Space Meerkat
+| platforms     = [[Microsoft Windows|PC]], [[Video game console|Consoles]]
+| released      = 
+| genre         = [[Shooter game]]
+| modes      = [[Multiplayer video game|Multiplayer]]   
+}}
+
+'''''Rush is Real''''' is an upcoming [[Multiplayer video game|multiplayer]] [[Online game|online video game]] in the shooter genre, set in a grounded Asian cyberpunk environment. The game is being developed by Nomion studio. As of late October 2026, the project is in [[Software prototyping|the prototyping stage]]..<ref>{{Cite web |last=Renzi |first=Bruno |date=April 16, 2026 |title="Nem milhões de dólares podem salvar um produto fraco": ex-desenvolvedor de Escape from Tarkov reconhece o grande desafio de seu novo jogo |url=https://br.ign.com/escape-from-tarkov/152333/nem-milhoes-de-dolares-podem-salvar-um-produto-fraco-ex-desenvolvedor-de-escape-from-tarkov-reconhec |access-date=November 3, 2026 |website=[[IGN|IGN Brasil]] |publisher=[[Webedia]] |language=pt}}</ref>. The game is being developed for PC ([[Microsoft Windows|Windows]]) and [[Video game console|video game consoles]].
+
+== Gameplay == 
+According to the developers, the project does not belong to the [[Battle royale game|battle royale]] or [[Extraction shooter|extraction shooter]] genres, nor does it feature [[Open world|open-world]] elements. Matches are expected to have a linear structure with a defined beginning, climax, and ending. [[Gameplay]] is built around tactical decisions and the player's technical skills, excluding the influence of random factors on the outcomes of encounters<ref>{{Cite web |last=Down |first=Aaron |date=April 27, 2026 |title=Ex-Escape From Tarkov devs say their new shooter "won't be another clone lost in a gray zone," but don't want it labeled as an "'X' killer" |url=https://www.pcgamesn.com/rush-is-real/interview-wont-be-a-clone |access-date=October 29, 2026 |website=[[PCGamesN]] |publisher=Network N Media |language=en}}</ref>.
+
+The game is planned to feature [[Game mechanics|mechanics]] designed to counter camping: prolonged inactivity while hiding in cover will lead to defeat<ref>{{Cite web |last=Down |first=Aaron |date=April 21, 2026 |title=Ex-Escape From Tarkov devs will "ride the wave" of AI, but stress "the finishing touch must always come from a human hand" |url=https://www.pcgamesn.com/rush-is-real/ai-stance-interview |access-date=October 29, 2026 |website=[[PCGamesN]] |publisher=Network N Media |language=en}}</ref><ref>{{Cite web |last=Doroń |first=Piotr |date=April 28, 2026 |title=Nowa strzelanka nie będzie klonem Tarkova ani kolejnym Battle Royale. Weterani porzucają „zbędny szum” i stawiają na czystą rozgrywkę |url=https://www.gry-online.pl/newsroom/nowa-strzelanka-nie-bedzie-klonem-tarkova-ani-kolejnym-battle-roy/zb30bae |access-date=November 4, 2026 |website=[[GRYOnline.pl|GRYOnline]] |publisher=[[Webedia|Webedia Polska S.A.]] |language=pl}}</ref>. The environment and spectators will serve as additional sources of danger and assistance, with the ability to directly influence the course of a match<ref>{{Cite web |last=Garcia |first=Tayná |date=August 7, 2026 |title=Ex-Tarkov Designer Wants to Trigger His Inner Hideo Kojima for His Next FPS |url=https://www.dualshockers.com/ex-tarkov-designer-wants-to-trigger-kojima-rush-is-real/ |access-date=November 4, 2026 |website=[[DualShockers]] |publisher=[[Valnet|Valnet Inc.]] |language=en}}</ref>. In particular, integration with the streaming platform [[Twitch (service)|Twitch]] is being developed, allowing audiences to interact with [[Online streamer|streamers']] broadcasts.
+
+== Setting and art style ==
+The project's [[art director]] is [[Croatia|Croatian]] 3D artist and [[Blender (software)|Blender]] influencer Space Meerkat, who describes the game's visual style as "a blend of [[cyberpunk]] and [[Brutalist architecture|brutalism]] combining Asian and Eastern European cultural signatures"<ref>{{Cite web |last=Garcia |first=Tayná |date=October 1, 2026 |title=Rush Is Real Promises a Cyberpunk Revolution with New Art Direction and Concept Art |url=https://www.dualshockers.com/rush-is-real-art-direction-and-concept-art-cyberpunk-revolution/ |access-date=November 4, 2026 |website=[[DualShockers]] |publisher=[[Valnet|Valnet Inc.]] |language=en}}</ref> Within the team, the visual style is described as "a true world in grounded Asian cyberpunk." The location design features massive architecture, multiple layers, and raw concrete<ref>{{Cite web |last=Popko |first=John |date=October 2, 2026 |title=Rush is Real Art Director Space Meerkat on mixing cyberpunk and brutalism |url=https://www.invenglobal.com/articles/26789/rush-is-real-art-director-space-meerkat-on-mixing-cyberpunk-and-brutalism |access-date=October 29, 2026 |website=[[Inven Global]] |publisher=Inven Communications |language=en}}</ref>.
+
+Among their sources of inspiration, the creators highlight the works of [[Syd Mead]], [[Kinji Fukasaku]], and [[Haruki Murakami]], as well as the films [[Blade Runner]] and [[Avatar (2009 film)|Avatar]]<ref name="gaming-st">{{Cite web |date=October 3, 2026 |title=『Rush is Real』とは？タルコフ元リードデザイナーが開発する新作シューター｜発売日・Steam版・ゲーム内容まとめ |url=https://gaming-st.com/news/rush-is-real-nomion-games-tyulegenov-2026/ |access-date=November 4, 2026 |website=Gaming-ST |language=ja}}</ref><ref>{{Cite web |author=Yasimas |date=August 8, 2026 |title=『タルコフ』リードゲームデザイナーによる謎の新作ゲーム『Rush is Real』ロングインタビュー |url=https://fpsjp.net/archives/555667 |access-date=October 29, 2026 |website=fpsjp.net (EAA!! FPS News) |publisher=株式会社JILCH (JILCH inc.) |language=ja}}</ref>
+
+== Development ==
+
+In late February 2026, Dmitri Ogorodnikov, former [[Spokesperson|Head of PR]] at [[Escape from Tarkov|Battlestate Games]], announced the creation of Nomion studio, which would develop Rush is Real, on his personal [[X (social network)|X]] account<ref>{{Cite tweet |author=Dmitri Ogorodnikov |user=ogdmit |number=2027382695941026054 |date=February 27, 2026 |title=Official post by Dmitri Ogorodnikov on X (Twitter) |language=en |access-date=October 29, 2026}}</ref>. PR manager German Terekhov also left the studio alongside him. German Terekhov explained their departure as being driven by the belief that "creative potential, accumulated experience, and ambition should not be put on hold — they need movement, risk, and the freedom to create something truly new"<ref>{{Cite web |last=Taylor-Hill |first=Grant |date=March 6, 2026 |title=Former Battlestate Devs Open New Studio To Make 'Rush is Real' |url=https://insider-gaming.com/former-battlestate-devs-rush-is-real-nomion-games/ |access-date=November 4, 2026 |website=Insider Gaming |publisher=Insider Gaming Ltd |language=en}}</ref>
+
+Dmitri Ogorodnikov took on the role of [[executive producer]], while German Terekhov was appointed Head of PR. In August 2026, Jean Tyulegenov joined the studio as creative director, having previously worked as the Lead [[Game designer|game designer]] of [[Escape from Tarkov]] for nine years.<ref>{{Cite web |last=Takahashi |first=Dean |date=August 7, 2026 |title=Nomion Games reveals creative director Jean Tyulegenov, former lead game designer on Escape From Tarkov. Exclusive interview |url=https://gamesbeat.com/nomion-games-reveals-creative-director-jean-tyulegenov-former-lead-game-designer-on-escape-from-tarkov-exclusive-interview/ |access-date=October 29, 2026 |website=GamesBeat |language=en}}</ref>. In early October 2026, alongside the announcement of the project's art director, Space Meerkat, the first [[concept art]] and the game's official logo were released<ref name="gaming-st" />
+
+== References ==
+{{reflist}}
+
+== External links ==
+
+* {{Twitter | RushIsReal_ | Official X account of Rush is Real }}
+* [https://discord.com/invite/skUWWnNh2r Official Discord server of Rush is Real]
+* {{Instagram | space_meerkat | Official Instagram account of Rush is Real art director Space Meerkat }}
+* {{Twitter | ogdmit | Official X account of Rush is Real executive producer Dmitry Ogorodnikov }}
+
+{{DEFAULTSORT:Rush is Real}}
+
+[[:Category:Upcoming video games]]
+[[:Category:Multiplayer online games]]
+[[:Category:Windows games]]
+[[:Category:Shooter games]]

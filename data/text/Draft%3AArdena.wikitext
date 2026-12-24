@@ -1,0 +1,98 @@
+{{AfC submission|d|ai|u=Lunarijal|ns=118|decliner=ChrysGalley|declinets=20261120101453|reason2=corp|ts=20261120094558}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude AI to assist with researching, organizing, and drafting the article. I reviewed and edited the content, checked factual claims against the cited sources, and ensured the article follows a neutral, encyclopedic style.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Lunarijal|Lunarijal]] ([[User talk:Lunarijal|talk]]) 09:45, 20 November 2026 (UTC)}}
+
+----
+
+{{Short description|Belgian pharmaceutical CDMO}}
+{{Draft topics|europe|business-and-economics|stem}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = Ardena
+| type = [[Privately held company|Private]]
+| industry = [[Pharmaceutical industry|Pharmaceutical]] contract development and manufacturing
+| predecessor = Pharmavize
+| founded = 2017
+| hq_location_city = [[Mariakerke]], [[Ghent]]
+| hq_location_country = Belgium
+| key_people = Jeremie Trochu (CEO)
+| owner = [[GHO Capital Partners]]
+| website = {{URL|ardena.com}}
+}}
+
+'''Ardena''' is a Belgian [[contract development and manufacturing organization]] (CDMO) and bioanalytical [[contract research organization]] headquartered in [[Ghent]]. It provides drug development, manufacturing and bioanalytical services, mainly to small and mid-sized pharmaceutical and biotechnology companies.<ref name="pm2023" /><ref name="biopharmadive2020" /> The company was formed in 2017 from the merger of the Ghent-based consultancy Pharmavize with several smaller European specialists, and has been owned since 2020 by the private equity firm [[GHO Capital Partners]].<ref name="op2018" /><ref name="biopharmadive2020" /> In 2025 it entered the United States by acquiring a manufacturing facility in [[Somerset, New Jersey]], from [[Catalent]].<ref name="pm2025" />
+
+== History ==
+
+=== Origins and early acquisitions ===
+The company traces its origins to Pharmavize, a small Ghent consultancy that prepared scientific reports and regulatory dossiers for pharmaceutical companies. Harry Christiaens, a bioengineer with a doctorate in biotechnology, joined it in 2004, when it had eight employees, and began expanding it into contract development work.<ref name="trends2020" /><ref name="pm2023" /> After starting in a rented laboratory in a university incubator in [[Zwijnaarde]], Pharmavize moved in 2006, with 15 employees, to a 1,700-square-meter development and production facility in [[Mariakerke]].<ref name="trends2020" /> Around 2013 Christiaens and his colleague Lieven Van Vooren bought the company in a [[management buyout]], supported by a subordinated loan from the Flemish investment company [[Participatiemaatschappij Vlaanderen|PMV]]. In 2015 the Dutch private equity firm Mentha Capital acquired a majority stake in a [[leveraged buyout]], with the managers keeping a minority holding, to fund growth through acquisitions.<ref name="trends2020" />
+
+Backed by Mentha Capital, Pharmavize merged with the Amsterdam-based solid-state research company Crystallics, and the combined business was launched under the Ardena name in September 2017. Shortly afterward it acquired Analytical Biochemical Laboratory (ABL), a bioanalytical laboratory founded in 1969 in [[Assen]], Netherlands, bringing the group to about 125 scientists at three sites.<ref name="ddn2017" /><ref name="op2018" /><ref name="biopharmadive2020" /> In 2018 Ardena acquired ChemConnection, a chemical and nanomedicine manufacturer in [[Oss]], Netherlands, and Syntagon, a drug substance manufacturer in [[Södertälje]], Sweden, with a laboratory in [[Riga]], Latvia. The Syntagon purchase was the company's first acquisition outside the [[Benelux]] region.<ref name="op2018" /> By late 2018 Ardena had more than 250 employees across six sites, and that year it moved its headquarters to an expanded site in Mariakerke.<ref name="biopharmadive2020" /><ref name="trends2020" />
+
+=== GHO Capital ownership ===
+In January 2020, GHO Capital Partners, a London-based healthcare investment firm, acquired Ardena from Mentha Capital. The deal followed the close of GHO's second fund of just over US$1 billion. At the time Ardena reported more than 300 customers in Europe, the United States, Japan and South Korea.<ref name="biopharmadive2020" /> The Belgian business magazine ''[[Trends (magazine)|Trends]]'' reported that the purchase price was more than €100 million, and that the group then had about 280 employees in Belgium, the Netherlands, Sweden and Latvia, annual revenue of nearly €40 million and [[EBITDA]] of about €11 million, up from €6 million in revenue and 40 employees three years earlier. About 15 percent of its revenue came from Belgian clients.<ref name="trends2020" /><ref name="pm2023" />
+
+=== European expansion ===
+In July 2021 Ardena announced a US$35 million investment to expand sites in Belgium, Sweden and the Netherlands, adding aseptic fill-finish capacity in Belgium, drug substance capacity in Sweden, and cleanrooms, chemical manufacturing and laboratory space in the Netherlands.<ref name="bpi2021" /> In September 2021 it acquired Idifarma, a contract developer and manufacturer of highly potent medicines founded in 2001 and based in [[Noáin]], near [[Pamplona]], Spain. Idifarma had about 120 employees and was sold by its majority owner Suanfarma and by Sodena, a public investment company of the [[Government of Navarre]]; the price was not disclosed.<ref name="pharmtech2021" /><ref name="ndn2021" /><ref name="navarracapital2021" /> In 2023 Belgian regulators granted a GMP license to a new aseptic fill-finish facility in Ghent for injectable products.<ref name="ardena-fillfinish" /><ref name="bpi2024" /> By 2023 the company had more than 500 employees.<ref name="pm2023" />
+
+In 2024 Ardena's expanded nanomedicine facility in Oss, a €20 million investment producing lipid, polymeric and metal-based nanoparticles, received full [[good manufacturing practice]] (GMP) approval from Dutch regulators.<ref name="contractpharma2024" /><ref name="mc2024" /> The same year it began building a bioanalytical laboratory of about 3,000 square feet in Oss and added immunochemistry, flow cytometry and qPCR capabilities at its Assen laboratory.<ref name="bpi2024" /><ref name="pharmtech-bio" />
+
+=== Leadership change and entry into the United States ===
+In June 2024 Harry Christiaens, who had led the company and its predecessor for about 20 years, was succeeded as chief executive by Jeremie Trochu.<ref name="pharmasource2024" /><ref name="pm2025" />
+
+In October 2024 Catalent agreed to sell its oral solid dose development and manufacturing facility in Somerset, New Jersey, to Ardena, in connection with [[Novo Holdings]]' acquisition of Catalent.<ref name="biospace" /> Ardena completed the purchase in February 2025. The site has about 50,000 square feet of manufacturing space and brought more than 200 employees to the company.<ref name="pharmtech2025" /><ref name="pm2025" /> Trade press linked the purchase to geopolitical and trade uncertainty and a broader shift toward regional manufacturing; according to Trochu, about a quarter of Ardena's clients were based in the United States at the time.<ref name="pm2025" /><ref name="fierce2026" />
+
+In early 2026 Ardena sold its Södertälje drug substance site, which had about 45 employees and 2025 sales of about SEK 80 million, to the Swedish company Nanologica in a share deal valued at SEK 8.6 million. The site resumed the Syntagon name, and Ardena became a shareholder in Nanologica.<ref name="fierce-nanologica" /><ref name="pm2026" /><ref name="epr2026" />
+
+== Services ==
+Ardena provides development, manufacturing and testing services to other pharmaceutical and biotechnology companies in four main areas:<ref name="ardena-about" />
+•⁠  ⁠'''Drug substance''': development and manufacture of [[active pharmaceutical ingredient]]s, including highly potent and multi-step compounds and drug-linker conjugates, as well as solid-state research such as polymorph and salt screening.<ref name="op2018" /><ref name="pharmtech2021" /><ref name="ardena-ds" />
+•⁠  ⁠'''Drug product''': formulation and manufacture of oral dosage forms, including technologies such as [[spray drying]] and [[hot-melt extrusion]] for poorly soluble drugs, and sterile injectable products made by aseptic fill-finish, for clinical trials and commercial supply.<ref name="pharmtech2021" /><ref name="bpi2021" /><ref name="pm2025" /><ref name="ardena-dp" />
+•⁠  ⁠'''Nanomedicine''': formulation and manufacture of [[lipid nanoparticle]]s, [[liposome]]s, polymeric nanoparticles and metal-based nanoparticles.<ref name="contractpharma2024" /><ref name="mc2024" /><ref name="ardena-nano" />
+•⁠  ⁠'''Bioanalysis''': laboratory analysis of samples from preclinical and clinical studies using techniques including [[liquid chromatography–mass spectrometry|LC-MS/MS]], [[ligand binding assay]]s, [[flow cytometry]] and [[real-time polymerase chain reaction|qPCR]].<ref name="bpi2024" /><ref name="ardena-bio" />
+The company also offers regulatory support for the chemistry, manufacturing and controls sections of drug applications, a service that grew out of Pharmavize's original consultancy business.<ref name="pm2023" />
+
+== Operations ==
+{{As of|2026}}, the company lists sites in Ghent, Belgium; Oss and Assen, Netherlands; Pamplona, Spain; and Somerset, New Jersey, and reports more than 700 employees.<ref name="ardena-about" /> According to ''Fierce Pharma'', the company had worked on more than 100 nanomedicine programs by 2026.<ref name="fierce2026" />
+
+== References ==
+{{Reflist|refs=
+<ref name="ardena-about">{{cite web |title=About Ardena |url=https://ardena.com/about-us/ |website=Ardena |access-date=18 November 2026}}</ref>
+<ref name="op2018">{{cite news |title=Ardena continues M&A strategy with CMO buy |url=https://www.outsourcing-pharma.com/Article/2018/05/14/Ardena-continues-M-A-strategy-with-CMO-buy |work=Outsourcing-Pharma |date=14 May 2018 |access-date=18 November 2026}}</ref>
+<ref name="biopharmadive2020">{{cite news |last=Pagliarulo |first=Ned |title=Belgian CDMO Ardena gets new private equity owners |url=https://www.biopharmadive.com/news/ardena-cdmo-bought-gho-capital-private-equity/570157/ |work=BioPharma Dive |date=9 January 2020 |access-date=18 November 2026}}</ref>
+<ref name="bpi2021">{{cite news |last=Nelson |first=Millie |title=CDMO Ardena invests $35m to expand three European sites |url=https://www.bioprocessintl.com/facilities-capacity/cdmo-ardena-invests-35m-to-expand-three-european-sites |work=BioProcess International |date=16 July 2021 |access-date=18 November 2026}}</ref>
+<ref name="pharmtech2021">{{cite news |title=Ardena Acquires Idifarma From Suanfarma |url=https://www.pharmtech.com/view/ardena-acquires-idifarma-from-suanfarma |work=Pharmaceutical Technology |date=9 September 2021 |access-date=18 November 2026}}</ref>
+<ref name="pm2023">{{cite news |last=Corona |first=Andrea |title=CDMO Profile Series: Navigating uncharted waters |url=https://www.pharmamanufacturing.com/sector/contract-manufacturing/article/21548958/cdmo-profile-series-navigating-uncharted-waters |work=Pharma Manufacturing |date=9 February 2023 |access-date=18 November 2026}}</ref>
+<ref name="pharmasource2024">{{cite news |last=Thakur |first=Tamnna |title=Jeremie Trochu Joins Ardena as New Chief Executive |url=https://pharmasource.global/content/news/cdmo-news/jeremie-trochu-joins-ardena-as-new-chief-executive/ |work=PharmaSource |date=7 June 2024 |access-date=18 November 2026}}</ref>
+<ref name="contractpharma2024">{{cite news |title=Ardena Granted Full GMP Approval for Expanded Nanomedicine Facility |url=https://www.contractpharma.com/breaking-news/ardena-granted-full-gmp-approval-for-expanded-nanomedicine-facility/ |work=Contract Pharma |date=19 November 2024 |access-date=18 November 2026}}</ref>
+<ref name="mc2024">{{cite news |title=Ardena's Oss nanomedicine facility gains full GMP approval from the Dutch Healthcare Authority |url=https://manufacturingchemist.com/ardena-nanomedicine-facility-oss-gains-full-gmp-approval-dutch-healthcare-authority |work=Manufacturing Chemist |year=2024 |access-date=18 November 2026}}</ref>
+<ref name="pharmtech-bio">{{cite news |title=Ardena Expands Bioanalytical Services in the Netherlands |url=https://www.pharmtech.com/view/ardena-expands-bioanalytical-services-netherlands |work=Pharmaceutical Technology |year=2024 |access-date=18 November 2026}}</ref>
+<ref name="biospace">{{cite news |title=Amid Novo Buy, Catalent Offloads New Jersey Facility to Ardena |url=https://www.biospace.com/deals/amid-novo-buy-catalent-offloads-new-jersey-facility-to-ardena |work=BioSpace |access-date=18 November 2026}}</ref>
+<ref name="pharmtech2025">{{cite news |last=Lavery |first=Patrick |title=Ardena Acquires Catalent Drug Product Manufacturing Facility in New Jersey |url=https://www.pharmtech.com/view/ardena-acquires-catalent-drug-product-manufacturing-facility-new-jersey |work=Pharmaceutical Technology |date=6 February 2025 |access-date=18 November 2026}}</ref>
+<ref name="pm2025">{{cite news |last=Slabodkin |first=Greg |title=Ardena's US expansion positions the CDMO for growth amid geopolitical uncertainty |url=https://www.pharmamanufacturing.com/facilities/article/55337117/ardenas-us-expansion-positions-the-cdmo-for-growth-amid-geopolitical-uncertainty |work=Pharma Manufacturing |date=9 December 2025 |access-date=18 November 2026}}</ref>
+<ref name="fierce2026">{{cite news |title=Ardena's US plant buy pays off as CDMO endures rough geopolitical waters |url=https://www.fiercepharma.com/manufacturing/ardenas-us-plant-buy-pays-cdmo-weathers-rough-geopolitical-waters |work=Fierce Pharma |year=2026 |access-date=18 November 2026}}</ref>
+<ref name="pm2026">{{cite news |title=Nanologica boosts API manufacturing capabilities with Syntagon acquisition |url=https://www.pharmamanufacturing.com/industry-news/news/55355656/nanologica-boosts-api-manufacturing-capabilities-with-syntagon-acquisition |work=Pharma Manufacturing |date=5 February 2026 |access-date=18 November 2026}}</ref>
+<ref name="epr2026">{{cite news |title=Ardena divests Södertälje drug substance site to Nanologica |url=https://www.europeanpharmaceuticalreview.com/news/270955/ardena-divests-sodertalje-drug-substance-api-site-nanologica/ |work=European Pharmaceutical Review |year=2026 |access-date=18 November 2026}}</ref>
+<ref name="trends2020">{{cite news |last=De Kegel |first=Sam |title=Harry Christiaens (CEO Ardena): 'Wij zijn een aannemer voor de biotech' |trans-title=Harry Christiaens (CEO of Ardena): 'We are a contractor for biotech' |url=https://trends.knack.be/ondernemen/harry-christiaens-ceo-ardena-wij-zijn-een-aannemer-voor-de-biotech/ |work=Trends |date=26 February 2020 |language=nl |access-date=19 November 2026}}</ref>
+<ref name="ddn2017">{{cite news |last=Flehinger |first=Rachel |title=Ardena expands offerings |url=https://www.drugdiscoverynews.com/ardena-expands-offerings-12029 |work=Drug Discovery News |year=2017 |access-date=19 November 2026}}</ref>
+<ref name="ndn2021">{{cite news |title=La empresa navarra Idifarma, de 120 trabajadores, vendida a la firma belga Ardena |trans-title=Navarre company Idifarma, with 120 employees, sold to Belgian firm Ardena |url=https://www.noticiasdenavarra.com/economia/2021/09/09/empresa-navarra-idifarma-120-trabajadores-2120015.html |work=Diario de Noticias |location=Pamplona |date=9 September 2021 |language=es |access-date=19 November 2026}}</ref>
+<ref name="navarracapital2021">{{cite news |title=La belga Ardena compra Idifarma tras la desinversión de Sodena y Suanfarma |url=https://navarracapital.es/la-belga-ardena-compra-idifarma-tras-la-desinversion-de-sodena-y-suanfarma/ |work=Navarra Capital |date=9 September 2021 |language=es |access-date=19 November 2026}}</ref>
+<ref name="bpi2024">{{cite news |last=Ojha |first=Shreeyashi |title=Ardena bolsters bioanalytical capacity with Netherlands lab construction |url=https://bioprocessintl.com/facilities-capacity/ardena-bolsters-bioanalytical-capacity-with-netherlands-lab-construction |work=BioProcess International |date=30 October 2024 |access-date=19 November 2026}}</ref>
+<ref name="fierce-nanologica">{{cite news |title=Sweden's Nanologica acquires API facility from CDMO Ardena, brings team of 45 on board |url=https://www.fiercepharma.com/manufacturing/swedens-nanologica-acquires-ardenas-syntagon-facility-stock-trade-deal |work=Fierce Pharma |year=2026 |access-date=19 November 2026}}</ref>
+<ref name="ardena-fillfinish">{{cite press release |title=Ardena's New Aseptic Fill-Finish Plant in Ghent Receives GMP License, Expanding Capabilities for Injectable Drug Manufacturing |url=https://ardena.com/news/ardenas-new-aseptic-fill-finish-plant-in-ghent-receives-gmp-license-expanding-capabilities-for-injectable-drug-manufacturing/ |publisher=Ardena |date=28 November 2023 |access-date=19 November 2026}}</ref>
+<ref name="ardena-ds">{{cite web |title=Drug Substance |url=https://ardena.com/services/drug-substance/ |website=Ardena |access-date=19 November 2026}}</ref>
+<ref name="ardena-dp">{{cite web |title=Drug Product |url=https://ardena.com/services/drug-product/ |website=Ardena |access-date=19 November 2026}}</ref>
+<ref name="ardena-nano">{{cite web |title=Nanomedicines |url=https://ardena.com/services/nanomedicines/ |website=Ardena |access-date=19 November 2026}}</ref>
+<ref name="ardena-bio">{{cite web |title=Bioanalysis |url=https://ardena.com/services/bioanalysis/ |website=Ardena |access-date=19 November 2026}}</ref>
+}}
+
+== External links ==
+•⁠  ⁠{{Official website|https://ardena.com}}
+
+{{DEFAULTSORT:Ardena}}
+[[:Category:Pharmaceutical companies of Belgium]]
+[[:Category:Contract manufacturing organizations]]
+[[:Category:Companies based in Ghent]]
+[[:Category:Pharmaceutical companies established in 2017]]
+[[:Category:Private equity portfolio companies]]

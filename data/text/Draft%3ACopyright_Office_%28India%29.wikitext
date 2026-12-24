@@ -1,0 +1,74 @@
+{{AfC submission|d|ai|u=Noukayami|ns=118|decliner=Finnfrog99|declinets=20261018204538|ts=20261018123406}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used AI for short introduction template</nowiki> <!--Comment automatically added by the Submission Wizard--> <span style="border-top:3px solid #FF9933;border-bottom:3px solid #138808;padding:2px">[[User:Noukayami|<span style="color:#000080">'''ᑎᗝᑌᛕᗩ ƳᗩᗰᎥ'''</span>]]</span> 12:34, 18 October 2026 (UTC)}}
+
+----
+
+{{Short description|Statutory body for copyright administration in India}}
+{{Draft topics|south-asia|politics-and-government}}
+{{AfC topic|org}}
+
+{{AI-generated   |date=October 2026}}
+
+{{Draft topics   |south-asia   |politics-and-government}}
+{{AfC topic   |org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Distinguish   |Copyright law of India}}
+{{Use dmy dates   |date=October 2026}}
+{{Use Indian English   |date=October 2026}}
+{{Infobox government agency
+   | name          = Copyright Office
+   | native_name = {{lang   |hi   |प्रतिलिप्याधिकार कार्यालय}}
+   | type     = agency
+   | formed  = {{Start date and age|1958|01|21}}.<ref name="b">{{cite web | title=IP India | url=https://ipindia.gov.in/organisation-structure-controller-general }}</ref><ref name="a">{{cite web | title=Copyright Office | url=https://copyright.gov.in/Aboutus.aspx }}</ref>   |jurisdiction = [[Government of India]]  | headquarters=Boudhik Sampada Bhawan, Plot No. 32, Sector 14, [[Dwarka, Delhi   |Dwarka]], [[New Delhi]] – 110078   | coordinates={{coord   |28.6015   |77.0263   |type:landmark_region:IN-DL   |display=inline,title}}   | minister1_name  = [[Piyush Goyal]]   | minister1_pfo = [[Minister of Commerce and Industry (India)   |Minister of Commerce and Industry]]   |chief1_name= Unnat P. Pandit<ref name="c">{{cite web | title=Coordonnées | url=https://www.wipo.int/fr/web/country-profiles/contact?code=in }}</ref>   | chief1_position   = [[Indian Patent Office   |Controller General of Patents, Designs and Trade Marks]] & [[Registrar of Copyrights (India)   |Registrar of Copyrights]]   | parent_department = [[Department for Promotion of Industry and Internal Trade]] ([[Ministry of Commerce and Industry (India)   |Ministry of Commerce and Industry]])   |website={{URL   |https://copyright.gov.in/}}<br> /{{URL   |https://ipindia.gov.in/}}}}
+
+Established in [[Copyright law of India   |1957]], the '''Copyright Office''' is an official department of the [[Government of India]] dedicated to protecting original creative works. The office is directed by the [[Registrar of Copyrights]]. It functions within a broader government network ([[Department for Promotion of Industry and Internal Trade]]) that oversees patents and business development under the [[Ministry of Commerce and Industry (India)]]<ref>https://www.dpiit.gov.in/static/uploads/2025/06/3d9c9c2daeefb97bb9ce964370938b71.pdf</ref>
+
+The Copyright Office is the main national authority in India for registering copyrights and overseeing copyright societies. Its headquarters is located at Boudhik Sampada Bhawan in [[Dwarka, Delhi   |Dwarka]],[[New Delhi]].<ref name="a" />
+
+==History ==
+
+Before India passed its own laws after independence, it followed British copyright rules. The modern Copyright Office was officially opened in 1958. Its main purpose was to create a national record to protect books, plays, music, and art.<ref name="a" />
+
+From 1958 to 2016, the Ministry of Education managed the office. In 2016, the government transferred it to the Department for Promotion of Industry and Internal Trade (DPIIT). This change was made to manage all of India's intellectual property rights in a single department. During this reorganization, the headquarters also moved to Dwarka.<ref>https://dohe-education.gov.in/static/uploads/2025/09/224f8f774f420af628dec35932ffee5c.pdf</ref>
+
+To make registration easier and more modern, the office launched an online "E-filing" system in September 2009.<ref>https://ipindia.gov.in/storage/uploads/media/English_Annual_Report_2024-25.pdf</ref><ref name="a" />
+<ref>{{cite web | title=History of Copyright Law in India &#124; Intellepedia | date=28 January 2019 | url=https://www.bananaip.com/intellepedia/history-of-copyright-law-in-india-evolution-development/ }}</ref>
+
+== Registrar of Copyrights ==
+*'''Jurisdiction'''
+The office is led by the [[Registrar of Copyrights]], who is chosen by the central government.<ref name="a" /> Since 2016, the official who manages India's patents and trademarks also serves in this role.
+The Registrar has strong legal powers. When investigating a case, they have the same authority as a civil court judge. For example, they can order people to appear in front of them, make them swear to tell the truth, and require them to provide important documents.<ref name="c" /><ref>{{cite web | title=Hand Book of Copyright Law | url=https://copyright.gov.in/documents/handbook.html }}</ref>
+
+*'''Appellate mechanism'''
+In the past, special groups like the Copyright Board handled copyright arguments. However, the system changed in 2021. Today, if someone disagrees with a final decision made by the Registrar, they must take their appeal directly to a High Court judge. Other issues about business fees and licenses are now handled by Commercial Courts.<ref>https://prsindia.org/files/bills_acts/acts_parliament/2021/The%20Tribunals%20Reforms%20Act,%202021.pdf</ref>
+
+== Functions and services ==
+The primary functions of the Copyright Office include:
+
+* '''Maintenance of the Register of Copyrights:''' The office maintains the statutory ''Register of Copyrights'', which records the titles of works and the details of authors, publishers, and copyright owners.<ref name="CopyrightAct">{{cite act    |title=The Copyright Act, 1957    |number=14    |date=4 June 1957    |url=https://copyright.gov.in/Documents/CopyrightRules1957.pdf    |access-date=18 October 2026}}</ref>
+* '''Registration and Examination:''' Processing applications for copyright registration and modifications. Applications undergo a mandatory 30-day waiting period for third-party objections before formal examination.<ref name="a" /><ref name="IPIndiaPortal">{{cite web |title=Copyright Application Workflow |url=https://ipindia.gov.in/ |access-date=18 October 2026 |website=Intellectual Property India}}</ref>
+* '''Regulation of Copyright Societies:''' The Registrar monitors and processes applications for [[Copyright collective   |collective administration societies]] (such as the Indian Performing Right Society) and ensures their statutory compliance.<ref name="a" />
+* '''International Cooperation:''' Facilitating India's compliance with multilateral copyright treaties administered by the [[World Intellectual Property Organization]] (WIPO), including the [[Berne Convention]], the [[TRIPS Agreement]], and the [[Marrakesh VIP Treaty]].<ref name="a" />
+<ref>{{cite web | title=Working of Copyright Board in India | url=https://www.lawctopus.com/academike/working-copyright-board-india-procedure-litigation-regards-copyright/amp/ }}</ref>
+
+== See also ==
+* [[Copyright law of India]]
+* [[Registrar of Copyrights (India)]]
+* [[Intellectual property in India]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website   |https://copyright.gov.in/}}
+* [https://ipindia.gov.in/ Intellectual Property India Portal]
+
+[[:Category:Indian intellectual property law]]
+[[:Category:Copyright law by country]]
+[[:Category:Intellectual property organizations]]
+[[:Category:Ministry of Commerce and Industry (India)]]
+[[:Category:Government agencies of India]]
+[[:Category:Government agencies established in 1958]]
+[[:Category:1958 establishments in India]]

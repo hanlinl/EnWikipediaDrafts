@@ -1,0 +1,53 @@
+{{AfC submission|d|nn|u=Robomaxmax|ns=118|decliner=Sulfurboy|declinets=20261201101907|reason2=ai|ts=20261201095608}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://chatgpt.com/share/6b0e99a4-6548-83eb-8cf9-c4521e271b34</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Robomaxmax|Robomaxmax]] ([[User talk:Robomaxmax|talk]]) 09:56, 1 December 2026 (UTC)}}
+
+----
+{{Short description|Open-source Nintendo DS flash cartridge}}
+{{Draft topics|internet-culture|video-games|technology}}
+{{AfC topic|product}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+DSpico is an open-source flash cartridge made by the LNH Team for the Nintendo DS and Nintendo DSi. It came out in November 2025. The device uses the RP2040 microcontroller from Raspberry Pi. Users can run homebrew apps. Compatible Nintendo DS games from a microSD card.
+
+One big difference compared to flash cartridges like the R4 is that DSpico’s hardware design, firmware and cartridge shell are all open and available to the public. This means anyone can make their version of DSpico, change it or keep improving it. It gives freedom to developers and hobbyists.<ref>{{Cite web |title=DSpico {{!}} LNH Team |url=https://www.lnh-team.org/ |access-date=2026-12-01 |website=www.lnh-team.org}}</ref><ref>{{Cite web |last=kalkeg |date=2026-05-13 |title=DSpico Setup and Review: A DS Flash Cart Under $10 {{!}} Retro Handhelds |url=https://retrohandhelds.gg/dspico-setup-and-review-a-ds-flash-cart-under-10/ |access-date=2026-12-01 |language=en-US}}</ref>
+
+== History ==
+The DSpico was officially announced on 25 November 2025 after four years of work by the LNH Team.
+
+The DSpico was created as an alternative to existing Nintendo DS flash cartridges. It consists of two parts: a cartridge and software that is compatible with several other flash cartridges.
+
+In April 2026, independently manufactured versions of the DSpico became available through Phenom Mod and Laser Bear Industries. Neither of these sellers was affiliated with the developers.<ref>{{Cite web |last=kalkeg |date=2026-05-13 |title=DSpico Setup and Review: A DS Flash Cart Under $10 {{!}} Retro Handhelds |url=https://retrohandhelds.gg/dspico-setup-and-review-a-ds-flash-cart-under-10/ |access-date=2026-12-01 |language=en-US}}</ref>
+
+== Hardware ==
+The DSpico is based on an RP2040 microcontroller and is designed to fit into the standard Nintendo DS cartridge slot.
+
+Its hardware specifications include:
+
+* RP2040 microcontroller
+* 2 MB of flash memory
+* MicroSD card slot
+* Micro-USB port
+* Two status LEDs
+* Development expansion port
+* Power supply through USB or the console
+
+According to the developers, the cartridge reaches sequential microSD reading speeds of 6 MB/s, with an average power consumption of approximately 57 mW.[2]
+
+Additional hardware can be connected through the development port. However, the original design does not feature built-in infrared communication.<ref>{{Cite web |title=DSpico - Hardware {{!}} LNH Team |url=https://www.lnh-team.org/dspico_hw.html |access-date=2026-12-01 |website=www.lnh-team.org}}</ref><ref>{{Citation |title=LNH-team/dspico-hardware |date=2026-11-29 |url=https://github.com/LNH-team/dspico-hardware |access-date=2026-12-01 |publisher=LNH-team}}</ref>
+
+== Software ==
+The DSpico project includes two main software components:
+
+* Pico Launcher, a graphical interface used to browse and select applications stored on the microSD card.
+
+* Pico Loader, software responsible for launching compatible Nintendo DS applications.
+
+The firmware supports different bootloaders depending on the console being used. It is compatible with Nintendo DS, Nintendo DSi and Nintendo 3DS systems, including systems without custom firmware when the appropriate cartridge firmware is installed.<ref>{{Cite web |title=DSpico - Hardware {{!}} LNH Team |url=https://www.lnh-team.org/dspico_hw.html |access-date=2026-12-01 |website=www.lnh-team.org}}</ref>
+
+== Open-source development ==
+The LNH Team makes the circuit board designs, cartridge shell models, firmware and artwork publicly available. This allows users to build their own DSpico cartridges, make changes to the original design and develop their own versions without depending on a particular manufacturer.<ref>{{Cite web |title=DSpico {{!}} LNH Team |url=https://www.lnh-team.org/ |access-date=2026-12-01 |website=www.lnh-team.org}}</ref><ref>{{Citation |title=LNH-team/dspico-hardware |date=2026-11-29 |url=https://github.com/LNH-team/dspico-hardware |access-date=2026-12-01 |publisher=LNH-team}}</ref>
+
+== References ==<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

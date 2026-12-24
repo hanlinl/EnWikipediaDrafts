@@ -1,0 +1,52 @@
+{{AI-generated |reason= [[Wikipedia:AI noticeboard/Oswarld]] |date=December 2026}}
+{{AfC submission|d|bio|u=Farihan.rahman|ns=118|decliner=Thilsebatti|declinets=20261114052542|ts=20261114021807}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>An AI assistant helped repair the broken reference markup in November 2026 (removing duplicated copies of the draft and defining each named reference once at first use); the draft's content and sources are the author's own.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Farihan.rahman|Farihan.rahman]] ([[User talk:Farihan.rahman|talk]]) 02:18, 14 November 2026 (UTC)}}
+
+----
+
+{{Short description|Bangladeshi entrepreneur}}
+{{Draft topics|biography|south-asia}}
+{{AfC topic|blp}}
+
+{{Infobox person
+| name        = Farihan F. Rahman
+| nationality = Bangladeshi
+| occupation  = Entrepreneur
+| known_for   = Founder and CEO of InveStar
+}}
+<!-- PHOTO (optional, later): upload your portrait to Wikimedia Commons as
+     "Farihan F. Rahman.jpg" (your own work, CC BY-SA 4.0), then add the line:
+     | image = Farihan F. Rahman.jpg
+     inside the infobox above. -->
+
+'''Farihan F. Rahman''' is a Bangladeshi entrepreneur and the founder and chief executive officer of InveStar, a Silicon Valley–based financial technology company building investment and AI-driven financial-literacy products for Bangladesh. He was the first founder from Bangladesh to attend Draper University,<ref name="ds-draper">{{cite news |title=From Bangladesh to Silicon Valley: The Draper University Experience |work=The Daily Star |date=12 September 2024 |url=https://www.thedailystar.net/campus/campus/news/bangladesh-silicon-valley-the-draper-university-experience-3701201}}</ref> and the first Bangladeshi edtech/fintech founder selected for the Nasdaq Entrepreneurial Center's Milestone Makers program.<ref name="nasdaq-cohort">{{cite web |title=Meet the Entrepreneurs in Our Fall 2025 Milestone Makers Cohort |publisher=Nasdaq Entrepreneurial Center |date=3 October 2025 |url=https://nasdaqcenter.org/2025/10/03/meet-the-entrepreneurs-in-our-fall-2025-milestone-makers-cohort/}}</ref>
+
+== Early life and education ==
+Rahman earned a Bachelor of Business Administration in Marketing and International Business from North South University in Dhaka, Bangladesh.<ref name="nsu-oea">{{cite web |title=North South University Alumnus Joins the Nasdaq Entrepreneurial Center's Milestone Makers Cohort |publisher=North South University, Office of External Affairs |date=15 October 2025 |url=https://institutions.northsouth.edu/oea/north-south-university-alumnus-joins-the-nasdaq-entrepreneurial-centers-milestone-makers-cohort/}}</ref> He later completed executive education in Managing Innovation at Harvard Business School and attended Draper University in Silicon Valley.<ref name="ds-draper"/>
+
+== Career ==
+Rahman previously worked in migration affairs, including roles with the Embassy of Sweden and the International Organization for Migration (IOM–UN),<!-- migration-affairs roles need an independent citation before submission --> and served as a Startup Grind chapter director.<ref name="rtv-sg">{{cite news |title=Farihan F. Rahman appointed as the Director of Startup Community Startup Grind |work=RTV Online |url=https://rtvonline.com/english/others/12034/Farihan-F.-Rahman-took-over-as-the-director-of-Startup-Community-Startup-Grind}}</ref><ref name="ds-sg-global">{{cite news |title=Startup Grind Global 2024: embracing the AI revolution |work=The Daily Star |date=14 May 2024 |url=https://www.thedailystar.net/business/organisation-news/press-releases/news/startup-grind-global-2024-embracing-the-ai-revolution-3609926}}</ref>
+
+=== InveStar ===
+In December 2023, Rahman founded InveStar (InveStar Inc., Delaware, with Bangladeshi subsidiary App Master Ltd), a wealth-tech platform combining stock-market investing on the Dhaka Stock Exchange with AI-powered financial-literacy tools in Bangla, alongside stablecoin-based cross-border payments.<ref name="ibt">{{cite news |title=InveStar BD's partnership with Microsoft paves the way for tech-driven investing and building financial literacy in Bangladesh |work=ICE Business Times |date=8 August 2023 |url=https://ibtbd.net/investment-utopia/}}</ref> The company was selected for the Microsoft for Startups Founders Hub.<ref name="rtv-ms">{{cite news |title=Bangladeshi Tech Company, InveStar BD, Selected for Microsoft for Startups Founders Hub |work=RTV Online |url=https://rtvonline.com/english/others/11397/Bangladeshi-Tech-Company-InveStar-BD-Selected-for-Microsoft-for-Startups-Founders-Hub}}</ref><ref name="nutshell">{{cite web |title=InveStar BD, a pioneering Bangladeshi technology company, has been selected for the prestigious Microsoft for Startups Founders Hub |publisher=Nutshell Today |date=8 June 2023 |url=https://instagram.com/p/CtO9scfPyux/ |via=Instagram}}</ref> InveStar received a $141,325 Build Award (paid in XLM) in round 43 of the Stellar Community Fund, in the Integration Track.<ref name="scf43">{{cite web |title=SCF #43 Round Recap |publisher=Stellar Community Fund |date=2 June 2026 |url=https://medium.com/stellar-community/scf-43-round-recap-62942f07757e}}</ref>
+<!-- NOTE (confirmed by Farihan 2026-10-02): SCF awards run up to $150K per round; InveStar received $141,325 in SCF #43, with another up to $150K possible in the next round. -->
+
+== Recognition ==
+* Fall 2025 Milestone Makers cohort, Nasdaq Entrepreneurial Center — first Bangladeshi edtech/fintech founder in the program; InveStar was featured on the Nasdaq Tower billboard in Times Square, New York.<ref name="nasdaq-cohort"/><ref name="rtv-nasdaq">{{cite news |title=Bangladesh's Farihan Becomes Founder for Milestone Makers Program in Edtech |work=RTV Online |date=October 2025 |url=https://rtvonline.com/english/technology/270352}}</ref>
+* First founder from Bangladesh to attend Draper University (2024).<ref name="ds-draper"/>
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [https://www.investarbd.com InveStar] – official website
+* [https://www.youtube.com/watch?v=jC89mYeU7Ho Farihan on InveStar] – YouTube interview
+
+<!-- Supporting coverage (not cited inline above, but strengthens the draft; a reviewer may ask you to cite them — keep handy):
+- "NSU Alumnus Farihan F. Rahman Becomes First Bangladeshi EdTech/FinTech Founder in Nasdaq's Flagship Milestone Makers," The Daily NSU (Facebook), 9 Oct 2025. https://facebook.com/61552084166731/posts/pfbid023xYMEMEJtcgmPDDCGCEuzDa3k9fYeVAM7vsrENNeLzLMTcLNjWPo4grg1xMmy8Wql/
+- "From NSU to Nasdaq: Farihan makes history as first BD EdTech/FinTech founder in Nasdaq's Milestone Makers," The Headlines (Facebook), 13 Oct 2025. https://facebook.com/100089485327556/posts/pfbid02Dp39Sukw3sp5ekmkNEmDhXH6mcr7QWCLi2mqDWRaVVLQ4W79GoVsP8Kcvvd7oAAal/
+- "Startup Grind Dhaka hosts 'The Age of AI by Microsoft' at NSU," The Daily Star (event 23 Oct 2024). https://www.thedailystar.net/business/organisation-news/press-releases/news/startup-grind-dhaka-hosts-the-age-ai-microsoft-nsu-3747041
+- "Unveiling the October Colors Business Issue!" COLORS (Instagram), 17 Nov 2023 — names Farihan F. Rahman among featured changemakers. https://instagram.com/p/Czx5riDLEYa/
+- "A conversation with the brains behind InveStar BD, Farihan F. Rahman and Dipro K. Chowdhury," ICE Today (URL needed).
+-->

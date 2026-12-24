@@ -1,0 +1,189 @@
+{{AfC submission|d|e|u=Azamkamal|ns=118|decliner=Sulfurboy|declinets=20261005051628|reject=yes|ts=20261005051413}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Azamkamal|ns=118|decliner=Sulfurboy|declinets=20261005045224|reason2=ai|small=yes|ts=20261005040737}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Azamkamal|ns=118|decliner=MSK|declinets=20261002160912|reason2=corp|small=yes|ts=20261001050456}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Tendentious resubmission of LLM material after warning. This draft will not be considered further. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 05:16, 5 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help draft and reorganise the article and to improve the wording and structure. I independently checked the factual claims against the cited sources and used the sources themselves as the basis for the article.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Azamkamal|Azamkamal]] ([[User talk:Azamkamal|talk]]) 05:14, 5 October 2026 (UTC)}}
+
+{{AfC comment|1=This should be outright rejected next time if it is submitted with AI writing again. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 04:52, 5 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to assist with drafting and organising the article. I reviewed the information and checked the factual claims against the cited published sources. ChatGPT was used as a drafting aid and not as a source for the factual claims.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Azamkamal|Azamkamal]] ([[User talk:Azamkamal|talk]]) 04:07, 5 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to assist with drafting and organising the article. I reviewed and checked the factual claims against the cited sources before submission. ChatGPT was used as a drafting aid, not as a source for the factual claims.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Azamkamal|Azamkamal]] ([[User talk:Azamkamal|talk]]) 05:04, 1 October 2026 (UTC)}}
+
+----
+
+{{Short description|Malaysian information technology company}}
+{{Draft topics|business-and-economics|technology}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = HeiTech Padu Berhad
+| type = Public company
+| traded_as = {{MYX|5028}}
+| industry = Information technology
+| founded = 5 August 1994
+| headquarters = Subang Jaya, Selangor, Malaysia
+| key_people = Syed Omar Albar bin Syed Abdullah (Group Chief Executive Officer)
+| services = Systems integration, application development, infrastructure management and information technology services
+| revenue = RM651.2 million (2025)
+| num_employees = 1,239 (2025)
+| website = {{URL|https://www.heitech.com.my/}}
+}}
+
+'''HeiTech Padu Berhad''' is a Malaysian information technology company based in Subang Jaya, Selangor. The company is involved in systems integration, information technology infrastructure, application development and related technology services. It is listed on the Main Market of Bursa Malaysia Securities under stock code 5028.<ref name="AR2025">{{cite report
+|title=Annual Report 2025
+|publisher=HeiTech Padu Berhad
+|date=2026
+|url=https://www.insage.com.my/Upload/Docs/HTPADU/HeiTech-AR2025.pdf
+|access-date=5 October 2026
+}}</ref>
+
+== History ==
+
+HeiTech Padu was incorporated in 1994 and was subsequently listed on the Main Market of Bursa Malaysia in 2000.<ref name="AR2025" />
+
+The company developed from information technology activities associated with Permodalan Nasional Berhad (PNB). It subsequently underwent a management buy-out before becoming a listed technology company.<ref name="AR2025" />
+
+HeiTech Padu has operated in Malaysia's information technology sector for several decades. Its activities have included systems integration, managed services and technology projects for government and private-sector organisations.<ref name="Edge2014">{{cite news
+|title=HeiTech Padu makes comeback
+|work=The Edge Malaysia
+|date=20 October 2014
+|url=https://theedgemalaysia.com/article/heitech-padu-makes-comeback
+|access-date=5 October 2026
+}}</ref>
+
+== Operations ==
+
+HeiTech Padu provides information technology services including systems integration, application development, infrastructure management and managed technology services.<ref name="Star2024">{{cite news
+|title=HeiTech Padu targets stronger earnings growth after returning to black in 2023
+|work=The Star
+|date=25 April 2024
+|url=https://www.thestar.com.my/business/business-news/2024/04/25/heitech-padu-targets-stronger-earnings-growth-after-returning-to-black-in-2023
+|access-date=5 October 2026
+}}</ref>
+
+In 2024, The Star reported that the company was developing digital and emerging technology products and services, including smart parking systems, electronic know-your-customer services, payment gateways and applications for local councils and other organisations.<ref name="Star2024" />
+
+The company has also been involved in government technology projects in areas including transportation and immigration systems.<ref name="Edge2014" />
+
+== Government-related projects ==
+
+HeiTech Padu has received contracts from Malaysian government agencies for information technology, systems integration and related services. Several of these projects have been reported by Malaysian business and national news organisations.
+
+=== MySikap ===
+
+In April 2024, HeiTech Padu was awarded a contract worth RM190.01 million by the Road Transport Department of Malaysia (JPJ) for maintenance and technical support for information and communications technology infrastructure, including the MySikap vehicle and driver information system.<ref name="MySikap">{{cite news
+|title=HeiTech Padu wins RM190mil MySikap contract from JPJ
+|work=The Star
+|date=15 April 2024
+|url=https://www.thestar.com.my/business/business-news/2024/04/15/heitech-padu-wins-rm190mil-mysikap-contract-from-jpj
+|access-date=5 October 2026
+}}</ref>
+
+The contract covers the MySikap system at JPJ offices and its data centre and has a duration of 36 months, beginning on 1 May 2024 and ending on 30 April 2027.<ref name="MySikap" />
+
+The award was subsequently discussed publicly after questions were raised about the company's shareholders. Transport Minister Anthony Loke said the contract had been awarded through the tender process and that HeiTech Padu's bid was the lowest and most reasonable.<ref name="MySikapTender">{{cite news
+|title=Heitech Padu awarded MySikap maintenance contract on merit, says Loke
+|work=The Star
+|date=17 April 2024
+|url=https://www.thestar.com.my/news/nation/2024/04/17/heitech-padu-awarded-mysikap-maintenance-contract-on-merit-says-loke
+|access-date=5 October 2026
+}}</ref>
+
+=== National Integrated Immigration System ===
+
+HeiTech Padu became involved in the National Integrated Immigration System (NIISe), a project intended to replace and integrate Malaysia's existing immigration information systems.
+
+In September 2024, The Edge reported that HeiTech Padu had emerged as a leading candidate for the NIISe project after previously being removed from consideration.<ref name="EdgeNIISe">{{cite news
+|title=HeiTech Padu back as front runner for NIISe?
+|work=The Edge Malaysia
+|date=16 September 2024
+|url=https://theedgemalaysia.com/node/726942
+|access-date=5 October 2026
+}}</ref>
+
+In October 2024, HeiTech Padu secured the NIISe contract from the Immigration Department of Malaysia. The contract was initially valued at RM892.19 million and covered activities including system study, design, development, supply and installation, testing, integration, data migration and synchronisation, commissioning, change management and training.<ref name="NIISe2024">{{cite news
+|title=Heitech Padu Secures Niise Contract Worth RM892.19 Mln
+|work=Bernama
+|date=18 October 2024
+|url=https://www.bernama.com/en/news.php?id=2353446
+|access-date=5 October 2026
+}}</ref>
+
+The contract was initially scheduled for 60 months, from 18 October 2024 to 17 October 2029.<ref name="NIISe2024" />
+
+In October 2025, the value of the NIISe contract was revised to RM1.05 billion.<ref name="NIISe2025">{{cite news
+|title=NIISe contract sum revised to RM1.05bil - HeiTech Padu
+|work=The Star
+|date=13 October 2025
+|url=https://www.thestar.com.my/business/business-news/2025/10/13/niise-contract-sum-revised-to-rm105bil---heitech-padu
+|access-date=5 October 2026
+}}</ref>
+
+The revision was also reported in connection with changes to the scope of the project.<ref name="NIISe2025" />
+
+=== Sungai Perak Hydroelectric Scheme ===
+
+In February 2025, the Voith-HeiTech Consortium received a contract from TNB Power Generation Sdn Bhd for the life extension programme of the Sungai Perak Hydroelectric Scheme.<ref name="SungaiPerak">{{cite news
+|title=Heitech Padu Expands Into Renewable Energy After Securing RM1 Bln Contract
+|work=Bernama
+|date=24 February 2025
+|url=https://www.bernama.com/en/news.php?id=2396018
+|access-date=5 October 2026
+}}</ref>
+
+The project covers engineering, procurement, construction and commissioning works for the Temengor, Bersia and Kenering power stations in Perak. The overall contract was valued at €291.43 million, equivalent to approximately RM1.04 billion at the time of the announcement, with HeiTech Padu's portion valued at RM902.96 million.<ref name="SungaiPerak" />
+
+The contract was scheduled to commence on 31 March 2025 and remain in effect for up to 100 months.<ref name="SungaiPerak" />
+
+=== Hospital Miri ===
+
+In December 2025, HeiTech Padu accepted a contract from the Ministry of Health Malaysia for the supply and installation of information and communications technology equipment and a network upgrade at Hospital Miri in Sarawak.<ref name="HospitalMiri">{{cite news
+|title=HeiTech Padu to supply ICT equipment to Hospital Miri for RM17.62mil
+|work=The Star
+|date=30 December 2025
+|url=https://www.thestar.com.my/business/business-news/2025/12/30/heitech-padu-to-supply-ict-equipment-at-hospital-miri-for-rm1762mil
+|access-date=5 October 2026
+}}</ref>
+
+The contract was valued at RM17.62 million and covers a 24-month period from 1 February 2026 to 31 January 2028.<ref name="HospitalMiri" />
+
+== Management ==
+
+Syed Omar Albar bin Syed Abdullah was appointed Group Chief Executive Officer of HeiTech Padu effective 26 May 2025.<ref name="CEOStar">{{cite news
+|title=HeiTech Padu appoints Syed Omar Albar as group CEO, effective May 26
+|work=The Star
+|date=5 May 2025
+|url=https://www.thestar.com.my/business/business-news/2025/05/05/heitech-padu-appoints-syed-omar-albar-as-group-ceo-effective-may-26
+|access-date=5 October 2026
+}}</ref>
+
+The Edge reported that Syed Omar Albar previously served as deputy chief executive of Kemajuan Negeri Perak Group and had experience in several industries, including port and logistics, telecommunications, property development, renewable energy and government services.<ref name="CEOEdge">{{cite news
+|title=Heitech Padu appoints Syed Omar Albar as group CEO
+|work=The Edge Malaysia
+|date=5 May 2025
+|url=https://theedgemalaysia.com/node/754022
+|access-date=5 October 2026
+}}</ref>
+
+== Financial information ==
+
+For the financial year ended 31 December 2025, HeiTech Padu reported revenue of RM651.2 million, compared with RM336.9 million in 2024. Profit after tax was RM18.9 million, compared with RM7.0 million in 2024.<ref name="Financial2025">{{cite report
+|title=Annual Report 2025
+|publisher=HeiTech Padu Berhad
+|date=2026
+|url=https://www.insage.com.my/Upload/Docs/HTPADU/HeiTech-AR2025.pdf
+|access-date=5 October 2026
+}}</ref>
+
+The company's shares are listed on the Main Market of Bursa Malaysia Securities under stock code 5028 and stock name HTPADU.<ref name="Financial2025" />
+
+== References ==
+
+{{reflist}}
+
+== External links ==
+
+* {{Official website|https://www.heitech.com.my/}}

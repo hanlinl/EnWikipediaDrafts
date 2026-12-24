@@ -1,0 +1,49 @@
+{{AfC submission|d|nn|u=Sugaradz7|ns=118|decliner=El Banhara|declinets=20261102193551|ts=20261102135557}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Thank you for the careful disclosure of your affiliation, translation attribution and AI use. Unfortunately the draft doesn't yet show that the competition meets WP:GNG. All the sources are either the organiser's own documents (rules, winner lists), competition-listing websites that publish calls for entries (Compe Navi, Toryumon), or news pages from the institutions where the winners teach or study, which mention the competition only in passing while reporting on their own staff. [[User:El Banhara|El Banhara]] ([[User talk:El Banhara|talk]]) 19:35, 2 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>ChatGPT was used to prepare an abridged English translation of the Japanese Wikipedia article 伊勢志摩国際作曲コンクール (revision 111209009), check the cited sources and format the wikitext. Attribution is recorded in the edit history. The draft retains the LLM-assisted translation tag and awaits review by a human skilled in Japanese and English. I am affiliated with Ise-Shima Art Company, the organiser of the competition.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Sugaradz7|Sugaradz7]] ([[User talk:Sugaradz7|talk]]) 13:55, 2 November 2026 (UTC)}}
+
+----
+
+{{Short description|Music composition competition in Japan}}
+{{Draft topics|media}}
+{{AfC topic|other}}
+
+{{LLM-assisted translation|date=November 2026}}
+<!-- Abridged LLM-assisted translation from Japanese Wikipedia, revision 111209009: https://ja.wikipedia.org/w/index.php?title=伊勢志摩国際作曲コンクール&oldid=111209009 . See the source page's history for attribution. CC BY-SA 4.0. Human review pending. -->
+
+The '''Ise-Shima International Composition Competition''' is an international [[musical composition|composition]] competition organised by Ise-Shima Art Company in Japan. It is open to works of [[classical music]], [[contemporary classical music|contemporary music]] and [[experimental music]].<ref name="rules2027">{{cite web |title=7th Ise-Shima International Composition Competition 2027: Competition Rules |url=https://www.iseshimaart.com/_files/ugd/06233c_336a1a0c60674adb94feef4bff870768.pdf |publisher=Ise-Shima Art Company |date=7 September 2026 |format=PDF |pages=1–3 |access-date=2 November 2026}}</ref> The first edition took place in 2021.<ref name="first">{{cite web |title=第一回伊勢志摩国際 作曲コンクール |url=https://compe.sterfield.jp/iseshimaart/ |website=Compe Navi |language=ja |access-date=2 November 2026}}</ref>
+
+== Overview ==
+The competition accepts entries from composers of any nationality or age. The rules for the seventh edition (2027) place no restrictions on instrumentation or duration and include solo, chamber, choral, orchestral, concerto and electronic works. Entrants submit a score or work-description PDF, a link to an audio or video recording, or both.<ref name="rules2027" />
+
+The awards include a Grand Prize and Special Prizes. The call for entries for the sixth edition (2026) named Sumio Kobayashi as chair of the jury.<ref name="sixth">{{cite web |title=第6回 伊勢志摩国際作曲コンクール |url=https://compe.japandesign.ne.jp/iseshimaart-international-composition-2026/ |website=Toryumon |language=ja |access-date=2 November 2026}}</ref> The seventh-edition rules state that, beginning with that edition, the competition will normally be held twice a year, with each edition judged independently.<ref name="rules2027" />
+
+== Entries ==
+Lund University's award record reports that the fifth edition (2025) received 303 works.<ref name="lundstats">{{cite web |title=Rust is the Grand Prize Winner of the 5th Ise-Shima International Composition Competition |url=https://portal.research.lu.se/en/prizes/rust-is-the-grand-prize-winner-of-the-5th-ise-shima-international/ |publisher=Lund University |access-date=2 November 2026}}</ref> According to the organiser's seventh-edition rules, the sixth edition (2026) received 348 applications from 277 applicants in 40 countries and regions.<ref name="rules2027" /><ref name="gdansk">{{cite web |title=2026 – Nasze sukcesy |url=https://new.amuz.gda.pl/akademia/uczelnia/nasze-sukcesy/2026,1133 |publisher=Stanisław Moniuszko Academy of Music in Gdańsk |language=pl |access-date=2 November 2026}}</ref>
+
+== Grand Prize winners ==
+{| class="wikitable"
+! Edition !! Year !! Winner !! Work !! Reference
+|-
+| 1st || 2021 || Luis Quintana || ''Smudges over dripping ink'' || <ref name="result1">{{cite web |title=1st Ise-Shima International Composition Competition: List of Winners |url=https://www.iseshimaart.com/_files/ugd/06233c_fb38e68fe6c649b2b7fc68bbd86a51c2.pdf |publisher=Ise-Shima Art Company |format=PDF |page=1 |access-date=2 November 2026}}</ref><ref name="first" />
+|-
+| 2nd || 2022 || Daniel Blinkhorn || ''frostbYte - chalk outline'' ||<ref name="result2">{{cite web |title=2nd Ise-Shima International Composition Competition: List of Winners |url=https://www.iseshimaart.com/_files/ugd/06233c_d69a9ee2ec0741ae8064751b16323792.pdf |publisher=Ise-Shima Art Company |format=PDF |page=1 |access-date=2 November 2026}}</ref><ref name="second">{{cite web |title=第2回伊勢志摩国際作曲コンクール |url=https://compe.sterfield.jp/iseshimaart-4/ |website=Compe Navi |language=ja |access-date=2 November 2026}}</ref>
+|-
+| 2nd || 2022 || Nirmali Fenn || ''When Apathy Is Betrayal'' || <ref name="result2" /><ref name="second" />
+|-
+| 3rd || 2023 || Laura Puras Braceras || ''Chai'' ||<ref name="result3">{{cite web |title=3rd Ise-Shima International Composition Competition: List of Winners |url=https://www.iseshimaart.com/_files/ugd/06233c_bf81e703082d477286ea3b9f2f6046c4.pdf |publisher=Ise-Shima Art Company |format=PDF |page=1 |access-date=2 November 2026}}</ref><ref name="third">{{cite web |title=第3回 伊勢志摩国際作曲コンクール |url=https://compe.japandesign.ne.jp/iseshimaart-international-composition-2023/ |website=Toryumon |language=ja |access-date=2 November 2026}}</ref>
+|-
+| 4th || 2024 || Panayiotis Kokoras || ''Demonic Animal'' ||<ref name="result4">{{cite web |title=4th Ise-Shima International Composition Competition: List of Winners |url=https://www.iseshimaart.com/_files/ugd/06233c_e017f2359a584b20a4bf71ea62c5f027.pdf |publisher=Ise-Shima Art Company |format=PDF |page=1 |access-date=2 November 2026}}</ref><ref name="fourth">{{cite web |title=第4回 伊勢志摩国際作曲コンクール |url=https://compe.japandesign.ne.jp/iseshimaart-international-composition-2024/ |website=Toryumon |language=ja |access-date=2 November 2026}}</ref>
+|-
+| 5th || 2025 || Michael Edward Edgerton || ''RUST this tattoo of hunters’ boots and rifle bolts'' ||<ref name="result5">{{cite web |title=5th Ise-Shima International Composition Competition: List of Winners |url=https://en.iseshimaart.com/_files/ugd/06233c_e4f64cb83b874f25a67edf108bf218ec.pdf |publisher=Ise-Shima Art Company |format=PDF |page=1 |access-date=2 November 2026}}</ref><ref name="lundnews">{{cite web |last=Jonsson |first=Filippa |title=Michael Edgerton Wins Grand Prize for music composition in an international competition |url=https://www.mhm.lu.se/artikel/michael-edgerton-wins-grand-prize-music-composition-international-competition |publisher=Malmö Academy of Music, Lund University |date=17 September 2025 |access-date=2 November 2026}}</ref>
+|-
+| 6th || 2026 || Piotr Jędrzejczyk || ''Fibonagrams'' || <ref name="result6">{{cite web |title=6th Ise-Shima International Composition Competition: List of Winners |url=https://www.iseshimaart.com/_files/ugd/06233c_35a0f25fd06542e4b1414d2cad898ef6.pdf |publisher=Ise-Shima Art Company |format=PDF |page=1 |access-date=2 November 2026}}</ref><ref name="gdansk" />
+|}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://en.iseshimaart.com/international-composition-competiti Official website]

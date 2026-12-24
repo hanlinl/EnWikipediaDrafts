@@ -1,0 +1,40 @@
+{{AfC submission|d|ai|u=~2026-64216-76|ns=118|decliner=Sulfurboy|declinets=20261210101834|ts=20261209102423}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I wrote the initial draft and used ChatGPT for wording suggestions, help finding possible references, and help formatting the ship infobox</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-64216-76|~2026-64216-76]] ([[User talk:~2026-64216-76|talk]]) 10:24, 9 December 2026 (UTC)}}
+
+----
+{{Short description|Hotel barge in France}}
+{{Draft topics|europe|transportation}}
+{{AfC topic|other}}
+
+'''''Finesse''''' is a former freight barge converted into a hotel barge for cruises on the River Saône and the Canal du Centre in southern Burgundy, France. Built in 1950 as Nivea, she was rebuilt as a two-deck hotel barge in 2015 and entered passenger service in 2016.<ref>{{Cite web |last=Newman |first=Paul |date=2024-02-21 |title=Spotlight on Finesse: Modern Luxury and French Charm |url=https://www.europeanwaterways.com/blog/hotel-barge-finesse/ |access-date=2026-12-07 |website=European Waterways |language=en-GB}}</ref>. 
+{{Infobox ship|infobox_caption=Finesse|section1={{Infobox ship/career
+ |name = ''Finesse''
+ |builder = Louis-Mory shipyard
+ |completed = 1950
+ |christened = ''Nivea''
+ |renamed = ''Chilosa'', ''Finesse''
+ |refit = Converted into a hotel barge in 2015
+ |in_service = 2016 as a hotel barge
+ |route = [[Canal du Centre (France)|Canal du Centre]] and [[Saône]]
+ }}|section2={{Infobox ship/characteristics
+ |type = Hotel barge, originally a freight barge
+ |length = About {{convert|39|m|ft|abbr=on}}
+ |capacity = 8 passengers
+ |crew = 5
+ }}}}
+
+== History ==
+The Louis-Mory shipyard built the barge in northern France in 1950. She began her working life carrying freight under the name ''Nivea'' <ref>{{Cite web |title=Belgische Binnenvaart Schepen Databank |url=https://binnenvaarterfgoed.be/bbs1/index.php |access-date=2026-12-07 |website=binnenvaarterfgoed.be}}</ref>. In the 1960s, she passed to the Chéron family, who used her as a private vessel under the name ''Chilosa'' <ref>{{Cite web |title=Belgische Binnenvaart Schepen Databank |url=https://binnenvaarterfgoed.be/bbs1/index.php |access-date=2026-12-07 |website=binnenvaarterfgoed.be}}</ref>. 
+
+Roger and Louisa Gronow acquired ''Chilosa'' for conversion into a hotel barge <ref>{{Cite web |title=Barges In France |url=https://bargesinfrance.blogspot.com/ |access-date=2026-12-07 |website=bargesinfrance.blogspot.com}}</ref>. Techni Carène drew up the plans, and the Meuse and Sambre shipyard in Namur, Belgium, rebuilt her in 2015. The work included fitting a new superstructure and cutting portholes into the hull. Renamed ''Finesse'', she began carrying passengers in May 2016 on the Saône and the Canal du Centre, opening a new route for European Waterways <ref>{{Cite web |last=Newman |first=Paul |date=2024-02-21 |title=Spotlight on Finesse: Modern Luxury and French Charm |url=https://www.europeanwaterways.com/blog/hotel-barge-finesse/ |access-date=2026-12-07 |website=European Waterways |language=en-GB}}</ref>.
+
+On 18 November 2021, European Waterways acquired Finesse from Enchanté Finesse Croisieres <ref>{{Cite web |title=Enchante Finesse Croisieres - Efc (34120) : siret, siren, TVA, adresse... |url=https://entreprises.lefigaro.fr/enchante-finesse-croisieres-efc-34/entreprise-818948952 |access-date=2026-12-07 |website=entreprises.lefigaro.fr}}</ref>
+
+== References ==
+<!-- See https://en.wikipedia.org/wiki/Help:Referencing_for_beginners on how to create references. -->
+{{Reflist}}
+
+== External links ==
+* [https://www.europeanwaterways.com/fleet/finesse/ Product Page on the European Waterways site]
+<!-- Categories -->

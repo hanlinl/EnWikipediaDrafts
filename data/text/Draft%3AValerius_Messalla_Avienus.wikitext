@@ -1,0 +1,54 @@
+{{AfC submission|d|ai|u=Marcospanuco|ns=118|decliner=Axolitl|declinets=20261201062615|ts=20261130160315}} <!-- Do not remove this line! -->
+{{AfC submission|d|nn|u=Marcospanuco|ns=118|reviewer=Cheese240|reviewts=20261126173617|decliner=Cheese240|declinets=20261126174306|reason2=npov|small=yes|ts=20261126155448}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=According to your disclosure, you used Gemini to rewrite the draft, which is prohibited under [[WP:LLM]]. [[User:Axolitl|<b style="font-family:Trebuchet MS;color:#033;background:#fcc">Axolitl</b>]] (<small>[[User talk:Axolitl|'''talk''']]</small>&nbsp;&#124; <small>[[Special:Contributions/Axolitl|'''contribs''']]</small>) 06:26, 1 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Google Gemini to translate my existing article from Spanish Wikipedia ([[es:Valerio Mesala Avieno]]) and, following the reviewer's feedback, to revise the prose into a strictly neutral, encyclopedic tone and expand the citations with multiple secondary academic sources. All references (PLRE II, Alan Cameron's *The Last Pagans of Rome*, John Matthews's *Western Aristocracies and Imperial Court*, and Robert A. Kaster's scholarly introduction to the Loeb *Saturnalia*) were manually verified to ensure accuracy.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Marcospanuco|Marcospanuco]] ([[User talk:Marcospanuco|talk]]) 16:03, 30 November 2026 (UTC)}}
+
+{{AfC comment|1=Please add multiple sources and remove promotional language. Thanks [[User:Cheese240|<span style="color:#706C00; font-family: Cinzel, serif; letter-spacing:0.05em;">Cheese240</span>]] ([[User talk:Cheese240#top|talk]])    17:43, 26 November 2026 (UTC)}}
+
+----
+{{Short description|Roman politician and praetorian prefect of Italy (fl. 383–400)}}
+{{Draft topics|biography|history}}
+{{AfC topic|bdp}}
+
+{{Infobox officeholder
+| name = Valerius Messalla Avienus
+| native_name = Valerius Messalla Avienus
+| native_name_lang = la
+
+| office = [[Praetorian prefecture of Italy|Praetorian Prefect of Italy]]
+| term_start = 399
+| term_end = 400
+
+| monarch = [[Honorius (emperor)|Honorius]]
+| predecessor = [[Mallius Theodorus]]
+
+| successor = [[Hadrianus (praetorian prefect)|Hadrianus]]
+| birth_date = 4th century
+| death_date = After 400
+| family = [[Valeria gens]]
+}}
+
+'''Valerius Messalla Avienus''' ([[floruit|fl.]] 383–400) was a Roman aristocrat and high-ranking official who served as [[Praetorian prefecture of Italy|praetorian prefect of Italy]] under Emperor [[Honorius (emperor)|Honorius]].{{sfn|Martindale|1980|pp=760–761}} He is also known from his surviving correspondence with [[Quintus Aurelius Symmachus]] and as one of the interlocutors in [[Macrobius]]'s ''[[Saturnalia (Macrobius)|Saturnalia]]''.{{sfn|Martindale|1980|pp=760–761}}{{sfn|Kaster|2011|pp=xxviii–xxix}}
+
+== Biography ==
+A member of the patrician ''[[Valeria gens]]'', he claimed descent from the Republican consul [[Manius Valerius Maximus Messalla]] and was likely the grandfather of [[Rufius Valerius Messalla]].{{sfn|Martindale|1980|pp=760–761}} Like several other members of the Roman senatorial aristocracy of the period, he adhered to traditional paganism and was noted by contemporaries for his literary education and rhetorical training.{{sfn|Martindale|1980|pp=760–761}}{{sfn|Cameron|2011|p=240}}
+
+According to historical reconstructions of his career, Messalla was still a young man in 383, the dramatic date of [[Macrobius]]'s ''[[Saturnalia (Macrobius)|Saturnalia]]'', in which he appears as a character under the name Avienus.{{sfn|Kaster|2011|pp=xxviii–xxix}}{{sfn|Cameron|2011|p=240}} Between 396 and 398, he served as a senatorial envoy.{{sfn|Martindale|1980|pp=760–761}} In 399, Emperor [[Honorius (emperor)|Honorius]] appointed him [[Praetorian prefecture of Italy|praetorian prefect of Italy]], a post he held until 400.{{sfn|Martindale|1980|pp=760–761}}{{sfn|Matthews|1975|pp=252, 261}}
+
+During his tenure as prefect, Messalla received several surviving letters from the senator and orator [[Quintus Aurelius Symmachus]].{{sfn|Martindale|1980|pp=760–761}}{{sfn|Matthews|1975|p=252}} In these letters, Symmachus requested his assistance in acquiring racehorses from [[Hispania]], securing an administrative post for the son of an acquaintance, and assigning a legal dispute involving one of Symmachus's associates to his subordinates.{{sfn|Martindale|1980|pp=760–761}} Messalla is also mentioned retrospectively in [[Rutilius Claudius Namatianus]]'s early fifth-century poem ''[[De reditu suo]]''.{{sfn|Martindale|1980|pp=760–761}}{{sfn|Cameron|2011|p=567}}
+
+== References ==
+{{Reflist}}
+
+== Bibliography ==
+* {{cite book |last=Cameron |first=Alan |title=[[The Last Pagans of Rome]] |publisher=Oxford University Press |year=2011 |isbn=978-0-19-974727-6 |ref={{harvid|Cameron|2011}}}}
+* {{cite book |last=Kaster |first=Robert A. |title=Introduction |book-title=Macrobius: Saturnalia, Volume I: Books 1–2 |series=Loeb Classical Library 510 |publisher=Harvard University Press |year=2011 |pages=xi–lvi |isbn=978-0-674-99649-6 |ref={{harvid|Kaster|2011}}}}
+* {{cite book |last=Martindale |first=John Robert |title=[[Prosopography of the Later Roman Empire|The Prosopography of the Later Roman Empire]], Volume II: A.D. 395–527 |publisher=Cambridge University Press |year=1980 |isbn=0-521-20159-4 |ref={{harvid|Martindale|1980}}}}
+* {{cite book |last=Matthews |first=John |title=Western Aristocracies and Imperial Court A.D. 364–425 |publisher=Oxford University Press |year=1975 |isbn=0-19-814817-8 |ref={{harvid|Matthews|1975}}}}
+
+[[:Category:4th-century Romans]]
+[[:Category:5th-century Romans]]
+[[:Category:Valerii]]
+[[:Category:Praetorian prefects of Italy]]

@@ -1,0 +1,66 @@
+{{AfC submission|d|ai|u=CindyNagel|ns=118|decliner=331dot|declinets=20261116092011|ts=20261116081937}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=CindyNagel|ns=118|decliner=S0091|declinets=20261031160949|small=yes|ts=20261030084642}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Please do not use AI on your draft in any capacity. [[User:331dot|331dot]] ([[User talk:331dot|talk]]) 09:20, 16 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: Used Chatgpt assistance spelling & grammar in draft & how to use the editor - Wikipedia draft assistance transcript excerpt
+Prepared: 30 October 2026}}
+
+----
+
+{{Short description|South African Internet Service Provider}}
+{{Draft topics|internet-culture|software|computing|technology}}
+{{AfC topic|org}}
+
+{{Short description|South African Internet Service Provider}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox company
+| name = Webafrica
+| industry = Telecommunications
+| founded = 1997
+| founder = Matthew Tagg
+| hq_location_city =
+| hq_location_country =
+| area_served = South Africa
+| key_people = Sean Nourse (Group CEO)
+| services = Home and business fibre broadband; fixed wireless broadband (LTE and 5G)
+| website = https://www.webafrica.co.za
+}}
+
+Webafrica is a South African ISP, founded in 1997 by Matthew Tagg whilst he was still in matric. <ref> https://mybroadband.co.za/news/broadband/539161-the-man-who-started-webafrica-and-became-an-entrepreneur-in-the-us.html</ref> IT Web reported that the ISP provides Fibre, Fixed Wireless, and ADSL Internet services in South Africa. <ref> https://www.itweb.co.za/article/sas-fixed-line-mobile-isps-jostle-for-market-share/PmxVEMKX2aDqQY85</ref>
+To switch to a fully remote model, Webafrica closed its Cape Town office in 2022 and said it would close the Johannesburg office the following year. The company now works remotely. <ref> https://www.itweb.co.za/article/webafrica-closes-cape-town-office-goes-fully-remote/Kjlyr7wBgJzvk6am</ref>
+In 2023 Webafrica acquired fellow South African ISP Mweb from Dimension Data. <ref> https://techcentral.co.za/webafrica-to-buy-mweb-from-dimension-data/232276/</ref> <ref> https://www.compcom.co.za/wp-content/uploads/2023/10/Statement-on-the-latest-decisions-by-the-Competition-Commission-05-October-2023.pdf</ref>  
+The two ISPs began combining operations while continuing to operate as separate consumer brands. <ref>https://mybroadband.co.za/news/internet/533787-webafrica-and-mweb-merging-operations.html</ref>
+
+
+== History ==
+
+Webafrica was started by Matthew Tagg in 1997 as a web-hosting business. In 2003, Tagg relaunched and expanded the company with Rupert Bryant, who joined as its second full-time employee and later became chief operating officer. <ref> https://mybroadband.co.za/news/broadband/539161-the-man-who-started-webafrica-and-became-an-entrepreneur-in-the-us.html</ref> <ref> https://www.news24.com/business/entrepreneurs/profiles/STUDIO-From-school-dropout-to-running-Web-Africa-20140430</ref>
+In 2009, the ISP sold a 30% stake to the Smartcom consortium. The Competition Commission approved the deal, and the company said it would help expand its networks and services. <ref>https://mybroadband.co.za/news/technology/6566-webafrica-plans-own-network.html</ref>
+In October 2011, Tim Wyatt-Gunning became CEO, while Tagg remained the majority shareholder and continued to drive the company's strategy. <ref>https://mybroadband.co.za/news/business/35096-tim-wyatt-gunning-the-new-web-africa-ceo.html</ref>
+By 2012, Webafrica had 128 employees and made about R130 million in annual revenue. <ref> https://mybroadband.co.za/news/business/611280-the-man-who-founded-a-web-hosting-company-at-14-and-helped-build-one-of-south-africas-largest-isps.html</ref>
+In 2013, Webafrica started moving its ADSL traffic from its own network to one run by Internet Solutions. According to Engineering News, this move aimed to lower costs and improve customer support and network reliability. That same year, Webafrica bought the hosting company Gridhost. <ref>https://engineeringnews.co.za/article/web-africa-changes-network-in-cost-efficiency-drive-2013-02-08</ref><ref>https://techcentral.co.za/webafrica-split-two-businesses/198810/</ref>
+In 2014, Webafrica started providing fibre-to-the-home services to residents in Parkhurst, Johannesburg, via the Vumatel network. <ref>https://mybroadband.co.za/news/broadband/113459-web-africa-fibre-to-the-home-prices-revealed.html </ref>
+In 2017, the ISP split its hosting and internet-access services. Hosting customers moved to Gridhost, while internet-access customers stayed with Webafrica. <ref>https://techcentral.co.za/webafrica-split-two-businesses/198810/</ref>
+According to reports, Webafrica was up for sale in 2019, and several internet service providers were mentioned as possible buyers. At the time, the company had not been sold. <ref>https://mybroadband.co.za/news/business/309321-webafrica-for-sale.html </ref><ref>https://www.itweb.co.za/article/sas-fixed-line-mobile-isps-jostle-for-market-share/PmxVEMKX2aDqQY85</ref>
+In June 2020, Webafrica announced that Sean Nourse would become CEO, replacing Wyatt-Gunning on 1 July. Nourse had previously been CEO of Mweb, and Wyatt-Gunning would remain a director and shareholder. <ref> https://mybroadband.co.za/news/business-telecoms/355063-webafrica-appoints-new-ceo-sean-nourse.html </ref>
+In 2022 Webafrica shut down its Cape Town office and went fully remote. The company stated that its Johannesburg office would close the following year. <ref> https://www.itweb.co.za/article/webafrica-closes-cape-town-office-goes-fully-remote/Kjlyr7wBgJzvk6am</ref>  
+In October 2023 the Competition Commission approved the Webafrica purchase of Mweb from Dimension Data with some conditions. <ref> https://techcentral.co.za/webafrica-to-buy-mweb-from-dimension-data/232276/</ref> <ref> https://www.compcom.co.za/wp-content/uploads/2023/10/Statement-on-the-latest-decisions-by-the-Competition-Commission-05-October-2023.pdf</ref>  
+In November 2023, Daily Investor reported that Webafrica and Mweb had reached a combined total of 500,000 homes and businesses. Webafrica CEO Sean Nourse said they plan to reach 1 million customers within three years. <ref>https://dailyinvestor.com/telecommunications/39209/webafrica-and-mweb-reaches-500000-homes-and-businesses-with-plans-to-double-it/ </ref>
+Webafrica and Mweb started combining their operations in 2024, but they still operate as two separate consumer brands. <ref> https://mybroadband.co.za/news/internet/533787-webafrica-and-mweb-merging-operations.html</ref>
+
+
+== Company structure ==
+
+Webafrica owns Mweb as a result of the acquisition. They have combined some of the operations but continue as two separate consumer brands. <ref> https://techcentral.co.za/webafrica-to-buy-mweb-from-dimension-data/232276/</ref><ref>https://mybroadband.co.za/news/internet/533787-webafrica-and-mweb-merging-operations.html</ref>
+
+== See also ==
+
+* [[MWEB|Mweb]]
+* [[Internet in South Africa]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

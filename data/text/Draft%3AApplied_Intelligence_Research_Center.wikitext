@@ -1,0 +1,72 @@
+{{AfC submission|d|ai|u=Nhbadhon.applied.irc|ns=118|decliner=Gurkubondinn|declinets=20261206115639|ts=20261206111552}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help organize the article structure, improve wording, format Wikipedia references, and understand Wikipedia's conflict-of-interest and Articles for Creation guidelines. I reviewed and edited the content myself. The factual information and organizational details were supplied by me. I have disclosed my affiliation with the organization on the draft's talk page.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Nhbadhon.applied.irc|Nazmul Huda Badhon]] ([[User talk:Nhbadhon.applied.irc|talk]]) 11:15, 6 December 2026 (UTC)}}
+
+----
+{{Short description|Independent artificial intelligence research center}}
+{{Draft topics|stem}}
+{{AfC topic|org}}
+
+'''Applied Intelligence Research Center''' ('''AIRC''') is an independent research center based in Dhaka, Bangladesh, focused on artificial intelligence research. Its stated areas of interest include machine learning, deep learning, computer vision, medical artificial intelligence, and computationally efficient AI methods.<ref>{{cite web |title=About AIRC |url=https://applied-research-center.github.io/about.html |access-date=6 December 2026 |website=Applied Intelligence Research Center}}</ref>
+
+{{Infobox organization
+| name = Applied Intelligence Research Center
+| abbreviation = AIRC
+| logo =
+| logo_size = 150px
+| type = Independent research center
+| location = Dhaka, Bangladesh
+| website = https://applied-research-center.github.io/
+}}
+
+== History ==
+
+The Applied Intelligence Research Center was established as an independent research initiative in Bangladesh. The initiative was primarily conceived and initiated by '''Nazmul Huda Badhon''', who later co-founded the center with Sabit Ahamed Preanto and Farrdin Nowshad.<ref>{{cite web
+ |title=About Nazmul Huda Badhon
+ |url=https://nazmulhudabadhon.github.io/
+ |website=Personal website of Nazmul Huda Badhon
+ |access-date=6 December 2026
+}}</ref> The center was established to support scientific exploration and collaborative research in artificial intelligence.
+
+== Organization and leadership ==
+
+AIRC's website identifies three individuals as its founders:
+
+* '''Nazmul Huda Badhon''' – Founder and Research Director ([https://scholar.google.com/citations?user=pIs1mzsAAAAJ Google Scholar])
+* '''Sabit Ahamed Preanto''' – Co-Founder and Director of Operations ([https://scholar.google.com/citations?user=jUqU08EAAAAJ&hl Google Scholar])
+* '''Farrdin Nowshad''' – Co-Founder and Executive Director ([https://scholar.google.com/citations?user=H8PnaqMAAAAJ&hl Google Scholar])
+
+The founders and their designations are listed on the center's official People page.<ref>{{cite web |title=People |url=https://applied-research-center.github.io/team.html |access-date=6 December 2026 |website=Applied Intelligence Research Center}}</ref>
+
+=== Advising panel ===
+
+The center's website lists the following individuals on its advising panel:
+
+* '''Imrus Salehin''' – PhD student at North Carolina Agricultural and Technical State University, United States ([https://scholar.google.com/citations?hl=en&user=bAEVkPUAAAAJ Google Scholar])
+* '''Mehedi Hasan''' – Erasmus Mundus Joint Masters scholar at Aalto University, Finland ([https://scholar.google.com/citations?hl=en&user=zukG_OMAAAAJ Google Scholar])<ref>{{cite web |title=People |url=https://applied-research-center.github.io/team.html |access-date=6 December 2026 |website=Applied Intelligence Research Center}}</ref>
+
+== Research areas ==
+
+AIRC identifies several areas of research in artificial intelligence, including:
+
+* Machine learning
+* Deep learning
+* Computer vision
+* Medical artificial intelligence
+* Efficient artificial intelligence
+* Emerging applications of artificial intelligence
+
+Its stated research interests include learning algorithms, neural network architectures, visual understanding, medical image analysis, healthcare data analysis, and computationally efficient models.<ref>{{cite web |title=About AIRC |url=https://applied-research-center.github.io/about.html |access-date=6 December 2026 |website=Applied Intelligence Research Center}}</ref>
+
+== External links ==
+
+* [https://applied-research-center.github.io/ Official website]
+* [https://www.facebook.com/applied.irc.official Facebook]
+* [https://www.linkedin.com/company/applied-irc-official/ LinkedIn]
+* [https://www.wikidata.org/wiki/Q142394775 Wikidata item (Q142394775)]
+
+== References ==
+
+<references />
+
+{{Draft article}}

@@ -1,0 +1,39 @@
+{{AfC submission|d|ai|u=Ingis8|ns=118|decliner=EaglesFan37|declinets=20261009150555|ts=20261009120856}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to find and check sources, explain Wikipedia formatting and procedures, and verify technical specifications. It also produced an initial draft; I wrote the article myself in the editor, but some sentences in the Products section are based on its suggested wording. All facts were checked against the cited sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Ingis8|Ingis8]] ([[User talk:Ingis8|talk]]) 12:08, 9 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Ingis8|Ingis8]] ([[User talk:Ingis8|talk]]) 10:48, 9 October 2026 (UTC)}}
+
+----
+
+{{Short description|Swiss home automation manufacturer}}
+{{Draft topics|internet-culture|software|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox company
+| name = Atios AG
+| industry = Smart home solutions, Home automation, Building automation, Lighting control
+| founded = June 2020
+| founder = Malte Göller, Janick Zwyssig
+| hq_location_country = Switzerland
+| products = KNX Bridge, SmartCore
+| website = {{URL|atios.ch}}
+}}
+
+'''Atios AG''' is a [[Home automation|smart home]] company. It was founded in June 2020 by Malte Göller and Janick Zwyssig in Switzerland.<ref>{{Cite web |title=Atios AG |url=https://www.zefix.ch/en/search/entity/list/firm/1440297 |access-date=9.10.2026 |website=Zefix – Central Business Name Index |publisher=Federal Office of Justice}}</ref> The company develops devices that connect installations based on the [[KNX]] standard<ref>{{Cite web |title=Manufacturers {{!}} KNX |url=https://www.knx.org/community/manufacturers?page=4 |access-date=2026-10-09 |website=www.knx.org}}</ref> and [[Digital Addressable Lighting Interface|DALI]] (Digital Addressable Lighting Interface) standard to the [[Matter (standard)|Matter]] smart home standard.
+
+== Products ==
+Atios has two products that connects Matter to traditional building automation standards, the KNX Bridge and the SmartCore.
+
+=== KNX Bridge ===
+The Atios KNX Bridge is a [[DIN rail]]-mounted device.<ref>{{Cite web |last=Grün |first=Frank-Oliver |date=2025-03-02 |title=Atios KNX Bridge: Swiss-Made Integration of Matter |url=https://matter-smarthome.de/en/products/atios-knx-bridge-swiss-made-integration-of-matter/ |access-date=2026-10-09 |website=matter-smarthome |language=en-GB}}</ref><ref>{{Cite web |last=Grün |first=Frank-Oliver |date=2025-04-11 |title=Matter for Electricians: An Overview of Pro Solutions |url=https://matter-smarthome.de/en/products/matter-for-electricians-an-overview-of-professional-systems/ |access-date=2026-10-09 |website=matter-smarthome |language=en-GB}}</ref> It works as a Matter bridge, that makes KNX devices controllable from platforms such as [[Apple Home]] and [[Google Home (platform)|Google Home]], and by voice through assistants such as [[Siri]] and [[Amazon Alexa]]. It also works as a KNX IP interface that lets installers program the KNX bus with the ETS software. It is also a DALI gateway that links DALI luminaires to the KNX system.<ref>{{Cite web |title=Manufacturers {{!}} KNX |url=https://www.knx.org/community/manufacturers?page=4 |access-date=2026-10-09 |website=www.knx.org}}</ref><ref>{{Cite web |title=Digital Illumination Interface Alliance |url=https://www.dali-alliance.org/products/11082/atios-knx-bridge |access-date=2026-10-09 |website=www.dali-alliance.org}}</ref> The Atios KNX Bridge received Matter certification from the [[Connectivity Standards Alliance]] in 2023.<ref>{{Cite web |date=2026-10-08 |title=Atios KNX Bridge |url=https://csa-iot.org/csa_product/atios-knx-bridge/ |access-date=2026-10-09 |website=CSA-IOT |language=en-US}}</ref>
+
+=== SmartCore ===
+The Atios SmartCore is a DIN rail-mounted device with 12 inputs and 12 relay outputs for controlling devices such as blinds, door locks and garage doors through Matter-compatible apps. It also works as a [[Digital Addressable Lighting Interface|DALI-2]] controller for 64 luminaires/actuators or 64 DALI sensors/switches<ref>{{Cite web |title=Datasheet {{!}} Atios Documentation |url=https://docs.atios.ch/smartcore/reference/datasheet |access-date=2026-10-09 |website=docs.atios.ch}}</ref><ref>{{Cite web |title=Digital Illumination Interface Alliance |url=https://www.dali-alliance.org/products/11083/atios-smartcore |access-date=2026-10-09 |website=www.dali-alliance.org}}</ref>. The product received Matter certification from the Connectivity Standards Alliance in 2024.<ref>{{Cite web |date=2026-09-19 |title=Atios SmartCore |url=https://csa-iot.org/csa_product/atios-smartcore/ |access-date=2026-10-09 |website=CSA-IOT |language=en-US}}</ref>
+
+== References ==
+
+== External Links ==
+https://atios.ch/<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

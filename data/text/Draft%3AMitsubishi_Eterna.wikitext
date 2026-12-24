@@ -1,0 +1,447 @@
+{{Short description|Motor vehicle}}
+{{Draft topics|business-and-economics|transportation|engineering}}
+{{AfC topic|product}}
+{{AfC submission|||ts=20261107010335|u=Haysnawri10|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Gemini AI to improve my writing, you can check the original in the history.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Haysnawri10|Haysnawri10]] ([[User talk:Haysnawri10|talk]]) 01:03, 7 November 2026 (UTC)}}
+{{AfC submission|t||ts=20261002040032|u=Haysnawri10|ns=118|demo=}}
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox automobile
+| name = Mitsubishi Eterna 
+| image = 1984-1985 Mitsubishi Sigma (GK) GL sedan (2010-12-28) 01.jpg
+| caption = Australian-market Mitsubishi Sigma (GK), similar to the 1981–1983 Eterna Σ
+| manufacturer = [[Mitsubishi Motors]]
+| production = 1978–1996
+| assembly={{ubl |Japan: [[Okazaki, Aichi|Okazaki]] ([[Mitsubishi Motors#Locations|Nagoya Plant]])
+ | Indonesia: [[Tanjung Priok, Jakarta]] ([[Mitsubishi Motors Krama Yudha Indonesia|PT. Krama Yudha Tiga Berlian Motors]], 1986–1988)
+ }}
+| class = {{ubl
+ | [[Compact car]] (1978–1983)
+ | [[Mid-size car]] (1983–1996)
+ }}
+| layout = {{ubl
+ | [[Front-engine, rear-wheel-drive layout|Front-engine, rear-wheel-drive]] (1978–1983)
+ | [[Front-engine, front-wheel-drive layout|Front-engine, front-wheel-drive]] (1983–1996)
+ | [[Front-engine, four-wheel-drive layout|Front-engine, four-wheel-drive]] (1987–1996)
+ }}
+| successor = {{ubl
+ | Sedan:
+ | [[Mitsubishi Carisma]] sedan (temporary)
+ | [[#Aspire|Mitsubishi Aspire]]
+ | Station wagon:
+ | [[Mitsubishi Mirage#C50|Mitsubishi Mirage]]
+ | [[Mitsubishi Magna#TN|Mitsubishi Magna]]
+ | [[Mitsubishi Galant#EA|Mitsubishi Legnum]]
+ }}
+}}
+
+The {{nihongo|'''Mitsubishi Eterna'''|三菱・エテルナ|Mitsubishi Eteruna|lead=yes}} is an automobile manufactured by [[Mitsubishi Motors]] from 1978 to 1996. It was introduced as a twin model to the [[Mitsubishi Galant|Galant]] to coincide with the establishment of Mitsubishi's new ''Car Plaza'' dealership network in Japan.<ref>{{cite web|url=https://www.youtube.com/watch?v=ga7-G6jE-QE|title=1978 Mitsubishi Car Plaza TV commercial|publisher=Mitsubishi Motors|date=1978|language=Japanese|via=YouTube}}</ref>
+
+The first three generations of the Eterna were essentially rebadged versions of the Galant featuring minimal cosmetic differences. However, this approach shifted with the fourth generation, when Mitsubishi began developing the Eterna with distinct body shells.
+
+Although primarily intended for the [[Japanese domestic market]], the Eterna nameplate was also used in [[Indonesia]] and [[New Zealand]]. Internationally, several generations of the Eterna were sold under different badges, including the Galant, the [[Mitsubishi Sigma|Sigma]], and the [[Proton Perdana (first generation)|Proton Perdana]].
+
+{{clear}}
+
+== <span class="anchor" id="1978"></span><span class="anchor" id="1st"></span><span class="anchor" id="first"></span><span class="anchor" id="A120"></span><span class="anchor" id="A130"></span> First generation (A120/A130; 1978)==
+{{Infobox automobile
+| name = Mitsubishi Galant Σ Eterna 
+| image = Mitsubishi Galant 1976 - 1980 TF.jpg
+| caption = Mitsubishi Galant Σ Eterna
+| model_code = {{ubl | A120 | A130 }}
+| aka = {{ubl
+ | [[Mitsubishi Galant#A120|Mitsubishi Galant Σ]]
+ | [[Mitsubishi Express]] (station wagon)
+ | [[Mitsubishi Sigma]]
+ | Colt Galant
+ | Colt Sigma
+ | Chrysler Galant Σ
+ | [[Chrysler Sigma]]
+ | [[Dodge Colt]] (station wagon)
+ | Dodge Galant Σ
+ }}
+| production = 1978–1980
+| body_style = {{ubl
+ | 4-door [[sedan (automobile)|sedan]]
+ | 5-door [[station wagon]]
+ }}
+| class = [[Compact car]]
+| layout = [[Front-engine, rear-wheel-drive layout|Front-engine, rear-wheel-drive]]
+| related = [[Mitsubishi Galant Lambda|Mitsubishi Galant Λ Eterna]]
+| engine = {{ubl
+ | '''[[Petrol engine|Petrol]]''':
+ | 1.6 L [[Mitsubishi Saturn engine#4G32|G32B]] [[inline-four engine|I4]] (A121V/A131A)
+ | 2.0 L [[Mitsubishi Astron engine#4G52|G52B]] I4 (A123V/A133A)
+}}
+| transmission = {{ubl
+ | 3-speed [[automatic transmission|automatic]]
+ | 4-speed [[manual transmission|manual]]
+ | 5-speed manual
+ }} 
+| wheelbase = {{cvt|2515|mm|in|abbr=on|1}}
+| length = {{ubl
+ | {{cvt|4380-4390|mm|in|abbr=on|1}} (sedan)
+ | {{cvt|4420-4430|mm|in|abbr=on|1}} (van)
+ }}
+| width = {{cvt|1655-1670|mm|in|abbr=on|1}}
+| height = {{ubl
+ | {{cvt|1360|mm|in|abbr=on|1}} (sedan)
+ | {{cvt|1385-1395|mm|in|abbr=on|1}} (van)
+ }}
+| weight = {{ubl
+ | {{cvt|985-1095|kg|lb|abbr=on|0}} (sedan)
+ | {{cvt|1075-1145|kg|lb|abbr=on|0}} (van)
+ }}
+}}
+
+[[File:Mitsubishi Galant 1.6 GL 1979 (33343178140).jpg|thumb|left|Rear view of Galant Σ Eterna sedan]]
+
+Together with the [[Mitsubishi Mirage#1978|Mirage]] [[subcompact]] [[hatchback]], the Galant [[Σ]] (Sigma) Eterna was introduced in March 1978 as part of the initial lineup for Mitsubishi's newly established Car Plaza dealership network. Based on the updated 1977 Galant—which adopted the new A130 model code due to emissions compliance improvements—the Eterna was powered by 1.6- and 2.0-litre engines featuring [[Mitsubishi MCA|MCA-Jet]] emission control technology. To differentiate the Eterna from the Galant, it was equipped with large square headlamps and unique taillights.<ref>{{cite web|url=https://www.youtube.com/watch?v=Ys9lhWhDFlI|title=Galant Σ Eterna (1978)|language=Japanese|type=brochure|publisher=Mitsubishi Motors|via=YouTube|date=March 1978}}</ref> This Eterna styling was later exported as the facelifted version of the Galant in select European and South American markets,<ref>{{cite web|url=https://scontent.fcgk28-1.fna.fbcdn.net/v/t39.30808-6/490872262_10084116098285819_4298549688971572080_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1333&ctp=s2048x1333&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_eui2=AeG4INk1mObKKfk1WL4ebRaxqhQEyRwwA4-qFATJHDADjxyboMUYczApx3UtEo4U6ATg8BKqcNv6lISWjJ7u1T2C&_nc_ohc=60T_jzZF_S8Q7kNvwE9a3Mm&_nc_oc=Adojn9plWVCAieKvyPXB2HV9_BQYo_0J44k_qR5qMUDiqWmnEjr0Bi0Eb8uvMjZKQL8&_nc_zt=23&_nc_ht=scontent.fcgk28-1.fna&_nc_gid=8YpyrV8j693Bq-9kGcTsMQ&_nc_ss=7b2a8&oh=00_AQQ5k5kednu1q8_tirmbc02fQ_Ly0oRvhYNeIYdyF2qn2Q&oe=6AF8BB6D|title=Στα 1600 κυβικά, η λογική σας οδηγεί στο –GALANT Σ|type=flyer|language=Greek|publisher=Fairway Motor Enterprises Ltd. (Cyprus)|date=1979|via=Facebook|archive-url=https://web.archive.org/web/20261110090723/https://scontent.fcgk28-1.fna.fbcdn.net/v/t39.30808-6/490872262_10084116098285819_4298549688971572080_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x1333&ctp=s2048x1333&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_eui2=AeG4INk1mObKKfk1WL4ebRaxqhQEyRwwA4-qFATJHDADjxyboMUYczApx3UtEo4U6ATg8BKqcNv6lISWjJ7u1T2C&_nc_ohc=60T_jzZF_S8Q7kNvwE9a3Mm&_nc_oc=Adojn9plWVCAieKvyPXB2HV9_BQYo_0J44k_qR5qMUDiqWmnEjr0Bi0Eb8uvMjZKQL8&_nc_zt=23&_nc_ht=scontent.fcgk28-1.fna&_nc_gid=8YpyrV8j693Bq-9kGcTsMQ&_nc_ss=7b2a8&oh=00_AQQ5k5kednu1q8_tirmbc02fQ_Ly0oRvhYNeIYdyF2qn2Q&oe=6AF8BB6D|archive-date=10 November 2026}}</ref><ref>{{cite web|url=https://scontent.fcgk28-1.fna.fbcdn.net/v/t39.30808-6/749923895_10165290427653554_7130056817602194020_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s2048x2048&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_eui2=AeHSUCtZJgewrx_1uyNnmqb890V4ExCnHTH3RXgTEKcdMRL3tUEwoyzf6_nCHMgqqyYJIS01yC0eR6IKrVp9JPti&_nc_ohc=OddleyIzzv0Q7kNvwGjCvfh&_nc_oc=AdrhtVYMnnu5S417mLYr1d7-qbf_S-q2lSKR68NFtX4HmKeB-S11QFOcZUErAUoSCXE&_nc_zt=23&_nc_ht=scontent.fcgk28-1.fna&_nc_gid=Akm0m3oBFWRL1TFLYtEm5A&_nc_ss=7b2a8&oh=00_AQTpetUPc9K0r7PQHy31Kir1ozgHCLoLqVX97e2GK71iFA&oe=6AF89DD6|title=¡El automovil que ud. necesita¡ El de mejor precio en su categoria|type=flyer|language=Spanish|publisher=Chiricana de Automovil S.A. (Panama)|date=4 June 1979|via=Facebook|archive-url=https://web.archive.org/web/20261110090917/https://scontent.fcgk28-1.fna.fbcdn.net/v/t39.30808-6/749923895_10165290427653554_7130056817602194020_n.jpg?stp=dst-jpg_tt6&cstp=mx2048x2048&ctp=s2048x2048&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa7b47&_nc_eui2=AeHSUCtZJgewrx_1uyNnmqb890V4ExCnHTH3RXgTEKcdMRL3tUEwoyzf6_nCHMgqqyYJIS01yC0eR6IKrVp9JPti&_nc_ohc=OddleyIzzv0Q7kNvwGjCvfh&_nc_oc=AdrhtVYMnnu5S417mLYr1d7-qbf_S-q2lSKR68NFtX4HmKeB-S11QFOcZUErAUoSCXE&_nc_zt=23&_nc_ht=scontent.fcgk28-1.fna&_nc_gid=Akm0m3oBFWRL1TFLYtEm5A&_nc_ss=7b2a8&oh=00_AQTpetUPc9K0r7PQHy31Kir1ozgHCLoLqVX97e2GK71iFA&oe=6AF89DD6|archive-date=10 November 2026}}</ref> whereas the Japanese-market Galant did not receive its own facelift until February 1979 with twin square headlamps. The interior colour schemes also differed between equivalent trim levels of the two vehicles. The Eterna shared four trim levels with the Galant—namely the GL, SL-Super, GSL, and GSL-Super—while the Galant offered three additional trims: the L, SL, and Super Saloon. A hardtop coupé variant, designated the [[Mitsubishi Galant Lambda|Galant Λ (Lambda) Eterna]], was also available.
+
+In May 1979, a [[station wagon]] version (marketed as "Estate-Van", mainly for commercial use) was added to the lineup, retaining the older A120 model code and engine specifications due to less stringent emissions standards for commercial vehicles. Uniquely, it retained a [[suspension link|four-link]] rear suspension setup, unlike typical Japanese station wagons of the era that utilized [[leaf spring]]s for commercial van variants.<ref>{{cite web|url=https://auctions.yahoo.co.jp/jp/auction/l1132169572|title=Galant Σ Eterna Estate-Van|type=brochure|language=Japanese|publisher=Mitsubishi Motors|website=auctions.yahoo.co.jp|date=May 1979|archive-url=https://web.archive.org/web/20261006060338/https://auctions.yahoo.co.jp/jp/auction/l1132169572|archive-date=6 October 2026}}</ref> It was offered in two trim levels, GL and Super Estate, which were shared with the Galant, although the entry-level L trim was omitted for the Eterna. As with the sedan, the interior colour schemes were distinct to the Eterna.
+
+{{clear}}
+
+== <span class="anchor" id="1980"></span><span class="anchor" id="2nd"></span><span class="anchor" id="second"></span><span class="anchor" id="A160"></span> Second generation (A120/A160; 1980)==
+{{Infobox automobile
+| name = Mitsubishi Eterna Σ
+| image = 1981 Mitsubishi Eterna Σ 2000 Turbo.jpg
+| caption = 1980–1981 Mitsubishi Eterna Σ sedan 
+| model_code = {{ubl | A120 | A160 }}
+| aka = {{ubl
+ | [[Mitsubishi Galant#A160|Mitsubishi Galant Σ]]
+ | [[Mitsubishi Sigma]]
+ | [[Lonsdale (car)|Lonsdale YD]]
+ }}
+| production = 1980–1985
+| class = [[Compact car]]
+| layout = [[Front-engine, rear-wheel-drive layout|Front-engine, rear-wheel-drive]]
+| related = [[Mitsubishi Galant Lambda|Mitsubishi Eterna Λ]]
+| body_style = {{ubl
+ | 4-door [[sedan (automobile)|sedan]]
+ | 5-door [[station wagon]]
+ }}
+| engine = {{ubl
+ | '''[[Petrol engine|Petrol]]''':
+ | 1.6 L [[Mitsubishi Saturn engine#4G32|4G32/G32B]] [[Inline-four engine|I4]] (A121V/A161A/A161V)
+ | 1.8 L [[Mitsubishi Sirius engine#G62B|G62B]] I4 (A162A)
+ | 1.8 L [[Mitsubishi Sirius engine#G62B|G62B]] [[turbo]] I4 (A162A)
+ | 2.0 L [[Mitsubishi Sirius engine#4G63|4G63/G63B]] I4 (A163A/A168V)
+ | 2.0 L [[Mitsubishi Sirius engine#4G63|G63B]] turbo I4 (A163A/A164A)
+ | '''[[Diesel engine|Diesel]]''':
+ | 2.3 L [[Mitsubishi Astron engine#4D55|4D55]] I4 (A167A)
+ | 2.3 L [[Mitsubishi Astron engine#4D55|4D55]] [[turbodiesel]] I4 (A167A)
+ }}
+| transmission = {{ubl 
+ | 4-speed [[manual transmission|manual]]
+ | 5-speed manual 
+ | 3-speed [[automatic transmission|automatic]]
+ }}
+| wheelbase = {{ubl
+ | {{cvt|2515|mm|in|1|abbr=on}} (station wagon)
+ | {{cvt|2530|mm|in|1|abbr=on}} (sedan)
+ }}
+| length = {{ubl
+ | {{cvt|4420–4465|mm|in|1|abbr=on}} (station wagon)
+ | {{cvt|4480-4570|mm|in|1|abbr=on}} (sedan)
+ }}
+| width = {{ubl
+ | {{cvt|1655-1670|mm|in|1|abbr=on}} (station wagon)
+ | {{cvt|1670-1680|mm|in|1|abbr=on}} (sedan)
+ }}
+| height = {{ubl
+ | {{cvt|1370|mm|in|1|abbr=on}} (sedan)
+ | {{cvt|1385–1400|mm|in|1|abbr=on}} (station wagon)
+ }}
+| weight = {{ubl
+ | {{cvt|1005-1205|kg|lb|0|abbr=on}} (sedan)
+ | {{cvt|1080-1150|kg|lb|0|abbr=on}} (station wagon)
+ }}
+}}
+
+[[File:Galant A160 Kombi Vorfacelift.jpg|thumb|left|An early model of the export-market Mitsubishi Galant station wagon, same as the 1980-1981 Eterna Σ Estate-Van.]]
+
+The second-generation Eterna Σ was introduced in May 1980, dropping the "Galant" prefix from its name.<ref name="carhistory">{{cite web|url=https://www.mitsubishi-motors.com/en/company/history/car/|title=Car History|publisher=Mitsubishi Motors}}</ref> Only the 1.6-litre  [[Mitsubishi Saturn engine#4G32|Saturn G32B]] engine was carried over from the preceding generation. New additions to the lineup included 1.8- and 2.0-litre  [[Mitsubishi Sirius engine|Sirius G62B and G63B]] petrol engines, as well as 2.3-litre [[Mitsubishi Astron engine#4D55|Astron 4D55]] [[naturally aspirated]] and [[turbocharged]] [[diesel engine]]s. The single-point fuel-injected 2.0-liter petrol engine and the [[turbodiesel]] engine were Mitsubishi's first [[fuel-injected]] and [[turbocharged]] engines in its production history, respectively. For the range-topping 2.0-litre Royal trim and all diesel variants, Mitsubishi offered a unique [[fluid coupling]]-type five-speed manual transmission that included a "Park" (P) position, which engaged a [[parking pawl]] similar to an [[automatic transmission]]. An [[independent rear suspension]] was standard on the Royal and GSR trims, both of which were visually distinguished by a longer front bumper (the Super Saloon trim also featured the same bumper, although it retained the standard four-link rear suspension).<ref>{{cite web|url=https://www.youtube.com/watch?v=zl9Se9nuE9U&pp=0gcJCY8Co7VqN5tD|title=Eterna Σ 1600 1800 2000 2300D|type=brochure|language=Japanese|publisher=Mitsubishi Motors|via=YouTube|date=May 1980}}</ref> Additional technological enhancements introduced with this generation included rear [[disc brake]]s, [[cruise control]], an ETACS [[body control module]], and the VELNAS [[trip computer]] system—which featured the first instantaneous fuel consumption readout offered on a Japanese automobile.<ref name="carhistory"/>
+
+The station wagon variant continued to use the previous-generation platform, retaining the original wheelbase, body shell, interior, and a front-end design similar to the facelifted 1979 Galant Σ. Engine choices were restricted to commercial-specification 1.6- and 2.0-litre petrol engines, which offered higher power output due to more lenient emission controls for commercial vehicles; uniquely, the 1.6-litre model retained the older A120 model code.<ref>{{cite web|url=http://makan.sblo.jp/s/article/190925535.html|title=Eterna Σ Estate-Van|language=Japanese|type=brochure|publisher=Mitsubishi Motors|website=makan.sblo.jp|date=September 1980}}</ref>
+
+In November 1980, a 2.0-litre [[turbocharged]] G63B engine with single-point fuel injection was added to the lineup for the GSR and GT trims, while the naturally aspirated fuel-injected G63B engine was reassigned to the luxury-oriented Royal trim.<ref>{{cite web|url=https://www.youtube.com/watch?v=qqJpDEz9oQY&pp=0gcJCY8Co7VqN5tD|title=Eterna Σ 2000 GSR-GT Turbo|publisher=Mitsubishi Motors|language=Japanese|date=November 1980|via=YouTube}}</ref><ref name="April81">{{cite web|url=https://paypayfleamarket.yahoo.co.jp/item/z39877562|title=Eterna Σ 1600-1800-2000-2300|language=Japanese|publisher=Mitsubishi Motors|website=paypayfleamarket.yahoo.co.jp|type=brochure|date=April 1981|archive-url=https://web.archive.org/web/20261022083637/https://paypayfleamarket.yahoo.co.jp/item/z39877562|archive-date=22 October 2026}}</ref> Simultaneously, the older naturally aspirated GSR and GT trims were discontinued. Independent rear suspension was standard across all turbocharged models. In April 1981, a three-speed automatic transmission was made available for the GSR Turbo, and the naturally aspirated diesel engine was dropped from the range.<ref name="April81"/>
+
+The Eterna Σ underwent a facelift in October 1981, receiving a redesigned grille, smoked taillights (now shared with the Galant), and the relocation of the rear license plate to the bumper, while the extended front bumpers were replaced with small bumper extensions. Model revisions included rebadging the GT Turbo as the GE Turbo and introducing the SX Turbo—a third 2.0-litre turbocharged trim level that substituted the independent rear suspension with a four-link setup.<ref name="October8182">{{cite web|url=https://minkara.carview.co.jp/smart/userid/3041160/blog/47760080/|title=October 1981 and 1982 Mitsubishi Eterna Σ brochures|type=brochure|language=Japanese|publisher=Mitsubishi Motors|website=minkara.careview.co.jp}}</ref> Additional equipment updates for this facelift included a standard engine [[oil cooler]], a four-spoke steering wheel, and a digital speedometer for the GSR Turbo. The station wagon also received a facelift with a new front fascia almost matching the Galant Σ Estate-Van, updated interior trim matching the sedan, and a model code change for the 1.6-litre variant from A121V to A161V.<ref>{{cite web|url=https://www.youtube.com/watch?v=4riynlz_y4g|title=Eterna Σ Estate-Van|type=brochure|publisher=Mitsubishi Motors|via=YouTube|date=October 1982}}</ref> In October 1982, the 2.0-litre SX Turbo was replaced by the Super Saloon Turbo, which was powered by a newly developed 1.8-litre turbocharged G62B engine.<ref name="October8182"/> The sedan was discontinued in 1983, while the station wagon continued at least until the early 1985 when the smaller [[Mitsubishi Mirage#C10|Mirage]] was added to the Car Plaza dealership.
+
+{{Multiple image | align = left | direction = horizontal | width = 250
+| image1 = 1984 Mitsubishi Sigma (GK) Satellite sedan (2008-11-16) 01.jpg
+| image2 = 1984-1985 Mitsubishi Sigma (GK) GL sedan (2010-12-28) 02.jpg
+| footer = Australian-market Mitsubishi Sigma (GK), almost identical to the 1981–1983 Eterna Σ.
+}}
+
+{{clear}}
+
+== <span class="anchor" id="1983"></span><span class="anchor" id="3rd"></span><span class="anchor" id="third"></span><span class="anchor" id="E10"></span> Third generation (E10; 1983)==
+{{Infobox automobile
+| name = Mitsubishi Eterna Σ
+| image = 1988 Mitsubishi Eterna (Japan).jpg
+| caption = 1987–1989 Mitsubishi Eterna Σ EXE
+| model_code = E10
+| aka = {{ubl
+ | [[Mitsubishi Galant]]
+ | [[Mitsubishi Sapporo]] (hardtop)
+ | [[Mitsubishi Sigma]] (New Zealand/US)
+ | [[Mitsubishi V3000]] (New Zealand)
+ }}
+| production = 1983–1990
+| class = [[Mid-size car]]
+| body_style = {{ubl
+ | 4-door [[sedan (automobile)|sedan]]
+ | 4-door [[hardtop]] sedan
+ }}
+| related = [[Mitsubishi Magna#TM|Mitsubishi Magna]]
+| layout = [[Front-engine, front-wheel-drive layout|Front-engine, front-wheel-drive]]
+| engine = {{ubl
+ |'''[[Petrol engine|Petrol]]''':
+ | 1.8 L [[Mitsubishi Saturn engine#4G37|G37B]] [[inline-four engine|I4]] (E12A, sedan only)
+ | 1.8 L [[Mitsubishi Sirius engine#G62B|G62B]] I4 (E13A)
+ | 1.8 L [[Mitsubishi Sirius engine#G62B|G62B]] [[turbo]] I4 (E13A, sedan only)
+ | 2.0 L [[Mitsubishi Sirius engine#G63B|4G63/G63B]] I4 (E15A)
+ | 2.0 L [[Mitsubishi Sirius engine#G63B|G63B]] turbo I4 (E15A)
+ | 2.4 L [[Mitsubishi Sirius engine#4G64|4G64]] I4 (E16A, hardtop only)
+ | 2.0 L [[Mitsubishi 6G7 engine#6G71|6G71]] [[V6 engine|V6]] (E17A)
+ | 3.0 L [[Mitsubishi 6G7 engine#6G72|6G72]] V6 (E18A, hardtop only)
+ | '''[[Diesel engine|Diesel]]''':
+ | 1.8 L [[Mitsubishi Sirius engine#4D65|4D65]] [[turbodiesel]] I4 (E14A, sedan only)
+ }}
+| transmission = {{ubl
+ | 4x2-speed [[Mitsubishi Super Shift transmission|Super Shift]] [[manual transmission|manual]]
+ | 5-speed manual
+ | 3-speed [[automatic transmission|automatic]]
+ | 4-speed automatic
+ }}
+| wheelbase = {{cvt|2600|mm|in|abbr=on|1}}
+| length = {{ubl
+ | {{cvt|4560-4660|mm|in|abbr=on|1}} (sedan)
+ | {{cvt|4660-4725|mm|in|abbr=on|1}} (hardtop)
+ }}
+| width = {{cvt|1695|mm|in|abbr=on|1}}
+| height = {{ubl
+ | {{cvt|1375|mm|in|abbr=on|1}} (hardtop)
+ | {{cvt|1385|mm|in|abbr=on|1}} (sedan)
+ }}
+| weight = {{ubl
+ | {{cvt|1005-1270|kg|lb|abbr=on|0}} (sedan)
+ | {{cvt|1125-1330|kg|lb|abbr=on|0}} (hardtop)
+ }}
+}}
+
+[[File:Mitsubishi Galant GLS 01.jpg|thumb|left|Export-market Mitsubishi Galant, based on the styling of the 1983–1986 Eterna Σ.]]
+
+Introduced in September 1983, the third-generation Eterna Σ represented a radical shift from its predecessors by adopting a [[front-wheel-drive]] layout, aligning with prevailing automotive industry trends of the era. This generation became the most widely recognized version of the Eterna internationally, as it was exported under the Galant nameplate, whereas the real Galant Σ was sold exclusively in Japan.<!--Possibly in Thailand as well [https://commons.wikimedia.org/wiki/File:1984-1985_Mitsubishi_Galant_Sigma_(E10)_Super_Saloon_Sedan_(24-03-2018)_07.jpg]--> The two models were visually distinguished primarily by their front grille designs.
+
+A station wagon body style was no longer offered for this generation, and the duty was replaced by the smaller [[Mitsubishi Mirage#C50|Mirage]]. However, [[Mitsubishi Motors Australia]] developed a station wagon based on the [[Mitsubishi Magna#first|Magna]] sedan (a widened version of this generation Eterna/Galant Σ), which was subsequently exported to Japan starting in 1988.<ref name="AFR88">{{cite web|url=https://www.afr.com/politics/thriving-mitsubishi-to-lift-output-jobs-19880905-k30vv|title=Thriving Mitsubishi to Lift Output, Jobs|author=Michael Lynch|date=5 September 1988|publisher=[[Australian Financial Review]]}}</ref><ref>{{cite web|url=https://library.satox.info/198911-%E3%83%9E%E3%82%B0%E3%83%8A%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%AF%E3%82%B4%E3%83%B32600/|title=Big Station Wagon From Mitsubishi Motors Australia – Magna Station Wagon 2600|type=brochure|language=Japanese|publisher=Mitsubishi Motors|date=November 1989|website=library.satox.info}}</ref>
+
+At launch, the Eterna was powered by 1.8- and 2.0-litre petrol engines. Naturally aspirated models were equipped with a [[feedback carburetor|feedback carburettor]], while [[turbocharged]] variants retained [[single-point fuel injection]]. Unlike the Galant, the 1.6-litre G32B petrol engine and the 1.8-litre G37B [[Autogas|LPG]] engine were not offered on the Eterna. A "[[Mitsubishi Super Shift transmission|Super Shift]]" 4x2 dual-range manual transmission was available on models powered by the 1.8-litre engine. Due to the shift to a front-wheel-drive platform, the rear suspension was changed to a [[suspension link|3-link]] [[dead axle]] (replacing the previous four-link setup). To compensate for the loss of an [[independent rear suspension]], the range-topping Royal trim was fitted with a [[Active suspension|semi-active electronically controlled suspension]]. The steering mechanism was upgraded to a [[rack-and-pinion]] system paired with [[power steering#Electro-hydraulic systems|electronically controlled power steering]], while an electronically controlled engine mount was also standard equipment on the Royal trim. Rear [[parking sensor]]s were offered on select higher-tier trim levels.<ref>{{cite web|url=https://www.youtube.com/watch?v=bK3JG9fbFt0&pp=iggCQAE%3D|title=Eterna Σ|type=brochure|language =Japanese|publisher=Mitsubishi Motors|via=YouTube|date=September 1983}}</ref>
+
+Several updates were introduced in June 1984, highlighted by the addition of a 2.0-litre [[intercooled]] turbocharged engine featuring the "Sirius DASH 3x2" system—an advanced iteration of the G63B turbo engine capable of switching between 8-valve and 12-valve operation—producing {{cvt|200|PS|kW hp|0|abbr=on}} ({{cvt|170|PS|kW hp|0|abbr=on}} net). A 1.8-litre [[turbodiesel]] engine was also added, alongside extended bumpers (sourced from the US- and [[Gulf Cooperation Council|GCC]]-market Galant) fitted to high-performance (Super Exceed and GSR-X) and luxury (Royal and Super Saloon Extra) 2.0-litre models. The Super Shift manual, three-speed automatic transmissions, rear parking sensors were discontinued at this time.<ref>{{cite url|url=https://minkara.carview.co.jp/smart/userid/3041160/blog/47864172/|title=Eterna Σ (Sirius DASH 3x2)|type=brochure|language=Japanese|publisher=Mitsubishi Motors|website=minkara.carview.co.jp|date=June 1984}}</ref> A minor facelift followed in October 1984 for luxury models, introducing an upright chrome grille to visually distinguish them from performance-oriented variants. The {{cvt|145|PS|kW hp|0|abbr=on}} 2.0-litre turbocharged GSR-X trim was renamed Exceed, while the 1.8-litre turbocharged Super Touring received standard front and boot spoilers (which remained optional on other trims).<ref name="Eterna1084">{{cite web|url=https://www.facebook.com/groups/242658989258452/posts/2550960375094957/|title=Eterna Σ|type=brochure|language=Japanese|publisher=Mitsubishi Motors|via=Facebook|date=October 1984}}</ref> Additionally, a four-door pillared [[hardtop]] sedan variant was introduced as the successor to the [[Mitsubishi Galant Lambda|Eterna Λ]] [[coupé]], powered exclusively by the regular sedan's 2.0-litre engine lineup.<ref>{{cite document|title=トップを知った男のハードトップ。 エテルナ Σ 2000 ハードトップ|type=brochure|language=Japanese|publisher=Mitsubishi Motors|date=October 1984}}</ref>
+
+{{Multiple image | align = left | direction = vertical | width = 250
+| image1 = 1987 Mitsubishi Sigma Super Touring, front right.jpg
+| image2 = 1989 Mitsubishi V3000.jpg
+| caption2 = New Zealand-market Mitsubishi Sigma (top) and V3000 (bottom), similar to the 1986 facelifted regular and luxury Eterna Σ models.
+}}
+
+A second facelift for the standard sedan arrived in January 1986, featuring redesigned grilles, updated taillights, a more prominent rear bumper (with the license plate relocated to the boot lid), larger [[side mirror]]s (with power-folding feature for higher trims), and the removal of the electronically controlled suspension and engine mounts. Engine offerings were overhauled: all turbocharged petrol engines below the DASH 3x2, as well as the naturally aspirated 2.0-litre G63B engine, were dropped. They were replaced by "Cyclone" series engines—an updated version of [[Mitsubishi MCA|MCA-JET]] technology with redesigned intake ports that eliminated the need for a separate jet valve to generate swirl—including the naturally aspirated 1.8-litre G62B and a 2.0-litre [[Mitsubishi 6G7 engine#6G71|6G71]] [[V6 engine]], both with [[fuel injection#multi-point|multi-point fuel-injected]].<ref>{{cite web|url=https://www.youtube.com/watch?v=qKJkRXLY82I|title=Eterna Σ|type=brochure|language=Japanese|date=October 1986|publisher=Mitsubishi Motors|via=YouTube}}</ref><!--The real January 86 Eterna Σ update brochure, pretty much the same (https://www.facebook.com/groups/242658989258452/posts/1205647609626247/)--> The hardtop lineup was updated simultaneously; however, the entry-level 2.0-litre turbocharged engine was retained, while the naturally aspirated version was upgraded with multi-point fuel injection.<ref>{{cite web|url=https://www.youtube.com/watch?v=Yi4l96MKfH8|title=Eterna Σ Hardtop – V series & C series|type=brochure|language=Japanese|publisher=Mitsubishi Motors|via=YouTube|date=January 1986}}</ref> The hardtop received its own facelift in October 1986, gaining a new grille, updated taillights, a new V6 engine from the regular sedan (except the DASH 3x2), and an optional [[anti-lock braking system]] (ABS) for the DASH 3x2-powered VR Extra trim.<ref>{{cite web|url=https://www.youtube.com/watch?v=rffKqqPeZ9k|title=Eterna Σ Hardtop – Misty Cruising|type=brochure|language=Japanese|publisher=Mitsubishi Motors|via=YouTube|date=October 1986}}</ref>
+
+In May 1987, 1.8-litre models were designated under the EXE series and repositioned as entry-level offerings, while 2.0-litre models were consolidated into the higher-end Exceed series; the turbodiesel engine was discontinued.<ref>{{cite web|url=https://aucview.aucfan.com/yahoo/r1036247906/|title=Eterna Σ EXE [igzé]|type=brochure|language=Japanese|publisher=Mitsubishi Motors|website=aucview.aucfan.com|date=May 1987|archive-url=https://web.archive.org/web/20261018092037/https://aucview.aucfan.com/yahoo/r1036247906/|archive-date=18 October 2026}}</ref> The EXE series received a unique facelift in October 1987 featuring quad [[Parabolic aluminized reflector#Automotive headlamps|sealed-beam headlamps]] and a grille sourced from the US- and GCC-market Galant to further differentiate it from the rest of the lineup.<ref>{{cite web|url=https://ameblo.jp/jibikenn/entry-12488351670.html|title=Eterna Σ 1800 EXE 1800 Touring EXE 1800 LX Saloon Extra|type=brochure|language=Japanese|publisher=Mitsubishi Motors|website=ambeblo.jp|date=April 1988}}</ref>
+
+The hardtop lineup received revised engine options in January 1988, gaining a 1.8-litre G62B multi-point fuel-injected engine for the base CE trim, while the CX and VX trims powered by the lower-output G63B turbocharged engine were discontinued, leaving only the V6 and DASH 3x2 engines.<ref>{{cite document|title=Eterna Σ Hardtop & Sedan|type=brochure|language=Japanese|publisher=Mitsubishi Motors|date=January 1988}}</ref> This update coincided with the launch of the next-generation Eterna [[liftback]] in October 1988 (the Galant sedan having debuted a year earlier), which was sold alongside the existing EXE, Exceed, and hardtop models.
+
+The final update arrived in May 1989 with the introduction of the "[[Vehicle size class#Japan|3-number]]" class Duke hardtop—the Japanese domestic market version of the longer, 3.0-litre [[Mitsubishi 6G7 engine#6G72|6G72]] V6-powered US-market Sigma hardtop.<ref>{{cite web|url=http://purewater1.blog98.fc2.com/blog-entry-79.html|title=Car Plaza Line Up|type=brochure|language=Japanese|publisher=Mitsubishi Motors|website=purewater1.blog98.fc2.com|date=October 1989}}</ref> The Duke was launched following the April 1989 Japanese automobile tax reform, which reduced annual taxes on 3-number class vehicles and allowed Mitsubishi to offer an executive-tier hardtop model. The EXE sedan was discontinued in October 1989 with the launch of the Eterna SAVA sedan, while the hardtop and Exceed sedan were ultimately succeeded by the [[Mitsubishi Diamante#first|Diamante and Sigma]] lines in 1990.
+
+=== Outside Japan ===
+The Eterna was also sold and produced in Indonesia between 1986 and 1988, marketed as a facelifted version of the earlier Galant II. The Eterna name was chosen as a fresh start after the disappointing sales of the Galant II, upgrading the car with luxury-oriented updates over the basic Galant II—such as an upright chrome grille, red interior, electric side mirror, 14-inch alloy wheels, a bigger 2.0-litre 4G63 engine, and other enhancements—to justify the ''dua tingkat diatas Galant II'' (two tiers above the Galant II) marketing slogan.<ref>{{cite web|url=https://www.mobilmotorlama.com/2017/03/mitsubishi-galant-ii-eterna-super-exceed.html|title=Mitsubishi Galant II & Eterna Super Exceed|author=Charis Alfan|language=Indonesian|website=www.mobilmotorlama.com|date=4 March 2017}}</ref><ref>{{cite web|url=https://www.facebook.com/iklanjadul/photos/mitsubishi-eterna-1986/1490683022516701/|title=Mitsubishi Eterna 2000cc Super Exceed – Dua tingkat diatas Galant II|type=flyer|language=Indonesian|date=1986|publisher=PT Krama Yudha Tiga Berlian Motos|via=Facebook}}</ref>
+
+New Zealand also received an Eterna hardtop with a 2.4-litre 4G64 engine between 1986 and 1988, but it was actually a Galant hardtop (Sapporo in Europe) badged as Eterna.<ref>{{cite web|url=https://scontent.fcgk28-1.fna.fbcdn.net/v/t39.30808-6/629972210_4714991108727903_536014881571263685_n.jpg?stp=dst-jpg_tt6&cstp=mx709x945&ctp=s709x945&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=bd9a62&_nc_eui2=AeEfUgFYx4voLf4t3FObUBJhPlP1rkV3-Vc-U_WuRXf5V0BjA26MtwCpe10UMH8Kh1iRgFyPaAlZc75dnnspy-A4&_nc_ohc=TWy0eyRmHHwQ7kNvwGRktBA&_nc_oc=AdqsPFRafD_tjsmjMGuytq5ATXETfS2XMEHcGhJm60txdBn83dtOTJO6_k9KyvrqepY&_nc_zt=23&_nc_ht=scontent.fcgk28-1.fna&_nc_gid=VnjgrBclruH7j4UDNS64jA&_nc_ss=7b2a8&oh=00_AQStCUxcj8GBVQpVCG_Wiq9GOpKv5w8Boq0zFriJAzcZ0w&oe=6AEE23D9|title=New Zealand new Mitsubishi Eterna CS 2.4 hardtop|type=magazine|archive-url=https://web.archive.org/web/20261102073436/https://scontent.fcgk28-1.fna.fbcdn.net/v/t39.30808-6/629972210_4714991108727903_536014881571263685_n.jpg?stp=dst-jpg_tt6&cstp=mx709x945&ctp=s709x945&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=bd9a62&_nc_eui2=AeEfUgFYx4voLf4t3FObUBJhPlP1rkV3-Vc-U_WuRXf5V0BjA26MtwCpe10UMH8Kh1iRgFyPaAlZc75dnnspy-A4&_nc_ohc=TWy0eyRmHHwQ7kNvwGRktBA&_nc_oc=AdqsPFRafD_tjsmjMGuytq5ATXETfS2XMEHcGhJm60txdBn83dtOTJO6_k9KyvrqepY&_nc_zt=23&_nc_ht=scontent.fcgk28-1.fna&_nc_gid=VnjgrBclruH7j4UDNS64jA&_nc_ss=7b2a8&oh=00_AQStCUxcj8GBVQpVCG_Wiq9GOpKv5w8Boq0zFriJAzcZ0w&oe=6AEE23D9|archive-date=2 November 2026}}</ref> The regular sedan was also available in their local market; however, it was rebadged as the Sigma and later as the V3000. The 1990–1991 V3000 had a wedge-shaped front end from both Eterna and Galant hardtops.
+
+The facelifted Galant with Eterna Exceed appearance was also offered in Thailand as the Galant Royal between 1988 and 1990.<ref>{{cite web|url=https://lim-catalogue.blogspot.com/2017/10/mitsubishi-galant-royal-e12a.html|title=Mitsubishi Galant Royal|type=brochure|language=Thai|publisher=Mitsubishi Motors Thailand|website=lim-catalogue.blogspot.com|date=1990}}</ref>
+{{clear}}
+
+== <span class="anchor" id="1988"></span><span class="anchor" id="4th"></span><span class="anchor" id="fourth"></span><span class="anchor" id="E30"></span><span class="anchor" id="SAVA"></span> Fourth generation (E30; 1988)==
+{{Infobox automobile
+| name = Mitsubishi Eterna SAVA
+| image = Mitsubishi Eterna Sava (cropped).JPG
+| caption = 1989–1990 Mitsubishi Eterna SAVA
+| model_code = E30
+| aka = [[Mitsubishi Galant#E30|Mitsubishi Galant]] (liftback)
+| manufacturer = 
+| production = 1988–1992
+| class = [[Mid-size car]]
+| body_style = {{ubl
+ | 4-door [[sedan (automobile)|sedan]] (SAVA)
+ | 5-door [[liftback]]
+ }}
+| layout = {{ubl
+ | [[Front-engine, front-wheel-drive layout|Front-engine, front-wheel-drive]]
+ | [[Front-engine, all-wheel-drive layout|Front-engine, all-wheel-drive]]
+ }}
+| related = [[Mitsubishi Galant #E30|Dodge/Eagle 2000GTX]]
+| engine = {{ubl
+ |'''[[Petrol engine|Petrol]]''':
+  | 1.8 L ''[[Mitsubishi Saturn engine#4G37|4G37]]'' [[Straight-four engine|I4]]  (E32A/E37A)
+  | 1.8 L ''[[Mitsubishi Sirius engine#4G67|4G67]]'' I4 (E35A)
+  | 2.0 L ''[[Mitsubishi Sirius engine#4G63|4G63]]'' I4 (E33A/E39A)
+  | 2.0 L''[[Mitsubishi Sirius engine#4G63|4G63]]'' [[Turbocharger|turbo]] I4 (E39A, liftback only)
+|'''[[Diesel engine|Diesel]]''':
+  | 1.8 L ''[[Mitsubishi Sirius engine#4D65|4D65T]]'' [[Turbo-diesel|TD]] I4 (E34A) }}
+| transmission = {{ubl
+ | 4-speed [[automatic transmission|automatic]]
+ | 5-speed [[manual transmission|manual]] 
+ }}
+| wheelbase = {{convert|2600|mm|in|1|abbr=on}}
+| length = {{convert|4530–4560|mm|in|1|abbr=on}}
+| width = {{convert|1695|mm|in|1|abbr=on}}
+| height = {{convert|1405-1415|mm|in|1|abbr=on}}
+| weight = {{ubl
+ | {{convert|1060-1410|kg|lb|0|abbr=on}} (sedan)
+ | {{convert|1100-1500|kg|lb|0|abbr=on}} (liftback)
+ }}
+}}
+
+[[File:Mitsubishi Eterna in Thailand.jpg|thumb|left|Mitsubishi Eterna ZR-4, a liftback version of the high-performance [[Mitsubishi Galant VR-4#Sixth generation (E38A/E39A)|Galant VR-4]] sedan]]
+
+
+A year after the release of the sixth-generation Galant, the fourth-generation Eterna was unveiled in October 1988, dropping the "Σ" suffix from its nameplate.<ref name="carhistory"/> Unlike previous generations—where differences between the two models were largely cosmetic, such as front grilles and interior colour schemes—the Eterna was no longer a simple rebadged variant of the Galant. Instead, it was developed as a distinct vehicle for a different market segment while sharing the same underlying platform. The floorpan itself, particularly the rear floor section, was derived from the preceding generation.<ref>{{cite web|url=https://www.amayama.com/en/part/mitsubishi/mb312161|title=FLOOR, RR Genuine Mitsubishi (MB312161)|website=www.amayama.com}}</ref> While the Galant remained exclusively a four-door sedan in Japan, the Eterna was marketed as a five-door liftback, aligning with the [[Mitsubishi Mirage#C50|Mirage and Lancer]]. The liftback body style was selected to cater to the growing two-day weekend leisure lifestyle amongst Japanese consumers, which demanded greater interior capacity and practicality than a conventional sedan.<ref name="carhistory"/> Although the liftback was exclusive to the Eterna in Japan, it was exported to most European markets and Australia under the Galant Liftback badge (with European all-wheel-drive models featuring the Eterna's front grille).<ref>{{cite web|url=https://autocatalogarchive.com/wp-content/uploads/2023/06/Mitsubishi-Galant-5-Door-1990-NL.pdf|title=Mitsubishi Galant 5-Door Hatchback|language=Dutch|publisher=Mitsubishi Motors|website=autocatalogarchive.com|date=December 1990}}</ref>
+
+Engine options carried over from the E10-series Eterna included the SOHC 1.8-litre 4G37 four-cylinder petrol engine (available in both carburettored and fuel-injected configurations) and the 1.8-litre 4D65 turbodiesel. The 2.0-litre 4G63 petrol engine was upgraded to a [[DOHC]] 16-valve configuration, including a turbocharged variant reserved for the flagship ZR-4 trim. To remain competitive, Mitsubishi introduced the "Active Four" system—an integrated chassis technology package comprising permanent [[all-wheel drive]], [[four-wheel steering]] (4WS), [[double-wishbone]] [[independent rear suspension]], and four-wheel [[anti-lock braking system]] (ABS)—which was standard on the ZR-4 (the ZS-4 featured the same setup, excluding ABS).<ref name="88Eterna">{{cite web|url=https://www.youtube.com/watch?v=xxgyo5RuNZ8|title=1988 Mitsubishi Eterna brochure|type=brochure|language=Japanese|publisher=Mitsubishi Motors|date=October 1988|via=YouTube}}</ref> The [[electronically controlled suspension]] was upgraded from semi-active to a fully active system, though it was restricted to [[front-wheel-drive]] models equipped with the 4G63 engine. In April 1989, a naturally aspirated DOHC 1.8-litre 4G67 engine—a bored-down derivative of the 4G63—was added to the range.<ref>{{cite web|url=https://ameblo.jp/jibikenn/entry-12513498769.html|title=Eterna 1.8 DOHC iO|type=brochure|language=Japanese|publisher=Mitsubishi Motors|date=April 1989|website=ameblo.jp}}</ref> The entry-level 1.6-litre 4G32 petrol engine offered on the base model Galant was not shared with the Eterna.
+
+Interior customization allowed buyers to select two out of three available interior colour schemes for specific trim levels (grey, brown, and black, whereas the Galant offered blue and maroon alternatives); the digital instrument cluster was omitted for the Eterna lineup.<ref name="88Eterna"/>
+
+In October 1989, new one-piece front and rear bumpers became standard on mid-tier models positioned between the base SOHC variants and the high-performance ZR-4. For the engines, the fuel-injected 4G37 engine was dropped from the liftback range, the output of the 4G63 engines were also increased from {{cvt|140 to 145|PS|kW hp|0|abbr=on}} for the naturally aspirated and {{cvt|205 to 220|PS|kW hp|0|abbr=on}} for the turbocharged version, and additional automatic transmission for the ZR-4 trim with the output restricted to {{cvt|210|PS|kW hp|0|abbr=on}}.<ref>{{cite web|url=https://www.youtube.com/watch?v=Jk9e3GJBLgg|title=1989 Eterna brochure|type=brochure|language=Japanese|publisher=Mitsubishi Motors|via=YouTube|date=October 1989}}</ref> As part of this revision, a four-door sedan body style returned to the lineup under the Eterna SAVA nameplate (derived from the French greeting "ça va?", meaning "how is it going?"), replacing the older V6-powered sedan that had been sold alongside the slow-selling liftback.<ref name="carhistory"/> The SAVA was not a direct rebadge of the Galant sedan, but rather a unique derivative featuring a more steeply sloped C-pillar, a {{cvt|25|mm|in|0|abbr=on}} lower roofline, and distinct grille and taillight designs.<ref>{{cite web|url=https://motor-fan.jp/article/194004/|title=「あまりにも微妙すぎるギャランとの違い」三菱はエテルナサヴァを発売する意味はあったのか!?|language=Japanese|publisher=Motor Fan|date=30 June 2025}}</ref> Inside, the most notable difference was the inclusion of a two-spoke steering wheel, replacing the three-spoke wheel fitted to the liftback and Galant sedan. Turbocharged engines were not available on the SAVA; however, the fuel-injected 4G37 engine was retained and offered as standard equipment with all-wheel drive on the LF-4 trim level.<ref>{{cite web|url=https://www.youtube.com/watch?v=MbOmkbPls4M&pp=0gcJCbgCo7VqN5tD|title=1989 Eterna SAVA brochure|type=brochure|language=Japanese|publisher=Mitsubishi Motors|date=December 1989|via=YouTube}}</ref>
+
+From October 1990, [[Anti-intrusion bar|side-door beams]] were standardized across all trim levels. Additional equipment updates included keyless entry and a power-adjustable driver's seat for top-spec models, alongside a new four-spoke steering wheel, alloy wheels, hubcaps and optional bonnet vents for the ZR-4 trim. For the liftback lineup, both the SOHC 1.8-litre petrol and turbodiesel engines were discontinued, leaving an all-DOHC Sirius engine lineup, while a front-wheel-drive model powered by a naturally aspirated 4G63 engine was added for the SAVA. Simultaneously, output for the 4G63 engines were increased again to produce {{cvt|160|PS|kW hp|0|abbr=on}} for the naturally aspirated and {{cvt|240|PS|kW hp|0|abbr=on}} for the turbocharged version with a manual transmission.
+
+===Indonesia===
+[[File:1993 Mitsubishi Eterna 2.0 GTi-16V (rear).jpg|thumb|left|Indonesian-market Mitsubishi Eterna, a rebadge of Galant sedan.]]
+
+Mitsubishi continued using the Eterna nameplate in Indonesia; however, the vehicle sold in the country was actually the fourth-generation Galant sedan rebadged as the Eterna.<ref name="IDNEterna">{{cite web|url=https://www.mobilmotorlama.com/2016/03/mitsubishi-eterna-e33.html|title=Mitsubishi Eterna E33|language=Indonesian|author=Charis Alfan|website=www.mobilmotorlama.com|date=23 March 2016}}</ref> This strategy was adopted to maintain continuity with the marketing campaign established by the earlier generation. Consequently, Indonesia became the only market in the world where the E30-series Galant sedan was badged and sold as the Eterna.
+
+At the time, traditional four-door sedan body styles enjoyed immense popularity among middle-class consumers in Indonesia. Even after the Eterna liftback debuted in Japan, Mitsubishi chose to offer only the sedan variant—although direct competitors such as the [[Mazda Capella#GD|Mazda 626 Capella]] and [[Ford Telstar#AV|Ford Telstar]] were also available in liftback configurations. Furthermore, when the Eterna SAVA sedan was introduced in Japan, the Indonesian-market retained the original Galant body shell, likely to avoid the additional tooling costs required to update local assembly lines. Powertrain options were restricted exclusively to 4G63 2.0-litre engines: an entry-level "Super Saloon" SOHC 8-valve variant equipped with a carburettor, and a higher-performance "GTi" DOHC 16-valve version featuring electronic fuel injection.<ref name="IDNEterna"/>
+
+Prior to transitioning to the next generation—which reverted to the Galant nameplate in Indonesia—Mitsubishi introduced a 50-unit limited edition model in 1993 named the "Le Mans". This model was effectively the Indonesian-market equivalent of the Japanese-market Galant [[Mercedes-AMG|AMG]] Type II (the Type I featured a distinct front bumper and different interior upholstery). Based on the GTi trim, it received internal engine modifications and a performance exhaust system, boosting power output by approximately 20 percent to roughly {{cvt|175|PS|kW hp|0|abbr=on}}. To complement the increased performance, the shock absorbers, coil springs, and brake pads were also upgraded.<ref>{{cite web|url=https://www.facebook.com/groups/motuba.id/posts/2028590680630172/|title=Majalah Mobil & Motor: Mitsubishi Le Mans–Kenapa Cuma 50 Unit? (No.4/XXIII/24 Mei–6 Juni 1993)|type=Magazine|language=Indonesian|publisher=Majalah Mobil & Motor|date=1993|via=Facebook}}</ref><ref>{{cite web|url=https://achenk177.blogspot.com/2012/01/mitsubishi-eterna-le-mans-1993.html|title=The Glorious Eterna|type=brochure|language=Indonesian|publisher=PT. Krama Yudha Tiga Berlian Motos|date=1993|website=achenk177.blogspot.com|archive-url=https://web.archive.org/web/20261108051149/https://achenk177.blogspot.com/2012/01/mitsubishi-eterna-le-mans-1993.html?m=1|archive-date=8 November 2026}}</ref>
+
+{{clear}}
+
+== <span class="anchor" id="1992"></span><span class="anchor" id="5th"></span><span class="anchor" id="fifth"></span><span class="anchor" id="E50"></span><span class="anchor" id="E60"></span><span class="anchor" id="E70"></span><span class="anchor" id="E80"></span> Fifth generation (E50/E60/E70/E80; 1992)==
+{{Infobox automobile
+| name = Mitsubishi Eterna  
+| image = Proton Perdana (first generation) (front), Serdang.jpg
+| caption = 1995–1998 Proton Perdana, similar to the 1992–1994 Mitsubishi Eterna (except for the grille). 
+| aka = [[Proton Perdana (first generation)|Proton Perdana]]
+| model_code = {{ubl | E50 (FWD) | E60 (FWD 4WS) | E70 (AWD) | E80 (AWD 4WS) }}
+| production = 1992–1996
+| class = [[Mid-size car]]
+| layout = {{ubl
+ | [[Front-engine, front-wheel-drive layout|Front-engine, front-wheel-drive]]
+ | [[Front-engine, all-wheel-drive layout|Front-engine, all-wheel-drive]]
+ }}
+| related = {{ubl
+ | [[Mitsubishi Galant#E50|Mitsubishi Galant]]
+ | [[Mitsubishi Emeraude]]
+ | [[Mitsubishi Eclipse#D31A|Mitsubishi Eclipse]]/[[Eagle Talon#1995|Eagle Talon]]
+ }}
+| engine = {{ubl
+ |'''[[Petrol engine|Petrol]]''':
+ | 1.8 L [[Mitsubishi 4G9 engine#4G93|4G93]] [[Inline-four engine|I4]] (E52A/E72A)
+ | 1.8 L [[Mitsubishi 6A1 engine#6A11|6A11]] [[V6 engine|V6]] (E53A)
+ | 2.0 L [[Mitsubishi 6A1 engine#6A12|6A12]] V6 (E54A/E64A)
+ | 2.0 L [[Mitsubishi 6A1 engine#6A12|6A12]] [[twin-turbo]] V6 (E74A/E84A)
+ |'''[[Diesel engine|Diesel]]''':
+ | 2.0 L [[Mitsubishi Sirius engine#4D65|4D65]] [[turbodiesel]] I4 (E57A/E77A)
+ }}
+| transmission = {{ubl
+ | 4-speed [[automatic transmission|automatic]]
+ | 5-speed [[manual transmission|manual]]
+ }}
+| wheelbase = {{cvt|2635|mm|in|0|abbr=on}}
+| length = {{cvt|4610|mm|in|0|abbr=on}}
+| width = {{cvt|1730|mm|in|0|abbr=on}}
+| height = {{cvt|1395-1405|mm|in|0|abbr=on}}
+| weight = {{cvt|1140-1460|kg|lb|0|abbr=on}}
+}}
+
+[[File:Proton Perdana (first generation) (rear), Serdang.jpg|thumb|left|Rear view of a 1995–1998 Proton Perdana; only the badges differ from the 1992–1994 Mitsubishi Eterna.]]
+The fifth generation of the Eterna was introduced in May 1992, launched alongside the Galant sedan and the [[Mitsubishi Emeraude|Emeraude]] pillared [[hardtop]]. Following the poor sales performance of the [[liftback]] model in the previous generation, the Eterna returned exclusively as a four-door sedan; the liftback body style was instead assigned to the Galant for this generation. The Emeraude hardtop can effectively be considered a variant of the Eterna, as both models shared the same bumper designs. Both the Eterna and Galant were now classified as "[[Vehicle size class#Japan|3-number]]" large cars in Japan, as their overall width exceeded {{cvt|1700|mm|in|1|abbr=on}}.<ref name="carhistory"/>
+
+Designed during the height of [[Japanese asset price bubble|Japan's bubble economy]], the Eterna featured numerous engineering enhancements over its predecessor. These included a new front and rear [[multi-link suspension]] setup, electronically controlled all-wheel drive, [[traction control]], active [[four-wheel steering]] (4WS), and an advanced automatic transmission—all managed by a [[fuzzy logic]]-based control system called [[INVECS]]. An [[active suspension]] system utilizing [[sonar]] sensors, as well as a driver-side [[airbag]], were also offered as options.<ref name="92Eterna">{{cite web|url=https://minkara.carview.co.jp/smart/userid/1955620/blog/44829459/|title=1992 Mitsubishi Eterna brochure|type=brochure|language=Japanese|publisher=Mitsubishi Motors|website=minkara.carview.co.jp|date=May 1992}}</ref>
+
+The powertrain lineup was completely renewed, marking the return of [[V6 engine]] options reminiscent of the third generation. The [[Mitsubishi 6A1 engine|6A1]] V6 engine series—comprising 1.8- and 2.0-litre variants—served as the core of this generation's lineup, topped by a [[twin-turbocharged]] version of the 2.0-liter [[Mitsubishi 6A1 engine#6A12|6A12]] engine exclusive to the flagship XX-4 trim. More economical four-cylinder options, such as the 1.8-litre [[Mitsubishi 4G9 engine#4G93|4G93]] petrol engine and the 2.0-litre [[Mitsubishi Sirius engine#4D68|4D68]] [[turbodiesel]] engine, were available on lower trim levels.<ref name="92Eterna"/>
+
+In October 1993, a new trim level called the Visage-R was introduced, featuring an upgraded 2.0-litre V6 6A12 DOHC engine equipped with [[MIVEC]] [[variable valve timing]]. The automatic version produced {{cvt|195|PS|kW hp|0|abbr=on}}, while the manual version generated {{cvt|200|PS|kW hp|0|abbr=on}} and incorporated the MIVEC-MD [[cylinder deactivation]] system. This trim also featured a sporty three-spoke steering wheel (sourced from the [[Mitsubishi Galant VR4#Seventh generation (E84A/E74A)|Galant VR-4]]) and unique alloy wheels. Front and rear corner [[parking sensor]]s were introduced as new factory options.<ref>{{cite web|url=https://www.youtube.com/watch?v=p8CSdR69Yh8&pp=0gcJCbgCo7VqN5tD|title=1993 Mitsubishi Eterna brochure|type=brochure|language=Japanese|publisher=Mitsubishi Motors|via=YouTube|date=October 1993}}</ref>
+
+[[File:Proton Perdana V6 (front), Kuala Lumpur.jpg|thumb|left|1998–2003 Proton Perdana, similar to the 1994–1996 Mitsubishi Eterna (except the grille).]]
+A facelift occurred exactly one year later in October 1994, featuring a redesigned front bumper (which, once again, was identical to that of the Emeraude), grille and updated headlamps. The twin-turbo XX-4 trim was replaced by the GT—essentially an XX-4 variant stripped of its [[limited-slip differential]] (LSD) and AWS system. A manual transmission was also made available for the GT; models equipped with it produced {{cvt|240|PS|kW hp|0|abbr=on}}, while automatic models remained at {{cvt|215|PS|kW hp |0|abbr=on}}. Furthermore, the 1.8-liter V6 engine in the Visage S trim (the entry-level sporty trim) was replaced by a DOHC version of the 1.8-liter 4G93 four-cylinder engine, and the naturally aspirated non-MIVEC DOHC 2.0-liter V6 engine was dropped from the lineup. The final round of updates arrived in October 1995: the MIVEC-powered Visage-R trim was discontinued, the Visage S was renamed the Visage Touring, and a driver-side airbag became standard equipment across all 2.0-liter V6 models.<ref>{{cite web|url=http://private7.blog84.fc2.com/blog-entry-29.html|title=1995 Mitsubishi Eterna brochure|type=brochure|language=Japanese|publisher=Mitsubishi Motors|website=private7.blog84.fc2.com|date=October 1995}}</ref>
+
+===Proton Perdana===
+{{main|Proton_Perdana_(first_generation)|label1=Proton Perdana (first generation)}}
+Outside of Japan, the Eterna was produced and sold in Malaysia as the first-generation Proton Perdana from 1995 to 2010. Visually, early models were distinguished primarily by their grilles and badges; later facelifted versions incorporated more significant styling changes, including unique taillights and revised front and rear bumpers exclusive to the Perdana. The Perdana was also produced in several extended-wheelbase versions, including a [[limousine]] variant. In its initial iteration, the Perdana was powered by a 2.0-litre SOHC 4G63 four-cylinder engine—the same unit used in export-market Galant—which was later replaced in 1998 by the 2.0-liter DOHC 6A12 V6 engine.
+
+{{Multiple image
+| align             = left
+| direction         = horizontal 
+| total_width       = 470
+| image1            = Proton Perdana (V6) (first generation, second facelift) (front), Serdang.jpg
+| image2            = Proton Perdana (V6) (first generation, second facelift) (rear), Serdang.jpg
+| footer            = 2003–2010 Proton Perdana
+}}
+
+{{clear}}
+
+== <span class="anchor" id="1998"></span><span class="anchor" id="Aspire"></span><span class="anchor" id="EA"></span><span class="anchor" id="EC"></span> Mitsubishi Aspire (EA/EC; 1998) ==
+{{not to be confused with|Ford Aspire}}
+{{Infobox automobile
+| name = Mitsubishi Aspire
+| image = 2000 aspire 2.0viento f (cropped).jpg
+| caption = 2000–2002 Mitsubishi Aspire Viento 
+| model_code = {{ubl
+ | EA (FWD)
+ | EC (AWD)
+ }}
+| aka = [[Mitsubishi Galant#EA|Mitsubishi Galant]]
+| production = 1998–2003
+| assembly = Japan: [[Mitsubishi Motors#Locations|Nagoya Plant]], [[Okazaki, Aichi]]
+| class = [[Mid-size car]]
+| body_style = 4-door [[sedan (automobile)|sedan]]
+| related = [[Mitsubishi Galant#EA|Mitsubishi Legnum]]
+| layout = {{ubl
+ | [[Front-engine, all-wheel-drive layout|Front-engine, front-wheel-drive]]
+ | [[Front-engine, all-wheel-drive layout|Front-engine, front-wheel-drive]]
+ }}
+| engine = {{ubl
+ |'''[[Petrol engine|Petrol]]''':
+ | 1.8 L [[Mitsubishi 4G9 engine#4G93|4G93]] [[inline-four engine|I4]] (EA1A/EC1A)
+ | 2.0 L [[Mitsubishi 4G9 engine#4G94|4G94]] I4 (EA7A/EC7A)
+ }}
+| transmission = 4-speed [[INVECS-II]] [[automatic transmission|automatic]]
+| wheelbase = {{cvt|2635|mm|in|abbr=on|1}}
+| length = {{cvt|4620-4660|mm|in|abbr=on|1}}
+| width = {{cvt|1740|mm|in|abbr=on|1}}
+| height = {{cvt|1420-1430|mm|in|abbr=on|1}}
+| weight = {{cvt|1260-1400|kg|lb|abbr=on|0}}
+}}
+
+[[File:Mitsubishi ASPIRE Viento (GH-EA7A).jpg|thumb|left|Rear view]]
+
+After sales of the Eterna ended in August 1996, Mitsubishi imported the smaller "[[Vehicle size class#Japan|5-number]]" Dutch-built [[Mitsubishi Carisma|Carisma]] as its replacement to fill the gap between the compact [[Mitsubishi Mirage#CK|Mirage]] sedan and the full-size [[Mitsubishi Diamante#second|Diamante]] hardtop (also sold in the Galant Store dealership) in the Car Plaza dealership line-up. Meanwhile, the [[Mitsubishi Galant#EA|Galant]] received a new generation, which also revived a station wagon called the Legnum (sold in both Car Plaza and Galant Store dealerships). However, in August 1998, a rebadged variant of the facelifted eighth-generation Galant sedan, called the Aspire, was added to the Car Plaza line-up and positioned above the Carisma, which was later discontinued in October 1999.
+
+The differences between the Aspire and the Galant were minimal, consisting of silver headlamp clusters, amber-coloured rear turn signals, and a red Mitsubishi emblem on the grille. Only two trim levels were available: the base VR-G and the sporty Viento, which featured the Galant VR-4's appearance,<ref name="98Aspire">{{cite web|url=http://www.wald-licht.com/~oldcar/98_m_aspire_01.html|title=1998 Mitsubishi Aspire brochure|type=brochure|language=Japanese|publisher=Mitsubishi Motors|date=August 1998|website=www.wald-licht.com}}</ref> whereas the Galant offered a wider range of trims, namely VE, Exceed, 24Viento, and VR-4. The only engine offered for the Aspire was a 1.8-litre DOHC [[Mitsubishi 4G9 engine#4G93|4G93]] petrol engine featuring [[gasoline direct injection|direct injection]] technology, mated exclusively to an [[INVECS-II]] four-speed automatic transmission for both front- and all-wheel-drive models.<ref name="98Aspire"/> In contrast, the Japanese-market Galant also offered 2.4-litre inline-four [[Mitsubishi Sirius engine#4G64|4G64]], [[twin-turbocharged]] 2.5-litre V6 [[Mitsubishi 6A1 engine#6A13|6A13]], and five-speed manual options. New upgrades over the Eterna included [[Mitsubishi RISE|RISE]] safety body construction system, standard dual [[airbag]]s, optional seat-mounted side airbags, a high-mounted third brake light, anti-pinch electric windows, and a [[Automotive navigation system|navigation system]] called MMCS.<ref name="98Aspire"/> A new trim level called the Vivance was added for both the Aspire and the Galant (replacing the Exceed trim) in May 1999, slotted between the VR-G and the Viento.<ref name="goo-net">{{cite web|url=https://www.goo-net-exchange.com/catalog/MITSUBISHI__ASPIRE/|title=MITSUBISHI ASPIRE|website=www.goo-net-exchange.com}}</ref>
+
+In May 2000, the engine was enlarged to a 2.0-litre [[Mitsubishi 4G9 engine#4G94|4G94]] (also with direct injection) to comply with new emissions standards.<ref>{{cite web|url=https://minkara.carview.co.jp/smart/userid/232669/blog/25631792/|title=2002 Mitsubishi Aspire brochure|type=brochure|language=Japanese|publisher=Mitsubishi Motors|website=minkara.carview.co.jp}}</ref> The final update occurred in September 2002 with the deletion of the Vivance trim (the Galant also lost its 24Viento and VR-4 trims), while the Viento trim was upgraded with standard five-bolt 16-inch alloy wheels and rear disc brakes.<ref name="goo-net"/>
+
+The lingering effects of the "[[Lost Decades|Lost Decade]]" recession of the early 1990s, combined with a scandal involving [[Mitsubishi Motors#Vehicle defect cover-up|Mitsubishi’s concealment of vehicle recalls]] ''([[:ja:三菱リコール隠し|jp]])'' that came to light in 2000, caused the company’s financial situation to deteriorate and necessitated significant cuts to operational costs. Sales of many models were discontinued—including the Aspire and the Legnum—as Mitsubishi moved to merge its Car Plaza and Galant Store dealership networks into a single entity in January 2003.<ref>{{cite web|url=https://www.mitsubishi-motors.com/en/company/history/company/?year=1970s|title=Created 2 channels of domestic distributors.|publisher =Mitsubishi Motors}}</ref> Following this, the Galant continued to be sold in place of the Aspire until December 2005.
+
+{{clear}}
+
+== See also ==
+*[[List of Mitsubishi Motors vehicles]]
+*[[List of Mitsubishi engines]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

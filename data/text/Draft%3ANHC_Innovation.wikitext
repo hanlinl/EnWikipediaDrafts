@@ -1,0 +1,52 @@
+{{AfC submission|d|ai|u=Yamenhaniealhaj|ns=118|decliner=Gurkubondinn|declinets=20261129135434|ts=20261129134024}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Yamenhaniealhaj|ns=118|decliner=DoubleGrazing|declinets=20261119071344|small=yes|ts=20261118200448}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic's AI assistant) to help revise this draft after it was declined: it reviewed the decline reason, searched for and verified an additional independent source (an Asharq Al-Awsat feature, 9 September 2026), rewrote the data centre paragraph from that source, and removed a duplicate References heading. All facts were checked against the cited sources before saving. I have disclosed paid editing on my user page and on the draft's talk page.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Yamenhaniealhaj|Yamenhaniealhaj]] ([[User talk:Yamenhaniealhaj|talk]]) 13:40, 29 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[Special:Contributions/~2026-60999-40|~2026-60999-40]] ([[User talk:~2026-60999-40|talk]]) 19:53, 18 November 2026 (UTC)}}
+
+----
+{{Short description|Saudi technology company}}
+{{Draft topics|asia|business-and-economics|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->{{Use dmy dates|date=November 2026}}
+{{Infobox company
+| name = NHC Innovation
+| logo =
+| native_name = ان اتش سي انوفيشن
+| native_name_lang = ar
+| type = [[Subsidiary]]
+| industry = [[Information technology]]
+| founded = {{Start date and age|2025|1|27|df=yes}}
+| hq_location_city = [[Riyadh]]
+| hq_location_country = Saudi Arabia
+| area_served = Saudi Arabia
+| key_people = Rayan Alaql ([[Chief executive officer|CEO]])
+| parent = National Housing Company (NHC)
+| website = {{URL|https://nhci.sa}}
+}}
+'''NHC Innovation''' ({{langx|ar|ان اتش سي انوفيشن}}) is a Saudi technology company headquartered in [[Riyadh]]. It is the digital and technology subsidiary of the National Housing Company (NHC) and develops and operates government digital platforms for housing, real estate and municipal services, including Sakani, Ejar, Balady and Furas.<ref name="aawsat2026">{{cite news |last=bin Shamran |first=Sara |date=9 September 2026 |title=National Housing Company Invests About $880 Million in Riyadh Data Center |url=https://english.aawsat.com/business/5316320-national-housing-company-invests-about-880-million-riyadh-data-center |access-date=29 November 2026 |work=[[Asharq Al-Awsat]]}}</ref><ref name="spa2025">{{cite news |date=27 January 2025 |title=«NHC» تُعلن إطلاق شركة متخصصة في التقنية |trans-title=NHC announces the launch of a specialised technology company |url=https://www.spa.gov.sa/N2250661 |access-date=26 October 2026 |language=ar |agency=[[Saudi Press Agency]]}}</ref> Its launch was announced on 27 January 2025.<ref name="mubasher">{{cite news |date=27 January 2025 |title=NHC launches NHC Innovation to drive digital innovation in real estate |url=https://en.sharikatmubasher.com/media-hub/news/21464845/nhc-launches-nhc-innovation-to-drive-digital-innovation-in-real-estate |access-date=26 October 2026 |work=Mubasher}}</ref> In 2026 the company said its platforms served more than 35 million direct and indirect users.<ref name="aawsat2026" />
+
+== History ==
+Before the company was formed, NHC's digital platforms were run by a unit known as its Solutions Sector, which in 2024 was reported as operating the Sakani and Ejar platforms.<ref name="madina2024">{{cite news |date=4 March 2024 |title=«الوطنية للإسكان» توقع اتفاقيتين لتقديم حلول تقنية ومبتكرة في القطاع العقاري |trans-title=NHC signs two agreements to provide innovative technology solutions in the real estate sector |url=https://www.al-madina.com/article/878151 |access-date=26 October 2026 |work=Al-Madina |language=ar}}</ref> In October 2024, NHC began developing and operating Balady, the municipal services platform of the [[Ministry of Municipalities and Housing]], and Furas, a portal for municipal investment opportunities.<ref name="spa2024">{{cite news |date=28 October 2024 |title=الوطنية للإسكان NHC تبدأ تطوير وتشغيل منصتي «بلدي» و«فرص» |trans-title=NHC begins developing and operating the Balady and Furas platforms |url=https://spa.gov.sa/N2196516 |access-date=26 October 2026 |language=ar |agency=[[Saudi Press Agency]]}}</ref>
+
+On 27 January 2025, at the Real Estate Future Forum in Riyadh, NHC chief executive Mohammed Albuty announced the launch of NHC Innovation as a separate technology company and the appointment of Rayan Alaql, previously head of NHC's Solutions Sector, as its chief executive.<ref name="mubasher" /><ref name="nhc2025">{{cite web |date=27 January 2025 |title=الرئيس التنفيذي لـ NHC يعلن إطلاق شركة NHC INNOVATION وتعيين المهندس ريان العقل رئيساً لها |trans-title=NHC CEO announces the launch of NHC Innovation and the appointment of Rayan Alaql as its head |url=https://www.nhc.sa/media-center/news/47497/ |access-date=26 October 2026 |website=NHC |language=ar}}</ref> According to the [[Saudi Press Agency]], the company operated more than 400 digital services across ten real estate platforms at the time of its launch.<ref name="spa2025" /> Albuty said the same month that the platforms had more than 20 million users a year and that NHC planned to offer shares in some of its subsidiaries, including NHC Innovation, to the public.<ref name="amlak">{{cite news |date=29 January 2025 |title=NHC تخطط لطرح بعض شركاتها للاكتتاب العام |trans-title=NHC plans to take some of its companies public |url=https://amlak.net.sa/73867/ |access-date=26 October 2026 |work=Amlak |language=ar}}</ref>
+
+== Operations ==
+The platforms the company operates include Sakani (housing), Ejar (rental contracts), Balady (municipal services) and Furas (municipal investment opportunities).<ref name="spa2025" /><ref name="spa2024" /> In May 2025 the company announced SupplyPro, a procurement platform for the construction sector.<ref name="supplypro">{{cite web |date=6 May 2025 |title=«NHC Innovation» تطور «SupplyPro» أول منصة رقمية متكاملة تخدم قطاع التشييد والبناء |trans-title=NHC Innovation develops SupplyPro, a digital platform for the construction sector |url=https://nhci.sa/المركز-الإعلامي/nhc-innovation-تطور-supplypro-أول-منصة-رقمية-متكاملة-تخدم-قطاع-التشييد-والبناء |access-date=26 October 2026 |website=NHC Innovation |language=ar}}</ref>
+
+In October 2025, the company signed a memorandum of understanding with BytePlus on the use of [[artificial intelligence]] in real estate services.<ref name="byteplus">{{cite news |date=23 October 2025 |title=NHC Innovation, BytePlus sign MoU to advance AI in Saudi real estate |url=https://en.sharikatmubasher.com/media-hub/news/21512997/nhc-innovation-byteplus-sign-mou-to-advance-ai-in-saudi-real-estate |access-date=26 October 2026 |work=Mubasher}}</ref> In June 2026, during a visit to China by the Saudi Minister of Municipalities and Housing, [[Majid Al-Hogail]], it signed agreements in [[Shenzhen]] with [[Huawei]], [[Lenovo]] and [[ByteDance]] covering artificial intelligence, data centres and [[smart city]] applications.<ref name="arabnews">{{cite news |date=17 June 2026 |title=Saudi NHC Innovation signs AI, smart-city partnerships with Huawei, Lenovo and ByteDance |url=https://www.arabnews.com/node/2647565 |access-date=26 October 2026 |work=[[Arab News]] |agency=[[Saudi Press Agency]]}}</ref>
+
+In September 2026, at the [[LEAP Tech Event|LEAP]] technology conference, the company announced a [[Saudi riyal|SAR]] 3.3 billion (about US$880 million) plan to develop a [[data centre]] in Khuzam Digital Valley in Riyadh, with a target IT load of 65 megawatts by 2033. The facility is intended to offer hosting, managed services and cloud computing, and BytePlus and NAVER Innovation were named as its first customers.<ref name="aawsat2026" /><ref name="mcit">{{cite web |date=1 September 2026 |title=LEAP 2026 Day Two: Over $2.5 Billion in Investments to Expand Saudi Data Center and Advanced Technology Capabilities |url=https://www.mcit.gov.sa/en/node/256522 |access-date=26 October 2026 |publisher=Ministry of Communications and Information Technology}}</ref> ''[[Asharq Al-Awsat]]'' described the plan as part of a shift in NHC's technology investment from digital platforms towards infrastructure, including data centres, artificial intelligence, data analytics and geospatial technology.<ref name="aawsat2026" /> The same week the company signed a cloud services agreement with [[Saudi Telecom Company|stc]].<ref name="stc">{{cite news |date=3 September 2026 |title=NHC Innovation و«STC» توقّعان شراكة استراتيجية للتعاون في الحلول السحابية |trans-title=NHC Innovation and stc sign a strategic partnership on cloud solutions |url=https://sabq.org/article/ip69o9o |access-date=26 October 2026 |work=Sabq |language=ar}}</ref>
+
+== See also ==
+* [[Real Estate General Authority]]
+* [[Saudi Vision 2030]]
+* [[Property technology]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://nhci.sa/en}}

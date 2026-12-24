@@ -1,0 +1,73 @@
+{{AfC submission|d|ai|u=DanielMeyer482|ns=118|decliner=Avgeekamfot|declinets=20261209195430|ts=20261102084629}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=DanielMeyer482|ns=118|decliner=Sulfurboy|declinets=20261005044626|small=yes|ts=20261005043614}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I drafted the text independently and used an AI chatbot to format the article into proper wikitext markups, construct <ref> tags, and apply standard {{cite web}} reference templates. The underlying article content and source selection were produced by me.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:DanielMeyer482|DanielMeyer482]] ([[User talk:DanielMeyer482|talk]]) 04:36, 5 October 2026 (UTC)}}
+
+----
+{{Short description|Exchange-traded fund tracking Bitcoin price}}
+{{Draft topics|business-and-economics}}
+{{AfC topic|product}}
+
+{{AI-generated|date=October 2026}}
+
+'''(Bitcoin ETF History)'''
+
+== Overview / Definition ==
+A Bitcoin exchange-traded fund (ETF) or exchange-traded product (ETP) is a product that lets investors track Bitcoin’s price through brokerage accounts, without the need of creating a digital wallet or holding any Bitcoin directly.<ref>{{cite web |publisher=PBS NewsHour |url=https://www.pbs.org/newshour/economy/regulators-approve-new-bitcoin-funds-in-move-that-could-spur-more-investment-in-cryptocurrency}}</ref>
+
+There are 2 types of ETPs, spot ETPs and futures ETPs. Spot ETPs actually hold Bitcoin in custody whereas futures ETPs use derivatives contracts instead, in order to track Bitcoin’s price.<ref>{{cite web |publisher=Morningstar |url=https://www.morningstar.com/funds/spot-bitcoin-etfs-are-here-should-you-invest}}</ref> Another difference are fees, risk exposure, and how closely it tracks the spot market. Spot ETP shares trade on traditional stock exchanges. Futures-based Bitcoin ETFs were approved by U.S. regulators in 2021, but Spot ETPs only received approval in January 2024.
+
+== History ==
+In 2013, Cameron and Tyler Winklevoss filed a registration statement for the Winklevoss Bitcoin Trust in the United States.<ref>{{cite web |publisher=Reuters |url=https://www.reuters.com/technology/bitcoins-wild-ride-toward-100000-2024-11-21/}}</ref> During the same year, the Bitcoin Investment Trust was launched as a private fund for accredited investors; it started trading publicly on the OTCQX market in 2015 as the Grayscale Bitcoin Trust (GBTC).
+
+During 2018 to March 2023, over 20 exchange filings for spot Bitcoin ETPs were rejected by the U.S. Securities and Exchange Commission (SEC) over concerns of market manipulation and weak surveillance-sharing agreements.<ref>{{cite web |publisher=SEC Statement |url=https://www.sec.gov/newsroom/speeches-statements/gensler-statement-spot-bitcoin-011023}}</ref>
+
+Canada became the first country to approve spot funds. In February 2021, Canada cleared the Purpose Bitcoin ETF which was widely known as the world’s first spot Bitcoin ETF.<ref>{{cite web |publisher=Reuters Canada |url=https://www.reuters.com/world/americas/canadian-regulator-clears-launch-worlds-first-bitcoin-etf-investment-manager-2021-02-12/}}</ref> In October 2021, the first Bitcoin futures ETF, the ProShares Bitcoin Strategy ETF (BITO), started to trade in the United States.<ref>{{cite web |publisher=Reuters Futures ETF |url=https://www.reuters.com/technology/bitcoin-nears-record-high-ahead-futures-etf-listing-2021-10-19/}}</ref>
+
+In August 2023, the U.S. Court of Appeals for the D.C. Circuit ruled against the SEC's rejection of Grayscale’s bid to convert GBTC into a spot ETP, sending the application back for review.<ref>{{cite web |publisher=AP News Grayscale Ruling |url=https://apnews.com/article/grayscale-sec-bitcoin-etf-cryptocurrencies-d8a9bb4fb476527e803aed3dd19dc303}}</ref>
+
+On January 10, 2024, the SEC approved rule changes that allowed a few spot Bitcoin ETPs to list on U.S. exchanges, and trading started the next day.<ref>{{cite web |publisher=Bloomberg Approvals |url=https://www.bloomberg.com/news/articles/2024-01-10/spot-bitcoin-etfs-approved-to-launch-in-us-by-gensler-s-sec}}</ref>
+
+== Structure and mechanics ==
+For spot Bitcoin ETPs, Bitcoin is held by a third-party custodian<ref>{{cite web |publisher=Morningstar Custodian |url=https://www.morningstar.com/funds/spot-bitcoin-etfs-are-here-should-you-invest}}</ref> and investors own shares in the trust instead of the actual cryptocurrency. This means that the annual management fees slowly eat away at the amount of Bitcoin backing each share.
+
+Authorized Participants (APs), which are usually big financial institutions, can create and redeem shares in large blocks in order to keep share prices aligned with the fund’s holdings.<ref>{{cite web |publisher=Morningstar Creation Units |url=https://www.morningstar.com/funds/what-does-blackrocks-bitcoin-etf-mean-cryptocurrencies}}</ref> APs deliver cash or Bitcoin in exchange for new shares or redeem shares for the underlying assets depending on the fund’s structure. However, for retail investors, they can only buy and sell shares on the open market through normal brokerage accounts.
+
+A fund's net asset value (NAV) equals its total assets minus liabilities, divided by the number of outstanding shares. As shares continue to trade during market hours, supply, demand or liquidity changes can push share prices above or below the NAV.<ref>{{cite web |publisher=Federal Reserve NAV |url=https://www.federalreserve.gov/econres/notes/feds-notes/crypto-etps-an-examination-of-liquidity-and-nav-premium-20250328.html}}</ref> APs can narrow the gap through arbitrage trading.
+
+Instead of holding spot Bitcoin, futures ETPs buy futures contracts traded on regulated exchanges such as the Chicago Mercantile Exchange (CME). As these futures contracts have an expiration date, they must be rolled into new contracts regularly. This process can cause returns to diverge from Bitcoin’s spot price due to its costs.<ref>{{cite web |publisher=BIS Futures ETPs |url=https://www.bis.org/publications/launch-first-us-bitcoin-etf-mechanics-impact-and-risks}}</ref>
+
+== Major products and international markets ==
+On January 11, 2024, U.S. spot Bitcoin ETPs started trading and accumulated roughly $4.6 billion in combined volume.<ref>{{cite web |publisher=AP News US Launch |url=https://apnews.com/article/bitcoin-exchange-traded-funds-etf-61b78e50f27fac0e188999f547c22b1e}}</ref><ref>{{cite web |publisher=Bloomberg Trading Volume |url=https://www.bloomberg.com/news/articles/2024-01-11/bitcoin-etf-trading-volumes-soar-in-ground-breaking-first-day}}</ref> Examples of funds include BlackRock's iShares Bitcoin Trust (IBIT), Fidelity Wise Origin Bitcoin Fund (FBTC), ARK 21Shares Bitcoin ETF (ARKB), Bitwise Bitcoin ETF (BITB), and the converted Grayscale Bitcoin Trust (GBTC).<ref>{{cite web |publisher=Morningstar Major Products |url=https://www.morningstar.com/funds/where-etf-investors-put-their-money-2024}}</ref>
+
+Beyond the United States regulatory regimes, Canada’s Purpose Bitcoin ETF (2021), exchanges in Europe and Australia list their own spot and futures-linked Bitcoin products.<ref>{{cite web |publisher=Reuters Europe |url=https://www.reuters.com/technology/blackrock-launches-first-bitcoin-product-europe-2025-03-25/}}</ref><ref>{{cite web |publisher=Morningstar Canada ETP |url=https://global.morningstar.com/en-ca/etfs/can-i-buy-bitcoin-spot-etf-canada}}</ref>
+
+== Regulation ==
+Regulatory rules usually cover Bitcoin ETPs’ fund issuers, custodians, underlying assets and trading venues. These are subject to jurisdiction.
+
+U.S. Spot Bitcoin ETPs are structured as exchange-traded commodity trusts rather than investment companies registered under the Investment Company Act of 1940.<ref>{{cite web |publisher=Practical Law Framework |url=https://uk.practicallaw.thomsonreuters.com/w-041-9319?contextData=(sc.Default)&transitionType=Default}}</ref> The SEC stated that its decision to approve the January 2024 exchange rule changes do not endorse Bitcoin or crypto markets.<ref>{{cite web |publisher=Bloomberg SEC Regulation |url=https://www.bloomberg.com/news/articles/2024-01-10/spot-bitcoin-etfs-approved-to-launch-in-us-by-gensler-s-sec}}</ref>
+
+In the European Union, Markets in Crypto-Assets Regulation (MiCA) covers most digital assets but excludes traditional financial instruments. Bitcoin ETPs are classified as financial instruments, hence it remains subject to existing EU securities regulations.<ref>{{cite web |publisher=ESMA MiCA Scope |url=https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-2-scope}}</ref>
+
+== Market impact ==
+Investors were able to invest in Bitcoin without direct custody of Bitcoin because of spot ETPs. Research done by Federal Reserve Bank of New York economists claims that U.S. spot ETPs offer lower-cost exposure to Bitcoin than some traditional direct-purchase methods.<ref>{{cite web |publisher=ScienceDirect Study |url=https://www.sciencedirect.com/science/article/abs/pii/S1544612324011796}}</ref> Other studies on post-launch market quality also found that overall spot liquidity remained similar, and that trading patterns and cross-market return relationships changed.<ref>{{cite web |publisher=ResearchGate Market Impact |url=https://www.researchgate.net/publication/384331432_Impact_of_Bitcoin_ETP_Introduction_on_Bitcoin_Spot_Market_09-25-2024}}</ref>
+
+Data from early 2025 showed that there was a positive long-term relationship between ETP assets and Bitcoin’s price and that price swings also affected daily net inflows.<ref>{{cite web |publisher=Ledger Price Study |url=https://ledger.pitt.edu/ojs/ledger/article/view/393}}</ref> Coinbase Institutional also reported that after spot ETPs were launched, trading activity and price sensitivity was higher during U.S. market hours.<ref>{{cite web |publisher=Coinbase Institutional |url=https://www.coinbase.com/en-gb/institutional/research-insights/research/market-intelligence/trading-activity-from-a-us-lens}}</ref>
+
+On July 29, 2025, the SEC permitted in-kind creations and redemptions for crypto ETPs,<ref>{{cite web |publisher=SEC In-Kind Orders |url=https://www.sec.gov/newsroom/press-releases/2025-101-sec-permits-kind-creations-redemptions-crypto-etps}}</ref> replacing the original cash-only requirement and allowing APs to swap Bitcoin directly for fund shares. This change was expected to decrease transaction costs and reduce open-market price slippage.<ref>{{cite web |publisher=SEC Commissioner Statement |url=https://www.sec.gov/newsroom/speeches-statements/uyeda-statement-crypto-exchange-traded-products-072925}}</ref>
+
+== Risks and criticism ==
+As Bitcoin ETPs are directly affected by Bitcoin’s price swings, this also adds fund-level risks and expenses, including management fees, tracking differences, custody risks, counterparty exposure, and gaps between share prices and NAV.<ref>{{cite web |publisher=AP News Risks |url=https://apnews.com/article/bitcoin-etf-wall-street-funds-crypto-cryptocurrency-8552322259482c8582e8f8a3e7c1d3fc}}</ref><ref>{{cite web |publisher=AP News Structure and Costs |url=https://apnews.com/article/bitcoin-etf-wall-street-funds-crypto-cryptocurrency-8552322259482c8582e8f8a3e7c1d3fc}}</ref>
+
+Fund prospectuses also warn of potential cyberattacks on custodians and operational disruptions to share creation and redemption during periods of high market stress.<ref>{{cite web |publisher=Federal Reserve NAV Premium |url=https://www.federalreserve.gov/econres/notes/feds-notes/crypto-etps-an-examination-of-liquidity-and-nav-premium-20250328.html}}</ref>
+
+== References ==
+{{reflist}}
+
+== References ==
+<!-- See https://en.wikipedia.org/wiki/Help:Referencing_for_beginners on how to create references. -->
+{{Reflist}}
+
+== External links ==
+* [http://www.example.com www.example.com]
+<!-- Categories -->

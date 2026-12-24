@@ -1,0 +1,139 @@
+{{AfC submission|d|ai|u=Iqidis|ns=118|decliner=Helpful Raccoon|declinets=20261015235854|reason2=corp|ts=20261015233608}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Zero indication of meeting Wikipedia's notability criteria [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 23:58, 15 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used AI to edit the drafts.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Iqidis|Iqidis]] ([[User talk:Iqidis|talk]]) 23:36, 15 October 2026 (UTC)}}
+
+----
+
+{{Short description|American legal AI software company}}
+{{AI-generated|date=October 2026}}
+{{Draft topics|internet-culture|software|business-and-economics|technology}}
+{{AfC topic|other}}
+
+{{Infobox company
+| name             = Irys
+| former_name      = Iqidis (2024–2026)
+| logo             =
+| type             = [[Privately held company|Private]]
+| industry         = [[Artificial intelligence]], [[Legal technology]], [[Software as a service]]
+| founded          = {{Start date and age|2024}}<ref name="tracxn" />
+| founders         = Sabih Siddiqi (CEO)<br />Devansh (CTO)
+| hq_location_city = [[New York City]], [[New York (state)|New York]]
+| hq_location_country = United States
+| area_served      = Worldwide
+| key_people       = Sabih Siddiqi (CEO)<br />Devansh (CTO)<br />Christian Brown (Product)
+| products         = Irys One, Irys Workbench, Irys for Word
+| parent           = Iqidis, Inc.
+| website          = {{URL|irys.ai}}
+}}
+
+'''Irys''' (formerly '''Iqidis''') is a [[legal technology]] company that develops a [[generative artificial intelligence]] platform for [[lawyer]]s, [[law firm]]s and [[in-house counsel|in-house legal teams]]. The product combines [[legal research]], document drafting, [[redline (document)|redlining]], document comparison, [[electronic signature]] and [[matter management]] in a single workspace.<ref name="lth" /> The company describes its approach as "matter-centric": work is organised around the legal matter rather than around individual chat sessions, and the underlying [[large language model]] is treated as a replaceable component inside a larger retrieval and reasoning system rather than as the product itself.<ref name="blog-matter" /><ref name="company" />
+
+Iqidis was founded in 2024 and is operated by Iqidis, Inc., a [[Delaware]] corporation headquartered in [[Manhattan]].<ref name="rebrand" /><ref name="tracxn" /> It rebranded to Irys in March 2026.<ref name="rebrand" />
+
+== History ==
+
+=== Founding ===
+Iqidis was founded in 2024 by Sabih Siddiqi, a former litigation and transactional attorney, and Devansh, an [[artificial intelligence]] researcher who writes the newsletter ''Artificial Intelligence Made Simple''.<ref name="tracxn" /><ref name="company" /><ref name="devansh-jan2026" /> Siddiqi had practised for seven years at the New York office of the law firm [[Watson Farley & Williams]], working on cross-border disputes and on shipping, trade and technology transactions, before leaving to start the company.<ref name="sabih-author" /><ref name="podcast" /> According to the founders, the company was initially self-funded, released a legal research tool first, and reached more than US$1 million in [[annual recurring revenue]] within eight months of its public release before raising a [[seed round]].<ref name="devansh-jan2026" />
+
+The company's early public positioning argued that legal AI products built as thin layers over general-purpose language models were insufficient, and that the sector needed purpose-built infrastructure for retrieval, reasoning and verification.<ref name="blog-wrappers" />
+
+=== Timeline ===
+* '''February 2025''': release of "Iqidis Prime", a research-and-reasoning tier of the product.<ref name="blog-prime" />
+* '''May 2025''': a free tier of the platform is made available to all users.<ref name="devansh-free" />
+* '''March 2026''': Iqidis, Inc. rebrands its company and product as Irys, renames the product "Irys One" and moves its website from iqidis.ai to irys.ai. The company said the legal entity, contracts, subscriptions, certifications and team were unchanged, and that the new name was chosen because it was easier to say, spell and remember.<ref name="rebrand" />
+* '''April 2026''': release of a [[Microsoft Word]] add-in that applies AI revisions as tracked changes inside the document,<ref name="blog-word" /> followed by "Agent Mode", a research feature that displays its intermediate steps and sources.<ref name="blog-agent" />
+* '''May 2026''': shared Workspaces for access control, and new versions of the Matters and Library modules.<ref name="cl-may2026" />
+* '''27 July 2026''': launch of Irys Workbench, an [[agentic AI|agentic]] workspace that plans a task, works across a user's connected accounts (including [[Gmail]], [[Google Drive]], [[Microsoft Outlook|Outlook]], [[OneDrive]], [[Dropbox]] and [[Slack (software)|Slack]]) and returns drafted or researched output to the matter it belongs to.<ref name="blog-workbench" />
+* '''September 2026''': "My Desk", a personal panel of notes and reusable "skills" that persists across matters,<ref name="blog-mydesk" /> and an integration with the [[Clio (software)|Clio]] practice-management system.<ref name="cl-clio" />
+* '''October 2026''': built-in electronic signature<ref name="sign" /> and "Intake", a triage module that classifies and extracts facts from incoming documents and email.<ref name="cl-intake" />
+
+== Products and features ==
+Irys One is sold as a single platform with the following components:<ref name="lth" /><ref name="pricing" />
+* '''Workbench''': an agentic assistant that researches, drafts, compares and redlines documents, with three operating modes (Quick, Standard and Thorough).<ref name="blog-workbench" />
+* '''Matters''': a per-matter workspace holding the documents, conversations, notes, tasks and drafts for a case, deal or project, so that AI queries are scoped to that matter's context.<ref name="lth" />
+* '''Library''': a document store that indexes uploaded files and maps relationships between people, dates, amounts and clauses.<ref name="lth" />
+* '''Research''': case-law research that returns citations linked to the underlying authority and includes a citation-checking step the company calls "Cite Check". The company states that the feature checks identified citations against available legal sources and surfaces citation and treatment information for attorney review, and that a match does not establish that an authority supports a particular proposition.<ref name="responsible-ai" />
+* '''Drafting Assistant''' and '''Compare''': drafting with tracked changes, and redlines between document versions.<ref name="lth" />
+* '''Sign''': electronic signature built to the [[Electronic Signatures in Global and National Commerce Act|ESIGN]] and [[Uniform Electronic Transactions Act|UETA]] standards.<ref name="sign" />
+* '''Intake''': reads incoming uploads or a monitored mailbox, classifies each item, extracts facts linked to their source text, and routes items to a person, a matter, Sign or Workbench.<ref name="cl-intake" />
+* '''Irys for Word''': a Microsoft Word add-in with a chat mode for asking questions about an open document and a work mode that applies edits as tracked changes.<ref name="blog-word" />
+
+=== Architecture ===
+The company describes its architecture as a three-tier reasoning system in which retrieval, verification and reasoning steps run on its own infrastructure before a [[foundation model]] is called for final synthesis.<ref name="devansh-jan2026" /><ref name="company" /> In 2026 the company published results of a run on the public Legal Agent Benchmark v1.0 task set, reporting a 32.5% strict all-pass score using an off-the-shelf model without fine-tuning, with methodology and outputs released on [[GitHub]].<ref name="research" />
+
+== Security and compliance ==
+Irys states that it:<ref name="legal" />
+* maintains [[SOC 2]] Type II attestation and [[ISO/IEC 27001]]:2022 certification;
+* operates a data-protection program that complies with [[Health Insurance Portability and Accountability Act|HIPAA]], the [[General Data Protection Regulation|GDPR]] and the [[California Privacy Rights Act|CPRA]];
+* does not use customer content to train its own or third-party models unless agreed in writing;
+* logically segregates customer content by organisation.
+
+Its published terms state that AI-generated output may contain errors and should be independently reviewed before professional reliance, and the company's Responsible AI page states that its verification features are intended to support attorney review rather than replace it.<ref name="legal" /><ref name="responsible-ai" />
+
+== Pricing ==
+As of October 2026, Irys One is priced at US$299 per user per month, with a discount for annual billing and a seven-day free trial. A multi-seat "Irys Teams" plan is priced per seat, and an Enterprise plan with [[single sign-on]], custom integrations and white-label deployment is sold at custom pricing for 25 or more seats. Lower-priced "Lite" and "Student" tiers with daily message and storage caps, and a free tier, are also offered.<ref name="pricing" /> The company has positioned its flat per-seat pricing with no seat minimum as a contrast to enterprise-oriented legal AI vendors that sell primarily to large firms.<ref name="podcast" /><ref name="devansh-jan2026" />
+
+== Leadership ==
+As of October 2026 the company lists the following leadership team:<ref name="company" />
+* '''Sabih Siddiqi''', founder and chief executive officer; formerly an attorney at Watson Farley & Williams.<ref name="sabih-author" />
+* '''Devansh''', co-founder and chief technology officer; author of ''Artificial Intelligence Made Simple''.<ref name="devansh-author" />
+* '''Christian Brown''', product.<ref name="christian-author" />
+
+== Customers and reception ==
+* The company states that its platform is used by more than 300 legal teams, including solo practitioners, small and mid-sized law firms and corporate legal departments.<ref name="home" />
+* Customers listed on its website include [[Dentons]], Musick Peeler, Michelman & Robinson, [[Blockchain.com]], Securitize and Thoughtworks.<ref name="home" /><ref name="company" />
+* A June 2025 episode of the podcast ''Alexa's Input'' profiled Siddiqi and the company's "legal operating system" positioning, and discussed why smaller law firms were adopting AI tools faster than large ones.<ref name="podcast" />
+* The product is listed in the Legaltech Hub vendor directory.<ref name="lth" />
+<!-- NOTE TO KRUSHABH: delete this comment and decide on the quotes below. Reviewers normally remove testimonials sourced only from a company's own site. Only the Omer Er quote is marked cleared in the site data; Musick Peeler and Blockchain.com are not. -->
+* Attorneys quoted on the company's website have described the product's drafting as reflecting "how we work",<ref name="testimonials" /> the head of technology at Musick Peeler said the tool had changed "both the work and the psychology" at the firm,<ref name="testimonials" /> and the general counsel of Blockchain.com said his "entire team loves it".<ref name="testimonials" />
+
+=== 2026 citation incident ===
+In August 2026, an attorney acting as outside counsel for [[State Farm]] in Los Angeles told the [[Superior Court of California|Los Angeles County Superior Court]] that seven citations in motions filed in ''Meni-Siliga v. A's Contractor, Inc.'' referred to cases that did not exist.<ref name="volokh" /><ref name="insurer" /> The attorney stated that Irys had been used to help prepare the motions and that the citations had not been independently checked before filing.<ref name="volokh" /><ref name="law360" /> In September 2026 the court sanctioned the attorney US$999.99; the sanction was directed at the filing attorney rather than the software vendor.<ref name="law360" /> The case was one of a number of 2026 court filings involving AI-generated citations across a range of legal and general-purpose tools.<ref name="laist" /> Irys's published guidance states that generative AI can produce incorrect legal authorities and that its citation-checking features are intended to support, not replace, attorney review.<ref name="responsible-ai" /><ref name="research" />
+
+== References ==
+{{reflist|refs=
+<ref name="rebrand">{{cite web |title=Iqidis Is Now Irys |url=https://www.irys.ai/iqidis |website=Irys |publisher=Iqidis, Inc. |date=March 2026 |access-date=16 October 2026}}</ref>
+<ref name="tracxn">{{cite web |title=Iqidis – Company Profile |url=https://tracxn.com/d/companies/iqidis/__-eaoB4_a7XVNrzAYtNCPdW79JubcCe14R_NxiTswYgc |website=Tracxn |access-date=16 October 2026}}</ref>
+<ref name="lth">{{cite web |title=Irys One by Irys AI |url=https://www.legaltechnologyhub.com/vendors/irys-one-by-irys-ai/ |website=Legaltech Hub |access-date=16 October 2026}}</ref>
+<ref name="company">{{cite web |title=About Us |url=https://www.irys.ai/company |website=Irys |publisher=Iqidis, Inc. |access-date=16 October 2026}}</ref>
+<ref name="sabih-author">{{cite web |title=Sabih Siddiqi: Co-Founder and CEO of Irys |url=https://www.irys.ai/authors/sabih |website=Irys |publisher=Iqidis, Inc. |access-date=16 October 2026}}</ref>
+<ref name="devansh-jan2026">{{cite web |last=Devansh |title=Why I picked Legal AI, How to Build AI Features with Differentiation, and More |url=https://www.artificialintelligencemadesimple.com/p/why-i-picked-legal-ai-how-to-build |website=Artificial Intelligence Made Simple |date=16 January 2026 |access-date=16 October 2026}}</ref>
+<ref name="devansh-free">{{cite web |last=Devansh |title=The Best AI for Lawyers is Now Free |url=https://www.artificialintelligencemadesimple.com/p/the-best-ai-for-lawyers-is-now-free |website=Artificial Intelligence Made Simple |date=30 May 2025 |access-date=16 October 2026}}</ref>
+<ref name="podcast">{{cite podcast |host=Alexa Griffith |title=Legal AI That Works: Sabih Siddiqi on Founding Iqidis |series=Alexa's Input (AI) |url=https://podcasts.apple.com/ca/podcast/legal-ai-that-works-sabih-siddiqi-on-founding-iqidis/id1548244933?i=1000706674764 |date=4 June 2025 |access-date=16 October 2026}}</ref>
+<ref name="blog-wrappers">{{cite web |title=Wrappers Aren't Enough. But Neither Is Raw Frontier AI. Law Needs Infrastructure. |url=https://www.irys.ai/blog |website=Irys |publisher=Iqidis, Inc. |date=14 October 2024 |access-date=16 October 2026}}</ref>
+<ref name="blog-prime">{{cite web |title=Irys Prime Launches, Introducing True Legal Intelligence |url=https://www.irys.ai/blog |website=Irys |publisher=Iqidis, Inc. |date=19 February 2025 |access-date=16 October 2026}}</ref>
+<ref name="blog-word">{{cite web |title=Irys Inside Microsoft Word |url=https://www.irys.ai/blog |website=Irys |publisher=Iqidis, Inc. |date=10 April 2026 |access-date=16 October 2026}}</ref>
+<ref name="blog-agent">{{cite web |title=Introducing Agent Mode: Legal Research That Shows Its Work |url=https://www.irys.ai/blog/agent-mode-legal-research-that-shows-its-work |website=Irys |publisher=Iqidis, Inc. |date=25 April 2026 |access-date=16 October 2026}}</ref>
+<ref name="cl-may2026">{{cite web |title=Workspaces, Matters V2, Library V2 — now in beta |url=https://www.irys.ai/changelog |website=Irys changelog |publisher=Iqidis, Inc. |date=6 May 2026 |access-date=16 October 2026}}</ref>
+<ref name="blog-workbench">{{cite web |title=Introducing Workbench |url=https://www.irys.ai/introducing-irys-workbench |website=Irys |publisher=Iqidis, Inc. |date=27 July 2026 |access-date=16 October 2026}}</ref>
+<ref name="blog-mydesk">{{cite web |title=Stop starting from scratch: Introducing My Desk |url=https://www.irys.ai/blog |website=Irys |publisher=Iqidis, Inc. |date=1 September 2026 |access-date=16 October 2026}}</ref>
+<ref name="cl-clio">{{cite web |title=Clio connector |url=https://www.irys.ai/changelog |website=Irys changelog |publisher=Iqidis, Inc. |date=23 September 2026 |access-date=16 October 2026}}</ref>
+<ref name="sign">{{cite web |title=Irys Sign |url=https://www.irys.ai/sign |website=Irys |publisher=Iqidis, Inc. |access-date=16 October 2026}}</ref>
+<ref name="cl-intake">{{cite web |title=Intake |url=https://www.irys.ai/changelog |website=Irys changelog |publisher=Iqidis, Inc. |date=9 October 2026 |access-date=16 October 2026}}</ref>
+<ref name="pricing">{{cite web |title=Pricing |url=https://www.irys.ai/pricing |website=Irys |publisher=Iqidis, Inc. |access-date=16 October 2026}}</ref>
+<ref name="responsible-ai">{{cite web |title=Responsible AI |url=https://www.irys.ai/responsible-ai |website=Irys |publisher=Iqidis, Inc. |access-date=16 October 2026}}</ref>
+<ref name="research">{{cite web |title=Research |url=https://www.irys.ai/research |website=Irys |publisher=Iqidis, Inc. |access-date=16 October 2026}}</ref>
+<ref name="legal">{{cite web |title=Legal: Terms, Disclaimer, Security & Privacy Overview |url=https://www.irys.ai/legal |website=Irys |publisher=Iqidis, Inc. |access-date=16 October 2026}}</ref>
+<ref name="home">{{cite web |title=Irys: The Unified Legal AI Platform |url=https://www.irys.ai/ |website=Irys |publisher=Iqidis, Inc. |access-date=16 October 2026}}</ref>
+<ref name="testimonials">{{cite web |title=What Lawyers Say |url=https://www.irys.ai/testimonials |website=Irys |publisher=Iqidis, Inc. |access-date=16 October 2026}}</ref>
+<ref name="volokh">{{cite web |last=Volokh |first=Eugene |title=AI Hallucinations in State Farm Insurance Outside Lawyers' Filings |url=https://reason.com/volokh/2026/08/24/ai-hallucinations-in-state-farm-insurance-outside-lawyers-filings/ |website=[[Reason (magazine)|Reason]] |department=The Volokh Conspiracy |date=24 August 2026 |access-date=16 October 2026}}</ref>
+<ref name="insurer">{{cite news |title=State Farm lawyers admit seven non-existent case citations in AI-assisted filings |url=https://www.theinsurer.com/ti/news/state-farm-lawyers-admit-seven-non-existent-case-citations-in-ai-assisted-2026-08-25/ |work=The Insurer |date=25 August 2026 |access-date=16 October 2026}}</ref>
+<ref name="law360">{{cite news |title=State Farm Attorney Sanctioned $999.99 For AI Hallucinations |url=https://www.law360.com/articles/2524716/state-farm-attorney-sanctioned-999-99-for-ai-hallucinations |work=[[Law360]] |date=September 2026 |access-date=16 October 2026 |url-access=subscription}}</ref>
+<ref name="laist">{{cite news |title=State Farm defense lawyers admit AI-generated fake cases in LA lawsuit |url=https://laist.com/brief/news/politics/state-farm-defense-lawyers-admit-ai-generated-fake-cases-in-la-lawsuit |work=[[LAist]] |date=August 2026 |access-date=16 October 2026}}</ref>
+<ref name="devansh-author">{{cite web |title=Devansh: Co-Founder and CTO of Irys |url=https://www.irys.ai/authors/devansh |website=Irys |publisher=Iqidis, Inc. |access-date=16 October 2026}}</ref>
+<ref name="christian-author">{{cite web |title=Christian Brown: Product at Irys |url=https://www.irys.ai/authors/christian |website=Irys |publisher=Iqidis, Inc. |access-date=16 October 2026}}</ref>
+<ref name="blog-matter">{{cite web |last=Siddiqi |first=Sabih |title=Legal AI Needs Matter Context, Not Just Chat Sessions |url=https://www.irys.ai/blog/legal-ai-needs-matter-context-not-chat |website=Irys |publisher=Iqidis, Inc. |access-date=16 October 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://www.irys.ai}}
+
+{{Portal bar|Companies|Law|Technology}}
+[[:Category:Legal technology companies]]
+[[:Category:Artificial intelligence companies]]
+[[:Category:Software companies based in New York City]]
+[[:Category:Software companies established in 2024]]
+[[:Category:2024 establishments in New York (state)]]
+[[:Category:American companies established in 2024]]

@@ -1,0 +1,55 @@
+{{AfC submission|d|ai|u=Zaidhussain999|ns=118|decliner=S0091|declinets=20261022171450|ts=20261022145928}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Zaidhussain999|ns=118|decliner=Kisseran|declinets=20261022125804|small=yes|ts=20261022090256}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=If resubmitted without significant improvement to address the issues, the draft may be rejected meaning it will no longer be considered.  See [[WP:Your first article]].  [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 17:14, 22 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiI used ChatGPT to generate the initial draft about roofing calculators and suggest references, an edit summary, a short description, and categories. I own roofertx.net and initially intended to mention it
+https://chatgpt.com/share/6ad9d0e8-9788-83ee-83dc-a3b2ca79573f</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Zaidhussain999|Zaidhussain999]] ([[User talk:Zaidhussain999|talk]]) 09:02, 22 October 2026 (UTC)}}
+
+----
+
+{{Short description|Tool for estimating roof areas and costs}}
+{{Draft topics|architecture|stem}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+== Roofing calculator ==
+A '''roofing calculator''' is a tool that estimates roof surface area, roofing material quantities, or project costs. Depending on its purpose, it may use user-supplied measurements or property information processed by an estimating system. Area calculators can account for roof slope and overhangs, while cost estimators may incorporate location, roof size, and complexity.
+<ref>https://www.gaf.com/en-us/plan-design/homeowner-education/roof-cost/calculator</ref>
+== Area estimation ==
+Roof surface area is different from the horizontal area covered by a building. On a sloping roof, the surface follows the incline instead of the horizontal projection.
+
+Some roofing calculators evaluate this surface using a building’s base area, roof pitch, and eave dimensions. A slope correction factor converts horizontal measurements into an approximate slope area.<ref>https://roofertx.net/tools/roof-area-calculator/</ref>
+
+The individual sections may be measured separately and their areas added together for roofs with several sections or different slopes. A single base-area measurement cannot fully define a complex roof.
+
+== Material estimation ==
+Material calculators use a measured roof area to quantify roofing products. Their outputs are dependent on the material assumptions built into the tool. 
+
+In roofing estimates, area might be expressed in square feet or roofing squares. A roofing square represents roof surface of 100 square feet. This unit is also used when defining material and installation costs.
+
+== Cost estimation ==
+Roofing cost calculators produce estimates using selected project characteristics. For example, GAF uses its residential replacement-cost calculator to illustrate information including property address, roof size, slope, and complexity to generate a non-binding estimate.<ref>https://www.gaf.com/en-us/plan-design/homeowner-education/roof-cost</ref>
+
+Roof replacement costs also depend on the selected materials and the consequences of the project. Roof slope may affect installation labor, while location influences local costs and applicable requirements.
+
+A calculator’s estimated price and a contractor’s final price may differ.When removing a roof, it's important to be aware that existing roof layers or damaged decking may necessitate additional work. This need often becomes evident during the removal process.
+
+=== Limitations ===
+The usefulness of a roofing calculation depends on the measurements and assumptions built into the project. A calculator based on a simplified roof shape may not account adequately for a roof with multiple intersecting sections. 
+
+Cost estimates also have a defined scope. GAF characterizes its calculator results as informational and non-binding; they do not constitute a project-specified contract price.<ref>https://www.gaf.com/en-us/plan-design/homeowner-education/roof-cost</ref>
+== See also ==
+
+'''[[Roof]]'''
+
+'''[[Roof pitch]]'''
+
+'''[[Roof shingle]]'''
+
+'''[[Cost estimate]]'''
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

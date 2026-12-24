@@ -1,0 +1,88 @@
+{{AfC submission|d|reason|Why does this have two drafts back to back, which one are we supposed to review? Please remove one or the other, and please preview your draft before submitting.|u=Vyomchopra|ns=118|decliner=DoubleGrazing|declinets=20261026070450|ts=20261026065419}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Vyomchopra|ns=118|decliner=EaglesFan37|declinets=20260930055450|small=yes|ts=20260930034351}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Vyomchopra|ns=118|decliner=S0091|declinets=20260929200936|reason2=ai|small=yes|ts=20260929193301}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used Claude to get the hand written draft into a structured Wikipedia script manner with the {{ }} and technical writing aspects.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Vyomchopra|Vyomchopra]] ([[User talk:Vyomchopra|talk]]) 03:43, 30 September 2026 (UTC)}}
+
+{{AfC comment|1=In addition to the above, fails [[WP:PROMO]]. This needs be to completely rewritten by a human with sources that meet [[WP:NCORP]]. [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 20:09, 29 September 2026 (UTC)}}
+
+----
+
+{{Short description|Indian enterprise software company}}
+{{Infobox company
+| name             = MoveInSync
+| logo             = 
+| type             = [[Privately held company|Private]]
+| industry         = [[Enterprise software]], corporate transportation, workplace management
+| founded          = 2009 in [[Bengaluru]], [[Karnataka]], India
+| founders         = Deepesh Agarwal, Akash Maheshwari, Anuvrata Arora
+| hq_location_city = Bengaluru, Karnataka
+| hq_location_country = India
+| key_people       = Deepesh Agarwal ([[Chief executive officer|CEO]]); Akash Maheshwari ([[Chief technology officer|CTO]])
+| products         = MoveInSync (employee commute management), WorkInSync (workplace management)
+| website          = {{URL|moveinsync.com}}
+}}
+
+'''MoveInSync Technology Solutions Private Limited''', commonly known as '''MoveInSync''', is an Indian [[enterprise software]] company headquartered in [[Bengaluru]], [[Karnataka]].<ref name="bt2015" /> Founded in 2009, the company develops employee commute software used by organizations to schedule, track, and manage the daily commuting of their staff.<ref name="mobilityoutlook" /> It also offers a workplace-management product, WorkInSync, used to manage office space including desk booking, meeting-room booking, parking, visitor management, and cafeteria operations.<ref name="wis" />
+
+== History ==
+
+=== Founding and early pivot (2009–2015) ===
+MoveInSync was founded in 2009 in Bengaluru by three graduates of the [[Indian Institute of Technology (BHU) Varanasi]]: Deepesh Agarwal, Akash Maheshwari, and Anuvrata Arora.<ref name="bt2015" /><ref name="vccircle" /> It was initially launched as a consumer carpooling service called RideInSync before shifting to a business-to-business model.<ref name="bt2015" /> Google was an early client; the company has also named Amazon, Oracle, Infosys, HCL, and Tech Mahindra among its customers.<ref name="mobilityoutlook" />
+
+In August 2014, the company raised $2 million in Series A funding led by Inventus Capital Partners, Saama Capital, and [[Qualcomm Ventures]].<ref name="vccircle" /><ref name="inc42" />
+
+=== Series B and expansion (2018) ===
+In April 2018, MoveInSync raised $8 million in Series B funding led by [[Nexus Venture Partners]], with participation from Inventus Capital Partners, Saama Capital, and Qualcomm Ventures.<ref name="inc42" /><ref name="vccircle" />
+
+=== Workplace-management line (WorkInSync) ===
+MoveInSync launched its workplace-management product, WorkInSync, in 2020. According to the company, it introduced the product to help organizations manage office space as hybrid and distributed work expanded during the [[COVID-19 pandemic]].<ref name="wis" />
+
+=== Series C funding (2024) ===
+In January 2024, the company raised $15 million in Series C funding led by [[Bessemer Venture Partners]], with participation from Saama Capital, Qualcomm Ventures, Athera Venture Partners, and Nexus Venture Partners.<ref name="bw2024" /><ref name="moneycontrol" /> The company said the funds would go toward expanding its managed-fleet product, MoveInSync ONE, and into international markets including the Philippines, South Africa, and the Middle East.<ref name="bw2024" />
+
+=== Acquisition of eFmFm (2025) ===
+In May 2025, MoveInSync acquired eFmFm, an enterprise transport technology company founded in 2012 by Satish Goel. The company stated the acquisition would support further development in the employee commute space.<ref name="deccan2025" />
+
+== Products and services ==
+MoveInSync offers its software as a service under the name MoveInSync Ion, covering both employee commute management and, through WorkInSync, workplace management.<ref name="official" /> The commute-management software supports home-to-office cabs, shuttles, corporate car rental, carpooling, and inter-office shuttle routes, while the workplace-management software covers desk booking, meeting-room booking, parking, visitor management, and cafeteria management.<ref name="official" /><ref name="wis" />
+
+The company also offers MoveInSync ONE, a managed-fleet service that combines the software platform with a vehicle fleet and transport operations run by the company.<ref name="bw2024" />
+
+== Operations ==
+MoveInSync is privately held. Reported figures for its client count, Fortune 500 clients, and country footprint have varied by source and date; company and press materials between 2018 and 2025 have cited enterprise client counts ranging from around 50 to more than 400.<ref name="inc42" /><ref name="bw2024" />
+
+Total disclosed venture funding across the Series A (2014), Series B (2018), and Series C (2024) rounds has been reported at approximately $25 million to $32 million, with investors including Inventus Capital Partners, Saama Capital, Qualcomm Ventures, Nexus Venture Partners, Athera Venture Partners, and Bessemer Venture Partners.<ref name="inc42" /><ref name="bw2024" />
+
+== Mobility Symposium ==
+Since 2024, MoveInSync has organized an annual event in Bengaluru called the Mobility Symposium. The company has said the first edition produced a set of policy recommendations that were submitted to the Government of Karnataka.<ref name="nie2024" /> The 2025 edition, held on 10 October, was addressed by Priyank Kharge, Karnataka's Minister for Information Technology and Biotechnology; Member of Parliament Tejasvi Surya; and Maheshwar Rao, Chief Commissioner of the Greater Bengaluru Authority.<ref name="deccan-kharge" /><ref name="entrepreneur" /> The third edition was held on 8 October 2026 under the theme "Resilient Mobility".<ref name="nie2026" /><ref name="thehindu" />
+
+== Recognition ==
+In 2026, MoveInSync was ranked third on the India's Fastest-Growing Companies list published by ''[[Time (magazine)|TIME]]'' in partnership with [[Statista]], a ranking based on companies' revenue growth between the 2022 and 2025 fiscal years.<ref name="statista" /><ref name="time2026" />
+
+== References ==
+{{reflist|refs=
+<ref name="bt2015">{{cite news |title=Started in 2009, MoveInSync now has 75K staff across 10 cities |work=Business Today |date=2015-05-09}}</ref>
+<ref name="vccircle">{{cite news |title=Nexus leads Series B funding in employee transportation firm MoveInSync |work=VCCircle |date=2018-04-03}}</ref>
+<ref name="inc42">{{cite news |title=Employee Transportation Startup MoveInSync Raises $8 Mn In Series B Funding |work=Inc42 |date=2018-04-03}}</ref>
+<ref name="mobilityoutlook">{{cite news |title=How MoveInSync Is Redefining Corporate Transport In India |work=Mobility Outlook}}</ref>
+<ref name="wis">{{cite web |title=About MoveInSync |work=WorkInSync |url=https://www.workinsync.io/ |access-date=2026-10-26}}</ref>
+<ref name="official">{{cite web |title=MoveInSync Ion |work=MoveInSync |url=https://moveinsync.com/ |access-date=2026-10-26}}</ref>
+<ref name="bw2024">{{cite news |title=MoveInSync Secures $15 Mn In Series C From Bessemer Venture Partners |work=BW Disrupt |date=2024-01-29 |url=https://bwdisrupt.businessworld.in/article/MoveInSync-Secures-15-Mn-In-Series-C-From-Bessemer-Venture-Partners/30-01-2024-508100/ |access-date=2026-10-26}}</ref>
+<ref name="moneycontrol">{{cite news |title=Office commute platform MoveInSync raises $15 million funding from Bessemer Venture Partners |work=Moneycontrol |date=2024-01-29}}</ref>
+<ref name="deccan2025">{{cite news |title=Bengaluru-based MoveInSync acquires eFmFm to bring in more innovations in the employee commute space |work=Deccan Herald |date=2025-05-21 |url=https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-based-moveinsync-acquires-efmfm-to-bring-in-more-innovations-in-the-employee-commute-space-3554043 |access-date=2026-10-26}}</ref>
+<ref name="nie2024">{{cite news |title=Better footpaths, transport vital to decongest Bengaluru: Report |work=The New Indian Express |date=2025-03-13}}</ref>
+<ref name="deccan-kharge">{{cite news |title=Need innovative solutions for better public transport in Bengaluru: Priyank Kharge |work=Deccan Herald |date=October 2026}}</ref>
+<ref name="entrepreneur">{{cite news |title=Govt Serious About Making B'luru a Global City, Push to Become EV-Capital of India: Priyank Kharge |work=Entrepreneur India |date=October 2026}}</ref>
+<ref name="nie2026">{{cite news |title=Call for connected public transport, walkable streets in India |work=The New Indian Express |date=2026-10-09}}</ref>
+<ref name="thehindu">{{cite news |title=AI can optimise Bengaluru's bus network, but governance remains a bigger challenge |work=The Hindu |date=October 2026}}</ref>
+<ref name="statista">{{cite web |title=India's Fastest-Growing Companies 2026 |work=Statista |date=2026 |url=https://rankings.statista.com/en/fastest-growing-companies/rankings/fastest-growing-companies-india-2026 |access-date=2026-10-26}}</ref>
+<ref name="time2026">{{cite magazine |title=India's Fastest Growing Companies 2026 |magazine=TIME |date=2026}}</ref>
+}}
+
+{{DEFAULTSORT:MoveInSync}}
+[[:Category:Companies based in Bengaluru]]
+[[:Category:Software companies of India]]
+[[:Category:Indian companies established in 2009]]
+[[:Category:Transport software]]
+[[:Category:Software companies established in 2009]]

@@ -1,0 +1,43 @@
+{{Short description|Storo is a self-storage company in Belgium}}
+{{Draft topics|western-europe}}
+{{AfC topic|org}}
+{{AfC submission|||ts=20261001115210|u=FunnyVinc|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Deepl to help me translate https://nl.wikipedia.org/wiki/Storo_(bedrijf). I then used Gemini to double check if the copy was up to Wikipedia standards and see if the sources are eligble to use on the English Wikipedia. No content was created by an LLM, I only asked for advice and edited it personally.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:FunnyVinc|FunnyVinc]] ([[User talk:FunnyVinc|talk]]) 11:52, 1 October 2026 (UTC)}}
+{{AfC submission|d|ai|u=FunnyVinc|ns=118|demo=|decliner=JavaHurricane|declinets=20260930151614|ts=20260930141111}} <!-- Do not remove this line! -->
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox company
+| name = Storo
+| type = [[Private company|Private]]
+| industry = [[Self storage]]
+| founded = 2020
+| products = Automated self-storage units
+| website = {{URL|https://www.storo.be}}
+| number_of_locations = 7
+| headquarters = [[Belgium]]
+}}
+
+'''Storo''' is a Belgian company operating in the [[self storage]] sector.<ref name="storo_locations">{{cite web |title=Huur een opslagruimte – Onze vestigingen |url=https://www.storo.be/nl/vestigingen/ |access-date=9 September 2026 |publisher=Storo}}</ref> The company develops and operates self-storage facilities where private and commercial customers can rent individual storage units.<ref name="storo_locations" />
+
+== History ==
+Storo opened its first facility in [[Brecht, Belgium|Brecht]] in 2020.<ref name="hln_brecht">{{cite news |title=Storo opent eerste vestiging in Brecht: opslagruimtes vanaf één vierkante meter |url=https://www.hln.be/brecht/storo-opent-eerste-vestiging-in-brecht-opslagruimtes-vanaf-een-vierkante-meter~ab8e11ad/ |access-date=13 March 2026 |newspaper=[[Het Laatste Nieuws|HLN]]}}</ref> Shortly after, a second location was opened in [[Mechelen]].<ref name="property_forum">{{cite news |date=13 March 2023 |title=Mitiska REIM inks strategic partnership with STORO |url=https://www.property-forum.eu/news/mitiska-reim-inks-strategic-partnership-with-storo/15040 |access-date=13 March 2026 |newspaper=Property Forum}}</ref><ref name="hln_mechelen">{{cite news |title=Storo opent self-storage concept in Maanstraat: ‘Eerste volledig digitale van België’ |url=https://www.hln.be/mechelen/storo-opent-self-storage-concept-in-maanstraat-eerste-volledig-digitale-van-belgie~ac584b8d/ |access-date=13 March 2026 |newspaper=[[Het Laatste Nieuws|HLN]]}}</ref>
+
+In 2023, European real estate investor Mitiska REIM acquired a stake in Storo's self-storage sites through its MEREP 3 fund.<ref name="property_forum" /><ref name="iss_mitiska">{{cite news |date=15 March 2023 |title=Mitiska REIM Forms Strategic Partnership With Storo to Expand Self-Storage Portfolio |url=https://www.insideselfstorage.com/self-storage-industry-news/mitiska-reim-forms-strategic-partnership-with-storo-to-expand-self-storage-portfolio |access-date=13 March 2026 |newspaper=[[Inside Self-Storage]]}}</ref> According to reports, the partnership was aimed at further expansion within Belgium and later into other European markets.<ref name="property_forum" />
+
+In the following years, Storo expanded with additional locations. In [[Roeselare]], a former furniture store was converted into a self-storage facility,<ref name="hln_roeselare">{{cite news |title=STORO turnt leegstaande meubelzaak om tot self-storage concept met 462 opslagruimtes |url=https://www.hln.be/roeselare/storo-turnt-leegstaande-meubelzaak-om-tot-self-storage-concept-met-462-opslagruimtes~a5fe94b8/ |access-date=13 March 2026 |newspaper=[[Het Laatste Nieuws|HLN]]}}</ref> while former office and commercial buildings in [[Groot-Bijgaarden]] and [[Zaventem]] were transformed into storage space.<ref name="officerentinfo">{{cite news |title=Mitiska REIM and STORO Expand Their Self-Storage Presence with New Facility Near Brussels |url=https://www.officerentinfo.be/article/officemarket-news/mitiska-reim-and-storo-expand-their-self-storage-presence-with-new-facility-near-brussels |access-date=13 March 2026 |newspaper=OfficeRentInfo}}</ref><ref name="made_in">{{cite news |title=Storo geeft kantoorgebouw tweede leven als moderne self-storage |url=https://www.made-in.be/vlaams-brabant/storo-geeft-kantoorgebouw-tweede-leven-als-moderne-self-storage/ |access-date=13 March 2026 |newspaper=Made in Vlaams-Brabant}}</ref> In 2026, Storo opened its largest facility to date, accommodating 750 storage boxes at the Noorderlaan in [[Antwerp]].<ref name="hln_antwerpen">{{cite news |date=2 June 2026 |title=Nieuwe opslagsite van familiebedrijf met 750 opbergboxen opent aan Noorderlaan |url=https://www.hln.be/antwerpen/nieuwe-opslagsite-van-familiebedrijf-met-750-opbergboxen-opent-aan-noorderlaan~a1aaca64/ |access-date=10 September 2026 |newspaper=[[Het Laatste Nieuws|HLN]]}}</ref> The building, previously owned by elevator manufacturer Hugo De Jongh, was repurposed into a modern self-storage facility.<ref name="hln_antwerpen" />
+
+Storo rents out individual storage units of various sizes to private individuals and businesses.<ref name="storo_locations" /> The company uses a digital reservation and access model, allowing customers to book online and gain access using a mobile application.<ref name="property_forum" />
+
+Storo operates facilities in [[Brecht, Belgium|Brecht]], [[Mechelen]], [[Roeselare]], [[Groot-Bijgaarden]], [[Zaventem]], [[Antwerp]], and [[Evere]].<ref name="storo_locations" />
+
+== External links ==
+
+* {{Official website|https://www.storo.be}}
+
+== References ==
+{{reflist}}{{Translated page|nl|Storo (bedrijf)}}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

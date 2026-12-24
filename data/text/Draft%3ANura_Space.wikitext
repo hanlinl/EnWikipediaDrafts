@@ -1,0 +1,70 @@
+{{AfC submission|d|corp|u=FNPJ|ns=118|decliner=Silvers Rayleigh|declinets=20261020021227|ts=20261020}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: I used an AI chatbot (Anthropic's Claude) to assist with research and to produce the initial wikitext. I supplied the subject, corrected details against published sources, and reviewed each statement and citation before publishing. I have not included the chat transcript as it contains unrelated personal material. [[User:FNPJ|FNPJ]] ([[User talk:FNPJ|talk]]) 00:37, 20 October 2026 (UTC)}}
+
+----
+
+{{COI|date=October 2026}}
+{{Infobox company
+| name             = Nura Space
+| logo             = Nura Space wordmark.png
+| logo_size        = 220px
+| type             = [[Privately held company|Private]]
+| industry         = [[Software as a service]], Workplace management, [[Internet of things]]
+| founded          = {{Start date and age|2017}} in [[Melbourne]], Australia
+| founders         = Anton Schiavello<br />Peter Schiavello
+| hq_location_city = [[Melbourne]], [[Victoria (state)|Victoria]]
+| hq_location_country = Australia
+| key_people       = Anton Schiavello (co-founder and CEO)
+| products         = Workplace management platform; Nura Vision desk device
+| parent           = Schiavello Group
+| website          = {{URL|nuraspace.com}}
+}}
+
+'''Nura Space''' is an Australian [[software as a service]] company that develops a workplace management platform for [[hybrid work]]. Founded in [[Melbourne]] in 2017, the company is a subsidiary of the Schiavello Group, a privately owned Australian furniture manufacturing, construction and property business.<ref name="bdm"/><ref name="iota"/> The platform combines booking of desks, meeting rooms, lockers and car spaces with occupancy analytics, visitor management and space planning tools, and is supported by proprietary [[Internet of things|IoT]] hardware.<ref name="about"/>
+
+== History ==
+Nura Space was established in 2017 within the Schiavello Group, led by Anton Schiavello, a member of the founding family.<ref name="bdm"/> The platform was developed from insights gathered during Schiavello's workplace change-management programmes and was initially trialled in a small number of enterprise environments.<ref name="bdm"/>
+
+The product was publicly launched as a standalone offering in late 2020, during the [[COVID-19 pandemic]], with the Schiavello Group planning to deploy it across its own seven Australian offices.<ref name="iota"/> At launch the company said it would target medium and large enterprises in Australia before expanding to the United States, United Kingdom and Asia, and that the software was hosted on [[Microsoft Azure]] with an integration to [[Microsoft Teams]] scheduled for early 2021.<ref name="iota"/>
+
+In 2023, Schiavello Furniture released NEXUS, a range of technology-integrated furniture including height-adjustable workstations, locker storage and meeting room booking panels that operate through the Nura Space platform.<ref name="nexus"/>
+
+== Products ==
+The Nura Space platform is delivered through a web dashboard and mobile applications for [[iOS]] and [[Android (operating system)|Android]].<ref name="appstore"/> Its functions include desk, room, locker and car park booking, team and neighbourhood zoning, mobile check-in, visitor management, real-time occupancy analytics and block-and-stack scenario planning for office portfolios.<ref name="about"/> The platform integrates with [[Microsoft 365]], [[Microsoft Azure|Azure Active Directory]] and Microsoft Teams, as well as third-party systems such as Vecos smart lockers and occupancy sensors.<ref name="schfurn"/>
+
+The company also designs its own hardware, including the Nura Vision above-desk device, which combines a touchscreen with NFC and presence sensing to provide check-in, desk status indication and ambient availability signalling, and a power control module and remote sit-stand controller for height-adjustable desks.<ref name="about"/><ref name="nexus"/>
+
+== Awards ==
+In June 2025 Nura Vision, developed by Nura Space and exhibited by its parent company Schiavello, won the Gold award in the Technology – Integrated Solutions category at the Best of NeoCon awards, judged by a 42-member jury at the NeoCon commercial interiors show at [[The Merchandise Mart]], [[Chicago]].<ref name="neocon2025"/><ref name="iands2025"/>
+
+== Ownership ==
+Nura Space operates through Nura Space Technology Services Pty Ltd and is backed by the Schiavello Group, whose managing director Peter Schiavello is a co-founder of the company.<ref name="about"/><ref name="bdm"/> Schiavello Group has stated it continues to provide support and funding for the platform's development.<ref name="bdm"/>
+
+== See also ==
+* [[Hot desking]]
+* [[Hybrid work]]
+* [[Smart building]]
+* [[Draft:Schiavello Group|Schiavello Group]] (draft)
+
+== References ==
+{{reflist|refs=
+<ref name="bdm">{{cite news |title=Schiavello-backed IoT Nura Space launches |work=Business Daily Media |date=2020 |url=https://www.businessdailymedia.com/sme-business-news/7356-schiavello-backed-iot-nura-space-launches |access-date=20 October 2026}}</ref>
+<ref name="iota">{{cite news |title=Nura Space exploits IoT for workspace management |work=IoT Australia |date=13 January 2021 |url=https://www.iotaustralia.org.au/2021/01/13/iotnewanz/nura-space-exploits-iot-for-workspace-management/ |access-date=20 October 2026}}</ref>
+<ref name="nexus">{{cite web |title=The power of NEXUS: harnessing technology to transform workspaces |website=Schiavello Furniture |date=2023 |url=https://schiavellofurniture.com/news/the-power-of-nexus-harnessing-technology-to-transform-workspaces |access-date=20 October 2026}}</ref>
+<ref name="schfurn">{{cite web |title=Nura Space – Workplace Management Technology |website=Schiavello Furniture |url=https://schiavellofurniture.com/products/nura-space |access-date=20 October 2026}}</ref>
+<ref name="about">{{cite web |title=About Nura Space |website=Nura Space |url=https://www.nuraspace.com/about-us |access-date=20 October 2026}}</ref>
+<ref name="appstore">{{cite web |title=Nura Space |website=App Store |publisher=Apple |url=https://apps.apple.com/au/app/nura-space/id1537348158 |access-date=20 October 2026}}</ref>
+<ref name="neocon2025">{{cite web |title=Best of NeoCon 2025 Winners |website=NeoCon |date=June 2025 |url=https://neocon.com/awards/best-of-neocon/winners-2025 |access-date=20 October 2026}}</ref>
+<ref name="iands2025">{{cite news |title=Winners Named for Best of NeoCon 2025 |work=i+s Design |date=9 June 2025 |url=https://www.iands.design/industry-news/article/55295739/winners-named-for-best-of-neocon-2025 |access-date=20 October 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://www.nuraspace.com}}
+
+{{DEFAULTSORT:Nura Space}}
+[[:Category:Software companies of Australia]]
+[[:Category:Companies based in Melbourne]]
+[[:Category:Australian companies established in 2017]]
+[[:Category:Software companies established in 2017]]
+[[:Category:Internet of things companies]]

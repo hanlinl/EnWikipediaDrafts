@@ -1,0 +1,240 @@
+{{AfC submission|d|corp|u=Slipstream301|ns=118|decliner=El Banhara|declinets=20261110100329|ts=06:49, 10 November 2026 (UTC)}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Here is local news about camps and student showcases, and the CTV and Radio-Canada pieces are short reports on the showcase event rather than in-depth coverage of the company [[User:El Banhara|El Banhara]] ([[User talk:El Banhara|talk]]) 10:03, 10 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to help draft this article from news coverage I supplied and to format the wikitext and citations. I reviewed and edited every sentence, verified each source, and removed claims the sources did not support.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Slipstream301|Slipstream301]] ([[User talk:Slipstream301|talk]]) 06:59, 10 November 2026 (UTC)}}
+
+----
+
+{{Short description|Canadian education company}}
+{{Draft topics|media|north-america|stem}}
+{{AfC topic|org}}
+
+{{Infobox organization
+| name          = Nanan STEM Academy Inc.
+| type          = Education company
+| headquarters  = [[Moose Jaw]], [[Saskatchewan]], Canada
+| key_people    = Shaun Nanan (co-founder and academic director)
+| website       = {{URL|https://www.nananacademy.com}}
+}}
+
+'''Nanan STEM Academy''' is a Canadian education company based in [[Moose Jaw]], [[Saskatchewan]]. It teaches coding, game development, robotics, entrepreneurship, and artificial intelligence to youth and adults, with programs in Moose Jaw and [[Regina, Saskatchewan|Regina]].<ref name="mjtoday2026" /><ref name="discoverMJ_mjbex2026" /> The academy holds a public student showcase twice a year at the [[Saskatchewan Science Centre]] and has received two Moose Jaw Business Excellence Awards.<ref name="ctvnews2026" /><ref name="discoverMJ_mjbex2023" /><ref name="discoverMJ_mjbex2026" />
+
+==History==
+
+The academy began in Moose Jaw, offering workshops at the Moose Jaw Public Library and local schools. It held its first student showcase at the Grant Hall Hotel in Moose Jaw in November 2022.<ref name="mjtoday_showcase2022" /><ref name="discoverMJ_showcase2022" />
+
+In March 2023, the academy partnered with [[Cowessess First Nation]] to launch a First Nations Family STEM Program.<ref name="mjtoday_cowessess" /><ref name="mjtoday_aboriginal" /> By 2024, it was running classes in Regina, where students from Cowessess and [[Piapot First Nation]] attended weekend sessions funded by K+S Potash Canada and [[Enbridge]].<ref name="discoverMJ_showcase2024" /><ref name="enbridge2024" /><ref name="kspotash2025" />
+
+As of 2026, the academy offers programs in English and French, and serves students from both Moose Jaw and Regina.<ref name="mjtoday2026" /> Its co-founder and academic director is Shaun Nanan.<ref name="mjtoday2026" /><ref name="discoverMJ_seniors2026" />
+
+==Programs==
+
+The academy organizes its courses into three streams.<ref name="mjtoday2026" />
+
+===Youth===
+
+The youth stream serves students in grades 3 to 12. Courses are grouped by skill level rather than grade, and range from introductory coding with [[Scratch (programming language)|Scratch]] and beginner robotics to advanced game development with [[Godot (game engine)|Godot]], circuit design, and autonomous vehicles.<ref name="mjtoday2026" /> A youth entrepreneurship course takes students from an idea to selling a product at a trade show, with lessons in financial literacy and marketing.<ref name="mjtoday2026" />
+
+The academy also runs summer camps in Moose Jaw with Holy Trinity Catholic School Division and Skills Canada Saskatchewan.<ref name="mjtoday_summer2023" /><ref name="mjtoday_summer2024" /><ref name="mjtoday_summer2025" />
+
+===Professional===
+
+The professional stream offers a certificate in game development using [[Unreal Engine]] and micro-credentials in artificial intelligence.<ref name="mjtoday2026" />
+
+===Older adults===
+
+A separate stream teaches computer literacy and online safety to adults aged 55 and older. In 2026, the academy ran a six-week computer basics course in Moose Jaw with the Palliser Regional Library and the [[Canadian Red Cross]], covering internet browsing, email, video conferencing, social media, and cloud computing.<ref name="discoverMJ_seniors2026" /><ref name="mjtoday2026" />
+
+==Student showcases==
+
+The academy has held a public student showcase every year since 2022.<ref name="mjtoday_showcase2022" /><ref name="ctvnews2025" /> Later editions moved to the Saskatchewan Science Centre in Regina.<ref name="discoverMJ_showcase2024" /><ref name="ctvnews2025" /> By 2026, the event, called Ideas to Impact, was held each May and October.<ref name="mjtoday2026" /><ref name="radiocanada2026" /> At the October 2026 edition, students from Moose Jaw and Regina presented robots, video games, and products they had made, and the academy demonstrated a humanoid robot and a robot dog.<ref name="ctvnews2026" /><ref name="mjtoday2026" /><ref name="radiocanada2026" />
+
+==Recognition==
+
+In April 2023, the academy received the "Hell Yeah" Award, sponsored by [[Scotiabank]], at the 21st annual Moose Jaw Business Excellence Awards.<ref name="discoverMJ_mjbex2023" /><ref name="mjtoday_mjbex2023" /> In April 2026, it received the Business Innovation Award at the 24th annual awards.<ref name="discoverMJ_mjbex2026" />
+
+The academy was featured in the Fall 2023 issue of ''CAA Magazine''.<ref name="caamagazine2023" />
+
+==References==
+
+{{Reflist|refs=
+
+<ref name="mjtoday_showcase2022">{{cite web
+ |title=Nanan STEM Academy holds inaugural showcase at Grant Hall
+ |work=Moose Jaw Today
+ |date=November 7, 2022
+ |url=https://www.moosejawtoday.com/local-news/nanan-stem-academy-holds-first-annual-showcase-at-grant-hall-6067181
+ |access-date=2026-11-10
+}}</ref>
+
+<ref name="discoverMJ_showcase2022">{{cite web
+ |title=Local students showcase technological achievements
+ |work=Discover Moose Jaw
+ |date=November 8, 2022
+ |url=https://www.discovermoosejaw.com/articles/local-students-showcase-technological-achievements
+ |access-date=2026-11-10
+}}</ref>
+
+<ref name="mjtoday_cowessess">{{cite web
+ |title=Moose Jaw's Nanan STEM Academy partners with Cowessess First Nation
+ |work=Moose Jaw Today
+ |date=March 12, 2023
+ |url=https://www.moosejawtoday.com/local-news/moose-jaws-nanan-stem-academy-partners-with-cowessess-first-nation-6685354
+ |access-date=2026-11-10
+}}</ref>
+
+<ref name="mjtoday_aboriginal">{{cite web
+ |title=Moose Jaw's Nanan STEM Academy helps Aboriginal youths enjoy science activities
+ |work=Moose Jaw Today
+ |date=March 21, 2023
+ |url=https://www.moosejawtoday.com/local-news/moose-jaws-nanan-stem-academy-helps-aboriginal-youths-enjoy-science-activities-6735626
+ |access-date=2026-11-10
+}}</ref>
+
+<ref name="discoverMJ_mjbex2023">{{cite web
+ |title=14 awards handed out at 21st annual MJBEX Gala
+ |work=Discover Moose Jaw
+ |date=April 19, 2023
+ |url=https://www.discovermoosejaw.com/articles/14-awards-handed-out-at-21st-annual-mjbex-gala
+ |access-date=2026-11-10
+}}</ref>
+
+<ref name="mjtoday_mjbex2023">{{cite web
+ |title=2023 MJBEX event celebrates community business with sold-out gala
+ |work=Moose Jaw Today
+ |date=April 20, 2023
+ |url=https://www.moosejawtoday.com/local-news/2023-mjbex-event-celebrates-community-business-with-sold-out-gala-6882620
+ |access-date=2026-11-10
+}}</ref>
+
+<ref name="mjtoday_summer2023">{{cite web
+ |title=Nanan Academy summer camp leapfrogs students to front of tech pack
+ |work=Moose Jaw Today
+ |date=August 2, 2023
+ |url=https://www.moosejawtoday.com/local-news/nanan-academy-summer-camp-leapfrogs-students-to-front-of-tech-pack-7357805
+ |access-date=2026-11-10
+}}</ref>
+
+<ref name="caamagazine2023">{{cite magazine
+ |title=Fall 2023 issue
+ |magazine=CAA Magazine
+ |date=Fall 2023
+ |page=10
+ |url=https://706052.fs1.hubspotusercontent-na1.net/hubfs/706052/CAA-Digital-Magazine-Fall-2023-Issue.pdf
+ |access-date=2026-11-10
+}}</ref>
+
+<ref name="discoverMJ_showcase2024">{{cite web
+ |last=Edgar
+ |first=Gordon
+ |title=Nanan Academy students show off coding, robotics work at Sask Science Centre
+ |work=Discover Moose Jaw
+ |date=May 14, 2024
+ |url=https://discovermoosejaw.com/articles/nanan-academy-students-show-off-coding-robotics-work-at-sask-science-centre
+ |access-date=2026-11-10
+}}</ref>
+
+<ref name="enbridge2024">{{cite web
+ |title=Prairie pupils young and old discover "a family can learn together"
+ |publisher=Enbridge
+ |date=June 21, 2024
+ |url=https://www.enbridge.com/stories/2024/june/nanan-academy-regina-cowessess-first-nation-family-stem-learning
+ |access-date=2026-11-10
+}}</ref>
+
+<ref name="mjtoday_summer2024">{{cite web
+ |title=Nanan STEM Academy helps students learn valuable life skills through science and feedback
+ |work=Moose Jaw Today
+ |date=August 3, 2024
+ |url=https://www.moosejawtoday.com/local-news/nanan-stem-academy-helps-students-learn-valuable-life-skills-through-science-and-feedback-9304247
+ |access-date=2026-11-10
+}}</ref>
+
+<ref name="kspotash2025">{{cite web
+ |title=Empowering Youth Through Culture and Coding
+ |publisher=K+S Potash Canada
+ |date=January 16, 2025
+ |url=https://ks-potashcanada.com/impact-stories/nanan-academy/
+ |access-date=2026-11-10
+}}</ref>
+
+<ref name="mjtoday_summer2025">{{cite web
+ |title=Nanan STEM Academy summer camp inspires future innovators
+ |work=Moose Jaw Today
+ |date=August 8, 2025
+ |url=https://www.moosejawtoday.com/local-news/nanan-stem-academy-summer-camp-inspires-future-innovators-11040605
+ |access-date=2026-11-10
+}}</ref>
+
+<ref name="ctvnews2025">{{cite web
+ |last=Smith
+ |first=Damian
+ |title=Nanan STEM Academy hosts student fair for fourth year in a row
+ |work=CTV News Regina
+ |date=October 25, 2025
+ |url=https://www.ctvnews.ca/regina/article/nanan-stem-academy-hosts-student-fair-for-fourth-year-in-a-row/
+ |access-date=2026-11-10
+}}</ref>
+
+<ref name="discoverMJ_mjbex2026">{{cite web
+ |last=Haughton
+ |first=Jay D.
+ |title=Local businesses & residents honoured at 24th annual MJBEX Awards
+ |work=Discover Moose Jaw
+ |date=April 23, 2026
+ |url=https://discovermoosejaw.com/articles/local-businesses--residents-honoured-at-24th-annual-mjbex-awards
+ |access-date=2026-11-10
+}}</ref>
+
+<ref name="discoverMJ_seniors2026">{{cite web
+ |last=England
+ |first=TJ
+ |title=Free computer basics course returns to Moose Jaw to help older adults build digital confidence
+ |work=Discover Moose Jaw
+ |date=July 23, 2026
+ |url=https://www.discovermoosejaw.com/articles/free-computer-basics-course-returns-to-moose-jaw-to-help-older-adults-build-digital-confidence
+ |access-date=2026-11-10
+}}</ref>
+
+<ref name="radiocanada2026">{{cite web
+ |last=Compaoré
+ |first=Wendyam Valentin
+ |title=De jeunes passionnés de technologie dévoilent leurs créations au Centre des sciences
+ |trans-title=Young technology enthusiasts unveil their creations at the Science Centre
+ |work=Radio-Canada
+ |language=fr
+ |date=October 24, 2026
+ |url=https://ici.radio-canada.ca/nouvelle/2295614/regina-technologie-jeunes-robots-jeux-video
+ |access-date=2026-11-10
+}}</ref>
+
+<ref name="ctvnews2026">{{cite web
+ |last=Smith
+ |first=Damian
+ |title=Dancing robot featured at Nanan Academy's bi-annual showcase
+ |work=CTV News Regina
+ |date=October 25, 2026
+ |url=https://www.ctvnews.ca/regina/article/dancing-robot-featured-at-nanan-academys-bi-annual-showcase/
+ |access-date=2026-11-10
+}}</ref>
+
+<ref name="mjtoday2026">{{cite web
+ |last=Walker
+ |first=Aaron
+ |title=Learning by creating: Nanan Academy students showcase STEM projects
+ |work=Moose Jaw Today
+ |date=October 26, 2026
+ |url=https://www.moosejawtoday.com/local-news/learning-by-creating-nanan-academy-students-showcase-stem-projects-12938500
+ |access-date=2026-11-10
+}}</ref>
+
+}}
+
+==External links==
+* {{Official website|https://www.nananacademy.com}}
+
+[[:Category:Education companies of Canada]]
+[[:Category:Companies based in Saskatchewan]]
+[[:Category:Moose Jaw]]
+[[:Category:Science education]]

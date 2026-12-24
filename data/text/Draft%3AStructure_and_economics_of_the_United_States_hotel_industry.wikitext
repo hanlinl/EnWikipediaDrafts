@@ -1,0 +1,121 @@
+{{AI-generated|date=December 2026}}
+{{AfC submission|d|ai|u=Zahir101|ns=118|decliner=Sulfurboy|declinets=20261211063642|ts=20261210181013}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow the usage of AI to generate draft content. Please see [[WP:NOLLM]] . This draft will need to be fully re-written, not merely re-phrased, using your own words and citing sources that you check before it should be submitted again. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 06:36, 11 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I reviewed, edited, formatted, and submitted the article.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Zahir101|Nasir Zahir]] ([[User talk:Zahir101|talk]]) 18:10, 10 December 2026 (UTC)}}
+
+----
+{{Short description|Structure and economics of US hotels}}
+{{Draft topics|north-america|business-and-economics}}
+{{AfC topic|stem}}
+
+== Historical development ==
+
+Many different types of hotel brands have been created.<ref>{{cite journal
+ |last1=Butters
+ |first1=R. Andrew
+ |last2=Hubbard
+ |first2=Thomas N.
+ |title=Industry Structure, Segmentation, and Quality Competition in the U.S. Hotel Industry
+ |journal=The Journal of Industrial Economics
+ |year=2023
+ |volume=71
+ |issue=2
+ |pages=491–537
+ |doi=10.1111/joie.12330
+}}</ref>
+
+== Hotel ownership and management ==
+
+A hotel management company manages the hotel for the owner and is responsible for ensuring that hotel standards are met.<ref name="deRoos">{{cite journal
+ |last=deRoos
+ |first=Jan A.
+ |title=Hotel Management Contracts—Past and Present
+ |journal=Cornell Hospitality Quarterly
+ |year=2010
+ |volume=51
+ |issue=1
+ |pages=68–80
+ |doi=10.1177/1938965509354865
+ |url=https://hdl.handle.net/1813/71689
+}}</ref>
+
+=== Hotel franchising ===
+
+Franchise companies charge a fee for the use of their brand names. In some cases, they also manage the hotel for the owner.<ref name="deRoos"/>
+
+== Hotel economics ==
+
+=== Revenue and operating expenses ===
+
+Hotels generate revenue by selling group and individual room reservations and through food and beverage outlets.
+
+Major operating expenses include payroll, franchise fees, and food and beverage costs.<ref name="CBRE">{{cite web
+ |last1=Mandelbaum
+ |first1=Robert
+ |last2=Grigg
+ |first2=Andrea
+ |title=All Eyes on Operating Costs in 2025: Lessons Learned in 2024
+ |publisher=CBRE
+ |date=8 May 2025
+ |url=https://www.cbre.com/insights/articles/all-eyes-on-operating-costs-in-2025-lessons-learned-in-2024
+}}</ref>
+
+=== Financial performance ===
+
+Hotel owners and management companies measure the financial performance of a hotel using the following metrics:
+
+* Occupancy
+* Average daily rate (ADR)
+* Revenue per available room (RevPAR)
+* Gross operating profit (GOP)
+* Net operating income (NOI)
+
+<ref name="OCC">{{cite report
+ |author=Office of the Comptroller of the Currency
+ |title=Commercial Real Estate Lending
+ |series=Comptroller's Handbook
+ |edition=2.0
+ |page=124
+ |url=https://www.occ.treas.gov/publications-and-resources/publications/comptrollers-handbook/files/commercial-real-estate-lending/pub-ch-commercial-real-estate.pdf
+}}</ref><ref name="CBRE"/><ref name="Paul">{{cite web
+ |last=Paul
+ |first=Sanil
+ |title=Demystifying Hotel Investment Analysis: A Data-Driven Framework
+ |publisher=The Counselors of Real Estate
+ |date=24 June 2026
+ |url=https://cre.org/real-estate-issues/demystifying-hotel-investment-analysis-a-data-driven-framework/
+}}</ref>
+
+== Hotel development and investment ==
+
+Before developing or purchasing a hotel, an owner considers:
+
+* Location and demand drivers.
+* Competitive properties and pricing power.
+* Historical and projected net operating income.
+* Capital expenditures and deferred maintenance.
+* Brand and management suitability.
+* Physical property conditions and development risks.
+* Exit and refinancing assumptions.
+
+<ref name="OCC"/><ref name="Paul"/><ref>{{cite web
+ |last=Rushmore
+ |first=Stephen
+ |title=How to Test Hotel Feasibility
+ |publisher=HVS
+ |date=26 September 2011
+ |url=https://publications.hvs.com/article/5456-How-to-Test-Hotel-Feasibility
+}}</ref>
+
+== See also ==
+* [[Hotel]]
+* [[Hospitality industry]]
+* [[Tourism in the United States]]
+* [[Franchising]]
+* [[Revenue management]]
+* [[Real estate investment trust]]
+
+== References ==
+{{Reflist}}

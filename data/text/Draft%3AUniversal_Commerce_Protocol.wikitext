@@ -1,0 +1,104 @@
+{{AfC submission|d|ai|u=Dipanshu Saini Creative|ns=118|decliner=Helpful Raccoon|declinets=20261010030815|ts=20261009180040}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Dipanshu Saini Creative|ns=118|decliner=S0091|declinets=20261008174158|small=yes|ts=20261008114924}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Please ''delete'' (not just rewrite) all text, while keeping the review templates, and start over without an LLM. See [[Help:Your first article]] for general advice. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 03:08, 10 October 2026 (UTC)}}
+
+{{AfC comment|1=Most of the sources are either repeating what Google says or Google itself which are not independent sources.  [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 17:41, 8 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to assist with drafting, organizing, and checking the source-based content of this draft.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Dipanshu Saini Creative|Dipanshu Saini Creative]] ([[User talk:Dipanshu Saini Creative|talk]]) 11:49, 8 October 2026 (UTC)}}
+
+----
+
+{{Short description|AI commerce protocol}}
+{{Draft topics|internet-culture|software|computing|technology}}
+{{AfC topic|stem}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+'''Universal Commerce Protocol''' ('''UCP''') is an open standard developed by Google and industry partners for enabling artificial intelligence agents, businesses, and payment providers to communicate during online commerce transactions. Announced in January 2026, the protocol was designed to support interactions across product discovery, checkout, and post-purchase services. Its launch partners included Shopify, Etsy, Wayfair, Target, and Walmart.<ref>{{cite web
+|last=Mehta
+|first=Ivan
+|title=Google announces a new protocol to facilitate commerce using AI agents
+|url=https://techcrunch.com/2026/01/11/google-announces-a-new-protocol-to-facilitate-commerce-using-ai-agents/
+|website=TechCrunch
+|date=2026-01-11
+|access-date=2026-10-09
+}}</ref><ref>{{cite web
+|title=Google brings buy buttons to Gemini and AI search
+|url=https://www.theverge.com/news/860446/google-ai-shopping-standard-buy-button-gemini
+|website=The Verge
+|date=2026-01-12
+|access-date=2026-10-09
+}}</ref>
+
+== Development ==
+
+UCP was announced on 11 January 2026 at the National Retail Federation's annual conference. The standard was intended to reduce the need for separate integrations between individual AI shopping platforms and retailers. Its launch involved companies from retail, technology, and payments, including Shopify, Etsy, Wayfair, Target, Walmart, Visa, Mastercard, PayPal, and Stripe.<ref>{{cite web
+|last=Tyko
+|first=Kelly
+|title=Google, Shopify and retailers push AI shopping standard
+|url=https://www.axios.com/2026/01/11/google-shopify-ai-shopping-standard-nrf-2026
+|website=Axios
+|date=2026-01-11
+|access-date=2026-10-09
+}}</ref>
+
+== Design ==
+
+UCP defines a common interface through which consumer-facing applications, businesses, and payment providers can exchange information during commerce transactions. Its technical specification describes capabilities for operations such as checkout, shopping carts, identity linking, and order-related services. It is designed to work alongside other protocols, including Agent2Agent (A2A), the Model Context Protocol (MCP), and Google's Agent Payments Protocol (AP2).<ref>{{cite web
+|title=Under the Hood: Universal Commerce Protocol (UCP)
+|url=https://developers.googleblog.com/under-the-hood-universal-commerce-protocol-ucp/
+|website=Google Developers
+|date=2026-01-11
+|access-date=2026-10-09
+}}</ref><ref>{{cite web
+|title=Overview - Universal Commerce Protocol (UCP)
+|url=https://ucp.dev/2026-01-11/specification/overview/
+|website=Universal Commerce Protocol
+|access-date=2026-10-09
+}}</ref>
+
+== Industry response ==
+
+The protocol became part of wider competition over standards for AI-assisted shopping. In April 2026, Amazon joined the technical council overseeing UCP, alongside companies including Meta, Microsoft, Stripe, and Salesforce. The council was intended to help guide the standard's development. The move followed Amazon's initial absence from the list of retail partners announced at UCP's launch.<ref>{{cite web
+|title=Marketplace Briefing: Amazon joins Google-backed shopping effort, suggesting a shift in AI strategy
+|url=https://www.modernretail.co/technology/marketplace-briefing-amazon-joins-google-backed-shopping-effort-suggesting-a-shift-in-ai-strategy/
+|website=Modern Retail
+|access-date=2026-10-09
+}}</ref>
+
+== Reception ==
+
+In January 2026, consumer-policy advocate Lindsay Owens raised concerns about how AI-assisted shopping could use consumer information and personalized offers. Her comments followed the release of UCP and related Google shopping plans. Google disputed the interpretation that these features would allow merchants to charge individual consumers higher prices based on their personal data, saying that its policies prohibited merchants from displaying prices on Google that exceeded those on their own websites.<ref>{{cite web
+|last=Bort
+|first=Julie
+|title=A consumer watchdog issued a warning about Google's AI agent shopping protocol — Google says she's wrong
+|url=https://techcrunch.com/2026/01/13/a-consumer-watchdog-issued-a-warning-about-googles-ai-agent-shopping-protocol-google-says-shes-wrong/
+|website=TechCrunch
+|date=2026-01-13
+|access-date=2026-10-09
+}}</ref>
+
+== Adoption ==
+
+In May 2026, Google expanded the planned uses of UCP beyond conventional retail checkout, announcing support for additional commerce categories, including hotel bookings and local food delivery, as well as plans to extend availability beyond the United States. The announcement formed part of Google's broader effort to integrate AI-assisted shopping across its products.<ref>{{cite web
+|last=Malik
+|first=Aisha
+|title=Google's new Universal Cart wants to follow your entire shopping journey across the internet
+|url=https://techcrunch.com/2026/05/19/googles-new-universal-cart-wants-to-follow-your-entire-shopping-journey-across-the-internet/
+|website=TechCrunch
+|date=2026-05-19
+|access-date=2026-10-09
+}}</ref>
+
+== See also ==
+
+* [[Agentic commerce]]
+* [[Artificial intelligence]]
+* [[Electronic commerce]]
+* [[AI agent]]
+* [[Model Context Protocol]]
+* [[Agent2Agent]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

@@ -1,0 +1,137 @@
+{{AI-generated|date=October 2026}}
+{{AfC submission|d|nn|u=Gokulca25|ns=118|decliner=Sulfurboy|declinets=20261014161836|reason2=ai|ts=20261014161230}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Claude Code, Anthropic) to revise the draft's wording, reformat citations, and remove or tag claims lacking reliable sources. I did not add new facts. [Name or role] gathered the sources and checked them against the cited pages.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Gokulca25|Gokulca25]] ([[User talk:Gokulca25|talk]]) 16:12, 14 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Gokulca25|Gokulca25]] ([[User talk:Gokulca25|talk]]) 16:09, 14 October 2026 (UTC)}}
+
+----
+
+{{Short description|Cloud billing software}}
+{{Draft topics|software|computing|technology}}
+{{AfC topic|product}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+<!-- SEO metadata (not rendered)
+Page title: Hybr® — Microsoft CSP Billing, Cloud FinOps, Usage-Based Billing and AI Factory Platform | Cloud Assert
+Meta description: Hybr® is a platform from Cloud Assert for Microsoft CSP billing, cloud FinOps, usage-based and AI billing, reseller management, and AI Factory services for service providers. Manage Azure Stack Hub, Azure Local and VMware environments from one portal.
+Keywords: Hybr, Hybr platform, Microsoft CSP billing, NCE billing, Cloud FinOps, usage-based billing, AI billing, AI monetization, AI Factory, LLM Gateway, AI Applications, token billing, Kubernetes GPU as a service, reseller management, white-label portal, Azure Stack Hub billing, Azure Local, VMware alternative, Hybr SDX Datacenter, Hybr CSP, CSP Billing Ultimate, Cloud Assert
+URL slug: /Hybr
+Editorial note: Written in Wikipedia software-article format with a neutral tone. Every factual claim should trace to a numbered reference.
+Revision 2026-10-14 (deprecated-source filter): removed The Winning CSP citations (affiliated publication, not independent) and the Copilot pay-as-you-go paragraph that relied solely on it; removed the internal-only "Not yet publicly available" section (no public sources; content must not appear in the article); removed The Winning CSP external link. Hybr's own site and Microsoft Marketplace listings remain as attributed primary sources.
+-->
+
+{{Infobox software
+| name            = Hybr
+| developer       = [[Cloud Assert]]
+| genre           = Cloud billing; cloud management; AI infrastructure billing
+| platform        = Web (hosted and on-premises)
+| website         = {{URL|hybr.com}}
+}}
+
+'''Hybr''' is a platform developed by [[Cloud Assert]] for billing, cloud management and AI infrastructure services for Microsoft Cloud Solution Provider (CSP) partners, managed service providers (MSPs) and other service providers.<ref name="hybr-home">{{cite web |url=https://hybr.com/ |title=Microsoft CSP Billing & Hybrid Cloud Management Platform for MSPs & Microsoft CSPs – Hybr |publisher=Hybr |access-date=2026-10-14}}</ref> Its product areas include Microsoft CSP billing, cloud FinOps, usage-based billing, reseller management and an AI Factory for operating GPU and model capacity.<ref name="hybr-home" /><ref name="ai-factory">{{cite web |url=https://hybr.com/ai-factory/ |title=AI Factory for Service Providers – Hybr |publisher=Hybr |access-date=2026-10-14}}</ref>
+
+__TOC__
+
+== Overview ==
+
+According to the company, Hybr is designed for providers that resell services through partner tiers. It is described as a single portal for Microsoft CSP provisioning, licence management and billing, and for multi-tenant management of hybrid and multi-cloud resources.<ref name="hybr-home" /> The company states that Hybr is used in more than 30 countries.<ref name="hybr-home" />
+
+Hybr is listed on the Microsoft Azure Marketplace.<ref name="mkt-csp">{{cite web |url=https://azuremarketplace.microsoft.com/en-us/marketplace/apps/cloudassertllc.hybr_mxp?tab=overview |title=Hybr® CSP – Microsoft Azure Marketplace |publisher=Microsoft |access-date=2026-10-14}}</ref>
+
+== Product areas ==
+
+=== Microsoft CSP ===
+
+* '''Microsoft CSP billing and subscription management:''' NCE-compliant provisioning, licensing and billing for Microsoft CSP partners.<ref name="hybr-home" />
+* '''CSP license management:''' automated license management and compliance.<ref name="hybr-home" />
+* '''CSP Billing Ultimate:''' a billing offer for Direct Bill partners and Indirect Providers, sold with a Hybr Prime membership.<ref name="mkt-csp-ultimate">{{cite web |url=https://marketplace.microsoft.com/en-us/product/saas/cloudassertllc.hybr-csp-saas |title=CSP Billing Ultimate 2025 for Direct Bill Partners – Microsoft Marketplace |publisher=Microsoft |access-date=2026-10-14}}</ref>
+
+=== Cloud FinOps and billing ===
+
+* '''Cloud FinOps:''' splits multi-cloud costs and billing reports by tenant, department, team and project, with budget alerts.<ref name="hybr-home" />
+* '''Cloud SaaS billing:''' collects usage and cost data from clouds, on-premises systems, SaaS applications and custom services.<ref name="hybr-home" />
+* '''Usage-based and metered billing:''' meters Azure, VM, Kubernetes, GPU and AI token use and bills it on one invoice.<ref name="ai-factory" />
+* '''Billing and invoicing:''' automated, flexible invoicing.<ref name="hybr-home" />
+* '''Pricing:''' dynamic, customer-specific price lists and markups.<ref name="hybr-home" />
+
+=== AI Factory ===
+
+The AI Factory product is described as turning GPUs, models and inference endpoints into billable multi-tenant AI services.<ref name="ai-factory" /> Its published components are:<ref name="ai-factory" />
+
+* '''LLM Gateway:''' turns an existing gateway into a multi-tenant service with OpenAI SDK-compatible endpoints, per-tenant inference endpoints, spend attribution per tenant, model-level visibility and health monitoring.
+* '''AI Applications and token billing:''' packages, publishes and bills AI applications, with catalog publishing, deploy or import of instances, and tenant visibility control.
+* '''Kubernetes and GPU-as-a-Service:''' sells capacity from existing Kubernetes, OpenShift or Rancher clusters, including GPUs, as metered services.<ref name="hybr-home" />
+
+Live consumption tracking covers GPU-hours, tokens, storage and egress per tenant.<ref name="ai-factory" />
+
+=== Infrastructure platforms ===
+
+* '''VMware alternative:''' a vendor-neutral self-service catalog and billing layer to replace vCloud Director.<ref name="hybr-home" />
+* '''Azure Stack Hub:''' manages tenants, resource providers, health and consumption from one console.<ref name="hybr-home" />
+* '''Azure Local:''' multi-tenancy, self-service provisioning and metered billing.<ref name="hybr-home" />
+* '''Azure:''' connects Azure subscriptions for self-service, governance and consolidated cost management.<ref name="hybr-home" />
+
+=== Resellers and self-service ===
+
+* '''Reseller management:''' management and performance tracking across reseller tiers.<ref name="hybr-home" />
+* '''Multi-level reseller hierarchies:''' scoped access for distributors, resellers and end customers.<ref name="ai-factory" />
+* '''White-label portals:''' custom branding, with partners selling under their own name.<ref name="ai-factory" />
+* '''Margin visibility:''' cost, price and margin for each tier.<ref name="ai-factory" />
+* '''Self-service portal:''' subscription, user and invoice management for customers.<ref name="hybr-home" />
+* '''Onboarding and lifecycle management:''' customer onboarding and lifecycle monitoring.<ref name="hybr-home" />
+
+=== Governance and automation ===
+
+* '''Governance:''' standardised cloud governance across single, hybrid and multi-cloud setups.<ref name="hybr-home" />
+* '''Multi-tenancy and RBAC:''' secure multi-tenancy and role-based access control.<ref name="hybr-home" />
+* '''Automation:''' automated cloud operations.<ref name="hybr-home" />
+* '''Cost allocations and workbench:''' distributes costs across departments and provides a cost analysis tool.<ref name="hybr-home" />
+
+=== Integration and APIs ===
+
+* '''REST API:''' APIs for custom integrations and real-time data.<ref name="hybr-home" />
+* '''Webhooks:''' event-driven notifications that trigger workflows.<ref name="hybr-home" />
+* '''Zapier integration:''' no-code connections to other applications.<ref name="hybr-home" />
+* '''XaaS (Anything as a Service):''' on-demand delivery of IT services.<ref name="hybr-home" />
+
+== Marketplace and listings ==
+
+Hybr is sold through the Microsoft Azure Marketplace. Listings include Hybr® CSP, CSP Billing Ultimate and Hybr® SDX Datacenter.<ref name="mkt-csp" /><ref name="mkt-csp-ultimate" /><ref name="mkt-sdx">{{cite web |url=https://marketplace.microsoft.com/en-us/product/web-apps/cloudassertllc.hybr-sdx |title=Hybr® SDX Datacenter – Microsoft Marketplace |publisher=Microsoft |access-date=2026-10-14}}</ref>
+
+== Microsoft CSP billing ==
+
+Hybr supports Microsoft CSP and NCE billing and licence management.<ref name="hybr-home" />
+
+== Intended users ==
+
+According to the company, Hybr is intended for Microsoft CSPs and MSPs, distributors, telecommunications and cloud providers, and independent software vendors that sell cloud services.<ref name="ai-factory" />
+
+== Reception ==
+
+Public listings on Microsoft marketplaces and software directories carry customer reviews.{{citation needed}} No independent analysis in reliable sources has been identified.
+
+== See also ==
+
+* [[Cloud Assert]]
+* [[Microsoft Cloud Solution Provider program]]
+* [[Microsoft Azure Stack]]
+* [[Windows Azure Pack]]
+* [[FinOps]]
+
+== References ==
+
+<references />
+
+== External links ==
+
+* [https://hybr.com Hybr website]
+* [https://hybr.com/ai-factory/ AI Factory for service providers]
+* [https://www.cloudassert.com/Product/Hybrid-cloud-management-platform Hybr platform page on the Cloud Assert website]
+
+[[:Category:Cloud computing software]]
+[[:Category:Microsoft Azure software]]
+[[:Category:Billing software]]
+[[:Category:Multi-tenant software]]
+[[:Category:Cloud Assert products]]

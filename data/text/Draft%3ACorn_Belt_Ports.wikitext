@@ -1,0 +1,58 @@
+{{AfC submission|d|ai|u=RiversideGlobal|ns=118|decliner=Sulfurboy|declinets=20261206233138|ts=20261206233022}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow LLM usage such you described and is present in this draft, please review [[WP:NOLLM]] [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 23:31, 6 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>i wrote article in word and used chat GPT to convert it in wiki text before pasting the transcript.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:RiversideGlobal|RiversideGlobal]] ([[User talk:RiversideGlobal|talk]]) 23:30, 6 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:RiversideGlobal|RiversideGlobal]] ([[User talk:RiversideGlobal|talk]]) 23:01, 6 December 2026 (UTC)}}
+
+----
+{{Short description|Corn Belt Ports : four federal ports on the Upper Mississippi System in the US Midwest}}
+{{Draft topics|north-america|stem}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox organization
+| name = Corn Belt Ports
+| formation = 2020
+| type = Regional port coalition
+| purpose = Inland waterway freight coordination, infrastructure development, and workforce training
+| headquarters = [[Quad Cities]], Illinois / Iowa
+| region_served = [[Illinois]], [[Iowa]], [[Missouri]], [[Wisconsin]], [[Minnesota]]
+| leader_title = Executive Director
+| leader_name = Robert Sinkler
+
+| website = {{URL|https://cornbeltports.com/}}
+}}
+
+'''Corn Belt Ports''' is a coalition of four federally recognized inland port districts along the [[Upper Mississippi River]] and the [[Illinois Waterway]] above [[Melvin Price Locks and Dam]] in the [[Midwestern United States]]. The partnership spans parts of [[Illinois]], [[Iowa]], [[Minnesota]], [[Missouri]], and [[Wisconsin]], coordinating multimodal freight logistics, federal infrastructure investment, and maritime workforce training.
+
+== History ==
+Between 2019 and 2022, regional planning agencies, local port districts, and state officials led by former [[U.S. Army Corps of Engineers]] (USACE) Rock Island District Commander Col. Robert Sinkler petitioned the USACE Waterborne Commerce Statistics Center (WCSC) to establish official regional port statistical areas to unlock federal grant eligibility. 
+
+The USACE approved the Mid-America Port Commission, Upper Mississippi River Ports, and Illinois Waterway Ports Commission in October 2020. The Northern Grain Belt Ports received federal approval in December 2022 and was listed in 2023. Following the enactment of the  [[Infrastructure Investment and Jobs Act]] in 2021,approximately $1.24 billion in federal and state funding was allocated to infrastructure projects in the Corn Belt Ports area, including improvements to locks, dams, and port terminals. In October 2026, the MARAD awarded an additional $41.4 million through its Port Infrastructure Development Program (PIDP) grants to four port infrastructure projects in the region.
+
+== Regional port districts ==
+CornBelt Ports covers 638 river miles across four distinct regional statistical areas:
+* '''Mid-America Port Commission (MAPC):''' Established in 1999 and listed in 2020, covering counties in Illinois, Iowa, and Missouri near the Quincy–Hannibal area.
+* '''Upper Mississippi River Ports (UMRP):''' Listed in 2020, managed by regional planning agencies across eastern Iowa and western Illinois centered on the [[Quad Cities]].
+* '''Illinois Waterway Ports Commission (IWPC):''' Listed in 2021 and established in 2023, spanning 175.5 river miles across ten Illinois counties centered on [[Peoria, Illinois|Peoria]].
+* '''Northern Grain Belt Ports (NGBP):''' Listed in 2023, covering seven Wisconsin counties and four Minnesota counties centered on the [[Interstate 90]] river crossing.
+
+== Freight statistics ==
+Terminals within the coalition handled roughly 96 million tons of cargo in 2019. In the [[Bureau of Transportation Statistics]] 2023 report, both MAPC and the Illinois Waterway Ports ranked among the top 25 U.S. ports by dry bulk tonnage. In 2026, MAPC ranked as the 40th-largest U.S. port with 12.7 million tons (a 15.2% tonnage increase), while the Illinois Waterway Ports recorded a 5.9% tonnage increase.
+
+== Workforce education ==
+In 2026, the organization formed the '''Corn Belt Ports Rural Maritime & Logistics Training & Education Consortium'''—a network of ten community colleges and universities across the region (including [[Western Illinois University]], [[Illinois Central College]], and [[Carl Sandburg College]])—which MARAD designated as a 2026 Center of Excellence for Domestic Maritime Workforce Training and Education.
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+
+* {{cite news |title=Corps of Engineers approves 3 Corn Belt statistical port districts |url=https://hpj.com |work=High Plains Journal |date=October 2019}}
+* {{cite news |title=Corn Belt Ports Expand, Fourth Corn Belt Port Federally Listed |url=https://waterwaysjournal.net |work=The Waterways Journal |date=January 13, 2023}}
+* {{cite news |title=Consortium including Sandburg designated as Center of Excellence by US Maritime Administration |url=https://www.sandburg.edu/Sandburg_News/2026/09/Consortium%20including%20Sandburg%20designated%20as%20Center%20of%20Excellence%20by%20US%20Maritime%20Administration.html |work=Carl Sandburg College News |date=September 24, 2026}}
+* {{cite news |title=MARAD Awards $40M In Port Infrastructure Grants To Corn Belt Ports |url=https://www.marinelink.com/news/marad-awards-m-port-infrastructure-grants-544053 |work=MarineLink |date=November 2, 2026}}
+* {{cite news |title=Corn Belt Ports Gain $41.4 Million In PIDP Grants |url=https://www.waterwaysjournal.net/2026/11/04/corn-belt-ports-gain-41-4-million-in-pidp-grants/ |work=The Waterways Journal |date=November 4, 2026}}
+* {{cite news |title=Corn Belt Ports leader in freight tonnage growth |url=https://www.agrinews-pubs.com/business/2026/11/27/corn-belt-ports-leader-in-freight-tonnage-growth/ |work=AgriNews |date=November 27, 2026}}

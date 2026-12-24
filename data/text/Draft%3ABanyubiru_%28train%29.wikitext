@@ -1,0 +1,94 @@
+{{AfC submission|d|ai|u=Jogjanese|ns=118|decliner=Equivalent-Text2598|declinets=20261107185326|reason2=v|ts=20261018051400}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=AI, at least in my view, has done a lot more than Wikitext formatting. AI sometimes rewrites. Do you have a pre-AI version we could work with? This would be better than an AI-generated one, which may have altered the meaning, etc.
+
+There are some areas of the article that are unsourced, such as the last paragraph.
+
+I'm not sure notability is completely established; Antara Foto does not seem to be secondary or to give significant coverage, whilst I couldn't access Kompas.com (so I cannot give a judgement on this). The other two seem to be fine.
+
+Any questions, please ask. [[User:Equivalent-Text2598|Equivalent-Text2598]] ([[User talk:Equivalent-Text2598|talk]]) 18:53, 7 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used an AI assistant to help format the Wikitext, translate facts from existing Indonesian Wikipedia sources, and structure the infobox. All text, sources, and dates were manually verified. Chat contains personal information so couldnt share the link</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Jogjanese|Jogjanese]] ([[User talk:Jogjanese|talk]]) 05:14, 18 October 2026 (UTC)}}
+
+----
+
+{{Short description|Passenger train service between Semarang and Surakarta (Solo), Indonesia}}
+{{Draft topics|asia|transportation}}
+{{AfC topic|other}}
+
+{{Infobox rail service
+| name                = Banyubiru
+| logo                = [[File:Papan Nama KA Banyubiru SMC 2025.png|300px]]<br><small>Morning service nameboard (idle ''Tawang Jaya'' trainset, 2025)</small><br>[[File:Papan Nama KA Banyubiru Ekspres SLO 2025.png|300px]]<br><small>''Banyubiru Ekspres'' afternoon service nameboard (idle ''Joglosemarkerto'' trainset, 2025)</small>
+| image               = KA Banyubiru 2026.jpg
+| image_width         = 300
+| caption             = Banyubiru train arriving at [[Solo Balapan railway station]]
+| type                = [[Inter-city rail]] / Regional rail
+| status              = Operational
+| operator            = [[Kereta Api Indonesia]] ([[Operational Area IV Semarang|Daop 4 Semarang]])
+| start               = [[Semarang Tawang railway station|Semarang Tawang]]
+| end                 = [[Solo Balapan railway station|Solo Balapan]]
+| distance            = {{convert|114|km|mi|abbr=on}}
+| journeytime         = Approx. 2 hours
+| frequency           = 2x daily each way
+| trainnumber         = 
+* 231–232 (Banyubiru Ekspres)
+* 267–268 (Banyubiru)
+| class               = Executive & Economy
+| seating             = 
+* 50 seats arranged 2–2 (Executive)<br>''seats can recline and rotate''
+* 72 seats arranged 2–2 (Economy New Generation)<br>''seats can recline and rotate''
+* 80 seats arranged 2–2 (Economy)<br>''seats can recline''
+| catering            = On-board cafe / Dining car
+| stock               = 
+* [[GE CM20EMP|CC206]]
+* [[GE U20C|CC203]]
+* [[GE U20C|CC201]]
+| gauge               = {{track gauge|1067mm}}
+| speed               = Up to 100 km/h (62 mph)
+| first               = 19 September 2008 (DMU era)<br>1 June 2023 (revival)
+| map_state           = collapsed
+}}
+'''Banyubiru train''' is an Indonesian passenger train service operated by [[Kereta Api Indonesia]] (KAI), connecting [[Semarang Tawang railway station|Semarang Tawang]] in [[Semarang]] and [[Solo Balapan railway station|Solo Balapan]] in [[Surakarta]], [[Central Java]]. 
+
+The train operates twice daily each way over a distance of {{convert|114|km|mi|abbr=on}}, with an average travel time of approximately two hours.
+
+== Etymology ==
+The train is named after [[Banyubiru, Semarang|Banyubiru]], a district located in [[Semarang Regency]], Central Java.
+
+== History ==
+=== First era (2008–2013) ===
+The train was first inaugurated on 19 September 2008 as a diesel multiple unit (DMU) service (known as ''KRD Banyubiru''), utilizing Indonesian-made trainsets (KRDI) built by [[PT INKA]] in [[Madiun]].<ref name="AntaraFoto">{{cite web |date=19 September 2008 |title=KRD Banyubiru |url=https://www.antarafoto.com/id/view/43740/krd-banyubiru |website=Antara Foto |language=id |access-date=17 October 2026}}</ref> It initially operated on the Semarang Tawang–Sragen route via Solo Balapan. Due to operational and mechanical unreliability, the service was officially discontinued on 25 July 2013.
+
+=== Revival (2023–present) ===
+With the implementation of the 2023 Train Travel Graphic (Gapeka 2023), KAI revived the ''Banyubiru'' on 1 June 2023 as a locomotive-hauled train consisting of Executive and Economy class carriages.<ref>{{cite news |last=Aida |first=N.R. |last2=Firdaus |first2=F.N. |date=3 June 2023 |title=Jadwal dan Tarif KA Banyubiru Semarang-Solo yang Baru Diluncurkan |url=https://www.kompas.com/tren/read/2023/06/03/163000665/jadwal-dan-tarif-ka-banyubiru-semarang-solo-yang-baru-diluncurkan-ada-promo |work=Kompas.com |language=id |access-date=17 October 2026}}</ref><ref>{{cite web |date=1 June 2023 |title=KAI mulai operasikan kereta Banyubiru tujuan Semarang-Solo |url=https://www.antaranews.com/berita/3566382/kai-mulai-operasikan-kereta-banyubiru-tujuan-semarang-solo |website=Antara News |language=id |access-date=17 October 2026}}</ref> In its early revival period, the train shared rolling stock with the [[Blambangan Ekspres]] for the morning schedule and the [[Joglosemarkerto]] for the afternoon schedule.
+
+On 1 June 2024, an additional stop was introduced at [[Telawa railway station|Telawa Station]] in [[Boyolali Regency]].<ref>{{cite web |date=28 May 2024 |title=KAI layani penumpang di satu-satunya stasiun di Kabupaten Boyolali |url=https://www.antaranews.com/berita/4124661/kai-layani-penumpang-di-satu-satunya-stasiun-di-kabupaten-boyolali |website=Antara News |language=id |access-date=17 October 2026}}</ref> On 19 June 2024, KAI upgraded the economy rolling stock to modified "Economy New Generation" carriages featuring 72 individual reclining and rotating seats.<ref>{{cite news |last=Purnamasari |first=H.R. |date=16 June 2024 |title=Blambangan Ekspres dan Banyubiru Gunakan Kereta Ekonomi New Generation |url=https://rri.co.id/daerah/761395/blambangan-ekspres-dan-banyubiru-gunakan-kereta-ekonomi-new-generation |work=Radio Republik Indonesia |language=id |access-date=17 October 2026}}</ref> Following the extension of the ''Blambangan Ekspres'' to Pasar Senen, the train ceased sharing cars with it.
+
+Under the 2025 Train Travel Graphic (Gapeka 2025), which took effect on 1 February 2025, the ''Banyubiru'' began exchanging train formations with the [[Tawang Jaya]] train service.
+
+== Station stops ==
+The train serves the following stations between Semarang and Surakarta:
+* [[Semarang Tawang railway station|Semarang Tawang]] (Terminus)
+* [[Alastua railway station|Alastua]]
+* [[Brumbung railway station|Brumbung]]
+* [[Kedungjati railway station|Kedungjati]]
+* [[Telawa railway station|Telawa]]
+* [[Gundih railway station|Gundih]]
+* [[Salem railway station|Salem]]
+* [[Solo Balapan railway station|Solo Balapan]] (Terminus)
+
+== See also ==
+* [[Joglosemarkerto]]
+* [[Kaligung]]
+* [[Kedung Sepur (train)|Kedung Sepur]]
+* [[Rail transport in Indonesia]]
+
+== References ==
+{{reflist}}
+
+{{DEFAULTSORT:Banyubiru train}}
+[[:Category:Passenger rail transport in Indonesia]]
+[[:Category:Rail transport in Indonesia]]
+[[:Category:Railway services introduced in 2008]]
+[[:Category:Central Java]]
+[[:Category:Surakarta]]

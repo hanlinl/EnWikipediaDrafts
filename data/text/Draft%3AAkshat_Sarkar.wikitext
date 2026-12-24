@@ -1,0 +1,73 @@
+{{AfC submission|d|ai|u=AkiiS16|ns=118|decliner=Kisseran|declinets=20261017201225|ts=20261017133049}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (an AI assistant by Anthropic) to help structure this draft and format the wikitext and citations. I checked the content myself; every claim is based on the cited news articles. I am also the subject of the article and have declared my conflict of interest on my user page.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:AkiiS16|AkiiS16]] ([[User talk:AkiiS16|talk]]) 13:30, 17 October 2026 (UTC)}}
+
+----
+
+{{Short description|Indian student inventor}}
+{{Draft topics|biography|south-asia}}
+{{AfC topic|blp}}
+{{Infobox person
+| name        = Akshat Sarkar
+| native_name = अक्षत सरकार
+| native_name_lang = hi
+| nationality = Indian
+| education   = Gulmohur High School, Jamshedpur
+| known_for   = TS-GLDC LPG leak detection tape
+| awards      = INSPIRE MANAK National Award (2025)<br />Amazon AWS Innovate X, 1st place, junior category (2026)<br />Emergent Ventures grant (2026)
+}}
+
+'''Akshat Sarkar''' ({{langx|hi|अक्षत सरकार}}) is an Indian student inventor and programmer from [[Jamshedpur]], [[Jharkhand]]. He is known for developing TS-GLDC, a low-cost tape intended to detect household [[liquefied petroleum gas]] (LPG) leaks without electricity, for which he received a grant from [[Emergent Ventures]] in 2026.<ref name="toi"/><ref name="amarujala"/>
+
+== Early life and education ==
+Sarkar is a student at Gulmohur High School in Jamshedpur.<ref name="prabhat"/>
+
+== Career ==
+=== TS-GLDC ===
+TS-GLDC (described in coverage as an LPG safety tape) is intended to detect LPG leaks in homes as a low-cost alternative to electronic gas detectors, with a target cost of about ₹50 per unit.<ref name="amarujala"/><ref name="prabhat"/> The project was selected for a national award under the [[INSPIRE MANAK]] scheme, run by the [[Department of Science and Technology (India)|Department of Science and Technology]] and the [[National Innovation Foundation]].<ref name="avenue-inspire"/>
+
+In October 2026, Sarkar received a US$9,500 grant from Emergent Ventures, a programme of the [[Mercatus Center]] at [[George Mason University]], to develop the tape.<ref name="toi"/><ref name="hindustan"/><ref name="news18"/><ref name="ranchiexpress"/> According to press reports, he planned to use the grant to set up a laboratory for testing the product.<ref name="prabhat"/><ref name="lokalok"/>
+
+=== Other projects and competitions ===
+In December 2024, Sarkar's robot for the robo-football event at the Blixathon, held at [[Techfest]], [[IIT Bombay]], was recognised for its design.<ref name="avenue-robobot"/>
+
+In 2025, he won second place at India's Biggest Design Championship, organised by ICT 360, for a software project on waste sorting,<ref name="avenue-design"/> and led a school team that placed in the top five at the Industry Academia Conclave at [[National Institute of Technology, Jamshedpur|NIT Jamshedpur]] with a smart-grid project.<ref name="avenue-nit"/> In December 2025, he placed second in the SparkX National AI Challenge at Techfest, IIT Bombay.
+
+In January 2026, he won first prize in the junior category of Amazon Web Services' Innovate X competition for an AI model designed to detect fraudulent e-commerce returns.<ref name="hindustan-aws"/><ref name="avenue-aws"/> In March 2026, he placed fifth in Rhapsody 4.0, a coding competition at the [[Indian Institute of Science]], Bengaluru, competing against undergraduate and postgraduate students from IITs and NITs.<ref name="moneycontrol"/><ref name="avenue-iisc"/> In May 2026, he worked with the Centre of Excellence in Advanced Manufacturing Technology at [[IIT Kharagpur]] on a machine-vision model for identifying components on printed circuit boards.
+
+In 2026, his assistive-technology project Kinexa, intended to help deaf athletes access sports coaching through Indian Sign Language, was selected among the national Top 40 of Samsung Solve for Tomorrow.<ref name="samsung"/>
+
+== Awards and recognition ==
+* 2024 – Recognition for robot design, Blixathon, Techfest, IIT Bombay<ref name="avenue-robobot"/>
+* 2025 – Second place, India's Biggest Design Championship (ICT 360)<ref name="avenue-design"/>
+* 2025 – Top five, Industry Academia Conclave, NIT Jamshedpur<ref name="avenue-nit"/>
+* 2025 – Second place, SparkX National AI Challenge, Techfest, IIT Bombay
+* 2026 – First place (junior category), Amazon AWS Innovate X<ref name="hindustan-aws"/>
+* 2026 – Fifth place, Rhapsody 4.0, Indian Institute of Science<ref name="moneycontrol"/>
+* 2026 – National awardee, INSPIRE MANAK (2025 edition)<ref name="avenue-inspire"/>
+* 2026 – National Top 40, Samsung Solve for Tomorrow India<ref name="samsung"/>
+* 2026 – Emergent Ventures grant (US$9,500)<ref name="toi"/>
+
+== References ==
+{{Reflist|refs=
+<ref name="toi">{{cite news |title=Class 9 student wins $9500 int'l grant to develop gas leak detection tape |url=https://timesofindia.indiatimes.com/city/ranchi/class-9-student-wins-9500-intl-grant-to-develop-gas-leak-detection-tape/articleshow/134918647.cms |work=[[The Times of India]] |date=13 October 2026}}</ref>
+<ref name="amarujala">{{cite news |title=झारखंड: एलपीजी सेफ्टी टेप विकसित करने पर छात्र अक्षत को मिली अंतरराष्ट्रीय ग्रांट |url=https://www.amarujala.com/jharkhand/ranchi/jamshedpur-class-9-student-akshat-sarkar-gets-9500-dollar-us-grant-for-50-rupee-lpg-safety-tape-innovation-2026-10-12 |work=[[Amar Ujala]] |last=Pandey |first=Prateek |date=12 October 2026 |language=hi}}</ref>
+<ref name="prabhat">{{cite news |title=जमशेदपुर के नौवीं के छात्र का कमाल, 50 रुपये की सेफ्टी टेप के आइडिया पर मिला 9500 डॉलर का अंतरराष्ट्रीय ग्रांट |url=https://www.prabhatkhabar.com/state/jharkhand/jamshedpur/indian-student-invents-cheap-gas-leak-detector-wins-9500-grant |work=[[Prabhat Khabar]] |last=Asthana |first=Sahil |date=12 October 2026 |language=hi}}</ref>
+<ref name="hindustan">{{cite news |title=युवा इनोवेटर अक्षत सरकार को 9,500 डॉलर का अंतरराष्ट्रीय ग्रांट |url=https://www.livehindustan.com/jharkhand/jamshedpur/story-telco-student-wins-9-500-grant-for-low-cost-lpg-leak-detection-tape-201791802819227.html |work=[[Hindustan (newspaper)|Hindustan]] |date=12 October 2026 |language=hi}}</ref>
+<ref name="news18">{{cite news |title=₹50 में LPG गैस लीकेज रोकने का मिला आइडिया, जमशेदपुर के 9वीं के छात्र अक्षत का कमाल |url=https://hindi.news18.com/news/career/education-jamshedpur-student-akshat-sarkar-gets-us-grant-for-lpg-safety-tape-education-news-local18-ws-kl-10907814.html |work=News18 Hindi |date=14 October 2026 |language=hi}}</ref>
+<ref name="ranchiexpress">{{cite news |title=गुलमोहर हाई स्कूल के युवा इनोवेटर अक्षत सरकार को मिला $9,500 का अंतरराष्ट्रीय ग्रांट |url=https://www.ranchiexpress.com/breaking/akshat-sarkar-a-young-innovator-from-gulmohar-high-school-receives-an-international-grant-of-9500 |work=Ranchi Express |last=Kumar |first=Shivam |date=12 October 2026 |language=hi}}</ref>
+<ref name="lokalok">{{cite news |title=50 रुपये में गैस लीकेज पहचानने वाली सेफ्टी टेप बनाई, छात्र अक्षत सरकार को मिला 9,500 डॉलर का अंतरराष्ट्रीय ग्रांट |url=https://lokalok.in/student-akshat-sarkar-develops-gas-leak-detection-safety-tape-for-50-rupees-receives-9500-dollar-international-grant/ |work=Lok Alok News |date=12 October 2026 |language=hi}}</ref>
+<ref name="avenue-inspire">{{cite news |title=Jamshedpur student's LPG safety idea earns INSPIRE MANAK Award |url=https://avenuemail.in/jamshedpur-students-lpg-safety-idea-earns-inspire-manak-award/ |work=The Avenue Mail |date=15 March 2026}}</ref>
+<ref name="hindustan-aws">{{cite news |title=टेल्को के अक्षत ने बनाया ई-कॉमर्स फ्रॉड रोकने का एआई मॉडल, मिला प्रथम पुरस्कार |url=https://www.livehindustan.com/jharkhand/jamshedpur/story-eighth-grader-akshat-sarkar-wins-global-award-at-amazon-aws-innovate-x-for-ai-based-e-commerce-fraud-detection-model-201767782722007.html |work=[[Hindustan (newspaper)|Hindustan]] |date=7 January 2026 |language=hi}}</ref>
+<ref name="avenue-aws">{{cite news |title=Jamshedpur Student Wins First Prize at America's Largest AI Fest, Amazon AWS Innovate X |url=https://avenuemail.in/jamshedpur-student-wins-first-prize-at-americas-largest-ai-fest-amazon-aws-innovate-x/ |work=The Avenue Mail |date=7 January 2026}}</ref>
+<ref name="moneycontrol">{{cite news |title=With 5th rank, Class 9 Jharkhand student beats IIT, NIT contenders at IISc coding competition |url=https://www.moneycontrol.com/education/with-5th-rank-class-9-jharkhand-student-outshines-iit-nit-contenders-at-iisc-coding-competition-article-13875337.html |work=[[Moneycontrol]] |date=2026}}</ref>
+<ref name="avenue-iisc">{{cite news |title=Gulmohur School Jamshedpur student stuns with 5th rank among IIT, NIT participants at IISc Coding Event |url=https://avenuemail.in/gulmohur-school-jamshedpur-student-stuns-with-5th-rank-among-iit-nit-participants-at-iisc-coding-event/ |work=The Avenue Mail |date=2026}}</ref>
+<ref name="avenue-design">{{cite news |title=Gulmohur School Jamshedpur's young coder triumphs at India's Biggest Design Championship |url=https://avenuemail.in/gulmohur-school-jamshedpurs-young-coder-triumphs-at-indias-biggest-design-championship/ |work=The Avenue Mail |date=2025}}</ref>
+<ref name="avenue-robobot">{{cite news |title=Jamshedpur student's innovative Robobot design wins accolades at IIT Bombay Techfest |url=https://avenuemail.in/jamshedpur-students-innovative-robobot-design-wins-accolades-at-iit-bombay-techfest/ |work=The Avenue Mail |date=2024}}</ref>
+<ref name="avenue-nit">{{cite news |title=Gulmohur High School's young innovators excel at NIT Jamshedpur |url=https://avenuemail.in/gulmohur-high-schools-young-innovators-excel-at-nit-jamshedpur/ |work=The Avenue Mail |date=2025}}</ref>
+<ref name="samsung">{{cite press release |title=From Addressing Human-Wildlife Conflict to Making Sports More Inclusive: Seven Delhi Teams Make Samsung Solve for Tomorrow National Top 40 |publisher=Samsung Newsroom India |date=7 September 2026}}</ref>
+}}
+
+{{DEFAULTSORT:Sarkar, Akshat}}
+[[:Category:Indian inventors]]
+[[:Category:People from Jamshedpur]]

@@ -1,0 +1,168 @@
+{{AfC submission|d|ai|u=Zahid,bio|ns=118|decliner=Helpful Raccoon|declinets=20261008021715|ts=20261007172617}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=It is clear from the draft that an LLM added text that you did not write yourself. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 02:17, 8 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used Grammarly to fix punctuation mistakes.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Zahid,bio|Zahid,bio]] ([[User talk:Zahid,bio|talk]]) 17:26, 7 October 2026 (UTC)}}
+
+----
+
+{{Short description|Cancer of the urothelial lining of the renal pelvis or ureter}}
+{{Draft topics|architecture|biology|medicine-and-health}}
+{{AfC topic|stem}}
+
+{{Infobox medical condition
+| name = Upper tract urothelial carcinoma
+| synonyms = Upper urinary tract urothelial carcinoma; UTUC
+| specialty = [[Urology]], [[oncology]]
+| symptoms = [[Hematuria|Blood in the urine]], [[flank pain]]
+| risks = [[Tobacco smoking]], [[aristolochic acid]] exposure, [[Lynch syndrome]]
+| diagnosis = [[CT urography]], [[urine cytology]], [[ureteroscopy]] with biopsy
+| treatment = Endoscopic treatment, [[nephroureterectomy]], chemotherapy, immunotherapy
+}}
+
+'''Upper tract urothelial carcinoma''' ('''UTUC''') is a [[cancer]] arising from the [[urothelium]], the tissue lining the [[renal pelvis]], [[renal calyx|renal calyces]], and [[ureter]]s. It is a form of [[urothelial carcinoma]], also called transitional cell carcinoma. Unlike [[renal cell carcinoma]], which originates in kidney tissue, UTUC develops in the lining of the kidney's collecting system or the ureter.<ref name="NCI">{{cite web
+ |title=Transitional Cell Cancer of the Renal Pelvis and Ureter Treatment (PDQ)–Patient Version
+ |url=https://www.cancer.gov/types/kidney/patient/transitional-cell-treatment-pdq
+ |website=National Cancer Institute
+ |access-date=7 October 2026
+}}</ref>
+
+UTUC accounts for approximately 5–10% of urothelial carcinomas; most occur in the [[urinary bladder]]. Tumors may occur at multiple sites, and people with UTUC may also develop [[bladder cancer]].<ref name="EAU-epidemiology">{{cite web
+ |title=EAU Guidelines on Upper Urinary Tract Urothelial Cell Carcinoma: Epidemiology, Aetiology and Pathology
+ |url=https://uroweb.org/guidelines/upper-urinary-tract-urothelial-cell-carcinoma/chapter/epidemiology-aetiology-and-pathology
+ |publisher=European Association of Urology
+ |year=2026
+ |access-date=7 October 2026
+}}</ref>
+
+Treatment depends on tumor grade, extent of invasion, location, kidney function, and the presence of metastases. Options range from kidney-preserving procedures to removal of the affected kidney and ureter, with systemic treatment used for selected invasive or metastatic cancers.<ref name="NCI"/>
+
+== Signs and symptoms ==
+The most common presenting symptom is [[hematuria]], or blood in the urine. [[Flank pain]] may result when a tumor or blood clot obstructs urinary drainage. Some tumors are discovered incidentally during investigations for other conditions.<ref name="EAU-diagnosis">{{cite web
+ |title=EAU Guidelines on Upper Urinary Tract Urothelial Cell Carcinoma: Diagnosis
+ |url=https://uroweb.org/guidelines/upper-urinary-tract-urothelial-cell-carcinoma/chapter/diagnosis
+ |publisher=European Association of Urology
+ |year=2026
+ |access-date=7 October 2026
+}}</ref>
+
+Advanced disease may be accompanied by weight loss, fatigue, reduced appetite, or other systemic symptoms.<ref name="EAU-diagnosis"/>
+
+== Risk factors ==
+[[Tobacco smoking]] and exposure to [[aristolochic acid]] are established risk factors. Aristolochic acid occurs in plants of the genus ''[[Aristolochia]]'' and has been implicated in cancers associated with certain herbal remedies and [[Balkan endemic nephropathy]].<ref name="EAU-epidemiology"/>
+
+UTUC is also associated with [[Lynch syndrome]], an inherited cancer predisposition syndrome involving defects in [[DNA mismatch repair]]. Identifying Lynch syndrome can have implications for cancer surveillance in affected individuals and their relatives.<ref name="EAU-epidemiology"/>
+
+A personal history of bladder cancer is associated with an increased risk of cancer in the upper urinary tract.<ref name="NCI"/>
+
+== Pathology ==
+UTUC may take the form of a non-invasive papillary tumor, flat [[carcinoma in situ]], or an invasive carcinoma. Tumor grade describes its microscopic appearance and biological aggressiveness, whereas stage describes its anatomical extent.<ref name="EAU-staging">{{cite web
+ |title=EAU Guidelines on Upper Urinary Tract Urothelial Cell Carcinoma: Staging and Classification Systems
+ |url=https://uroweb.org/guidelines/upper-urinary-tract-urothelial-cell-carcinoma/chapter/staging-and-classification-systems
+ |publisher=European Association of Urology
+ |year=2026
+ |access-date=7 October 2026
+}}</ref>
+
+High-grade tumors are more strongly associated with muscle invasion, recurrence, and metastatic spread. Histological subtypes, including micropapillary and sarcomatoid carcinoma, and tumors with squamous differentiation, may be associated with more aggressive disease.<ref name="EAU-risk">{{cite web
+ |title=EAU Guidelines on Upper Urinary Tract Urothelial Cell Carcinoma: Risk Stratification
+ |url=https://uroweb.org/guidelines/upper-urinary-tract-urothelial-cell-carcinoma/chapter/risk-stratification
+ |publisher=European Association of Urology
+ |year=2026
+ |access-date=7 October 2026
+}}</ref>
+
+== Diagnosis ==
+[[CT urography]] is the principal imaging investigation for suspected UTUC. It evaluates the collecting systems and ureters and can identify masses, obstruction, and signs of local invasion. Flat lesions may not be visible. [[Magnetic resonance urography]] is an alternative when CT urography is unsuitable.<ref name="EAU-diagnosis"/>
+
+[[Cystoscopy]] examines the bladder for a concurrent tumor. [[Urine cytology]] assesses shed cells for evidence of malignancy and is particularly useful for high-grade disease; samples collected directly from the affected upper tract may provide additional information.<ref name="EAU-diagnosis"/>
+
+[[Ureteroscopy]] permits direct inspection, tumor mapping, and targeted biopsy when imaging and cytology are insufficient. Biopsy can establish tumor grade, but small samples may underestimate grade or depth of invasion. Diagnostic findings are therefore interpreted together rather than relying on biopsy alone.<ref name="EAU-diagnosis"/>
+
+== Staging and risk assessment ==
+UTUC is staged using the [[TNM staging system]]. The T category describes the primary tumor, N describes regional lymph node involvement, and M describes distant metastases.<ref name="EAU-staging"/>
+
+{| class="wikitable"
+|+ Primary tumor categories in UTUC
+! Category
+! Extent
+|-
+| Ta
+| Non-invasive papillary carcinoma
+|-
+| Tis
+| Flat carcinoma in situ
+|-
+| T1
+| Invasion of the connective tissue beneath the urothelium
+|-
+| T2
+| Invasion of the muscular layer
+|-
+| T3
+| For renal pelvic tumors, invasion into surrounding fat or kidney tissue; for ureteral tumors, invasion into surrounding fat
+|-
+| T4
+| Invasion of adjacent organs, or extension through the kidney into surrounding perinephric fat
+|}
+The categories above describe local tumor extent and do not replace assessment of lymph nodes or distant metastases.<ref name="EAU-staging"/>
+
+Before treatment, tumors are also assessed for their risk of invasive disease or progression. Grade, imaging evidence of invasion, and histological subtype are important factors. Tumor size, multifocality, and [[hydronephrosis]] contribute to assessment but require interpretation alongside other findings.<ref name="EAU-risk"/>
+
+== Treatment ==
+
+=== Kidney-preserving treatment ===
+Kidney-preserving management is preferred for appropriately selected low-risk tumors. Options include endoscopic removal or laser ablation and, for selected ureteral tumors, segmental or distal ureterectomy. These approaches require close surveillance and may involve repeated procedures.<ref name="EAU-treatment">{{cite web
+ |title=EAU Guidelines on Upper Urinary Tract Urothelial Cell Carcinoma: Disease Management
+ |url=https://uroweb.org/guidelines/upper-urinary-tract-urothelial-cell-carcinoma/chapter/disease-management
+ |publisher=European Association of Urology
+ |year=2026
+ |access-date=7 October 2026
+}}</ref>
+
+A gel formulation containing [[mitomycin]] can be used for chemoablation of selected low-grade tumors. Ureteral narrowing is a potential complication.<ref name="EAU-treatment"/>
+
+=== Radical surgery ===
+[[Nephroureterectomy|Radical nephroureterectomy]] is the standard surgical treatment for high-risk, non-metastatic UTUC. It removes the affected kidney, ureter, and a cuff of bladder tissue surrounding the ureter's opening. Regional lymph node dissection may accompany surgery.<ref name="EAU-treatment"/>
+
+A postoperative bladder instillation of chemotherapy can reduce subsequent bladder tumor recurrence in eligible patients.<ref name="EAU-treatment"/>
+
+=== Systemic treatment ===
+Eligible patients with muscle-invasive or node-positive disease may receive postoperative platinum-based chemotherapy.<ref name="EAU-treatment"/>
+
+For advanced or metastatic disease, treatment options include [[enfortumab vedotin]] combined with [[pembrolizumab]], platinum-based chemotherapy, and immune checkpoint inhibitors. Treatment selection depends on previous therapy, fitness, kidney function, and tumor characteristics. [[Erdafitinib]] is an option in selected previously treated cancers with susceptible FGFR alterations.<ref name="EAU-treatment"/>
+
+== Prognosis ==
+Pathological stage is a major determinant of prognosis. Non-muscle-invasive tumors generally have better outcomes than tumors that invade muscle, extend beyond the urinary tract, or spread to lymph nodes or distant organs. High tumor grade and certain histological subtypes are associated with poorer outcomes.<ref name="EAU-risk"/>
+
+Recurrence may occur in the treated upper tract, the opposite upper tract, or the bladder. A subsequent bladder tumor is not necessarily a distant metastasis.<ref name="EAU-followup">{{cite web
+ |title=EAU Guidelines on Upper Urinary Tract Urothelial Cell Carcinoma: Follow-up
+ |url=https://uroweb.org/guidelines/upper-urinary-tract-urothelial-cell-carcinoma/chapter/followup
+ |publisher=European Association of Urology
+ |year=2026
+ |access-date=7 October 2026
+}}</ref>
+
+== Follow-up ==
+Surveillance after treatment aims to detect recurrent tumors, new urothelial cancers, and metastatic disease. It may include cystoscopy, urine cytology, CT urography, and chest imaging. After endoscopic treatment, repeat ureteroscopy is used to assess residual or recurrent disease.<ref name="EAU-followup"/>
+
+The intensity and duration of surveillance depend on the original tumor's risk and the treatment performed. Kidney-preserving treatment generally requires continued assessment of the retained upper urinary tract.<ref name="EAU-followup"/>
+
+== Epidemiology ==
+In Western countries, the estimated annual incidence of UTUC is approximately two cases per 100,000 people. Incidence peaks between ages 70 and 90, and the disease is approximately twice as common in men as in women. Tumors of the renal pelvis and calyces are more common than ureteral tumors.<ref name="EAU-epidemiology"/>
+
+== See also ==
+* [[Bladder cancer]]
+* [[Urothelial carcinoma]]
+* [[Ureteral cancer]]
+* [[Lynch syndrome]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://uroweb.org/guidelines/upper-urinary-tract-urothelial-cell-carcinoma European Association of Urology guidelines on upper urinary tract urothelial carcinoma]
+* [https://www.cancer.gov/types/kidney/patient/transitional-cell-treatment-pdq National Cancer Institute information on cancer of the renal pelvis and ureter]
+
+[[:Category:Urological neoplasia]]
+[[:Category:Carcinoma]]

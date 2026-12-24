@@ -1,0 +1,94 @@
+{{AfC submission|d|ai|u=Lemböölä|ns=118|decliner=Helpful Raccoon|declinets=20261008234618|ts=20261008234135}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Lemböölä|ns=118|decliner=S0091|declinets=20261008205342|reason2=ai|small=yes|ts=20261008175500}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=It is clear that ChatGPT added text to the draft that you did not write yourself, which violates [[WP:LLM]]. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 23:46, 8 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to assist with source research and citation research.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Lemböölä|Lemböölä]] ([[User talk:Lemböölä|talk]]) 23:41, 8 October 2026 (UTC)}}
+
+----
+
+{{Short description|American clean energy financing agency}}
+{{Draft topics|north-america|stem}}
+{{AfC topic|org}}
+
+{{Infobox organization
+| name = Connecticut Green Bank
+| formation = {{Start date and age|2011|7|1}}
+| former_name = Clean Energy Finance and Investment Authority (2011–2014)
+| type = [[Green bank]]
+| status = Quasi-public agency
+| headquarters = [[Hartford, Connecticut]], United States
+| region_served = [[Connecticut]]
+| website = {{URL|https://www.ctgreenbank.com/}}
+}}
+
+'''Connecticut Green Bank''' is a quasi-public financing institution in the U.S. state of [[Connecticut]]. Established in 2011 as the '''Clean Energy Finance and Investment Authority''' ('''CEFIA'''), it was the first state-level [[green bank]] in the United States. The organization uses public funds and private financing to support [[renewable energy]], [[energy efficiency]] and environmental infrastructure projects.<ref name="Spiegel2012">{{cite news |last=Spiegel |first=Jan Ellen |title=State green bank chief: entrepreneurial spirit in a government suit |work=The Connecticut Mirror |date=June 25, 2012 |url=https://ctmirror.org/2012/06/25/state-green-bank-chief-entrepreneurial-spirit-government-suit/ |access-date=October 8, 2026}}</ref><ref name="Canary2025">{{cite news |last=St. John |first=Jeff |title=Connecticut's pioneering model for publicly owned, small-scale solar |work=Canary Media |date=November 26, 2025 |url=https://www.canarymedia.com/articles/solar/connecticut-pioneers-public-small-scale-solar |access-date=October 8, 2026}}</ref>
+
+The Green Bank's development has been shaped by changes in state funding and an expansion of its financing activities. Its response to a major budget reduction in 2017 was examined in a 2025 academic study. The institution has also been the subject of public debate over waste-to-energy financing and its involvement in municipal solar development.<ref name="Nix2025">{{cite journal |last1=Nix |first1=Paul |last2=Goldstein |first2=Adam |last3=Oppenheimer |first3=Michael |title=Quasi-Governmental Organization Under Pressure: The Connecticut Green Bank's Response to a Budget Shock |journal=Environmental Policy and Governance |volume=35 |issue=4 |pages=647–661 |year=2025 |doi=10.1002/eet.2161}}</ref><ref name="Spiegel2023">{{cite news |last=Spiegel |first=Jan Ellen |title=Is the Connecticut Green Bank still green? |work=The Connecticut Mirror |date=July 6, 2023 |url=https://ctmirror.org/2023/07/06/ct-green-bank-waste-to-energy-technology-funding-municipal-solid-waste/ |access-date=October 8, 2026}}</ref>
+
+== History ==
+
+The Connecticut General Assembly established CEFIA through Public Act 11-80, effective July 1, 2011, under Governor [[Dannel Malloy]]. The organization succeeded the Connecticut Clean Energy Fund, previously administered by [[Connecticut Innovations]]. Its establishment marked a shift from primarily providing clean-energy subsidies toward attracting private investment and offering financing arrangements intended to support further projects.<ref name="Spiegel2012" /><ref name="History">{{cite web |title=Our History and Heroes |website=Connecticut Green Bank |url=https://www.ctgreenbank.com/about-us/our-history/ |access-date=October 8, 2026}}</ref>
+
+Early initiatives included residential solar incentives, commercial property-assessed clean energy financing and residential energy improvement loans. The organization adopted the name Connecticut Green Bank in 2014.<ref name="History" />
+
+=== Funding crisis and institutional adaptation ===
+
+Connecticut's 2017 state budget redirected part of the Green Bank's funding to other state purposes. In January 2018, ''The Connecticut Mirror'' reported that the transfers amounted to nearly $16.5 million annually over two years, representing more than half the institution's funding. Five of approximately 50 employees had been laid off, and a financial institution had withdrawn a planned $10 million loan. Lawmakers defended the funding transfers in the context of competing state budget priorities, including human services.<ref name="Spiegel2018">{{cite news |last=Spiegel |first=Jan Ellen |title=CT's clean energy edge: Going, going . . . or coming back? |work=The Connecticut Mirror |date=January 25, 2018 |url=https://ctmirror.org/2018/01/25/cts-clean-energy-edge-going-going-or-coming-back/ |access-date=October 8, 2026}}</ref>
+
+In 2018, the bank established [[Inclusive Prosperity Capital]] (IPC), a nonprofit organization.<ref name="Fitch2024">{{cite news |last=Fitch |first=Marc E. |title=Connecticut Green Bank awards no-bid contracts to nonprofit it created |work=Inside Investigator |date=March 10, 2024 |url=https://insideinvestigator.org/connecticut-green-bank-awards-no-bid-contracts-to-nonprofit-it-created/ |access-date=October 8, 2026}}</ref> In 2022, the bank supported IPC's plans to finance community and distributed solar projects in underserved communities across the United States.<ref name="Canary2022">{{cite news |last=St. John |first=Jeff |title=How a new national green bank could steer $27B to clean energy projects |url=https://www.canarymedia.com/articles/climatetech-finance/how-a-new-national-green-bank-could-steer-27b-to-clean-energy-projects |work=Canary Media |date=August 24, 2022 |access-date=October 8, 2026}}</ref>
+
+A 2025 study by Princeton University researchers Paul Nix, Adam Goldstein and Michael Oppenheimer examined the Green Bank's response to the budget reductions. Using an organizational adaptation framework, the researchers concluded that its quasi-public structure had allowed it to pursue greater financial and operational independence through changes that included creating IPC. They also characterized the response as involving financial and mission drift away from Connecticut state control and policy priorities.<ref name="Nix2025" />
+
+In 2021, Public Act 21-115 expanded the Green Bank's statutory responsibilities to include environmental infrastructure, such as water systems, waste and recycling, climate resilience, and land conservation.<ref name="Statute">{{cite web |title=Connecticut General Statutes § 16-245n (2025) |url=https://law.justia.com/codes/connecticut/title-16/chapter-283/section-16-245n/ |website=Justia |publisher=Justia |at=Subsections (a), (c)–(e); statutory history |access-date=October 8, 2026}}</ref>
+
+== Organization and financing ==
+
+The Connecticut Green Bank is a public instrumentality and political subdivision of Connecticut, rather than a department of the state government. It is governed by a board of twelve voting members and one nonvoting member, comprising state officials or their designees, appointed members and the bank's president.<ref name="Statute" />
+
+Its Clean Energy Fund receives revenue from charges assessed on electricity customers, alongside other authorized funding sources. The bank can provide loans, guarantees, grants and investments to support qualifying projects. Its financing approach includes arrangements designed to attract private lenders and investors, including mechanisms that reduce lending risks.<ref name="Statute" /><ref name="Spiegel2012" />
+
+== Financing activities ==
+
+The Green Bank supports residential, commercial and public-sector clean-energy projects. Its activities include Commercial Property Assessed Clean Energy (C-PACE) financing, which allows qualifying building improvements to be financed through property assessments, and residential lending programs developed with private financial institutions.<ref name="CPACE">{{cite web |title=C-PACE |website=Connecticut Green Bank |url=https://www.ctgreenbank.com/building-solutions/c-pace/ |access-date=October 8, 2026}}</ref>
+
+Through its Solar Marketplace Assistance Program Plus (Solar MAP+), the bank has taken a more direct role in developing solar installations for schools, municipalities and affordable housing. Instead of providing financing alone, the program can coordinate project development, procurement and ownership. ''Canary Media'' reported in 2025 that this approach was intended to address barriers facing smaller public-sector solar projects, including development costs and limited municipal resources.<ref name="Canary2025" /><ref name="Brone2024">{{cite news |last=Brone |first=Abigail |title=Connecticut Green Bank solar program expanded for renter benefits |url=https://www.ctpublic.org/news/2024-06-10/connecticut-green-bank-solar-program-expanded-for-renter-benefits |work=Connecticut Public |date=June 10, 2024 |access-date=October 8, 2026}}</ref>
+
+The bank has also supported solar leasing for lower-income households, including a partnership with [[PosiGen]] begun in 2015. This program became the subject of research into the relationship between access to clean-energy financing and borrower repayment performance.<ref name="Berkeley2021">{{cite report |last1=Deason |first1=Jeff |last2=Leventis |first2=Greg |last3=Murphy |first3=Sean |title=Performance of solar leasing for low- and middle-income customers in Connecticut: Evaluating the financial performance of the Connecticut Green Bank/PosiGen solar leasing program |publisher=Lawrence Berkeley National Laboratory |date=May 2021 |url=https://eta-publications.lbl.gov/sites/default/files/berkeley_lab_ct_lmi_solar_lease_performance_final_20210423.pdf |format=PDF presentation |at=Slides 6, 20–21, 31, 36–39, 43 and 47 |access-date=October 8, 2026}}</ref>
+
+== Research and evaluation ==
+
+A 2021 evaluation by [[Lawrence Berkeley National Laboratory]], supported by the U.S. Department of Energy, examined repayment performance in the bank's PosiGen solar leasing program. The researchers found that the partnership reached substantially more lower-income and non-prime-credit customers than the bank's other residential solar financing programs. Delinquency and annualized loss rates were higher than those of its other programs, although gross losses were comparable to those in some market-rate solar financing products. The researchers associated much of the difference in repayment performance with participants' credit characteristics.<ref name="Berkeley2021" />
+
+The 2025 study by Nix, Goldstein and Oppenheimer examined the Green Bank from an institutional rather than a consumer-financing perspective. It used the response to Connecticut's 2017 budget shock as a case study of how quasi-governmental organizations adapt to changes in political and financial support.<ref name="Nix2025" />
+
+== Public policy and controversies ==
+
+=== Waste-to-energy financing ===
+
+In 2023, Connecticut legislation expanded the Green Bank's authority in relation to municipal solid waste. The changes removed municipal solid waste from an exclusion in the statutory definition of clean energy and authorized financing for certain solid-waste facilities.<ref name="PA23170">{{cite web |title=Public Act 23-170: An Act Concerning the Management of Solid Waste and Establishing the MIRA Dissolution Authority |url=https://www.cga.ct.gov/2023/act/pa/pdf/2023PA-00170-R00HB-06664-PA.pdf |website=Connecticut General Assembly |date=June 29, 2023 |at=Sections 20–22 |access-date=October 8, 2026}}</ref><ref name="Spiegel2023" />
+
+''The Connecticut Mirror'' reported that the relevant provisions had been introduced late in the legislative process without having been considered at public hearings. Environmental organizations, including the Connecticut chapter of the [[Sierra Club]], objected to the possibility of financing waste combustion, citing pollution concerns and potential conflict with the bank's environmental mission. Supporters of the legislation argued that Connecticut needed additional financing options to address waste disposal problems. Bank president Bryan Garcia said that projects inconsistent with the institution's climate mission were unlikely to receive its support.<ref name="Spiegel2023" />
+
+=== Municipal solar procurement ===
+
+In March 2024, ''Inside Investigator'' examined the Green Bank's relationship with Inclusive Prosperity Capital in municipal solar development. It reported that projects in Manchester and Portland had used competitive bidding for construction but had assigned long-term financing agreements to IPC without a separate competitive process. Private solar developers questioned whether the Green Bank's involvement competed with businesses operating in the municipal solar market. Bank representatives maintained that construction had been competitively procured and that the program provided development expertise and financing assistance to municipalities.<ref name="Fitch2024" />
+
+Solar developers supported proposed legislation in 2024 to restrict the bank's work on school and municipal projects. According to ''Canary Media'', the effort was defeated after opposition from public-sector representatives, labor organizations and clean-energy advocates who defended the Green Bank's role in developing projects that private developers might not otherwise pursue.<ref name="Canary2025" />
+
+=== PosiGen litigation ===
+
+In October 2025, the Green Bank filed a federal lawsuit against PosiGen and Brookfield-related entities concerning lending agreements.<ref name="Docket">{{cite web |title=Connecticut Green Bank v. PosiGen, PBC et al., No. 3:25-cv-01841 |url=https://dockets.justia.com/docket/connecticut/ctdce/3:2025cv01841/167699 |website=Justia Dockets & Filings |at=October 30, 2025 case filing; docket entries 100–101 |access-date=October 8, 2026}}</ref> PosiGen subsequently entered bankruptcy proceedings. In January 2026, ''Inside Investigator'' reported that the bank was seeking repayment of approximately $22.2 million in outstanding loans.<ref name="Fitch2026">{{cite news |last=Fitch |first=Marc E. |title=CT Green Bank sues bankrupt PosiGen for $22 million in loans |work=Inside Investigator |date=January 20, 2026 |url=https://insideinvestigator.org/ct-green-bank-sues-bankrupt-posigen-for-22-million-in-loans/ |access-date=October 8, 2026}}</ref>
+
+In February 2026, the federal court dismissed the Brookfield-related defendants following a stipulation between the parties. Proceedings against PosiGen remained subject to a bankruptcy stay, and the district court action was administratively closed pending further developments.<ref name="Docket" />
+
+== See also ==
+* [[Green bank]]
+* [[Clean Energy Finance Corporation]]
+* [[Green bond]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://www.ctgreenbank.com/}}

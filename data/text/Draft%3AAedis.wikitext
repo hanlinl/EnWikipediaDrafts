@@ -1,0 +1,23 @@
+{{Multiple issues|
+{{Primary sources|date=November 2026}}
+{{AI-generated|date=November 2026}}
+{{Undisclosed paid|date=November 2026}}
+}}
+{{AfC submission|d|corp|u=~2026-62199-13|ns=118|decliner=Sulfurboy|declinets=20261125215823|reason2=ai|ts=20261125215734}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>This draft was written with OpenAI Codex at the request of an Aedis founder, who has a conflict of interest. The company website was inspected to describe its proposed technology. No substantial independent coverage was found in the searches performed. The Entrepreneurs First backing statement was supplied by the founder and remains marked citation needed. AI assisted with wording, referencing and browser editing; no independent source or reference was invented.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-62199-13|~2026-62199-13]] ([[User talk:~2026-62199-13|talk]]) 21:57, 25 November 2026 (UTC)}}
+
+----
+
+{{Short description|Construction technology company}}
+{{Draft topics|engineering|technology}}
+{{AfC topic|org}}
+
+{{Draft article}}
+'''Aedis''' is a technology company developing systems for capturing and analysing construction-site conditions. Its platform is intended to compare installed work with [[building information modeling|building information models]] (BIM), track construction progress and prepare records of completed work.<ref name="official">{{cite web |title=Aedis: From the working site to a live digital twin |url=https://aedisai.com/ |website=Aedis |access-date=25 November 2026}}</ref> The company is backed by [[Entrepreneurs First]].{{citation needed|date=November 2026}}
+== Technology ==
+According to the company's website, its proposed system combines cameras, [[lidar]] and motion sensors mounted on helmets, wearable devices and drones to create a measurable representation of a construction site. The intended applications include checking subcontractor progress, comparing site conditions with designs, supporting engineers in resolving requests for information, and producing as-built drawings and inspection records for handover.<ref name="official" />
+== References ==
+{{reflist}}
+== External links ==
+* [https://aedisai.com/ Official website]

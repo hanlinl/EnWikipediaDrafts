@@ -1,0 +1,192 @@
+{{Short description|1995 Israeli securities fraud case establishing a legal precedent}}
+{{Draft topics|west-asia|business-and-economics}}
+{{AfC topic|other}}
+{{AfC submission|||ts=20261031211452|u=~2026-57986-56|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Google docs spell check</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-57986-56|~2026-57986-56]] ([[User talk:~2026-57986-56|talk]]) 21:14, 31 October 2026 (UTC)}}
+{{AfC submission|t||ts=20261031205903|u=~2026-57986-56|ns=118|demo=}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+
+'''The Mikbatz Tesuah securities fraud case''' was an Israeli criminal case involving securities fraud and stock-price manipulation carried out in 1988 by the managers of the investment firm Mikbatz Tesuah ({{langx|he|מקבץ תשואה}}). The managers, including Dov Landau and Nissim Avioz, were convicted in the Tel Aviv District Court on 25 July 1995. Their convictions and sentences were upheld by the [[Supreme Court of Israel]] on 13 June 1996.<ref name="Court">{{cite web
+ |title=Judgment in criminal appeals 5052/95, 5109/95 and 5111/95
+ |url=https://www.new.isa.gov.il/images/Fittings/isa/asset_library_pic/al_enforce_asset_library_/page_enforce_pdf_pages-63187a7a0aceb/IsaFile_6978.pdf
+ |date=13 June 1996
+ |website=Israel Securities Authority
+ |language=he
+ |format=PDF
+}}</ref><ref name="Gordon">{{cite news
+ |last=Gordon
+ |first=Evelyn
+ |title=Supreme Court rejects appeal of three stock manipulators
+ |work=The Jerusalem Post
+ |date=14 June 1996
+ |page=5
+ |id=ProQuest 316853034
+}}</ref>
+
+The case concerned misleading investment advice, unauthorised securities transactions and artificial demand for preferred shares of the Agricultural Bank of Israel. Each manager received a sentence of 18 months' imprisonment, an additional 18 months' suspended imprisonment and a fine of 50,000 Israeli new shekels.<ref name="Court"/>
+
+The Supreme Court judgment was subsequently discussed in Israeli legal reporting as an important interpretation of the prohibition against fraudulent influence over securities prices.<ref name="Calcalist">{{cite news
+ |last=Gorali
+ |first=Moshe
+ |title=הרצת מניות: מתי מריצים כחוק ומתי מריצים לכלא
+ |trans-title=Stock manipulation: When it is legal and when it leads to prison
+ |url=https://www.calcalist.co.il/local/articles/0,7340,L-3391054,00.html
+ |work=Calcalist
+ |date=8 February 2010
+ |language=he
+}}</ref>
+
+== Background ==
+
+Mikbatz Tesuah was an Israeli investment advisory and securities management company established in 1988. Its three managers included Dov Landau and Nissim Avioz, together with a third manager. The managers jointly operated the company and held shares in the business.<ref name="Court"/>
+
+During 1988, the firm's investment activities concentrated on Class A preferred shares issued by the Agricultural Bank of Israel. Only a limited proportion of those shares were publicly traded on the [[Tel Aviv Stock Exchange]], making trading volumes relatively small.<ref name="Court"/>
+
+The company advised clients on securities transactions and executed trades through bank accounts under its management.
+
+== Fraudulent investment activities ==
+
+=== Misleading investment advice ===
+
+The first group of criminal charges concerned the managers' dealings with two investment clients.
+
+The Tel Aviv District Court found that the managers induced the clients to purchase Agricultural Bank preferred shares through misleading representations about the investment's profitability and risk.
+
+The managers had represented the shares as an attractive investment with prospects of substantial returns. They also referred to potential legal proceedings concerning the bank and the possibility of a future purchase of shares at prices exceeding their market value.<ref name="Court"/>
+
+The court found that the managers failed to disclose material information concerning their own shareholdings and their intention to dispose of shares while encouraging the clients to invest.
+
+Additional purchases exceeded the quantities authorised by the clients and resulted in overdrafts in their bank accounts. The court concluded that the managers had acted fraudulently in obtaining authorisation for the transactions.<ref name="Court"/>
+
+=== Stock-price manipulation on 15 November 1988 ===
+
+The second group of charges concerned transactions conducted on 15 November 1988.
+
+Following difficulties associated with the clients' holdings, the managers sought to influence the market price of Agricultural Bank preferred shares.
+
+The managers submitted multiple purchase orders through different bank accounts and stock exchange members. The orders were divided into smaller quantities, concealing their common origin and circumventing exchange rules concerning unusually large orders.
+
+The resulting purchase orders created demand that was not matched by genuine selling interest. The court found that the managers had not intended to purchase the full quantities specified in their orders.
+
+Instead, the transactions were intended to produce an artificial increase in the share price and create a misleading impression of market demand.<ref name="Court"/>
+
+=== Further manipulation on 22 November 1988 ===
+
+The third group of charges concerned additional transactions conducted on 22 November 1988.
+
+The managers submitted purchase orders with progressively higher price limits while also placing opposing sell orders.
+
+The court found that the transactions were designed to influence the market price while limiting the number of shares actually acquired.
+
+The managers monitored trading activity and adjusted their orders during the trading session. The resulting transactions artificially increased the share price and created a misleading impression of trading activity.
+
+The Supreme Court subsequently upheld the finding that the managers had acted with the intention of manipulating the market rather than carrying out genuine investment transactions.<ref name="Court"/>
+
+== Criminal proceedings ==
+
+=== District Court convictions ===
+
+The criminal proceedings were heard before Judge Natan Amit in the Tel Aviv District Court under criminal case number 73/91.
+
+On 25 July 1995, the court convicted the three managers of offences involving fraudulent securities transactions and market manipulation.
+
+The offences included:
+
+* Fraudulently inducing the purchase of securities through false or misleading representations, contrary to Section 54(a)(1) of the Israeli Securities Law, 1968.
+* Obtaining something by fraud under aggravated circumstances, contrary to Section 415 of the Israeli Penal Law, 1977.
+* Fraudulently influencing securities prices, contrary to Section 54(a)(2) of the Securities Law, 1968.
+
+The court sentenced each of the three managers to three years' imprisonment, consisting of 18 months of actual imprisonment and 18 months of suspended imprisonment.
+
+Each was also fined 50,000 Israeli new shekels, with an alternative sentence of six months' imprisonment in default of payment.<ref name="Court"/>
+
+The convictions were also reported in the Israeli press at the time.<ref name="Rosenfeld">{{cite news
+ |last=Rosenfeld
+ |first=Jose
+ |title=Business Briefs
+ |work=The Jerusalem Post
+ |date=27 July 1995
+ |id=ProQuest 321174686
+}}</ref>
+
+=== Supreme Court appeals ===
+
+All three managers appealed against their convictions and sentences.
+
+The appeals were considered by the Supreme Court of Israel under criminal appeal numbers 5052/95, 5109/95 and 5111/95.
+
+The judicial panel consisted of President [[Aharon Barak]] and Justices [[Gabriel Bach]] and [[Yitzhak Zamir]].
+
+The appellants challenged the lower court's findings concerning fraudulent intent and the characterisation of their securities transactions. They argued that their conduct represented legitimate investment activity and that the evidence did not establish an intention to manipulate market prices.
+
+Landau and Avioz also argued that their roles in the company had been comparatively limited and that the court should distinguish their individual responsibility when determining their sentences.<ref name="Court"/>
+
+The Supreme Court rejected the challenges to the factual findings. It concluded that the evidence demonstrated fraudulent inducement of investors and deliberate manipulation of securities prices.
+
+The court also dismissed the appeals against the sentences, holding that the punishment reflected the seriousness of the offences and the harm caused to investors and confidence in the capital market.
+
+On 13 June 1996, the Supreme Court dismissed all three appeals, leaving the convictions and sentences in force.<ref name="Court"/><ref name="Gordon"/>
+
+== Legal significance ==
+
+The case became part of Israeli judicial interpretation of Section 54(a)(2) of the Securities Law, which prohibits fraudulent influence over securities prices.
+
+In its judgment, the Supreme Court distinguished legitimate trading activity from transactions undertaken to produce artificial price movements.
+
+The court explained that purchase or sale orders entered without a genuine intention to buy or sell, and instead intended to change the quoted price of a security, could constitute unlawful market manipulation.
+
+Its reasoning distinguished market prices formed through genuine supply and demand from prices affected by transactions designed primarily to influence the market itself.<ref name="Court"/>
+
+In February 2010, the Israeli financial newspaper ''Calcalist'' examined significant securities-manipulation judgments in an article by Moshe Gorali.
+
+The article discussed the Mikbatz Tesuah decision alongside other Supreme Court rulings concerning securities offences. It identified the judgment as an example of the principles developed by the court for distinguishing legitimate market activity from fraudulent manipulation.<ref name="Calcalist"/>
+
+== Subsequent civil proceedings ==
+
+In January 1997, ''Globes'' reported that Mikbatz Tesuah Securities and Investments had filed a civil lawsuit seeking approximately 8.9 million Israeli new shekels in damages from former company managers and officials of Bank Mizrahi.
+
+The company alleged that irregular transactions and failures in banking oversight had contributed to the depletion of its assets and the termination of its business activities.
+
+These allegations concerned the company's later financial activities and were separate from the criminal convictions relating to the 1988 Agricultural Bank share transactions.<ref name="GlobesJanuary">{{cite news
+ |last=Danon
+ |first=Yitzhak
+ |title=חברת מקבץ ני"ע תובעת 8.9 מיליון שקל מבעליה, מבנק המזרחי ומבכירים בבנק
+ |trans-title=Mikbatz Securities seeks NIS 8.9 million from its owners, Mizrahi Bank and bank officials
+ |url=https://www.globes.co.il/news/article.aspx?did=124462
+ |work=Globes
+ |date=6 January 1997
+ |language=he
+}}</ref>
+
+On 22 June 1997, ''Globes'' reported that the Tel Aviv District Court had dismissed the civil lawsuit because the company had failed to pay the required court fee.
+
+The dismissal was procedural and did not constitute a judicial determination of the underlying allegations.<ref name="GlobesJune">{{cite news
+ |last=Danon
+ |first=Yitzhak
+ |title=ביהמ"ש הורה על מחיקת תביעת מקבץ תשואה נגד מנהלים בחברה ובכירים במזרחי
+ |trans-title=Court orders dismissal of Mikbatz Tesuah lawsuit against company managers and Mizrahi Bank officials
+ |url=https://www.globes.co.il/news/article.aspx?did=109258
+ |work=Globes
+ |date=22 June 1997
+ |language=he
+}}</ref>
+
+== References ==
+
+{{Reflist}}
+
+== External links ==
+
+* [https://www.new.isa.gov.il/images/Fittings/isa/asset_library_pic/al_enforce_asset_library_/page_enforce_pdf_pages-63187a7a0aceb/IsaFile_6978.pdf Supreme Court of Israel judgment, 13 June 1996] (Hebrew; PDF)
+* [https://www.calcalist.co.il/local/articles/0,7340,L-3391054,00.html ''Calcalist'' retrospective on Israeli securities-manipulation judgments, 8 February 2010] (Hebrew)
+
+[[:Category:Securities fraud]]
+[[:Category:Financial crime in Israel]]
+[[:Category:1995 in Israel]]
+
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

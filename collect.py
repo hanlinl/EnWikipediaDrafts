@@ -49,6 +49,31 @@ def api(**params):
             time.sleep(min(2 ** attempt, 30))
 
 
+TEXT_DIR = os.path.join(DATA, "text")
+
+
+def text_path(title):
+    import hashlib
+    name = urllib.parse.quote(title.replace(" ", "_"), safe="")
+    if len(name) > 150:
+        name = name[:100] + "~" + hashlib.sha1(title.encode()).hexdigest()[:12]
+    return os.path.join(TEXT_DIR, name + ".wikitext")
+
+
+def save_text(title, text, overwrite=False):
+    """Keep the draft's full wikitext (first seen version unless overwrite)."""
+    if not text:
+        return False
+    p = text_path(title)
+    if os.path.exists(p) and not overwrite:
+        return False
+    os.makedirs(TEXT_DIR, exist_ok=True)
+    with open(p + ".tmp", "w", encoding="utf-8") as f:
+        f.write(text)
+    os.replace(p + ".tmp", p)
+    return True
+
+
 def search_drafts(phrase):
     """Yield (ns, title) for every Draft/main page whose wikitext contains the phrase."""
     cont = {}
@@ -322,6 +347,7 @@ def main():
             i = " ".join(text.split()).lower().find(NORM)
             if st["missing"] or st["redirect"] or i < 0:
                 continue
+            save_text(title, text)
             hi = history_info(title)
             if not hi:
                 continue

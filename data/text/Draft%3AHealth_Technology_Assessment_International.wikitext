@@ -1,0 +1,194 @@
+{{AI-generated|date=December 2026}}
+{{AfC submission|d|ai|u=~2026-63273-63|ns=118|decliner=Sulfurboy|declinets=20261202085137|ts=20261202013923}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>ChatGPT was used to generate the initial article draft, format the Wikipedia Wikitext, identify potential references, and organize and correct citations.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-63273-63|~2026-63273-63]] ([[User talk:~2026-63273-63|talk]]) 01:39, 2 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[Special:Contributions/~2026-63273-63|~2026-63273-63]] ([[User talk:~2026-63273-63|talk]]) 01:32, 2 December 2026 (UTC)}}
+
+----
+{{Short description|An International Organisation for Technology Assessment }}
+{{Draft topics|medicine-and-health}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox organization
+| name                     = Health Technology Assessment international
+| formation                = June 2003
+| abbreviation             = HTAi
+| founding_location        = Canmore, Alberta, Canada
+| type                     = Nonprofit organization
+| region_served            = Worldwide
+| website                  = {{URL|https://htai.org}}
+| purpose                  = Health technology assessment
+}}
+
+'''Health Technology Assessment international''' ('''HTAi''') is an international nonprofit scientific and professional society concerned with the development and application of [[health technology assessment]] (HTA). Established in 2003 in Alberta, Canada, the society brings together researchers, healthcare professionals, policymakers, healthcare organizations, industry representatives and patients involved in health technology assessment.<ref name="Banta2009" /><ref name="HTAiAbout" />
+
+== History ==
+HTAi originated from the International Society for Technology Assessment in Health Care (ISTAHC), which was established in [[Copenhagen]], Denmark, in 1985. ISTAHC organized international scientific meetings and facilitated collaboration among researchers and policymakers working in health technology assessment.<ref name="Banta2009" /><ref name="Banta1997" />
+
+Following the dissolution of ISTAHC, HTAi was officially launched in June 2003 at an international health technology assessment conference in Canmore, Alberta, Canada. Chris Henshall chaired the inaugural business meeting of the new society.<ref name="Banta2009" />
+
+The establishment of ISTAHC and HTAi formed part of the broader international development of health technology assessment, involving researchers, national healthcare agencies and international organizations.<ref name="Banta2009" /><ref name="Banta1997" />
+
+== Organization ==
+HTAi is a membership-based professional society with individual and organizational members. It is governed by an elected board of directors, supported by an executive committee, advisory committees and a secretariat.<ref name="HTAiMembership" /><ref name="HTAiBoard" /><ref name="Banta2009" />
+
+== Activities ==
+
+=== Annual meeting ===
+HTAi organizes an annual international scientific meeting at which researchers, healthcare professionals, policymakers and other participants present research and discuss developments in health technology assessment. The programme includes scientific presentations, workshops and panel discussions.<ref name="Banta2009" /><ref name="HTAiAnnualMeeting" />
+
+=== Policy forums ===
+The society organizes policy forums involving representatives from health technology assessment agencies, government, industry and other healthcare stakeholders. These forums address methodological and policy issues associated with the assessment and implementation of health technologies.<ref name="HTAiPolicyForums" /><ref name="Trowman2023" /><ref name="Trowman2024" />
+
+=== Interest groups ===
+HTAi maintains specialist interest groups through which members collaborate on research, publications, educational activities and methodological developments in health technology assessment.<ref name="Banta2009" /><ref name="HTAiInterestGroups" />
+
+== Official journal ==
+The society's official academic journal is the ''[[International Journal of Technology Assessment in Health Care]]'', published by [[Cambridge University Press]]. The journal publishes research concerning the evaluation of health technologies and their implications for healthcare practice, policy and society.<ref name="Banta2009" /><ref name="Jonsson2008" />
+
+== See also ==
+
+* [[Health technology assessment]]
+* [[Health economics]]
+* [[Evidence-based medicine]]
+* [[Health policy]]
+* [[Health services research]]
+
+== References ==
+{{Reflist|refs=
+
+<ref name="Banta2009">{{cite journal
+ |last1=Banta
+ |first1=David
+ |last2=Jonsson
+ |first2=Egon
+ |last3=Childs
+ |first3=Paul
+ |year=2009
+ |title=History of the international societies in health technology assessment: International Society for Technology Assessment in Health Care and Health Technology Assessment International
+ |journal=International Journal of Technology Assessment in Health Care
+ |volume=25
+ |issue=Supplement 1
+ |pages=19–23
+ |doi=10.1017/S0266462309090369
+ |pmid=19505349
+}}</ref>
+
+<ref name="Banta1997">{{cite journal
+ |last1=Banta
+ |first1=H. David
+ |last2=Perry
+ |first2=Seymour
+ |year=1997
+ |title=A History of ISTAHC: A Personal Perspective on Its First 10 Years
+ |journal=International Journal of Technology Assessment in Health Care
+ |volume=13
+ |issue=3
+ |pages=430–453
+ |doi=10.1017/S0266462300010692
+}}</ref>
+
+<ref name="Jonsson2008">{{cite journal
+ |last1=Jonsson
+ |first1=Egon
+ |last2=Reiser
+ |first2=Stanley J.
+ |year=2008
+ |title=Editorial
+ |journal=International Journal of Technology Assessment in Health Care
+ |volume=24
+ |issue=3
+ |page=243
+ |doi=10.1017/S0266462308080331
+}}</ref>
+
+<ref name="Trowman2023">{{cite journal
+ |last1=Trowman
+ |first1=Rebecca
+ |last2=Migliore
+ |first2=Antonio
+ |last3=Ollendorf
+ |first3=Daniel A.
+ |year=2023
+ |title=The value and impact of health technology assessment: discussions and recommendations from the 2023 Health Technology Assessment International Global Policy Forum
+ |journal=International Journal of Technology Assessment in Health Care
+ |volume=39
+ |issue=1
+ |page=e75
+ |doi=10.1017/S0266462323002763
+ |pmid=38130164
+ |pmc=11579665
+}}</ref>
+
+<ref name="Trowman2024">{{cite journal
+ |last1=Trowman
+ |first1=Rebecca
+ |last2=Migliore
+ |first2=Antonio
+ |last3=Ollendorf
+ |first3=Daniel A.
+ |year=2024
+ |title=Designing collaborations involving health technology assessment: discussions and recommendations from the 2024 health technology assessment international global policy forum
+ |journal=International Journal of Technology Assessment in Health Care
+ |volume=40
+ |issue=1
+ |page=e41
+ |doi=10.1017/S0266462324000436
+ |pmid=39494818
+ |pmc=11563176
+}}</ref>
+
+<ref name="HTAiAbout">{{cite web
+ |title=About Us
+ |url=https://htai.org/about/
+ |publisher=Health Technology Assessment international
+ |access-date=1 December 2026
+}}</ref>
+
+<ref name="HTAiMembership">{{cite web
+ |title=Become a Member
+ |url=https://htai.org/become-a-member/
+ |publisher=Health Technology Assessment international
+ |access-date=1 December 2026
+}}</ref>
+
+<ref name="HTAiBoard">{{cite web
+ |title=Board of Directors
+ |url=https://htai.org/about/board-of-directors/
+ |publisher=Health Technology Assessment international
+ |access-date=1 December 2026
+}}</ref>
+
+<ref name="HTAiAnnualMeeting">{{cite web
+ |title=Annual Meeting
+ |url=https://htai.org/engage-with-us/annual-meeting/
+ |publisher=Health Technology Assessment international
+ |access-date=1 December 2026
+}}</ref>
+
+<ref name="HTAiPolicyForums">{{cite web
+ |title=Policy Forums
+ |url=https://htai.org/engage-with-us/policy-forums/
+ |publisher=Health Technology Assessment international
+ |access-date=1 December 2026
+}}</ref>
+
+<ref name="HTAiInterestGroups">{{cite web
+ |title=Interest Groups
+ |url=https://htai.org/engage-with-us/interest-groups/
+ |publisher=Health Technology Assessment international
+ |access-date=1 December 2026
+}}</ref>
+
+}}
+
+== External links ==
+
+* {{Official website|https://htai.org/}}
+
+[[:Category:International scientific organizations]]
+[[:Category:Medical and health organizations based in Alberta]]
+[[:Category:Organizations established in 2003]]

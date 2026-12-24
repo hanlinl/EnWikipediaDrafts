@@ -1,0 +1,44 @@
+{{AfC submission|d|ai|u=R.Alzo7|ns=118|decliner=Jishara|declinets=20261207034646|ts=20261103213943}} <!-- Do not remove this line! -->
+{{AfC submission|d|npov|u=R.Alzo7|ns=118|decliner=Sulfurboy|declinets=20261013192829|small=yes|ts=20261013185906}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I gathered the sources and used Claude and ChatGPT to help organize and revise the text, format citations, and prepare the wikitext.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:R.Alzo7|R.Alzo7]] ([[User talk:R.Alzo7|talk]]) 21:39, 3 November 2026 (UTC)}}
+
+{{AfC comment|1=Way too much fluff here. Keep in mind we are a tertiary source primarily concerned with what secondary sources say about a subject and what makes them notable. An example being the run down of the founders, we don't need this much info on them unless a secondary source if covering them this much as well. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 19:28, 13 October 2026 (UTC)}}
+
+----
+{{Short description|Artificial intelligence company}}
+{{Draft topics|software|computing|technology}}
+{{AfC topic|org}}
+
+{{Paid contributions|date=October 2026}}
+
+{{Infobox company
+| name       = Unconventional AI
+| industry   = [[Artificial intelligence]], [[semiconductor]]s
+| founded    = 2025<ref name="sequoia">{{cite web |title=Unconventional AI |url=https://sequoiacap.com/companies/unconventional-ai |website=Sequoia Capital |access-date=2026-11-03}}</ref>
+| founders   = Naveen Rao, MeeLan Lee, Michael Carbin, Sara Achour<ref name="hpcwire">{{cite web |last=Woodie |first=Alex |title=Unconventional AI Wants to Solve AI Scaling Crunch with Analog Chips. Will It Work? |url=https://www.hpcwire.com/2025/12/08/unconventional-ai-aims-wants-to-solve-ai-scaling-crunch-with-analog-chips-will-it-work/ |website=HPCwire |date=2025-12-08 |access-date=2026-11-03}}</ref>
+| key_people = Naveen Rao (CEO)
+| website    = {{URL|https://unconv.ai}}
+}}
+
+'''Unconventional AI''' is an [[artificial intelligence]] company cofounded in 2025 by Naveen Rao, the former head of AI at [[Databricks]].<ref name="sequoia" /><ref name="tc-dec">{{cite web |last=Temkin |first=Marina |title=Unconventional AI confirms its massive $475M seed round |url=https://techcrunch.com/2025/12/09/unconventional-ai-confirms-its-massive-475m-seed-round/ |website=TechCrunch |date=2025-12-09 |access-date=2026-11-03}}</ref> It is developing computing hardware intended to reduce the energy required to run AI models. In June 2026 it released its first model, Un-0, which ran on a software simulation of its proposed hardware at the time of release.<ref name="tc-jun">{{cite web |last=Brandom |first=Russell |title=Databricks' former AI chief thinks he can cut AI's power bill by 1,000x |url=https://techcrunch.com/2026/06/25/databricks-former-ai-chief-thinks-he-can-cut-ais-power-bill-by-1000x/ |website=TechCrunch |date=2026-06-25 |access-date=2026-11-03}}</ref>
+
+== History ==
+
+Rao previously cofounded Nervana Systems, acquired by [[Intel]] in 2016, and founded MosaicML, acquired by Databricks in 2023.<ref name="tc-dec" /> His cofounders at Unconventional AI are MeeLan Lee, Michael Carbin, and Sara Achour.<ref name="hpcwire" />
+
+In December 2025, Unconventional AI raised $475&nbsp;million in seed funding at a $4.5&nbsp;billion post-money valuation. The round was led by [[Andreessen Horowitz]] and [[Lightspeed Venture Partners]]. Other investors included [[Sequoia Capital]], [[Lux Capital]], DCVC, Databricks, Future Ventures, and [[Jeff Bezos]].<ref name="axios">{{cite web |last=Primack |first=Dan |title=Unconventional AI raises $475 million to change how AI scales |url=https://www.axios.com/2025/12/09/unconventional-ai-475-million |website=Axios |date=2025-12-09 |access-date=2026-11-03}}</ref>
+
+In June 2026, the company released Un-0, an image-generation model demonstrating its proposed oscillator-based architecture through software simulation.<ref name="tc-jun" />
+
+== Technology ==
+
+The company is researching how interactions between oscillators can be used to perform AI computations. Un-0 generates images using a software simulation of a network of these devices.<ref name="tnw">{{cite web |title=Unconventional AI releases its first model, built on an oscillator architecture its founder says could cut power use by a factor of a thousand |url=https://thenextweb.com/news/unconventional-ai-un0-oscillator-chip-image-generation-naveen-rao |website=The Next Web |date=2026-06-25 |access-date=2026-11-03}}</ref>
+
+In June 2026, Rao told ''TechCrunch'' that the approach could ultimately reduce power consumption by up to 1,000x relative to conventional hardware.<ref name="tc-jun" /> At the time of Un-0's release, this was an efficiency target rather than a measured result on physical hardware.<ref name="tnw" />
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://unconv.ai}}

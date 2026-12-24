@@ -1,0 +1,63 @@
+{{AfC submission|d|ai|u=AlexCLoud27|ns=118|decliner=Athanelar|declinets=20261116134902|ts=20261005133155}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to find and read sources, and to help draft the text. Every sentence was checked against the cited source, and the founders confirmed the facts. I am an Eden AI employee; my paid-editing disclosure is on my user page.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:AlexCLoud27|AlexCLoud27]] ([[User talk:AlexCLoud27|talk]]) 13:31, 5 October 2026 (UTC)}}
+
+----
+
+{{Short description|French artificial intelligence company}}
+{{Draft topics|internet-culture|software|business-and-economics|computing|technology}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name         = Eden AI
+| type         = Private
+| industry     = [[Artificial intelligence]]
+| founded      = 2020<ref name="fw2022" />
+| founders     = Taha Zemmouri, Samy Melaine<ref name="fw2022" />
+| hq_location_city    = [[Villeurbanne]]
+| hq_location_country = France
+| website      = {{URL|https://www.edenai.co}}
+}}
+
+'''Eden AI''' is a French technology company based in [[Villeurbanne]], in the [[Lyon]] metropolitan area, that provides an [[API]] giving access to artificial intelligence models from several providers through a single interface.<ref name="tc2022" /><ref name="progres2025" /> It was founded in 2020 by Taha Zemmouri and Samy Melaine; the two had previously founded DataGenius, a machine learning consultancy, in 2017.<ref name="fw2022" /><ref name="echos2018" /><ref name="progres2025" />
+
+The platform covers [[natural language processing]], [[computer vision]], speech and [[generative artificial intelligence]] models from providers such as Google, [[Amazon Web Services]] and [[OpenAI]].<ref name="techeu2024" /><ref name="eus2024" /> The company raised €1.5 million in 2022 and €3 million in 2024.<ref name="tc2022" /><ref name="techeu2024" />
+
+== History ==
+In April 2017, Taha Zemmouri and Samy Melaine founded DataGenius, a [[machine learning]] start-up in Lyon.<ref name="echos2018" /><ref name="progres2025" /> Taha Zemmouri told ''[[TechCrunch]]'' that the company began as a consulting firm specialized in [[data science]] and artificial intelligence, and that as consultants they had to test models from several vendors before recommending one to a client.<ref name="tc2022" />
+
+Taha Zemmouri and Samy Melaine started Eden AI in January 2020, and its platform was officially launched in September 2021.<ref name="fw2022" /> The company was supported by the Paris-based accelerator 50 Partners.<ref name="tc2022" /> At the time, it offered a single API to services such as [[optical character recognition|text extraction from images]], object recognition, [[speech recognition|speech-to-text]] and [[machine translation]], with about twenty partner providers, including Deepgram, AssemblyAI and Speechmatics, and compatibility with Amazon Web Services, [[Microsoft Azure]] and [[Google Cloud Platform|Google Cloud]].<ref name="tc2022" /> Users had to name the provider in each request; the company said it planned to add automatic provider selection.<ref name="tc2022" />
+
+In April 2022, Eden AI raised a €1.5 million (US$1.6 million) pre-seed round from business angels including Olivier Pomel of [[Datadog]] and Nicolas Dessaigne of [[Algolia]].<ref name="tc2022" /><ref name="fw2022" /> According to ''CFNews'', this first round formalized the company's shift from an agency model to software publishing.<ref name="cfnews2024" /> In November 2024, it raised €3 million, consisting of €2 million in equity and €1 million in debt, in a seed round led by Galion.exe.<ref name="techeu2024" /><ref name="eus2024" /><ref name="jdn2024" /> By then, its platform gave access to more than 70 AI technologies and 100 models from providers such as Google, AWS and OpenAI.<ref name="eus2024" /> About 90 percent of its customers were outside France, with the United States as its first market, and France accounted for 9 percent of its revenue.<ref name="maddy2024" /><ref name="jdn2024" /> Taha Zemmouri said the company was working on model routing, which was then still at the research and development stage.<ref name="jdn2024" /> In 2025, the company had 12 employees.<ref name="progres2025" />
+
+== Products ==
+Eden AI's main product is an API that gives access, through a single interface, to AI models from several providers, covering natural language processing, computer vision and generative artificial intelligence.<ref name="techeu2024" /> Services available through the platform include transcription, translation, image and video analysis, and information extraction from documents.<ref name="maddy2024" /> According to Taha Zemmouri, switching from one provider to another only requires changing a parameter in the API call.<ref name="tc2022" /> In 2022, the company was developing a feature called Genius, which recommends providers automatically based on each user's data, and offered a tool called Pipelines for chaining several AI services.<ref name="actuia2022" />
+
+Customers are billed through their Eden AI account rather than opening an account with each provider. They can also use their own key for a given provider. In 2022, the company said it charged the same prices as the providers and was paid a commission by them.<ref name="tc2022" /> In 2024, its business model combined a self-service offer with a monthly subscription for small businesses and freelancers, a premium offer with advanced monitoring and multi-organization management for software publishers and large companies, and a commission on the use of AI services.<ref name="jdn2024" /> Its customers were mainly small software publishers and start-ups integrating AI into their products, and small and medium-sized companies automating internal processes.<ref name="jdn2024" />
+
+The platform also includes tools to build AI workflows that chain several services, for example transcribing audio, translating the text and analysing its sentiment, and to monitor the cost, usage and performance of the integrated services from a single dashboard.<ref name="eus2024" /><ref name="actuia2024" /><ref name="jdn2024" /> According to Taha Zemmouri, users can choose a model by price, performance on their own data, latency or compliance with local legislation.<ref name="jdn2024" /> A 2026 comparison of alternatives to [[OpenRouter]] by Technology.org noted that its catalogue combined [[large language model]]s with other capabilities such as vision, speech recognition and optical character recognition, and that it offered no self-hosting option.<ref name="techorg2026" />
+
+== Reception ==
+In 2026, Eden AI was presented as a European alternative to OpenRouter, notably in a comparison published by the AI gateway company Opper, which described it as a French company offering an EU endpoint.<ref name="opper2026" /> In 2025, the market research firm Grand View Research listed Eden AI among the emerging companies in the AI API market.<ref name="gvr2025" /> A 2025 study of image embedding implementations published in the ''Journal of Information Systems Engineering and Management'' evaluated Eden AI's API aggregation alongside [[Hugging Face]] and Replicate.<ref name="mateev2025" />
+
+== References ==
+{{reflist|refs=
+<ref name="tc2022">{{cite web |last=Dillet |first=Romain |date=27 April 2022 |title=Eden AI unifies ML APIs from several cloud vendors |url=https://techcrunch.com/2022/04/27/eden-ai-unifies-ml-apis-from-several-cloud-vendors/ |work=[[TechCrunch]] |access-date=2 October 2026}}</ref>
+<ref name="fw2022">{{cite web |date=7 April 2022 |title=[Seed] La startup française Eden AI lève 1,5 million d'euros pour son agrégateur de solutions d'IA |url=https://www.frenchweb.fr/seed-la-startup-francaise-eden-ai-leve-15-million-deuros-pour-son-agregateur-de-solutions-dia/433494 |work=FrenchWeb |language=fr |access-date=2 October 2026}}</ref>
+<ref name="echos2018">{{cite news |date=25 September 2018 |title=DataGenius ou l'expérience du mentorat |url=https://www.lesechos.fr/2018/09/datagenius-ou-lexperience-du-mentorat-978435 |work=[[Les Échos (France)|Les Échos]] |language=fr |url-access=subscription |access-date=2 October 2026}}</ref>
+<ref name="techeu2024">{{cite web |last=Adams |first=Lucy |date=21 November 2024 |title=Eden AI raises €3M Seed for AI interoperability |url=https://tech.eu/2024/11/21/eden-ai-raises-3m-seed-for-ai-interoperability/ |work=Tech.eu |access-date=2 October 2026}}</ref>
+<ref name="eus2024">{{cite web |last=Cendon Garcia |first=David |date=21 November 2024 |title=Lyon-based Eden AI secures €3 million seed funding to simplify AI integration |url=https://www.eu-startups.com/2024/11/lyon-based-eden-ai-secures-e3-million-seed-funding-to-simplify-ai-integration/ |work=EU-Startups |access-date=2 October 2026}}</ref>
+<ref name="maddy2024">{{cite web |last=Hubert |first=Nadège |date=21 November 2024 |title=Eden AI lève 3 millions d'euros pour que les entreprises adoptent l'IA |url=https://www.maddyness.com/2024/11/21/eden-ai-leve-3-millions-deuros-pour-que-les-entreprises-adoptent-lia/ |work=Maddyness |language=fr |url-access=subscription |access-date=2 October 2026}}</ref>
+<ref name="progres2025">{{cite news |last=Bensaid |first=Franck |date=2 April 2025 |title=Eden AI, une pépite villeurbannaise qui veut simplifier le déploiement de l'IA |url=https://www.leprogres.fr/economie/2025/03/31/eden-ai-une-pepite-villeurbannaise-qui-veut-simplifier-le-deploiement-de-l-ia |work=[[Le Progrès]] |language=fr |url-access=subscription |access-date=2 October 2026}}</ref>
+<ref name="opper2026">{{cite web |last=Wunderlich |first=Felix |date=12 August 2026 |title=The 9 best OpenRouter alternatives in 2026 |url=https://opper.ai/blog/openrouter-alternatives |publisher=Opper |access-date=5 October 2026}}</ref>
+<ref name="jdn2024">{{cite web |last=Polge |first=Benjamin |date=21 November 2024 |title=Eden AI lève 2 millions d'euros pour accélérer l'adoption de son API d'IA universelle |url=https://www.journaldunet.com/intelligence-artificielle/1536599-eden-ai-leve-2-millions-d-euros-pour-accelerer-l-adoption-de-son-api-d-ia-universelle/ |work=Journal du Net |language=fr |access-date=5 October 2026}}</ref>
+<ref name="cfnews2024">{{cite web |last=Djeffal |first=Lucas |date=21 November 2024 |title=Eden AI intègre un nouveau VC |url=https://www.cfnews.net/L-actualite/Capital-innovation/Operations/Amorcage/Eden-AI-integre-un-nouveau-VC-507265 |work=CFNews |language=fr |url-access=subscription |access-date=5 October 2026}}</ref>
+<ref name="actuia2022">{{cite web |last=Calvi |first=Thomas |date=30 May 2022 |title=Eden AI lève 1,5 millions d'euros pour unifier les API d'IA/ML |url=https://www.actuia.com/actualite/eden-ai-leve-15-millions-deuros-pour-unifier-les-api-dia-ml/ |work=ActuIA |language=fr |access-date=5 October 2026}}</ref>
+<ref name="actuia2024">{{cite web |last=Benoit |first=Marie-Claude |date=21 November 2024 |title=Eden AI lève 3 millions d'euros pour rendre l'IA accessible à toutes les entreprises |url=https://www.actuia.com/actualite/eden-ai-leve-3-millions-deuros-pour-rendre-lia-accessible-a-toutes-les-entreprises/ |work=ActuIA |language=fr |access-date=2 October 2026}}</ref>
+<ref name="techorg2026">{{cite web |last=Noreika |first=Alius |date=22 September 2026 |title=The Best OpenRouter Alternatives in 2026 |url=https://www.technology.org/2026/09/22/the-best-openrouter-alternatives-in-2026/ |work=Technology.org |access-date=2 October 2026}}</ref>
+<ref name="gvr2025">{{cite web |date=March 2025 |title=AI API Market Size, Share And Trends Report |url=https://www.grandviewresearch.com/industry-analysis/ai-api-market-report |publisher=Grand View Research |access-date=2 October 2026}}</ref>
+<ref name="mateev2025">{{cite journal |last=Mateev |first=Mihail |date=7 March 2025 |title=Comparative Analysis on Implementing Embeddings for Image Analysis |journal=Journal of Information Systems Engineering and Management |volume=10 |issue=17s |pages=89–102 |doi=10.52783/jisem.v10i17s.2710 |url=https://jisem-journal.com/index.php/journal/article/view/2710}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://www.edenai.co}}

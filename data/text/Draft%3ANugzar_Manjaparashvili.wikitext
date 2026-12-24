@@ -1,0 +1,50 @@
+{{AfC submission|d|bio|u=GioPacino|ns=118|decliner=S0091|declinets=20261010223730|ts=20261010221821}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://claude.ai/share/a592b58d-dd4d-4bdb-ac58-1650d9de4eca</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:GioPacino|GioPacino]] ([[User talk:GioPacino|talk]]) 22:18, 10 October 2026 (UTC)}}
+
+----
+
+{{Short description|Georgian sculptor (born 1951)}}
+{{Draft topics|biography|west-asia}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox artist
+| name             = Nugzar Manjaparashvili
+| native_name      = ნუგზარ მანჯაფარაშვილი
+| native_name_lang = ka
+| birth_date       = {{birth date and age|1951|5|6}}
+| birth_place      = [[Nukriani]], [[Sighnaghi Municipality|Sighnaghi district]], [[Georgian Soviet Socialist Republic|Georgian SSR]], Soviet Union
+| nationality      = Georgian
+| education        = [[Tbilisi State Academy of Arts]]
+| known_for        = Sculpture
+| notable_works    = ''Peace'' (1970s)
+}}
+
+'''Nugzar Manjaparashvili''' ({{lang-ka|ნუგზარ მანჯაფარაშვილი}}; born 6 May 1951) is a Georgian sculptor.<ref name="whoswho" /> He is known for ''Peace'', a 1970s monument in his native village of [[Nukriani]].<ref name="perego" /><ref name="designboom" />
+
+== Biography ==
+Manjaparashvili was born in Nukriani, in the Sighnaghi district. He graduated from the sculpture faculty of the [[Tbilisi State Academy of Arts]] in 1975.<ref name="whoswho" /><ref name="nplg" /> He taught at [[Tbilisi State University]] from 1978 to 1980 and at the Iakob Nikoladze Art School from 1990 to 1995. He became a member of the [[Union of Artists of the USSR]] in 1982.<ref name="nplg" />
+
+== Works ==
+Manjaparashvili's monument ''Peace'' in Nukriani dates from the 1970s.<ref name="perego" /><ref name="designboom" /> His other works include ''Mother and Child'' (1986), ''Seated Woman'' (stone, 1988), ''9 April'' (1989), ''Angel with a Broken Wing'' (1993) and ''Aphrodite'' (marble, 1997), as well as medallic art.<ref name="whoswho" /><ref name="nplg" /> His works are held in the collections of the Georgian Ministry of Culture and in private collections.<ref name="nplg" />
+
+== Exhibitions ==
+Manjaparashvili has exhibited since 1976. He held solo exhibitions in Paris (1979) and at Gallery Tbilisi (1996). His group exhibitions include shows of Georgian art in Warsaw (1985), Moscow (1987 and 1991) and Prague (1991).<ref name="whoswho" /><ref name="nplg" />
+
+== References ==
+{{reflist|refs=
+<ref name="whoswho">{{cite book |title=ვინ ვინ არის საქართველოში: ქართული ბიოგრაფიული ცნობარი |trans-title=Who's Who in Georgia: Georgian Biographical Reference |year=2006 |page=308 |language=ka}}</ref>
+<ref name="nplg">{{cite web |title=ნუგზარ მანჯაფარაშვილი |trans-title=Nugzar Manjaparashvili |url=https://www.nplg.gov.ge/bios/ka/00013509/ |website=Biographical Dictionary of Georgia |publisher=National Parliamentary Library of Georgia |language=ka |access-date=10 October 2026}}</ref>
+<ref name="perego">{{cite book |last=Perego |first=Stefano |title=Concrete, mon amour: The Raw Imprint of Modernism |publisher=Gestalten |year=2025}}</ref>
+<ref name="designboom">{{cite web |title=Concrete, mon amour: Stefano Perego's book captures a decade of modernist architecture |url=https://www.designboom.com/architecture/concrete-mon-amour-stefano-perego-photo-book-modernist-09-02-2025/ |website=designboom |date=2 September 2025 |access-date=10 October 2026}}</ref>
+}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Manjaparashvili, Nugzar}}
+[[:Category:1951 births]]
+[[:Category:Living people]]
+[[:Category:Sculptors from Georgia (country)]]
+[[:Category:Tbilisi State Academy of Arts alumni]]
+[[:Category:People from Kakheti]]

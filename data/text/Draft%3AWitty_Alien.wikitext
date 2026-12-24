@@ -1,0 +1,50 @@
+{{AfC submission|d|v|u=MuchComp|ns=118|decliner=CF-501 Falcon|declinets=20261216003208|reason2=bio|ts=20261215201122}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Wikipedia cannot cite Wikimedia commons. Chess.com can also not be the only source used to establish notability. There are also errors in every citations url, likely a result of using AI. [[User:CF-501 Falcon|'''''CF-501''''']] ([[User talk:CF-501 Falcon|talk]] · [[Special:Contributions/CF-501_Falcon|contribs]]) 00:32, 16 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used AI to add references.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:MuchComp|MuchComp]] ([[User talk:MuchComp|talk]]) 20:11, 15 December 2026 (UTC)}}
+
+----
+{{Short description|Chess content creator.}}
+{{Draft topics|biography|media|sports}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+ 
+Volen Dyulgerov (born 3 May 1999), better known as Witty_Alien, is a Bulgarian chess player and online content creator who holds the [[FIDE titles|FIDE title Candidate Master]] (CM).<ref name="ChessComProfile">{{cite web |title=CM Volen Dyulgerov |url=https://www\.chess\.com/players/volen\-dyulgerov |access-date=14 December 2026 |website=Chess.com}}</ref> He is best known for developing and popularizing the Alien Gambit, an aggressive chess opening variation in the [[Caro–Kann Defence|Caro-Kann Defence]], and for his chess livestreams and videos.<ref name="AlienGambit">{{cite web |title=Caro-Kann Defense: Alien Gambit |url=https://www\.chess\.com/openings/Caro\-Kann\-Defense\-Alien\-Gambit |website=Chess.com |aaq ass-date=14 December 2026}}</ref><br />
+
+== Chess career ==
+Dyulgerov is a Bulgarian chess player who competes under the [[FIDE federation of Bulgaria]]. He holds the Candidate Master title, which he received in 2023.<ref name="Commons">{{cite web |title=Volen Dyulgerov |url=https://commons\.wikimedia\.org/wiki/Category:Volen\_Dyulgerov |access-date=14 December 2026 |website=Wikimedia Commons}}</ref>
+
+His online chess presence is primarily associated with the username Witty_Alien, which he uses on chess and streaming platforms<ref name="ChessProfile">{{cite web |title=CM Volen Dyulgerov (Witty_Alien) |url=https://www\.chess\.com/member/witty\_alien |access-date=14 December 2026 |website=Chess.com}}</ref>
+
+== Online content creation ==
+Dyulgerov began creating chess content on 13 September 2022. Before pursuing content creation, he worked as  a web developer.<ref name="Interview">{{cite web |last=Green |first=Nathaniel |date=14 October 2026 |title=Meet The Opening Maestro Behind The Alien Gambit |url=https://www\.chess\.com/article/view/creator\-of\-the\-month\-witty\-alien |access-date=14 December 2026 |website=Chess.com}}</ref>
+
+His online content includes chess games, livestreams and videos focused on aggressive and unconventional chess player.
+
+== Alien Gambit ==
+The [[Alien gambit|Alien Gambit]] is a chess opening variation in the Caro-Kann Defence associated with Dyulgerov. The opening begins with the moves:<ref name="AlienGambit" />
+
+# e4 c6
+# d4 d5
+# 3Nc3 dxe4
+# Nxe4 Nf6
+# Ng5 h6
+# Nxf7
+
+The Alien Gambit is considered an unconventional and objectively dubious opening by engine analysis, but it can create practical complications in faster time controls.<ref name="AlienGambit2" />
+
+== Other openings ==
+Dyulgerov has also promoted other unconventional openings, including the [[List of chess gambits|Martian Gambit]], another opening idea associated with his online chess content.<ref name="Interview2" />
+
+== External links ==
+
+* [https://www.chess.com/players/volen-dyulgerov Chess.com player profile]
+* [https://www.chess.com/member/witty_alien Chess.com account]
+* [https://www.twitch.tv/witty_alien Twitch Channel]
+* [https://www.youtube.com/@witty_alienclips Youtube Channel]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. --><references />
+{{reflist}}

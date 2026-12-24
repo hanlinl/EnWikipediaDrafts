@@ -1,0 +1,78 @@
+{{AfC submission|d|nn|u=Samgyw|ns=118|decliner=Chaotic Enby|declinets=20261103011902|reason2=ai|ts=20261102091149}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Besides the [[WP:NOLLM]] aspect, there's a lot of reliance on primary and non-independent sources (e.g. interviews, research papers from the same authors) which don't establish notability. [[User:Chaotic Enby|<span style="color:#8a7500">Chaotic <span style="color:#9e5cb1">Enby</span></span>]] ([[WP:WWUS|in solidarity]] · [[User talk:Chaotic Enby|talk]] · [[Special:Contributions/Chaotic Enby|contribs]]) 01:19, 3 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The initial draft was written with Sai, an AI agent made by Simular (my employer, which also develops Agent S). I chose the sources from an earlier source review, and Sai wrote the wikitext from them. I read it through and asked Sai for changes, including plainer, less promotional wording and replacing self-published sources with conference listings where possible. I then checked the claims against the cited sources. The chat transcript is not publicly shareable.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Samgyw|Samgyw]] ([[User talk:Samgyw|talk]]) 09:11, 2 November 2026 (UTC)}}
+
+----
+
+{{Short description|Open-source computer-use agent framework}}
+{{Draft topics|media|computing}}
+{{AfC topic|product}}
+
+{{Multiple issues|
+{{Notability|date=November 2026}}
+{{COI|date=November 2026}}
+}}
+
+{{Use dmy dates|date=November 2026}}
+
+{{Infobox software
+| name = Agent S
+| developer = Simular
+| released = {{Start date and age|2024|10}}
+| programming language = [[Python (programming language)|Python]]
+| genre = [[Intelligent agent|AI agent]] framework
+| license = [[Apache License|Apache License 2.0]]
+| repo = {{URL|https://github.com/simular-ai/Agent-S}}
+}}
+
+'''Agent S''' is an [[open-source software|open-source]] framework for building computer-use agents. These are programs that operate a computer the way a person does, by reading the screen and using the mouse and keyboard.<ref name="agents">{{cite arXiv |last1=Agashe |first1=Saaket |last2=Han |first2=Jiuzhou |last3=Gan |first3=Shuyu |last4=Yang |first4=Jiachen |last5=Li |first5=Ang |last6=Wang |first6=Xin Eric |title=Agent S: An Open Agentic Framework that Uses Computers Like a Human |date=10 October 2024 |eprint=2410.08164 |class=cs.AI}}</ref><ref name="decoder">{{cite news |last=Kemper |first=Jonathan |title=Agent S AI system automates complex computer tasks |url=https://the-decoder.com/agent-s-ai-system-automates-complex-computer-tasks/ |work=The Decoder |date=22 October 2024 |access-date=2 November 2026}}</ref> It is developed by researchers at the startup Simular.<ref name="wired">{{cite news |last=Knight |first=Will |title=Meet the AI Agent With Multiple Personalities |url=https://www.wired.com/story/simular-ai-agent-multiple-models-personalities/ |work=[[Wired (magazine)|Wired]] |date=16 April 2025 |access-date=2 November 2026}}</ref> Four versions have been released since October 2024. Each is described in a research paper and tested on the OSWorld benchmark.<ref name="synced">{{cite news |author=机器之心编辑部 |title=你敢信？GPT-5的电脑操作水平只比人类低2%了 |trans-title=Can you believe it? GPT-5's computer operation level is only 2% below humans |url=https://www.thepaper.cn/newsDetail_forward_31729104 |work=机器之心 (Synced) |via=The Paper |date=6 October 2025 |language=zh |access-date=2 November 2026}}</ref><ref name="s4">{{cite arXiv |last1=Agashe |first1=Saaket |last2=Yang |first2=Yuzhe |last3=Gonzalez-Pumariega |first3=Gonzalo |last4=Koduru |first4=Bhuvan Chandra |last5=Li |first5=Chih-Lun |last6=Yang |first6=Jiachen |last7=Li |first7=Ang |last8=Wang |first8=Xin Eric |title=Evolving Agent Interfaces |date=20 October 2026 |eprint=2610.28601 |class=cs.AI}}</ref> The code is published on [[GitHub]] under the Apache License 2.0.<ref name="github">{{cite web |title=simular-ai/Agent-S |url=https://github.com/simular-ai/Agent-S |website=GitHub |access-date=2 November 2026}}</ref>
+
+== History ==
+=== Agent S ===
+
+Saaket Agashe, Jiuzhou Han, Shuyu Gan, Jiachen Yang, Ang Li and Xin Eric Wang posted the first Agent S paper to [[arXiv]] on 10 October 2024.<ref name="agents" /> It was accepted as a poster at the [[International Conference on Learning Representations]] (ICLR) in 2025.<ref name="iclr">{{cite conference |last1=Agashe |first1=Saaket |last2=Han |first2=Jiuzhou |last3=Gan |first3=Shuyu |last4=Yang |first4=Jiachen |last5=Li |first5=Ang |last6=Wang |first6=Xin Eric |title=Agent S: An Open Agentic Framework that Uses Computers Like a Human |conference=International Conference on Learning Representations (ICLR 2025) |year=2025 |publisher=OpenReview |url=https://openreview.net/forum?id=lIVRgt4nLv}}</ref> ''The Decoder'' covered the release that month and noted that the Python code was free to download from GitHub.<ref name="decoder" />
+
+=== Agent S2 ===
+
+The Agent S2 paper followed on 1 April 2025.<ref name="s2">{{cite arXiv |last1=Agashe |first1=Saaket |last2=Wong |first2=Kyle |last3=Tu |first3=Vincent |last4=Yang |first4=Jiachen |last5=Li |first5=Ang |last6=Wang |first6=Xin Eric |title=Agent S2: A Compositional Generalist-Specialist Framework for Computer Use Agents |date=1 April 2025 |eprint=2504.00906 |class=cs.AI}}</ref> ''[[Wired (magazine)|Wired]]'' covered it that month, focusing on how the agent switches between AI models depending on the task.<ref name="wired" /> The paper was accepted at the Conference on Language Modeling (COLM) in 2025.<ref name="colm">{{cite conference |last1=Agashe |first1=Saaket |last2=Wong |first2=Kyle |last3=Tu |first3=Vincent |last4=Yang |first4=Jiachen |last5=Li |first5=Ang |last6=Wang |first6=Xin Eric |title=Agent S2: A Compositional Generalist-Specialist Framework for Computer Use Agents |conference=Conference on Language Modeling (COLM 2025) |year=2025 |publisher=OpenReview |url=https://openreview.net/forum?id=zg5is4GJ3R}}</ref> In July 2025, ''[[The Register]]'' reported that Agent S2 ranked fourth on the OSWorld leaderboard and sixth on AndroidWorld.<ref name="register">{{cite news |last=Claburn |first=Thomas |title=Former Google DeepMind engineer behind Simular says other AI agents are doing it wrong |url=https://www.theregister.com/software/2025/07/15/simular-ai-agent-startup-founded-by-ex-google-deepminder/792931 |work=[[The Register]] |date=15 July 2025 |access-date=2 November 2026}}</ref>
+
+=== Agent S3 ===
+
+Agent S3 came out in October 2025, in a paper titled "Scaling Agents for Computer Use".<ref name="s3">{{cite arXiv |last1=Gonzalez-Pumariega |first1=Gonzalo |last2=Tu |first2=Vincent |last3=Lee |first3=Chih-Lun |last4=Yang |first4=Jiachen |last5=Li |first5=Ang |last6=Wang |first6=Xin Eric |title=Scaling Agents for Computer Use |date=2 October 2025 |eprint=2510.02250 |class=cs.AI}}</ref> The Chinese technology publication 机器之心 (Synced) reported that it was built directly on Agent S2, with a simpler framework and a built-in coding agent.<ref name="synced" /> The paper was accepted by the journal ''Transactions on Machine Learning Research'' (TMLR) in 2026.<ref name="tmlr">{{cite journal |last1=Gonzalez-Pumariega |first1=Gonzalo |last2=Tu |first2=Vincent |last3=Lee |first3=Chih-Lun |last4=Yang |first4=Jiachen |last5=Li |first5=Ang |last6=Wang |first6=Xin Eric |title=Scaling Agents for Computer Use |journal=Transactions on Machine Learning Research |year=2026 |url=https://openreview.net/forum?id=eve4jBYa8D}}</ref>
+
+=== Agent S4 ===
+
+The Agent S4 paper, "Evolving Agent Interfaces", was posted on 20 October 2026.<ref name="s4" />
+
+== Architecture ==
+
+The first version breaks a task into smaller steps before acting. To plan those steps, it searches for outside knowledge and looks up how it handled similar tasks before. Its authors call this experience-augmented hierarchical planning.<ref name="agents" /><ref name="decoder" /> It also uses an agent-computer interface (ACI), which the authors designed to help agents built on [[multimodal large language model]]s reason about the screen and control it.<ref name="agents" /> An independent 2025 survey of GUI agents describes Agent S as turning user instructions into detailed subtasks, ordered so that each step comes after the steps it depends on.<ref name="survey">{{cite arXiv |last1=Tang |first1=Fei |last2=Xu |first2=Haolei |last3=Zhang |first3=Hang |display-authors=etal |title=A Survey on (M)LLM-Based GUI Agents |date=27 March 2025 |eprint=2504.13865 |class=cs.HC}}</ref>
+
+Agent S2 splits the work between a general model and specialist models. The paper uses a technique called Mixture-of-Grounding to find elements on the screen precisely. A second technique, Proactive Hierarchical Planning, revises the plan at several time scales as the screen changes.<ref name="s2" /> Simular co-founder Ang Li told ''The Register'' that once the agent finds a way to do a task, it turns those actions into symbolic code that runs the same way each time. When that code stops working, the agent goes back to the language model.<ref name="register" />
+
+A computer-use agent can succeed at a task on one run and fail on the next. Agent S3 runs several attempts in parallel and keeps the best one. Its selection method, Behavior Judge (BJudge), writes a short account of what each attempt did and compares those accounts.<ref name="s3" /><ref name="synced" /> Agent S4 adds a meta-agent, a second agent that studies the task agent's attempts on practice tasks and builds a library of interfaces and notes on how to use them. Different versions of the library compete, and the ones that do best on tasks the meta-agent has not seen are developed further.<ref name="s4" />
+
+== Benchmarks ==
+
+On OSWorld, the first Agent S paper reported a success rate 9.37 percentage points above the baseline it was compared with.<ref name="agents" /> Synced reported OSWorld scores of 20.6% for Agent S and 48.8% for Agent S2.<ref name="synced" /> It gave 69.9% for Agent S3 at release, against a human score of about 72%.<ref name="synced" /> The current version of the Agent S3 paper reports 72.6% when several attempts are run, against a human score of 72.36%.<ref name="s3" />
+
+The Agent S2 paper also reported results on WindowsAgentArena and AndroidWorld, with relative improvements of 52.8% and 16.52% over the previous best methods.<ref name="s2" /> The Agent S4 paper reports a binary score of 21.3% on OSWorld V2 using the open-weight Qwen3.8-27B model.<ref name="s4" />
+
+== Reception ==
+
+''The Decoder'' described Agent S as an attempt to take over routine office work such as data entry and scheduling.<ref name="decoder" /> It also reported the developers' own finding that about 40 percent of failures came from weak task planning or from matching commands to the wrong screen elements.<ref name="decoder" /> ''Wired'' wrote about Agent S2's use of more than one AI model.<ref name="wired" /> Synced covered Agent S3 at length. It named inconsistent results from one run to the next as a main obstacle for computer-use agents, and explained how running attempts in parallel reduces it.<ref name="synced" />
+
+Other researchers have used Agent S in their own work. The authors of OSWorld-Human, a benchmark that measures how efficiently computer-use agents work, studied Agent S2's runs on 39 OSWorld tasks to find where delays come from.<ref name="osworldhuman">{{cite arXiv |last1=Abhyankar |first1=Reyna |last2=Qi |first2=Qi |last3=Zhang |first3=Yiying |title=OSWorld-Human: Benchmarking the Efficiency of Computer-Use Agents |date=19 June 2025 |eprint=2506.16042 |class=cs.AI}}</ref> As of 2 November 2026, the GitHub repository had about 12,850 stars and 1,500 forks.<ref name="github" />
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://github.com/simular-ai/Agent-S Agent S] on GitHub
+
+{{AI agents}}
+
+[[:Category:Free software programmed in Python]]
+[[:Category:2024 software]]

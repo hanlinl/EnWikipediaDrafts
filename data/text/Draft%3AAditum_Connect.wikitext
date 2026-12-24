@@ -1,0 +1,42 @@
+{{AfC submission|d|corp|u=OceanSailRacer|ns=118|decliner=Silvers Rayleigh|declinets=20261013161157|ts=20261013153050}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to ensure a neutral and unbiased description and timeline were created using externally verifiable and cited sources, and ensure the citations for the claims support the text. I do not have the transcript available.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:OceanSailRacer|OceanSailRacer]] ([[User talk:OceanSailRacer|talk]]) 15:30, 13 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:OceanSailRacer|OceanSailRacer]] ([[User talk:OceanSailRacer|talk]]) 15:23, 13 October 2026 (UTC)}}
+
+----
+
+{{Short description|Multi-tenant internet technology provider}}
+{{Draft topics|internet-culture|software|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''Aditum Connect Inc.''' is an American provider of internet management software and networking equipment for multi-tenant residential and commercial buildings. Its platform is used by property owners and service providers to administer internet access for individual tenants.<ref name="channelpro">{{cite web |last=Freeman |first=Rich |date=2017-03-20 |title=Aditum Introduces “Zero-Touch” Routers for its Multiple Dwelling Unit Internet Access Service |url=https://www.channelpronetwork.com/2017/03/20/aditum-introduces-zero-touch-routers-for-its-multiple-dwelling-unit-internet-access-service/ |access-date=2026-10-08 |website=ChannelPro}}</ref><ref name="bbc">{{cite web |date=2020-10-08 |title=Connecting Retirees With Families During COVID-19: Angelus Plaza in Los Angeles |url=https://bbcmag.com/connecting-retirees-with-families-during-covid-19-angelus-plaza-in-los-angeles-4/ |access-date=2026-10-08 |website=Broadband Communities}}</ref><ref>{{cite web |title=About Aditum Connect |url=https://aditumconnect.com/about-us/ |access-date=2026-10-08 |website=Aditum Connect}}</ref> It is incorporated in [[Delaware]].<ref>{{cite web |title=ADITUM CONNECT: Aditum Connect Inc., application 99300904 |url=https://tsdr.uspto.gov/#caseNumber=99300904&caseSearchType=US_APPLICATION&caseType=DEFAULT&searchType=statusSearch |access-date=2026-10-13 |website=Trademark Status and Document Retrieval |publisher=United States Patent and Trademark Office}}</ref>
+
+== History ==
+Aditum Internet Management Service was announced in December 2014 as a hosted platform for managing tenants’ internet access.<ref>{{cite web |date=2014-12-14 |title=Announcing Aditum Internet Management Service |url=https://www.sounditservices.com/news/announcing-aditum-internet-management-service/ |access-date=2026-10-08 |website=Sound Technology Services}}</ref> Brian Higgins was identified as Aditum’s founder and CEO in subsequent Westfair reporting.<ref name="westfair">{{cite web |last=Katz |first=Peter |date=2020-08-24 |title=Brian Higgins helps landlords generate revenue via internet offerings to their tenants |url=https://westfaironline.com/technology/brian-higgins/ |access-date=2026-10-08 |website=Westfair Communications}}</ref> In April 2015, Aditum announced that its core services had moved to [[Microsoft Azure]], effective April 3.<ref>{{cite web |date=2015-04-06 |title=Aditum announces move to Microsoft Azure cloud for its Multi-Tenant Internet Management Service |url=https://aditumconnect.com/2015/04/06/aditum-announces-move-to-microsoft-azure-cloud-for-its-multi-tenant-internet-management-service/ |access-date=2026-10-08 |website=Aditum}}</ref> Beginning 2024 operation and control was transferred to the Delaware Corporation Aditum Connect Inc. formed in 2023.  <ref>{{cite web |date=2023-11-13 |title=Department of State: Division of Corporations |url=https://icis.corp.delaware.gov/ecorp/entitysearch/namesearch.aspx |access-date=2026-10-08 |website=delawareicis}}</ref>
+
+== Services ==
+The company works with local resellers to provide equipment and software for property owners to offer internet service to tenants. Resellers install the system, while the property owner or another entity responsible for the building offers the tenant service.<ref name="westfair" /> Internet accounts and router settings are administered through a cloud-based management portal.<ref name="channelpro" /><ref name="bbc" />
+
+In 2017, Aditum introduced Zero-Touch, a system for automatically configuring tenant routers. Administrators associate a router serial number with a customer account in the management portal before installation. ChannelPro reported that the routers supplied with the system were manufactured by [[MikroTik]].<ref name="channelpro" />
+
+In February 2026, Aditum announced Wi-Fi Traverse in a company newsletter, describing a system for managing separate property-wide wireless networks for guest access, building systems and staff alongside tenant internet service.<ref>{{cite web |date=February 2026 |title=Wi-Fi Traverse Is Here |url=https://conta.cc/46qKViW |access-date=2026-10-13 |website=Aditum Connect newsletter}}</ref>
+
+In October 2026, Aditum announced Carrier Connect, a feature of its Wi-Fi Traverse system that uses [[Passpoint]] to authenticate mobile subscribers to a separate Wi-Fi network through Zero Touch AX routers. The announcement also described additions to the Connect management portal for network monitoring, bandwidth capacity planning and tenant billing analysis.<ref name="carrier">{{cite press release |title=Aditum Connect Launches Carrier Connect, Extending MDU Broadband Infrastructure to Mobile Carrier Connectivity |date=2026-10-06 |publisher=Aditum Connect Inc. |url=https://aditumconnect.com/2026/10/06/aditum-connect-launches-carrier-connect-extending-mdu-broadband-infrastructure-to-mobile-carrier-connectivity/ |access-date=2026-10-13}}</ref>
+
+== Deployments ==
+A 2020 Broadband Communities feature described Commercial Connectivity Services’ use of Aditum’s platform and Zero-Touch routers at [[Angelus Plaza]], a senior housing complex in Los Angeles. Commercial Connectivity Services operated the internet service and provided technical support.<ref name="bbc" />
+
+A Connected Real Estate feature described Datum Consulting’s deployment of Aditum’s Internet Management Service in three Dominion Properties buildings in Milwaukee, including Sage on Jackson and Sage on Prospect. The deployment supported separate tenant accounts and selectable service plans.<ref>{{cite web |title=Datum, Aditum enhance Dominion Properties’ in-building Internet experience |url=https://aditumconnect.com/wp-content/uploads/2023/12/Datum-Dominion-Properties-sustainable-multi-family.pdf |access-date=2026-10-08 |website=Connected Real Estate |via=Aditum Connect}}</ref>
+
+In October 2026, the company reported deployments across more than 20 U.S. states, including most major U.S. metropolitan markets.<ref name="carrier" />
+
+== External links ==
+
+* [https://aditumconnect.com/ Official website]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

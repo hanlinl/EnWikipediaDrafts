@@ -1,0 +1,53 @@
+{{AfC submission|d|corp|u=Vishalvk19999|ns=118|decliner=Sulfurboy|declinets=20261013191409|ts=20261013173248}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Vishalvk19999|ns=118|decliner=Helpful Raccoon|declinets=20261010023633|small=yes|ts=20261009201258}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Vishalvk19999|ns=118|decliner=S0091|declinets=20261009195353|reason2=ai|small=yes|ts=20261009173509}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>i wrote this on my own</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Vishalvk19999|Vishalvk19999]] ([[User talk:Vishalvk19999|talk]]) 17:32, 13 October 2026 (UTC)}}
+
+{{AfC comment|1=Zero indication of meeting Wikipedia's notability criteria; sourced to routine coverage of company announcements [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 02:36, 10 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I rewrote the article text myself after the previous decline; references and markup unchanged.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Vishalvk19999|Vishalvk19999]] ([[User talk:Vishalvk19999|talk]]) 20:12, 9 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The article text and wiki markup were drafted with Claude (Anthropic), working from sources I selected and reviewed. I checked each statement against its cited source.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Vishalvk19999|Vishalvk19999]] ([[User talk:Vishalvk19999|talk]]) 17:35, 9 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Vishalvk19999|Vishalvk19999]] ([[User talk:Vishalvk19999|talk]]) 17:21, 9 October 2026 (UTC)}}
+
+----
+
+{{Short description|Mobile advertising company}}
+{{Draft topics|internet-culture|software|business-and-economics|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox company
+| name = RZR
+| former_name = Aarki, Inc.
+| type = [[Subsidiary]]
+| industry = [[Mobile advertising]]
+| hq_location_city = [[San Francisco]], California
+| hq_location_country = United States
+| key_people = Aman Sareen (CEO)
+| parent = Firy Inc.
+| website = {{URL|rzr.com}}
+}}
+'''RZR''', formerly '''Aarki''', is a mobile advertising company that operates a [[demand-side platform]].<ref name="inven2026" /> Aarki rebranded as RZR in March 2026.<ref name="inven2026" /> RZR is one of the businesses of Firy Inc., formerly [[Skillz (company)|Skillz Inc.]].<ref name="lvrj" />
+
+== History ==
+Aarki was based in the [[San Francisco Bay Area]].<ref name="pocketgamer" /> In 2012 it raised a Series A funding round led by Walden Venture Capital, and in January 2013 it acquired Mobspire, a self-funded startup that developed rich media mobile advertisements. Sid Bhatt was the company's chief executive at the time.<ref name="tc2013" />
+
+In June 2021, [[Skillz (company)|Skillz Inc.]] agreed to acquire Aarki for approximately $150 million in cash and stock.<ref name="pocketgamer" /> Aarki had about 160 employees at the time of the deal, and its chief executive, Levon Budagyan, continued to lead it as a division of Skillz.<ref name="pocketgamer" />
+
+In March 2026, Aarki changed its name to RZR.<ref name="rename" /> In June 2026, its parent company, Skillz Inc., was renamed Firy Inc.<ref name="lvrj" />
+
+== Ownership ==
+RZR is a subsidiary of Firy Inc., a holding company headquartered in [[Las Vegas]], Nevada, whose shares trade on the [[New York Stock Exchange]] under the ticker symbol FIRY.<ref name="lvrj" /> The parent company was known as Skillz Inc. when it acquired Aarki in 2021, and changed its name to Firy Inc. in June 2026.<ref name="pocketgamer" /><ref name="lvrj" /> Firy Inc. operates three businesses under separate brands: RZR, the mobile gaming platform Skillz, and the game backend company Beamable.<ref name="lvrj" />
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist|refs=
+<ref name="tc2013">{{cite news |title=Mobile Ad Platform Aarki Acquires Mobspire To Improve Rich Media Ad Creation |work=TechCrunch |date=January 25, 2013 |url=https://techcrunch.com/2013/01/25/aarki-acquires-mobspire}}</ref>
+<ref name="pocketgamer">{{cite news |title=Skillz acquires Aarki for $150 million |work=PocketGamer.biz |date=June 3, 2021 |url=https://www.pocketgamer.biz/skillz-acquires-aarki-150-million/}}</ref>
+<ref name="rename">{{cite press release |title=Aarki Rebrands as RZR, Signaling Expansion Into a Connected, Cross-Screen Performance Platform |publisher=GlobeNewswire |date=March 17, 2026 |url=https://www.globenewswire.com/news-release/2026/03/17/3257127/0/en/Aarki-Rebrands-as-RZR-Signaling-Expansion-Into-a-Connected-Cross-Screen-Performance-Platform.html}}</ref>
+<ref name="lvrj">{{cite news |title=Las Vegas gaming company rebrands in major corporate restructuring |work=Las Vegas Review-Journal |date=June 18, 2026 |url=https://www.reviewjournal.com/business/vegas-business/innovation/las-vegas-gaming-company-rebrands-in-major-corporate-restructuring-3840058/}}</ref>
+<ref name="inven2026">{{cite news |last=Kim |first=Byungho |title=RZR: "UA, Retargeting, and CTV Must Now Be Integrated to Survive" |work=Inven Global |date=July 21, 2026 |url=https://www.invenglobal.com/articles/24013/rzr-ua-retargeting-and-ctv-must-now-be-integrated-to-survive}}</ref>
+}}

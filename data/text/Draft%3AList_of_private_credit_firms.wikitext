@@ -1,0 +1,82 @@
+{{AfC submission|d|list|u=のびー|ns=118|decliner=Sulfurboy|declinets=20261019153119|reason2=ai|ts=20261019153045}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help research whether a similar article existed and to draft the article's English text, wikitext, and ranking table using the PEI Private Credit 200 webpage as the source.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:のびー|のびー]] ([[User talk:のびー|talk]]) 15:30, 19 October 2026 (UTC)}}
+
+----
+
+{{Short description|List of private credit investment firms}}
+{{Draft topics|business-and-economics}}
+{{AfC topic|other}}
+
+This is a '''list of private credit firms''', including investment managers ranked by capital raised for [[private credit]] investments.
+
+== Largest firms by capital raised ==
+The 2026 PEI Private Credit 200 ranks managers by private debt investment capital raised between 1 January 2021 and 31 December 2025. The table below lists the ten highest-ranked firms. The figures represent fundraising rather than assets under management.<ref name="pei2026">{{cite web
+ |title=PEI Private Credit 200 – the largest private credit fund managers
+ |url=https://www.pei-privatecredit.com/largest-private-credit-firms/
+ |website=PEI Private Credit
+ |date=2026-09-01
+ |access-date=2026-10-20
+}}</ref>
+
+{| class="wikitable sortable"
+|+ Top ten firms in the 2026 PEI Private Credit 200
+! Rank
+! Firm
+! Capital raised (US$ million)
+|-
+| 1
+| [[Ares Management]]
+| 117,997
+|-
+| 2
+| [[Blackstone Inc.|Blackstone]]
+| 111,529
+|-
+| 3
+| [[HPS Investment Partners]]
+| 107,495
+|-
+| 4
+| [[Goldman Sachs Asset Management]]
+| 91,211
+|-
+| 5
+| BNP Paribas Asset Management Alts
+| 73,711
+|-
+| 6
+| [[Intermediate Capital Group|ICG]]
+| 63,783
+|-
+| 7
+| [[Apollo Global Management]]
+| 61,434
+|-
+| 8
+| [[The Carlyle Group]]
+| 50,466
+|-
+| 9
+| [[Oaktree Capital Management]]
+| 47,881
+|-
+| 10
+| [[BlackRock]]
+| 46,783
+|}
+
+The ranking excludes business development companies, collateralised loan obligation funds, high-yield bond funds, and funds of private debt funds, among other vehicles.<ref name="pei2026" />
+
+== See also ==
+* [[Private credit]]
+* [[List of private equity firms]]
+* [[Business development company]]
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [https://www.pei-privatecredit.com/largest-private-credit-firms/ Official PEI Private Credit 200 ranking]
+
+[[:Category:Lists of financial services companies]]

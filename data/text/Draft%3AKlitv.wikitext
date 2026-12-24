@@ -1,0 +1,52 @@
+{{AfC submission|d|ai|u=Anna315|ns=118|decliner=Gurkubondinn|declinets=20261224072858|ts=20261224072016}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Draft prepared with the help of an AI assistant (Doubao) from the public pages of klitv.com, then reviewed and submitted by the account owner.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Anna315|Anna315]] ([[User talk:Anna315|talk]]) 07:20, 24 December 2026 (UTC)}}
+
+----
+{{Short description|Chinese EV charger manufacturer}}
+{{AI-generated|reason=[[Special:Diff/1393103960]]|date=December 2026}}
+{{Draft topics|business-and-economics|technology}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name                = Zhengzhou Klitv Equipment Co., Ltd.
+| trade_name          = Klitv
+| type                = [[Privately held company|Private]]
+| industry            = [[Electric vehicle charging equipment]]
+| founded             = 2020
+| hq_location_city    = [[Zhengzhou]], [[Henan]]
+| hq_location_country = China
+| area_served         = Worldwide
+| products            = AC charging piles, DC fast chargers, liquid-cooled high-power charging systems
+| website             = {{URL|klitv.com}}
+}}
+
+'''Klitv''' is the trading name of '''Zhengzhou Klitv Equipment Co., Ltd.''', a Chinese manufacturer of [[electric vehicle charging equipment]] based in [[Zhengzhou]], [[Henan]].<ref name="about">{{cite web |title=About Klitv |url=https://klitv.com/about/ |website=klitv.com |access-date=24 December 2026}}</ref> The company manufactures AC Level 2 charging piles, DC fast chargers and liquid-cooled high-power charging systems, and sells them to distributors, fleet operators and infrastructure developers in export markets.<ref name="about" /><ref name="home">{{cite web |title=EV Charger Manufacturer & Supplier |url=https://klitv.com/ |website=klitv.com |access-date=24 December 2026}}</ref>
+
+== History ==
+Zhengzhou Klitv Equipment Co., Ltd. was registered in Zhengzhou in 2020 as an export entity.<ref name="about" /> Its first international order, a batch of AC Level 2 chargers shipped to a distributor in Southeast Asia, followed in 2021.<ref name="about" /> The company added DC fast chargers in the 60–180 kW range in 2022 and introduced a liquid-cooled platform rated at 360–600 kW in 2024.<ref name="about" />
+
+== Products ==
+Klitv's product line covers three main categories:
+
+* AC Level 2 charging piles with outputs of 7, 11 and 22 kW<ref name="ac">{{cite web |title=Commercial Level 2 EV Charger (7–22 kW AC) |url=https://klitv.com/products/7-22kw-ac-charging-pile/ |website=klitv.com |access-date=24 December 2026}}</ref>
+* DC fast chargers from 20 to 240 kW<ref name="terms">{{cite web |title=Terms of Service |url=https://klitv.com/terms/ |website=klitv.com |date=10 December 2026 |access-date=24 December 2026}}</ref>
+* Liquid-cooled high-power charging systems from 360 to 600 kW<ref name="terms" />
+
+The chargers are manufactured to [[IEC 61851]] and [[CE marking|CE]] requirements, and networked units support the [[Open Charge Point Protocol]] (OCPP) 1.6 and 2.0.<ref name="terms" /><ref name="about" /> Connector options include [[Type 2 connector|Type 2]], [[Combined Charging System|CCS1/CCS2]], [[CHAdeMO]] and [[GB/T 20234]].<ref name="home" /> The company also offers [[Original equipment manufacturer|OEM]] and private-label production under customer brands.<ref name="terms" />
+
+== Operations ==
+The company is headquartered in Erqi District, Zhengzhou.<ref name="terms" /> According to the company, its production facility covers 12,000 m², operates three assembly lines, and has an annual capacity of 50,000 units.<ref name="about" /> The company states that it exports to more than 40 countries.<ref name="about" /><ref name="home" />
+
+== Reception ==
+Klitv has been listed among Chinese EV charger manufacturers in industry roundups published by other charger suppliers,<ref>{{cite web |title=Top 10 Chinese EV Charger Manufacturers: Innovation & Quality Guide |url=https://www.yd-evcharger.com/industry-news/top-10-chinese-ev-charger-manufacturers/ |website=yd-evcharger.com |date=10 June 2026 |access-date=24 December 2026}}</ref> and is named among the companies profiled in a 2026 market report on portable DC fast chargers.<ref>{{cite report |title=Global Portable DC Fast Charger Market Trends and Insights |url=https://exactitudeconsultancy.com/reports/59944/global-portable-dc-fast-charger-market |publisher=Exactitude Consultancy |date=August 2026 |access-date=24 December 2026}}</ref>
+
+== References ==
+{{Reflist}}
+
+{{Draft categories|
+[[Category:Electric vehicle charging companies]]
+[[Category:Companies based in Zhengzhou]]
+[[Category:Chinese companies established in 2020]]
+[[Category:Manufacturing companies established in 2020]]
+}}

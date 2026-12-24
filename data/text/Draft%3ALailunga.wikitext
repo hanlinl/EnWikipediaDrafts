@@ -1,0 +1,121 @@
+{{AfC submission|d|e|u=Imperialauth|ns=118|decliner=Sulfurboy|declinets=20261116002812|reject=yes|ts=20261115230202}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Imperialauth|ns=118|decliner=Theroadislong|declinets=20261115204756|small=yes|ts=20261115200559}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Repeated submission of clearly AI generated content [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 00:28, 16 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Created the structure of page and Infobox using Gemini Argon 4 for Code and manually removed the information that are not necessary.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Imperialauth|Imperialauth]] ([[User talk:Imperialauth|talk]]) 20:05, 15 November 2026 (UTC)}}
+
+----
+
+{{Short description|Town in Chhattisgarh, India}}
+{{Draft topics|south-asia}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Use dmy dates|date=November 2026}}
+{{Use Indian English|date=November 2026}}
+
+{{Infobox settlement
+| name                    = Lailunga
+| native_name             = लैलूंगा
+| native_name_lang        = hi
+| type                    = [[Town]]
+| image                   = 
+| alt                     = 
+| caption                 = 
+| pushpin_map             = India Chhattisgarh#India
+| pushpin_label_position  = right
+| pushpin_alt             = Location of Lailunga in Chhattisgarh and India
+| pushpin_caption         = Location in Chhattisgarh, India
+| coordinates             = {{coord|22|23|28|N|83|34|55|E|type:city(8208)_region:IN-CT|display=inline,title}}
+| subdivision_type        = Country
+| subdivision_name        = [[India]]
+| subdivision_type1       = [[States and union territories of India|State]]
+| subdivision_name1       = [[Chhattisgarh]]
+| subdivision_type2       = [[List of divisions in India|Division]]
+| subdivision_name2       = [[Bilaspur division|Bilaspur]]
+| subdivision_type3       = [[List of districts in India|District]]
+| subdivision_name3       = [[Raigarh district|Raigarh]]
+| subdivision_type4       = [[Tehsil]]
+| subdivision_name4       = Lailunga
+| government_type         = [[Nagar Panchayat]]
+| custom_label_sec1       = [[Lok Sabha]] constituency
+| custom_data_sec1        = [[Raigarh Lok Sabha constituency|Raigarh]]
+| custom_label1_sec1      = [[Chhattisgarh Legislative Assembly|Vidhan Sabha]] constituency
+| custom_data1_sec1       = [[Lailunga Assembly constituency|Lailunga]]
+| area_footnotes          = <ref name="DCHB_B"/>
+| area_total_km2          = 2.00
+| elevation_m             = 505
+| population_as_of        = 2011
+| population_footnotes    = <ref name="DCHB_B"/>
+| population_total        = 8208
+| population_density_km2  = auto
+| demographics_type1      = Languages
+| demographics1_title1    = Official
+| demographics1_info1     = [[Hindi]], [[Chhattisgarhi language|Chhattisgarhi]]
+| demographics1_title2    = Regional
+| demographics1_info2     = [[Sadri language|Sadri]], [[Kurukh language|Kurukh]], [[Odia language|Odia]]
+| time_zone               = [[Indian Standard Time|IST]]
+| utc_offset              = +5:30
+| postal_code_type        = [[Postal Index Number|PIN]]
+| postal_code             = 496113
+| area_code_type          = [[Telephone numbers in India|Telephone code]]
+| area_code               = +91-7767
+| registration_plate      = CG-13
+| website                 = {{URL|https://raigarh.gov.in/en/}}
+}}
+
+'''Lailunga''' is a town and [[Nagar Panchayat]] in [[Raigarh district]] in the state of [[Chhattisgarh]], [[India]].<ref name="DCHB_B">{{cite report |title=District Census Handbook: Raigarh, Village and Town Wise Primary Census Abstract (PCA) |series=Census of India 2011, Series-23, Part XII-B |publisher=Directorate of Census Operations, Chhattisgarh |page=26 |url=https://censusindia.gov.in/nada/index.php/catalog/353/download/1060/DH_2011_2204_PART_B_DCHB_RAIGARH.pdf |access-date=16 November 2026}}</ref> It serves as the administrative headquarters of the Lailunga [[tehsil]] and revenue subdivision,<ref name="RaigarhGov">{{cite web |title=Administrative Setup – District Raigarh |url=https://raigarh.gov.in/en/administrative-setup/ |website=Government of Chhattisgarh |access-date=16 November 2026}}</ref> as well as the seat of the [[Lailunga Assembly constituency]] in the [[Chhattisgarh Legislative Assembly]].<ref name="ECI2023">{{cite web |title=State Election, 2023 to the Legislative Assembly of Chhattisgarh |url=https://results.eci.gov.in/ |publisher=[[Election Commission of India]] |access-date=16 November 2026}}</ref>
+
+== Geography ==
+Lailunga is located in the northern upland region of [[Raigarh district]]
+== Demographics ==
+=== Religion ===
+{{Pie chart
+| thumb = right
+| caption = Religion in Lailunga (2011 Census) <ref name="Census2011_Town"/>
+| label1 = [[Hinduism]]
+| value1 = 90.83
+| color1 = #FF9933
+| label2 = [[Islam]]
+| color2 = green
+| value2 = 5.17
+| label3 = [[Christianity]]
+| value3 = 3.91
+| color3 = DodgerBlue
+| label4 = Others/Not stated
+| value4 = 0.10
+| color4 = Gray
+}}
+
+According to the [[2011 Census of India]], Lailunga had a population of 8,208 residing in 1,902 households across 15 municipal wards, comprising 4,129 males and 4,079 females.<ref name="DCHB_B"/><ref name="Census2011_Town">{{cite web |title=Lailunga Nagar Panchayat City Population Census 2011 |url=https://www.census2011.co.in/data/town/801936-lailunga-chhattisgarh.html |website=Census 2011 India |access-date=16 November 2026}}</ref> Children aged 0–6 years numbered 1,065 (549 boys and 516 girls), accounting for 12.98% of the total urban population.<ref name="DCHB_B"/>
+
+The town recorded an overall sex ratio of 988 females per 1,000 males, compared to the Chhattisgarh state average of 991, and a child sex ratio of 940 girls per 1,000 boys.<ref name="DCHB_B"/><ref name="Census2011_Town"/> The effective literacy rate (population aged 7 and above) of Lailunga was 78.78%, higher than the state average of 70.28%.<ref name="Census2011_Town"/>
+
+== Administration and politics ==
+Civic administration in the town is managed by the Lailunga [[Nagar Panchayat]], which is divided into 15 wards and oversees water supply, sanitation, street lighting, and municipal roads.<ref name="Census2011_Town"/> Lailunga also serves as the headquarters for the Sub-Divisional Officer (Revenue), Tehsildar, and Janpad Panchayat (block development office).<ref name="RaigarhGov"/>
+
+Politically, the town is the headquarters of the [[Lailunga Assembly constituency]] (Constituency No. 15), which was established following the 2008 delimitation and is reserved for candidates belonging to the [[Scheduled Castes and Scheduled Tribes|Scheduled Tribes]] (ST).<ref name="ECI2023"/> For national parliamentary elections, Lailunga falls under the [[Raigarh Lok Sabha constituency]] (also reserved for Scheduled Tribes).<ref name="RaigarhGov"/>
+
+== Education ==
+Primary, middle, and higher secondary education is provided by state run schools under the Chhattisgarh Board of Secondary Education (CGBSE), including the Swami Atmanand Government English Medium School, alongside private institutions.
+
+Higher education in the town is served by Government Sant Gahira Guru Rameshwar College, established in 2005 and affiliated with [[Shaheed Nandkumar Patel Vishwavidyalaya]], [[Raigarh]], which offers undergraduate and postgraduate degree programmes in arts, science, and commerce.<ref name="SNPV">{{cite web |title=Affiliated Colleges List |url=https://snpv.ac.in/ |website=Shaheed Nandkumar Patel Vishwavidyalaya, Raigarh |access-date=16 November 2026}}</ref>
+
+== Transport ==
+Lailunga is connected by state highways and major district roads to the district headquarters at [[Raigarh]], located approximately (78km) to the south via [[Gharghoda]], and to [[Pathalgaon]] in [[Jashpur district]], situated (22km) to the northwest. Regular public and private bus services connect the town with Raigarh, Pathalgaon, [[Ambikapur]], [[Jashpur Nagar]], and [[Bilaspur, Chhattisgarh|Bilaspur]].
+
+The town has no direct railway connectivity; the nearest major railway stations are [[Raigarh railway station]] (78 km) and [[Kharsia railway station]] (85 km).
+
+== See also ==
+* [[Raigarh district]]
+* [[Lailunga Assembly constituency]]
+* [[Kelo River]]
+* [[Gharghoda]]
+
+== References ==
+{{Reflist}}
+
+[[:Category:Cities and towns in Raigarh district]]
+
+{{Chhattisgarh-geo-stub}}

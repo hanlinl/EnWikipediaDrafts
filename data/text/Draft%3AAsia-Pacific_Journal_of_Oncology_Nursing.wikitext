@@ -1,0 +1,103 @@
+{{AfC submission|d|nn|u=~2026-61601-11|ns=118|decliner=Stuartyeates|declinets=20261124033317|ts=20261123130003}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We need independent secondary sources with in-depth coverage; these are not obvious here [[User:Stuartyeates|Stuartyeates]] ([[User talk:Stuartyeates|talk]]) 03:33, 24 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT (OpenAI) to improve the clarity and readability of the English text.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-61601-11|~2026-61601-11]] ([[User talk:~2026-61601-11|talk]]) 13:00, 23 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:APJON2014|APJON2014]] ([[User talk:APJON2014|talk]]) 09:27, 23 November 2026 (UTC)}}
+
+----
+
+{{Short description|Oncology nursing academic journal}}
+{{Draft topics|literature|stem}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+ {{Infobox journal
+| title = Asia-Pacific Journal of Oncology Nursing
+| editor = Winnie K. W. So
+| abbreviation = Asia-Pac J Oncol Nurs.
+| discipline = Oncology nursing
+| language = English
+| publisher = Elsevier
+| frequency = Continuous publication
+| impact = 3.3
+| impact-year = 2025
+| openaccess = Yes
+| history = 2014–present
+| ISSN = 2347-5625
+| eISSN = 2349-6673
+| website = https://www.sciencedirect.com/journal/asia-pacific-journal-of-oncology-nursing
+| link1 = https://www.sciencedirect.com/journal/asia-pacific-journal-of-oncology-nursing/issues
+| link1-name = Online archive
+}}
+''Asia-Pacific Journal of Oncology Nursing'' (APJON) is a peer-reviewed, gold open-access scientific journal covering oncology nursing. Established in 2014, it is the official journal of the Asian Oncology Nursing Society (AONS) and is published by Elsevier. The journal follows a continuous publication model. Its editor-in-chief is Professor Winnie K. W. So.
+
+The journal publishes research on cancer prevention, screening and early detection, symptom management, psychosocial oncology, supportive and palliative care, and cancer survivorship. Its scope also includes pediatric and geriatric oncology nursing, nursing education, and innovations in cancer care.
+
+== History ==
+''APJON'' was established in 2014 as the official journal of the AONS. Its first issue was published in April–June 2014 by Medknow Publications. Judith (Judi) Johnson served as the founding editor-in-chief from 2014 to 2019. Winnie K. W. So succeeded her as editor-in-chief in 2020.<ref name="NLM">{{cite web
+|title=Asia-Pacific journal of oncology nursing
+|url=https://www.ncbi.nlm.nih.gov/nlmcatalog/101673157
+|website=NLM Catalog
+|publisher=National Library of Medicine
+|access-date=2026-11-23
+}}</ref>
+
+Originally published quarterly, the journal increased its publication frequency to bimonthly in 2021. That year, it received its first Journal Impact Factor of 2.509, based on the 2020 Journal Citation Reports. In 2022, the journal transferred from Wolters Kluwer–Medknow to Elsevier and adopted a monthly publication schedule.<ref name="Update2021">{{cite journal
+|last=So
+|first=Winnie K. W.
+|title=News Update on the Asia-Pacific Journal of Oncology Nursing
+|url=https://pmc.ncbi.nlm.nih.gov/articles/PMC8420923/
+|year=2021
+|journal=Asia-Pacific Journal of Oncology Nursing
+|volume=8
+|issue=5
+|pages=439–441
+}}</ref>
+
+The journal marked its tenth anniversary in 2024 with a commemorative special issue. In 2025, it introduced Article-Based Publishing (ABP), allowing articles to be assigned to an issue with their final volume and issue details once proofs had been approved, rather than waiting for the completion of an entire issue.<ref name="ABP2025">{{cite journal
+|last=So
+|first=Winnie K. W.
+|title=New year greetings from the Editor-in-Chief of the Asia–Pacific Journal of Oncology Nursing
+|url=https://pmc.ncbi.nlm.nih.gov/articles/PMC11928811/
+|year=2025
+|journal=Asia-Pacific Journal of Oncology Nursing
+|volume=12
+|article-number=100660
+|doi=10.1016/j.apjon.2025.100660
+}}</ref>
+
+== Abstracting and indexing ==
+* Scopus<ref name="ISSN">{{cite web
+|title=Asia-Pacific journal of oncology nursing (Online)
+|url=https://publishers.issn.org/resource/ISSN/2349-6673
+|website=ISSN Portal
+|publisher=ISSN International Centre
+|access-date=2026-11-23
+}}</ref>
+* Embase<ref name="Embase">{{cite web
+|title=Where can I find a complete list of the journals in Embase?
+|url=https://www.elsevier.support/embase/answer/where-can-i-find-a-complete-list-of-the-journals-in-embase
+|website=Embase Support Center
+|publisher=Elsevier
+|date=2026-11-17
+|access-date=2026-11-23
+}}</ref>
+* PubMed<ref name="NLM"/>
+* PubMed Central (PMC)<ref name="NLM"/>
+* Directory of Open Access Journals (DOAJ)<ref name="ISSN"/>
+* Science Citation Index Expanded (SCIE)<ref name="PNU">{{cite web
+|title=ASIA-PACIFIC JOURNAL OF ONCOLOGY NURSING
+|url=https://scholar.pusan.ac.kr/journals/84576/
+|website=PNU Scholar
+|publisher=Pusan National University
+|access-date=2026-11-23
+}}</ref>
+* Social Sciences Citation Index (SSCI)<ref name="PNU"/>
+According to the 2026 ''Journal Citation Reports'', the journal's 2025 Journal Impact Factor is 3.3, placing it in the first quartile (Q1) of the Nursing category.<ref>{{cite web |title=Asia-Pacific Journal of Oncology Nursing – Journal Information |url=https://referencecitationanalysis.com/InCiteJournalInfo?id=3006 |website=Reference Citation Analysis |access-date=2026-11-23}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

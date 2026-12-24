@@ -1,0 +1,106 @@
+{{AfC submission|d|corp|u=Editor RachelW|ns=118|decliner=DoubleGrazing|declinets=20261030052256|ts=20261030050045}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Primary sources do not establish notability per [[WP:ORG]]. [[User:DoubleGrazing|DoubleGrazing]] ([[User talk:DoubleGrazing|talk]]) 05:22, 30 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI tool to help structure and convert verified factual text into standard Wikipedia wikitext format. Every single fact, date, name, and reference was cross-checked line-by-line from official sources (such as the Victorian parliament Hansard, VRQA register, and local news) to ensure complete accuracy.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Editor RachelW|Editor RachelW]] ([[User talk:Editor RachelW|talk]]) 05:00, 30 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Editor RachelW|Editor RachelW]] ([[User talk:Editor RachelW|talk]]) 04:58, 30 October 2026 (UTC)}}
+
+----
+
+{{Draft topics|oceania|education|politics-and-government}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+wikitext
+{{Infobox school
+| name           = Andale School
+
+| type           = [[Independent school|Independent]], co-educational, non-denominational specialist primary school
+| established    = 1981
+| location       = 84 Charles Street
+
+| city           = [[Kew, Victoria|Kew]]
+| state          = [[Victoria (state)|Victoria]]
+| postcode       = 3101
+| country        = Australia
+
+| coordinates    = {{coord|-37.8081|145.0315|display=inline,title|region:AU-VIC_type:edu}}
+| operator       = Andale School Inc.
+| principal      = Rachel Wilson
+| enrolment      = approx. 30 (2026)
+| grades         = Prep to Year 6 (Ages 5–13)
+
+| registration   = [[Victorian Registration and Qualifications Authority|VRQA]] no. 1838
+| website        = {{URL|https://andale.vic.edu.au}}
+}}
+
+'''Andale School''' is an independent, co-educational, non-denominational specialist [[primary school]] located in [[Kew, Victoria|Kew]], a suburb of Melbourne, Victoria, Australia. Established in 1981, the not-for-profit school educates primary-aged children with complex learning and developmental needs.<ref name="VRQA"/> It delivers the [[Victorian Curriculum]] with individual adjustments, small class environments, and multidisciplinary allied health support.<ref name="ACF"/> The school is registered with the [[Victorian Registration and Qualifications Authority]] (VRQA) as a specialist independent school,<ref name="VRQA"/> and is a registered charity and Public Benevolent Institution.<ref name="ACF"/>
+
+== History ==
+Andale School was established in 1981 following the developmental work of the ANSUA Centre, whose motor-sensory exercise programs informed the creation of a primary school for children requiring learning opportunities tailored to specific developmental levels.<ref name="SchoolAbout"/> The school opened with an initial cohort of 12 students.<ref name="SchoolAbout"/> It relocated to its current suburb of Kew in 1987, and has leased its school grounds from the [[Uniting Church in Australia|Uniting Church]] since 1997, which has supported the institution since its establishment.<ref name="SchoolCommunity"/> 
+
+The Kew Historical Society maintains an archived collection of historical material regarding Andale School, chronicling its different physical locations, school publications, and regional newspaper records.<ref name="VicCollections"/>
+
+In August 2023, the Member for Kew, Jess Wilson, raised the operational status of Andale School in a constituency question within the [[Victorian Legislative Assembly]]. The question directed to the Minister for Education questioned why the specialist school had been included among the non-government schools affected by the state government's changes to payroll tax exemptions.<ref name="Hansard"/> The parliamentary record noted that the school had an enrolment of 22 students at the time and that the policy change would introduce unexpected structural costs to the small institution.<ref name="Hansard"/>
+
+== Students and enrolment ==
+Andale School enrols children of primary school age who require adjustments and levels of support that are difficult to replicate within a mainstream classroom environment.<ref name="ACF"/> The school's framework accounts for student needs including language disorders, [[dyslexia]], hearing loss, and other learning or developmental differences.<ref name="ACF"/> Enrolment has remained structurally small throughout the school's history, reporting 22 students in 2023<ref name="Hansard"/> and approximately 30 students in 2026.<ref name="ACF"/>
+
+Contemporary news coverage in 2026 described the school as serving students within an educational "missing middle"—referring to children whose specific neurodivergent or developmental needs are not adequately met within typical mainstream schools, yet do not fit high-needs specialist infrastructure environments.<ref name="HeraldSun"/>
+
+== Educational approach ==
+The school adapts the Victorian Curriculum framework to individual student needs by developing Individual Education Plans (IEPs) in collaboration with parents, educators, and medical specialists.<ref name="ACF"/> These student goals target academic milestones alongside social-emotional development, cognition, communication, personal independence, and physical capabilities using a strengths-based model.<ref name="ACF"/> The facility retains teaching staff alongside integrated allied health professionals, including speech pathologists, psychologists, and occupational therapists.<ref name="ACF"/>
+
+The core educational program spans English, mathematics, integrated studies, digital technologies, personal capabilities, physical health, and creative arts.<ref name="SchoolLearning"/> Curriculum delivery features specialized social-emotional learning modules, therapy dog integration, and tailored arts programs.<ref name="ACF"/> The school operates the Stephanie Alexander Kitchen Garden Program to provide practical skills in horticulture and food preparation.<ref name="SchoolLearning"/> Physical literacy is supported via Sporting Schools, an Australian Government initiative funding student participation in physical activity.<ref name="SchoolCommunity"/>
+
+== Campus and relocation ==
+The school operates from a single registered campus at 84 Charles Street, Kew, on grounds leased from the Kew Uniting Church.<ref name="VRQA"/> In 2025, the campus playground infrastructure was updated with a new jungle gym funded through a regional community allied health fundraising challenge.<ref name="Activate"/>
+
+The school faces a campus relocation challenge due to the upcoming expiration of its long-term property lease at the conclusion of 2029.<ref name="HeraldSun"/> In response, Andale School initiated a capital fundraising campaign named "Building Belonging" to secure a permanent, custom-designed campus location.<ref name="HeraldSun"/>
+
+== Community engagement and recognition ==
+Andale School maintains community-based learning partnerships with local municipal entities, including the Kew Library infrastructure. Students from nearby [[Xavier College]] engage with the school via community service placements and collaborative Year 11 student programs.<ref name="SchoolCommunity"/>
+
+At the 2026 Boroondara Youth Awards, held on 15 September at the Hawthorn Arts Centre, the school's Neuro-affirming Inclusive Education Program received a Highly Commended recognition within the Inclusive Youth Program category.<ref name="BoroondaraAwards"/>
+
+== Governance ==
+The institution is operated by Andale School Inc., an incorporated association. The elected governing body is the Andale School Council, comprising parents and community educational specialists who delegate day-to-day operational control to the school principal.<ref name="SchoolCommunity"/> The school is registered under the Victorian Registration and Qualifications Authority with registration number 1838, dating from 27 July 1981.<ref name="VRQA"/> It maintains active charity status with the Australian Charities and Not-for-profits Commission (ACNC).
+
+== See also ==
+* [[Education in Victoria]]
+* [[Special school]]
+* [[List of non-government schools in Victoria, Australia]]
+
+== References ==
+{{Reflist|refs=
+
+<ref name="VRQA">[[Victorian Registration and Qualifications Authority]], "State Register – Andale School Inc." [https://vrqa.vic.gov.au Official Register Record]. Retrieved 30 October 2026.</ref>
+
+<ref name="SchoolAbout">Andale School, "About Us: Our History". [https://andale.vic.edu.auabout/ Institutional website]. Retrieved 30 October 2026.</ref>
+
+<ref name="SchoolLearning">Andale School, "Learning & Curriculum". [https://andale.vic.edu.aulearning/ Institutional website]. Retrieved 30 October 2026.</ref>
+
+<ref name="SchoolCommunity">Andale School, "Our Community & Governance". [https://andale.vic.edu.aucommunity/ Institutional website]. Retrieved 30 October 2026.</ref>
+
+<ref name="BoroondaraAwards">City of Boroondara, "Youth Award winners 2026". [https://boroondara.vic.gov.au Municipal Awards Register]. Published 15 September 2026. Retrieved 30 October 2026.</ref>
+
+<ref name="VicCollections">Kew Historical Society, "Subject File, Andale School, 1981", ''Victorian Collections''. [https://victoriancollections.net.au Historical Catalogue Entry]. Retrieved 30 October 2026.</ref>
+
+<ref name="HeraldSun">"Victoria's only primary school for 'missing middle' students battles to find permanent home", ''Herald Sun'', 28 September 2026. Syndicated via [https://adelaidenow.com.au AdelaideNow]. Retrieved 30 October 2026.</ref>
+
+<ref name="ACF">Australian Communities Foundation, "Andale School Organisation Profile". [https://communityfoundation.org.au Foundation Directory]. Retrieved 30 October 2026.</ref>
+
+<ref name="Hansard">Parliament of Victoria, Hansard, Legislative Assembly, 2 August 2023, Constituency questions — Kew electorate (Jess Wilson). [https://parliament.vic.gov.au Record Page]. Retrieved 30 October 2026.</ref>
+
+<ref name="Activate">Activate Allied Health, "Fundraising Recap: 4 Years of The Sled Challenge Fundraiser". [https://activatealliedhealth.com.au Event Summary]. Retrieved 30 October 2026.</ref>
+
+}}
+
+{{draft categories|
+[[Category:Primary schools in Melbourne]]
+[[Category:Private schools in Victoria (state)]]
+[[Category:Special schools in Victoria (state)]]
+[[Category:Educational institutions established in 1981]]
+[[Category:Kew, Victoria]]
+}}

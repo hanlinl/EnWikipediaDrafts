@@ -1,0 +1,47 @@
+{{AfC submission|d|bio|u=AI Experts Germany|ns=118|decliner=Thilsebatti|declinets=20261217034232|ts=20261212172140}} <!-- Do not remove this line! -->
+{{AfC submission|d|v|u=AI Experts Germany|ns=118|decliner=S0091|declinets=20261130193915|reason2=ai|small=yes|ts=20261130133616}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=AI Experts Germany|ns=118|decliner=Kisseran|declinets=20261130111038|small=yes|ts=20261130102927}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I did ONLY use AI to transcribe!! Stop gatekeeping non english native people!!!</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:AI Experts Germany|AI Experts Germany]] ([[User talk:AI Experts Germany|talk]]) 17:21, 12 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I wrote a first english draft with AI, then rewrote it using my words. I am not native english.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:AI Experts Germany|AI Experts Germany]] ([[User talk:AI Experts Germany|talk]]) 13:36, 30 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used AI to correct my english and format the References</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:AI Experts Germany|AI Experts Germany]] ([[User talk:AI Experts Germany|talk]]) 10:29, 30 November 2026 (UTC)}}
+
+----
+{{Short description|German AI researcher}}
+{{Draft topics|biography|internet-culture|media|stem}}
+{{AfC topic|other}}
+
+{{Infobox person
+| name        = Thom Heinrich
+| other_names = Thomas Heinrich
+| education  = [[University of Passau]]
+| occupation  = AI Researcher
+| employer    = [[PwC]]
+}}
+
+'''Thomas "Thom" Heinrich''' is a German AI researcher and technology entrepreneur who currently works as Principal [[artificial intelligence]] (AI) at [[PwC]]. As entrepreneur, he founded the [[virtual reality]] (VR) company Virtuis in 2016 and later held the role of Chief AI Officer at [[Deloitte]] Germany.
+
+== Career ==
+Heinrich studied Linguistics and Computer Science at the [[University of Passau]] from 2009 to 2013, working with AI early on.<ref>{{cite web |title=Thom Heinrich – Professional profile |url=https://de.linkedin.com/in/thomas-heinrich |website=LinkedIn}}</ref>
+
+=== Virtual reality ===
+In 2016 he co-founded Virtuis, a [[Nuremberg]] company that built commercial VR applications.<ref>{{cite web |title=Handelsregisterauszug von Virtuis GmbH aus Nürnberg (HRB 33317) |url=https://www.online-handelsregister.de/handelsregisterauszug/by/Nuernberg/HRB/33317/Virtuis-GmbH |website=Online-Handelsregister |language=de}}</ref><ref name="WebWeek">{{cite web |title=VR as increment for learning 2.0 – Nürnberg Web Week 2017 |url=https://www.flickr.com/photos/100210559%40N03/albums/72157684172816545/ |publisher=Nürnberg Web Week |year=2017 |language=de}}</ref> In September 2016 Virtuis opened a VR Showdown in Nuremberg, which nordbayern.de described as the first of its kind in Germany.<ref>{{cite news |title=Nürnberg bekommt ersten Virtual-Reality-Spielplatz |url=https://www.nordbayern.de/nuernberg/nurnberg-bekommt-ersten-virtual-reality-spielplatz-1.5466670 |work=nordbayern.de |date=2016-09-06 |language=de}}</ref>
+
+In 2017 ''[[GameStar]]'' reported that Virtuis planned to open 15 VR showrooms in Germany, and that the company had developed multiplayer VR experiences and its own software for running VR showrooms.<ref>{{cite news |title=VR-Spielhallenbetreiber Virtuis – 15 VR-Arcades in Norddeutschland geplant |url=https://www.gamestar.de/artikel/vr-spielhallenbetreiber-virtuis-15-vr-arcades-in-norddeutschland-geplant,3312486.html |work=GameStar |year=2017 |language=de}}</ref> The ''[[Süddeutsche Zeitung]]'' ran a feature on the Nuremberg arcade in June of that year.<ref>{{cite news |last=Moorstedt |first=Michael |title=Familienausflug in die vermeintliche Zockerhöhle |url=https://www.sueddeutsche.de/wirtschaft/virtual-reality-familienausflug-2-0-1.3547794 |work=Süddeutsche Zeitung |date=2017-06-16 |language=de}}</ref>
+
+From 2017 Heinrich served as managing Director of Virtuis Beteiligungsgesellschaft GmbH, a company set up to take stakes in and finance other businesses.<ref>{{cite web |title=Virtuis Beteiligungsgesellschaft GmbH |url=https://www.companyhouse.de/Virtuis-Beteiligungsgesellschaft-GmbH-Nuernberg |website=CompanyHouse |language=de}}</ref> A June 2018 article on the website One Stop Transformation named him as the founder of nous, an [[immersive media]] company.<ref>{{cite web |title=Erfolgsfaktor Mensch in der digitalen Welt |url=https://www.onestoptransformation.com/post/2018/06/26/erfolgsfaktor-mensch-in-der-digitalen-welt-austausch-zu-innovativen-team-und-personale |website=One Stop Transformation |date=2018-06-26 |language=de}}</ref>
+
+=== Artificial intelligence ===
+At Deloitte Germany, Heinrich was Chief AI Officer and Generative AI Service Delivery Transformation Lead.<ref>{{cite web |title=Rise of AI Conference 2023 |url=https://riseof.ai/conference-2023/ |website=Rise of AI |year=2023}}</ref> In September 2023 ''[[Business Insider]]'' interviewed him about how consultants should use [[generative artificial intelligence|generative AI]] in their work.<ref>{{cite news |last=Lunday |first=Chris |title=Drei Tipps, wie Berater Künstliche Intelligenz in der Arbeit nutzen sollten, laut einem KI-Manager bei Deloitte |url=https://www.businessinsider.de/wirtschaft/drei-tipps-wie-berater-kuenstliche-intelligenz-in-der-arbeit-nutzen-sollten-laut-einem-ki-manager-bei-deloitte/ |work=Business Insider |date=2023-09-13 |language=de}}</ref>
+
+{{As of|2026}}, he works as Principle AI at PwC Germany.<ref name="FAZ2026">{{cite news |last=Zoller |first=Martha |title=Teure KI in Unternehmen: „So ein Agent kostet am Tag leicht mal 100, 200, 300 Euro“ |url=https://www.faz.net/aktuell/wirtschaft/unternehmen/tokenmaxxing-und-kuenstliche-intelligenz-so-ein-agent-kostet-am-tag-leicht-mal-100-200-300-euro-accg-201014126.html |work=Frankfurter Allgemeine Zeitung |date=2026-09-18 |language=de |url-access=registration}}</ref> The German commercial register lists him as a ''Prokurist'' (holder of a commercial power of attorney) of the firm from August 2026.<ref>{{cite web |title=PricewaterhouseCoopers GmbH Wirtschaftsprüfungsgesellschaft, Frankfurt – HRB 107858 |url=https://www.webvalid.de/company/PricewaterhouseCoopers%2BGmbH%2BWirtschaftspr%C3%BCfungsgesellschaft%2C%2BFrankfurt/HRB%2B107858 |website=Webvalid |language=de}}</ref> In September 2026 the ''[[Frankfurter Allgemeine Zeitung]]'' quoted him in an article on what [[intelligent agent|AI agents]] cost companies to run.<ref name="FAZ2026" />
+
+== Research ==
+In 2025 Heinrich presented the Iterative Transparent Reasoning System (ITRS), a research project of his own that combines [[large language model]]s with dynamic [[knowledge graph]]s for iterative reasoning.<ref>{{cite web |last=Heinrich |first=Thom |title=Iterative Transparent Reasoning System – don't call it LLM AI Agent! |url=https://www.linkedin.com/posts/thomas-heinrich_iterative-transparent-reasoning-system-activity-7339570508650168321-XRRm |website=LinkedIn |year=2025}}</ref>
+
+In November 2026 he published a position paper, ''The Lived Context Layer'', on [[Zenodo]]. It argues that the personal context an AI assistant builds up about its user should be kept in a form the user controls and can move between providers, and uses the term "Brain Lock-in" for the dependence on one provider that arises when it cannot be moved.<ref>{{cite report |last=Heinrich |first=Thom |title=The Lived Context Layer: Portable Personal Context and the Prevention of Brain Lock-in |type=Position paper |publisher=Zenodo |date=2026-11-30 |doi=10.5281/zenodo.24684711 |url=https://zenodo.org/records/24684711}}</ref>
+
+== References ==
+{{Reflist}}

@@ -1,0 +1,96 @@
+{{AfC submission|d|ai|u=EugieU|ns=118|decliner=Kisseran|declinets=20261030185203|ts=20261030133337}} <!-- Do not remove this line! -->
+	
+{{AfC submission|d|corp|u=EugieU|ns=118|decliner=HitroMilanese|declinets=20261030122411|small=yes|ts=20261030120028}} <!-- Do not remove this line! -->
+	
+	
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>OpenAI Codex generated the initial article manuscript and the latest added article prose. It also assisted with source research, organization, and citation formatting. The earlier version was subsequently edited and submitted by this account. I work in marketing for Constructor Tech, which is part of Constructor Group, and have a conflict of interest in this subject. This statement describes the AI assistance used in preparing this draft.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:EugieU|EugieU]] ([[User talk:EugieU|talk]]) 13:33, 30 October 2026 (UTC)}}
+	
+	
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used OpenAI’s Codex to help research sources, organise the article, and format references. I subsequently edited the draft. I work in marketing for Constructor Tech, which is part of Constructor Group, and have a conflict of interest in this subject.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:EugieU|EugieU]] ([[User talk:EugieU|talk]]) 12:00, 30 October 2026 (UTC)}}
+	
+	
+----
+
+{{Short description|Education and technology group}}
+{{Draft topics|internet-culture|media|technology}}
+{{AfC topic|org}}
+
+{{Infobox organization
+| name = Constructor Group
+| founder = Serg Bell
+| website = {{URL|https://constructor.org/}}
+}}
+
+Constructor Group works in education, research, software development, and venture investment. Founded by Serg Bell, it grew out of the Schaffhausen Institute of Technology in Switzerland. It adopted the Constructor Group name in 2022.<ref name="itrename">{{cite web|title=Acronis-Besitzer gibt seiner Schaffhauser Privat-Uni neuen Namen|url=https://www.inside-it.ch/acronis-besitzer-gibt-seiner-schaffhauser-privat-uni-neuen-namen-20221130|website=Inside IT|author=Reto Vogt|date=30 November 2022|access-date=30 October 2026}}</ref><ref name="forbes">{{cite web|title=Milliardenschwerer Klempner|url=https://forbes.swiss/artikel/milliardenschwerer-klempner|website=Forbes DACH|date=1 March 2023|access-date=30 October 2026}}</ref>
+
+Its main divisions are Constructor Knowledge, Constructor Tech, and Constructor Capital. Its activities include higher education at Constructor University in Bremen, software for education and research, and investment in technology companies.<ref name="longitude2024">{{cite magazine |last=Mahadevan |first=Sandhya |title=Silicon Sage |magazine=Longitude |date=March–April 2024 |pages=18–19 |url=https://one15marina.com/wp-content/uploads/2024/02/Longitude_MarApr-2024_ebook.pdf}}</ref><ref name="about">{{cite web|title=About Constructor|url=https://constructor.tech/about-us|website=Constructor Tech|access-date=30 October 2026}}</ref><ref name="venturing">{{cite web|title=Swiss research institution Constructor Group launches $110m deep tech fund|url=https://globalventuring.com/corporate/fundraising/swiss-research-institution-constructor-group-launches-110m-deep-tech-fund/|website=Global Venturing|author=Fernando Moncada Rivera|date=4 February 2026|access-date=30 October 2026}}</ref>
+
+== History ==
+
+=== Schaffhausen Institute of Technology ===
+
+Bell founded the Schaffhausen Institute of Technology, known as SIT, in 2019. It combined postgraduate education and research with plans for commercial activities to help fund its academic work. A 2020 report by SWI swissinfo.ch described plans to earn revenue from research, consulting, start-ups, investments, and student fees.<ref name="swissinfo">{{cite web|title=Private university thinks like a business to tackle skills shortage|url=https://www.swissinfo.ch/eng/sci-tech/sit-private-university-schaffhausen-beloussov/45879156|website=SWI swissinfo.ch|author=Matthew Allen|date=5 July 2020|access-date=30 October 2026}}</ref>
+
+Education experts interviewed for the report saw potential benefits in linking research with industry and offering more choice in higher education. They also said the institute would need to demonstrate the quality of its research. The Canton of Schaffhausen supported the initiative.<ref name="swissinfo" />
+
+=== Bremen university and rebranding ===
+
+In 2021, SIT became the majority shareholder of Jacobs University Bremen. The university was renamed Constructor University in 2022. Reporting on Bell's investment described plans to expand the university and develop research and business activities around it.<ref name="forbes" />
+
+The wider organization began using the Constructor Group name in November 2022. At the time, the organization included the Swiss institute, the Bremen university, a software business, and investment activities. In a December 2022 interview with Inside IT, Bell described three areas of work: universities, an investment fund, and education and research software.<ref name="itrename" /><ref name="itinterview">{{cite web|title=Der Mann hinter der wertvollsten Schweizer Software-Firma|url=https://www.inside-it.ch/der-mann-hinter-der-wertvollsten-schweizer-software-firma-20221221|website=Inside IT|author=Reto Vogt|date=21 December 2022|access-date=30 October 2026}}</ref>
+
+In March 2023, Schaffhausen Institute of Technology Holding AG changed its registered name to Constructor Group AG. This legal name change followed the public rebranding in 2022.<ref name="legalgroup">{{cite web|title=Amtsblatt für den Kanton Schaffhausen, No. 12|url=https://sh.ch/CMS/get/file/9bbd8388-40e7-4cf6-a45e-1a98329703a7|website=Canton of Schaffhausen|date=24 March 2023|pages=519|id=SOGC HR02-1005705366|access-date=30 October 2026}}</ref>
+
+=== Developments since 2025 ===
+
+In June 2025, Constructor Group and property developer Ten Brinke announced a term sheet for student housing at Constructor University. The proposed first phase included up to 1,000 beds. Construction depended on regulatory approval and investor participation.<ref name="campus">{{cite web|title=Investments in Bremen: Constructor Group and Ten Brinke forge strategic partnership to launch €500 million Masterplan of Constructor University|url=https://constructor.university/news/investments-bremen-constructor-group-and-ten-brinke-forge-strategic-partnership-launch-eu500|website=Constructor University|date=24 June 2025|access-date=30 October 2026}}</ref>
+
+In July 2025, Constructor Institute of Technology announced that it planned to end its operations in Schaffhausen in 2026. The decision followed feedback from the Swiss Accreditation Council on its application for institutional accreditation. The institute said the Group would focus on Constructor University in Bremen and online education. It also cited difficulties developing a campus and recruiting international students. In September 2025, the Schaffhausen government recorded the decision to leave the canton and relocate operations.<ref name="closure">{{cite web|title=Constructor Institute of Technology Plans to Cease Operations in Schaffhausen, Switzerland, Refocusing on Growth at Constructor University Bremen and Online Education|url=https://web.archive.org/web/20250805233513/https://institute.constructor.org/news/constructor-institute-technology-plans-cease-operations-schaffhausen-switzerland-refocusing|website=Constructor Institute of Technology|date=10 July 2025|access-date=30 October 2026}}</ref><ref name="canton2025">{{cite web|title=Kleine Anfrage 2025/29: Rückzug Uni-/Tech-Campus-Projekt-Verantwortung und Rückforderungen|url=https://sh.ch/CMS/get/file/0530cf4b-95f0-4a80-ac04-0d7f55fad80e|website=Regierungsrat des Kantons Schaffhausen|date=9 September 2025|pages=1–2|access-date=30 October 2026}}</ref>
+
+In May 2026, Constructor Group announced plans for a global artificial intelligence and quantum headquarters in Singapore. The plans included a Centre of Excellence in Quantum Computing and AI. Schaffhauser Nachrichten reported the planned move from Schaffhausen, citing the company's announcement.<ref name="quantum2026">{{cite web |last=Goh |first=Deyana |title=Constructor Group to relocate global quantum & AI HQ from Switzerland to Singapore |url=https://quantumspectator.com/constructor-group-to-relocate-global-quantum-ai-hq-to-from-switzerland-to-singapore/ |website=Quantum Spectator |date=26 May 2026 |access-date=30 October 2026}}</ref><ref name="shn2026">{{cite web|title=Ex-«Schaffhausen Institute of Technology»: Serg Bells Tech-Uni kappt letzte Verbindungen zu Schaffhausen|url=https://www.shn.ch/region/2026-05-29/ex-schaffhausen-institute-of-technology-serg-bells-tech-uni-kappt-letzte|website=Schaffhauser Nachrichten|author=Till Burgherr|date=29 May 2026|access-date=30 October 2026}}</ref>
+
+The Group's announcement said Constructor Tech would expand in Singapore first, with education, research, and investment activities to follow. The hiring and expansion figures were targets for later years.<ref name="singapore">{{cite web|title=Constructor Group selects Singapore for new global AI and quantum headquarters, creating 200+ high-skilled roles|url=https://www.prnewswire.com/news-releases/constructor-group-selects-singapore-for-new-global-ai-and-quantum-headquarters-creating-200-high-skilled-roles-302781298.html|website=Constructor Group via PR Newswire|date=26 May 2026|access-date=30 October 2026}}</ref>
+
+== Activities ==
+
+Constructor Tech's website states the Group's mission as "leveraging computing, software, and robotics to make every scientist, teacher, and student more efficient and effective."<ref name="about" />
+
+=== Education ===
+
+Constructor University provides higher education at its Bremen campus. Constructor Nexademy offers coding, data science, and professional training in Switzerland, Germany, and online.<ref name="forbes" /><ref name="nexademy">{{cite web|title=About us|url=https://nexademy.org/about|website=Constructor Nexademy|access-date=30 October 2026}}</ref>
+
+In November 2024, law firm McDermott Will & Emery reported that it had advised Constructor Knowledge AG on a Series B investment in Nexford Learning Solutions Limited. The investment included equity, convertible securities, and warrants, along with board representation and a role in strategic oversight for Constructor.<ref name="nexfordinvest">{{cite web|title=McDermott Advises Constructor Knowledge AG On Strategic Series B Investment In Nexford Learning Solutions Limited|url=https://www.mcdermottlaw.com/news/mcdermott-advises-constructor-knowledge-ag-on-strategic-series-b-investment-in-nexford-learning-solutions-limited/|website=McDermott Will & Emery|date=25 November 2024|access-date=30 October 2026}}</ref>
+
+In May 2025, Constructor University and Nexford University announced an academic partnership. The proposed pathway would allow students to begin selected studies online with Nexford and later transfer to the Bremen campus. The agreement covered academic cooperation and credit recognition.<ref name="nexford">{{cite web|title=Nexford University and Constructor University Launch Hybrid Cooperation Amidst Europe’s Skilled Labor Crisis|url=https://constructor.university/news/nexford-university-and-constructor-university-launch-hybrid-cooperation-amidst-europes-skilled|website=Constructor University|date=27 May 2025|access-date=30 October 2026}}</ref>
+
+In an announcement updated in June 2026, EBAC said Constructor Knowledge AG had become its majority shareholder. EBAC offers online vocational education in Latin America, including technology, design, marketing, and data courses. It said it would keep its brand and operate as a separate business unit.<ref name="ebac">{{cite web|title=EBAC inicia novo capítulo e se une à Constructor Knowledge|url=https://ebaconline.com.br/blog/ebac-inicia-novo-captulo|website=EBAC|date=11 June 2026|access-date=30 October 2026}}</ref>
+
+=== Research ===
+
+Constructor Labs lists three research units. Constructor Knowledge Labs in Bremen works on computer science, software engineering, machine learning, and artificial intelligence. It collaborates with Constructor University on research and doctoral training. Constructor Cyber Labs works on systems software, virtualization, storage, and cybersecurity. Constructor Science Labs focuses on quantum, photonic, and neuromorphic computing.<ref name="labs">{{cite web|title=Our story|url=https://constructorlabs.org/our-story/|website=Constructor Labs|access-date=30 October 2026}}</ref>
+
+In November 2022, Constructor and the University of Geneva announced a joint chair in quantum communication and support for a related laboratory.<ref name="itrename" />
+
+=== Technology ===
+
+Constructor Tech develops software for education and research. Its applications cover course delivery, assessment, exam supervision, practical training, research, and scheduling. It brings together software formerly sold under the Alemira and Rolos brands. In 2025, it acquired Advancity and Perculus.<ref name="home">{{cite web|title=All-in-one platform for research and education|url=https://constructor.tech/|website=Constructor Tech|access-date=30 October 2026}}</ref><ref name="rename">{{cite web|title=Alemira and Rolos become Constructor|url=https://constructor.tech/blogs/alemira-rolos-become-constructor|website=Constructor Tech|date=3 May 2023|access-date=30 October 2026}}</ref><ref name="turkey">{{cite web|title=Constructor Tech, Advancity, and Perculus join forces to transform the higher education landscape in Türkiye|url=https://constructor.tech/blogs/constructor-tech-advancity-and-perculus-join-forces-transform-higher-education-landscape|website=Constructor Tech|date=4 March 2025|access-date=30 October 2026}}</ref>
+
+The software business operates alongside the Group's universities and investment activities. Bell described this model in a December 2022 interview with Inside IT.<ref name="itinterview" />
+
+=== Venture investment ===
+
+Constructor Capital is the Group's venture investment business. In February 2026, Sifted and Global Venturing reported that it had closed its first fund at $110 million. The fund targeted seed and Series A investments in software, deep technology, and education technology, including companies developed from academic research.<ref name="sifted">{{cite web|title=Exclusive: Serg Bell’s Constructor Capital closes $110m first-time deeptech fund|url=https://sifted.eu/articles/constructor-capital-closes-110m-deeptech-fund|website=Sifted|author=Daphné Leprince-Ringuet|date=2 February 2026|access-date=30 October 2026}}</ref><ref name="venturing" />
+
+Global Venturing reported that its investment areas included quantum technology, photonics, energy-efficient computing, and artificial intelligence. It named QuEra Computing, Lumai, Gcore, and Vitrealab among companies associated with the investment portfolio at the time.<ref name="venturing" />
+
+=== Constructor Start ===
+
+Constructor Start is an accelerator for early-stage technology companies. It is organized through Constructor University's Entrepreneurship and Innovation Center. Constructor Capital describes itself as the lead sponsor and co-organizer. The program offers mentoring, business development, investor feedback, and demonstration events. Participation does not guarantee funding; investment requires a separate selection process and agreement.<ref name="startterms">{{cite web|title=Terms and Conditions of Constructor Start Program|url=https://constructorcampus.org/sites/default/files/2025-09/CU_Start_Accelerator_Program_Terms_and_Conditions_0.pdf|website=Constructor University Bremen gGmbH|pages=1–2|access-date=30 October 2026}}</ref><ref name="start">{{cite web|title=Constructor Start Batch IV: Building an early-stage deep-tech pipeline|url=https://constructor.capital/news/constructor-start-batch-iv-building-an-early-stage-deep-tech-pipeline|website=Constructor Capital|date=30 September 2026|access-date=30 October 2026}}</ref>
+
+== References ==
+
+{{reflist}}
+
+== External links ==
+
+* [https://constructor.org/ Official website]

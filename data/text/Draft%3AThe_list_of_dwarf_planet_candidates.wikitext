@@ -1,0 +1,932 @@
+{{AfC submission|d|exists|List of possible dwarf planets|u=~2026-61423-07|ns=118|decliner=S0091|declinets=20261127222701|ts=20261125073558}} <!-- Do not remove this line! -->
+{{AfC submission|d|reason|There's 30+ cite errors on this page, please tidy it up before submitting for review. See [[WP:REFB]] or [[WP:TEAHOUSE]] if you need assistance.|u=~2026-61423-07|ns=118|decliner=Sulfurboy|declinets=20261125063454|small=yes|ts=20261125061433}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>look i'm not able to cite properly can you the person checking this page help with the citation errors please</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-61423-07|~2026-61423-07]] ([[User talk:~2026-61423-07|talk]]) 07:35, 25 November 2026 (UTC)}}
+
+----
+
+{{Short description|Dwarf planets}}
+{{Draft topics|space}}
+{{AfC topic|stem}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+<br />
+{{duplicate draft|List of possible dwarf planets|date=November 2026}}
+
+The number of [[Dwarf planet|dwarf planets]] in the [[Solar System]] is unknown. Estimates have run as high as 200 in the [[Kuiper belt]]<ref name="Brown2">{{cite web |author=Mike Brown |author-link=Michael E. Brown |title=The Dwarf Planets |url=http://web.gps.caltech.edu/~mbrown/dwarfplanets/ |access-date=2008-01-20}}</ref> and over 10,000 in the region beyond.<ref name="Stern20122">{{Cite web |last1=Stern |first1=Alan |author-link=Alan Stern |date=24 August 2012 |title=The Kuiper Belt at 20: Paradigm Changes in Our Knowledge of the Solar System |url=http://pluto.jhuapl.edu/News-Center/PI-Perspectives.php?page=piPerspective_08_24_2012 |publisher=[[Applied Physics Laboratory]] |quote=Today we know of more than a dozen dwarf planets in the solar system [and] it is estimated that the ultimate number of dwarf planets we will discover in the Kuiper Belt and beyond may well exceed 10,000.}}</ref> However, consideration of the surprisingly low densities and albedos of many large [[trans-Neptunian objects]], as well as spectroscopic analysis of their surfaces, suggests that the number of dwarf planets may be much lower, perhaps only nine among bodies known so far.<ref name="Grundy20192">{{cite journal |last1=Grundy |first1=W. M. |last2=Noll |first2=K. S. |last3=Buie |first3=M. W. |last4=Benecchi |first4=S. D. |last5=Ragozzine |first5=D. |last6=Roe |first6=H. G. |date=December 2019 |title=The Mutual Orbit, Mass, and Density of Transneptunian Binary Gǃkúnǁʼhòmdímà ({{mp|(229762) 2007 UK|126}}) |url=https://ntrs.nasa.gov/api/citations/20190001806/downloads/20190001806.pdf |journal=Icarus |volume=334 |pages=30–38 |bibcode=2019Icar..334...30G |doi=10.1016/j.icarus.2018.12.037 |s2cid=126574999 |access-date=19 June 2026}}</ref><ref name="JWST2">{{cite journal |last1=Emery |first1=J. P. |author-link= |last2=Wong |first2=I. |last3=Brunetto |first3=R. |last4=Cook |first4=J. C. |last5=Pinilla-Alonso |first5=N. |last6=Stansberry |first6=J. A. |last7=Holler |first7=B. J. |last8=Grundy |first8=W. M. |last9=Protopapa |first9=S. |last10=Souza-Feliciano |first10=A. C. |last11=Fernández-Valenzuela |first11=E. |last12=Lunine |first12=J. I. |last13=Hines |first13=D. C. |date=2024 |title=A Tale of 3 Dwarf Planets: Ices and Organics on Sedna, Gonggong, and Quaoar from JWST Spectroscopy |journal=Icarus |volume=414 |article-number=116017 |arxiv=2309.15230 |bibcode=2024Icar..41416017E |doi=10.1016/j.icarus.2024.116017}}</ref> The [[International Astronomical Union]] (IAU) defines dwarf planets as being in [[hydrostatic equilibrium]], and notes six bodies in particular: {{dp|Ceres}} in the [[Solar System#Inner Solar System|inner Solar System]] and five in the trans-Neptunian region: {{dp|Pluto}}, {{dp|Eris}}, {{dp|Haumea}}, {{dp|Makemake}}, and {{dp|Quaoar}}.<ref>Accepted in a 2022–2023 annual report</ref> Only Pluto and Ceres have been confirmed to be in hydrostatic equilibrium, due to the results of the ''[[New Horizons]]'' and ''[[Dawn (spacecraft)|Dawn]]'' missions.<ref>{{cite web |last1=Greicius |first1=Tony |date=2 August 2016 |title=What's Inside Ceres? New Findings from Gravity Data |url=https://www.nasa.gov/feature/jpl/what-s-inside-ceres-new-findings-from-gravity-data |work=NASA}} {{Dead link|date=October 2026|bot=InternetArchiveBot}}</ref> Eris is generally assumed to be a dwarf planet because it is similar in size to Pluto and even more massive. Haumea and Makemake were accepted as dwarf planets by the IAU for naming purposes and will keep their names if it turns out they are not dwarf planets. Smaller trans-Neptunian objects have been called dwarf planets if they appear to be solid bodies, which is a prerequisite for hydrostatic equilibrium: planetologists generally include at least {{dp|Gonggong}}, {{dp|Orcus}}, and {{dp|Sedna}}. Quaoar was labelled as a dwarf planet in a 2022–2023 annual report,<ref name=":)2">{{cite web |date=2022–2023 |title=Report of Division F "Planetary Systems and Astrobiology": Annual Report 2022-23 |url=https://www.iau.org/static/science/scientific_bodies/divisions/f/division-f-annual-report-2022-2023.pdf |url-status=live |archive-url=https://web.archive.org/web/20231208112824/https://www.iau.org/static/science/scientific_bodies/divisions/f/division-f-annual-report-2022-2023.pdf |archive-date=December 8, 2023 |access-date=December 8, 2023 |website= |publisher=International Astronomical Union |quote=}}</ref> though it does not appear to be in hydrostatic equilibrium. In practice the requirement for hydrostatic equilibrium is often loosened to include all gravitationally rounded objects, even by the IAU, as otherwise [[Mercury (planet)|Mercury]] would not be a planet.{{cn|date=May 2025}}
+
+== Limiting values ==
+[File:Ixion-Spitzer2007.gif|thumb|Calculation of the diameter of [[28978 Ixion|Ixion]] depends on the [[Albedo#Astronomical albedo|albedo]] (the fraction of light that it reflects). Current estimates are that the albedo is 11%, a bit under the midpoint of the range shown here and corresponding to a diameter of 700&nbsp;km.<ref name="Kilic20262" />]]
+Beside directly orbiting the Sun, the qualifying feature of a dwarf planet is that it have "sufficient mass for its self-gravity to overcome [[Rigid body|rigid-body]] forces so that it assumes a [[hydrostatic equilibrium]] ([[Ellipsoid|nearly round]]) shape".<ref name="iau20062">{{cite web |date=24 August 2006 |title=IAU 2006 General Assembly: Result of the IAU Resolution votes |url=http://www.iau.org/iau0603.414.0.html |url-status=dead |archive-url=https://web.archive.org/web/20070103145836/http://www.iau.org/iau0603.414.0.html |archive-date=2007-01-03 |access-date=2008-01-26 |publisher=[[International Astronomical Union]] |df=dmy-all}}</ref><ref>{{cite web |title=Dwarf Planets |url=http://solarsystem.nasa.gov/planets/profile.cfm?Object=Dwarf&Display=OverviewLong |url-status=dead |archive-url=https://web.archive.org/web/20120723014035/http://solarsystem.nasa.gov/planets/profile.cfm?Object=Dwarf&Display=OverviewLong |archive-date=2012-07-23 |access-date=2008-01-22 |publisher=[[NASA]] |df=dmy-all}}</ref><ref name="iau20082">{{cite press release |title=Plutoid chosen as name for Solar System objects like Pluto |date=11 June 2008 |df=dmy-all |url=http://www.iau.org/public_press/news/release/iau0804 |access-date=2008-06-15 |url-status=dead |archive-url=https://web.archive.org/web/20110702012327/http://iau.org/public_press/news/detail/iau0804 |archive-date=2011-07-02}}</ref> Current observations are generally insufficient for a direct determination as to whether a body meets this definition. Often the only clues for trans-Neptunian objects (TNO) is a crude estimate of their diameters and albedos. Icy satellites as large as 1,500&nbsp;km in diameter have proven to not be in equilibrium, whereas dark objects in the outer solar system often have low densities that imply they are not even solid bodies, much less gravitationally controlled dwarf planets.{{citation needed|date=May 2026}}
+
+{{dp|Ceres}}, which has a significant amount of ice in its composition, is the only accepted dwarf planet in the [[asteroid belt]], though there are unexplained anomalies.<ref name="Vernazza20192">{{cite journal |last1=Vernazza |first1=P. |last2=Jorda |first2=L. |last3=Ševeček |first3=P. |last4=Brož |first4=M. |last5=Viikinkoski |first5=M. |last6=Hanuš |first6=J. |display-authors=etal |year=2020 |title=A basin-free spherical shape as an outcome of a giant impact on asteroid Hygiea |url=https://www.eso.org/public/archives/releases/sciencepapers/eso1918/eso1918a.pdf |journal=Nature Astronomy |volume=273 |issue=2 |pages=136–141 |bibcode=2020NatAs...4..136V |doi=10.1038/s41550-019-0915-8 |hdl=10045/103308 |s2cid=209938346 |access-date=2019-10-28 |hdl-access=free}}</ref> [[4 Vesta]], the second-most-massive asteroid and one that is basaltic in composition, appears to have a fully differentiated interior and was therefore in equilibrium at some point in its history, but no longer is today.<ref name="Hubble2">{{cite press release |title=Asteroid or mini-planet? Hubble maps the ancient surface of Vesta |date=1995-04-19 |df=dmy-all |url=http://hubblesite.org/newscenter/archive/releases/1995/20/image/c |access-date=2006-10-17 |id=News Release STScI-1995-20 |author1=Savage, Don |author2=Jones, Tammy |author3=Villard, Ray |website=[[HubbleSite]]}}</ref> The third-most massive object, [[2 Pallas]], has a somewhat irregular surface and is thought to have only a partially differentiated interior; it is also less icy than Ceres. [[Michael E. Brown|Michael Brown]] has estimated that, because rocky objects such as Vesta are more rigid than icy objects, rocky objects below {{convert|900|km|mi}} in diameter may not be in hydrostatic equilibrium and thus not dwarf planets.<ref name="Brown2" /> The two largest icy outer-belt asteroids [[10 Hygiea]] and [[704 Interamnia]] are close to equilibrium, but in Hygiea's case this may be a result of its disruption and the re-aggregation of its fragments, while Interamnia is now somewhat away from equilibrium due to impacts.<ref name="Vernazza20192" /><ref name="Interamnia2">{{cite journal |last1=Hanuš |first1=J. |last2=Vernazza |first2=P. |last3=Viikinkoski |first3=M. |last4=Ferrais |first4=M. |last5=Rambaux |first5=N. |last6=Podlewska-Gaca |first6=E. |last7=Drouard |first7=A. |last8=Jorda |first8=L. |last9=Jehin |first9=E. |last10=Carry |first10=B. |last11=Marsset |first11=M. |last12=Marchis |first12=F. |last13=Warner |first13=B. |last14=Behrend |first14=R. |last15=Asenjo |first15=V. |display-authors=29 |year=2020 |title=(704) Interamnia: A transitional object between a dwarf planet and a typical irregular-shaped minor body |journal=Astronomy & Astrophysics |volume=633 |pages=A65 |arxiv=1911.13049 |bibcode=2020A&A...633A..65H |doi=10.1051/0004-6361/201936639 |s2cid=208512707 |doi-access=free |last16=Berger |first16=N. |last17=Bronikowska |first17=M. |last18=Brothers |first18=T. |last19=Charbonnel |first19=S. |last20=Colazo |first20=C. |last21=Coliac |first21=J.-F. |last22=Duffard |first22=R. |last23=Jones |first23=A. |last24=Leroy |first24=A. |last25=Marciniak |first25=A. |last26=Melia |first26=R. |last27=Molina |first27=D. |last28=Nadolny |first28=J. |last29=Person |first29=M. |last30=Pejcha |first30=O.}}</ref>
+
+Based on a comparison with the icy moons that have been visited by spacecraft, such as [[Mimas (moon)|Mimas]] (round at 400&nbsp;km in diameter) and [[Proteus (moon)|Proteus]] (irregular at 420&nbsp;km in diameter),<ref name="Karkoschka20032">{{cite journal |last=Karkoschka |first=Erich |year=2003 |title=Sizes, shapes, and albedos of the inner satellites of Neptune |journal=Icarus |volume=162 |issue=2 |pages=400–407 |bibcode=2003Icar..162..400K |doi=10.1016/S0019-1035(03)00002-2}}</ref> Brown estimated that an icy body relaxes into hydrostatic equilibrium at a diameter somewhere between 200 and 400&nbsp;km.<ref name="Brown2" /> However, after Brown and Tancredi made their calculations, better determination{{by whom?|date=May 2026}} of their shapes showed that Mimas and the other mid-sized ellipsoidal [[moons of Saturn]] up to at least [[Iapetus (moon)|Iapetus]] (which, at 1,471&nbsp;km in diameter, is approximately the same size as Haumea and Makemake) are no longer in hydrostatic equilibrium; they are also icier than TNOs are likely to be.{{citation needed|date=May 2026}} They have equilibrium shapes that froze in place some time ago, and do not match the shapes that equilibrium bodies would have at their current rotation rates.<ref>{{cite web |last=Lakdawalla |first=Emily |date=February 22, 2012 |title=Iapetus' peerless equatorial ridge |url=http://www.planetary.org/blogs/emily-lakdawalla/2012/3389.html |access-date=2 April 2018 |publisher=The Planetary Society}}</ref> Thus [[Rhea (moon)|Rhea]], at 1528&nbsp;km in diameter, is the smallest body for which gravitational measurements are consistent with current hydrostatic equilibrium. Ceres, at 950&nbsp;km in diameter, is close to equilibrium, but some deviations from equilibrium shape remain unexplained.<ref name="EPSC2">{{cite book |author1=Raymond, C. |title=European Planetary Science Congress |author2=Castillo-Rogez, J.C. |author3=Park, R.S. |author4=Ermakov, A. |author5=Bland, M.T. |author6=Marchi, S. |author7=Prettyman, T. |author8=Ammannito, E. |author9=De Sanctis, M.C. |date=September 2018 |volume=12 |chapter=Dawn Data Reveal Ceres' Complex Crustal Evolution |display-authors=4 |access-date=19 July 2020 |chapter-url=https://meetingorganizer.copernicus.org/EPSC2018/EPSC2018-645-1.pdf |archive-url=https://web.archive.org/web/20200130111631/https://meetingorganizer.copernicus.org/EPSC2018/EPSC2018-645-1.pdf |archive-date=30 January 2020 |url-status=live |author10=Russell, C.T.}}</ref> Much larger objects, such as Earth's moon and the planet Mercury, are not near hydrostatic equilibrium today,<ref>{{cite journal |author1=Garrick |author2=Bethell |display-authors=etal |year=2014 |title=The tidal-rotational shape of the Moon and evidence for polar wander |url=https://escholarship.org/uc/item/0012r6g6 |journal=Nature |volume=512 |issue=7513 |pages=181–184 |bibcode=2014Natur.512..181G |doi=10.1038/nature13639 |pmid=25079322 |s2cid=4452886}}</ref><ref>{{cite book |last1=Balogh |first1=A. |title=Mercury |last2=Ksanfomality |first2=Leonid |last3=Steiger |first3=Rudolf von |date=23 February 2008 |publisher=Springer Science & Business Media |isbn=9780387775395 |page=23 |chapter=Hydrostatic equilibrium of Mercury |chapter-url=https://books.google.com/books?id=QzXZs_xSLk4C&q=Hydrostatic+equilibrium+mercury&pg=PA23 |via=Google Books}}</ref><ref>{{cite journal |last1=Perry |first1=Mark E. |last2=Neumann |first2=Gregory A. |last3=Phillips |first3=Roger J. |last4=Barnouin |first4=Olivier S. |last5=Ernst |first5=Carolyn M. |last6=Kahan |first6=Daniel S. |display-authors=etal |date=September 2015 |title=The low-degree shape of Mercury |journal=Geophysical Research Letters |volume=42 |issue=17 |pages=6951–6958 |bibcode=2015GeoRL..42.6951P |doi=10.1002/2015GL065101 |s2cid=103269458 |doi-access=free}}</ref> though the Moon is composed primarily of silicate rock and Mercury of metal (in contrast to most dwarf planet candidates, which are ice and rock). Saturn's moons may have been subject to a thermal history that would have produced equilibrium-like shapes in bodies too small for gravity alone to do so. Thus, at present it is unknown whether any trans-Neptunian objects smaller than Pluto and Eris are in hydrostatic equilibrium.<ref name="Grundy20192" /> Nonetheless, it does not matter in practice, because the precise statement of hydrostatic equilibrium in the definition is universally ignored in favour of roundness and solidity.<ref name="Grundy20192" /><ref name="plutokiller2">{{Cite tweet |number=1624127764969459713 |user=plutokiller |title=The real answer here is to not get too hung up on definitions, which I admit is hard when the IAU tries to make them sound official and clear, but, really, we all understand the intent of the hydrostatic equilibrium point, and the intent is clearly to include Merucry & the moon |first=Mike |last=Brown}}</ref>
+
+The majority of mid-sized TNOs up to about {{Val|900|-|1000|u=km}} in diameter have significantly lower densities (~&nbsp;{{Val|1.0|-|1.2|u=g|up=ml}}) than larger bodies such as Pluto (1.86&nbsp;g/cm<sup>3</sup>). Brown had speculated that this was due to their composition, that they were almost entirely icy. However, Grundy et al.<ref name="Grundy20192" /> point out that there is no known mechanism or evolutionary pathway for mid-sized bodies to be icy while both larger and smaller objects are partially rocky. They demonstrated that at the prevailing temperatures of the Kuiper Belt, water ice is strong enough to support open interior spaces (interstices) in objects of this size; they concluded that mid-size TNOs have low densities for the same reason that smaller objects do—because they have not compacted under self-gravity into fully solid objects, and thus the typical TNO smaller than {{Val|900|-|1000|u=km}} in diameter is (pending some other formative mechanism) unlikely to be a dwarf planet.{{citation needed|date=May 2026}}
+
+=== Assessment by Tancredi ===
+In 2010, [[Gonzalo Tancredi]] presented a report to the IAU evaluating a list of 46 trans-Neptunian candidates for dwarf planet status based on [[Light curve|light-curve]]-amplitude analysis and a calculation that the object was more than {{convert|450|km|mi}} in diameter. Some diameters were measured, some were best-fit estimates, and others used an assumed albedo of 0.10 to calculate the diameter. Of these, he identified 15 as dwarf planets by his criteria (including the 4 accepted by the IAU), with another 9 being considered possible. To be cautious, he advised the IAU to "officially" accept as dwarf planets the top three: Sedna, Orcus, and Quaoar.<ref name="tancredi-20102" /> Although the IAU had anticipated Tancredi's recommendations, by late 2023 only Quaoar had been accepted.{{Citation needed|date=May 2025}}
+
+=== Assessment by Brown ===
+{| class="wikitable"
+!Brown's categories
+!Min. {{big|[[Diameter|⌀]]}}
+!Number of objects
+|-
+|Nearly certain
+|>&nbsp;900&nbsp;km
+|12
+|-
+|Highly likely
+|600–900&nbsp;km
+|19 (31 total)
+|-
+|Likely
+|500–600&nbsp;km
+|24 (55 total)
+|-
+|Probably
+|400–500&nbsp;km
+|74 (129 total)
+|-
+|Possibly
+|200–400&nbsp;km
+|1,301 (1,430 total)
+|-
+! colspan="3" |''Source'': [[Michael E. Brown|Mike Brown]],<ref name="brown-list2" /> as of November 10, 2026
+|}
+[[Michael E. Brown|Mike Brown]] considers 127 trans-Neptunian bodies to be "probably" dwarf planets, ranked them by estimated size.<ref name="brown-list2" /> He does not consider asteroids, stating "in the asteroid belt Ceres, with a diameter of 900&nbsp;km, is the only object large enough to be round."<ref name="brown-list2" />
+
+The terms for varying degrees of likelihood he split these into:
+
+* ''Near certainty'': diameter estimated/measured to be over {{convert|900|km|mi}}. Sufficient confidence to say these must be in hydrostatic equilibrium, even if predominantly rocky. 11 objects as of 2026.
+* ''Highly likely'': diameter estimated/measured to be over {{convert|600|km|mi}}. The size would have to be "grossly in error" or they would have to be primarily rocky to not be dwarf planets. 19 objects as of 2026.
+* ''Likely'': diameter estimated/measured to be over {{convert|500|km|mi}}. Uncertainties in measurement mean that some of these will be significantly smaller and thus doubtful. 24 objects as of 2026.
+* ''Probably'': diameter estimated/measured to be over {{convert|400|km|mi}}. Expected to be dwarf planets, if they are icy, and that figure is correct. 74 objects as of 2026.
+* ''Possibly'': diameter estimated/measured to be over {{convert|200|km|mi}}. Icy moons transition from a round to irregular shape in the 200–400&nbsp;km range, suggesting that the same figure holds true for [[Kuiper belt|KBOs]]. Thus, some of these objects could be dwarf planets. 1,301 objects as of 2026.
+* ''Probably not'': diameter estimated/measured to be under 200&nbsp;km. No icy moon under 200&nbsp;km is round, and the same may be true of KBOs. The estimated size of these objects would have to be in error for them to be dwarf planets.
+
+Beside the five older accepted by the IAU plus Quaoar, the 'nearly certain' category includes {{dp|Gonggong}}, {{dp|Sedna}}, {{mpl|2026 ED|138}}, {{dp|Salacia}}, TESS TNO-2 and {{dp|Orcus}}.<ref name="brown-list2" />TESS TNO-2 and {{mp|2026 ED|138}}'s diameter is unknown; Brown uses the MPC's absolute magnitude estimate of 2.9 and an assumed albedo of 0.14. Analysis from [[Vera C. Rubin Observatory|Rubin Observatory]], [[DECam]], and [[Optical Gravitational Lensing Experiment|OGLE]] show its absolute magnitude at 3.1–3.2 for {{mp|2026 ED|138}}.<ref name="ed138paper2">{{cite arXiv |eprint=2610.38693 |class=astro-ph.EP |first1=Matthew J. |last1=Holman |first2=Mario |last2=Jurić |title=2026 ED138: A Large Trans-Neptunian Object in Early Rubin Observatory Data, and How Many More May Remain |date=2026 |last3=Napier |first3=Kevin J. |last4=Kurlander |first4=Jacob A. |last5=Heinze |first5=Aren |last6=Moeyens |first6=Joachim |last7=Schwamb |first7=Megan E. |last8=Bernardinelli |first8=Pedro H. |last9=Sullivan |first9=Ian |last10=Bellm |first10=Eric C. |last11=Protopapa |first11=Silvia |author12=Colin Orion Chandler |last13=Chow |first13=Ian |last14=Christensen |first14=Eric J. |last15=Cornwall |first15=Samuel |last16=Eggl |first16=Siegfried |last17=Greenstreet |first17=Sarah |last18=Li |first18=Chester |last19=Nourbakhsh |first19=Erfan |last20=Robinson |first20=James E. |last21=Singh |first21=Devanshi |last22=Zilkova |first22=Danica}}</ref><ref name="Murtagh20262" /><ref name="Mróz20262">{{cite web |last1=Mróz |first1=P. |last2=Udalski |first2=A. |last3=Soszyński |first3=I. |last4=Szymański |first4=M. K. |last5=Pietrukowicz |first5=P. |last6=Poleski |first6=R. |last7=Skowron |first7=J. |last8=Ulaczyk |first8=K. |last9=Gromadzki |first9=M. |last10=Rybicki |first10=K. |last11=Iwanek |first11=P. |last12=Wrona |first12=M. |last13=Mróz |first13=M. J. |date=2026-11-11 |title=OGLE Pre-discovery Observations of the Dwarf Planet Candidate 2026 ED138 |url=https://arxiv.org/abs/2611.15959 |access-date=2026-11-13 |via=arXiv.org}}</ref>
+
+=== Assessment by Grundy et al. ===
+[[File:TNO diameter-density plot - Rommel et al. 2025 Fig 1.jpg|link=File:TNO diameter-density plot - Rommel et al. 2025 Fig 1.jpg|thumb|TNO densities (vertical axis) plotted by increasing diameter (horizontal axis). As the diameter of TNOs increase, their density increases as well. Salacia's density is now thought to be higher, closer to that of Orcus.]]
+Grundy et al. propose that dark, low-density TNOs in the size range of approximately {{Val|400|-|1000|u=km}} are transitional between smaller, porous (and thus low-density) bodies and larger, denser, brighter, and geologically differentiated planetary bodies (such as dwarf planets). Bodies in this size range should have begun to collapse the interstitial spaces left over from their formation, but not fully, leaving some residual porosity.<ref name="Grundy20192" />
+
+Many TNOs in the size range of about {{Val|400|-|1,000|u=km}} have oddly low densities, in the range of about {{Val|1.0|-|1.2|u=g/cm3}}, that are substantially less than those of dwarf planets such as Pluto, Eris and Ceres, which have densities closer to 2. Brown has suggested that large low-density bodies must be composed almost entirely of water ice since he presumed that bodies of this size would necessarily be solid. However, this leaves unexplained why TNOs both larger than 1,000&nbsp;km and smaller than 400&nbsp;km, and indeed comets, are composed of a substantial fraction of rock, leaving only this size range to be primarily icy. Experiments with water ice at the relevant pressures and temperatures suggest that substantial porosity could remain in this size range, and it is possible that adding rock to the mix would further increase resistance to collapsing into a solid body. Bodies with internal porosity remaining from their formation could be at best only partially differentiated, in their deep interiors (if a body had begun to collapse into a solid body, there should be evidence in the form of fault systems from when its surface contracted). The higher albedos of larger bodies are also evidence of full differentiation, as such bodies were presumably resurfaced with ice from their interiors. Grundy ''et al.''<ref name="Grundy20192" /> propose therefore that mid-size, low-density and low-albedo bodies such as [[120347 Salacia|Salacia]], [[174567 Varda|Varda]], [[229762 Gǃkúnǁʼhòmdímà|Gǃkúnǁʼhòmdímà]], and [[55637 Uni|Uni]] are not differentiated planetary bodies like [[90482 Orcus|Orcus]], [[50000 Quaoar|Quaoar]], and [[Charon (moon)|Charon]]. The boundary between the two populations would appear to be in the range of about {{Val|900|-|1000|u=km}}, although Grundy et al. also suggest that {{val|600|-|700|u=km}} might constitute an upper limit to retaining significant porosity.<ref name="Grundy20192" />
+
+If Grundy et al.<ref name="Grundy20192" /> are correct, then very few known bodies in the outer Solar System are likely to have compacted into fully solid bodies, and thus to possibly have become dwarf planets at some point in their past or to still be dwarf planets at present. Pluto–Charon, Eris, Haumea, Gonggong, Makemake, Quaoar, and Sedna are either known (Pluto) or strong candidates (the others). Orcus is again just above the threshold by size, though it is bright.
+
+There are a number of smaller bodies, estimated to be between 700 and 900&nbsp;km in diameter, for most of which not enough is known to apply these criteria. All of them are dark, mostly with albedos under 0.11, with brighter {{dp|Chiminigagua}} (0.18) an exception; this suggests that they are not dwarf planets. However, Salacia and Varda may be dense enough to at least be solid. If Salacia were spherical and had the same albedo as its moon, it would have a density of between 1.4 and 1.6 g/cm<sup>3</sup>, calculated a few months after Grundy et al.'s initial assessment, though still an albedo of only 0.04.<ref name="Grundy2019-22">{{cite journal |last1=Grundy |first1=W.M. |last2=Noll |first2=K.S. |last3=Roe |first3=H.G. |last4=Buie |first4=M.W. |last5=Porter |first5=S.B. |last6=Parker |first6=A.H. |last7=Nesvorný |first7=D. |last8=Levison |first8=H.F. |last9=Benecchi |first9=S.D. |last10=Stephens |first10=D.C. |last11=Trujillo |first11=C.A. |display-authors=6 |date=December 2019 |title=Mutual orbit orientations of transneptunian binaries |url=http://www2.lowell.edu/~grundy/abstracts/preprints/2019.TNB_orbits.pdf |url-status=dead |journal=Icarus |volume=334 |pages=62–78 |bibcode=2019Icar..334...62G |doi=10.1016/j.icarus.2019.03.035 |s2cid=133585837 |archive-url=https://web.archive.org/web/20190407052940/http://www2.lowell.edu/~grundy/abstracts/preprints/2019.TNB_orbits.pdf |archive-date=2019-04-07 |df=dmy-all}}</ref> Varda might have a higher density of 1.78±0.06 g/cm<sup>3</sup> (a lower density of 1.23±0.04 g/cm<sup>3</sup> was considered possible though less probable), published the year after Grundy et al.'s initial assessment;<ref name="Souami20202">{{cite journal |last1=Souami |first1=D. |last2=Braga-Ribas |first2=F. |last3=Sicardy |first3=B. |last4=Morgado |first4=B. |last5=Ortiz |first5=J. L. |last6=Desmars |first6=J. |display-authors=etal |date=August 2020 |title=A multi-chord stellar occultation by the large trans-Neptunian object (174567) Varda |journal=Astronomy & Astrophysics |volume=643 |pages=A125 |arxiv=2008.04818 |bibcode=2020A&A...643A.125S |doi=10.1051/0004-6361/202038526 |s2cid=221095753 |doi-access=free}}</ref> its albedo of 0.10 is close to Quaoar's.
+
+=== Assessment by Emery et al. ===
+In 2023, Emery et al. wrote that [[near-infrared]] [[spectroscopy]] by the [[James Webb Space Telescope]] (JWST) in 2022 suggests that Sedna, Gonggong and Quaoar internally melted and differentiated and are chemically evolved, like the larger dwarf planets Pluto, Eris, Haumea, and Makemake, but unlike smaller KBOs that were included in a parallel publication. This is because light hydrocarbons are present on their surfaces (e.g., [[ethane]], [[acetylene]], and [[ethylene]]), which implies that methane is continuously being resupplied, and that methane would likely come from internal geochemistry. On the other hand, the surfaces of Sedna, Gonggong and Quaoar have low abundances of CO and CO<sub>2</sub>, similar to Pluto, Eris and Makemake but in contrast to smaller bodies. This suggests that the threshold for dwarf planethood in the trans-Neptunian region is a diameter of ≈1000&nbsp;km (thus including Pluto, Eris, Haumea, Makemake, Gonggong, Quaoar and possibly Sedna; Orcus was not addressed).<ref name="JWST2" />
+
+== Likeliest dwarf planets ==
+The acceptance criteria of the IAU are for naming purposes and are not a formal evaluation that a body is or is not a dwarf planet. In addition to Ceres and the four largest TNOs, which have been repeatedly characterized as dwarf planets by the IAU, Quaoar was called a dwarf planet in a 2022–2023 IAU annual report.<ref name="report2">{{cite report |url=https://www.iau.org/static/science/scientific_bodies/divisions/f/division-f-annual-report-2022-2023.pdf |title=Report of Division F "Planetary Systems and Astrobiology" Annual Report 2022-23 |date=2022–2023 |publisher=International Astronomical Union |access-date=16 May 2025 |archive-url=https://web.archive.org/web/20231208112824/https://www.iau.org/static/science/scientific_bodies/divisions/f/division-f-annual-report-2022-2023.pdf |archive-date=8 December 2023}}</ref> An IAU question-and-answer press release from 2006 was more specific: it estimated that objects with mass above {{val|5|u=kg|e=20}} and [[List of Solar System objects by size#Larger than 400 km|diameter greater than 800&nbsp;km]] (800&nbsp;km across) would "normally" be in hydrostatic equilibrium ("the shape ... would normally be determined by self-gravity"), but that "all borderline cases would need to be determined by observation."<ref name="Q&A2">{{cite web |date=August 24, 2006 |title='Planet Definition' Questions & Answers Sheet |url=https://www.iau.org/static/archives/releases/doc/iau0601_q_answers.doc |url-status=dead |archive-url=https://web.archive.org/web/20210507125920/https://www.iau.org/static/archives/releases/doc/iau0601_q_answers.doc |archive-date=7 May 2021 |access-date=October 16, 2021 |publisher=International Astronomical Union}}</ref> This is close to Grundy et al.'s suggestion below for the approximate physical limit. Those suggestions are specifically for the extremely cold trans-Neptunian regions. The inner Solar System is warmer, so the limits may be different, but here there are few possibilities for additional dwarf planets.
+
+=== Largest measured candidates ===
+See also: [[:Category:Possible dwarf planets]]
+
+The following [[Trans-Neptunian object|trans-Neptunian objects]] have measured diameters at least {{convert|600|km|mi|-1}} to within measurement uncertainties; this was the threshold to be considered a "highly likely" [[dwarf planet]] in Brown's early assessment. Grundy et al. speculated that 600&nbsp;km to 700&nbsp;km diameter could represent "the upper limit to retain substantial internal pore space", and that objects around 900&nbsp;km could have collapsed interiors but fail to completely differentiate.<ref name="Grundy20192" />
+
+The two satellites of TNOs that surpass the 600-km threshold have also been included: Pluto's moon Charon and Eris' moon Dysnomia. Charon has been called a (binary) dwarf planet itself. The next-largest TNO moon is Orcus' moon [[Vanth (moon)|Vanth]] at {{val|442.5|10.2|u=km}} and a poorly constrained mass of {{val|87|8|u=kg|e=18}}, with an albedo of about 8%.
+
+Ceres, generally accepted as a dwarf planet, is added for comparison. Also added for comparison is Triton, which is thought to have been a dwarf planet in the Kuiper belt before it was [[Capture of Triton|captured by Neptune]].
+
+Bodies with very poorly known sizes (e.g. {{mpl|2018 VG|18}} "Farout") have been gathered in the following section. Complicating the situation for poorly known bodies is that a body assumed to be a large single object might turn out to be a binary or ternary system of smaller objects, as [[47171 Lempo|Lempo]] turned out to be. A 2021 occultation of {{mpl-|612911|2004 XR|190}} ("Buffy") found a chord of 560&nbsp;km: if the body is approximately spherical, it is likely that the diameter is greater than 560&nbsp;km, but if it is elongated, the [[volumetric diameter]] may well be less. Explanations and sources for the measured masses and diameters can be found in the corresponding articles linked in column "Designation" of the table.
+
+* Bodies with a nominal estimated volumetric diameter over 900&nbsp;km are bolded; they have general consensus as being dwarfs, per the previous section. Charon is also bolded, as it has sometimes been considered a possible dwarf in its own right; Triton is bolded as a former KBO that is still rounded and geologically active.
+* Bodies with estimated diameter between 700&nbsp;km and 900&nbsp;km are in bold italic; most are borderline possibilities, but in most cases are too poorly known for much certainty. They tend to be dark, suggesting that they are not dwarf planets, but some might be dense enough to be fully solid bodies.
+* Other bodies, having estimated diameters below 400&nbsp;km, are unlikely to be dwarf planets on the basis of current evaluation, but may be transitional (partially compressed) bodies.
+* A light-grey background indicates objects whose densities are believed to be higher than 1.5 g/cm<sup>3</sup>. Orcus and Sedna are on a medium-grey background due to uncertainties.
+* Darkest of the three shades of grey indicates those bodies whose densities are believed to be lower than 1.5 g/cm<sup>3</sup>, and so if the data is correct cannot be dwarf planets.
+* Satellites are on a pink background, as under the current definition a dwarf planet must directly orbit the Sun.
+
+All of these categories are subject to change with further evidence.
+{| class="wikitable sortable"
+|+Possible dwarf planets with measured sizes or masses above 545km
+(satellites Triton, Charon, Dysnomia included for comparison)
+! rowspan="2" |[[Minor planet designation|Designation]]
+! rowspan="2" |Provisional
+designation
+! rowspan="2" |[[Absolute magnitude|H]]
+{{refn|name=mpc-tno}}{{refn|name=mpc-sdo}}
+! rowspan="2" |Geometric
+albedo{{efn|name=albedo|group=table}}
+! rowspan="2" |Diameter
+{{small|([[kilometre|km]])}}
+! rowspan="2" |Method
+! rowspan="2" |Mass{{efn|name=system_mass|group=table}}
+{{small|([[Orders of magnitude (mass)|10<sup>18</sup>]]&nbsp;[[kilogram|kg]])}}
+! rowspan="2" |Density
+{{small|(g/cm<sup>3</sup>)}}
+! rowspan="2" |Moons
+! rowspan="2" |Category
+! rowspan="2" |[[Semi-major and semi-minor axes|Semi-Major Axis]]
+! colspan="3" |ID'd as a dwarf
+|-
+!Emery <small>et al.</small><ref name="JWST2">{{cite journal |last1=Emery |first1=J. P. |author-link= |last2=Wong |first2=I. |last3=Brunetto |first3=R. |last4=Cook |first4=J. C. |last5=Pinilla-Alonso |first5=N. |last6=Stansberry |first6=J. A. |last7=Holler |first7=B. J. |last8=Grundy |first8=W. M. |last9=Protopapa |first9=S. |last10=Souza-Feliciano |first10=A. C. |last11=Fernández-Valenzuela |first11=E. |last12=Lunine |first12=J. I. |last13=Hines |first13=D. C. |date=2024 |title=A Tale of 3 Dwarf Planets: Ices and Organics on Sedna, Gonggong, and Quaoar from JWST Spectroscopy |journal=Icarus |volume=414 |article-number=116017 |arxiv=2309.15230 |bibcode=2024Icar..41416017E |doi=10.1016/j.icarus.2024.116017}}</ref>
+!Grundy <small>et al.</small><ref name="Grundy20192" /><ref name="Grundy2019-22" />
+!Johnston's Archive<ref>[https://www.johnstonsarchive.net/astro/tnoslist.html List of known trans-Neptunian objects and Centaurs.] Last updated 19 January 2026.</ref>
+|-
+|'''[[Triton (moon)|Neptune I Triton]]'''
+|N/A
+|{{val|-1.2}}
+|60% to 95%
+|{{val|2707|2}}
+|direct
+|{{val|21389|28}}<ref name="Jacobson2009-AJ2">{{cite journal |last=Jacobson |first=R. A. |date=April 3, 2009 |title=The Orbits of the Neptunian Satellites and the Orientation of the Pole of Neptune |journal=[[The Astronomical Journal]] |volume=137 |issue=5 |pages=4322–4329 |bibcode=2009AJ....137.4322J |doi=10.1088/0004-6256/137/5/4322 |doi-access=free}}</ref>
+|{{val|2.061}}
+|
+|[[Moons of Neptune|satellite of Neptune]]
+|
+|
+|
+|
+|-
+|'''{{dp|Pluto|134340 Pluto}}'''
+|N/A
+|{{val|-0.45}}
+|49% to 66%
+|{{val|2377|3}}
+|direct
+|{{val|13025|6}}<ref name="Brozovic20242">{{cite journal |last1=Brozović |first1=Marina |last2=Jacobson |first2=Robert A. |date=May 8, 2024 |title=Post-new-horizons Orbits and Masses for the Satellites of Pluto |journal=The Astronomical Journal |volume=167 |issue=256 |page=256 |bibcode=2024AJ....167..256B |doi=10.3847/1538-3881/ad39f0 |doi-access=free}}</ref>
+|{{val|1.854|0.006}}
+|5
+|[[Plutino|2:3 resonant]]
+|39.482 AU
+|[[File:Yes check.svg|link=File:Yes check.svg|15x15px|Yes]]
+|
+|[[File:Yes check.svg|link=File:Yes check.svg|15x15px|Yes]]
+|-
+|'''{{dp|Eris|136199 Eris}}'''
+|{{mp|2003 UB|313}}
+|{{val|-1.21}}
+|96%
+|{{val|2326|12}}
+|occultation
+|{{val|16466|85}}<ref name="Holler20212">{{cite journal |last1=Holler |first1=Bryan J. |last2=Grundy |first2=William M. |last3=Buie |first3=Marc W. |last4=Noll |first4=Keith S. |date=February 2021 |title=The Eris/Dysnomia system I: The orbit of Dysnomia |url=https://ntrs.nasa.gov/api/citations/20210012932/downloads/21-49.pdf |url-status=live |journal=Icarus |volume=355 |article-number=114130 |arxiv=2009.13733 |bibcode=2021Icar..35514130H |doi=10.1016/j.icarus.2020.114130 |s2cid=221995416 |id=114130 |archive-url=https://web.archive.org/web/20230213093739/https://ntrs.nasa.gov/api/citations/20210012932/downloads/21-49.pdf |archive-date=February 13, 2023 |access-date=April 28, 2022}}</ref>
+|{{val|2.43|0.05}}<ref name="Holler20212" />
+|1
+|[[Scattered disc|SDO]]
+|67.69&#x20;AU
+|[[File:Yes check.svg|link=File:Yes check.svg|15x15px|Yes]]
+|
+|[[File:Yes check.svg|link=File:Yes check.svg|15x15px|Yes]]
+|-
+|'''{{dp|Haumea|136108 Haumea}}'''
+|{{mp|2003 EL|61}}
+|{{val|0.21}}
+|49%
+|{{val|1544|40|38}}<ref name="Proudfoot20262" />
+|occultation
+|{{val|3952.44|11.09|11.03}}<ref name="Proudfoot2024Mass2">{{cite journal |last1=Proudfoot |first1=Benjamin C. N. |last2=Ragozzine |first2=Darin A. |last3=Giforos |first3=William |last4=Grundy |first4=Will M. |last5=MacDonald |first5=Mariah |last6=Oldroyd |first6=William J. |date=March 2024 |title=Beyond Point Masses. III. Detecting Haumea's Nonspherical Gravitational Field |journal=The Planetary Science Journal |volume=5 |issue=3 |page=69 |arxiv=2403.12782 |bibcode=2024PSJ.....5...69P |doi=10.3847/PSJ/ad26e9 |s2cid=268412113 |doi-access=free}}</ref>
+|{{val|2.050|0.157|0.152}}<ref name="Proudfoot20262" />
+|2
+|[[Classical Kuiper belt object|classical]]
+|43.116 AU
+|[[File:Yes check.svg|link=File:Yes check.svg|15x15px|Yes]]
+|
+|[[File:Yes check.svg|link=File:Yes check.svg|15x15px|Yes]]
+|-
+|'''{{dp|Makemake|136472 Makemake}}'''
+|{{mp|2005 FY|9}}
+|{{val|-0.21}}
+|83%
+|{{val|1430|14}}<ref name="Brown20132">{{cite journal |author=M.E. Brown |year=2013 |title=On the size, shape, and density of dwarf planet Makemake |journal=The Astrophysical Journal Letters |volume=767 |issue=1 |pages=L7(5pp) |arxiv=1304.1041v1 |bibcode=2013ApJ...767L...7B |doi=10.1088/2041-8205/767/1/L7 |s2cid=12937717}}</ref>
+|occultation
+|{{val|2690|200}}<ref name="Danbam2">{{cite arXiv |eprint=2509.05880v3 |class=astro-ph.EP |first=Daniel |last=Bamberger |title=A preliminary orbit for the satellite of dwarf planet (136472) Makemake |date=2025}}</ref>
+|{{val|1.76|0.17}}<ref name="Danbam2" />
+|1
+|classical
+|45.499&#x20;AU
+|[[File:Yes check.svg|link=File:Yes check.svg|15x15px|Yes]]
+|
+|[[File:Yes check.svg|link=File:Yes check.svg|15x15px|Yes]]
+|-
+|'''{{dp|Gonggong|225088 Gonggong}}'''
+|{{mp|2007 OR|10}}
+|{{val|1.86}}
+|14%
+|{{val|1230|50}}<ref name="massdensity2">{{cite journal |last1=Kiss |first1=C. |last2=Marton |first2=G. |last3=Parker |first3=A. H. |last4=Grundy |first4=W. |last5=Farkas-Takacs |first5=A. |last6=Stansberry |first6=J. |last7=Pal |first7=A. |last8=Muller |first8=T. |last9=Noll |first9=K. S. |last10=Schwamb |first10=M. E. |last11=Barr |first11=A. C. |last12=Young |first12=L. A. |last13=Vinko |first13=J. |display-authors=6 |date=December 2019 |title=The mass and density of the dwarf planet (225088) 2007 OR<sub>10</sub> |journal=Icarus |volume=334 |pages=3–10 |arxiv=1903.05439 |bibcode=2019Icar..334....3K |doi=10.1016/j.icarus.2019.03.013 |s2cid=119370310}}
+
+Initial publication at the American Astronomical Society DPS meeting #50, with the publication ID 311.02</ref>
+|thermal
+|{{val|1750|70}}<ref name="massdensity2" />
+|{{val|1.74|0.16}}<ref name="massdensity2">{{cite journal |last1=Kiss |first1=C. |last2=Marton |first2=G. |last3=Parker |first3=A. H. |last4=Grundy |first4=W. |last5=Farkas-Takacs |first5=A. |last6=Stansberry |first6=J. |last7=Pal |first7=A. |last8=Muller |first8=T. |last9=Noll |first9=K. S. |last10=Schwamb |first10=M. E. |last11=Barr |first11=A. C. |last12=Young |first12=L. A. |last13=Vinko |first13=J. |display-authors=6 |date=December 2019 |title=The mass and density of the dwarf planet (225088) 2007 OR<sub>10</sub> |journal=Icarus |volume=334 |pages=3–10 |arxiv=1903.05439 |bibcode=2019Icar..334....3K |doi=10.1016/j.icarus.2019.03.013 |s2cid=119370310}}
+
+Initial publication at the American Astronomical Society DPS meeting #50, with the publication ID 311.02</ref>
+|1
+|[[Resonant trans-Neptunian object#Other resonances|3:10 resonant]]
+|66.895 AU
+|[[File:Yes check.svg|link=File:Yes check.svg|15x15px|Yes]]
+|
+|[[https://en.wikipedia.org/wiki/File:Yes_check.svg|link=File:Yes_check.svg|15x15px|Yes]]
+|-
+|'''{{dp|Charon|134340 Pluto I Charon}}'''
+|S/1978 P 1
+|{{val|1}}
+|20% to 50%
+|{{val|1212|1}}
+|direct
+|{{val|1589.7|4.5}}<ref name="Brozovic20242" />
+|{{val|1.705|0.006}}<ref name="Brozovic20242" />
+|
+|[[Moons of Pluto|satellite of Pluto]]
+|
+|
+|
+|
+|-
+|'''{{dp|Quaoar|50000 Quaoar}}'''
+|{{mp|2002 LM|60}}
+|{{val|2.42}}
+|11%
+|{{val|1115.7|9.4}}<ref>{{cite arXiv |eprint=2610.30494 |class=astro-ph.EP |first1=Giuliano |last1=Margoti |first2=Felipe Braga |last2=Ribas |title=Ellipsoidal Modeling Framework for TNOs: the triaxial shape of (50000) Quaoar and its implications for Weywot and the dynamical environment |date=2026-10-21 |last3=Gradovski |first3=Eros |last4=Madeira |first4=Gustavo |last5=Pereira |first5=Chrystian L. |last6=Ortiz |first6=Jose L. |last7=Sicardy |first7=Bruno}}</ref>
+|occultation
+|{{val|1212|5}}<ref name="Proudfoot2025-orbit Quaoar2">{{cite journal |last1=Proudfoot |first1=Benjamin |last2=Grundy |first2=Will |last3=Ragozzine |first3=Darin |last4=Fernández-Valenzuela |first4=Estela |date=November 2025 |title=Beyond Point Masses. V. Weywot's Non-Keplerian Orbit |journal=The Planetary Science Journal |volume=6 |issue=12 |page=285 |arxiv=2511.07351 |bibcode=2025PSJ.....6..285P |doi= |doi-access=}}</ref>
+|{{val|1.751|0.013}}<ref name="Proudfoot2025-orbit Quaoar2" />
+|1 (2?)
+|classical
+|43.335&#x20;AU
+|[[https://en.wikipedia.org/wiki/File:Yes_check.svg|link=File:Yes_check.svg|15x15px|Yes]]
+|
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|-
+|'''{{dp|Ceres|1 Ceres}}'''
+|N/A
+|{{val|3.33}}
+|9%
+|{{val|939.4|0.2}}
+|direct
+|{{val|938.35|0.01}}
+|{{val|2.16|0.01}}
+|0{{efn|[[Dawn (spacecraft)|''Dawn'']] is an artificial satellite of Ceres|name=artificial_satellite}}
+|[[asteroid belt]]
+|2.77&#x20;AU
+|[[https://en.wikipedia.org/wiki/File:Yes_check.svg|link=File:Yes_check.svg|15x15px|Yes]]
+|
+|[[https://en.wikipedia.org/wiki/File:Yes_check.svg|link=File:Yes_check.svg|15x15px|Yes]]
+|-
+|'''{{dp|Orcus|90482 Orcus}}'''
+|{{mp|2004 DW|}}
+|{{val|2.18}}
+|23% ± 2%
+|{{val|910|50|40}}
+|thermal
+|{{val|548|10}}
+|{{val|1.4|0.2}}
+|1
+|2:3 resonant
+|39.174&#x20;AU
+|
+|
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|-
+|'''{{dp|Sedna|90377 Sedna}}'''
+|{{mp|2003 VB|12}}
+|{{val|1.52}}
+|41%
+|{{val|906|314|258}}
+<small>(occult. chord {{val|1025|135}})</small>
+|thermal
+|
+|
+|0
+|[[Detached object|detached]]
+|506 AU
+|[[https://en.wikipedia.org/wiki/File:Yes_check.svg|link=File:Yes_check.svg|15x15px|Yes]]
+|
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|-
+|'''''[[120347 Salacia]]'''''
+|{{mp|2004 SB|60}}
+|{{val|4.26}}
+|5%
+|{{val|838|44}}<ref name="Kiss20252">{{cite conference |last1=Kiss |first1=Csaba |last2=Gabányi |first2=Krisztina |last3=Moór |first3=Attila |last4=Müller |first4=Thomas |last5=Fernandez-Valenzuela |first5=Estela |last6=Moullet |first6=Arielle |display-authors=etal |date=September 2025 |title=ALMA submm measurements of the trans-Neptunian binary system satellites Ilmarë, Actaea, Hi'iaka and Namaka |url=https://meetingorganizer.copernicus.org/EPSC-DPS2025/EPSC-DPS2025-905.html |conference=EPSC-DPS Joint Meeting 2025 |volume=18 |issue=EPSC-DPS2025-905 |doi=10.5194/epsc-dps2025-905 |doi-access=free}}</ref>
+|thermal
+|{{val|492|7}}
+|{{val|1.50|0.12}}
+|1
+|classical
+|42.184 AU
+|
+|[[File:Commons-emblem-query.svg|link=File:Commons-emblem-query.svg|15x15px|Maybe]]
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|-
+|'''''[[55565 Aya]]'''''
+|{{mp|2002 AW|197}}
+|{{val|3.59}}
+|10%
+|{{val|802|56|80}}<ref name="Arimatsu20262">{{cite arXiv |eprint=2610.17889 |class=astro-ph.EP |first1=Ko |last1=Arimatsu |first2=Hidekazu |last2=Hanayama |author-link1=Ko Arimatsu |title=Size, atmospheric, and ring constraints on the large Kuiper belt object (55565) Aya from a stellar occultation |date=2026-10-13 |last3=Takita |first3=Satoshi |last4=Yoshida |first4=Fumi |last5=Hayamizu |first5=Tsutomu |last6=Watanabe |first6=Jun-ichi}}</ref>
+|occultation
+|
+|
+|0
+|classical
+|47.196 AU
+|
+|
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|-
+|'''''[[307261 Máni]]'''''
+|{{mp|2002 MS|4}}
+|{{val|3.62}}
+|10%
+|{{val|796|24}}<ref name="Rommel20232">{{cite journal |last1=Rommel |first1=F. L. |last2=Braga-Ribas |first2=F. |last3=Ortiz |first3=J. L. |last4=Sicardy |first4=B. |last5=Santos-Sanz |first5=P. |last6=Desmars |first6=J. |display-authors=etal |date=October 2023 |title=A large topographic feature on the surface of the trans-Neptunian object (307261) 2002 MS4 measured from stellar occultations |journal=Astronomy & Astrophysics |volume=678 |pages=25 |arxiv=2308.08062 |bibcode=2023A&A...678A.167R |doi=10.1051/0004-6361/202346892 |s2cid=260926329 |id=A167 |doi-access=free}}</ref>
+|occultation
+|
+|
+|0 (1?)
+|classical
+|41.739 AU
+|
+|
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|-
+|'''''[[208996 Achlys]]'''''
+|{{mp|2003 AZ|84}}
+|{{val|3.77}}
+|11%
+|{{val|772|12}}
+|occultation
+|
+|{{val|0.87}}
+<small>(assuming [[Hydrostatic equilibrium|HE]])</small>
+|1
+|2:3 resonant
+|39.470 AU
+|
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|-
+|'''''[[532037 Chiminigagua]]'''''
+|{{mp|2013 FY|27}}
+|{{val|3.12}}
+|18%
+|{{val|742|78|83}}
+|thermal
+|§
+|
+|1
+|SDO
+|58.786 AU
+|
+|
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|-
+|'''''[[174567 Varda]]'''''
+|{{mp|2003 MW|12}}
+|{{val|3.81|0.01}}<ref name="Souami20202" />
+|9.9%<ref name="Souami20202" />
+|{{val|740|14}}<ref name="Souami20202" />
+|occultation
+|{{val|244|6}}
+|{{val|1.78|0.06}}?<ref name="Souami20202" /> or
+{{val|1.23|0.04}}?<ref name="Souami20202" /> or
+{{val|1.726}}?<ref name="Proudfoot20262" />
+|1
+|classical<ref name="TNOsCool-102">{{Cite journal |last1=Vilenius |first1=E. |last2=Kiss |first2=C. |last3=Mommert |first3=M. |last4=Müller |first4=T. |last5=Santos-Sanz |first5=P. |last6=Pal |first6=A. |last7=Stansberry |first7=J. |last8=Mueller |first8=M. |last9=Peixinho |first9=N. |last10=Fornasier |first10=S. |last11=Lellouch |first11=E. |last12=Delsanti |first12=A. |last13=Thirouin |first13=A. |last14=Ortiz |first14=J. L. |last15=Duffard |first15=R. |display-authors=6 |date=19 Jan 2014 |title="TNOs are Cool": A survey of the trans-Neptunian region X. Analysis of classical Kuiper belt objects from Herschel⋆ and Spitzer observations |journal=[[Astronomy & Astrophysics]] |volume=564 |arxiv=1403.6309 |bibcode=2014A&A...564A..35V |doi=10.1051/0004-6361/201322416 |doi-access=free |first16=D. |last16=Perna |first17=N. |last17=Szalai |first18=S. |last18=Protopapa |first19=F. |last19=Henry |first20=D. |last20=Hestroffer |first21=M. |last21=Rengel |first22=E. |last22=Dotto |first23=P. |last23=Hartogh}}</ref>
+(15:8 resonance?)<ref name="Brunetto20252">{{cite journal |last1=Brunetto |first1=R. |last2=Hénault |first2=E. |last3=Cryan |first3=S. |last4=Pinilla-Alonso |first4=N. |last5=Emery |first5=J. P. |last6=Guilbert-Lepoutre |first6=A. |display-authors=etal |date=March 2025 |title=Spectral Diversity of DiSCo's TNOs Revealed by JWST: Early Sculpting and Late Irradiation |journal=The Astrophysical Journal Letters |volume=982 |issue=1 |pages=L8 |bibcode=2025ApJ...982L...8B |doi=10.3847/2041-8213/adb977 |s2cid=259287422 |doi-access=free}}</ref>{{rp|10}}
+|45.707 AU
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|[[https://en.wikipedia.org/wiki/File:Commons-emblem-query.svg|link=File:Commons-emblem-query.svg|15x15px|Maybe]]
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|-
+|[[28978 Ixion]]
+|{{mp|2001 KX|76}}
+|{{val|3.85}}
+|11%
+|{{val|697|11|9}}<ref name="Kilic20262" />
+|occultation
+|
+|
+|0
+|2:3 resonant
+|39.497 AU
+|
+|
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|-
+|[[90568 Goibniu]]
+|{{mp|2004 GV|9}}
+|{{val|3.99}}
+|8%
+|{{val|680|34}}<ref name="TNOsCool62">{{Cite journal |author=E. Vilenius u.&nbsp;a. |date=2012-04-04 |title="TNOs are Cool": A survey of the trans-Neptunian region VI. Herschel/PACS observations and thermal modeling of 19 classical Kuiper belt objects (PDF; 826&nbsp;kB) |journal=Astronomy and Astrophysics |language=en |volume=541 |issue=A94 |pages=17 |arxiv=1204.0697 |bibcode=2012A&A...541A..94V |doi=10.1051/0004-6361/201118743 |doi-access=free}}</ref>
+|thermal
+|
+|1.14–1.49
+<small>(assuming a [[Jacobi ellipsoid]])</small><ref name="Dotto20082">{{cite journal |last1=Dotto |first1=E. |last2=Perna |first2=D. |last3=Barucci |first3=M. A. |last4=Rossi |first4=A. |last5=de Bergh |first5=C. |last6=Doressoundiram |first6=A. |date=November 2008 |title=Rotational properties of Centaurs and Trans-Neptunian Objects. Lightcurves and densities |journal=Astronomy & Astrophysics |volume=490 |issue=2 |pages=829–833 |bibcode=2008A&A...490..829D |doi=10.1051/0004-6361:200809615 |doi-access=free}}</ref>
+|0
+|classical
+|41.945 AU
+|
+|
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|-
+|[[145452 Ritona]]
+|{{mp|2005 RN|43}}
+|{{val|3.882|0.036}}<ref name="Alvarez-Candal20162">{{cite journal |last1=Alvarez-Candal |first1=A. |last2=Pinilla-Alonso |first2=N. |last3=Ortiz |first3=J. L. |last4=Duffard |first4=R. |last5=Morales |first5=N. |last6=Santos-Sanz |first6=P. |display-authors=etal |date=February 2016 |title=Absolute magnitudes and phase coefficients of trans-Neptunian objects |journal=Astronomy & Astrophysics |volume=586 |pages=33 |arxiv=1511.09401 |bibcode=2016A&A...586A.155A |doi=10.1051/0004-6361/201527161 |s2cid=119219851 |id=A155 |doi-access=free}}</ref>
+|11%
+|{{val|679|55|73}}<ref name="TNOsCool62" />
+|thermal
+|
+|
+|0
+|classical
+|41.512 AU
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|-
+|[[55637 Uni]]
+|{{mp|2002 UX|25}}
+|{{val|3.85}}
+|12%
+|{{val|659|38}}
+|thermal
+|{{val|125|3}}
+|{{val|0.82|0.11}}
+|1
+|classical
+|43.003 AU
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|-
+|[[20000 Varuna]]
+|{{mp|2000 WR|106}}
+|{{val|3.79}}
+|12%
+|{{val|654|154|102}}
+|thermal
+|
+|{{val|0.992|0.086|0.015}}
+<small>(assuming [[Hydrostatic equilibrium|HE]])</small>
+|0 (1?)
+|classical
+|42.718&#x20;AU
+|
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|-
+|{{mpl|(455502) 2003 UZ|413}}
+|{{mp|2003 UZ|413}}
+|{{val|4.38}}
+|7.5%
+|{{val|650|1|175}}
+|thermal
+|
+|0.72–2.29
+0.72–3.00
+
+<small>(assuming a [[Jacobi ellipsoid]])</small>
+|0
+|2:3 resonant
+|39.111 AU
+|
+|
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|-
+|[[145451 Rumina]]
+|{{mp|2005 RM|43}}
+|{{val|4.63}}
+|11%
+|{{val|644}}
+|occultation
+|
+|
+|0
+|SDO
+|92.41&#x20;AU
+|
+|
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|-
+|{{mpl|2014 UZ|224}} ("DeeDee")
+|{{mp|2014 UZ|224}}
+|{{val|3.48}}
+|14%
+|{{val|635|65|72}}
+|thermal
+|§
+|
+|0
+|SDO
+|109.93 ± 0.14 AU
+|
+|
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|-
+|[[229762 Gǃkúnǁʼhòmdímà]]
+|{{mp|2007 UK|126}}
+|{{val|3.5}}
+|14%
+|{{val|634|10|8}}<ref name="Proudfoot20262" />
+|occultation
+|{{val|136|3}}
+|{{val|1.04|0.17}}
+|1
+|SDO
+|74.58&#x20;AU
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|-
+|[[Dysnomia (moon)|136199 Eris I Dysnomia]]
+|{{mp|S|2005|2003 UB|313|1}}
+|{{val|5.6}}
+|{{val|5|1}}%
+|{{val|615|60|50}}
+|thermal
+|<{{val|140}}
+|
+|satellite of Eris
+|
+|
+|
+|
+|-
+|{{mpl|(612911) 2004 XR|190}} ("Buffy")
+|{{mp|2004 XR|190}}
+|{{val|4.33}}
+|{{val|9.5|23}}%(R-band)<ref name="Rommel20222">{{cite thesis |last=Rommel |first=Flavia Luane |title=Determination of Physical Properties and Topography of TNOS from Stellar Occultations and Rotational Light Curves: the Case of 2002 MS4 Object |date=2022-12-19 |access-date=26 September 2025 |degree=PhD |publisher=Observatório Nacional |url=http://sistede.on.br:8080/handle/tede/149 |location=Rio de Janeiro}}</ref>
+|{{val|600|170}}<ref name="Rommel20222" />
+|occultation
+|§
+|
+|0
+|SDO
+|57.464&#x20;AU
+|
+|
+|[[File:X mark.svg|link=File:X mark.svg|17x17px|No]]
+|-
+|{{mpl|(303775) 2005 QU|182}}
+|{{mp|2005 QU|182}}
+|{{val|3.75}}
+|13%
+|{{val|584|155|144}}
+|thermal
+|§
+|
+|0
+|SDO
+|112.97&#x20;AU
+|
+|
+|[[https://en.wikipedia.org/wiki/File:X_mark.svg|link=File:X_mark.svg|17x17px|No]]
+|-
+|[[78799 Xewioso]]
+|{{mp|2002 XW|93}}
+|{{val|4.86}}
+|4%
+|{{val|565|71|73}}
+|thermal
+|
+|
+|0
+|classical
+|37.68 AU
+|
+|
+|[[https://en.wikipedia.org/wiki/File:X_mark.svg|link=File:X_mark.svg|17x17px|No]]
+|-
+|[[(202421) 2005 UQ513]]
+|{{mp|2005 UQ|513}}
+|3.91
+|16.6%
+|{{val|550}}
+|occultation
+|8.7 × 10¹⁹ to 1.7 × 10²⁰ kg
+|
+|0(1?)
+|classical
+|43.2 AU
+|[[https://en.wikipedia.org/wiki/File:X_mark.svg|link=File:X_mark.svg|17x17px|No]]
+|[[https://en.wikipedia.org/wiki/File:X_mark.svg|link=File:X_mark.svg|17x17px|No]]
+|[[https://en.wikipedia.org/wiki/File:X_mark.svg|link=File:X_mark.svg|17x17px|No]]
+|-
+|[[(84922) 2003 VS2]]
+|{{mp|2003 VS|2}}
+|4.14
+|13.4%
+|{{val|548.03|29.5|44.6}}
+|occultation
+|7.5 × 10¹⁹ kg
+|1.4 +1.0 −0.3
+|0
+|2:3 resonant
+|39.423 AU
+|[[https://en.wikipedia.org/wiki/File:X_mark.svg|link=File:X_mark.svg|17x17px|No]]
+|[[https://en.wikipedia.org/wiki/File:X_mark.svg|link=File:X_mark.svg|17x17px|No]]
+|[[https://en.wikipedia.org/wiki/File:X_mark.svg|link=File:X_mark.svg|17x17px|No]]
+|}
+<references group="lower-alpha" responsive="1"></references>
+§ Chiminigagua was scheduled for imaging with the Hubble Space Telescope in late 2025 to establish the orbit of its moon, which should lead to an accurate measurement of its mass and density.<ref name="HST-181332">{{cite journal |last=Ragozzine |first=Darin |date=August 2025 |title=Probing the TNO Density Transition with Mid-Size 2013 FY27 |url=https://www.stsci.edu/hst-program-info/download/hst/pdf/18133/ |journal=Mikulski Archive for Space Telescopes |publisher=Space Telescope Science Institute |page=HST Proposal 18133 |id=Cycle 33 |accessdate=2025-08-16}}</ref> {{mp|2014 UZ|224}} ("DeeDee") and {{mpl-|303775|2005 QU|182}} are scheduled for imaging with the Hubble Space Telescope in 2026, which may discover moons, which in turn could lead to a measurement of their mass and density.<ref name="HST-180102">{{cite journal |last=Proudfoot |first=Benjamin |date=August 2025 |title=A Search For The Moons of Mid-Sized TNOs |url=https://www.stsci.edu/hst-program-info/download/hst/pdf/18010/ |journal=Mikulski Archive for Space Telescopes |publisher=Space Telescope Science Institute |page=HST Proposal 18010 |id=Cycle 33 |accessdate=2025-08-17}}</ref>
+
+At the right of the table are evaluations by Emery et al.<ref name="JWST2">{{cite journal |last1=Emery |first1=J. P. |author-link= |last2=Wong |first2=I. |last3=Brunetto |first3=R. |last4=Cook |first4=J. C. |last5=Pinilla-Alonso |first5=N. |last6=Stansberry |first6=J. A. |last7=Holler |first7=B. J. |last8=Grundy |first8=W. M. |last9=Protopapa |first9=S. |last10=Souza-Feliciano |first10=A. C. |last11=Fernández-Valenzuela |first11=E. |last12=Lunine |first12=J. I. |last13=Hines |first13=D. C. |date=2024 |title=A Tale of 3 Dwarf Planets: Ices and Organics on Sedna, Gonggong, and Quaoar from JWST Spectroscopy |journal=Icarus |volume=414 |article-number=116017 |arxiv=2309.15230 |bibcode=2024Icar..41416017E |doi=10.1016/j.icarus.2024.116017}}</ref> and by Grundy et al.<ref name="Grundy20192" /><ref name="Grundy2019-22" /> Grundy et al. did not determine which bodies were dwarf planets, but rather which could not be. A red [[https://en.wikipedia.org/wiki/File:X_mark.svg|link=File:X_mark.svg|17x17px|No]] marks objects that are not dense enough to be solid bodies. Emery et al. suggest that Sedna, Quaoar, and Gonggong went through internal melting, differentiation, and chemical evolution like the larger dwarf planets (green [[https://en.wikipedia.org/wiki/File:Yes_check.svg|link=File:Yes_check.svg|15x15px|Yes]]), but that the smaller KBOs in a parallel paper did not (of which those listed in this table are marked [[https://en.wikipedia.org/wiki/File:X_mark.svg|link=File:X_mark.svg|17x17px|No]]).<ref name="JWST2">{{cite journal |last1=Emery |first1=J. P. |author-link= |last2=Wong |first2=I. |last3=Brunetto |first3=R. |last4=Cook |first4=J. C. |last5=Pinilla-Alonso |first5=N. |last6=Stansberry |first6=J. A. |last7=Holler |first7=B. J. |last8=Grundy |first8=W. M. |last9=Protopapa |first9=S. |last10=Souza-Feliciano |first10=A. C. |last11=Fernández-Valenzuela |first11=E. |last12=Lunine |first12=J. I. |last13=Hines |first13=D. C. |date=2024 |title=A Tale of 3 Dwarf Planets: Ices and Organics on Sedna, Gonggong, and Quaoar from JWST Spectroscopy |journal=Icarus |volume=414 |article-number=116017 |arxiv=2309.15230 |bibcode=2024Icar..41416017E |doi=10.1016/j.icarus.2024.116017}}</ref> The question of current equilibrium was not addressed; this criterion is not generally taken seriously despite being in the official definition. (Mercury is round but known to be out of equilibrium;<ref name="Mercury2">Sean Solomon, Larry Nittler & Brian Anderson, eds. (2018) ''Mercury: The View after MESSENGER''. Cambridge Planetary Science series no. 21, Cambridge University Press. Chapter 3.</ref> it is universally considered as a planet according to the intent of the IAU and geophysical definitions, rather than to the letter.)<ref name="plutokiller2" /> This would be relevant for Quaoar, as in 2024, Kiss et al. found that Quaoar has an ellipsoidal shape incompatible with hydrostatic equilibrium for its current spin. They hypothesised that Quaoar originally had a rapid rotation and was in hydrostatic equilibrium, but that its shape became "frozen in" and did not change as it spun down due to tidal forces from its moon [[Weywot]].<ref name="Kiss20242">{{cite journal |last1=Kiss |first1=C. |last2=Müller |first2=T. G. |last3=Marton |first3=G. |last4=Szakáts |first4=R. |last5=Pál |first5=A. |last6=Molnár |first6=L. |display-authors=etal |date=March 2024 |title=The visible and thermal light curve of the large Kuiper belt object (50000) Quaoar |journal=Astronomy & Astrophysics |volume=684 |issue= |pages=A50 |arxiv=2401.12679 |bibcode=2024A&A...684A..50K |doi=10.1051/0004-6361/202348054 |doi-access=free}}</ref> If so, this would resemble the situation of Saturn's moon [[Iapetus (moon)|Iapetus]], which is too oblate for its current spin.<ref name="Science News2">Cowen, R. (2007). Idiosyncratic Iapetus, ''Science News'' vol. 172, pp. 104–106. [http://www.sciencenews.org/articles/20070818/bob8ref.asp references] {{Webarchive|url=https://web.archive.org/web/20071013165655/http://www.sciencenews.org/articles/20070818/bob8ref.asp|date=2007-10-13}}</ref><ref name="Thomas20102">{{cite journal |last1=Thomas |first1=P. C. |date=July 2010 |title=Sizes, shapes, and derived properties of the saturnian satellites after the Cassini nominal mission |url=http://www.ciclops.org/media/sp/2011/6794_16344_0.pdf |url-status=dead |journal=Icarus |volume=208 |issue=1 |pages=395–401 |bibcode=2010Icar..208..395T |doi=10.1016/j.icarus.2010.01.025 |archive-url=https://web.archive.org/web/20181223003125/http://www.ciclops.org/media/sp/2011/6794_16344_0.pdf |archive-date=2018-12-23 |access-date=2015-09-25}}</ref> Iapetus is generally still considered a [[planetary-mass moon]] nonetheless,<ref name="planetarysociety2">Emily Lakdawalla et al., [https://www.planetary.org/worlds/what-is-a-planet What Is A Planet?] {{Webarchive|url=https://web.archive.org/web/20220122142140/https://www.planetary.org/worlds/what-is-a-planet|date=2022-01-22}} The Planetary Society, 21 April 2020</ref> though not always.<ref name="ChenKipping2">{{cite journal |last1=Chen |first1=Jingjing |last2=Kipping |first2=David |date=2016 |title=Probabilistic Forecasting of the Masses and Radii of Other Worlds |journal=The Astrophysical Journal |volume=834 |issue=1 |page=17 |arxiv=1603.08614 |bibcode=2017ApJ...834...17C |doi=10.3847/1538-4357/834/1/17 |s2cid=119114880 |doi-access=free}}</ref>
+
+=== Brightest unmeasured candidates ===
+For objects without a measured size or mass, sizes can only be estimated by assuming an albedo. Most sub-dwarf objects are thought to be dark, because they have not been resurfaced; this means that they are also relatively large for their magnitudes. Below is a table for assumed albedos between 4% (the albedo of Salacia) and 20% (a value above which suggests resurfacing), and the sizes objects of those albedos would need to be (if round) to produce the observed absolute magnitude. Backgrounds are blue for >900&nbsp;km and teal for >600&nbsp;km.
+{| class="wikitable"
+|+Sizes in km calculated from assumed albedos{{efn|name=albedo|group=table2}}
+for brightest objects without measured size or mass
+! rowspan="2" |H
+! rowspan="2" |Objects with this magnitude (H)<ref name="MPC-H-list2" />
+! colspan="9" |Diameter of object at the bright end of this range, for an assumed albedo (''p'') of:
+|-
+!4%
+!6%
+!8%
+!10%
+!12%
+!14%
+!16%
+!18%
+!20%
+|-
+!3.00–3.09
+| align="left" |
+|{{sigfig|1669|3}}
+|{{sigfig|1363|3}}
+|{{sigfig|1180|3}}
+|{{sigfig|1056|3}}
+|{{sigfig|964|2}}
+|{{sigfig|892|2}}
+|{{sigfig|835|2}}
+|{{sigfig|787|2}}
+|{{sigfig|746|2}}
+|-
+!3.10–3.19
+| align="left" |{{mpl|2026 ED|138}} (H = 3.154 ± 0.035)<ref name="Mróz20262" />
+|{{sigfig|1594|3}}
+|{{sigfig|1302|3}}
+|{{sigfig|1127|3}}
+|{{sigfig|1008|3}}
+|{{sigfig|920|2}}
+|{{sigfig|852|2}}
+|{{sigfig|797|2}}
+|{{sigfig|751|2}}
+|{{sigfig|713|2}}
+|-
+!3.20–3.29
+| align="left" |
+|{{sigfig|1522|3}}
+|{{sigfig|1243|3}}
+|{{sigfig|1076|3}}
+|{{sigfig|963|3}}
+|{{sigfig|879|3}}
+|{{sigfig|814|2}}
+|{{sigfig|761|2}}
+|{{sigfig|718|2}}
+|{{sigfig|681|2}}
+|-
+!3.30–3.39
+| align="left" |
+|{{sigfig|1454|3}}
+|{{sigfig|1187|3}}
+|{{sigfig|1028|3}}
+|{{sigfig|919|3}}
+|{{sigfig|839|3}}
+|{{sigfig|777|2}}
+|{{sigfig|727|2}}
+|{{sigfig|685|2}}
+|{{sigfig|650|2}}
+|-
+!3.40–3.49
+| align="left" |
+|{{sigfig|1388|3}}
+|{{sigfig|1134|3}}
+|{{sigfig|982|2}}
+|{{sigfig|878|2}}
+|{{sigfig|802|2}}
+|{{sigfig|742|2}}
+|{{sigfig|694|2}}
+|{{sigfig|654|2}}
+|{{sigfig|621|2}}
+|-
+!3.50–3.59
+| align="left" |({{mp|2021 DR|15}})
+|{{sigfig|1326|3}}
+|{{sigfig|1083|3}}
+|{{sigfig|938|2}}
+|{{sigfig|839|2}}
+|{{sigfig|765.5|2}}
+|{{sigfig|709|2}}
+|{{sigfig|663|2}}
+|{{sigfig|625.0|2}}
+|{{sigfig|593|2}}
+|-
+!3.60–3.69
+| align="left" |<sup>§</sup>{{mpl|2021 DR|15}} (H = 3.61 ± 0.15),<ref name="jpldata-2021-DR152" />
+TESS TNO-2 (''Hv'' = 3.6 ± 0.24){{efn|The object currently has no [[provisional designation]]<ref name="Han2026"/>}}<ref name="Han20262" />
+|{{sigfig|1266|3}}
+|{{sigfig|1034|3}}
+|{{sigfig|895|2}}
+|{{sigfig|801|2}}
+|{{sigfig|731|2}}
+|{{sigfig|677|2}}
+|{{sigfig|633|2}}
+|{{sigfig|597|2}}
+|{{sigfig|566|2}}
+|-
+!3.70–3.79
+| align="left" |<sup>§</sup>{{mpl|2017 OF|201}} (H = 3.72 ± 0.09)<ref name="Cheng20252">{{cite journal |last1=Cheng |first1=Sihao |last2=Li |first2=Jiaxuan |last3=Yang |first3=Eritas |date=2026-02-03 |title=Discovery of a dwarf planet candidate in an extremely wide orbit: {{mp|2017 OF|201}} |journal=The Astrophysical Journal Letters |volume=998 |issue=1 |page=L6 |arxiv=2505.15806 |bibcode=2026ApJ...998L...6C |doi=10.3847/2041-8213/ae3a75 |doi-access=free}}</ref>
+|{{sigfig|1209|3}}
+|{{sigfig|987|2}}
+|{{sigfig|855|2}}
+|{{sigfig|765|2}}
+|{{sigfig|698|2}}
+|{{sigfig|646|2}}
+|{{sigfig|605|2}}
+|{{sigfig|570|2}}
+|{{sigfig|541|2}}
+|-
+!3.80–3.89
+| align="left" |<sup>§</sup>{{mpl-|589683|2010 RF|43}}, {{mpl-|523794|2015 RR|245}}(Leonardo), <sup>§</sup>{{mpl-|574372|2010 JO|179}}, <sup>§</sup>{{mpl-|523692|2014 EZ|51}} (>&nbsp;575&nbsp;km)
+|{{sigfig|1155|3}}
+|{{sigfig|943|2}}
+|{{sigfig|817|2}}
+|{{sigfig|730|2}}
+|{{sigfig|667|2}}
+|{{sigfig|617|2}}
+|{{sigfig|577|2}}
+|{{sigfig|544|2}}
+|{{sigfig|516|2}}
+|-
+!3.90–3.99
+| align="left" |<sup>§</sup>{{mpl|2018 VG|18}} ("Farout"); H = 3.94 ± 0.52),<ref name="jpldata-2018-VG182" /> {{mpl|2026 EE|138}} (H = 3.95 ± 0.22)<ref name="jpldata-2026-EE1382" />
+|{{sigfig|1103|3}}
+|{{sigfig|900|2}}
+|{{sigfig|780|2}}
+|{{sigfig|697|2}}
+|{{sigfig|637|2}}
+|{{sigfig|589|2}}
+|{{sigfig|551|2}}
+|{{sigfig|520|2}}
+|{{sigfig|493|2}}
+|-
+!4.00–4.09
+| align="left" |{{mpl|2010 KZ|39}}, <sup>§</sup>{{mpl|2012 VP|113}} ("Biden"), <sup>§</sup>{{mpl|2021 LL|37}} (H = 4.09 ± 0.31)<ref name="jpldata-2021-LL372" />
+|{{sigfig|1053|3}}
+|{{sigfig|860|2}}
+|{{sigfig|745|2}}
+|{{sigfig|666|2}}
+|{{sigfig|608|2}}
+|{{sigfig|563|2}}
+|{{sigfig|527|2}}
+|{{sigfig|496|2}}
+|{{sigfig|471|2}}
+|-
+!4.10–4.19
+| align="left" |<sup>§</sup>{{mpl-|674118|2015 KH|162}}, {{mpl|2020 MK|53}} (lost; H = 4.12 ± 0.35)<ref name="jpldata-2020-MK532" />
+|{{sigfig|1006|3}}
+|{{sigfig|821|2}}
+|{{sigfig|711|2}}
+|{{sigfig|636|2}}
+|{{sigfig|581|2}}
+|{{sigfig|538|2}}
+|{{sigfig|503|2}}
+|{{sigfig|474|2}}
+|{{sigfig|450|2}}
+|-
+!4.20–4.29
+| align="left" |{{mpl-|528381|2008 ST|291}}, {{mpl|2018 AG|37}} ("FarFarOut"; H = 4.22 ± 0.1),<ref name="jpldata-2018-AG372" /> <sup>§</sup>{{mpl-|523671|2013 FZ|27}}, {{mpl-|523639|2010 RE|64}}
+|{{sigfig|960|2}}
+|{{sigfig|784|2}}
+|{{sigfig|679|2}}
+|{{sigfig|607|2}}
+|{{sigfig|555|2}}
+|{{sigfig|513|2}}
+|{{sigfig|480|2}}
+|{{sigfig|453|2}}
+|{{sigfig|430|2}}
+|-
+!4.30–4.39
+| align="left" |<sup>§</sup>{{mpl-|523759|2014 WK|509}}, <sup>§</sup>[[768325 Geyagugv|Geyagugv]], <sup>§</sup>{{mpl-|678191|2017 OF|69}}, <sup>§</sup>{{mpl-|543354|2014 AN|55}}, <sup>§</sup>{{mpl|2017 FO|161}}, {{mpl|2016 NY|210}} (H = 4.38 ± 0.74)<ref name="jpldata-2016-NY2102" />
+|{{sigfig|917|2}}
+|{{sigfig|749|2}}
+|{{sigfig|649|2}}
+|{{sigfig|580|2}}
+|{{sigfig|530|2}}
+|{{sigfig|490|2}}
+|{{sigfig|459|2}}
+|{{sigfig|432|2}}
+|{{sigfig|410|2}}
+|-
+!4.40–4.49
+| align="left" |{{mpl|2025 NE|552}} (H = 4.41 ± 0.22),<ref name="jpldata-2025-NE5522" /> <sup>§</sup>{{mpl-|880665|2014 WP|509}}, {{mpl|2026 GC|24}}, <sup>§</sup>{{mpl-|482824|2013 XC|26}}, {{mpl-|278361|2007 JJ|43}}, {{mpl|2014 YA|50}}
+|{{sigfig|876|2}}
+|{{sigfig|715|2}}
+|{{sigfig|619|2}}
+|{{sigfig|554|2}}
+|{{sigfig|506|2}}
+|{{sigfig|468|2}}
+|{{sigfig|438|2}}
+|{{sigfig|413|2}}
+|{{sigfig|392|2}}
+|-
+!4.50–4.59
+| align="left" |<sup>§</sup>{{mpl|2010 FX|86}}, {{mpl-|499514|2010 OO|127}}, {{mpl|2025 MT|387}},<ref name="jpldata-2025-MT3872" /> {{mpl|2026 BS|14}}<ref name="jpldata-2026-BS142" />
+|{{sigfig|837|2}}
+|{{sigfig|683|2}}
+|{{sigfig|592|2}}
+|{{sigfig|529|2}}
+|{{sigfig|483|2}}
+|{{sigfig|447|2}}
+|{{sigfig|418|2}}
+|{{sigfig|394|2}}
+|{{sigfig|374|2}}
+|-
+!4.60–4.69
+| align="left" |{{mpl-|470443|2007 XV|50}}, {{mpl|2006 QH|181}}, {{mpl|2025 MZ|348}} (H = 4.64 ± 0.17),<ref name="jpldata-2025-MZ3482" /> {{mpl-|556416|2014 OE|394}}, {{mpl-|119979|2002 WC|19}}, <sup>§</sup>{{mpl-|556004|2014 HA|200}}, <sup>§</sup>{{mpl|2014 US|277}}, <sup>§</sup>{{mpl-|523635|2010 DN|93}}
+|{{sigfig|799|2}}
+|{{sigfig|652|2}}
+|{{sigfig|565|2}}
+|{{sigfig|505|2}}
+|{{sigfig|461|2}}
+|{{sigfig|427|2}}
+|{{sigfig|399|2}}
+|{{sigfig|377|2}}
+|{{sigfig|357|2}}
+|-
+!4.70–4.79
+| align="left" |<sup>§</sup>{{mpl-|523681|2014 BV|64}}, {{mpl|2014 FC|69}}, <sup>§</sup>{{mpl-|559182|2015 BZ|518}}, {{mpl-|690420|2014 FC|72}}, {{mpl|2020 FY|30}} (H = 4.71 ± 0.16),<ref name="jpldata-2020-FY302" /> <sup>§</sup>{{mpl-|523750|2014 US|224}}, <sup>§</sup>{{mpl-|495603|2015 AM|281}}, {{mpl-|523645|2010 VK|201}}, <sup>§</sup>{{mpl-|523742|2014 TZ|85}}, {{mpl|2025 EA|16}} (H = 4.71 ± 0.51),<ref name="jpldata-2025-EA162" /> "TESS TNO-7"{{efn|The object currently has no [[provisional designation]]<ref name="Han2026"/>}}<ref name="Han20262" />
+|{{sigfig|763|2}}
+|{{sigfig|623|2}}
+|{{sigfig|539|2}}
+|{{sigfig|483|2}}
+|{{sigfig|440|2}}
+|{{sigfig|408|2}}
+|{{sigfig|381|2}}
+|{{sigfig|360|2}}
+|{{sigfig|341|2}}
+|-
+!4.80–4.89
+| align="left" |<sup>§</sup>{{mpl-|668381|2011 WJ|157}}, <sup>§</sup>{{mpl-|470308|2007 JH|43}}, <sup>§</sup>{{mpl-|470599|2008 OG|19}}, {{mpl|2026 HZ|22}}, {{mpl-|523693|2014 FT|71}}, {{mpl-|26181|1996 GQ|21}}, "TESS TNO-10"{{efn|The object currently has no [[provisional designation]]<ref name="Han2026"/>}}
+|{{sigfig|729|2}}
+|{{sigfig|595|2}}
+|{{sigfig|515|2}}
+|{{sigfig|461|2}}
+|{{sigfig|421|2}}
+|{{sigfig|389|2}}
+|{{sigfig|364|2}}
+|{{sigfig|343|2}}
+|{{sigfig|326|2}}
+|-
+!4.90–4.99
+| align="left" |{{mpl|2011 HP|83}}, {{mpl|2013 FS|28}}, <sup>§</sup>{{mpl-|472271|2014 UM|33}}, <sup>§</sup>{{mpl-|523752|2014 VU|37}}, {{mpl-|620074|2013 AT|183}}, {{mpl-|555632|2014 BZ|57}}, <sup>§</sup>{{mpl-|556068|2014 JR|80}}, <sup>§</sup>{{mpl-|721572|2003 UA|414}}, <sup>§</sup>{{mpl-|523653|2011 OA|60}}, {{mpl|2026 EK|137}}, <sup>§</sup>{{mpl|2013 SF|106}} (H = 4.96 ± 0.27)<ref name="jpldata-2013-SF1062" /> "TESS TNO-4"{{efn|The object currently has no [[provisional designation]]<ref name="Han2026"/>}}<ref name="Han20262" />,"TESS TNO-8"{{efn|The object currently has no [[provisional designation]]<ref name="Han2026"/>}}
+|{{sigfig|696|2}}
+|{{sigfig|568|2}}
+|{{sigfig|492|2}}
+|{{sigfig|440|2}}
+|{{sigfig|402|2}}
+|{{sigfig|372|2}}
+|{{sigfig|348|2}}
+|{{sigfig|328|2}}
+|{{sigfig|311|2}}
+|}
+<references group="lower-alpha" responsive="1"></references>
+<sup>§</sup> This object is scheduled for imaging with the Hubble Space Telescope in 2026, which may determine if it has a moon or moons, which if found could enable a measurement of its mass.<ref name="HST-180102" />
+
+=== Candidates in the inner Solar System ===
+The largest body in the outer asteroid belt, [[10 Hygiea]], is close to an equilibrium shape. This may be the result of a disruptive impact and the subsequent re-aggregation of most of its fragments. The research team that produced the high-resolution images that discerned Hygiea to be "nearly as spherical as Ceres" speculated that this "open[s] up the possibility for this object to be reclassified as a dwarf planet."<ref name="Vernazza20192" />
+
+== See also ==
+
+* [[Lists of astronomical objects]]
+* [[List of trans-Neptunian objects]]
+* [[List of Solar System objects by size]]
+* [[List of gravitationally rounded objects of the Solar System]]
+* [[List of former planets]]
+* [[Planetary-mass moon]]
+
+== References ==
+<references responsive="1"></references>
+
+== External links ==
+
+* NASA JPL Small-Body Database Search Engine
+* TNOs are cool public database, incl. diameters and albedos measured by Herschel and Spitzer to date, Herschel OT KP "TNOs are Cool: A Survey of the Transneptunian Region"
+* How many dwarf planets are there in the outer solar system? (updates daily) (Mike Brown)
+* Details on the dwarf planet size calculations (Mike Brown)
+* Which are the Dwarfs in the Solar System? Tancredi, G.; Favre, S. ''Icarus'', Volume 195, Issue 2, p.&nbsp;851–862.
+{{Dwarf planets}}{{Trans-Neptunian objects}}{{Solar System}}
+
+[[Wikipedia:Contents/Portals|Portals]]:
+
+* [[File:He1523a.jpg|link=File:He1523a.jpg|alt=icon|class=noviewer|19x19px]] [[Portal:Stars|Stars]]
+* [[https://en.wikipedia.org/wiki/File:RocketSunIcon.svg|link=|alt=|class=noviewer|19x19px]] [[Portal:Spaceflight|Spaceflight]]
+* [[File:Earth-moon.jpg|link=|alt=|class=noviewer|21x21px]] [[Portal:Outer space|Outer space]]
+* [[File:Nuvola apps kalzium.svg|link=File:Nuvola apps kalzium.svg|alt=icon|class=noviewer|19x19px]] [[Portal:Science|Science]]
+
+[[Help:Category|Categories]]:
+
+* [[:Category:Possible dwarf planets|Possible dwarf planets]]
+* [[:Category:Lists of minor planets|Lists of minor planets]]
+* [[:Category:Lists of trans-Neptunian objects|Lists of trans-Neptunian objects]]
+* [[:Category:Solar System|Solar System]]
+{{reflist}}

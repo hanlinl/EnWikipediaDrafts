@@ -1,0 +1,146 @@
+{{AfC submission|d|ai|u=Fabianleonaressi|ns=118|decliner=Quid Est Squid|declinets=20261105195856|ts=20261104174254}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Using a LLM to change article wording is not permitted by Wikipedia policy. Please entirely rewrite any LLM-generated text in your own words. [[User:Quid Est Squid|Quid Est Squid]] ([[User talk:Quid Est Squid|talk]]) 19:58, 5 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT as an editorial and research-assistance tool to help organize the article, improve its wording and formatting, and identify potentially relevant bibliographic references. I independently reviewed the available source material, including the ETH Zurich thesis record and the Institute for Advanced Study profile. The article is based on cited sources, not on AI-generated factual claims. Some bibliographic details and biographical information remain subject to verification.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Fabianleonaressi|Fabianleonaressi]] ([[User talk:Fabianleonaressi|talk]]) 17:42, 4 November 2026 (UTC)}}
+
+----
+
+{{Short description|Swiss mathematician and topologist}}
+{{Draft topics|biography|stem}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''Armand Wyler''' (born 25 October 1939 in Endingen, Canton of Aargau, Switzerland) is a Swiss mathematician known for his work on geometric structures associated with symmetry groups in mathematical physics and for a geometric formula proposed in 1969 for the [[fine-structure constant]].
+
+His research covered algebraic topology, manifold theory, transformation groups, and symmetric spaces. The formula associated with his name, known as '''Wyler's formula''', attracted scientific attention because of its numerical proximity to the experimentally measured value of the fine-structure constant, although it has not been established as a rigorous physical derivation.<ref name="Adler1972">{{cite report |last=Adler |first=Stephen L. |title=Theories of the Fine Structure Constant α |publisher=Fermilab |id=Fermilab-PUB-72/059-T |year=1972 |url=https://lss.fnal.gov/archive/1972/pub/Pub-72-059-T.pdf}}</ref>
+
+== Biography and education ==
+
+Wyler was born on 25 October 1939 in Endingen, in the Canton of Aargau, Switzerland. This information is recorded in the title page of his doctoral dissertation, preserved in the ETH Zurich archives.<ref name="ETH1967">{{cite web |title=Sur certaines singularités d'applications de variétés topologiques |publisher=ETH Zurich Research Collection |year=1967 |url=https://www.research-collection.ethz.ch/entities/publication/edb75446-d803-468f-a765-974abe6fb4cb |access-date=4 November 2026}}</ref>
+
+He studied mathematics at the Swiss Federal Institute of Technology Zurich (ETH Zurich), where he completed his doctoral research in 1967. His dissertation, numbered 3818, was entitled ''Sur certaines singularités d'applications de variétés topologiques'' (On Certain Singularities of Mappings of Topological Manifolds).
+
+The dissertation was accepted on the recommendation of [[Heinz Hopf]] as principal examiner and [[Beno Eckmann]] as co-examiner. It was published in Basel by Birkhäuser in 1967.<ref name="ETH1967"/>
+
+The Institute for Advanced Study's institutional profile lists Wyler's Ph.D. degree as dating from 1966, whereas the ETH archival record identifies the dissertation with the year 1967.<ref name="IAS">{{cite web |title=Armand Wyler |date=9 December 2019 |publisher=Institute for Advanced Study |url=https://www.ias.edu/scholars/armand-wyler |access-date=4 November 2026}}</ref>
+
+== Mathematical research ==
+
+=== Topology of manifolds ===
+
+In his 1967 dissertation, Wyler studied continuous mappings of the form
+
+:<math>f:X^m\longrightarrow Y^n</math>
+
+between compact, orientable topological manifolds without boundary.
+
+He introduced the concept of an algebraically essential mapping, defined through the surjectivity of the induced homomorphism in homology:
+
+:<math>f_*:H_n(X^m;R)\longrightarrow H_n(Y^n;R).</math>
+
+A central result concerns the relationship between the cohomology of a closed subset of the codomain and the cohomology of its inverse image. To establish this result, Wyler employed Alexander–Lefschetz duality in the formulation developed by [[Albrecht Dold]].
+
+The theorem establishes the surjectivity of an appropriate inverse homomorphism in Čech cohomology, with a dimensional shift determined by the difference between the dimensions of the manifolds.
+
+=== Injective points and homotopy groups ===
+
+The second part of the dissertation examines injective points of continuous mappings between manifolds.
+
+A point in the codomain is defined as injective when its inverse image consists of exactly one point.
+
+Wyler associated such points with homotopy classes belonging to homotopy groups of spheres and studied their relationship with suspension homomorphisms. His treatment established connections with results by [[Hans Freudenthal]] and employed Pontryagin's factorization to obtain specific results concerning mappings between spheres.
+
+These investigations place Wyler's early mathematical work within algebraic topology and homotopy theory.<ref name="ETH1967"/>
+
+== Symmetric spaces and the fine-structure constant ==
+
+In 1969, Wyler published the paper ''L'espace symétrique du groupe des équations de Maxwell'' in ''[[Comptes rendus de l'Académie des sciences]]'', volume 269, pages A743–A745.<ref name="Wyler1969">{{cite journal |last=Wyler |first=Armand |title=L'espace symétrique du groupe des équations de Maxwell |journal=Comptes rendus de l'Académie des sciences |volume=269 |pages=A743–A745 |year=1969}}</ref>
+
+The work concerned the symmetric-space structure associated with the group of Maxwell's equations and became associated with a geometrical approach to the fine-structure constant.
+
+The fine-structure constant, denoted by <math>\alpha</math>, is a dimensionless physical constant characterizing the strength of the electromagnetic interaction.
+
+The expression commonly associated with Wyler is
+
+:<math>\alpha_W=\frac{9}{8\pi^4}\left(\frac{\pi^5}{2^4\cdot5!}\right)^{1/4}.</math>
+
+Its reciprocal is approximately
+
+:<math>\alpha_W^{-1}\approx137.0360824.</math>
+
+The construction has been associated with volumes of bounded symmetric domains and other geometrical spaces related to transformation groups. Its interpretation involves geometrical measures associated with spheres and complex symmetric domains.
+
+The numerical proximity of the expression to the experimentally measured fine-structure constant attracted attention among mathematicians and physicists.
+
+== Scientific debate ==
+
+Wyler's formula became the subject of discussion in the scientific literature of the early 1970s.
+
+In 1971, Baldwin Robertson published ''Wyler's Expression for the Fine-Structure Constant α'' in ''[[Physical Review Letters]]''.<ref name="Robertson1971">{{cite journal |last=Robertson |first=Baldwin |title=Wyler's Expression for the Fine-Structure Constant α |journal=Physical Review Letters |volume=27 |issue=22 |pages=1545–1547 |year=1971 |doi=10.1103/PhysRevLett.27.1545 |bibcode=1971PhRvL..27.1545R }}</ref>
+
+Robertson questioned the geometrical normalization used in the construction, arguing that the agreement with the experimental value depended on a choice of radius whose justification required further examination.
+
+In 1972, Robert Gilmore published ''Scaling of Wyler's Expression for α'', in which he addressed the scaling objection through the group-theoretical interpretation of the bounded domain and its relationship to coset representatives.<ref name="Gilmore1972">{{cite journal |last=Gilmore |first=Robert |title=Scaling of Wyler's Expression for α |journal=Physical Review Letters |volume=28 |issue=7 |pages=462–464 |year=1972 |doi=10.1103/PhysRevLett.28.462 |bibcode=1972PhRvL..28..462G }}</ref>
+
+Stephen L. Adler also examined Wyler's proposal in his 1972 report ''Theories of the Fine Structure Constant α''.<ref name="Adler1972"/> Adler questioned whether the numerical agreement represented a genuine physical relationship or a coincidence, emphasizing the need for a complete physical theory underlying the expression.
+
+The debate highlighted the distinction between constructing a mathematical expression that approximates an experimentally measured constant and demonstrating a physical mechanism that determines its value.
+
+Wyler's formula has not become an accepted derivation of the fine-structure constant within established quantum electrodynamics.
+
+== Institute for Advanced Study ==
+
+According to the institutional profile of the [[Institute for Advanced Study]] (IAS) in Princeton, New Jersey, Wyler was a member of its School of Natural Sciences from September 1971 to June 1972.<ref name="IAS"/>
+
+His membership at the Institute places his research within the international mathematical and theoretical physics community of the early 1970s.
+
+== Selected publications ==
+
+* Wyler, Armand (1967). ''Sur certaines singularités d'applications de variétés topologiques''. Doctoral dissertation, ETH Zurich, no. 3818. Birkhäuser, Basel.
+* Wyler, Armand (1969). ''L'espace symétrique du groupe des équations de Maxwell''. ''Comptes rendus de l'Académie des sciences'', 269, A743–A745.
+* Wyler, Armand (1971). ''Les groupes des potentiels de Coulomb et de Yukawa''. ''Comptes rendus de l'Académie des sciences'', 272, 186–188.
+
+== References ==
+
+=== Wyler's mathematical publications ===
+
+{{cite journal |last=Wyler |first=Armand |title=Sur certaines singularités d'applications de variétés topologiques |journal=Commentarii Mathematici Helvetici |volume=42 |pages=28–48 |year=1967 |doi=10.5169/seals- |doi-broken-date=5 November 2026 }} <!-- Verify DOI before publication; ETH thesis record is the safer link. -->
+
+{{cite thesis |title=Sur certaines singularités d'applications de variétés topologiques |author=Armand Wyler |publisher=ETH Zurich Research Collection |year=1967 |url=https://www.research-collection.ethz.ch/entities/publication/edb75446-d803-468f-a765-974abe6fb4cb |doi=10.3929/ethz-a-000087556 |hdl=20.500.11850/131402 |access-date=4 November 2026}}
+
+{{cite journal |last=Wyler |first=Armand |title=L'espace symétrique du groupe des équations de Maxwell |journal=Comptes rendus de l'Académie des sciences, Série A-B |volume=269 |pages=A743–A745 |year=1969}}
+
+{{cite journal |last=Wyler |first=Armand |title=Les groupes des potentiels de Coulomb et de Yukawa |journal=Comptes rendus de l'Académie des sciences, Série A |volume=271 |pages=186–188 |year=1971}}
+
+=== Studies and discussion of Wyler's formula ===
+
+{{cite journal |last=Lubkin |first=Gloria B. |title=A Mathematician's Version of the Fine-Structure Constant |journal=Physics Today |volume=24 |issue=8 |pages=17–19 |year=1971 |doi=10.1063/1.3022875 |bibcode=1971PhT....24U..17L }}
+
+{{cite journal |last=Robertson |first=Baldwin |title=Wyler's Expression for the Fine-Structure Constant α |journal=Physical Review Letters |volume=27 |issue=22 |pages=1545–1547 |year=1971 |doi=10.1103/PhysRevLett.27.1545 |bibcode=1971PhRvL..27.1545R }}
+
+{{cite journal |last=Schwartz |first=Herman M. |title=On Wyler's Derivation of the Fine-Structure Constant |journal=Lettere al Nuovo Cimento |volume=2 |issue=24 |pages=1259–1260 |year=1971 |doi=10.1007/BF02770165}}
+
+{{cite journal |last=Gilmore |first=Robert |title=Scaling of Wyler's Expression for α |journal=Physical Review Letters |volume=28 |issue=7 |pages=462–464 |year=1972 |doi=10.1103/PhysRevLett.28.462 |bibcode=1972PhRvL..28..462G }}
+
+{{cite report |last=Adler |first=Stephen L. |title=Theories of the Fine Structure Constant α |institution=Fermilab |number=FERMILAB-PUB-72/059-T |year=1972 |url=https://lss.fnal.gov/archive/1972/pub/Pub-72-059-T.pdf}}
+
+{{cite journal |last=Kragh |first=Helge |title=Magic Number: A Partial History of the Fine-Structure Constant |journal=Archive for History of Exact Sciences |volume=57 |pages=395–431 |year=2003 |issue=5 |doi=10.1007/s00407-002-0065-7 }}
+
+=== Institutional biography ===
+
+{{cite web |title=Armand Wyler |date=9 December 2019 |publisher=Institute for Advanced Study |url=https://www.ias.edu/scholars/armand-wyler |access-date=4 November 2026}}
+
+{{cite web |title=Sur certaines singularités d'applications de variétés topologiques |publisher=ETH Zurich Research Collection |url=https://www.research-collection.ethz.ch/entities/publication/edb75446-d803-468f-a765-974abe6fb4cb |access-date=4 November 2026}}
+
+== External links ==
+
+* [https://www.research-collection.ethz.ch/entities/publication/edb75446-d803-468f-a765-974abe6fb4cb ETH Zurich Research Collection – Armand Wyler's doctoral dissertation (1967)]
+* [https://www.ias.edu/scholars/armand-wyler Institute for Advanced Study – Armand Wyler]
+* [https://doi.org/10.1103/PhysRevLett.27.1545 Robertson (1971), ''Physical Review Letters'']
+* [https://doi.org/10.1103/PhysRevLett.28.462 Gilmore (1972), ''Physical Review Letters'']
+
+[[:Category:Swiss mathematicians]]
+[[:Category:20th-century mathematicians]]
+[[:Category:Topologists]]

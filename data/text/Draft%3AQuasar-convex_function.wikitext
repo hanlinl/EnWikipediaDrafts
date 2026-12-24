@@ -1,0 +1,306 @@
+{{AfC submission|d|e|u=Optimizationonline|ns=118|decliner=Sulfurboy|declinets=20261119200055|reject=yes|ts=20261119195854}} <!-- Do not remove this line! -->
+{{AfC submission|d|nn|u=Optimizationonline|ns=118|decliner=Sulfurboy|declinets=20261119195101|small=yes|ts=20261119194927}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Optimizationonline|ns=118|decliner=Awesomecat|declinets=20261119193558|small=yes|ts=20261119192135}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Using an LLM to write a submission comment after being told to stop using LLMs shows you have no interest in following our policies. This draft will not considered further. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 20:00, 19 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiThank you for reviewing my submission, *Quasar-convex function*.
+
+I understand the concerns regarding notability and AI-generated content, and I will address the latter before resubmitting.
+
+I believe quasar-convexity is a mathematical topic worth considering for a standalone Wikipedia article. It has been studied in optimization research since at least 2020, with subsequent work on accelerated optimization, stochastic optimization, and related mathematical properties.
+
+The survey *The Convexity Zoo: A Taxonomy of Function Classes in Optimization* (2026), DOI: 10.1080/02331934.2026.2672525, provides substantial coverage of this class of functions. Other published research discusses its mathematical relationships and applications.
+
+I recognize that original research articles do not necessarily establish Wikipedia notability. Could you advise whether this survey and other independent discussions may provide sufficient secondary coverage, or whether the topic would be better included as a section of an existing mathematics article?
+
+Thank you for your guidance.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Optimizationonline|Optimizationonline]] ([[User talk:Optimizationonline|talk]]) 19:58, 19 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Thank you for reviewing my draft. I confirm that ChatGPT was used to generate the original article prose, assist with the mathematical formatting, and prepare references. I understand that this is not permitted for article writing under Wikipedia's guidelines. I will remove the AI-generated prose and independently write the article from reliable academic sources before resubmitting. I apologize for the inaccurate AI-use disclosure in my original submission.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Optimizationonline|Optimizationonline]] ([[User talk:Optimizationonline|talk]]) 19:49, 19 November 2026 (UTC)}}
+
+{{AfC comment|1=I noticed that you didn’t comment on whether AI was used in the creation of this article. It also looks AI generated; please correct me if I’m wrong. [[User:Awesomecat|<span style="color: #118f63">Awesomecat</span>]] ([[User talk:Awesomecat713|<span style="color: #923">✉</span>]] / [[Special:Contributions/Awesomecat|<span style="color:#25a">✎</span>]]) 19:35, 19 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Choose Mathematics if it's available; WikiProject tags are optional.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Optimizationonline|Optimizationonline]] ([[User talk:Optimizationonline|talk]]) 19:21, 19 November 2026 (UTC)}}
+
+----
+
+{{Short description|Generalization of convexity}}
+{{Draft topics|computing|mathematics}}
+{{AfC topic|stem}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''Quasar-convexity''' is a concept in [[mathematical optimization]] that generalizes [[convex function|convexity]] and star-convexity. It describes functions that may not be convex but satisfy a geometric inequality relative to a global minimizer. This property is used to analyze the convergence of optimization algorithms for certain classes of nonconvex problems.<ref name="Khademi2026">{{cite journal
+|last=Khademi
+|first=Abbas
+|title=The convexity zoo: a taxonomy of function classes in optimization
+|journal=Optimization
+|year=2026
+|pages=4215–4266
+|doi=10.1080/02331934.2026.2672525
+|url=https://optimization-online.org/wp-content/uploads/2026/01/The_Convexity_Zoo_OR2.pdf
+}}</ref>
+
+The terminology ''quasar-convexity'' was introduced by Hinder, Sidford and Sohoni in 2020. Related conditions had previously been investigated under the name ''weak quasi-convexity''. Quasar-convexity is distinct from classical [[quasiconvex function|quasiconvexity]].<ref name="Hinder2020">{{cite conference
+|last1=Hinder
+|first1=Oliver
+|last2=Sidford
+|first2=Aaron
+|last3=Sohoni
+|first3=Nimit
+|title=Near-Optimal Methods for Minimizing Star-Convex Functions and Beyond
+|book-title=Proceedings of the Thirty Third Conference on Learning Theory
+|series=Proceedings of Machine Learning Research
+|volume=125
+|pages=1894–1938
+|year=2020
+|url=https://proceedings.mlr.press/v125/hinder20a.html
+}}</ref>
+
+== Mathematical definition ==
+
+Let <math>X\subseteq\mathbb{R}^n</math> be a convex set and let <math>f:X\rightarrow\mathbb{R}</math> be a real-valued function with a global minimizer <math>x^*\in X</math>.
+
+For a parameter <math>\gamma\in(0,1]</math>, the function is called '''<math>\gamma</math>-quasar-convex''' with respect to <math>x^*</math> if
+
+:<math>
+f(\lambda x^*+(1-\lambda)x)
+\leq
+\gamma\lambda f(x^*)+
+(1-\gamma\lambda)f(x)
+</math>
+
+for every <math>x\in X</math> and <math>\lambda\in[0,1]</math>.
+
+The parameter <math>\gamma</math> determines the strength of the quasar-convexity condition. When <math>\gamma=1</math>, the definition coincides with star-convexity relative to the chosen global minimizer. Smaller positive values permit a weaker inequality.<ref name="Khademi2026"/>
+
+== Relationship to convexity ==
+
+Quasar-convexity generalizes several geometric properties associated with convex functions.
+
+Every convex function attaining its global minimum is star-convex with respect to a global minimizer. A star-convex function is also <math>1</math>-quasar-convex.
+
+The relationship can be expressed as
+
+:<math>
+\text{Convexity}
+\Longrightarrow
+\text{Star-convexity}
+\Longrightarrow
+\gamma\text{-quasar-convexity}.
+</math>
+
+For a fixed global minimizer, if a function is <math>\gamma_1</math>-quasar-convex for some <math>\gamma_1\in(0,1]</math>, then it is also <math>\gamma_2</math>-quasar-convex whenever
+
+:<math>
+0<\gamma_2\leq\gamma_1\leq1.
+</math>
+
+Consequently, smaller values of the parameter correspond to weaker structural requirements.
+
+Unlike ordinary convexity, quasar-convexity does not require the convexity inequality to hold between every pair of points in the domain. Instead, the defining inequality involves a global minimizer.<ref name="Khademi2026"/>
+
+== First-order characterization ==
+
+For continuously differentiable functions, quasar-convexity has an equivalent first-order characterization.
+
+Let <math>f:X\rightarrow\mathbb{R}</math> be continuously differentiable on a convex domain <math>X</math>.
+
+The function is <math>\gamma</math>-quasar-convex with respect to a global minimizer <math>x^*</math> if and only if
+
+:<math>
+f(x)-f(x^*)
+\leq
+\frac{1}{\gamma}
+\left\langle
+\nabla f(x),x-x^*
+\right\rangle
+</math>
+
+for all <math>x\in X</math>.
+
+Here, <math>\nabla f(x)</math> denotes the [[gradient]] of the function at <math>x</math>, and <math>\langle\cdot,\cdot\rangle</math> denotes the Euclidean inner product.
+
+This inequality relates the difference in objective values to the gradient and the direction toward a global minimizer. It is particularly useful in the mathematical analysis of gradient-based optimization methods.<ref name="Khademi2026"/>
+
+== Stationary points and global optimality ==
+
+An important property of differentiable quasar-convex functions is that every first-order stationary point is a global minimizer, under the appropriate domain and differentiability assumptions.
+
+For a convex feasible set <math>X</math>, a stationary point <math>\bar{x}</math> satisfies
+
+:<math>
+\left\langle
+\nabla f(\bar{x}),y-\bar{x}
+\right\rangle
+\geq0
+\qquad
+\text{for all }y\in X.
+</math>
+
+If the function is <math>\gamma</math>-quasar-convex with respect to a global minimizer <math>x^*</math>, this condition implies
+
+:<math>
+f(\bar{x})=f(x^*).
+</math>
+
+Thus, first-order stationary points are globally optimal.
+
+In unconstrained optimization, where <math>X=\mathbb{R}^n</math>, any critical point satisfying
+
+:<math>
+\nabla f(\bar{x})=0
+</math>
+
+is a global minimizer.
+
+This property distinguishes quasar-convex functions from general nonconvex functions, which may possess stationary points that are not globally optimal.<ref name="Khademi2026"/>
+
+== Strong quasar-convexity ==
+
+'''Strong quasar-convexity''' is a strengthened version of quasar-convexity involving an additional positive parameter <math>\mu</math>.
+
+Let <math>\gamma\in(0,1]</math> and <math>\mu>0</math>. A function is called <math>(\mu,\gamma)</math>-strongly quasar-convex with respect to <math>x^*</math> if
+
+:<math>
+\begin{aligned}
+f(\lambda x^*+(1-\lambda)x)
+\leq{}&
+\gamma\lambda f(x^*)+
+(1-\gamma\lambda)f(x)\\
+&-
+\frac{\gamma\mu}{2}
+\lambda
+\left(1-\frac{\lambda}{2-\gamma}\right)
+\|x-x^*\|^2
+\end{aligned}
+</math>
+
+for all <math>x\in X</math> and <math>\lambda\in[0,1]</math>.
+
+For continuously differentiable functions, strong quasar-convexity is equivalently characterized by
+
+:<math>
+f(x)-f(x^*)
+\leq
+\frac{1}{\gamma}
+\left\langle
+\nabla f(x),x-x^*
+\right\rangle
+-
+\frac{\mu}{2}\|x-x^*\|^2.
+</math>
+
+Strong quasar-convexity implies uniqueness of the global minimizer under the stated assumptions.
+
+When <math>\gamma=1</math>, the condition reduces to strong star-convexity.<ref name="Khademi2026"/>
+
+== Projected quasar-convexity ==
+
+'''Projected quasar-convexity''' is a related concept in which the reference point depends on the current point through projection onto the set of global minimizers.
+
+Let the set of global minimizers be
+
+:<math>
+X^*=\operatorname{argmin}_{x\in X}f(x),
+</math>
+
+and define the minimum objective value by
+
+:<math>
+f^*=\min_{x\in X}f(x).
+</math>
+
+For a continuously differentiable function with a nonempty minimizer set, projected <math>\gamma</math>-quasar-convexity requires
+
+:<math>
+f(x)-f^*
+\leq
+\frac{1}{\gamma}
+\left\langle
+\nabla f(x),x-x^\pi
+\right\rangle,
+</math>
+
+where
+
+:<math>
+x^\pi=\Pi_{X^*}(x)
+</math>
+
+denotes a Euclidean projection of <math>x</math> onto the set of global minimizers.
+
+This formulation differs from ordinary quasar-convexity because the reference point is selected from the minimizer set separately for each point.
+
+Projected quasar-convexity is studied in connection with constrained and stochastic optimization problems.<ref name="Khademi2026"/>
+
+== Geometric and closure properties ==
+
+Quasar-convex functions possess several geometric and algebraic properties that distinguish them from arbitrary nonconvex functions.
+
+=== Structure of the minimizer set ===
+
+Under the assumptions of differentiability and quasar-convexity, the set of global minimizers has a star-shaped structure.
+
+This provides geometric information about the collection of optimal solutions.<ref name="Khademi2026"/>
+
+=== Nonnegative weighted sums ===
+
+Suppose that functions <math>f_1,\ldots,f_k</math> are <math>\gamma</math>-quasar-convex with respect to a common global minimizer.
+
+For nonnegative coefficients <math>\alpha_1,\ldots,\alpha_k</math>, the function
+
+:<math>
+f(x)=\sum_{i=1}^{k}\alpha_i f_i(x)
+</math>
+
+is also <math>\gamma</math>-quasar-convex with respect to that common minimizer.
+
+The common-minimizer assumption is essential for this closure property.<ref name="Khademi2026"/>
+
+== Applications in optimization ==
+
+Quasar-convexity is used in the analysis of optimization algorithms for functions possessing structured nonconvexity.
+
+=== First-order optimization methods ===
+
+Hinder, Sidford and Sohoni investigated algorithms for minimizing smooth star-convex and quasar-convex functions. Their work established accelerated methods and complexity guarantees for these function classes.<ref name="Hinder2020"/>
+
+=== Stochastic optimization ===
+
+Fu, Xu and Wilson studied accelerated stochastic optimization methods under quasar-convexity. Their work analyzed stochastic algorithms and investigated applications involving learning linear dynamical systems.<ref name="Fu2023">{{cite conference
+|last1=Fu
+|first1=Qiang
+|last2=Xu
+|first2=Dongchu
+|last3=Wilson
+|first3=Ashia Camage
+|title=Accelerated Stochastic Optimization Methods under Quasar-convexity
+|book-title=Proceedings of the 40th International Conference on Machine Learning
+|series=Proceedings of Machine Learning Research
+|volume=202
+|pages=10431–10460
+|year=2023
+|url=https://proceedings.mlr.press/v202/fu23e.html
+}}</ref>
+
+=== Machine learning and system identification ===
+
+Certain optimization objectives arising in machine learning and system identification have been studied using quasar-convexity assumptions.
+
+Examples discussed in the literature include linear dynamical system identification and selected neural network optimization problems.
+
+These applications require problem-specific mathematical assumptions; quasar-convexity does not hold for arbitrary nonconvex machine learning objectives.<ref name="Khademi2026"/>
+
+== See also ==
+
+* [[Convex function]]
+* [[Quasiconvex function]]
+* [[Convex optimization]]
+* [[Nonlinear programming]]
+* [[Gradient descent]]
+* [[Mathematical optimization]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

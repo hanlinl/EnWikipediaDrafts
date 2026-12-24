@@ -1,0 +1,60 @@
+{{AfC submission|d|n|u=Ciip1996|ns=118|decliner=El Banhara|declinets=20261105191033|reject=yes|ts=20261030224442}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Apart from one interview in Latino Herald, the sources are news pages from your own universities, your personal website and a brief local mention from 2017. [[User:El Banhara|El Banhara]] ([[User talk:El Banhara|talk]]) 19:10, 5 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to research publicly available sources, organize the biography, revise article wording, and format Wikipedia references and Wikitext. Some of the draft's wording was generated or revised with AI assistance. I am also the subject of this biography and acknowledge my conflict of interest. I am requesting independent editorial review.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Ciip1996|Ciip1996]] ([[User talk:Ciip1996|talk]]) 22:44, 30 October 2026 (UTC)}}
+
+----
+
+{{Short description|Mexican software engineer}}
+{{Draft topics|biography|north-america|stem}}
+{{AfC topic|blp}}
+
+Software Engineer{{Infobox person
+| name         = Carlos Iván Ibarra Pacheco
+| other_names  = Iván Ibarra Pacheco
+| nationality  = Mexican
+| alma_mater   = [[Universidad De La Salle Bajío]]
+| occupation   = [[Software engineer]]
+| employer     = [[Microsoft]]
+| website      = {{URL|https://ivanpacheco.dev}}
+}}
+
+'''Carlos Iván Ibarra Pacheco''', also known professionally as '''Iván Ibarra Pacheco''', is a Mexican [[software engineer]] from [[León, Guanajuato]]. He joined [[Microsoft]] as a full-time software engineer in the [[Washington (state)|U.S. state of Washington]] in 2026, having completed a graduate-level internship with the company in 2025. Earlier in his studies, he participated in an international scholarship program in South Korea, where his team received an excellence award for a technology project involving waste collection.<ref name="herald">{{cite news |last=Scaramazza |first=Marines |date=28 October 2026 |title=Ingeniero mexicano convirtió más de 200 rechazos en una oportunidad con Microsoft |url=https://latinoherald.com/2026/10/28/ingeniero-mexicano-microsoft-200-rechazos/ |work=Latino Herald |language=es |access-date=30 October 2026}}</ref><ref name="dongseo">{{cite web |date=20 August 2019 |title=The 2019 Global Korea Scholarship for African and Latin American Undergraduate Students Comes to a Successful Close |url=https://uni.dongseo.ac.kr/eng/index.php?CgCode=news&idx=370&mode=view&pCode=dsunews&pg=3 |publisher=Dongseo University |access-date=30 October 2026}}</ref>
+
+== Early life and education ==
+
+Ibarra Pacheco grew up in León, Guanajuato. He studied software and computer systems engineering at [[Universidad De La Salle Bajío]], where he was enrolled in the Faculty of Information Technologies.<ref name="herald"/><ref name="lasalle-selection">{{cite web |date=May 2019 |title=Alumnos de Tecnologías ganan convocatoria de innovación |url=https://www.lasallebajio.edu.mx/noticias/noticia.php?n=2491 |publisher=Universidad De La Salle Bajío |language=es |access-date=30 October 2026}}</ref> According to his professional website, he completed his undergraduate degree in 2020. His studies included an academic exchange at the [[University of Regina]] in [[Saskatchewan]], Canada, during the 2017–2018 academic year.<ref name="personal">{{cite web |title=Ivan Pacheco |url=https://ivanpacheco.dev/ |website=ivanpacheco.dev |access-date=30 October 2026}}</ref><ref name="herald"/>
+
+In June 2017, while studying software engineering, he was one of three developers of ''Tracker me'', a vehicle-location and security-monitoring project presented at a startup demonstration event at the [[Tecnológico de Monterrey]] campus in León. The other team members were Uriel Hernández Delgado and David Alcaraz García. The project was presented to potential investors.<ref name="am">{{cite news |last=López Gómez |first=Omar |date=6 June 2017 |title=Invierten en 'start up' |url=https://www.am.com.mx/news/2017/06/06/invierten-en-start-up-291518.html |work=Periódico AM |language=es |access-date=30 October 2026}}</ref>
+
+Ibarra Pacheco completed the academic coursework for a master's degree in cybersecurity at the [[Monterrey Institute of Technology and Higher Education]] (Tecnológico de Monterrey) in 2026. His graduate education was supported by a combination of institutional funding and educational financing programs in Mexico.<ref name="herald" /> In an October 2026 interview, he described completing the academic terms of the program with the assistance of educational funding in Mexico.<ref name="herald"/>
+
+== Global Korea Scholarship and research projects ==
+
+In 2019, Ibarra Pacheco and fellow La Salle student Gonzalo Aldana Chávez were selected for a summer program at [[Dongseo University]] in [[Busan]], South Korea, through the ''Global Korea Scholarship for African and Latin American Undergraduate Students''. The five-week program was supported by South Korea's [[National Institute for International Education]] (NIIED). The Dongseo University cohort comprised 20 students from universities in ten Latin American countries.<ref name="lasalle-selection"/><ref name="dongseo"/>
+
+During the program, Ibarra Pacheco worked with Ana Verónica Guillén Cordero, Laura Paola Goyeneche Gómez and Sergio Pablo Dubón Carrillo on a project entitled ''Smart Garbage Bin for Optimizing Garbage Collection Routes''. The proposal involved using sensors to monitor waste-container fill levels and inform the planning of collection routes. At the concluding research presentations, the four-person team received an excellence award; Dongseo University reported that four of the 20 presenting teams across the participating institutions received this recognition.<ref name="dongseo"/><ref name="lasalle-award">{{cite web |date=August 2019 |title=Lasallista se lleva la excelencia en proyecto de innovación en Corea del Sur |url=https://www.lasallebajio.edu.mx/noticias/noticia.php?n=2537 |publisher=Universidad De La Salle Bajío |language=es |access-date=30 October 2026}}</ref>
+
+In December 2020, La Salle Bajío reported that the same four students received second place in its tenth Scientific Poster Competition for ''TraShmart: Optimización de rutas de recolección de basura con IoT'' (''TraShmart: Optimization of waste collection routes using IoT'').<ref name="lasalle-poster">{{cite web |last=Urbina |first=Aranzazú |date=December 2020 |title=Comparten conocimiento en Concursos de investigación |url=https://www.lasallebajio.edu.mx/noticias/noticia.php?n=2924 |publisher=Universidad De La Salle Bajío |language=es |access-date=30 October 2026}}</ref>
+
+== Professional career ==
+
+Before joining Microsoft, Ibarra Pacheco held software development and technical leadership positions in Mexico, as described on his professional website.<ref name="personal"/>
+
+In 2025, while undertaking graduate studies, he was selected for a three-month software engineering internship at Microsoft in [[Redmond, Washington]]. He received an offer for a full-time position after the internship and relocated to Washington in August 2026, subsequently joining the company as a software engineer.<ref name="herald"/>
+
+In an October 2026 interview with ''Latino Herald'', Ibarra Pacheco said that he had applied repeatedly for positions at Microsoft and other technology companies before securing the internship. The publication also reported that he had begun sharing accounts of his career and studies abroad with audiences on Instagram, under the username ''@ivani.dev''.<ref name="herald"/>
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://ivanpacheco.dev}}
+
+{{DEFAULTSORT:Ibarra Pacheco, Carlos Ivan}}
+[[:Category:Living people]]
+[[:Category:Mexican software engineers]]
+[[:Category:People from León, Guanajuato]]
+[[:Category:Microsoft employees]]
+[[:Category:Year of birth missing (living people)]]

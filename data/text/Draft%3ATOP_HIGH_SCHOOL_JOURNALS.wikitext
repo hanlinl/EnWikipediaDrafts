@@ -1,0 +1,141 @@
+{{AfC submission|d|nn|u=ANOBHAV WALIA|ns=118|decliner=Sulfurboy|declinets=20261116193857|reason2=npov|ts=20261116193709}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>only to format citations</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:ANOBHAV WALIA|ANOBHAV WALIA]] ([[User talk:ANOBHAV WALIA|talk]]) 19:37, 16 November 2026 (UTC)}}
+
+----
+
+{{Short description|High school journals }}
+{{Draft topics|literature|stem}}
+{{AfC topic|other}}
+
+Research journals in high school and student publishing opportunities.
+
+High-school research journals allow secondary school students to showcase their original research, academic investigations and scholarly writing. They include subjects including science, technology, medicine, humanities, social sciences and interdisciplinary studies. The publications are designed to give students an introduction to academic practices in research before they go into higher education.
+<ref>{{cite journal
+ |last1=Mattison
+ |first1=Kari A.
+ |title=Engaging young scholars in science through publication: A survey analysis of published middle and high school authors
+ |journal=Learned Publishing
+ |volume=35
+ |issue=3
+ |pages=321–331
+ |year=2022
+ |doi=10.1002/leap.1480
+|doi-access=free
+ }}</ref>
+
+==Development of student research publishing==
+
+Student Research Journal is an indication of increasing opportunities for school students to engage in structured academic research. In these kinds of publications students are given opportunities to investigate research questions, gather, analyze, and construct arguments to present research to an academic audience. Others collaborate with university researchers and faculty mentors, and others are edited independently.
+
+==Types of journals==
+
+Student research journals vary in content and form. Some specialise in scientific investigations and experimental research and others in history, literature, economics, social sciences or in multidisciplinary scholarship. A few journals which publish high school research work are as below: 
+
+- Global Confluence Review
+* Global Confluence Review<ref>{{cite web
+ |title=About the journal
+ |url=https://www.globalconfluencereview.in/about/journal
+ |website=Global Confluence Review
+ |access-date=17 November 2026
+}}</ref>
+
+- Journal of Emerging Investigators
+* Journal of Emerging Investigators<ref>{{cite web
+ |title=Journal of Emerging Investigators
+ |url=https://www.emerginginvestigators.org/
+ |website=Journal of Emerging Investigators
+ |access-date=17 November 2026
+}}</ref>
+
+- National High School Journal of Science
+* National High School Journal of Science<ref>{{cite web
+ |title=About
+ |url=https://nhsjs.com/about/
+ |website=National High School Journal of Science
+ |access-date=17 November 2026
+}}</ref>
+
+- Young Scientists Journal
+* Young Scientists Journal<ref>{{cite web
+ |title=About us
+ |url=https://www.youngscientistsjournal.com/about
+ |website=Young Scientists Journal
+ |access-date=17 November 2026
+}}</ref>
+
+- Curieux Academic Journal
+* Curieux Academic Journal<ref>{{cite web
+ |title=Curieux Academic Journal
+ |url=https://www.curieuxacademicjournal.com/
+ |website=Curieux Academic Journal
+ |access-date=17 November 2026
+}}</ref>
+
+- Oxford Journal of Student Scholarship
+* The Oxford Journal of Student Scholarship<ref>{{cite web
+ |title=The Oxford Journal of Student Scholarship
+ |url=https://www.oxfordjss.org/
+ |website=The Oxford Journal
+ |access-date=17 November 2026
+}}</ref>
+
+- Journal of Student Research
+* Journal of Student Research<ref>{{cite web
+ |title=About JofSR
+ |url=https://www.jsr.org/
+ |website=Journal of Student Research
+ |access-date=17 November 2026
+}}</ref>
+
+Do not assume that these publications are equal; the criteria for submission, intended audience, editorial processes and standards for review may vary.
+
+==Peer review and editorial practices==
+
+Peer review is one of the factors that is important in evaluating academic journal. The manuscripts submitted may be subject to evaluation by either the subject experts of the publication or the university researchers or faculty or editorial reviewers of the publication. The evaluation of the research methodology, originality, accuracy, evidence and clarity may be part of the review process,
+<ref>{{cite journal
+ |last1=Rodriguez
+ |title=No Science Fair? No Problem. Engaging Students in Science Communication through Peer Review and Publication in a Remote World
+ |journal=Journal of Microbiology & Biology Education
+ |volume=23
+ |issue=1
+ |year=2022
+ |article-number=e00146-21
+ |doi=10.1128/jmbe.00146-21
+|doi-access=free
+ |pmid=35340450
+ |pmc=8943606
+ }}</ref>
+
+Transparency is also a must in the editorial process. Journals should have guidelines that are clearly explained regarding submission procedures, the selection and procedure of the reviewers, revision process, acceptance procedures, and publication policies.
+
+==Indexing and academic discoverability==
+
+For readers to find published research, indexing and database inclusion may be useful. But the services are of different purpose. An ISSN is used to identify a serial publication, a DOI to give an identifier for an individual scholarly publication, and directories/bibliographic databases offer varying degrees of discoverability and metadata access. For a journal to be considered legitimate, it is advisable to check the DOAJ indexing. It is a plus point if a journal is recognised by DOAJ, EBSCO, discoverable in RePEc, google scholar, ROAD, ASI etc especially for high school journals, rest for graduates and above, web of science and scopus indexation should be considered. It is recommended to check journal indexing for its recognition on the respective websites of databases.
+
+==Publication ethics and transparency==
+
+Research journals should have policies on plagiarism, authorship, research integrity, conflict of interest, corrections and retractions. If the research involves human subjects, then there is a need for further attention to students' research protocols concerning parental consent and institutional supervision, as well as ethical approval procedures. 
+<ref>{{cite journal
+ |last1=Sureda-Negre
+ |first1=Jaume
+ |last2=Calvo-Sastre
+ |first2=Aina
+ |last3=Comas-Forgas
+ |first3=Rubén
+ |title=Predatory journals and publishers: Characteristics and impact of academic spam to researchers in educational sciences
+ |journal=Learned Publishing
+ |volume=35
+ |issue=4
+ |pages=441–447
+ |year=2022
+ |doi=10.1002/leap.1450
+|doi-access=free
+ }}</ref>
+
+==Evaluating publication opportunities==
+
+Students and teachers can review a journal's editorial team, peer-review process, publication record, content scope, openness about charges, copyright and preservation policies, etc. before considering submitting their paper. Whether or not a publication is suitable is more dependent on the quality and nature of its editorial processes than on the number of indexing services it claims or the promises it makes.<!-- Important, do not remove anything above this line before article has been created. -->
+
+==References==
+{{reflist}}

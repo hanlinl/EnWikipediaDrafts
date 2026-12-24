@@ -1,0 +1,54 @@
+{{AfC submission|d|reason|Needs independent secondary sources.|u=Mohammed Bello sani|ns=118|decliner=Stuartyeates|declinets=20261118034704|ts=20261117125713}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI assistant to structure and format the wikicode based on my lab's documentation and publications</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Mohammed Bello sani|Mohammed Bello sani]] ([[User talk:Mohammed Bello sani|talk]]) 12:57, 17 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Mohammed Bello sani|Mohammed Bello sani]] ([[User talk:Mohammed Bello sani|talk]]) 12:51, 17 November 2026 (UTC)}}
+
+----
+
+{{Short description|Aerospace research laboratory in Nigeria}}
+{{Draft topics|transportation|engineering}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox organization
+| name                     = Physics Hybrid Integrity Lab
+| formation                = {{Start date|2025|03|04}}
+| abbreviation             = PHI Lab
+| founder                  = Mohammed Bello Sani
+| type                     = Aerospace and autonomous systems research laboratory
+| headquarters             = [[Kaduna]], [[Nigeria]]
+| fields                   = [[Aerospace engineering]], [[digital twin]]s, [[predictive maintenance]], [[unmanned aerial vehicle]]s
+| website                  = {{URL|https://penelope-inc.vercel.app}}
+}}
+
+The '''Physics Hybrid Integrity Lab''' (abbreviated '''PHI Lab''') is an aerospace and autonomous systems research laboratory based in [[Kaduna]], [[Nigeria]], founded in 2025 by aerospace engineer Mohammed Bello Sani.<ref name="PHILabAbout">{{cite web |title=About Us |url=https://penelope-inc.vercel.app/about.html |access-date=2026-11-17 |website=PHI Lab}}</ref><ref name="ORCID">{{cite web |title=Mohammed Bello Sani (0009-0009-9214-9403) |url=https://orcid.org/0009-0009-9214-9403 |access-date=2026-11-17 |website=[[ORCID]]}}</ref> Its research centers on physics-informed [[digital twin]] modeling, [[Aircraft maintenance|aircraft health monitoring]], and autonomous flight-control simulation under its flagship '''DIMASA''' initiative.<ref name="PHILabHome">{{cite web |title=PHI Lab &#124; Physics Hybrid Integrity Lab — DIMASA |url=https://penelope-inc.vercel.app/ |access-date=2026-11-17 |website=PHI Lab}}</ref><ref name="AIAA2026">{{cite journal |last1=Sani |first1=Mohammed Bello |last2=Uhiah |first2=Loveth Ote |last3=Iyaghigba |first3=Samuel David |last4=Donatus |first4=Rexcharles Enyinna |last5=Ajayi |first5=Joel Adewale |date=16 November 2026 |title=Certification-Aware Digital Twin for Landing Gear Health Monitoring via AI–Physics Fusion |url=https://arc.aiaa.org/doi/10.2514/1.I011895 |journal=Journal of Aerospace Information Systems |publisher=[[American Institute of Aeronautics and Astronautics]] |pages=1–10 |doi=10.2514/1.I011895}}</ref>
+
+== DIMASA initiative ==
+PHI Lab's primary research mission is organized under the '''Digital Intelligent Maintenance for Aircraft Systems in Africa''' ('''DIMASA''') initiative.<ref name="PHILabHome" /><ref name="PHILabAbout" /> The program develops edge-deployable digital twin architectures, neural telemetry pipelines, and certification-aware prognostics aimed at lowering retrofit costs for [[health and usage monitoring systems]] (HUMS) and supporting predictive aircraft maintenance across African aviation fleets.<ref name="PHILabHome" /><ref name="AIAA2026" />
+
+== Research and technical suites ==
+The laboratory maintains modular research tracks (branded as the ''PHI Suites'') spanning structural health monitoring, avionics security, propulsion, and autonomous unmanned systems:<ref name="PHILabHome" />
+
+* '''PHI-Twin (Landing Gear & Structural Prognostics):''' Detailed in a November 2026 peer-reviewed article in the ''Journal of Aerospace Information Systems'' ([[American Institute of Aeronautics and Astronautics|AIAA]]), ''PHI-Twin'' is an open cyber-physical pipeline built for [[Dornier 228]] landing gear health monitoring.<ref name="AIAA2026" /> It pairs a MATLAB Simscape Multibody physics plant—generating 9,500 simulated landing cycles across 11 ATA-32 fault classes—with a dual-input [[long short-term memory]] (LSTM) classifier behind a confidence-weighted fallback layer and deterministic EASA CS-23.473 threshold checks, integrated with real-time [[FlightGear]] telemetry at 47 ms inference-to-display latency.<ref name="AIAA2026" />
+* '''PHI-Drone (UAV Reconnaissance & HIL Simulation):''' Released as an open-source research testbed under the [[MIT License]], ''PHI-Drone'' unifies [[ArduPilot]] Software-in-the-Loop (SITL), FlightGear, and YOLOv8 computer vision into a [[MAVLink]]-synchronized pipeline designed to generate telemetry-annotated aerial imagery on commodity CPU hardware.<ref name="PHIDRONE2026">{{cite web |last1=Sani |first1=Mohammed Bello |last2=Tumsah |first2=Ibrahim Usman |date=27 August 2026 |title=PHI-DRONE: An Integrated Open-Source Simulation Framework for UAV Reconnaissance with Telemetry-Vision Fusion |url=https://doi.org/10.2139/ssrn.7361160 |access-date=2026-11-17 |website=[[SSRN]] |doi=10.2139/ssrn.7361160}}</ref>
+* '''Additional PHI Suites and Frameworks:''' According to laboratory documentation, ongoing tracks include ''PHI-Chain'' (split-payload blockchain security for aviation communications and TCAS compatibility), ''PHI-Arc'' (fault-injection structural simulation), ''PHI-Sense'' (1,027-sensor HUMS fusion array), ''PHI-Engine'' (rotating detonation engine and gas turbine acoustics), ''PHI-Swarm'' (multi-agent UAV flocking), ''PHI-Ctrl'' (fault-tolerant flight control validated in [[JSBSim]]), ''PHI-Spike'' ([[spiking neural network]] edge sensing), and ''FleetTwin'' ([[Federated learning|federated]] fleet fault intelligence).<ref name="PHILabHome" />
+
+== Selected publications ==
+
+* {{cite journal |last1=Sani |first1=Mohammed Bello |last2=Uhiah |first2=Loveth Ote |last3=Iyaghigba |first3=Samuel David |last4=Donatus |first4=Rexcharles Enyinna |last5=Ajayi |first5=Joel Adewale |date=2026 |title=Certification-Aware Digital Twin for Landing Gear Health Monitoring via AI–Physics Fusion |url=https://arc.aiaa.org/doi/10.2514/1.I011895 |journal=Journal of Aerospace Information Systems |doi=10.2514/1.I011895}}
+* {{cite web |last1=Sani |first1=Mohammed Bello |last2=Tumsah |first2=Ibrahim Usman |date=2026 |title=PHI-DRONE: An Integrated Open-Source Simulation Framework for UAV Reconnaissance with Telemetry-Vision Fusion |url=https://doi.org/10.2139/ssrn.7361160 |website=SSRN |doi=10.2139/ssrn.7361160}}
+
+== See also ==
+
+* [[Digital twin]]
+* [[Health and usage monitoring systems]]
+* [[Predictive maintenance]]
+
+== References ==
+{{Reflist}}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

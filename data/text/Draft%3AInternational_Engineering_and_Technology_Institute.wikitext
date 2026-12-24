@@ -1,0 +1,76 @@
+{{AfC submission|d|ai|u=Lily Chang Science|ns=118|decliner=Wikipedian12512|declinets=20261019113725|reason2=corp|ts=20261004112551}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Lily Chang Science|ns=118|decliner=Timtrent|declinets=20261003152922|small=yes|ts=20261003140116}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=The writing itself appears to be AI. As I recall, you can’t use LLMs for generating any text. You must instead make it yourself.  Cheers, <sub>[[Wikipedia:Wiki Workers United solidarity|In solidarity]]</sub> [[User:Wikipedian12512|Wikipedian12512]] ([[User talk:Wikipedian12512|Talking is fine]] &#124; [[Special:contributions/Wikipedian12512|contribs]]) 11:37, 19 October 2026 (UTC)}}
+
+{{AfC comment|1=The EITI has a rigorous process for the nomination and election of Fellows. Thus, when and if this draft is accepted, the creation of a separate [[List of Fellows of the International Engineering and Technology Institute]] should be considered for creation, coupled with [[:Category:Fellow of the International Engineering and Technology Institute]] for those fellows who have articles about them already. 🇵🇸&zwj;🇺🇦&nbsp;[[User:Timtrent|<span style="color:#800">Fiddle</span><sup><small>Timtrent</small></sup>]]&nbsp;[[User talk:Timtrent|<span style="color:#070">Faddle</span><sup><small>Talk&nbsp;to&nbsp;me</small></sup>]]&nbsp;🇺🇦&zwj;🇵🇸 11:42, 4 October 2026 (UTC)}}
+
+{{AfC comment|1=Phraseology such as "{{Brown|In Bar (publication) Foo (author) states (subject of the draft) was (thing stated)}}" is both lazy writing and useless to Wikipedia. Instead please write ''in your own words'' what is said by Foo in Bar about the subject.
+Changing your phraseology will assist with your next review, which another reviewer will handle.
+Thank you for your clear declaration of how you used AI. This seems to me to be appropriate use of aI as a research tool, the more so since you checked what it told you. 🇵🇸&zwj;🇺🇦&nbsp;[[User:Timtrent|<span style="color:#800">Fiddle</span><sup><small>Timtrent</small></sup>]]&nbsp;[[User talk:Timtrent|<span style="color:#070">Faddle</span><sup><small>Talk&nbsp;to&nbsp;me</small></sup>]]&nbsp;🇺🇦&zwj;🇵🇸 11:34, 4 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: I used ChatGPT to assist with research, source organization, and drafting. I reviewed the draft, checked the cited sources, and edited the article before submission. The final submission is based on publicly available sources cited in the draft. <!--Comment automatically added by the Submission Wizard--> [[User:Lily Chang Science|Lily Chang Science]] ([[User talk:Lily Chang Science|talk]]) 11:25, 4 October 2026 (UTC)}}
+
+{{AfC comment|1=The list of fellows is not helpful in establishing notability. [[WP:NOTINHERITED]] applies. Assuming it is notable, ''and'' being a fellow of it is notable, these can be handled with a category 🇵🇸&zwj;🇺🇦&nbsp;[[User:Timtrent|<span style="color:#800">Fiddle</span><sup><small>Timtrent</small></sup>]]&nbsp;[[User talk:Timtrent|<span style="color:#070">Faddle</span><sup><small>Talk&nbsp;to&nbsp;me</small></sup>]]&nbsp;🇺🇦&zwj;🇵🇸 15:29, 3 October 2026 (UTC)}}
+
+----
+
+{{Short description|International academic organization}}
+{{Draft topics|asia|education|stem}}
+{{AfC topic|org}}
+
+{{Infobox organization
+| name = International Engineering and Technology Institute
+| abbreviation = IETI
+| formation = 2015
+| headquarters = Hong Kong
+| type = Non-profit academic organization
+| website = {{URL|https://www.ieti.net/}}
+}}
+
+The '''International Engineering and Technology Institute''' ('''IETI''') is an international academic organization founded in 2015 and based in Hong Kong. It is involved in academic collaboration, research activities, conferences, fellowships and awards in science, engineering and technology.<ref name="BR2026">{{cite news |title=SSUET VC honored with prestigious global award |url=https://www.brecorder.com/news/40430830/ |work=Business Recorder |date=20 July 2026}}</ref>
+
+== History ==
+
+IETI was founded in 2015. In 2020, the Department of Statistics and Data Science at [[Tsinghua University]] described IETI as a non-profit organization established in 2015 that promoted research and collaboration in science, engineering and technology, with activities extending into mathematics, statistics, economics and related fields.<ref name="Tsinghua2020">{{cite web |title=Professor Lijian Yang was Elected as Distinguished Fellow of the International Engineering and Technology Institute |url=https://www.stat.tsinghua.edu.cn/en/info/1054/1199.htm |publisher=Tsinghua University |date=20 June 2020}}</ref>
+
+In 2026, the Pakistani newspaper ''[[Business Recorder]]'' described IETI as a non-profit and non-political academic organization founded in 2015 and reported on one of its international awards.<ref name="BR2026" />
+
+== Activities ==
+
+IETI's activities include academic conferences, research collaboration, fellowships and academic awards. Universities in several countries have reported appointments and awards involving the organization.
+
+In 2020, Tsinghua University reported the election of statistician Lijian Yang as an IETI Distinguished Fellow and described the institute's research scope and fellowship program.<ref name="Tsinghua2020" />
+
+In December 2025, the [[University of California, Santa Barbara]] reported that computer scientist Linda Petzold had been elected a Distinguished Fellow of IETI. The university described the fellowship as an honor recognizing Petzold's contributions to computational science and engineering.<ref name="UCSB2025">{{cite web |title=UCSB Professor Linda Petzold Elected Fellow of IETI |url=https://www.cs.ucsb.edu/happenings/announcements/2025/12/11/ucsb-professor-linda-petzold-elected-fellow-ieti |publisher=University of California, Santa Barbara |date=11 December 2025}}</ref>
+
+In 2025, the [[Hong Kong University of Science and Technology]] reported that environmental engineer Irene Man Chi Lo had been elected an IETI Distinguished Fellow.<ref name="HKUST2025">{{cite web |title=Prof. Irene LO Elected Distinguished Fellow of IETI and Honored with Career Award at International Conference |url=https://seng.hkust.edu.hk/news/20251113/prof-irene-lo-elected-distinguished-fellow-ieti-and-honored-career-award-international-conference |publisher=Hong Kong University of Science and Technology |date=13 November 2025}}</ref>
+
+IETI has also participated in the organization of international academic conferences. In May 2026, [[The Hong Kong Polytechnic University]] reported that IETI co-organized the fifth International Symposium on Big Data and Artificial Intelligence for Education Transformation (ISBDAI 2026). The event included a keynote address by Nobel Prize in Physics laureate [[Ferenc Krausz]].<ref name="PolyU2026">{{cite web |title=Nobel Laureate Prof. Ferenc KRAUSZ shares insights at PolyU to shape the AI-Powered future during the ISBDAI 2026 |url=https://www.polyu.edu.hk/iherd/news-and-events/news/2026/20260527-isbdai/ |publisher=The Hong Kong Polytechnic University |date=27 May 2026}}</ref>
+
+== Fellowships ==
+
+IETI operates a fellowship program that includes Fellow and Distinguished Fellow categories. The organization also has a Laureate Distinguished Fellow category.<ref name="IETIabout">{{cite web |title=About IETI |url=https://www.ieti.net/about/about.html |publisher=International Engineering and Technology Institute |access-date=4 October 2026}}</ref>
+
+The fellowship program has been reported by universities including Tsinghua University, the University of California, Santa Barbara, and the Hong Kong University of Science and Technology.<ref name="Tsinghua2020" /><ref name="UCSB2025" /><ref name="HKUST2025" />
+
+IETI's fellowship lists include academics who have received major international awards. However, the individual distinction of a fellow is separate from the organizational status of IETI.
+
+== Awards ==
+
+IETI administers academic awards and honors, including awards related to scientific research, leadership and young researchers.<ref name="IETIawards">{{cite web |title=IETI Awards |url=https://www.ieti.net/awards/ |publisher=International Engineering and Technology Institute |access-date=4 October 2026}}</ref>
+
+In July 2026, ''Business Recorder'' reported that Muhammad Afzal Haque, vice chancellor of Sir Syed University of Engineering & Technology, received an IETI Global Leadership Award. The newspaper described the award as an international recognition for contributions to engineering education, research and international collaboration.<ref name="BR2026" />
+
+== International activities ==
+
+IETI's activities involve academic institutions in several countries. Its collaboration with The Hong Kong Polytechnic University on ISBDAI 2026 was reported by the university in connection with a keynote presentation by Nobel laureate Ferenc Krausz.<ref name="PolyU2026" />
+
+The organization has also been referenced in university reports concerning individual academics and their appointments to IETI fellowship positions.<ref name="Tsinghua2020" /><ref name="UCSB2025" /><ref name="HKUST2025" />
+
+== External links ==
+
+{{Official website|https://www.ieti.net/}}
+
+== References ==
+{{Reflist}}

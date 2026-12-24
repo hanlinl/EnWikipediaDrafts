@@ -1,0 +1,92 @@
+{{AfC submission|d|ai|u=Mark 1018|ns=118|decliner=Sulfurboy|declinets=20261202080623|ts=20261202075549}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=ICTK-Mark|ns=118|decliner=Athanelar|declinets=20261121130651|small=yes|ts=20261029071842}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I drafted the text in Korean after directly reading the cited Korean news articles (such as Bloter, ZDNet Korea, and The Korea Economic Daily) and DART filings. I used AI only to assist with translating the draft into English, copy-editing for a neutral tone, and formatting the wikitext and citation templates. Every fact, figure, and translated quote in this submission was manually verified against the original sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Mark 1018|Mark 1018]] ([[User talk:Mark 1018|talk]]) 07:55, 2 December 2026 (UTC)}}
+
+{{AfC comment|1=Thank you for the review earlier. The draft has been rewritten to address the decline reason.
+
+What changed:
+* Removed the previous text, including promotional wording and claims that the sources did not support.
+* Replaced press-release sources with independent coverage where possible, mainly Bloter (Dec 2025), ZDNet Korea (Aug 2023) and The Korea Economic Daily (Sep 2024). Company filings (DART) are used only for basic facts such as founding date, financial figures and shareholding.
+* Checked every sentence against the original Korean articles. For the main Korean-language sources, the original sentence and an English translation (quote / trans-quote) were added so reviewers can verify them.
+* Added a Reception section based on Bloter's report, including its critical view of the technology.
+
+Conflict of interest: I am an employee of ICTK. This is disclosed on my user page in line with WP:PAID. [[User:Mark 1018|Mark 1018]] ([[User talk:Mark 1018|talk]]) 07:36, 2 December 2026 (UTC)}}
+
+{{AfC comment|1=Your chatbot failed to inform you about our actual rules about AI use, which you can find at [[WP:NOLLM]]. [[User:Athanelar|Athanelar]] ([[User talk:Athanelar|talk]]) 13:06, 21 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I identified and provided most of the source materials and leads myself. I used Claude (Anthropic AI) to search for and verify the sources I pointed it to, check facts, and help draft and format the content, which I reviewed and finalized before submitting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:ICTK-Mark|ICTK-Mark]] ([[User talk:ICTK-Mark|talk]]) 07:18, 29 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:ICTK-Mark|ICTK-Mark]] ([[User talk:ICTK-Mark|talk]]) 06:56, 29 October 2026 (UTC)}}
+
+----
+{{Short description|South Korean fabless semiconductor company}}
+{{Draft topics|business-and-economics|stem}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = ICTK Co., Ltd.
+| native_name = {{lang|ko|아이씨티케이}}
+| type = [[Public company|Public]]
+| traded_as = {{KRX|456010}}
+| industry = [[Semiconductor]], [[Hardware security]]
+| founded = {{Start date and age|2017|10|18}} in [[Seoul]], South Korea<ref name="dart2025" />
+| hq_location_city = [[Gangnam District]], [[Seoul]]
+| hq_location_country = South Korea<ref name="dart2025" />
+| key_people = Justin J. Lee (CEO)<ref name="dart2025" /><ref name="donga1" />
+| products = Security chips, VPN software
+| brands = VIA PUF, qTrustNet
+| revenue = {{decrease}} [[South Korean won|₩]]4.02 billion (2025)<ref name="dart2025" />
+| operating_income = {{decrease}} −₩8.86 billion (2025)<ref name="dart2025" />
+| net_income = {{decrease}} −₩6.68 billion (2025)<ref name="dart2025" />
+| website = {{URL|https://ictk.com}}
+}}
+
+'''ICTK Co., Ltd.''' ({{Korean|hangul=아이씨티케이}}) is a South Korean [[fabless semiconductor company]] headquartered in Gangnam District, Seoul.<ref name="hankyung1" /> The company designs hardware security chips based on [[physical unclonable function]] (PUF) and [[post-quantum cryptography]] (PQC) technologies.<ref name="hankyung1" /><ref name="thebell1" /> It has been listed on the [[KOSDAQ]] since May 2024.<ref name="mk1" />
+
+== History ==
+ICTK was founded on October 18, 2017, as ICTK Holdings and changed its name to ICTK in 2023.<ref name="dart2025" /><ref name="boan1" /> On May 17, 2024, the company went public on the KOSDAQ market.<ref name="mk1" />
+
+In March 2025, ICTK began mass production of the i511DN, a security chip incorporating NIST PQC standards.<ref name="newsis1" /> In October 2025, it signed a US$10 million contract to develop a quantum security chip for Canadian firm BTQ Technologies,<ref name="dart_btq" /><ref name="bloter1" /> which also invested in ICTK through a share issuance.<ref name="bloter1" /> In July 2026, BTQ announced that the design of the chip had been completed.<ref name="tqi1" /> In the same month, ICTK was named a winner of the [[World Intellectual Property Organization]] (WIPO) Global Awards in the ICT SME category.<ref name="wipo1" /> In October 2026, ICTK announced the acquisition of network security equipment provider WithNetworks.<ref name="zdnet_with" /> According to ICTK's quarterly report filed in November 2026, it holds a 61.35% stake in WithNetworks and is its largest shareholder.<ref name="dart_with" />
+
+== Products and services ==
+VIA PUF was developed by professors Kim Dong-kyu and Choi Byung-deok at [[Hanyang University]]'s Department of Electronic Engineering.<ref name="zdnet_puf" /> The technology uses microscopic manufacturing variations in [[via (electronics)|via holes]] connecting wiring layers in semiconductors to generate a unique identifier for each chip.<ref name="hankyung1" /><ref name="zdnet_puf" /> When vias are drawn slightly smaller than the design rules specify, each via forms or fails to form at random.<ref name="zdnet_puf" /> According to ''ZDNet Korea'', because vias are passive structures, the method is less affected by environmental factors such as temperature and electric current than PUFs that rely on transistor characteristics.<ref name="zdnet_puf" />
+
+The company's products include the G5N and G5Q security chips, which combine PUF with NIST-standardized PQC algorithms.<ref name="thebell2" /> ICTK has supplied security chips for [[LG Uplus]]'s smart CCTV cameras and wireless routers,<ref name="bloter1" /> as well as smart meters for [[Korea Electric Power Corporation]] and digital door locks.<ref name="hankyung1" /><ref name="zdnet_puf" />
+
+The company also develops qTrustNet, a [[virtual private network]] (VPN) based on the [[WireGuard]] protocol that combines PUF-based key management with PQC; ICTK researchers described its design in the journal ''[[IEEE Access]]'' in 2025.<ref name="ieee1" />
+
+== Reception ==
+In December 2025, ''Bloter'' noted that the combined ₩21.5 billion from BTQ Technologies—comprising ₩7.2 billion in equity investment and a ₩14.3 billion development contract—exceeded ICTK's cumulative revenue since its founding.<ref name="bloter1" /> The report also said that security chips combining PQC and PUF remain unfamiliar in the industry and, given academic research on possible cloning attacks against PUFs, would need further verification to become a practical alternative.<ref name="bloter1" />
+
+== References ==
+
+{{Reflist|refs=
+<ref name="hankyung1">{{cite news |last=Choi |first=Hyeong-chang |title=강남 한복판 지하에 이런 곳이?…하버드 출신 대표 일냈다 |trans-title=A place like this underground in Gangnam? Harvard-educated CEO makes a mark |url=https://www.hankyung.com/article/202409220124i |work=The Korea Economic Daily |date=2024-09-23 |language=ko |access-date=2026-12-02 |quote=ICTK의 칩은 현재 한국전력과 LG유플러스 등에서 사용중이다. 스마트미터기, 무선공유기 등의 해킹을 원천 차단하기 위해 장비에 들어간다. |trans-quote=ICTK's chips are currently used by Korea Electric Power Corporation and LG Uplus, among others. They are installed in equipment such as smart meters and wireless routers to block hacking at the source.}}</ref>
+<ref name="thebell1">{{cite news |last=Seong |first=Sang-woo |title=[더벨]G5칩 '상용화' ICTK, 양자 기술 대표주 '부상' |trans-title=ICTK commercializes G5 chip, emerging as a quantum technology player |url=https://www.mt.co.kr/stock/2024/08/26/2024082615299648546 |work=The Bell (Money Today) |date=2024-08-26 |language=ko |access-date=2026-12-02}}</ref>
+<ref name="mk1">{{cite news |last=Oh |first=Dae-seok |title=팹리스 기업 아이씨티케이 17일 상장 |trans-title=Fabless company ICTK to list on the 17th |url=https://www.mk.co.kr/news/stock/11013737 |work=Maeil Business Newspaper |date=2024-05-12 |language=ko |access-date=2026-12-02}}</ref>
+<ref name="dart2025">{{cite web |title=[기재정정]사업보고서 (2025.12) |trans-title=Amended Annual Business Report (2025.12) |url=https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260723000522 |publisher=Financial Supervisory Service (DART) |date=2026-07-23 |language=ko |access-date=2026-12-02}}</ref>
+<ref name="boan1">{{cite news |last=Lee |first=So-mi |title=ICTK홀딩스에서 'ICTK'로 사명 변경, CI·홈페이지도 새 단장 |trans-title=Name changed from ICTK Holdings to 'ICTK', renewing CI and website |url=https://www.boannews.com/media/view.asp?idx=122495 |work=Boan News |date=2023-10-10 |language=ko |access-date=2026-12-02}}</ref>
+<ref name="newsis1">{{cite news |last=Joo |first=Dong-il |title=양자보안칩 대량생산 나선 아이씨티케이, 상한가 마감(종합) |trans-title=ICTK begins mass production of quantum security chips |url=https://www.newsis.com/view/NISX20250305_0003087333 |work=Newsis |date=2025-03-05 |language=ko |access-date=2026-12-02}}</ref>
+<ref name="dart_btq">{{cite web |title=단일판매ㆍ공급계약체결 |trans-title=Single Sales and Supply Contract |url=https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251028900086 |publisher=Financial Supervisory Service (DART) |date=2025-10-28 |language=ko |access-date=2026-12-02}}</ref>
+<ref name="bloter1">{{cite news |last=Choi |first=Jong-won |title=[팹리스 돋보기] 아이씨티케이, 'PQC-PUF' 솔루션…기대와 불확실성 교차 |trans-title=ICTK's 'PQC-PUF' solution: Expectations and uncertainty intersect |url=https://www.bloter.net/news/articleView.html?idxno=650468 |work=Bloter |date=2025-12-30 |language=ko |access-date=2026-12-02 |quote=PQC는 미국 국립표준기술연구소(NIST)의 표준 발표로 기술적 기반이 마련됐지만, PQC-PUF 결합 보안칩은 아직까지 생소하다는 것이 업계의 의견이다. 여기에 학계에서 PUF를 복제해 공격할 수 있는 가능성이 제기된 만큼, 실질적인 대안으로 자리잡기 위해서는 검증이 필요할 것으로 보인다. |trans-quote=PQC has a technical foundation following the standards released by the US National Institute of Standards and Technology (NIST), but the industry view is that security chips combining PQC and PUF are still unfamiliar. In addition, as academia has raised the possibility of attacks that clone PUFs, verification appears necessary for it to become a practical alternative.}}</ref>
+<ref name="tqi1">{{cite press release |author=BTQ Technologies |title=BTQ Technologies and ICTK Complete Design of Quantum-Secure QCIM Security Chip |url=https://thequantuminsider.com/2026/07/10/btq-technologies-ictk-complete-design-next-generation-qcim-security-chip-integrating-puf-technology/ |via=The Quantum Insider |date=2026-07-10 |access-date=2026-12-02}}</ref>
+<ref name="wipo1">{{cite web |title=WIPO Global Awards 2026 |url=https://www.wipo.int/en/web/awards/global/2026 |publisher=World Intellectual Property Organization |date=2026 |access-date=2026-12-02}}</ref>
+<ref name="zdnet_with">{{cite news |last=Jeon |first=Hwa-pyeong |title=ICTK, 위드네트웍스 인수…PQC·PUF 결합 '3축 보안 사업' 본격화 |trans-title=ICTK acquires WithNetworks, expanding PQC and PUF security business |url=https://zdnet.co.kr/view/?no=20261001102036 |work=ZDNet Korea |date=2026-10-01 |language=ko |access-date=2026-12-02 |quote=양자보안 팹리스 전문기업 아이씨티케이(ICTK)가 네트워크 및 사이버보안 전문기업 위드네트웍스를 인수하며, 기존 하드웨어 보안칩 중심의 사업 구조를 네트워크 솔루션과 서비스 영역으로 대폭 확장한다. |trans-quote=ICTK, a fabless company specializing in quantum security, is acquiring WithNetworks, a company specializing in network and cybersecurity, and will significantly expand its business beyond hardware security chips into network solutions and services.}}</ref>
+<ref name="dart_with">{{cite web |title=분기보고서 (2026.09) |trans-title=Quarterly Report (2026.09) |url=https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001619 |publisher=Financial Supervisory Service (DART) |date=2026-11-16 |language=ko |access-date=2026-12-02}}</ref>
+<ref name="zdnet_puf">{{cite news |last=Han |first=Se-hee |title=반도체 칩에 지문 새긴다···오류를 신뢰로 바꾼 PUF 기술 |trans-title=Engraving fingerprints on semiconductor chips: PUF technology that turned errors into trust |url=https://zdnet.co.kr/view/?no=20230828131557 |work=ZDNet Korea |date=2023-08-29 |language=ko |access-date=2026-12-02 |quote=연구팀은 비아 크기를 본래 정해진 것보다 일정 범위 안에서 조금 작게 그릴 경우, 비아가 50%의 확률로 형성되거나 형성되지 않음을 발견했다. |trans-quote=The research team found that when vias are drawn slightly smaller than their specified size, within a certain range, each via either forms or fails to form with a 50% probability.}}</ref>
+<ref name="thebell2">{{cite news |last=Seong |first=Sang-woo |title=[더벨]아이씨티케이, PQC 글로벌 적용 확대 |trans-title=ICTK expands global application of PQC |url=https://www.mt.co.kr/stock/2026/09/21/2026092114599673474 |work=The Bell (Money Today) |date=2026-09-21 |language=ko |access-date=2026-12-02}}</ref>
+<ref name="ieee1">{{cite journal |last1=Shim |first1=Hyoungsub |last2=Kang |first2=Bongho |last3=Im |first3=Haejung |last4=Jeon |first4=Duhyun |last5=Kim |first5=Seok-Min |title=qTrustNet Virtual Private Network (VPN): Enhancing Security in the Quantum Era |journal=IEEE Access |volume=13 |pages=17807–17819 |date=2025 |doi=10.1109/ACCESS.2025.3530985 |doi-access=free |bibcode=2025IEEEA..1317807S }}</ref>
+<ref name="donga1">{{cite news |last=Kim |first=Young-woo |title=ICTK: "The World's First Commercialized PUF-Based Security Chip, Expanding into Defense Applications" |url=https://www.donga.com/en/article/all/20241220/5360095/1 |work=The Dong-A Ilbo |date=2024-12-20 |access-date=2026-12-02}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://en.ictk.com}}
+* [https://ictk.com Korean official site]
+
+[[:Category:Companies based in Seoul]]
+[[:Category:Fabless semiconductor companies]]
+[[:Category:Semiconductor companies of South Korea]]
+[[:Category:Security companies of South Korea]]
+[[:Category:Companies listed on KOSDAQ]]
+[[:Category:2017 establishments in South Korea]]

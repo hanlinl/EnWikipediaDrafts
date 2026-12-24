@@ -1,0 +1,59 @@
+{{AfC submission|d|nn|u=Shark Fin|ns=118|decliner=Sulfurboy|declinets=20261117204830|reason2=ai|ts=20261117204741}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Please see [[WP:LLMTRANSLATE]] for how AI should be used for page translation. Further, this doesn't seem to meet [[WP:GNG]] [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 20:48, 17 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I translated the German Wikipedia article with the help of Claude.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Shark Fin|Shark Fin]] ([[User talk:Shark Fin|talk]]) 20:47, 17 November 2026 (UTC)}}
+
+----
+
+{{Short description|Price analysis method in procurement}}
+{{Draft topics|mathematics}}
+{{AfC topic|soc}}
+
+'''Linear performance pricing''' ('''LPP'''), also known as '''linear price performance measurement''' ('''LPPM'''), '''price-performance analysis''' or '''performance pricing''', is a simplified tool based on [[regression analysis]] that is used in [[procurement]] and [[product development]] to compare different products or services, possibly from different suppliers, in terms of price and performance.<ref>{{cite journal |last1=Newman |first1=W. Rocky |last2=Krehbiel |first2=Timothy C. |title=Linear performance pricing: A collaborative tool for focused supply cost reduction |journal=Journal of Purchasing and Supply Management |volume=13 |issue=2 |year=2007 |pages=152–165}}</ref> For this purpose, the products are plotted as coordinate points in a linear price chart, known as a ''value graph''.
+
+== Procedure ==
+An analysis requires the characteristics and prices of products as input data. Each product is specified by characteristics such as weight or service life, which the [[Verein Deutscher Ingenieure|VDI]] guideline 2817 defines as ''value drivers''.<ref>{{cite web |title=VDI 2817 Blatt 1 – Performance Pricing (PP) – Grundlagen und Anwendung |publisher=Verein Deutscher Ingenieure |year=2017 |url=https://www.vdi.de/richtlinie/?tx_wmdbvdirilisearch_pi1%5Brpro_id%5D=6604&cHash=56b7af0b250d47d8f2699d4693de1e5d |language=de}}</ref> These characteristics determine the product's performance or value, hence the term "performance".
+
+In addition, the price of each product is specified. This is necessary because the method aims to establish a relationship between the product characteristics and the price.
+
+On this basis, [[regression analysis]] is used to calculate a formula that describes the relationship between the characteristics and the price. Various so-called ''[[Estimator|estimators]]'' can be used for this purpose, one of the best known being the [[Ordinary least squares|least squares estimator]].
+
+To determine whether a given price fits the model, the known product characteristics are entered into the formula to calculate the so-called <nowiki>''</nowiki>technical value<nowiki>''</nowiki>. The deviation between the actual price and the technical value indicates possible price distortions.
+
+== Structure of a value graph ==
+In a linear price chart, the price of the products being compared is plotted on the vertical axis (''y''-axis) and their performance on the horizontal axis (''x''-axis). A [[Linear regression|regression line]] is fitted through the resulting scatter of points, representing the assumed linear relationship between price and performance.
+
+== Quantifying performance ==
+While the price is already available as a numerical value, performance must first be quantified before it can be plotted. To do this, one or more typical, measurable characteristics of the products are selected that determine their performance from the buyer's perspective. For example, when comparing engines, values such as power output, torque or fuel consumption could be included in calculating the performance figure.
+
+However, calculating a performance figure has the drawback that the individual characteristics have to be combined into a single value, and it is unclear how best to do this. As a result, using a performance figure introduces an unknown error into the result. A better approach is to do without a performance figure and to analyse several dimensions (i.e. product characteristics) simultaneously. This ensures that the information contained in each characteristic is preserved and included in the calculated result.
+
+== Interpreting a value graph ==
+If a product lies above the regression line in the value graph, it can be concluded, provided that performance has been quantified appropriately, that the product is too expensive compared with the other products. By labelling the points in the value graph, it is also possible to identify whether certain suppliers or required product characteristics are comparatively expensive.
+
+== Use in practice ==
+Linear performance pricing was first introduced into practice in 1997 by the management consultancy [[McKinsey & Company]]. Today it is used as a tool for a quick price comparison that can provide an initial overview of prices.
+
+The advantage of linear performance pricing is that products with different performance characteristics can be compared in terms of price in a very simple way, while the quantification of "performance" can be defined entirely from the buyer's perspective. Linear performance pricing is often used in price negotiations with suppliers and for comparing purchase prices within a company.
+
+A disadvantage is the quantification of the performance component. It is aggregated into a single value, which can lead to distorting simplifications, especially for complex products. Products whose prices deviate from the linear price line may therefore have hidden non-linear performance characteristics which, if not taken into account, make their prices appear too high or too low. In practice, for example, the marginal price rises as performance increases. There are various ways of addressing this.
+
+=== Non-linear performance pricing ===
+Non-linear models are used to better represent economic effects such as [[economies of scale]] and [[marginal utility]]. Non-linear analyses are better able to detect these effects and represent them in a model.
+
+Whether a characteristic is linearly or non-linearly correlated with the price is already contained in the data and needs to be detected. Performance pricing solutions therefore need to be able to determine automatically from the data which type of correlation exists. This is possible by evaluating different correlation models. However, this also assumes that the given prices are exact, which is rarely the case in reality. Furthermore, a closer non-linear fit with smaller deviations from the price does not necessarily provide greater insight, since it is precisely the deviations that identify potential for price negotiations with suppliers.
+
+== Example of a linear performance pricing analysis ==
+[[File:Linear Performance Pricing.png|thumb|Example of a linear performance pricing analysis]]
+The chart compares two products from supplier A and three products from supplier B. After the performance has been quantified and the products have been plotted in the linear price chart, a regression line is fitted through the scatter of points. The example shows that product 2 from supplier A is too expensive, by the amount by which its price lies above the regression line in the <nowiki>''</nowiki>y<nowiki>''</nowiki>-direction.
+== References ==
+{{reflist}}
+== Further reading ==
+* M. Proch, P. Krampf, J. Schlüchtermann: "Linear Performance Pricing als Instrument zur Kostenoptimierung in der Supply Chain" [Linear performance pricing as a tool for cost optimisation in the supply chain]. In: ''Die Betriebswirtschaft'', vol. 73, no. 6, 2013, pp. 515–534. {{in lang|de}}
+
+{{Draft categories|
+[[Category:Procurement]]
+[[Category:Supply chain management]]
+[[Category:Pricing]]
+}}

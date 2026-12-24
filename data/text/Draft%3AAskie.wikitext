@@ -1,0 +1,64 @@
+{{AfC submission|d|nn|u=Tech-terminology|ns=118|decliner=Bonadea|declinets=20261201180231|reason2=ai|ts=20261201174733}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Drafted with Claude, an AI assistant by Anthropic, from the published sources cited; I reviewed it and requested edits before submitting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Tech-terminology|Tech-terminology]] ([[User talk:Tech-terminology|talk]]) 17:47, 1 December 2026 (UTC)}}
+
+----
+{{Short description|AI companion app for children}}
+{{Draft topics|internet-culture|software|stem}}
+{{AfC topic|product}}
+
+{{Infobox software
+| name                   = Askie
+| title                  = AI for Kids・Askie
+| developer              = Askie Kids AI Limited
+| released               = {{Start date and age|2025|08|28|df=yes}}
+| operating system       = [[iOS]], [[iPadOS]], [[Android (operating system)|Android]], web
+| language               = English, Brazilian Portuguese, German, Spanish, French, Hebrew, Japanese, Arabic, Russian, Italian, Chinese
+| genre                  = [[Educational software]], [[Chatbot]]
+| license                = [[Proprietary software|Proprietary]] ([[freemium]])
+| website                = {{URL|https://kidsai.app}}
+}}
+
+'''Askie''' (marketed as '''AI for Kids・Askie''') is a voice-first [[artificial intelligence]] companion app for children, intended for ages roughly 4 to 15. Children talk to the app by voice to ask questions, get help with homework, generate stories and create images, while parents manage the experience through a separate dashboard.<ref name="cybernews" /><ref name="appadvice" /> It is developed by Askie Kids AI Limited, a company registered in England and Wales, and was founded by software engineer Saar Benodiz.<ref name="companieshouse" /><ref name="cybernews" />
+
+== History ==
+Benodiz has said he started the project after his child asked another AI platform about snakes and received a reply with graphic descriptions of venomous bites, which he judged unsuitable for a young child.<ref name="appadvice" /> The iOS app was released on 28 August 2025.<ref name="appstore" /> At launch the app used [[OpenAI]]'s [[GPT-5]] model for conversation, with additional child-safety filtering layered on top.<ref name="appadvice" />
+
+A classroom version, '''Askie for Schools''', was later introduced with teacher dashboards, student access codes and teacher-assigned learning units.<ref name="producthunt-schools" />
+
+== Features ==
+Askie is designed so that children who cannot yet read or spell fluently can use it by speaking rather than typing.<ref name="appstore" /> Its main activities include:
+* open-ended question answering, with replies adjusted to the child's age;<ref name="cybernews" />
+* homework and study help;<ref name="appadvice" />
+* interactive storytelling;<ref name="appstore" />
+* AI image generation from a child's description.<ref name="appstore" />
+
+Parents set up a profile for each child and, according to the developer, can review conversation transcripts and generated artwork behind a parent-only PIN.<ref name="facts" /> The app carries no advertising and is offered on a [[freemium]] subscription model.<ref name="cybernews" />
+
+== Safety and privacy ==
+The developer states that the app complies with the US [[Children's Online Privacy Protection Act]] (COPPA), filters content in real time, and does not sell children's data.<ref name="appstore" /> Reviewers have focused on these safeguards. ''[[Cybernews]]'' described the safety filtering as built in from the start rather than added afterwards.<ref name="cybernews" />
+
+== Reception ==
+In 2025 ''[[AppAdvice]]'' profiled Askie as an AI assistant built specifically for children.<ref name="appadvice" /> ''Cybernews'' reviewed the app in 2026.<ref name="cybernews" /> It was later named the top AI app for kids in a ''Cybernews'' 2026 guide.{{citation needed|date=November 2026}} The Educational App Store gave the app its five-star certification.<ref name="eas" /> Askie won a 2026 National Parenting Product Award (NAPPA).{{citation needed|date=November 2026}}
+
+== See also ==
+* [[Educational technology]]
+* [[Artificial intelligence in education]]
+
+== References ==
+{{Reflist|refs=
+<ref name="appadvice">{{cite web |title=Askie is an AI Assistant Built Specifically for Kids |url=https://appadvice.com/post/askie-is-an-ai-assistant-built-specifically-for-kids/782671 |website=AppAdvice |date=1 December 2025 |access-date=24 November 2026}}</ref>
+<ref name="cybernews">{{cite web |title=Askie AI for kids review (2026): is this safe AI tool for kids worth it? |url=https://cybernews.com/ai-tools/askie-ai-review/ |website=Cybernews |year=2026 |access-date=24 November 2026}}</ref>
+<ref name="eas">{{cite web |title=Askie |url=https://www.educationalappstore.com/app/askie |website=Educational App Store |access-date=24 November 2026}}</ref>
+<ref name="appstore">{{cite web |title=AI for kids・Askie |url=https://apps.apple.com/gb/app/ai-for-kids-askie/id6749299565 |website=App Store |publisher=Apple |access-date=24 November 2026}}</ref>
+<ref name="companieshouse">{{cite web |title=Askie Kids AI Limited, company number 16991192 |url=https://find-and-update.company-information.service.gov.uk/company/16991192 |website=Companies House |access-date=24 November 2026}}</ref>
+<ref name="facts">{{cite web |title=Askie Facts and Press Kit |url=https://kidsai.app/facts |publisher=Askie Kids AI Limited |access-date=24 November 2026}}</ref>
+<ref name="producthunt-schools">{{cite web |title=Askie for Schools |url=https://www.producthunt.com/products/askie-for-schools |website=Product Hunt |access-date=24 November 2026}}</ref>
+}}
+
+[[:Category:2025 software]]
+[[:Category:Educational software]]
+[[:Category:Chatbots]]
+[[:Category:Children's educational software]]
+[[:Category:IOS software]]
+[[:Category:Android (operating system) software]]

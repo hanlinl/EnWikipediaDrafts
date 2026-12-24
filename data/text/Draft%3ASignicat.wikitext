@@ -1,0 +1,112 @@
+{{AfC submission|d|corp|u=Pesas123|ns=118|decliner=Helpful Raccoon|declinets=20261006205343|ts=20261006200055}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Sourced to list entries and routine coverage of business transactions, product announcements, etc. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 20:53, 6 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used AI to help me with linking and referencing external sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Pesas123|Pesas123]] ([[User talk:Pesas123|talk]]) 20:00, 6 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Pesas123|Pesas123]] ([[User talk:Pesas123|talk]]) 19:57, 6 October 2026 (UTC)}}
+
+----
+
+{{Short description|Norwegian digital identity company}}
+{{Draft topics|northern-europe|business-and-economics}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox company
+| name = Signicat AS
+| logo = Signicat-logo-with-Trusted-Digital-Identity-tagline-TM---coloured.png
+| logo_alt = Signicat logo
+| type = [[Aksjeselskap|Private limited company]]
+| industry = [[Financial technology]], [[digital identity]]
+| founded = 2006 (as Kantega Secure Identity)<br />2007 (as Signicat)<ref name="cw2007" />
+| founder = Gunnar Nordseth<ref name="finextra2020" />
+| hq_location_city = [[Trondheim]]
+| hq_location_country = Norway
+| key_people = Asger Hattel ([[Chief executive officer|CEO]])<ref name="finextra2020" />
+| revenue = {{increase}} €42 million (2020)<ref name="baltictimes2021" />
+| owner = [[Nordic Capital]] (majority)<ref name="finovate2019" />
+| subsidiaries = Dokobit
+| website = {{URL|https://www.signicat.com}}
+}}
+'''Signicat AS''' is a Norwegian technology company headquartered in [[Trondheim]] that provides [[electronic identification]], [[identity verification service|identity verification]], [[authentication]] and [[electronic signature]] services. Its customers are mainly organisations in regulated sectors, such as banks, insurers and public authorities.<ref name="cw2007" /><ref name="finovate2019" /> The company was spun off from the Norwegian IT consultancy [[Kantega]] in 2007 and has been majority-owned by the [[private equity]] firm [[Nordic Capital]] since 2019.<ref name="cw2007" /><ref name="finovate2019" />
+
+== History ==
+=== Origins ===
+Signicat originated in the Norwegian IT consultancy [[Kantega]], which began selling an online service for identification and signing with national electronic IDs in 2005.<ref name="cw2007" /> The activity was organised as a subsidiary, Kantega Secure Identity, in 2006. In August 2007 the subsidiary became an independent company under the name Signicat, with Gunnar Nordseth as managing director and offices in [[Oslo]] and Trondheim.<ref name="cw2007" /> At the time, the service could identify around 12 million internet users in Norway, Sweden, Denmark and Finland.<ref name="cw2007" />
+
+By early 2019 Signicat had about 115 employees, offices in eight European countries and around 500 customers, including [[Klarna]], [[Rabobank]], [[Banco Santander|Santander]] and [[Société Générale]].<ref name="finovate2019" />
+
+=== Nordic Capital ownership ===
+In April 2019 the private equity firm Nordic Capital acquired Signicat from Secure Identity Holding, Viking Venture III and other shareholders. Viking Venture reinvested part of the proceeds and remained a minority owner.<ref name="finovate2019" /><ref name="biometric2019" /> In January 2020 Asger Hattel, formerly head of Nets Merchant Services, succeeded co-founder Gunnar Nordseth as [[chief executive officer]], and Johan Tjärnberg became chairman of the board.<ref name="finextra2020" /> Revenue grew from about €19 million in 2018 to €42 million in 2020.<ref name="finextra2020" /><ref name="baltictimes2021" />
+
+In 2020 the German [[Federal Office of Administration]] (''Bundesverwaltungsamt'') certified Signicat as an identification service provider for the [[German identity card]]. According to ''identity-economy.de'', it was the first foreign company, and the second company overall after [[Bundesdruckerei]], to receive this certification.<ref name="keuper2020" />
+
+=== Acquisitions ===
+Since the change of ownership in 2019, Signicat has grown largely through acquisitions of identity and signing companies in other European countries.<ref name="fintechfutures2021" /><ref name="fintechfutures2025" />
+
+In July 2019 Signicat acquired the Norwegian identity verification company Idfy,<ref name="finextra2019" /> followed in April 2020 by the Dutch digital identity provider Connectis.<ref name="kpmg2020" /><ref name="fintechfutures2021" /> In 2021 it bought the Norwegian mobile authentication company Encap Security from [[AllClear ID]],<ref name="baltictimes2021" /><ref name="fintechfutures-encap" /> the Spanish video identification company Electronic IDentification in July,<ref name="fintechfutures2021" /><ref name="regtech2021" /><ref name="biometric2021" /> and the Lithuanian e-signature provider Dokobit in August.<ref name="fintechfutures2021" /><ref name="baltictimes2021" />
+
+Further acquisitions included the British fraud prevention company Sphonic in 2022<ref name="ffnews2022" /> and the Icelandic e-signature company Smartworks in 2024.<ref name="biometric2024" /> In July 2025 Signicat acquired the Dutch [[Near-field communication|NFC]] identity document verification company Inverid from Main Capital.<ref name="fintechfutures2025" />
+
+=== European Digital Identity Wallet pilots ===
+From 2022 Signicat took part in Large-Scale Pilots launched by the [[European Commission]] to test the European Digital Identity Wallet, including the EU Digital Identity Wallet Consortium (EWC) and the Nordic-Baltic eID Project (NOBID). In 2025 it also joined the WE BUILD and APTITUDE consortia.<ref name="biometric2025" />
+
+== Products and services ==
+Signicat provides electronic identification and authentication, identity verification, electronic signatures and digital onboarding services, mainly for banks, insurers and other regulated businesses.<ref name="finovate2019" /> Its platform connects to national and bank-issued electronic identity schemes, including [[BankID (Norway)|Norwegian BankID]], [[BankID (Sweden)|Swedish BankID]], Danish [[MitID]], Finnish bank IDs (FTN) and Italian SPID. The company has also launched an eID and wallet hub intended to support the EU Digital Identity Wallet under [[eIDAS]] 2.0 alongside existing national schemes.<ref name="idtechwire" />
+
+Its identity verification products include document scanning, facial [[biometrics]], video identification and NFC reading of chip-based identity documents. The video and NFC technologies came largely through the acquisitions of Electronic IDentification and Inverid.<ref name="biometric2021" /><ref name="fintechfutures2025" /> Signicat also offers a workflow tool for know-your-business (KYB) and [[anti–money laundering]] (AML) checks.<ref name="visa" /> Signicat has been a qualified [[trust service provider]] under the EU eIDAS regulation since November 2018.<ref name="adobe" />
+
+=== Dokobit ===
+Dokobit is an electronic signature and document management service founded in Lithuania in 2008. Before Signicat acquired it in August 2021, it also operated in Estonia, Latvia and Iceland, and its chief executive was Gintas Balčiūnas.<ref name="fintechfutures2021" /><ref name="baltictimes2021" /> After the acquisition it continued to operate under its own brand as Dokobit by Signicat.<ref name="baltictimes2021" />
+
+The service is used to sign, seal, validate and manage electronic documents and supports simple, advanced and [[qualified electronic signature]]s. Dokobit is listed on the EU trusted list as a qualified trust service provider for the validation of qualified electronic signatures and seals.<ref name="eidas-tl" />
+
+== Operations ==
+Signicat is headquartered in Trondheim. In 2019 it had offices in Norway, Sweden, Finland, Denmark, the United Kingdom, Germany, the Netherlands and Portugal.<ref name="finovate2019" /> Later acquisitions added operations in Spain, Lithuania, Iceland and the United Kingdom, among others.<ref name="baltictimes2021" /><ref name="ffnews2022" /><ref name="biometric2024" />
+
+== Leadership ==
+Co-founder Gunnar Nordseth led Signicat from its establishment as an independent company in 2007.<ref name="cw2007" /> He was succeeded as chief executive officer by Asger Hattel on 8 January 2020 and moved to a business development role. Johan Tjärnberg, former chief executive of [[Bambora]], was appointed chairman of the board at the same time.<ref name="finextra2020" />
+
+== Recognition ==
+Signicat was included in the ''[[Financial Times]]'' FT1000 list of Europe's fastest-growing companies in 2021.<ref name="ft2021" /> In 2025 and 2026 the ''Financial Times'' and [[Statista]] named Signicat among "Europe's Long-Term Growth Champions", a list of 300 European companies with sustained growth over the previous decade.<ref name="statista2026" /><ref name="nordiccapital-ltgc" /> In 2025 the Norwegian magazine ''Innomag'' ranked Signicat second in its list of Norway's 25 most innovative companies.<ref name="innomag2025" />
+
+== References ==
+{{reflist|refs=
+<ref name="cw2007">{{cite news |last=Schreurs |first=Nard |date=20 August 2007 |title=Kantega-datter skilles ut |url=https://www.cw.no/drift-nett-tjenester/kantega-datter-skilles-ut/893805 |work=Computerworld Norge |language=no}}</ref>
+<ref name="finovate2019">{{cite web |date=April 2019 |title=Signicat Acquired by Nordic Capital |url=https://finovate.com/signicat-acquired-by-nordic-capital/ |website=Finovate}}</ref>
+<ref name="biometric2019">{{cite web |date=April 2019 |title=Nordic Capital acquires digital identity firm Signicat |url=https://www.biometricupdate.com/201904/nordic-capital-acquires-digital-identity-firm-signicat |website=Biometric Update}}</ref>
+<ref name="finextra2020">{{cite news |date=January 2020 |title=Signicat appoints new CEO and chairman |url=https://www.finextra.com/newsarticle/35028/signicat-appoints-new-ceo-and-chairman |work=Finextra}}</ref>
+<ref name="finextra2019">{{cite press release |date=July 2019 |title=Signicat acquires Norwegian digital identity specialist Idfy |url=https://www.finextra.com/pressarticle/79002/signicat-acquires-norwegian-digital-identity-specialist-idfy |publisher=Finextra}}</ref>
+<ref name="kpmg2020">{{cite web |date=April 2020 |title=Signicat acquires Dutch identity specialist Connectis |url=https://home.kpmg/nl/nl/home/insights/2020/04/signicat-acquires-dutch-identity-specialist-connectis-to-create-europes-strongest-digital-identity-platform.html |publisher=KPMG Netherlands |archive-url=https://web.archive.org/web/20210427173547/https://home.kpmg/nl/nl/home/insights/2020/04/signicat-acquires-dutch-identity-specialist-connectis-to-create-europes-strongest-digital-identity-platform.html |archive-date=27 April 2021 |url-status=dead}}</ref>
+<ref name="fintechfutures2021">{{cite news |date=1 September 2021 |title=Signicat acquires e-signature firm Dokobit |url=https://www.fintechfutures.com/m-a/signicat-acquires-e-signature-firm-dokobit |work=FinTech Futures}}</ref>
+<ref name="keuper2020">{{cite web |last=Keuper |first=Ralf |date=14 May 2020 |title=Signicat zertifiziert: Vertrauen durch Personalausweis |url=https://identity-economy.de/signicat-zertifiziert-vertrauen-durch-personalausweis |website=identity-economy.de |language=de}}</ref>
+<ref name="regtech2021">{{cite web |year=2021 |title=Signicat bolsters RegTech footprint with Electronic IDentification acquisition |url=https://regtechanalyst.com/signicat-bolsters-regtech-footprint-with-electronic-identification-acquisition-in-regtech/ |website=RegTech Analyst}}</ref>
+<ref name="biometric2021">{{cite web |date=July 2021 |title=Signicat adds biometric video capabilities with Electronic IDentification acquisition |url=https://www.biometricupdate.com/202107/signicat-adds-biometric-video-capabilities-with-electronic-identification-acquisition |website=Biometric Update}}</ref>
+<ref name="baltictimes2021">{{cite news |date=30 August 2021 |title=Norway's Signicat buys Lithuania's e-signing solutions provider Dokobit |url=https://www.baltictimes.com/norway_s_signicat_buys_lithuania_s_e-signing_solutions_provider_dokobit |work=[[The Baltic Times]] |agency=LETA/BNS}}</ref>
+<ref name="fintechfutures-encap">{{cite news |year=2021 |title=Signicat buys Encap Security to combine mobile identity and authentication businesses |url=https://www.fintechfutures.com/cybersecurity/signicat-buys-encap-security-to-combine-mobile-identity-and-authentication-businesses |work=FinTech Futures}}</ref>
+<ref name="ffnews2022">{{cite news |year=2022 |title=Signicat acquires UK-based anti-fraud and identity technology company Sphonic |url=https://ffnews.com/newsarticle/signicat-acquires-uk-based-anti-fraud-and-identity-technology-company-sphonic/ |work=FF News}}</ref>
+<ref name="biometric2024">{{cite web |date=March 2024 |title=Signicat adds digital signature expertise with Smartworks acquisition |url=https://www.biometricupdate.com/202403/signicat-adds-digital-signature-expertise-with-smartworks-acquisition |website=Biometric Update}}</ref>
+<ref name="fintechfutures2025">{{cite news |date=July 2025 |title=Digital identity firm Signicat acquires Inverid |url=https://www.fintechfutures.com/m-a/digital-identity-firm-signicat-acquires-inverid |work=FinTech Futures}}</ref>
+<ref name="biometric2025">{{cite web |date=November 2025 |title=Signicat warns lack of clarity on business model could hold back EUDI Wallet benefits |url=https://www.biometricupdate.com/202511/signicat-warns-lack-of-clarity-business-model-could-hold-back-eudi-wallet-benefits |website=Biometric Update}}</ref>
+<ref name="idtechwire">{{cite web |title=Signicat launches eID and wallet hub for eIDAS 2.0 transition |url=https://idtechwire.com/signicat-launches-eid-and-wallet-hub-for-eidas-2-0-transition/ |website=ID Tech Wire}}</ref>
+<ref name="eidas-tl">{{cite web |title=Trusted List: Lithuania, Dokobit |url=https://eidas.ec.europa.eu/efda/trust-services/browse/eidas/tls/tl/LT/tsp/6/service/3 |website=eIDAS Dashboard |publisher=[[European Commission]]}}</ref>
+<ref name="ft2021">{{cite news |year=2021 |title=FT1000: the fifth annual list of Europe's fastest-growing companies |url=https://www.ft.com/content/8b37a92b-15e6-4b9c-8427-315a8b5f4332 |work=[[Financial Times]]}}</ref>
+<ref name="statista2026">{{cite web |title=Europe's Long-Term Growth Champions 2026 |url=https://rankings.statista.com/en/fastest-growing-companies/rankings/long-term-growth-champions-europe-2026/#ranking-details |publisher=[[Statista]]}}</ref>
+<ref name="innomag2025">{{cite web |year=2025 |title=Norges 25 mest innovative virksomheter 2025 |url=https://www.innomag.no/norges-25-mest-innovative-virksomheter-2025-2/ |website=Innomag |language=no}}</ref>
+<ref name="adobe">{{cite web |title=Signicat |url=https://helpx.adobe.com/document-cloud/digital-identity/signicat.html |website=Adobe Help Center |publisher=[[Adobe Inc.]]}}</ref>
+<ref name="visa">{{cite web |title=Signicat customer story |url=https://corporate.visa.com/en/customer-stories/signicat.html |publisher=[[Visa Inc.]]}}</ref>
+<ref name="nordiccapital-ltgc">{{cite press release |title=Nordic Capital-backed Signicat included in Financial Times-Statista's Europe's Long-Term Growth Champions for the second consecutive year |url=https://www.nordiccapital.com/news-views/press-releases/nordic-capital-backed-signicat-included-in-financial-times-statista-s-europe-s-long-term-growth-champions-for-the-second-consecutive-year/ |publisher=[[Nordic Capital]]}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://www.signicat.com}}
+
+{{Draft categories|
+[[Category:Financial technology companies]]
+[[Category:Technology companies of Norway]]
+[[Category:Companies based in Trondheim]]
+[[Category:Norwegian companies established in 2007]]
+[[Category:Identity management]]
+[[Category:Private equity portfolio companies]]
+}}

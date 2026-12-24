@@ -1,0 +1,50 @@
+{{AfC submission|d|corp|u=Ml5616|ns=118|decliner=Mekomo|declinets=20261015102846|ts=20261015072206}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude, Gemini and Perplexity to search for websites relating to Rosary Labs, and used them to structure my write-up and correct my grammar.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Ml5616|Ml5616]] ([[User talk:Ml5616|talk]]) 07:22, 15 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Ml5616|Ml5616]] ([[User talk:Ml5616|talk]]) 07:16, 15 October 2026 (UTC)}}
+
+----
+
+{{Short description|Rosary Labs an AI company}}
+{{Draft topics|internet-culture|software|business-and-economics|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox company
+| name         = Rosary Labs
+| type         = Private
+| industry     = [[Artificial intelligence]]
+| founded      = 2023
+| founders     = May Law<br />Tan Nian Wei
+| hq_location_city    = [[Kuala Lumpur]]
+| hq_location_country = Malaysia
+| products     = Rosary Search<br />Rosary AEC
+| website      = {{URL|https://www.rosarylabs.ai}}
+}}
+
+'''Rosary Labs''' is a Malaysian technology company that develops artificial intelligence solutions for technical and knowledge-intensive industries, including construction, energy and legal.<ref name="website">{{cite web |title=Rosary Labs |url=https://www.rosarylabs.ai |publisher=Rosary Labs |access-date=2026-10-15}}</ref><ref name="bfm">{{cite web |title=Rosary Labs: Vertical AI Built for O&G, Law & Utilities? |url=https://www.bfm.my/content/podcast/rosary-labs-vertical-ai-built-for-oandg-law-and-utilities |website=BFM 89.9 |publisher=Business FM |date=April 2025 |access-date=2026-10-15}}</ref><ref name="star">{{cite news |last=Chew |first=Nicole |title=Brainy AI that crunches complex data |url=https://www.thestar.com.my/business/business-news/2025/08/16/brainy-ai-that-crunches-complex-data |work=[[The Star (Malaysia)|The Star]] |date=16 August 2025 |url-access=subscription |access-date=2026-10-15}}</ref>
+
+== History ==
+Rosary Labs was co-founded by May Law and Tan Nian Wei. Both began their careers as data scientists at PETRONAS Research.<ref name="bfm" /><ref name="apu">{{cite web | title = Enterprise @ APU | url = https://enterprise.sites.apiit.edu.my/ess-20260127/ | publisher = Asia Pacific University of Technology & Innovation | language = en | access-date = 2026-10-15}}</ref><ref name="edge">{{cite news |title=Nurturing Talent: Raising Malaysia's AI champions |url=https://theedgemalaysia.com/node/765742 |work=The Edge Malaysia |date=11 August 2025 |access-date=2026-10-15}}</ref>
+
+The company began as V-Cred, a venture in the first cohort of [[PETRONAS]] Innovation Garage (PING), a corporate incubator targeted at employee-led innovation in 2023.<ref name="ping">{{cite web |url=https://www.petronas.com/ping#JbopTabs4 |title=PING Ventures |publisher=PETRONAS |access-date=2026-10-15}}</ref> It initially focused on using alternative data for credit risk assessment.<ref name="star" /> In the same year, the team placed second at the ASEAN edition of the RHB "Get Your Hack On" hackathon and the first ImpactHack 2023 Hackathon by Standard Chartered.<ref name="rhb">{{cite web |title=Congratulations to all the winners of RHB Get Your Hack On ASEAN Edition 2023 |url=https://www.linkedin.com/posts/congratulations-to-all-the-winners-of-rhb-share-7025324138537918464-3Ppl/ |publisher=RHB Banking Group |via=LinkedIn |date=<!-- post date --> |access-date=2026-10-15 |archive-url=<!-- Wayback link --> }}</ref><ref name="dna-impacthack">{{cite news |title=ImpactHack 2023 Hackathon by Standard Chartered |url=https://www.digitalnewsasia.com/startups/team-dobetter-wins-first-impacthack-2023-hackathon-standard-chartered |work=Digital News Asia |date=6 July 2023 |access-date=2026-10-15}}</ref>
+
+The company later shifted its focus to AI application in the legal industry. In 2024, it was one of seven startups named winners of MYHackathon 2024 Cohort 1, responding to a problem statement from the Legal Aid Department in Malaysia.<ref name="mosti-myhackathon">{{cite press release |title=MOSTI Announces Seven Local Startups as Winners of MYHackathon 2024 Cohort 1 |url=https://dmedia.penerangan.gov.my/upload/sm/14102024.125050765.pdf |publisher=Ministry of Science, Technology and Innovation (Malaysia) |date=14 October 2024 |format=PDF |access-date=2026-10-15}}</ref><ref>{{cite web | title = MOSTI announces seven local startups as winners of MYHackathon 2024 Cohort 1 | url = https://www.digitalnewsasia.com/digital-economy/mosti-announces-seven-local-startups-winners-myhackathon-2024-cohort-1 | publisher = Digital News Asia | language = en | access-date = 2026-10-15}}</ref>
+
+It later rebranded as Rosary Labs in 2025.<ref name="bfm" />
+
+== Products ==
+=== Rosary Search ===
+Rosary Search is a multimodal search engine for domain-specific documents. According to the Star, the company "put(s) a 'brain' on top of an existing knowledge base", describing the [[retrieval-augmented generation]] (RAG) technique that retrieves and ranks information before passing the most relevant information through a Language Model to synthesise the findings. The company specialises in the first half of RAG: building data pipeline, search and ranking systems before the data enters the Language Model. It was first applied in legal research, and later extended to the energy and utilities sector, including equipment failure and geoscience analysis. The system is described to have [[multimodality]], enabling retrieval of images such as diagrams, flowcharts, graphs and tables found in failure reports, maintenance logs and technical codes.<ref name="star"/> 
+
+=== Rosary AEC ===
+Rosary AEC is a plugin for Autodesk Revit, a building information modelling (BIM) software used in architecture, engineering and construction (AEC). According to the company's website, it checks BIM models against local regulatory standards, such as the Uniform Building By-Laws 1984, and generates bill of quantities in accordance with the Standard Method of Measurement 3.<ref name="website"/>
+
+== Funding ==
+Rosary Labs has been described as bootstrapped, with support from PING, [[Cradle Fund]], MYHackathon, Malaysia Petroleum Resource Corporation (MPRC) and Solarvest.<ref name="bfm" /><ref name="mprc">{{cite web | title = OGSE Development Grant | url = https://mprc.gov.my/ogse/ogse-dg/ | publisher = Malaysia Petroleum Resources Corporation | language = en | access-date = 2026-03-30}}</ref><ref name="chinapress">{{cite web | title = Petronas PING培育员工成为企业家 支持初创企业展翅高飞 | url = https://www.chinapress.com.my/20241025/petronas-ping%e5%9f%b9%e8%82%b2%e5%91%98%e5%b7%a5%e6%88%90%e4%b8%ba%e4%bc%81%e4%b8%9a%e5%ae%b6-%e6%94%af%e6%8c%81%e5%88%9d%e5%88%9b%e4%bc%81%e4%b8%9a%e5%b1%95%e7%bf%85%e9%ab%98%e9%a3%9e/ | publisher = China Press | language = zh | date = 2024-10-24 | access-date = 2026-10-15}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

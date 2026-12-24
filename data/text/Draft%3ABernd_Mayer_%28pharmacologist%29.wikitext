@@ -1,0 +1,54 @@
+{{Short description|Internationally active pharmacologist with focus on cardiovascular pharmacology and nicotine. }}
+{{Draft topics|biography|stem}}
+{{AfC topic|blp}}
+{{AfC submission|||ts=20261030164110|u=Beli Nikotin|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help translate and adapt material from the existing German Wikipedia article into English, to improve wording and structure, and to format citations and references in Wikipedia style. The biographical information and research content were based on the existing German Wikipedia article and on the published and institutional sources cited in the draft. I reviewed and edited the resulting text before submitting it.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Beli Nikotin|Beli Nikotin]] ([[User talk:Beli Nikotin|talk]]) 16:41, 30 October 2026 (UTC)}}
+{{AfC submission|T}}
+
+{{subst submission/draftnew}} {{subst submission/coi|coi}}
+
+'''Bernhard-Michael Mayer''', also known as '''Bernd Mayer''' (born 25 July 1959 in [[Graz]], Austria), is an Austrian [[pharmacologist]] and [[toxicologist]] and former professor of pharmacology and toxicology at the [[University of Graz]]. His research has focused on [[nitric oxide]] and [[Cyclic guanosine monophosphate|cyclic GMP]] signalling, organic nitrates, oxidative stress, and the pharmacology and toxicology of [[nicotine]] and [[Electronic cigarette|electronic cigarettes]].<ref name="OeAW">{{cite web |title=Bernd Mayer |url=https://www.oeaw.ac.at/en/m/mayer-bernd |access-date=30 October 2026 |publisher=Austrian Academy of Sciences}}</ref>
+
+== Education and career ==
+Mayer studied chemistry and physics at the University of Graz and received his doctorate in 1983. After working at the university's Institute of Pharmacodynamics and Toxicology, he spent several years conducting research at the Institute of Pharmacology of the [[Free University of Berlin]]. He completed his habilitation in biochemical pharmacology at the University of Graz in 1991.<ref>{{cite web |title=Bernd Mayer – Erwin Schrödinger Prize 2009 |url=https://stipendien.oeaw.ac.at/en/preise/naturwissenschaften/erwin-schroedinger-preis/preistraegerinnen/bernd-mayer |access-date=30 October 2026 |publisher=Austrian Academy of Sciences}}</ref>
+
+Mayer became head of the Institute of Pharmacology and Toxicology in 1998 and was appointed full professor of pharmacology and toxicology in 1999. The University of Graz lists him as head of Pharmacology and Toxicology from 1998 to 2004 and as an appointed professor in pharmacology and toxicology from 1999 to 2024.<ref>{{cite web |title=History of the Department of Pharmaceutical Sciences |url=https://pharmazie.uni-graz.at/en/about-the-institute/unsere-geschichte/ |access-date=30 October 2026 |publisher=University of Graz}}</ref>
+
+From 2004 until his retirement from active university service in 2024, Mayer headed the Division of Pharmacology and Toxicology at the Institute of Pharmaceutical Sciences of the University of Graz. The university announced his retirement in October 2024.<ref>{{cite web |date=9 October 2024 |title=Emeritus status and retirement |url=https://pharmazie.uni-graz.at/en/news/emeritierung-und-pensionierung/ |access-date=30 October 2026 |publisher=University of Graz}}</ref> The Austrian Academy of Sciences lists him as a retired full university professor and as a corresponding member of its Division of Mathematics and Natural Sciences since 2010.<ref name="OeAW" />
+
+== Research ==
+Mayer's research has included biological signalling in blood vessels and the heart. Major topics of his work have been [[nitric oxide]] (NO), [[Nitric oxide synthase|nitric oxide synthases]], [[Cyclic guanosine monophosphate|cyclic GMP]], oxidative stress, and the pharmacology of organic nitrates.<ref>{{cite web |title=Bernd Mayer – Erwin Schrödinger Prize 2009 |url=https://stipendien.oeaw.ac.at/en/preise/naturwissenschaften/erwin-schroedinger-preis/preistraegerinnen/bernd-mayer |access-date=30 October 2026 |publisher=Austrian Academy of Sciences}}</ref>
+
+One focus of his research group was the molecular mechanism underlying the vasodilatory action of [[nitroglycerin]]. The group investigated the bioactivation of organic nitrates and the enzymatic and vascular signalling pathways involved.<ref>{{cite web |title=Bernd Mayer – Erwin Schrödinger Prize 2009 |url=https://stipendien.oeaw.ac.at/en/preise/naturwissenschaften/erwin-schroedinger-preis/preistraegerinnen/bernd-mayer |access-date=30 October 2026 |publisher=Austrian Academy of Sciences}}</ref>
+
+Since the 2000s, Mayer has also studied the pharmacology and toxicology of [[nicotine]] and the health effects of electronic cigarettes.
+
+In 2014, Mayer examined the historical basis of the widely cited claim that 50–60 mg of nicotine can be lethal to an adult. He traced this estimate to nineteenth-century self-experiments and, on the basis of documented cases of nicotine poisoning, argued that the lower limit of a lethal oral dose in humans is likely to be substantially higher.<ref>{{cite journal |last=Mayer |first=Bernd |year=2014 |title=How much nicotine kills a human? Tracing back the generally accepted lethal dose to dubious self-experiments in the nineteenth century |journal=Archives of Toxicology |volume=88 |issue=1 |pages=5–7 |doi=10.1007/s00204-013-1127-0 |pmid=24091634 |pmc=3880486 |bibcode=2014ArTox..88....5M }}</ref>
+
+His research group also investigated possible effects of constituents of electronic-cigarette aerosols on vascular and airway function. A 2019 study examined the effects of several flavouring compounds used in electronic-cigarette refill liquids on endothelial and vascular function.<ref>{{cite journal |last1=Wölkart |first1=Gerald |last2=Kollau |first2=Alexander |last3=Stessel |first3=Heike |year=2019 |title=Effects of flavoring compounds used in electronic cigarette refill liquids on endothelial and vascular function |journal=PLOS ONE |volume=14 |issue=9 |article-number=e0222152 |doi=10.1371/journal.pone.0222152 |doi-access=free |pmid=31498828 |pmc=6733504 |bibcode=2019PLoSO..1422152W }}</ref>
+
+In 2023, the group compared the effects of tobacco smoke and electronic-cigarette vapor on endothelium-dependent vascular relaxation and nitric-oxide signalling. In the experimental model used, tobacco smoke and electronic-cigarette vapor had different effects, and the authors found no evidence that nicotine itself impaired endothelium-dependent relaxation or nitric-oxide signalling.<ref>{{cite journal |last1=Wölkart |first1=Gerald |last2=Kollau |first2=Alexander |last3=Russwurm |first3=Michael |last4=Koesling |first4=Doris |last5=Schrammel |first5=Astrid |last6=Mayer |first6=Bernd |year=2023 |title=Varied effects of tobacco smoke and e-cigarette vapor suggest that nicotine does not affect endothelium-dependent relaxation and nitric oxide signaling |journal=Scientific Reports |volume=13 |issue=1 |article-number=15833 |doi=10.1038/s41598-023-42750-6 |doi-access=free |pmid=37739972 |pmc=10517138 |bibcode=2023NatSR..1315833W }}</ref>
+
+A study published in 2026 compared the effects of tobacco smoke and electronic-cigarette vapor on human bronchial epithelial cells. Under the experimental conditions used, tobacco smoke caused disruption of epithelial barrier function, inflammatory responses and DNA damage, whereas corresponding effects were not observed with the electronic-cigarette vapor tested.<ref>{{cite journal |last1=Mayer |first1=Bernd |last2=Kollau |first2=Alexander |last3=Kappaun |first3=Wolfgang |last4=Rauchegger |first4=Katrin |last5=Wölkart |first5=Gerald |last6=Toedtling |first6=Alexander |last7=Schrammel |first7=Astrid |year=2026 |title=Tobacco smoke but not e-cigarette vapor induces epithelial barrier disruption, inflammation, and DNA damage in human Calu-3 cells |journal=Scientific Reports |volume=16 |issue=1 |article-number=16748 |doi=10.1038/s41598-026-45438-9 |doi-access=free |pmid=41957388 |pmc=13223236 |bibcode=2026NatSR..1616748M }}</ref>
+
+== Selected book ==
+Mayer, Bernd. ''Die E-Zigarette: Fakten und Mythen''. Vienna: Delta X Verlag, 2020. ISBN 978-3-903229-22-8.<ref>{{Cite book |last=Mayer |first=Bernd |title=Die E-Zigarette: Fakten & Mythen |date=2020 |publisher=Delta X Verlag |isbn=978-3-903229-22-8 |location=Wien |language=de |trans-title=The E-cigarette: Facts & Myths}}</ref>
+
+== Awards and honours ==
+The Austrian Academy of Sciences lists the following selected honours and awards:<ref name="OeAW" />
+
+1993: Herba Prize
+
+1995: Sandoz Prize for Biology
+
+1999: Research Prize of the State of Styria
+
+2009: [[Erwin Schrödinger Prize]] of the Austrian Academy of Sciences
+
+2010: Corresponding Member of the Austrian Academy of Sciences
+
+2013: Phoenix Science Prize for Pharmacy (Pharmacology)
+
+== References ==
+{{reflist}}
+{{Authority control}}

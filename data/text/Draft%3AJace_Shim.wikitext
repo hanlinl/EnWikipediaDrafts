@@ -1,0 +1,78 @@
+{{AfC submission|d|n|u=Clahana|ns=118|decliner=A.Classical-Futurist|declinets=20261026005412|reject=yes|ts=20261026004824}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Clahana|ns=118|decliner=Wikipedian12512|declinets=20261020001555|small=yes|ts=20261019011639}} <!-- Do not remove this line! -->
+{{AfC submission|d|bio|u=Clahana|ns=118|decliner=Kisseran|declinets=20261016123652|reason2=ilc|small=yes|ts=20261016063309}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=It needs to be reviewed by someone fluent in both Korean and English first.  Cheers, <sub>[[Wikipedia:Wiki Workers United solidarity|In solidarity]]</sub> [[User:Wikipedian12512|Wikipedian12512]] ([[User talk:Wikipedian12512|Talking is fine]] &#124; [[Special:contributions/Wikipedian12512|contribs]]) 00:15, 20 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to help draft, translate and format this article in English wikitext, based on the subject's Korean Wikipedia article, published books and the cited news sources. I checked the content against the sources for accuracy. [Correction, 19 October 2026: I previously wrote here that I am the subject of the article. That was a mistake. I am a personal acquaintance of the subject, with no business or financial relationship and no compensation. See the talk page.]</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Clahana|Clahana]] ([[User talk:Clahana|talk]]) 01:16, 19 October 2026 (UTC)}}
+
+----
+
+{{Short description|South Korean consultant and author}}
+{{Draft topics|biography|asia}}
+{{AfC topic|blp}}
+
+{{Multiple issues|
+{{AI-generated|date=October 2026}}
+{{Autobiography|date=October 2026}}
+}}
+
+{{Infobox person
+| name             = Jace Shim
+| native_name      = 심준규
+| native_name_lang = ko
+| other_names      = Jun-kyu Shim
+| occupation       = Author, consultant
+}}
+
+'''Jace Shim''', also known as '''Jun-kyu Shim''' ({{langx|ko|심준규}}), is a South Korean business author and management consultant. He is the founder of TSCB Group and serves as an adjunct professor at [[Inha University]].
+
+== Education ==
+Shim received a doctoral degree in business administration from Inha University Graduate School in 2025.<ref name="phd">{{cite thesis
+ |last=Shim
+ |first=Jun-Kyu
+ |title=구매자가 인식한 ESG 경영이 사회적 자본과 공급사슬 성과에 미치는 영향
+ |degree=PhD
+ |publisher=Inha University Graduate School
+ |date=February 2025
+ |language=ko
+ |url=https://www.riss.kr/link?id=T17197919
+}}</ref>
+
+== Selected works ==
+* {{cite book
+ |last=Shim |first=Jun-Kyu
+ |title=FVS 마케팅
+ |publisher=Humancube
+ |year=2015
+ |isbn=9791195593149
+ |language=ko
+}}
+* {{cite book
+ |last1=Park |first1=Seung-wook
+ |last2=Shim |first2=Jun-Kyu
+ |last3=Kim |first3=Mi-hwa
+ |title=실천으로 완성하는 ESG 전략
+ |publisher=Hankyungsa
+ |year=2024
+ |isbn=9788968444968
+ |language=ko
+}}
+* {{cite book
+ |last=Shim |first=Jun-Kyu
+ |title=그린북 THE GREEN BOOK
+ |publisher=Provence
+ |year=2025
+ |isbn=9791198642738
+ |language=ko
+}}
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [https://www.tscbgroup.com/ TSCB Group official website]
+
+{{DEFAULTSORT:Shim, Jace}}
+[[:Category:South Korean non-fiction writers]]
+[[:Category:Living people]]

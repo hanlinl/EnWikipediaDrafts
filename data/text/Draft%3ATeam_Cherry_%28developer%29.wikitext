@@ -1,0 +1,71 @@
+{{AfC submission|d|corp|u=Logboy20000|ns=118|decliner=Stuartyeates|declinets=20261113071358|ts=20261112052946}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Interview-based pieces are primary sources unless adversarial. [[User:Stuartyeates|Stuartyeates]] ([[User talk:Stuartyeates|talk]]) 07:13, 13 November 2026 (UTC)}}
+
+{{AfC comment|1=See also [[Draft:Team Cherry]], rejected in January. [[User:Ansgar Slopsbane|Ansgar Slopsbane]] ([[User talk:Ansgar Slopsbane|talk]]) 09:34, 12 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>AI was used to find some of the sources/articles/interviews cited. No AI was used for the actual article text or information.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Logboy20000|Logboy20000]] ([[User talk:Logboy20000|talk]]) 05:29, 12 November 2026 (UTC)}}
+
+----
+
+{{Short description|Australian video game developer}}
+{{Draft topics|internet-culture|video-games}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox company
+| logo = Team Cherry Logo.png
+| logo_caption = Team Cherry's logo; Excluding the cherry art.
+| industry = Video Games
+| founded = {{Start date and age|df=yes|2012}}
+| founder = {{Unbulleted list|[[Ari Gibson]]|[[William Pellen]]}}
+| key_people = {{Unbulleted list|[[Ari Gibson]] (co-director)|[[William Pellen]] (co-director)|Jasmine Vine (programmer)}}<ref name="TC-About">{{Cite web |title=About |url=https://www.teamcherry.com.au/about |website=Team Cherry |access-date=2026-11-12 |language=en}}</ref>
+| website = https://www.teamcherry.com.au/
+}}'''Team Cherry''' is an [[Indie game|indie games]] studio based in [[Adelaide]], South Australia. The studio was founded in 2012 by [[Ari Gibson]] and [[William Pellen]]<ref>{{Cite web |last=Nadia |date=2014-12-01 |title=Hollow Knight: Interview with Indie Developer Team Cherry’s William Pellen and Ari Gibson |url=https://brutalgamer.com/2014/12/01/hollow-knight-interview-with-indie-developer-team-cherrys-william-pellen-and-ari-gibson/ |access-date=2026-11-12 |website=BrutalGamer |language=en-US}}</ref>. The studio is most well known for developing ''[[Hollow Knight]]'', and its sequel, ''[[Hollow Knight: Silksong]]''.
+
+== History ==
+=== Origins (2013-2014) ===
+Team Cherry's earliest known game is ''Hungry Knight'', a [[Adobe Flash|Flash]] game made with [[Stencyl]] by [[William Pellen]], [[Ari Gibson]] and Rohan Fraser for [[Ludum Dare]] 27 in August 2013.<ref name="ACMI">{{Cite web |last=Maxwell |first=Jini |date=2025-09-05 |title=From Ludum Dare to Pharloom |url=https://www.acmi.net.au/stories-and-ideas/from-ludum-dare-to-pharloom/ |access-date=2026-11-12 |website=ACMI |language=en}}</ref><ref name="GameInformer">{{Cite web |author=Game Informer Editorial |date=2018-10-15 |title=The Making of Hollow Knight |url=https://gameinformer.com/2018/10/15/the-making-of-hollow-knight |access-date=2026-11-12 |website=Game Informer |language=en}}</ref> Built around the jam's ten-second theme, it required the titular Hungry Knight to eat  cherries at least every ten seconds, which is speculated to be the source for the inclusion of the "cherry" in "Team Cherry".<ref name="ACMI" /> Its protagonist's design was nearly identical to that of the main character of ''Hollow Knight''.<ref name="ACMI" />
+
+Pellen and Gibson had known each other for years through mutual friends, in 2013 they began entering various game jams together.<ref name="GameInformer" /> The team missed the deadline for a jam with the theme "Beneath the Surface", but kept developing their idea of an insect knight exploring an underground ruined kingdom of bugs, which soon became the basis of ''Hollow Knight''.<ref name="GameInformer" /><ref name="MCV">{{Cite web |last=Dealessandri |first=Marie |date=2018-07-31 |title=When We Made… Hollow Knight |url=https://mcvuk.com/development-news/when-we-made-hollow-knight/ |access-date=2026-11-12 |website=MCV/Develop |language=en}}</ref>
+
+=== ''Hollow Knight's'' Kickstarter and development (2014-2017) ===
+On 19 November 2014, Gibson, Pellen and programmer [[David Kazi]] announced Team Cherry and ''Hollow Knight'' via a [[Kickstarter]] campaign.<ref name="ACMI" /> The campaign had a minimum funding goal of A$35,000, it surpassed that, raising A$57,138 from it's 2,158 backers.<ref name="GameInformer" /> The funding let the team expand the game's scope and bring on [[Christopher Larkin (composer)|Christopher Larkin]] as their composer and sound designer, alongside [[David Kazi]] as their technical director.<ref name="GameInformer" /><ref name="MCV" />
+
+The game was originally planned to release in June 2015, but development ran well past that date, with it releasing in early 2017. The Wii U version that was promised to backers was also cancelled in favor of the [[Nintendo Switch]] that released after the development delays.<ref name="GameInformer" />
+
+=== ''Hollow Knight'' Release and ''Silksong'' (2017-present) ===
+''Hollow Knight'' was released for Windows on 24 February 2017, followed by macOS and Linux in April 2017, Nintendo Switch in June 2018 and PlayStation 4 and Xbox One in September 2018.<ref name="GameInformer" /> Its PC, Mac and Linux versions passed one million copies sold after 15 months, and the Switch version sold more than 250,000 copies in its first two weeks.<ref name="GameInformer" /> Team Cherry supported the game with free content packs, the fourth and last of which was ''Godmaster''.<ref name="MCV" /><ref name="TC-About">{{Cite web |title=About |url=https://www.teamcherry.com.au/about |website=Team Cherry |access-date=2026-11-12 |language=en}}</ref> In February 2026, the game was released for Switch 2, PlayStation 5 and Xbox Series X/S.<ref>{{Cite web |last=Gibson |first=Ari |date=2026-02-05 |title=Hollow Knight arrives on Nintendo Switch 2, PS5 & Xbox Series X{{!}}S |url=https://www.teamcherry.com.au/blog/hollowknightupgraded |access-date=2026-11-12 |website=Team Cherry |language=en}}</ref>
+
+A fifth content pack was planned for ''Hollow Knight'', featuring the character Hornet as a second playable character. Although, because no area of Hallownest suited her faster movement and larger size, Team Cherry chose to make it a standalone game with its own world, ''[[Hollow Knight: Silksong]]''.<ref name="ACMI" /> It was released on 4 September 2025 for Windows, macOS, Linux, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S, Switch and Switch 2.<ref>{{Cite web |title=Hollow Knight: Silksong launches on 4 September |url=https://www.screenhub.com.au/news/games/hollow-knight-silksong-release-date-2-2676899/ |access-date=2026-11-12 |website=ScreenHub |language=en}}</ref>
+
+== List of games ==
+{| class="wikitable"
+|+
+!Year
+!Title
+!Platform(s)
+|-
+|2013
+|[https://www.newgrounds.com/portal/view/643636 Hungry Knight]
+|[[Adobe Flash Player]]
+|-
+|2017
+|[[Hollow Knight]]
+|[[Linux]], [[Microsoft Windows|Windows]], [[macOS]], [[Nintendo Switch]], [[PlayStation 4]], [[Xbox One]], [[Nintendo Switch 2]], [[PlayStation 5]], [[Xbox Series X and Series S|Xbox Series X/S]]
+|-
+|2025
+|[[Hollow Knight: Silksong]]
+|[[Linux]], [[Microsoft Windows|Windows]], [[macOS]], [[Nintendo Switch]], [[PlayStation 4]], [[Xbox One]], [[Nintendo Switch 2]], [[PlayStation 5]], [[Xbox Series X and Series S|Xbox Series X/S]]
+|}
+
+== See also ==
+
+* [[Hollow Knight: Silksong pre-release community|''Hollow Knight: Silksong'' pre-release community]]
+* [[Music of Hollow Knight|Music of ''Hollow Knight'']]
+* [[List of indie game developers]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+[[:Category:Game Studio (company) games]]

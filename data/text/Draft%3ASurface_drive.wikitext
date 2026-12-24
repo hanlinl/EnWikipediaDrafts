@@ -1,0 +1,27 @@
+{{Short description|Type of boat engine}}
+{{Draft topics|transportation|stem}}
+{{AfC topic|other}}
+{{AfC submission|||ts=20261208111607|u=Howard-734|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>only to find sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Howard-734|Howard-734]] ([[User talk:Howard-734|talk]]) 11:16, 8 December 2026 (UTC)}}
+{{AfC submission|t||ts=20261208110532|u=Howard-734|ns=118|demo=}}
+<!-- Important, do not remove anything above this line before article has been created. -->
+[[File:A screen shot of surface piercing propellers.png|thumb|An illustration of surface piercing propellers]]
+'''Surface drive''' or '''surface piercing drive''' is a [[Marine propulsion|marine propulsion system]] for boats, in which propellers are partly submerged in the water.<ref name="boats.com2026-1">{{Cite web |date=2026-09-10 |title=Howard Arneson: Inventor of the Arneson Surface Drive |url=https://www.boats.com/on-the-water/howard-arneson-inventor-of-the-arneson-surface-drive/ |access-date=2026-12-08 |website=boats.com |language=en}}</ref> Typically used in higher speed boats,<ref>{{Cite journal |last1=Kamran |first1=Maryam |last2=Nouri |first2=Norouz Mohammad |last3=Goudarzi |first3=Hossein |last4=Golrokhifar |first4=Saeed |date=2022-11-03 |title=Experimental evaluation of the effect of positioning and operating parameters on the performance of a surface-piercing propeller |journal=Scientific Reports |language=en |publisher=Nature Publishing Group |volume=12 |issue=1 |pages=18566 |doi=10.1038/s41598-022-21959-x |doi-access=free |pmid=36329106 |pmc=9633712 |bibcode=2022NatSR..1218566K |issn=2045-2322}}</ref> it enables avoiding appendage drag and other issues typically associated with conventional propellers.<ref name="University_of_Plymouth-1">{{Cite web |title=Modelling, testing and design, of a surface piercing propeller drive |url=https://researchportal.plymouth.ac.uk/en/studentTheses/modelling-testing-and-design-of-a-surface-piercing-propeller-driv/ |access-date=2026-12-08 |website=University of Plymouth |language=en}}</ref>
+
+Common applications include [[fishing]], [[hunting]], [[Rescue operation|rescue operations]], [[scientific research]] and [[boat racing]].<ref name="The_Basics_of_Surface_Drives_`UNIQ--nowiki-00000000-QINU`2014-1">{{Cite web |date=2014-06-24 |title=The Basics of Surface Drives {{!}} Boating Mag |url=https://boatingmag.com/boats/basics-surface-drives/ |access-date=2026-12-08 |language=en-US}}</ref><ref name="www.surfacedrive.net-1">{{Cite web |title=Surface Drive Technology {{!}} TSD Marine |url=https://www.surfacedrive.net/Surface-Drive-Boats-id44175076.html?srsltid=AY6E9619PVpa7hjanJf5zCtqyFGDVPJLj51Ewxht_Q0ygirnZvCrt1V7 |access-date=2026-12-08 |website=www.surfacedrive.net}}</ref>
+
+== History and development ==
+Surface drive systems date back to the mid-20th century, when engineers sought way to improve vessel performance in shallow waters.<ref name="www.surfacedrive.net-1" /> Howard Arneson became a notable figure in the development of these systems, by inventing the Arneson Surface Drive in the 1970s. This system allowed for reduced drag, leading to increased speed and efficiency.<ref name="boats.com2026-1" />
+
+== Advantages ==
+
+Surface drive propellers avoid additional drag from underwater appendages of the engines. This enables greater efficiency, due to lowered water resistance, allowing the boat to travel at higher speeds more easily.<ref name="University_of_Plymouth-1" /><ref>{{Cite journal |last=Peterson |first=Derek |date=2005-09-01 |title=Surface Piercing Propeller Performance |url=https://www.researchgate.net/publication/235107679 |journal=Surface Piercing Propeller Performance |pages=81}}</ref> Surface drive systems can also help avoid [[cavitation]], where the static pressure of the water is reduced to below its vapour pressure, leading to bubbles being formed.<ref>{{Cite web |title=Hydrodynamic cavitation |url=https://davidstopar.wixsite.com/home/hydrodynamic-cavitation |access-date=2026-12-08 |website=home |language=en}}</ref> This reduces the efficiency of the engine. The design may also help boats equipped with a surface drive system to excel in areas of shallow water, dense vegetation, and rugged environments where other vessels often struggle.<ref name="www.surfacedrive.net-1" /> Surface drive systems also provide greater control and manoeuvrability, making operations such as docking and navigating narrow spaces easier.<ref name="www.surfacedrive.net-1" />
+
+Furthermore, boats equipped with surface drive systems are generally highly versatile, so are capable of being used for various water activities.<ref name="www.surfacedrive.net-1" />
+
+== Disadvantages==
+Surface drive systems can also make docking more challenging, as they lack the blade surface of a submerged propeller, and extend aft of the hull.<ref name="The_Basics_of_Surface_Drives_`UNIQ--nowiki-00000000-QINU`2014-1" /> Surface drive systems have been investigated by researchers for potential increased levels of fatigue and wear, which could lead to maintenance needing to performed more often, compared to more traditional engine systems.<ref name="University_of_Plymouth-1" />
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

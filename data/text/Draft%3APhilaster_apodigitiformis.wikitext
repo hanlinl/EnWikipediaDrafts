@@ -1,0 +1,73 @@
+{{AfC submission|d|ai|u=Dwikip96|ns=118|decliner=MSK|declinets=20261108013343|reason2=v|ts=20261107064915}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Dwikip96|ns=118|decliner=Kisseran|declinets=20261106152213|small=yes|ts=20261106142346}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I have paraphrased from the submitted previous writing; used my language and used Grammarly to find out and replace some grammatical errors.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Dwikip96|Dwikip96]] ([[User talk:Dwikip96|talk]]) 06:49, 7 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to correct the grammar</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Dwikip96|Dwikip96]] ([[User talk:Dwikip96|talk]]) 14:23, 6 November 2026 (UTC)}}
+
+----
+
+{{Short description|Philaster apodigitiformis with its biological related events to "what we have known" about .}}
+{{AfC topic|stem}}
+
+{{Draft topics|biology}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+'''''Philaster apodigitiformis'''''
+
+''[[Philaster apodigitiformis]]'' is a [[minuscule]] one-celled ciliated organism (belonging to the subclass [[Scuticociliatia]]). It was first described in 2009. It was observed on the eggs of the Japanese puffer (''[[Takifugu rubripes]]''). This organism has raised some interest because it has been observed in infections on aquatic animals (e.g. freshwater fish) and closely related species of the genus ''[[Philaster]]'' have been connected with die-off of sea urchins (in the [[Caribbean]], [[Red Sea]] and [[Western Indian Ocean]]).
+
+'''Classification and taxonomy'''
+
+''[[Philaster apodigitiformis]]'' is a species of the genus ''[[Philaster]]'', family [[Philasteridae]], subclass [[Scuticociliatia]], phylum [[Ciliophora]]. The common name of the phylum is ciliates (hair-like appendages called cilia used for swimming and feeding).
+The formal description of this species was provided by Miao et al. (2009). The description was based on microscopic observation as well as phylogenetic analysis of [[small subunit ribosomal RNA]] ([[SSU rRNA]]) gene. Samples were taken from Japanese pufferfish eggs. The genetic information allowed the placement of the organism within the group of scuticociliates (Miao et al., 2009).
+
+'''Morphology and identification'''
+
+The ''[[Philaster apodigitiformis]]'' is a small, elongated and slightly narrowing in the front part. The whole body is covered with plenty of short cilia that move the cell in the water.
+The sizes of reports are variable. Size was roughly 60-90 µm long and 30-40 µm wide according to the description, whereas Zhou et al. (2024) reported the cells were around 40-60 µm long and 15-25 µm wide.
+The [[macronucleus]] is centrally located. A [[contractile vacuole]] is posteriorly located. The [[oral apparatus]] comprises three membranelles. The morphology of mouth region and body cilia pattern is very useful for distinguishing this species from its congenerics of the genus.
+Initially, the cell shape, ciliary pattern, and oral structure were observed under a microscope. Then the [[SSU rRNA]] gene was sequenced for molecular confirmation and comparison with other species (Miao et al., 2009; Zhou et al., 2024).
+
+'''Ecological association with aquatic animals'''
+
+[[Scuticociliates]] are commonly found in various aquatic environments and they are involved in the microbial food web. Though many [[ciliates]] are free-living, several species of scuticociliates are associated with aquatic animals. They could also be opportunistic parasites or pathogens.
+''[[P. apodigitiformis]]'' was identified from the diseased freshwater fishes. Zhou et al. (2024) conducted the identification of ''[[Philaster]]''-type [[ciliate]] using a combination of morphological and molecular approach, tissue observation, and experimental infection from the diseased guppy (''[[Poecilia reticulata]]'') purchased from an ornamental fish market. They identified ''[[P. apodigitiformis]]'' from diseased guppy. Diseased fish is accompanied by skin, fin, gill, and internal organ damage. The [[ciliate]] also caused the diseases and death of intentionally infected guppy in the laboratory.
+
+Besides, they investigated on the gene of β-subunit of [[protein kinase A]] ([[β-PKA]]), a type of signalling enzyme. The function of [[β-PKA]] changed during the infection process. [[β-PKA]] may play a role in the occurrence of the disease although the mechanism remains unclear.
+
+'''Association with the sea urchin mass mortality.''' 
+
+In 2022, there was a mass mortality of long-spined sea urchin (''[[Diadema antillarum]]'''') in the Caribbean. This incident became a turning point of the research on ''[[Philaster]]''-type [[ciliate]]. In 2023, Hewson et al. reported the occurrence of this mass mortality was caused by a [[scuticociliate]] closely related to ''[[P. apodigitiformis]]''. They collected sea urchin samples in 23 sites and the ciliate was found in the abnormal sea urchins from affected sites consistently.
+This was supported by lab experiments in which healthy urchins were exposed to the cultured isolate. This produced disease symptoms similar to that in wild animals with natural infections. From these animals, the same ciliate could be isolated, which is compatible with [[Koch’s postulates]]. The disease was termed ''[[Diadema antillarum]]'' [[scuticociliatosis]].
+
+Soon, the focus shifted to other die-offs. Ritchie et al. (2024) identified the same [[18S rRNA]] sequence in diseased ''[[Diadema setosum]]'' in [[Oman]] as in the [[Caribbean]] isolate. They showed experimentally that the cultured ciliate could infect ''[[D. setosum]]''.
+
+Also in the same year, Roth et al. reported extensive mortality of [[diadematoid]] urchins in the [[Red Sea] and [[Western Indian Ocean]] (e.g., ''[[Diadema setosum]]'', ''[[Echinothrix calamaris]]''). This resulted in mortality of some populations by almost 100%. Molecular analysis showed that the most similar scuticociliate in infecteds was ''[[P. apodigitiformis]]''.
+
+This was worrying. How far could this pathogen spread and what implications would this have for coral reefs? ''[[Diadema]]'' urchins are grazers of algae and, thus, important for the balance of the reefs. If there are no diadems, algae could become dominant. This could make it difficult for corals to recover.
+Again, I need to point out that the association of the urchin ciliate to a specific species has not been definitively proven to be ''[[P. apodigitiformis]]''. There is a suggestion of close similarity based on genetic data, but more morphologic and genomic study is needed to define the specific identity. 
+
+'''Genetic characterization and subsequent research'''
+
+Lim and Breitbart in 2026 published the first genomic assessment of the FWC2 (the urchin associated ciliate isolate) with the use of [[Illumina]] short read and [[Oxford Nanopore]] long read. They estimated the [[haploid genome]] size to be around 122-136 million bp. They assembled a [[nuclear ribosomal operon]] (4,088bp) and [[mitochondrial genome]] (41,396bp) with 24 [[protein coding]] genes, 6 [[transfer RNA]] genes, 2 [[ribosomal RNA]] genes. The phylogenetic analysis suggested that FWC2 is a distinct lineage and next to ''[[P. apodigitiformis]]'' and ''[[Philaster sinensis]]''. They proposed to name this lineage as ''[[Philaster]]'' of ''[[Diadema antillarum]]'' [[scuticociliatosis]] associated. There was also a detection of a protein similar to that of [[β-PKA]], the same protein studied in infected guppies previously. This is a clue for further studies on how these [[ciliates]] cause disease.
+However, only around 56% or less of the genome appears to be covered by the assembly, suggesting the need for additional sequence data and perhaps improved assembly. The simultaneous use of [[electron microscopy]], detailed morphology, [[single cell genomics]], and [[molecular phylogenetics]] may help clarify the relationships between these closely related [[ciliates]]. 
+
+'''Significance''' 
+
+Studies on ''[[P. apodigitiformis]]'' and related species emphasize the importance of understanding the relationships between microbes and aquatic animals. The association of a related lineage of ''[[Philaster]]'' with urchin die-offs has expanded the focus from fish diseases to coral reef ecosystem health. Further studies will be needed to establish the taxonomic identity of the urchin associated isolates, the mechanism of infection, and environmental and biological factors influencing the disease spread.
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+1. Miao, M., Wang, Y., Li, L., Al-Rasheid, K. A. S., and Song, W. (2009). Molecular phylogeny of the scuticociliate, ''Philaster'' (Protozoa, Ciliophora), with a description of a new species, ''P. apodigitiformis'' sp. nov. ''Systematics and Biodiversity'', 7(4), 381–388. https://doi.org/10.1017/S1477200009990193
+
+2. Hewson, I., et al. (2023). A scuticociliate causes mass mortality of ''Diadema antillarum'' in the Caribbean Sea. ''Science Advances'', 9(16), eadg3200. https://doi.org/10.1126/sciadv.adg3200
+
+3. Ritchie, I. T., et al. (2024). Transglobal spread of an ecologically relevant sea urchin parasite. ''The ISME Journal'', 18(1), wrae024. https://doi.org/10.1093/ismejo/wrae024
+
+4. Roth, L., et al. (2024). Mass mortality of diadematoid sea urchins in the Red Sea and Western Indian Ocean. ''Current Biology'', 34(12), 2693–2701.e4. https://doi.org/10.1016/j.cub.2024.04.057
+
+5. Zhou, C., Liu, L., Jiang, M., Wang, L., and Pan, X. (2024). Identification of ''Philaster apodigitiformis'' in aquaculture and functional characterization of its β-PKA gene and expression analysis of infected ''Poecilia reticulata''. ''Parasitology'', 151(4), 370–379. https://doi.org/10.1017/S0031182024000118
+
+6. Lim, S. J., and Breitbart, M. (2026). Genetic features of the scuticociliate pathogen ''Philaster'' sp. isolate FWC2 that causes sea urchin mass mortality. ''Journal of Eukaryotic Microbiology'', 73(2), e70065. https://doi.org/10.1111/jeu.70065

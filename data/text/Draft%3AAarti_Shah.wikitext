@@ -1,0 +1,66 @@
+{{AfC submission|d|ai|u=UphillAthlete|ns=118|decliner=ChrysGalley|declinets=20261119101417|reason2=resume|ts=20261119003040}} <!-- Do not remove this line! -->
+{{AfC submission|d|bio|u=UphillAthlete|ns=118|decliner=Rtpaz|declinets=20261115122412|small=yes|ts=20261115011912}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We can't accept AI assisted drafts, see [[WP:NOLLM]]. There are also problems with [[WP:NPOV]] and overall it comes across as a promotional profile. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 10:14, 19 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI assistant to help format the wikitext and citations, and I manually checked and verified the referenced sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:UphillAthlete|UphillAthlete]] ([[User talk:UphillAthlete|talk]]) 00:30, 19 November 2026 (UTC)}}
+
+----
+
+{{Short description|Indian-born business executive}}
+{{Draft topics|women|stem}}
+{{AfC topic|blp}}
+
+{{Use mdy dates|date=November 2026}}
+{{Use American English|date=November 2026}}
+{{Infobox person
+| name = Aarti Shah
+| education = [[Gujarat University]] (BS, MS)<br />[[University of California, Riverside]] (PhD)
+| occupation = Business executive, corporate director
+| known_for = Former CIO of [[Eli Lilly and Company]]; board member of [[Nvidia]] and [[Sandoz]]
+}}
+
+'''Aarti S. Shah''' is an Indian-born business executive and corporate director.<ref name="ibj2016" /><ref name="nvidiabio" /> She worked at [[Eli Lilly and Company]] for 27 years, leading its information technology and digital operations from 2016 until her retirement in 2021.<ref name="fierce2020" /><ref name="fierce2021" /> She sits on the boards of directors of [[Nvidia]] and [[Sandoz]] and on the board of trustees of [[Northwestern Mutual]].<ref name="nvidiabio" /><ref name="fierce2023" />
+
+== Early life and education ==
+Shah was born in Gujarat, India, and earned a bachelor's degree in mathematics and a master's degree in statistics from [[Gujarat University]].<ref name="ibj2016" /> After working briefly at the [[Indian Space Research Organisation]], she moved to the United States and earned a PhD in applied statistics from the [[University of California, Riverside]].<ref name="ibj2016" /><ref name="ibj2019" />
+
+== Career ==
+=== Eli Lilly and Company ===
+Shah joined [[Eli Lilly and Company]] in 1994 as a senior statistician and helped bring the osteoporosis drug [[Raloxifene|Evista]] to market.<ref name="fierce2020" /><ref name="ibj2016" /> She later served as vice president of biometrics and worked on international assignments in Lilly's U.S. affiliate and in Australia.<ref name="fierce2020" /><ref name="ibj2016" /> As global brand development leader in the Bio-Medicines business unit, she led development of the psoriasis drug [[Ixekizumab|Taltz]] ahead of its approval.<ref name="ibj2016" /><ref name="ibj2019" /> Her 27 years at the company spanned nine job titles on two continents.<ref name="fierce2020" />
+
+In July 2016, Shah was promoted to senior vice president and chief information officer (CIO), leading an IT organization of about 1,300 employees.<ref name="ibj2016" /><ref name="siliconrepublic" /> ''[[The Wall Street Journal]]'' cited her appointment as an example of companies selecting CIOs from statistical and operational backgrounds outside traditional IT.<ref name="wsj2016" /> The CIO position joined Lilly's executive committee in 2017, and at the end of that year her portfolio expanded to include cybersecurity, advanced analytics, data sciences, and digital health as chief information and digital officer.<ref name="ibj2019" /> Lilly announced her retirement in 2020, and former Apple executive Diogo Rau succeeded her in May 2021.<ref name="fierce2020" /><ref name="fierce2021" />
+
+=== Board memberships ===
+In November 2020, Shah was appointed to the board of directors of [[Nvidia]], where she serves on the audit and compensation committees.<ref name="nvidiabio" /><ref name="nvidiacomm" /> Her board role drew wider media attention in November 2026, after [[Jensen Huang]] resigned as chief executive and the board began searching for a permanent successor.<ref name="nvidia2026" /><ref name="indiatoday2026" />
+
+Shah joined the board of trustees of [[Northwestern Mutual]] in 2020 and was named to the board of directors of [[Sandoz]] in 2023, ahead of its spin-off from [[Novartis]].<ref name="nvidiabio" /><ref name="fierce2023" /> Her nonprofit board positions have included [[St. Jude Children's Research Hospital]] and the American Lebanese Syrian Associated Charities (ALSAC).<ref name="nvidiabio" />
+
+== Recognition ==
+In 2011, Shah received the Rising Star Award from the Healthcare Businesswomen's Association.<ref name="siliconrepublic" /> In 2016, she was named a "Woman of Influence" by the ''[[Indianapolis Business Journal]]'' and was named by ''Fierce Pharma'' as one of its Fierce Women in Life Sciences.<ref name="ibj2016" /><ref name="fierce2020" /> In 2019, she was one of the honorees of the ''Indianapolis Business Journal'' CTO of the Year awards.<ref name="ibj2019" />
+
+== References ==
+{{Reflist|refs=
+<ref name="wsj2016">{{cite news |title=The Morning Download: New Generation of CIOs Drawn from Beyond IT |url=https://blogs.wsj.com/cio/2016/07/06/the-morning-download-new-generation-of-cios-drawn-from-beyond-it/ |work=[[The Wall Street Journal]] |date=July 6, 2016 |access-date=November 18, 2026}}</ref>
+<ref name="ibj2016">{{cite news |title=2016 Woman of Influence: Aarti Shah |url=https://www.ibj.com/articles/61039-aarti-shah |work=[[Indianapolis Business Journal]] |date=October 28, 2016 |access-date=November 18, 2026}}</ref>
+<ref name="siliconrepublic">{{cite web |title=25 leading women breaking the CIO mould |url=https://www.siliconrepublic.com/enterprise/women-in-tech-cio-list |website=Silicon Republic |date=April 7, 2017 |access-date=November 18, 2026}}</ref>
+<ref name="ibj2019">{{cite news |last=Harton |first=Tom |title=2019 CTO of the Year: Aarti Shah |url=https://www.ibj.com/articles/2019-cto-of-the-year-aarti-shah |work=[[Indianapolis Business Journal]] |date=August 22, 2019 |access-date=November 18, 2026}}</ref>
+<ref name="fierce2020">{{cite web |last=Bulik |first=Beth Snyder |title=Eli Lilly bids farewell to longtime digital chief Shah |url=https://www.fiercepharma.com/marketing/eli-lilly-bids-farewell-to-long-time-chief-digital-officer-aarti-shah-search-underway-for |website=Fierce Pharma |date=November 6, 2020 |access-date=November 18, 2026}}</ref>
+<ref name="fierce2021">{{cite web |last=Bulik |first=Beth Snyder |title=Eli Lilly, riding pharma's rising digital wave, drafts Apple exec to replace Shah as CDO |url=https://www.fiercepharma.com/marketing/eli-lilly-nabs-new-digital-chief-from-apple-diogo-rau-takes-over-for-retiring-aarti-shah |website=Fierce Pharma |date=April 13, 2021 |access-date=November 18, 2026}}</ref>
+<ref name="fierce2023">{{cite web |last=Dunleavy |first=Kevin |title=Novartis brings on 8 business vets for Sandoz's new board, including 4 women |url=https://www.fiercepharma.com/pharma/spinoff-novartis-approves-8-sandozs-new-board-directors |website=Fierce Pharma |date=May 15, 2023 |access-date=November 18, 2026}}</ref>
+<ref name="nvidiabio">{{cite web |title=Aarti Shah |url=https://www.nvidia.com/en-us/about-nvidia/board-of-directors/aarti-shah/ |website=[[Nvidia]] |access-date=November 18, 2026}}</ref>
+<ref name="nvidiacomm">{{cite web |title=Governance – Committee Composition |url=https://investor.nvidia.com/governance/committee-composition/default.aspx |website=[[Nvidia]] |access-date=November 18, 2026}}</ref>
+<ref name="nvidia2026">{{cite press release |title=NVIDIA Announces CEO Transition |url=https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition |publisher=[[Nvidia]] |date=November 12, 2026 |access-date=November 18, 2026}}</ref>
+<ref name="indiatoday2026">{{cite news |last=Garg |first=Ankita |title=Meet Aarti Shah, Indian-origin Nvidia board member who could decide Jensen Huang's fate |url=https://www.indiatoday.in/technology/news/story/meet-aarti-shah-indian-origin-nvidia-board-member-who-could-decide-jensen-huangs-fate-3037472-2026-11-12 |work=[[India Today]] |date=November 12, 2026 |access-date=November 18, 2026}}</ref>
+}}
+
+{{DEFAULTSORT:Shah, Aarti}}
+[[:Category:Living people]]
+[[:Category:Year of birth missing (living people)]]
+[[:Category:Gujarat University alumni]]
+[[:Category:University of California, Riverside alumni]]
+[[:Category:Indian emigrants to the United States]]
+[[:Category:21st-century American businesswomen]]
+[[:Category:American women corporate directors]]
+[[:Category:Eli Lilly and Company people]]
+[[:Category:Nvidia people]]

@@ -1,0 +1,138 @@
+{{Short description|A Captive Insurance company created to help preserve affordable housing in New York}}
+{{Draft topics|north-america|business-and-economics}}
+{{AfC topic|other}}
+{{AfC submission|||ts=20261020154842|u=Tchung170|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used AI to compile sources and format draft for Wikipedia format</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Tchung170|Tchung170]] ([[User talk:Tchung170|talk]]) 15:48, 20 October 2026 (UTC)}}
+{{AfC submission|t||ts=20261005165429|u=Tchung170|ns=118|demo=}}{{AFC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Tchung170|Tchung170]] ([[User talk:Tchung170|talk]]) 16:54, 5 October 2026 (UTC)}}
+
+----
+
+{{Short description|American association captive insurer for affordable housing}}
+
+{{Infobox company
+| name             = Milford Street Association Captive Insurance Company
+| type             = [[Captive insurance|Association captive insurer]]
+| industry         = [[Insurance]]
+| founded          = {{Start date|2023|12}} (licensed); launched July 2024
+| hq_location      = [[Vermont]] (domicile)
+| area_served      = [[New York City]]
+| key_people       = John A. Crotty (president)
+| products         = [[General liability insurance]], [[Umbrella insurance|excess liability insurance]] 
+| parent           = Milford Street Association LLC
+}}
+
+'''Milford Street Association Captive Insurance Company''' (often shortened to '''Milford Street''') is a member-owned [[captive insurance]] company that provides liability coverage to operators of [[affordable housing]] in [[New York City]]. It is domiciled in [[Vermont]] and regulated by the Vermont Department of Financial Regulation.<ref name="ij2026" /> The captive was formed by affordable housing developers and managers in response to rapidly rising liability insurance premiums for rent-regulated, publicly financed rental housing, and is reported to be the first captive in the United States focused solely on affordable housing.<ref name="trd2025" /> As of 2026 it insured approximately 3,000 apartments.<ref name="ij2026" /><ref name="gothamist2025" /> The association has also published research on liability litigation against New York City rental housing and has taken part in state debates over tort reform.<ref name="ij2026c" /><ref name="trd2026" />
+
+== Background ==
+
+During the late 2010s and early 2020s, operators of affordable housing in New York City faced steep increases in property and liability insurance costs. A March 2024 report by the [[New York Housing Conference]] found that liability premiums for the city's affordable housing had grown by about 21 percent annually between 2019 and 2023.<ref name="ij2026" /> Contributing factors cited in coverage included the withdrawal of carriers from the multifamily market, reinsurance market changes, inflation, climate-related losses, and litigation costs.<ref name="coverager2024" /><ref name="ij2026" /> A 2023 [[Gothamist]] investigation also reported that some insurers asked landlords about tenants' sources of income and declined or repriced coverage for buildings housing low-income tenants or voucher holders.<ref name="gothamist2023" /><ref name="gothamist2026" />
+
+Because owners of government-subsidized housing agree to cap rents in exchange for public funding, they generally cannot pass higher operating costs on to tenants in the way market-rate landlords can.<ref name="gothamist2025" /> Owners and advocates argued that rising premiums were consuming a larger share of building budgets, leading to deferred maintenance and discouraging new development.<ref name="gothamist2023" /><ref name="ij2024" />
+
+== History ==
+=== Formation ===
+Plans for the collective were first reported in October 2023, when a group of affordable housing owners, including Wavecrest Management and Workforce Housing Group, announced their intention to form their own insurer covering roughly 80,000 New York City apartments.<ref name="gothamist2023" /> The captive was licensed in Vermont in December 2023<ref name="ij2026" /> and formally launched in July 2024.<ref name="gothamist2024" /><ref name="bi2024" /> In preparing the venture, members pooled and shared historical claims and loss data to show that their premiums were high relative to their actual risk records.<ref name="gothamist2024" />
+
+Founding members included John Crotty of Workforce Housing Group, Peter Davis of J Cubed Residential, Susan Camerata of Wavecrest Management, Nicole Ferreira of the nonprofit lender CPC Mortgage, and John Murphy of Murphy & Partners.<ref name="ij2024" /> Former [[Bronx]] Borough President [[Rubén Díaz Jr.]] serves on the board.<ref name="gothamist2025" />
+
+=== State support ===
+In early 2025, [[Empire State Development]] (ESD) agreed to provide the association with a $2 million low-interest loan.<ref name="trd2025" /><ref name="co2025" /> The funds were intended to offset part of the initial capital contribution required of new members, with the association committing in return to extend general liability coverage to 4,000 additional affordable units in New York City.<ref name="captiveintl2025" /> In 2026, Governor [[Kathy Hochul]] also highlighted a separate $5 million state pilot program to help nonprofit housing providers use captive insurance, administered with the [[Urban Homesteading Assistance Board]] and Housing Partnership Network.<ref name="ij2026" />
+
+== Structure and operations ==
+The captive is wholly owned by Milford Street Association LLC, which is in turn owned by its members. All members are affordable housing owners and managers who serve as both the premium payers and the insureds.<ref name="captiveintl2025" />
+
+The captive offers up to $1 million in primary general liability coverage and up to $5 million in excess liability coverage.<ref name="bi2024" /> Eligibility is limited to New York–based operators of rental housing that is subject to a regulatory agreement limiting rents and that receives city, state, or federal financing. Each applicant is individually rated and must demonstrate an acceptable loss history and risk management practices.<ref name="bi2024" /><ref name="ij2026" /> The company describes its approach as prioritizing premium stability over profit, keeping overhead low, and applying risk management controls tailored to affordable housing.<ref name="ij2026" />
+
+== Litigation research and tort reform ==
+
+Milford Street's leadership has argued that the volume of premises liability and negligence lawsuits against residential buildings, and the cost of settling them, is a leading driver of insurance premiums for affordable housing.<ref name="ij2026" /><ref name="captivecom2026" />
+
+=== Legislative testimony ===
+
+In November 2025, Crotty testified at a New York State Senate hearing on insurance. He told lawmakers that liability coverage for an affordable building had risen from under $500 per unit to more than $1,500 in a few years, argued that the state's litigation system was diverting money needed for building repairs, and said that marginal claims were often settled because defending them cost more than paying them.<ref name="ij2026" /> Plaintiff-side trial lawyers who testified at the same hearing disputed this view, arguing that insurer practices such as claim delays, denials, and limited transparency did more to raise costs than litigation.<ref name="housingny2025" />
+
+=== Claims studies ===
+In March 2026, Milford Street released an analysis produced with the data firm LegalClaims.AI covering active premises liability, slip-and-fall, and negligence suits against properties in New York City. It found that affordable and rent-stabilized buildings accounted for about 56 percent of the cases while making up about 20 percent of multifamily buildings, making regulated housing roughly 2.9 times as likely to face a claim.<ref name="captivecom2026" /><ref name="gothamist2026" /><ref name="trd2026" />
+
+In September 2026, the association released a second study, conducted by LegalClaims.AI and the [[Furman Center for Real Estate and Urban Policy|NYU Furman Center]], which matched claims filed between 2021 and 2025 to about 18,700 rental buildings containing more than 900,000 units. It reported that claims against rental buildings nearly doubled between 2021 and 2023 and then stayed at that level; that government-subsidized, income-restricted, and heavily rent-stabilized buildings consistently had higher per-unit claim rates than market-rate housing; and that the Bronx had the highest per-unit claim rate of any borough.<ref name="ij2026c" /><ref name="cit2026" />
+
+=== Wider debate ===
+The research has figured in broader discussion of tort reform in New York, where real estate groups have sought changes to the state's Scaffold Law (Labor Law §240), which can hold owners and contractors fully liable for worker falls, as well as other limits on lawsuits and payouts.<ref name="trd2026" />
+
+== Reception ==
+During the [[2025 New York City mayoral election]], [[Zohran Mamdani]] repeatedly cited Milford Street as a model for lowering insurance costs for owners without raising rents.<ref name="gothamist2025b" />
+
+Commentators have also noted the model's limits. ''[[The Real Deal (magazine)|The Real Deal]]'' observed that the collective's reach is confined to its members, and that the landlord group Community Housing Improvement Program had instead called for a state-backed insurer covering a broader range of rental buildings.<ref name="trd2024" />
+
+== Related policy developments ==
+
+New York's 2024 state budget included legislation barring insurers from refusing, cancelling, or restricting coverage on the basis that a property contains affordable housing.<ref name="trd2024" /><ref name="captivecom2024" />
+
+In April 2026, Mayor Mamdani announced a city-backed insurance program for affordable and rent-stabilized housing, aiming to issue policies for 20,000 homes in 2027 and 100,000 homes by 2030.<ref name="nyc2026a" /> In June 2026, the [[New York City Economic Development Corporation]] (NYCEDC), working with the Department of Housing Preservation and Development and the Housing Development Corporation, issued a Request for Expressions of Interest seeking partners to design and operate the program, with the goal of reducing premiums by at least 20 percent. The city anticipated committing up to $100 million over three years.<ref name="nycedc2026" /><ref name="ij2026b" />
+
+== See also ==
+
+* [[Captive insurance]]
+* [[Affordable housing in New York City]]
+* [[Risk retention group]]
+
+== References ==
+
+{{Reflist|refs=
+
+<ref name="gothamist2023">{{cite news |last=Brand |first=David |title=Squeezed by rising insurance costs, a group of NYC landlords have a plan to take control |url=https://gothamist.com/news/squeezed-by-rising-insurance-costs-a-group-of-nyc-landlords-have-a-plan-to-take-control |work=[[Gothamist]] |date=October 2, 2023 |access-date=September 29, 2026}}</ref>
+
+<ref name="gothamist2024">{{cite news |last=Brand |first=David |title=Landlords of NYC affordable housing launch new venture to combat spiking insurance costs |url=https://gothamist.com/news/landlords-of-nyc-affordable-housing-launch-new-venture-to-combat-spiking-insurance-costs |work=[[Gothamist]] |date=July 8, 2024 |access-date=September 29, 2026}}</ref>
+
+<ref name="gothamist2025">{{cite news |last=Brand |first=David |title=NY tries to contain rising threat to affordable housing: Skyrocketing insurance costs |url=https://gothamist.com/news/ny-tries-to-contain-rising-threat-to-affordable-housing-skyrocketing-insurance-costs |work=[[Gothamist]] |date=February 25, 2025 |access-date=September 29, 2026}}</ref>
+
+<ref name="gothamist2025b">{{cite news |last=Brand |first=David |title=Rising costs threaten future of NYC's affordable housing, report finds |url=https://gothamist.com/news/rising-costs-threaten-future-of-nycs-affordable-housing-report-finds |work=[[Gothamist]] |date=October 20, 2025 |access-date=September 29, 2026}}</ref>
+
+<ref name="gothamist2026">{{cite news |last=Brand |first=David |title=Mamdani turns to rising insurance costs for NYC affordable and rent-stabilized housing |url=https://gothamist.com/news/mamdani-turns-to-rising-insurance-costs-for-nyc-affordable-and-rent-stabilized-housing |work=[[Gothamist]] |date=April 16, 2026 |access-date=September 29, 2026}}</ref>
+
+<ref name="trd2024">{{cite news |title=Landlords Launch Milford Street Association |url=https://therealdeal.com/new-york/2024/07/10/landlords-launch-milford-street-association/ |work=[[The Real Deal (magazine)|The Real Deal]] |date=July 10, 2024 |access-date=September 29, 2026}}</ref>
+
+<ref name="trd2025">{{cite news |title=State gives affordable housing landlord group $2M cash infusion to fight rising insurance rates |url=https://therealdeal.com/new-york/2025/02/25/new-york-steps-in-to-help-affordable-housing-insurance-venture/ |work=[[The Real Deal (magazine)|The Real Deal]] |date=February 25, 2025 |access-date=September 29, 2026}}</ref>
+
+<ref name="co2025">{{cite news |last=Durso |first=Isabelle |title=State Provides $2M Loan to Milford Street to Help With Rising Insurance Costs |url=https://commercialobserver.com/2025/02/new-york-state-2m-loan-milford-street-insurance-costs/ |work=[[Commercial Observer]] |date=February 26, 2025 |access-date=September 29, 2026}}</ref>
+
+<ref name="bi2024">{{cite news |title=Affordable housing collective in New York forms captive |url=https://www.businessinsurance.com/affordable-housing-collective-in-new-york-forms-captive/ |work=[[Business Insurance]] |date=July 9, 2024 |access-date=September 29, 2026}}</ref>
+
+<ref name="ij2024">{{cite news |title=Captive Insurer Targets New York Affordable Housing Market |url=https://www.insurancejournal.com/news/east/2024/07/12/782988.htm |work=[[Insurance Journal]] |date=July 12, 2024 |access-date=September 29, 2026}}</ref>
+
+<ref name="ij2026">{{cite news |last=Simpson |first=Andrew G. |title=New York Hopes Captives Can Lower Affordable Housing Insurance Costs |url=https://www.insurancejournal.com/news/east/2026/05/14/869799.htm |work=[[Insurance Journal]] |date=May 14, 2026 |access-date=September 29, 2026}}</ref>
+
+<ref name="ij2026b">{{cite news |last=Simpson |first=Andrew G. |title=NYC Hires Pinnacle Actuaries, Seeks Private Partners for Housing Insurance Program |url=https://www.insurancejournal.com/news/east/2026/06/25/875223.htm |work=[[Insurance Journal]] |date=June 25, 2026 |access-date=September 29, 2026}}</ref>
+
+<ref name="coverager2024">{{cite web |last=Ben-Hutta |first=Gabriella |title=Introducing Milford Street Association Captive Insurance Company |url=https://coverager.com/introducing-milford-street-association-captive-insurance-company/ |website=Coverager |date=July 8, 2024 |access-date=September 29, 2026}}</ref>
+
+<ref name="captivecom2024">{{cite web |title=New Captive Insurer Eases Rising Insurance Costs for Affordable Housing |url=https://www.captive.com/news/new-captive-insurer-eases-rising-insurance-costs-for-affordable-housing |website=Captive.com |date=July 24, 2024 |access-date=September 29, 2026}}</ref>
+
+<ref name="captiveintl2025">{{cite news |title=New York housing captive could get loan boost |url=https://www.captiveinternational.com/new-york-housing-captive-could-get-loan-boost |work=Captive International |date=February 26, 2025 |access-date=September 29, 2026}}</ref>
+
+<ref name="nyc2026a">{{cite press release |title=Mamdani Administration Unveils First-of-its-Kind Insurance Program to Reduce Operating Cost of Housing Across New York City |url=https://www.nyc.gov/mayors-office/news/2026/04/mamdani-administration-unveils-first-of-its-kind-insurance-progr |publisher=Office of the Mayor of New York City |date=April 16, 2026 |access-date=September 29, 2026}}</ref>
+
+<ref name="nycedc2026">{{cite web |title=Affordable Housing Insurance Program RFEI |url=https://edc.nyc/affordable-housing-insurance-program-rfei |publisher=New York City Economic Development Corporation |date=June 24, 2026 |access-date=September 29, 2026}}</ref>
+
+<ref name="captivecom2026">{{cite web |title=Milford Street Captive Highlights Litigation Strain in NYC Housing |url=https://www.captive.com/news/milford-street-captive-highlights-litigation-strain-in-nyc-housing |website=Captive.com |date=March 17, 2026 |access-date=September 29, 2026}}</ref>
+
+<ref name="trd2026">{{cite news |title=NY Dirt: Everyone's talking about insurance |url=https://therealdeal.com/new-york/2026/08/07/everyones-talking-about-insurance/ |work=[[The Real Deal (magazine)|The Real Deal]] |date=August 7, 2026 |access-date=September 29, 2026}}</ref>
+
+<ref name="ij2026c">{{cite news |title=Claims Against NYC Rental Buildings Nearly Doubled Since 2021: Milford Street |url=https://www.insurancejournal.com/news/east/2026/09/23/886248.htm |work=[[Insurance Journal]] |date=September 23, 2026 |access-date=September 29, 2026}}</ref>
+
+<ref name="cit2026">{{cite news |title=Affordable housing captive publishes research on rising claims |url=https://www.captiveinsurancetimes.com/captiveinsurancenews/industryarticle.php?article_id=10612&navigationaction=latestnews&page=1&newssection=industry |work=Captive Insurance Times |date=September 2026 |access-date=September 29, 2026}}</ref>
+
+<ref name="housingny2025">{{cite web |title=<!-- VERIFY TITLE AND PUBLISHER --> Senate hearing on property insurance |url=https://housingny.org/insurance1225 |website=housingny.org |date=December 2025 |access-date=September 29, 2026}}</ref>
+
+}}
+
+<nowiki>[[Category:Captive insurance companies]]</nowiki>
+
+<nowiki>[[Category:Insurance companies of the United States]]</nowiki>
+
+<nowiki>[[Category:Affordable housing in the United States]]</nowiki>
+
+<nowiki>[[Category:Housing in New York City]]</nowiki>
+
+<nowiki>[[Category:Financial services companies established in 2023]]</nowiki>
+<!-- Important, do not remove anything above this line before article has been created. -->

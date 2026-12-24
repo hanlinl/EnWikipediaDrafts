@@ -1,0 +1,48 @@
+{{AfC submission|d|ai|u=~2026-59369-94|ns=118|decliner=MSK|declinets=20261109204203|reason2=corp|ts=20261109100635}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (an AI assistant) to help research and assess sources, format citations, and suggest edits. I reviewed every source and fact myself and wrote or rewrote the article text in my own words.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-59369-94|~2026-59369-94]] ([[User talk:~2026-59369-94|talk]]) 10:06, 9 November 2026 (UTC)}}
+
+----
+
+{{Short description|Nigerian payments technology company}}
+{{Draft topics|western-africa|business-and-economics}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = Payaza Africa Limited
+| type = Private
+| industry = Financial technology
+| founder = Seyi Ebenezer
+| hq_location_city = Lagos
+| hq_location_country = Nigeria
+| key_people = Seyi Ebenezer (CEO)
+| num_employees = 210 (2025)<ref name="ab" />
+}}
+
+'''Payaza Africa Limited''' (commonly '''Payaza''') is a Nigerian payments technology company headquartered in [[Lagos]]. It provides an online payment gateway and cross-border payment services for businesses.<ref name="ab">{{cite news |last=Bishop |first=Chris |title=Standing out in Nigeria's cut-throat fintech market |work=African Business |date=October 2025 |url=https://african.business/2025/10/finance-services/standing-out-in-nigerias-cut-throat-fintech-market |access-date=5 November 2026}}</ref>
+
+== History ==
+Payaza was founded by Seyi Ebenezer, a commercial bank expert who previously held senior roles at [[Keystone Bank]] and [[Access Bank plc|Access Bank]].<ref name="ab" /> Sources differ on its founding date: ''African Business'' reports that the company was founded in 2021,<ref name="ab" /> while the rating agency Agusto & Co. states that Payaza Africa Limited was incorporated in 2022.<ref name="agusto">{{cite web |title=Payaza Africa Limited rating report |publisher=Agusto & Co. |url=https://www.agusto.com/?p=11735 |access-date=5 November 2026}}</ref> According to ''African Business'', the company waited many months for its operating licences before launching and broke even within one year and nine months.<ref name="ab" /> 
+
+In July 2024, Payaza rebranded and introduced new products, including Stride and EventPorte.<ref name="bd2024">{{cite news |last=Balogun |first=Folake |title=Payaza rebrands to improve payment solutions, empower businesses in Africa |work=BusinessDay |date=8 July 2024 |url=https://businessday.ng/companies/article/payaza-rebrands-to-improve-payment-solutions-empower-businesses-in-africa/ |access-date=5 November 2026}}</ref>
+
+By October 2025, ''African Business'' reported that Payaza employed 210 people and operated in 21 countries, including the [[United Arab Emirates]], [[Canada]], the [[United Kingdom]] and the [[United States]].<ref name="ab" /> That month, an official of the [[Central Bank of Liberia]] confirmed at Payaza's launch event in [[Monrovia]] that the company had been licensed to operate in Liberia.<ref name="liberia">{{cite news |last=Johnson |first=Alaskai Moore |title=Central Bank Official Confirms Payaza Licensed in Liberia, Vows "Full Support" and Strict Compliance at Launch |work=The Liberian Post |date=10 October 2025 |url=https://theliberianpost.com/central-bank-official-confirms-payaza-licensed-in-liberia-vows-full-support-and-strict-compliance-at-launch/ |access-date=5 November 2026}}</ref> In September 2025, Payaza was named a finalist in the Startup category of the inaugural Money Awards, presented at Money20/20 USA.<ref>{{cite press release |title=The Money Awards Unveil Inaugural Finalists Celebrating the Boldest in Fintech Innovation |url=https://www.businesswire.com/news/home/20250923950198/en |publisher=Money20/20 |via=Business Wire |date=23 September 2025 |access-date=9 November 2026}}</ref>
+
+== Financing ==
+
+Payaza has raised funds through a ₦50 billion [[commercial paper]] programme in the Nigerian debt market. The first series, worth ₦14.9 billion, was repaid in under six months.<ref>{{cite web |last=Nwokoma |first=Chimgozirim |title=Why this Nigerian startup issued ₦14.9 billion in commercial papers |url=https://techpoint.africa/insight/payaza-commercial-papers/ |work=Techpoint Africa |date=14 July 2025 |access-date=9 November 2026}}</ref> In September 2025, the company said it had fully repaid ₦20.3 billion raised under the programme's first two series.<ref name="technext">{{cite news |last=Omoruyi |first=Omoleye |title=How Seyi Ebenezer's Payaza turned debt into discipline and delivered ₦20.3B back to investors |work=Technext |date=25 September 2025 |url=https://technext24.com/fintech/payaza-20b-repayment-nigerian-fintech/ |access-date=5 November 2026}}</ref> The [[Securities and Exchange Commission (Nigeria)|Securities and Exchange Commission]] approved a further ₦20 billion under the programme in 2025.<ref>{{cite web |last=Nwokoma |first=Chimgozirim |title=Payaza secures SEC approval to raise ₦20 billion under commercial paper programme |url=https://techpoint.africa/news/payaza-secures-sec-approval/ |work=Techpoint Africa |date=30 July 2025 |access-date=9 November 2026}}</ref> Agusto & Co. rates Payaza Africa Limited A- (long term) and A1 (short term).<ref name="agusto" />
+
+In 2026, ''The Fintech Times'' reported that the company had been bootstrapped without venture capital and served more than 3,000 small and medium-sized businesses across 20 markets.<ref>{{cite web |last=Walker |first=Mark |title=Payaza CEO: Infrastructure Directness Is the Ultimate Moat |url=https://thefintechtimes.com/payaza-ceo-infrastructure-directness-is-the-ultimate-moat/ |work=The Fintech Times |date=20 March 2026 |access-date=9 November 2026}}</ref>
+
+== Products ==
+Alongside its payment gateway, Payaza offers Stride, for tuition payments by African students abroad; EventPorte, a ticketing and event management service; and Payaza Give, a giving platform.<ref name="agusto" /><ref name="bd2024" /> In June 2026, it launched Shopaza, an e-commerce platform for merchants selling across borders, available in 23 countries.<ref>{{cite web |last=Ali |first=Tawheda |title=Payaza's Shopaza Targets Africa's E-Commerce Gap |url=https://techtrendske.co.ke/2026/06/22/payaza-shopaza-africa-ecommerce-platform-analysis/ |work=TechTrends Kenya |date=22 June 2026 |access-date=9 November 2026}}</ref>
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://www.payaza.africa}}
+
+[[:Category:Financial technology companies of Nigeria]]
+[[:Category:Companies based in Lagos]]
+[[:Category:Payment service providers]]

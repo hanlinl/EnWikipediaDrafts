@@ -1,0 +1,89 @@
+{{AfC submission|d|corp|u=Keegancraig|ns=118|decliner=HitroMilanese|declinets=20261026081822|ts=20261026051333}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used in the early research phase of seeing what public information there was. https://chatgpt.com/share/6adee151-5bd0-83ec-a154-b0b34b80d236</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Keegancraig|Keegancraig]] ([[User talk:Keegancraig|talk]]) 05:13, 26 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Keegancraig|Keegancraig]] ([[User talk:Keegancraig|talk]]) 05:08, 26 October 2026 (UTC)}}
+
+----
+
+{{Short description|AI Website Builder}}
+{{Draft topics|software|business-and-economics|technology}}
+{{AfC topic|org}}
+
+== Relume ==
+Relume is a private company whose primary product is a Saas tool. It was founded in 2020 by Dan Anisse and Adam Mura in Sydney, who first ran a website design agency before turning to software.<ref name="Field1">{{Cite web |last=Field |first=Shivaune |date=2025-01-26 |title=Relume: The Aussie website creator powering Trump's meme coin |url=https://www.forbes.com.au/news/entrepreneurs/relume-the-aussie-website-creator-powering-trumps-memecoin/ |access-date=2026-10-26 |website=Forbes Australia |language=en-US}}</ref>. Relume offers a suite of tools based on AI to improve website building workflows with planning, designing and building tools for marketing websites<ref name="Field1" /><ref name="Liao1">{{Cite web |last=Liao |first=Rita |date=2023-08-22 |title=Meet Relume, the bootstrapped AI web builder that wants to supercharge Figma and Webflow |url=https://techcrunch.com/2023/08/22/meet-relume-the-bootstrapped-ai-web-builder-that-wants-to-supercharge-figma-and-webflow/ |access-date=2026-10-26 |website=TechCrunch |language=en-US}}</ref>. They have 5 core products, Relume Publish, Relume Component Library, Relume MCP, Relume Export and Relume Style Guide Builder.
+
+Relume's first product, the Relume Library, was a collection of 1000+ website components for both [[Webflow]] and [[Figma]], launched in November 2021<ref name="Liao1" />. In August 2023 it added an AI site builder that could generate sitemaps and wireframes from a text prompt, then export to Webflow, Figma and later, [[React (software)|React]], called Relume Export<ref name="Liao1" /><ref name="Website-1">{{Cite web |title=What's New — Relume AI Website Builder Updates |url=https://www.relume.ai/whats-new |access-date=2026-10-26 |website=www.relume.ai |language=en-US}}</ref>. In August 2026 it launched Relume Publish, a website builder with hosting, moving beyond exporting to publish sites itself<ref name="Website-1" />.
+
+Relume has grown without venture capital. It reportedly turned down a US$35 million acquisition offer in 2024<ref name="Field1" /><ref name="Website-2">{{Cite web |title=#2: Dan Anisse - Going global from day one, building a brand synonymous with design, supercharging growth with their home run AI product & turning down $35m to stay the course by Remarkable By Design |url=https://creators.spotify.com/pod/profile/remarkablebydesign/episodes/2-Dan-Anisse---Going-global-from-day-one--building-a-brand-synonymous-with-design--supercharging-growth-with-their-home-run-AI-product--turning-down-35m-to-stay-the-course-e2j9ond |access-date=2026-10-26 |website=Spotify for Creators |language=en}}</ref>.
+
+== History ==
+
+=== Relume Component Library ===
+Before Relume, Dan had founded several businesses, including Foenix and Lumio. Lumio was later acquired for an unknown amount<ref name="Website-2" />.Dan & Adam started a Webflow design agency in August 2020<ref name="Field1" /><ref name="Website-3">{{Cite web |title=Productising Agency Insights — Dan (Relume) · UntilNow |url=https://www.untilnow.com.au/podcasts/dan-anisse-founder-of-relume |access-date=2026-10-26 |website=www.untilnow.com.au |language=en}}</ref>. To speed up repetitive wire framing work, they built an internal tool to which now represents the Relume Component Library, which became their first product. Founding engineer Daniel Slater later joined as a third co-founder and CTO, and the agency was phased out once the Relume Component Library covered costs<ref name="Website-3" /><ref name="Website-4">{{Cite web |title=Relume — AI Website Builder for Marketing Websites |url=https://www.relume.ai/ |access-date=2026-10-26 |website=www.relume.ai |language=en-US}}</ref>. Early staff included people that worked at [[Canva]], [[Antler (venture capital firm)|Antler]] and [https://mitti.com/ Mitti]<ref name="Liao1" />.
+
+The Relume Component Library launched in November 2021 as a library of copy-and-paste components for Webflow<ref name="Liao1" />. In December 2021 the components adopted a fluid responsive method built with [https://finsweet.com/ Finsweet], and were later made compatible with Finsweet;s Client-First class naming system<ref name="Website-1" />. A free Figma kit followed on in February 2022, along with a community website and voting board for requesting components<ref name="Website-1" />. From April 2022 the company released new components on the first Monday of every month aptly named "Component Day" by Relume and their customer base known as "Lumers"<ref name="Website-1" />. A Chrome extension and a class-syncing tool for Webflow entered beta in November 2022<ref name="Website-1" />.
+
+=== Relume Export ===
+Relume added an AI sitemap generator in June 2023 and launched the full AI Site Builder using its Webflow compatible component system in August 2023<ref name="Website-1" />. According to [[TechCrunch]], about 10,000 people signed up in the two weeks after launch, bringing Relume's total user base to around 54,000. The company had 7 staff at the time<ref name="Liao1" />. Webflow CEO Vlad Magdalin public praised the AI feature set<ref name="Liao1" />.
+
+In 2024 Relume released a React component library, which then left beta in December 2024<ref name="Website-1" />. By 2024, the Relume team had grown to 11 people<ref name="Website-2" />. Dan said in interviews that he turned down a US$35 million acquisition offer in 2024<ref name="Field1" /><ref name="Website-3" />.
+
+In January 2025 [[Forbes Australia]] reported that the website for the Official Trump meme coin had been build with Relume and hosted on Webflow. The same article reported more that 500,000 sign ups and a 12,000 member slack community<ref name="Field1" />. During 2025, Relume added React and HTML export, an AI Style Guide Builder and compatibility with Figma Sites<ref name="Website-1" />.
+
+=== Relume Publish ===
+In May 2026 it added export of design systems to Anthropic's Claude Design and in July it released an MCP server that made it's component library available to AI agents and coding tools<ref name="Website-1" />.
+
+In August 2026, Relume launched Relume Publish into Beta, a website builder that hosts sites directly instead of relying on export to third party tools and providers<ref name="Website-1" />. It added a Publish MCP server shortly after for building sites from Claude or ChatGPT on the 14th October 2026 and a content management system (CMS) later in the same month<ref name="Website-1" />.
+
+== Business Model ==
+Relume sells subscriptions on a [[freemium]] model aimed at freelance designers, web design agencies and marketing teams<ref name="Field1" /><ref name="Liao1" />. Pricing started at US$32 a month in 2023<ref name="Field1" />. As of 2026, building a site is free, paid plans can add more AI usage, and hosting on a custom domain is charged per site<ref name="Website-4" />.
+
+The company has not raised outside capital. It is bootstrapped and funded early development from agency revenue and according to Dan, was profitable by September 2024<ref name="Liao1" /><ref name="Website-5">{{Cite web |title=Building a Profitable AI-Driven Design Platform Without VC Funding |url=https://dayone.fm/episode/building-a-profitable-ai-driven-design-platform-without-vc-funding/ |access-date=2026-10-26 |website=Day One |language=en}}</ref>. Dan said about 80% of new users arrive through organic channels rather than paid marketing<ref name="Website-5" />.
+
+Reported user numbers have grown as follows:
+{| class="wikitable"
+|+
+!Date
+!Reported Users
+!Staff
+!Source
+|-
+|2026
+|More than 1 million (company claim)
+|~
+|<ref name="Website-4" />
+|-
+|Dec 2025
+|More than 700,000
+|About 25
+|<ref name="Website-3" />
+|-
+|Jan 2025
+|More than 500,000
+|~
+|<ref name="Field1" />
+|-
+|Sep 2024
+|More than 400,000
+|19
+|<ref name="Website-5" />
+|-
+|May 2024
+|~
+|11
+|<ref name="Website-2" />
+|-
+|Aug 2023
+|More than 50,000
+|7
+|<ref name="Liao1" />
+|}
+
+== Reception and community ==
+TechCrunch described Relume in 2023 as building on top of existing and established design platforms rather than replacing them. It noted that this gave Relume access to their large user bases, but left it exposed if those platforms restricted access or had a competing product<ref name="Liao1" />. That same article listed [[Wix.com|Wix]] as a competitor in AI website generation<ref name="Liao1" />. TechRadar rate Relume 3.5 out of 5 in May 2024. It praised the use of AI to be an orchestrator, arranging human designed components and recognising the collaborative features. It called the product expensive for a Webflow or Figma add-on and noted functionality issues on some components<ref>{{Cite web |last=Williams |first=Owain |date=2024-05-30 |title=Relume AI website builder review 2024 |url=https://www.techradar.com/reviews/relume-website-builder |access-date=2026-10-26 |website=TechRadar |language=en}}</ref>
+
+Relume runs a slack community for designers and agencies. It had about 4,500 members in August 2023, more than 11,000 in September 2024, and over 12,000 in January 2025.<ref name="Field1" /><ref name="Liao1" /><ref name="Website-5" />. Members use it to share work, ask for feedback, find jobs and Relume uses it to gather requests for features, betas and components<ref name="Liao1" /><ref name="Website-1" />
+
+== References ==
+<references />

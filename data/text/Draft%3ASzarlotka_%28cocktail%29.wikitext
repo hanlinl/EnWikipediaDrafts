@@ -1,0 +1,62 @@
+{{AfC submission|d|ai|u=SG-Lushking|ns=118|decliner=Helpful Raccoon|declinets=20261008010748|ts=20261007220931}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Please delete all text (without removing the review templates) and start over without an LLM; see [[Help:Your first article]] for general advice. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 01:07, 8 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>ChatGPT (GPT-6) was used to assist with source identification, research, and preliminary drafting for Draft:Szarlotka (cocktail), particularly regarding Żubrówka, the cocktail's ingredients, and its alternative name, Tatanka.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:SG-Lushking|SG-Lushking]] ([[User talk:SG-Lushking|talk]]) 22:09, 7 October 2026 (UTC)}}
+
+----
+
+{{Short description|Polish cocktail made with bison grass vodka and apple juice}}
+{{Draft topics|food-and-drink}}
+{{AfC topic|other}}
+
+{{About|the cocktail|the Polish apple cake|Apple cake#Poland}}
+{{Use dmy dates|date=October 2026}}
+
+{{Infobox cocktail
+| name        = Szarlotka
+| type        = highball
+| served      = rocks
+| garnish     = [[Apple]] slice (optional)
+| drinkware   = highball
+| ingredients =
+* 1 part [[Żubrówka]]
+* 2 parts unfiltered [[apple juice]]
+| prep        = Pour the vodka over ice, top with apple juice, and stir.
+}}
+
+'''Szarlotka''', also known as '''Tatanka''', is a Polish [[highball]] cocktail made from [[Żubrówka|bison grass vodka]] and [[apple juice]].<ref name="Saveur">{{cite magazine |last=Suthivarakom |first=Ganda |title=Friday Cocktails: Szarlotka |magazine=[[Saveur]] |date=17 June 2011}}</ref><ref name="Forbes">{{cite magazine |last=Trilivas |first=Nicole |title=Poland's Crisp And Easy Szarlotka Cocktail Is The Perfect Drink For Fall |magazine=[[Forbes]] |date=8 October 2020}}</ref> It is generally served over ice, with unfiltered or cloudy apple juice. Cinnamon, lemon juice and an apple garnish are included in some versions.<ref name="Poranny">{{cite news |last=Werpachowska |first=Janka |title=Żubrówka - kultowa wódka z trawką. Powstawanie, historia, drinki |work=Kurier Poranny |date=25 December 2010 |language=pl}}</ref><ref name="Forbes" />
+
+The name refers to [[Apple cake#Poland|''szarlotka'']], a Polish apple cake or pie. The combination of apple juice with the herbal and spicy flavours of bison grass vodka has been compared to the flavour of the dessert.<ref name="Saveur" /><ref name="Forbes" /> The alternate name ''Tatanka'' refers to the [[American bison|bison]], after which Żubrówka is also named.<ref name="Independent">{{cite news |last=Ehrlich |first=Richard |title=The 50 best cocktails: Shake, baby, shake! |work=[[The Independent]] |date=13 August 1999}}</ref>
+
+==Preparation==
+The basic Szarlotka consists of [[Żubrówka]] and apple juice. Published recipes commonly use approximately one part vodka to two parts juice.<ref name="Guardian">{{cite news |last=Gould |first=Kevin |title=Sweet treats and big beasts in Poland |work=[[The Guardian]] |date=29 October 2005}}</ref><ref name="Forbes" /> The drink is usually prepared directly in a [[highball glass]] or tumbler over ice.<ref name="Saveur" /><ref name="Forbes" />
+
+Unfiltered apple juice is commonly specified because its flavour and texture complement the bison grass vodka.<ref name="Saveur" /><ref name="Forbes" /> A Polish recipe published in 2010 uses Żubrówka and apple juice in a 1:2 ratio and adds a slice of lemon and a small amount of cinnamon; an apple slice or cinnamon stick may be used as a garnish.<ref name="Poranny" /> Other published versions omit these additions, leaving only vodka and apple juice.<ref name="Saveur" />
+
+==Names and history==
+The precise origin of the cocktail is not documented. The combination was in international circulation by the end of the 1990s under the name ''Tatanka''. In 1999, ''The Independent'' included Tatanka in a survey of fifty cocktails, describing it as [[Żubrówka]] topped with apple juice.<ref name="Independent" /> The article attributed the name to the popularity in Poland of the 1990 film ''[[Dances with Wolves]]'', in which the word ''tatanka'' is used for bison.<ref name="Independent" />
+
+The drink continued to be described as Tatanka in accounts of Polish food and drink during the 2000s. A 2005 article in ''The Guardian'' recommended one measure of chilled Żubrówka to two measures of fresh apple juice under that name.<ref name="Guardian" /> Simon Difford's 2008 cocktail book likewise gives Tatanka as a mixture of Żubrówka and pressed apple juice, served over ice.<ref name="Difford">{{cite book |last=Difford |first=Simon |title=Cocktails: Over 2250 Cocktails |publisher=Diffordsguide |date=February 2008 |page=342 |isbn=978-0-9556276-0-6}}</ref>
+
+In Poland, the same combination is also known as ''szarlotka''. A 2010 account in ''Kurier Poranny'' describes Tatanka and Szarlotka as names for the same Żubrówka-and-apple-juice long drink, explaining the latter name by its apple component.<ref name="Poranny" /> ''Saveur'' subsequently described Szarlotka in 2011 as a Polish cocktail of bison grass vodka and unfiltered apple juice.<ref name="Saveur" />
+
+==Variations==
+Cinnamon and lemon are common additions to the basic mixture, although neither is present in all recipes.<ref name="Poranny" /><ref name="Forbes" /> Apple cider may also be used in place of apple juice.<ref name="Forbes" />
+
+A sparkling variation called the '''Tatanka Royale''' combines bison grass vodka and apple juice with [[Champagne]] or another dry sparkling wine. It was included in Difford's 2008 cocktail collection alongside the standard Tatanka.<ref name="Difford" />
+
+The '''Stingray''' was described by ''The Independent'' in 1999 as a variation on Tatanka. It combines [[Żubrówka]] and apple juice with [[Goldwasser]], peach purée and sugar syrup.<ref name="Independent" />
+
+==See also==
+* [[Apple cake#Poland|Szarlotka]]
+* [[Żubrówka]]
+* [[List of cocktails]]
+* [[Vodka cocktail]]
+
+==References==
+{{Reflist}}
+
+[[:Category:Highballs]]
+[[:Category:Cocktails with vodka]]
+[[:Category:Apple drinks]]

@@ -1,0 +1,69 @@
+{{AfC submission|d|ai|u=EugieU|ns=118|decliner=Kisseran|declinets=20261030185312|ts=20261030133258}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=EugieU|ns=118|decliner=Mekomo|declinets=20261030122254|small=yes|ts=20261030115351}} <!-- Do not remove this line! -->
+	
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>OpenAI Codex generated the initial article manuscript and the latest added article prose. It also assisted with source research, organization, and citation formatting. The earlier version was subsequently edited and submitted by this account. I work in marketing for Constructor Tech and have a conflict of interest in this subject. This statement describes the AI assistance used in preparing this draft.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:EugieU|EugieU]] ([[User talk:EugieU|talk]]) 13:32, 30 October 2026 (UTC)}}
+	
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used OpenAI’s Codex to help research sources and organise the article, and format references. I subsequently edited the draft. I work in marketing for Constructor Tech and have a conflict of interest in this subject.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:EugieU|EugieU]] ([[User talk:EugieU|talk]]) 11:53, 30 October 2026 (UTC)}}
+	
+	
+----
+{{Short description|Education and research software company}}
+{{Draft topics|internet-culture|computing|technology}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = Constructor Tech
+| industry = Educational technology
+| key_people = Serg Bell (chairman)<br />Stanislav Protassov (chief executive officer)
+| website = {{URL|https://constructor.tech/}}
+}}
+
+Constructor Tech is a software company for research and education. It is part of Constructor Group. Its software covers course delivery, assessment, timetabling, online exam supervision and integrity, practical training, and research.<ref name="about">{{cite web|title=About Constructor|url=https://constructor.tech/about-us|website=Constructor Tech|access-date=30 October 2026}}</ref><ref name="maef">{{cite web|title=Evolution of EdTech business models: 2023 prospective monitoring|url=https://maef.ch/wp-content/uploads/2024/01/EvolutionModelesAffair_Veille_Edtech_2023_MA.pdf|website=Montes Alti Educational Foundation|date=2023|pages=44–46|access-date=30 October 2026}}</ref>
+
+The business includes software previously sold under the Alemira and Rolos names. Dybuster later merged into Constructor Technology AG, its Swiss company. Constructor Tech also acquired the Turkish education technology companies Advancity and Perculus.<ref name="rename">{{cite web|title=Alemira and Rolos become Constructor|url=https://constructor.tech/blogs/alemira-rolos-become-constructor|website=Constructor Tech|date=3 May 2023|access-date=30 October 2026}}</ref><ref name="legaltech">{{cite web|title=Amtsblatt für den Kanton Schaffhausen, No. 50|url=https://sh.ch/CMS/get/file/9066d457-c968-4855-b0b0-0979c582fe3c|website=Canton of Schaffhausen|date=15 December 2023|pages=2175–2176|access-date=30 October 2026}}</ref><ref name="dybuster">{{cite web|title=Mutation Constructor Technology AG, Neuhausen am Rheinfall|url=https://www.shab.ch/shabforms/servlet/Search?DOCID=1006208763&EID=7|website=Swiss Official Gazette of Commerce|date=18 December 2024|id=HR02-1006208763|access-date=30 October 2026}}</ref><ref name="turkey">{{cite web|title=Constructor Tech, Advancity, and Perculus join forces to transform the higher education landscape in Türkiye|url=https://constructor.tech/blogs/constructor-tech-advancity-and-perculus-join-forces-transform-higher-education-landscape|website=Constructor Tech|date=4 March 2025|access-date=30 October 2026}}</ref>
+
+== History ==
+
+=== Earlier brands and consolidation ===
+
+On 3 May 2023, Alemira and Rolos announced that they would use the Constructor name. Their software covered teaching, administration, research, and data analysis.<ref name="rename" />
+
+Swiss commercial-register notices published in December 2023 recorded the merger of Alemira AG and Rolos AG into Constructor Autonomous AG, which was renamed Constructor Technology AG. A notice published on 18 December 2024 recorded the merger of Dybuster AG into Constructor Technology AG.<ref name="legaltech" /><ref name="dybuster" />
+
+=== Acquisitions and partnerships ===
+
+In March 2025, Constructor Tech announced that it had acquired Advancity and Perculus. Advancity developed software for online education and university administration. Perculus supplied virtual classroom software. Webrazzi reported the Perculus acquisition, citing investor Boğaziçi Ventures. The financial terms were not disclosed.<ref name="turkey" /><ref name="perculus">{{cite web|title=Yerli eğitim teknolojileri şirketi Perculus, Constructor Tech tarafından satın alındı|url=https://webrazzi.com/2025/03/07/perculus-constructor-tech-tarafindan-satin-alindi|website=Webrazzi|author=Arden Papuççiyan|date=7 March 2025|access-date=30 October 2026}}</ref>
+
+The acquisition announcement described plans to rename Plan365 as Constructor Schedule and Perculus as Constructor Groups. It also proposed integrating Advancity's Egitim365 software into Constructor Learn.<ref name="turkey" />
+
+In March 2026, Constructor Tech announced a partnership with Canvas by Instructure to integrate assessment, proctoring, collaborative learning, and virtual science laboratory tools. Penta Teknoloji became its distributor in Türkiye in September 2026.<ref name="canvas">{{cite web|title=Constructor Tech expands into the Canvas ecosystem as an official partner|url=https://constructor.tech/blogs/constructor-tech-expands-canvas-ecosystem-official-partner|website=Constructor Tech|date=17 March 2026|access-date=30 October 2026}}</ref><ref name="penta">{{cite web|title=Penta Teknoloji, Constructor Tech'in Türkiye'deki resmi distribütörü oldu|url=https://www.aa.com.tr/tr/isdunyasi/teknoloji/penta-teknoloji-constructor-techin-turkiyedeki-resmi-distributoru-oldu/704480|website=Anadolu Ajansı|author=Muhammet Fatih Kabasakal|date=17 September 2026|access-date=30 October 2026}}</ref><ref name="bthaber2026">{{cite web |title=Eğitim teknolojileri ekosistemini güçlendirecek buluşma |url=https://bthaber.com/haberler/egitim-teknolojileri-ekosistemini-guclendirecek-bulusma |website=BTHaber |date=21 October 2026 |language=tr |access-date=30 October 2026}}</ref>
+
+== Software ==
+
+The main suite includes Learn for course delivery, Prism for creating content, Assess for testing and grading, and Proctor for exam supervision. Other applications include Groups for live classes and collaboration, Practice for practical exercises and virtual laboratories, Research for computational research, and Schedule for timetabling. The company says these applications share accounts, data, and analytics.<ref name="home">{{cite web|title=All-in-one platform for research and education|url=https://constructor.tech/|website=Constructor Tech|access-date=30 October 2026}}</ref>
+
+Calcularis and Grafari are sold separately from the main software suite. Calcularis provides mathematics exercises, including for children with dyscalculia. Grafari provides spelling and literacy exercises.<ref name="home" /><ref name="oecd">{{cite web|title=Leveraging artificial intelligence to support students with special education needs|url=https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/09/leveraging-artificial-intelligence-to-support-students-with-special-education-needs_ebc80fc8/1e3dffa9-en.pdf|website=OECD|date=September 2025|pages=17–18|id=OECD Artificial Intelligence Papers No. 46|access-date=30 October 2026}}</ref>
+
+The software can run in the company's cloud, a private cloud, or on an institution's own systems. It can connect with other institutional software, including learning management systems.<ref name="home" />
+
+== Organization ==
+
+As of October 2026, Constructor Tech's website lists Singapore as its headquarters and Constructor Technology AG in Schaffhausen, Switzerland, as a legal entity. It identifies Serg Bell as founder and chairman and Stanislav Protassov as chief executive officer. Constructor Tech is the technology business within Constructor Group, which also has education and investment activities.<ref name="about" />
+
+== Research and external assessments ==
+
+A 2023 report by the Montes Alti Educational Foundation discussed Constructor's virtual laboratories, online classrooms, assessment tools, and adaptive learning software. It examined guided exercises, automated feedback, and learning analytics. It also discussed equipment costs, access to suitable technology, and children's screen time.<ref name="maef" />
+
+A September 2025 OECD working paper included a case study of Calcularis 2.0 and identified it as a Constructor Tech product. It described how the software adapts exercises to each learner's performance. The paper reviewed research on arithmetic and number-line learning. It reported positive findings from controlled studies. It also said there was not enough evidence to know whether the results would hold at scale across different students and settings.<ref name="oecd" />
+
+A 2025 review in ''Open Praxis'' examined Constructor Proctor's public system descriptions from September 2023 to December 2024. It discussed automated alerts and raised questions about how clearly the product explained privacy and artificial intelligence. The review assessed published information, rather than testing the software's performance.<ref name="Heinrich2025">{{cite journal |last=Heinrich |first=Eva |year=2025 |title=A Systematic-Narrative Review of Online Proctoring Systems and a Case for Open Standards |journal=Open Praxis |volume=17 |issue=3 |pages=485–499 |doi=10.55982/openpraxis.17.3.836 |url=https://files.eric.ed.gov/fulltext/EJ1481131.pdf}}</ref>
+
+In February 2026, Singapore's Institute for Adult Learning described a Virtual Assessor project led by Eduquest International Institute in partnership with Constructor Tech. The project was part of the innovPlus Challenge. It combined multilingual tutoring, virtual reality practice, written assessments, and camera-supported practical assessments. The institute described the project's design and pilot, as well as its own role in administering funding and advising the project.<ref name="ial2026">{{cite web |title=From Assessment Bottlenecks to Confident Learners |url=https://www.ial.edu.sg/resources/happenings/from-assessment-bottlenecks-to-confident-learners/ |website=Institute for Adult Learning |date=26 February 2026 |access-date=30 October 2026}}</ref>
+
+== References ==
+
+{{reflist}}
+
+== External links ==
+
+* [https://constructor.tech/ Official website]

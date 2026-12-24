@@ -1,0 +1,60 @@
+{{AfC submission|d|v|u=Pssssttt|ns=118|decliner=S0091|declinets=20261223175953|reason2=nn|ts=20261223173731}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Also sources that make no mention of the project are not useful.  [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 17:59, 23 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I wrote the draft myself and used an AI assistant to check grammar, spelling, and formatting for Wikipedia's Manual of Style and neutral point of view (WP:NPOV), as well as to format one NBC News citation.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Pssssttt|Pssssttt]] ([[User talk:Pssssttt|talk]]) 17:37, 23 December 2026 (UTC)}}
+
+----
+{{Short description|Independent Apollo research website}}
+{{Draft topics|transportation|space|technology}}
+{{AfC topic|other}}
+
+{{Infobox website
+| name = AwE130
+| language = English
+| url = {{URL|https://awe130.com}}
+| type = Historical and spaceflight research archive
+}}
+
+'''AwE130''', also known as '''We Are The Whisper''', is an independent research project and website examining archival, photographic and documentary records relating to NASA's Apollo programme. Its research includes the analysis of mission photographs, digitisation of historical film archives and investigation of documentary records. Observations made by the project have been acknowledged in the Apollo Lunar Surface Journal (ALSJ), a NASA-hosted historical resource.
+
+The website ''awe130.com'' was registered on 15 July 2011.
+
+== History and research ==
+
+=== Apollo 11 photograph AS11-40-5849 ===
+In 2012, AwE130 contacted Eric M. Jones, founding editor of the Apollo Lunar Surface Journal, concerning Apollo 11 photograph AS11-40-5849.
+
+The photograph, from Hasselblad Magazine 40/S, does not display the réseau crosses normally present in images taken with the lunar surface Hasselblad camera. Following the enquiry, Jones re-examined the photograph and revised the camera-use chronology.<ref>{{cite web |last=Jones |first=Eric M. |date=6 January 2016 |title=Apollo 11 Lunar Module Hasselblad Cameras and Magazines |url=https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11LM-Cams-Mags.html |access-date=22 December 2026 |website=Apollo 11 Lunar Surface Journal |publisher=NASA}}</ref>
+
+In the ALSJ section covering the Apollo 11 lunar module Hasselblad cameras and magazines, Jones credited AwE130's observation. He concluded that Magazine 40/S had briefly been mounted on the reserve intravehicular (IVA) camera, which did not have a réseau plate.<ref name="JonesGlover2020-1">{{cite web |last1=Jones |first1=Eric M. |last2=Glover |first2=Ken |date=12 May 2020 |title=Apollo 11 Image Library |url=https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html |access-date=22 December 2026 |website=Apollo 11 Lunar Surface Journal |publisher=NASA}}</ref>
+
+=== Contingency Sample Collector ring ===
+AwE130 investigated the discarded ring from [[Neil Armstrong]]'s Contingency Sample Collector. The ring is visible in post-extravehicular activity photographs, including AS11-37-5505, and corresponds to 16 mm film footage showing Armstrong discarding the object.<ref name="JonesGlover2020-1" />
+
+The identification was noted in the Apollo Lunar Surface Journal.<ref name="Eric2022-1">{{Cite web |last=Jones |first=Eric M. |date=2022-12-07 |title=Nail Soup |url=https://apollojournals.org/alsj/a11/images11.html |access-date=2026-12-22 |publisher=NASA |language=en-US}}</ref>
+
+=== Apollo 14 Film Magazine 80/W ===
+In 2015, AwE130 digitised and published 207 frames from Apollo 14 Film Magazine 80/W, covering image numbers AS14-80-10436 to AS14-80-10642.
+
+The photographs were taken using the Hycon Lunar Topographic Camera aboard the Apollo 14 Command and Service Module. The frames had not previously been available online as a complete collection. Higher-resolution continuous film rolls were subsequently released through the National Space Science Data Center.
+
+=== 1969 Dutch "moon rock" press record ===
+In December 2014, AwE130 published a primary press record from page 1 of the 9 October 1969 edition of the Dutch newspaper ''[[Nieuwsblad van het Noorden]]''. The page featured a photograph and caption reporting that the three  [[Apollo 11]] astronauts, [[Neil Armstrong]], [[Buzz Aldrin]] and [[Michael Collins (astronaut)|Michael Collins]], presented [[Queen Juliana]] and [[Prince Bernhard of Lippe-Biesterfeld|Prince Bernhard]] with a piece of Moon rock alongside a replica of the lunar plaque during their visit to the Netherlands.<ref name="Nieuwsblad_van_het_Noorden1969-1">{{cite news |date=9 October 1969 |title=Nieuwsblad van het Noorden |url=https://resolver.kb.nl/resolve?urn=ddd:011015121:mpeg21:p001 |access-date=22 December 2026 |location=Groningen |page=1 |language=nl |via=[[Delpher]]}}</ref>
+
+On the same day, United States Ambassador J. William Middendorf presented a stone to former Dutch Prime Minister [[Willem Drees]], which was believed at the time to be a Moon rock. The specimen was subsequently examined and identified as petrified wood rather than lunar material, according to reporting on the Rijksmuseum's investigation in 2009.<ref name="Sterling2009-1">{{cite news |last=Sterling |first=Toby |date=August 27, 2009 |title='Moon rock' in museum is just petrified wood |url=https://www.nbcnews.com/id/wbna32581790 |access-date=December 23, 2026 |work=[[NBC News]] |agency=[[Associated Press]]}}</ref>
+
+The discrepancy between the contemporary newspaper account of a presentation to the Queen and the documented provenance of the Drees specimen was highlighted by AwE130. The project raised the possibility that the two accounts referred to the same stone. No official record of the Dutch royal household has been identified documenting the presentation of a lunar sample to Queen Juliana during the Apollo 11 visit.<ref name="Nieuwsblad_van_het_Noorden1969-1" /><ref name="Sterling2009-1" />
+
+== Views on the Apollo programme ==
+AwE130's broader research questions aspects of the officially accepted historical account of the Apollo Moon landings. The project argues that technical, photographic, geometric and archival discrepancies in primary mission records warrant further investigation.
+
+== Other subjects ==
+In addition to Apollo-related research, AwE130 maintains an online archive of historical news clippings, photographs and documentary material. The website also covers subjects including unidentified flying objects (UFOs).
+
+== References ==
+{{Reflist}}
+
+== External links ==
+
+* {{Official website|https://awe130.com}}

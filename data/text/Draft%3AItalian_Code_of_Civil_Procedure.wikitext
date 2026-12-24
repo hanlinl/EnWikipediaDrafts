@@ -1,0 +1,135 @@
+{{AfC submission|d|ai|u=AliDellaFenice|ns=118|decliner=Sulfurboy|declinets=20261014154430|ts=20261014153210}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=The AI usage you disclosed is not allowed per our [[WP:LLM]] policies. This will need to be re-written from scratch. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 15:44, 14 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I use Qwen (self hosted) to help me draft this, expecially dealing with English (which is not my native language, I'm Italian) basing myself on my knowledge of the matter, the Italian Wikipedia page, and public sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:AliDellaFenice|AliDellaFenice]] ([[User talk:AliDellaFenice|talk]]) 15:32, 14 October 2026 (UTC)}}
+
+----
+
+{{Short description|Code of Civil Procedure}}
+{{Draft topics|politics-and-government}}
+{{AfC topic|other}}
+
+{{Infobox legislation
+| short_title         = Italian Code of Civil Procedure
+| legislature         = Kingdom of Italy (XXX Legislature)
+| long_title          = Code of Civil Procedure
+| citation            = Royal Decree 28 October 1940, n. 1443
+| territorial_extent  = Italy
+| date_assented       = 28 October 1940
+| signed_by           = [[Victor Emmanuel III]]
+| date_signed         = 28 October 1940
+| date_commenced      = 21 April 1942
+| introduced_by       = [[Dino Grandi]] (Minister of Justice)
+| related_legislation = [[Italian Civil Code]]
+| amended_by          = Multiple reforms, including the Cartabia Reform (Legislative Decree 10 October 2022, n. 149)
+| status              = In force
+}}
+
+The '''Italian Code of Civil Procedure''' ({{lang|it|Codice di procedura civile}}) contains the rules governing civil procedure in the courts of Italy. It is a body of instrumental norms that serve to enforce the substantive rules of civil law through judicial proceedings. It is sometimes referred to as the '''Grandi Code''' or '''Grandi-Calamandrei Code''', after Justice Minister [[Dino Grandi]] and the jurist [[Piero Calamandrei]].<ref name="treccani">{{cite web |title=Codice di procedura civile |url=https://www.treccani.it/enciclopedia/codice-di-procedura-civile/ |website=Treccani |access-date=13 October 2026}}</ref>
+
+The Code was approved by Royal Decree 28 October 1940, n. 1443, published in the ''Gazzetta Ufficiale'' of the Kingdom of Italy no. 253 of the same date, and entered into force on 21 April 1942 after a prolonged ''vacatio legis'' intended to coordinate it with the new [[Italian Civil Code]] and the bankruptcy law (both effective on the same date). It replaced the Code of Civil Procedure of 1865.<ref name="normattiva">{{cite web |title=Regio decreto 28 ottobre 1940, n. 1443 – Codice di procedura civile |url=https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.regio:1940-10-28;1443!vig= |website=Normattiva |access-date=13 October 2026}}</ref><ref name="treccani"/>
+
+== History ==
+The Code was the culmination of reform efforts spanning roughly two decades. Earlier unsuccessful projects included those associated with [[Giuseppe Chiovenda]] (1919), [[Ludovico Mortara]] (1923), [[Francesco Carnelutti]] (1926), [[Enrico Redenti]] (1934), and Arrigo Solmi (preliminary project 1937; definitive project 1939, involving Redenti and Vezio Crisafulli).<ref name="treccani"/>
+
+A ministerial commission presided over by Dino Grandi, with a smaller working committee that included Piero Calamandrei, Francesco Carnelutti, Enrico Redenti, and magistrates such as Leopoldo Conforti (the principal drafter), Antonio Azara, and Giuseppe Lampis, produced the text. A second commission, chaired by Andrea Ferrara, drafted the implementing and transitional provisions. The Code reflected a more public-law-oriented conception of procedure than the 1865 Code, drawing on contemporary procedural scholarship (influenced in part by German doctrine) while retaining elements of the Italian tradition. The accompanying Report to the King is widely attributed in substance to Calamandrei.<ref name="treccani"/>
+
+The 1865 Code, which the 1942 Code replaced, was itself modelled on the Napoleonic ''Code de procédure civile'' of 1806/1807 (based on the 1667 Ordinance of Louis XIV).<ref name="treccani"/>
+
+== Structure ==
+The Code is organised into four books (with numerous subsequent insertions and modifications that have expanded the original numbering):<ref name="normattiva"/>
+
+* '''Book I – General Provisions''' (Arts. 1–162)
+** Title I: Judicial organs (Arts. 1–68)
+** Title II: Public prosecutor (Arts. 69–74)
+** Title III: Parties and counsel (Arts. 75–98)
+** Title IV: Exercise of the action (Arts. 99–111)
+** Title V: Powers of the judge (Arts. 112–120)
+** Title VI: Procedural acts (Arts. 121–162)
+
+* '''Book II – Cognition Proceedings''' (Arts. 163–473-ter)
+** Title I: Proceedings before the tribunal (Arts. 163–310 / subsequent)
+** Title II: Proceedings before the justice of the peace (Arts. 311–322)
+** Title III: Appeals (Arts. 323–408)
+** Title IV: Labour and social-security disputes (Arts. 409–473)
+** Title IV-bis: Proceedings concerning persons, minors and families (Arts. 473-bis–473-ter)
+
+* '''Book III – Enforcement Proceedings''' (Arts. 474–632)
+** Title I: Enforceable title and precetto (Arts. 474–482)
+** Title II: Forced expropriation (Arts. 483–604)
+** Title III: Enforcement by delivery or release (Arts. 605–611)
+** Title IV: Enforcement of obligations to do or not to do (Arts. 612–614)
+** Title IV-bis: Indirect coercive measures (Art. 614-bis)
+** Title V: Oppositions (Arts. 615–622)
+** Title VI: Suspension and extinction of the process (Arts. 623–632)
+
+* '''Book IV – Special Proceedings''' (Arts. 633–840-sexiesdecies)
+** Title I: Summary proceedings (Arts. 633–705)
+** Title II: Chamber proceedings (Arts. 706–742-bis)
+** Title III: Copies and collation of public acts (Arts. 743–746)
+** Title IV: Proceedings relating to the opening of successions (Arts. 747–783)
+** Title V: Dissolution of co-ownership (Arts. 784–791)
+** Title VI: Release of immovables from mortgages (Arts. 792–795)
+** Title VII: Effectiveness of foreign judgments and enforcement of other foreign acts (Arts. 796–805)
+** Title VIII: Arbitration (Arts. 806–840)
+** Title VIII-bis: Collective proceedings (Arts. 840-bis–840-sexiesdecies)
+
+== Overview of civil proceedings ==
+Italian civil procedure is adversarial in character, with the parties primarily responsible for alleging facts and offering evidence, while the judge directs the process and evaluates the evidence according to the principle of free (prudent) assessment (Art. 116), subject to specific legal rules on proof.<ref name="normattiva"/>
+
+=== Cognition proceedings (ordinary process) ===
+Ordinary first-instance proceedings before the tribunal generally begin with a writ of summons (''atto di citazione'') served on the defendant, which must set out the claim, the facts, and the evidence. After the Cartabia Reform (see below), the structure of the early phase was significantly compressed: the defendant must appear and file a statement of defence within a fixed period before the first hearing; further briefs exchange the parties’ positions and evidence requests before or around the first hearing. The judge attempts conciliation, decides on evidence-taking, may switch the case to a simplified procedure where appropriate, and sets a timetable.<ref name="cartabia">{{cite web |last=Clavello |first=Vittoria |last2=Ciccone |first2=Mario |title=The reform of the Italian Code of Civil Procedure – A practical outline of the final phase of the civil first-instance proceedings after the so-called Cartabia Reform |url=https://disputeresolution.pavia-ansaldo.it/en/the-reform-of-the-italian-code-of-civil-procedure-a-practical-outline-of-the-final-phase-of-the-civil-first-instance-proceedings-after-the-so-called-cartabia-reform/ |website=Pavia e Ansaldo |date=23 March 2023 |access-date=13 October 2026}}</ref>
+
+Evidence is taken under the direction of the judge (or a designated instructing judge). At the close of the evidence phase the case is reserved for decision, typically after final written briefs. Judgments must be reasoned.
+
+Appeals lie to the Court of Appeal (which re-examines both facts and law, with limitations) and, on points of law only, to the [[Court of Cassation]].
+
+Special regimes apply to labour disputes (accelerated), family matters, and proceedings before the justice of the peace (lower-value or specific claims).
+
+=== Enforcement proceedings ===
+Enforcement (''esecuzione forzata'') requires an enforceable title (''titolo esecutivo'') for a certain, liquid and due claim (Art. 474). Typical titles include judgments, authenticated private writings for monetary claims, bills of exchange, and notarial or other public acts. The creditor must serve a formal demand (''precetto'').<ref name="normattiva"/>
+
+The principal forms are:
+* Expropriation of the debtor’s assets (attachment and sale, including bank accounts);
+* Delivery or release of specific property;
+* Enforcement of obligations to do or not to do, including indirect coercive measures (astreinte-type).
+
+Oppositions and other remedies are available to the debtor or third parties.
+
+=== Special and summary proceedings ===
+Book IV contains a variety of special procedures, including payment injunctions (''decreto ingiuntivo''), precautionary measures (seizures, urgent injunctions under Art. 700, etc.), chamber proceedings, succession-related matters, and arbitration. Class actions / collective redress are regulated in Arts. 840-bis et seq.<ref name="normattiva"/>
+
+=== Arbitration ===
+The Code regulates both domestic and (in relevant respects) international arbitration. Following the Cartabia Reform, arbitrators may be granted precautionary powers on an opt-in basis.<ref name="cartabia"/>
+
+== Major reforms ==
+The Code has been amended many times. Early significant interventions include the 1950 “novella” (Law 14 July 1950, n. 581 and related measures) and subsequent laws on labour procedure (1973), the justice of the peace (1991), and arbitration.<ref name="treccani"/>
+
+The most comprehensive recent reform is the so-called '''Cartabia Reform''' (named after Justice Minister [[Marta Cartabia]]), enacted by Law 26 November 2021, n. 206 (enabling act) and Legislative Decree 10 October 2022, n. 149 (principal implementing decree), largely effective for proceedings commenced on or after 28 February 2023 (with further corrective measures, including Legislative Decree 31 October 2024, n. 164). Its main aims were to reduce the length of civil proceedings, strengthen case management, expand digital tools, and promote alternative dispute resolution. Key changes include:<ref name="cartabia"/><ref>{{cite web |title=New amendments to the Code of Civil Procedure: innovations to the Cartabia Reform |url=https://cms.law/en/ita/publication/new-amendments-to-the-code-of-civil-procedure-innovations-to-the-cartabia-reform |website=CMS |date=26 November 2024 |access-date=13 October 2026}}</ref>
+* Compression of the introductory and preparatory phase of ordinary proceedings;
+* Introduction of a simplified procedure for suitable cases;
+* Enhanced powers and obligations regarding case management and calendaring;
+* Mandatory personal appearance of the parties at the first hearing in many cases (to facilitate settlement);
+* Expanded use of telematic notifications and hearings;
+* Modifications to appeals, enforcement, family proceedings, and arbitration (including arbitrators’ precautionary powers);
+* Incentives and expanded scope for mediation and assisted negotiation.
+
+Further adjustments have continued under subsequent legislation linked to the National Recovery and Resilience Plan (PNRR).
+
+== See also ==
+* [[Italian Civil Code]]
+* [[Italian Code of Criminal Procedure]]
+* [[Judiciary of Italy]]
+* [[Court of Cassation (Italy)]]
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.regio:1940-10-28;1443!vig= Official consolidated text (Normattiva)]
+* Italian Wikipedia article: [[:it:Codice di procedura civile (Italia)]]
+
+[[:Category:Codes of civil procedure]]
+[[:Category:1942 in law]]
+[[:Category:Law of Italy]]

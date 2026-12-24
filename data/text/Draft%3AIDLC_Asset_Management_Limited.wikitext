@@ -1,0 +1,46 @@
+{{AfC submission|d|ai|u=Knowledger Writer|ns=118|decliner=Gurkubondinn|declinets=20261215060055|reason2=corp|ts=20261215052634}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Knowledger Writer|ns=118|decliner=Sulfurboy|declinets=20261215052139|reason2=corp|small=yes|ts=20261215051347}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Draft text was prepared with AI assistance and revised to add independent news references. Conflict of interest is disclosed on the draft.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Knowledger Writer|Knowledger Writer]] ([[User talk:Knowledger Writer|talk]]) 05:26, 15 December 2026 (UTC)}}
+
+----
+{{Short description|Bangladeshi asset management company}}
+{{Draft topics|south-asia}}
+{{AfC topic|org}}
+
+{{COI|IDLC Asset Management Limited}}
+{{Infobox company
+| name = IDLC Asset Management Limited
+| type = Subsidiary
+| industry = [[Asset management]]
+| hq_location_city = Dhaka
+| hq_location_country = Bangladesh
+| parent = [[IDLC Finance PLC]]
+| website = {{URL|https://idlcamc.com|idlcamc.com}}
+}}
+'''IDLC Asset Management Limited''' is an asset management company in Dhaka, Bangladesh. It is a wholly owned subsidiary of [[IDLC Finance PLC]].<ref>{{cite news|title=IDLC launches open-end mutual fund|url=https://www.thedailystar.net/business/idlc-launches-open-end-mutual-fund-1410058|work=The Daily Star|date=24 May 2017|access-date=15 December 2026}}</ref> [[Bangladesh Securities and Exchange Commission|BSEC]] has listed the company as a licensed asset manager. The licence issuance date is 7 June 2016.<ref>{{cite web|title=Asset Managers|url=https://sec.gov.bd/asset-managers?cm_per_page=all|website=Bangladesh Securities and Exchange Commission|access-date=15 December 2026}}</ref>
+
+== History ==
+The company started its first open-end mutual fund, IDLC Balanced Fund, in May 2017. Investment Corporation of Bangladesh worked as trustee and custodian of the fund.<ref>{{cite news|title=IDLC launches open-end mutual fund|url=https://www.thedailystar.net/business/idlc-launches-open-end-mutual-fund-1410058|work=The Daily Star|date=24 May 2017|access-date=15 December 2026}}</ref>
+
+In July 2019, BSEC approved the draft prospectus of IDLC Asset Management Shariah Fund.<ref>{{cite news|title=IDLC Asset Management Shariah Fund approved|url=https://www.thedailystar.net/business/news/idlc-asset-management-shariah-fund-approved-1776547|work=The Daily Star|date=24 July 2019|access-date=15 December 2026}}</ref>
+
+In March 2020, the company started managing IDLC Venture Capital Fund I. The fund size was Tk 45 crore and it invested in startups.<ref>{{cite news|title=Bangladeshi start-ups homing in on billion-dollar valuation: ICT state minister|url=https://www.thedailystar.net/business/news/bangladeshi-start-ups-homing-billion-dollar-valuation-1876150|work=The Daily Star|date=3 March 2020|access-date=15 December 2026}}</ref> In January 2021, the fund invested Tk 40 million in Intelligent Machines Limited.<ref>{{cite news|title=IDLC invests Tk 40m as part of VC Fund I in Intelligent Machines|url=https://today.thefinancialexpress.com.bd/print/idlc-invests-tk-40m-as-part-of-vc-fund-i-in-intelligent-machines-1611160662|work=The Financial Express|date=21 January 2021|access-date=15 December 2026}}</ref>
+
+In June 2021, the company launched IDLC Income Fund. The Business Standard called it the first debt mutual fund in the country.<ref>{{cite news|title=IDLC Income Fund declares 3% interim dividend after 6 months|url=https://www.tbsnews.net/economy/banking/idlc-income-fund-declares-3-interim-dividend-after-6-months-355078|work=The Business Standard|date=9 January 2022|access-date=15 December 2026}}</ref>
+
+In May 2024, BSEC approved the draft prospectus of IDLC Nagorik SDG Fund. IDLC Asset Management was the sponsor of the fund.<ref>{{cite news|title=BSEC approves launching of two MFs|url=https://today.thefinancialexpress.com.bd/print/bsec-approves-launching-of-two-mfs-1716137220|work=The Financial Express|date=20 May 2024|access-date=15 December 2026}}</ref>
+
+== Funds ==
+* IDLC Balanced Fund
+* IDLC Growth Fund
+* IDLC AM Shariah Fund
+* IDLC Income Fund
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [https://idlcamc.com Official website]
+
+[[:Category:Companies based in Dhaka]]

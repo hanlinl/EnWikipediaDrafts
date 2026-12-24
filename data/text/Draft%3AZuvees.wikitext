@@ -1,0 +1,48 @@
+{{AfC submission|d|nn|u=Apocalypse0494|ns=118|decliner=Theroadislong|declinets=20261110084349|reason2=ai|ts=20261110083247}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to restructure the content in a neutral encyclopedic tone, find independent news coverage, and format the citations. I checked each citation against its source article before submitting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Apocalypse0494|Apocalypse0494]] ([[User talk:Apocalypse0494|talk]]) 08:32, 10 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Apocalypse0494|Apocalypse0494]] ([[User talk:Apocalypse0494|talk]]) 08:17, 10 November 2026 (UTC)}}
+
+----
+
+{{Short description|UAE-based online gifting company}}
+{{Draft topics|internet-culture|software|business-and-economics|technology}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = Zuvees
+| type = Private
+| industry = E-commerce, gifting
+| founded = 2024
+| founders = Vijaykumar Ghadge<br />Abhishek Daiya
+| hq_location_city = Dubai
+| hq_location_country = United Arab Emirates
+| key_people = Vijaykumar Ghadge (CEO)
+| website = {{URL|https://zuvees.com}}
+}}
+
+'''Zuvees''' is an online gifting company headquartered in [[Dubai]], [[United Arab Emirates]]. Founded in 2024 by Vijaykumar Ghadge and Abhishek Daiya, it operates a direct-to-consumer platform selling flowers, cakes, chocolates, hampers and personalised gifts.<ref name="ventureintel" /><ref name="cairoscene" />
+
+== History ==
+Zuvees was founded in 2024 by Vijaykumar Ghadge and Abhishek Daiya.<ref name="ventureintel" /> The company has offices in Dubai and [[Bengaluru]].<ref name="ventureintel" />
+
+In June 2026, Zuvees raised US$1.6 million from [[IvyCap Ventures]] as part of an ongoing Series A round. IvyCap was an existing investor in the company, and the investment brought Zuvees' total funding to about US$3.3 million.<ref name="wamda" /><ref name="aletihad" /><ref name="cairoscene" /> The company said the funds would be used for international expansion and to develop artificial intelligence features for its platform.<ref name="wamda" /><ref name="entrepreneur" />
+
+== Services ==
+Zuvees sells flowers, cakes, chocolates, gift hampers and personalised gifts for personal and corporate customers.<ref name="entrepreneur" /><ref name="aletihad" /> Customers can review a video of their arrangement or gift before it is dispatched.<ref name="aletihad" />
+
+== References ==
+{{reflist|refs=
+<ref name="wamda">{{cite web |title=Zuvees raises fresh capital to expand across the Middle East and global markets |url=https://www.wamda.com/en/2026/06/zuvees-raises-fresh-capital-expand-middle-east-global-markets |website=Wamda |date=8 June 2026 |access-date=10 November 2026}}</ref>
+<ref name="aletihad">{{cite web |title=UAE gifting platform raises Dh12 million in Series A funding |url=https://en.aletihad.ae/news/business/4674665 |website=Aletihad |date=25 June 2026 |access-date=10 November 2026}}</ref>
+<ref name="cairoscene">{{cite web |title=UAE's Zuvees Raises $1.6 Million to Expand Global Gifting Platform |url=https://cairoscene.com/Business/UAE-s-Zuvees-Raises-1-6-Million-to-Expand-Global-Gifting-Platform |website=CairoScene |date=9 June 2026 |access-date=10 November 2026}}</ref>
+<ref name="entrepreneur">{{cite web |title=Gifting Platform Zuvees Secures INR 15 Cr from IvyCap Ventures |url=https://india.entrepreneur.com/business-news/gifting-platform-zuvees-secures-inr-15-cr-from-ivycap-ventures |website=Entrepreneur India |access-date=10 November 2026}}</ref>
+<ref name="ventureintel">{{cite web |title=Personalised gifting platform Zuvees raises Rs.15-Cr from IvyCap Ventures |url=https://news.ventureintelligence.com/private-equity/personalised-gifting-platform-zuvees-raises-rs.15-cr-from-ivycap-ventures |website=Venture Intelligence |access-date=10 November 2026}}</ref>
+}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

@@ -1,0 +1,72 @@
+{{Short description|American political scientist}}
+{{Draft topics|biography|stem}}
+{{AfC topic|blp}}
+{{AfC submission|||ts=20261102164802|u=RandallFloyd374|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used AI for research and Grammerly to clean up spelling and grammar.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:RandallFloyd374|RandallFloyd374]] ([[User talk:RandallFloyd374|talk]]) 16:48, 2 November 2026 (UTC)}}
+{{AfC submission|T}}
+
+{{Infobox academic
+| name               = Christopher H. Achen
+| discipline         = [[Political science]]
+| sub_discipline     = [[Political methodology]]
+| institutions       = [[Princeton University]]<br />[[University of Michigan]]<br />[[University of Chicago]]<br />[[University of California, Berkeley]]<br />[[University of Rochester]]<br />[[Yale University]]
+| education          = [[University of California, Berkeley]] ([[Bachelor of Arts|BA]])<br />[[Yale University]] ([[Doctor of Philosophy|PhD]])
+| known_for          = ''[[Democracy for Realists]]''<br />''Interpreting and Using Regression''<br />Ecological (cross-level) inference
+| awards             = Fellow of the [[American Academy of Arts and Sciences]] (1995)<br />Society for Political Methodology Career Achievement Award (2007)
+}}
+
+'''Christopher H. Achen''' is an American [[political scientist]]. He is the Roger Williams Straus Professor of Social Sciences, Emeritus, and Professor of Politics, Emeritus, at [[Princeton University]].<ref name="princeton-politics" /><ref name="emeritus2020" /> His work covers [[political methodology]] and empirical democratic theory. He is best known for ''[[Democracy for Realists]]'' (2016), written with [[Larry Bartels]].<ref name="emeritus2020" /><ref name="princeton2016" />
+
+== Education and career ==
+Achen received a bachelor's degree from the [[University of California, Berkeley]] and a PhD from [[Yale University]].<ref name="princeton-politics" /><ref name="emeritus2020" /> Before Princeton he taught at Yale, the [[University of Rochester]], Berkeley, the [[University of Chicago]] and the [[University of Michigan]].<ref name="princeton-dof" /><ref name="princeton2016" /> He joined Princeton's Department of Politics in 2004 and was affiliated with its Center for the Study of Democratic Politics.<ref name="emeritus2020" /><ref name="princeton2016" /><ref name="csdp" /> He became emeritus on July 1, 2020.<ref name="emeritus2020" />
+
+Achen was the founding president of the [[Society for Political Methodology]] (1983–1985) and the first president of the [[American Political Science Association]]'s Political Methodology Section.<ref name="princeton-dof" /><ref name="emeritus2020" /><ref name="csdp" /> He has held fellowships at the [[Center for Advanced Study in the Behavioral Sciences]] and from the [[National Science Foundation]].<ref name="csdp" />
+
+== Research ==
+Achen's early monographs dealt with [[regression analysis]], threats to [[causal inference]] in observational data, and [[ecological inference]].<ref name="emeritus2020" /> ''Interpreting and Using Regression'' (1982) became a widely used introduction to linear regression for political scientists.<ref name="spm2007" /> His other methods books include ''The Statistical Analysis of Quasi-Experiments'' and the co-authored ''Cross-Level Inference''.<ref name="csdp" />
+
+''Democracy for Realists'' (Princeton University Press, 2016), written with Bartels, challenges what the authors call the "folk theory" of democracy, in which voters hold policy preferences and choose candidates who share them.<ref name="princeton2016" /> They argue that voting depends mainly on group identities and partisan loyalties, and that voters often adopt their parties' policy views.<ref name="princeton2016" /><ref name="carrol2017" /> The book also questions theories of [[retrospective voting]], citing cases in which voters punished incumbents for events outside their control, such as the [[Jersey Shore shark attacks of 1916]].<ref name="princeton2016" /><ref name="carrol2017" /> A review in the ''LSE Review of Books'' called it a useful guide to the [[2016 United States presidential election|2016 election]] but noted its reliance on older U.S. case studies and its brief reform proposals.<ref name="carrol2017" />
+
+Achen also helped lead book-length studies of decision-making in the [[European Union]] (''The European Union Decides'') and of voting in [[Taiwan]] (''The Taiwan Voter'', co-edited with T. Y. Wang).<ref name="emeritus2020" /><ref name="csdp" />
+
+== Reception and criticism ==
+The claim in ''Democracy for Realists'' that the 1916 New Jersey shark attacks cost [[Woodrow Wilson]] votes became the focus of a methodological debate. Anthony Fowler and Andrew B. Hall assembled data on every fatal U.S. shark attack from 1872 to 2012 and found no systematic relationship with presidential vote returns. They also argued that the 1916 county- and town-level results were fragile under alternative specifications and corrected data, and that placebo tests produced similar patterns where no attack had occurred.<ref name="fowlerhall2018" /> In a reply in the same issue of the ''[[Journal of Politics]]'', Achen and Bartels argued that typical shark attacks lack the economic damage and political salience of the 1916 case, defended their coding choices, and contended that statistical analysis must be informed by historical and political context.<ref name="achenbartels2018" />
+
+== Honors ==
+Achen was elected a Fellow of the [[American Academy of Arts and Sciences]] in 1995.<ref name="princeton-politics" /><ref name="amacad" /> In 2007 he received the first Career Achievement Award of the Society for Political Methodology, whose citation recognized his role in founding the field and training graduate students.<ref name="spm2007" /> He has also received graduate mentoring awards from the University of Michigan and, in 2017, from Princeton.<ref name="princeton-politics" /><ref name="princeton-dof" />
+
+== Selected works ==
+* ''Interpreting and Using Regression'' (1982)
+* ''The Statistical Analysis of Quasi-Experiments''
+* ''Cross-Level Inference'' (co-author)
+* ''The European Union Decides'' (co-editor)
+* ''Democracy for Realists: Why Elections Do Not Produce Responsive Government'' (with Larry M. Bartels). Princeton University Press, 2016.
+* ''The Taiwan Voter'' (co-editor with T. Y. Wang), 2017.
+
+== References ==
+{{reflist|refs=
+<ref name="princeton-politics">{{cite web |title=Christopher Achen |url=https://politics.princeton.edu/people/christopher-achen |publisher=Princeton University, Department of Politics |access-date=2026-10-30}}</ref>
+<ref name="princeton-dof">{{cite web |title=Christopher H. Achen |url=https://dof.princeton.edu/people/christopher-h-achen |publisher=Princeton University, Office of the Dean of the Faculty |access-date=2026-10-30}}</ref>
+<ref name="emeritus2020">{{cite web |title=Ten faculty members transfer emeritus status |url=https://www.princeton.edu/news/2020/07/07/ten-faculty-members-transfer-emeritus-status |publisher=Princeton University |date=2020-07-07 |access-date=2026-10-30}}</ref>
+<ref name="princeton2016">{{cite web |title=Achen challenges popular conceptions of American democracy |url=https://www.princeton.edu/news/2016/06/06/achen-challenges-popular-conceptions-american-democracy |publisher=Princeton University |date=2016-06-06 |access-date=2026-10-30}}</ref>
+<ref name="spm2007">{{cite web |title=Career Achievement Award 2007 |url=https://www.cambridge.org/core/membership/spm/about-us/awards/career-achievement-award/career-achievement-award-2007 |publisher=Society for Political Methodology |access-date=2026-10-30}}</ref>
+<ref name="amacad">{{cite web |title=Christopher Henry Achen |url=https://www.amacad.org/person/christopher-henry-achen |publisher=American Academy of Arts and Sciences |access-date=2026-10-30}}</ref>
+<ref name="csdp">{{cite web |title=Christopher H. Achen |url=https://csdp.princeton.edu/people/christopher-h-achen |publisher=Princeton University, Center for the Study of Democratic Politics |access-date=2026-10-30}}</ref>
+<ref name="carrol2017">{{cite web |last=Carrol |first=Peter |title=Book Review: Democracy for Realists: Why Elections Do Not Produce Responsive Government |url=https://researchonline.lse.ac.uk/id/eprint/69271/2/LSE%20RB%20Book%20Review%2C%20Democracy%20for%20Realists.pdf |work=LSE Review of Books |date=2017-01-30 |access-date=2026-10-30}}</ref>
+<ref name="fowlerhall2018">{{cite journal |last1=Fowler |first1=Anthony |last2=Hall |first2=Andrew B. |title=Do Shark Attacks Influence Presidential Elections? Reassessing a Prominent Finding on Voter Competence |journal=Journal of Politics |volume=80 |issue=4 |year=2018 |url=https://www.gsb.stanford.edu/faculty-research/publications/do-shark-attacks-influence-presidential-elections-reassessing}}</ref>
+<ref name="achenbartels2018">{{cite journal |last1=Achen |first1=Christopher H. |last2=Bartels |first2=Larry M. |title=Statistics as If Politics Mattered: A Reply to Fowler and Hall |journal=Journal of Politics |volume=80 |issue=4 |year=2018 |url=https://statmodeling.stat.columbia.edu/wp-content/uploads/2018/08/AchenBartelsResponse.pdf}}</ref>
+}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Achen, Christopher H.}}
+[[:Category:Living people]]
+[[:Category:American political scientists]]
+[[:Category:Princeton University faculty]]
+[[:Category:University of Michigan faculty]]
+[[:Category:University of Chicago faculty]]
+[[:Category:University of California, Berkeley faculty]]
+[[:Category:Yale University faculty]]
+[[:Category:University of California, Berkeley alumni]]
+[[:Category:Yale University alumni]]
+[[:Category:Fellows of the American Academy of Arts and Sciences]]

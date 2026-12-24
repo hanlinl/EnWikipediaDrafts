@@ -1,0 +1,75 @@
+{{AfC submission|d|ai|u=WikiTimewatch|ns=118|decliner=Timtrent|declinets=20261101213149|ts=20261031131336}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=You said {{tq| used google translate to convert the sources from Norwegian to English.}} However that is not evident. It is also not required.
+
+Please write material yourself. Never rely on AI, and please do not use machine translation 🇵🇸&zwj;🇺🇦&nbsp;[[User:Timtrent|<span style="color:#800">Fiddle</span><sup><small>Timtrent</small></sup>]]&nbsp;[[User talk:Timtrent|<span style="color:#070">Faddle</span><sup><small>Talk&nbsp;to&nbsp;me</small></sup>]]&nbsp;🇺🇦&zwj;🇵🇸 21:31, 1 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: I used google translate to convert the sources from Norwegian to English. <!--Comment automatically added by the Submission Wizard--> [[User:WikiTimewatch|WikiTimewatch]] ([[User talk:WikiTimewatch|talk]]) 13:13, 31 October 2026 (UTC)}}
+
+----
+
+{{Short description|Rural area in Luster Municipal}}
+{{Draft topics|northern-europe}}
+{{AfC topic|geo}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+'''Joranger''' is an [[agricultural district]] and a parish within [[Luster Municipality|Luster]] [[municipality]] of [[Vestland County Municipality|Vestland County]] in [[Norway]]. It is located along the west side of Gaupnefjord, which is a branch of [[Sognefjord|Lustrafjord]]. Joranger stretches to the west up to the mountains, bordering Veitastrondvatnet.
+
+It takes its name from the [[Old Norse]] language as "Jórungar". It is said to be named after a river name which means "moisture" or "wet".<ref>{{Cite web |last=Askheim |first=Svein |date=26 November 2025 |title=Joranger |url=https://snl.no/joranger |url-status=live |access-date=31 October 2026 |website=Store norske leksikon}}</ref><mapframe latitude="61.369587" longitude="7.239304" zoom="2" text="Joranger general area" width="200" height="100" align="right">{
+"type": "FeatureCollection",
+"features": [
+{
+"type": "Feature",
+"properties": {},
+"geometry": {
+"type": "Point",
+"coordinates": [ 7.254066, 61.379991 ]
+      }
+    },
+{
+"type": "Feature",
+"properties": {},
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[ 7.225227, 61.399382 ],
+[ 7.225227, 61.406281 ],
+[ 7.23278, 61.406281 ],
+[ 7.23278, 61.399382 ],
+[ 7.225227, 61.399382 ]
+]
+]
+      }
+    },
+{
+"type": "Feature",
+"properties": {},
+"geometry": {
+"type": "Polygon",
+"coordinates": [
+[
+[ 7.270546, 61.407595 ],
+[ 7.212868, 61.391167 ],
+[ 7.245827, 61.355654 ],
+[ 7.298698, 61.381635 ],
+[ 7.270546, 61.407595 ]
+]
+]
+      }
+    }
+]
+}</mapframe>
+== Parts Of Joranger ==
+Joranger consist of different parts such as:
+
+* Nedre Joranger / Lower Joranger<ref>{{Cite web |date=31 October 2026 |title=Nedre Joranger |url=https://www.joranger.net/tettstaden-joranger-7535s.html |url-status=live |access-date=31 October 2026 |website=Joranger.net}}</ref>
+* Øvre Joranger / Upper Joranger<ref>{{Cite web |date=31 October 2026 |title=Øvre Joranger |url=https://www.joranger.net/ovre-joranger-26220s.html |url-status=live |access-date=31 October 2026 |website=Joranger.net}}</ref>
+* Opheim<ref>{{Cite web |date=31 October 2026 |title=Opheim |url=https://www.joranger.net/opheim-26227s.html |url-status=live |access-date=31 October 2026 |website=Joranger.net}}</ref>
+* Tørvi<ref>{{Cite web |date=31 October 2026 |title=Tørvi |url=https://www.joranger.net/torvi-26230s.html |url-status=live |access-date=31 October 2026 |website=Joranger.net}}</ref>
+* Livdtun or Kjørlog (Some say it belongs to "Fet")<ref>{{Cite web |title=Kjørlog |url=https://www.joranger.net/kjorlog-26235s.html |url-status=live |access-date=1 November 2026 |website=Joranger.net}}</ref>
+[[File:Sogn og Fjordane Sognefjord 13.JPG|alt=Joranger is up the right|thumb|Joranger is over Marifjøra]]Nedre Joranger have a [[Joranger Church|church]] and Livdtun had a school.<ref>{{Cite web |title=Livdtun Skule |url=https://www.joranger.net/livdtun-skule-26512s.html |url-status=live |access-date=1 November 2026 |website=Joranger.net}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

@@ -1,0 +1,47 @@
+{{AfC submission|d|n|u=Jonathan.Curtis.assistant|ns=118|decliner=Helpful Raccoon|declinets=20261003231911|reject=yes|ts=20261003205900}} <!-- Do not remove this line! -->
+{{AfC submission|d|bio|u=Jonathan.Curtis.assistant|ns=118|decliner=RangersRus|declinets=20260930151125|small=yes|ts=20260930233000}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Zero indication of meeting Wikipedia's notability criteria. Campaign coverage usually does not count towards notability. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 23:19, 3 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>This draft was written and submitted with the help of AI assistants (Freebuff and Claude) working on behalf of the subject, Jonathan Curtis, who has a conflict of interest as the person the article is about. No single chat transcript is available. The sources cited are independent news coverage (OPB, The Bulletin, Source Weekly) and county election records.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Jonathan.Curtis.assistant|Jonathan.Curtis.assistant]] ([[User talk:Jonathan.Curtis.assistant|talk]]) 20:59, 3 October 2026 (UTC)}}
+
+----
+
+{{Short description|American political candidate}}
+{{Draft topics|biography|north-america}}
+{{AfC topic|blp}}
+
+<!-- Do not remove this line! -->
+
+{{Infobox person
+| name = Jonathan Curtis
+| birth_place = [[Bend, Oregon]], U.S.
+| occupation = Business loan consultant, political candidate
+| known_for = Candidate for [[Deschutes County, Oregon|Deschutes County]] Clerk (2026)
+}}
+
+'''Jonathan Curtis''' (also known as '''Jonathan A. Curtis''') is an American business loan consultant and political candidate from [[Bend, Oregon]]. He was an unsuccessful candidate for the [[Bend City Council]] in [[2024 Bend, Oregon elections|2024]] and is a candidate for [[Deschutes County, Oregon|Deschutes County]] Clerk in the November 3, 2026 general election.<ref name="opb2024" /><ref name="ballotbrief" />
+
+== Early life ==
+Curtis was born and raised in Bend. He has described a period of homelessness at age 19 as a formative experience, and subsequently worked as a wildland firefighter.<ref name="opb2024" /><ref name="sw2024" />
+
+== Business career ==
+Curtis works as a self-employed business loan consultant in Central Oregon.<ref name="opb2024" /><ref name="bulletin2024" /> His work has included managing apartment properties in [[Madras, Oregon|Madras]] and at Bridge Meadows Redmond, an intergenerational housing community in [[Redmond, Oregon|Redmond]].<ref name="opb2024" /> He has said that his experience of homelessness as a young adult motivated his focus on affordable housing.<ref name="opb2024" />
+
+== Political campaigns ==
+=== 2024 Bend City Council ===
+Curtis challenged incumbent Megan Norris for Position 1 on the Bend City Council in the November 2024 election, campaigning as a critic of the city's housing policies.<ref name="bulletin2024" /> Norris prevailed with 73.02% of the vote in early returns.<ref name="sw2024results" /> County results recorded Curtis at 26.32% for the position.<ref name="results2024" />
+
+=== 2026 Deschutes County Clerk ===
+Curtis filed to run for Deschutes County Clerk in 2026 and appears on the ballot for the November 3, 2026 general election against incumbent Steve Dennison.<ref name="ballotbrief" /><ref name="filing2026" />
+
+== References ==
+{{reflist|refs=
+<ref name="opb2024">{{cite news |url=https://www.opb.org/article/2024/09/26/bend-city-council-candidates-housing/ |title=A throughline on housing emerges for Bend City Council candidates |work=[[Oregon Public Broadcasting]] |date=September 26, 2024 |access-date=September 30, 2026}}</ref>
+<ref name="bulletin2024">{{cite news |url=https://bendbulletin.com/2024/10/10/appointed-councilor-seeks-to-hold-seat-in-race-against-city-critic/ |title=Appointed councilor seeks to hold seat in race against city critic |work=The Bulletin |location=Bend, Oregon |date=October 10, 2024 |access-date=September 30, 2026}}</ref>
+<ref name="sw2024">{{cite news |url=https://www.bendsource.com/news/back-to-the-ballot-box-election-2024-22067645/ |title=Back to the Ballot Box: Election 2024 |work=[[Source Weekly]] |location=Bend, Oregon |date=October 23, 2024 |access-date=September 30, 2026}}</ref>
+<ref name="sw2024results">{{cite news |url=https://www.bendsource.com/news/bend-city-council-sees-returning-council-members-with-some-newcomers-22138945/ |title=Bend City Council sees returning council members, with some newcomers |work=[[Source Weekly]] |location=Bend, Oregon |date=November 6, 2024 |access-date=September 30, 2026}}</ref>
+<ref name="results2024">{{cite web |url=https://webapps.deschutes.org/Elections/Home/Results/100 |title=November 5, 2024 General Election Results |publisher=Deschutes County Elections |access-date=September 30, 2026}}</ref>
+<ref name="ballotbrief">{{cite web |url=https://theballotbrief.com/state/oregon/deschutes-county/clerk |title=Deschutes County Clerk 2026: Steve Dennison vs. Jonathan Curtis |website=The Ballot Brief |access-date=September 30, 2026}}</ref>
+<ref name="filing2026">{{cite web |url=https://www.deschutescounty.gov/1593/November-3-2026-General-Election |title=November 3, 2026 General Election |publisher=Deschutes County |access-date=September 30, 2026}}</ref>
+}}

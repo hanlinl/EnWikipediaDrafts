@@ -1,0 +1,44 @@
+{{AfC submission|d|ai|u=Jaydenbusiness|ns=118|decliner=Helpful Raccoon|declinets=20261109055718|reason2=nn|ts=20261109021755}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help research, draft, and revise this article.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Jaydenbusiness|Jaydenbusiness]] ([[User talk:Jaydenbusiness|talk]]) 02:17, 9 November 2026 (UTC)}}
+
+----
+
+{{Short description|Risk governance framework}}
+{{Draft topics|technology}}
+{{AfC topic|soc}}
+
+'''Geopolitical Sonar''' is a [[risk management|risk-governance]] framework that ''Commercial Risk'' credits Miloud Hassene with developing. The framework is intended to help organizations identify early warning signals and respond to emerging disruption.<ref name="commercialrisk">{{cite news |last=Ladbury |first=Adrian |title=Parima members urged to tame the black dragon |url=https://www.commercialriskonline.com/parima-members-urged-to-tame-the-black-dragon/ |work=Commercial Risk |date=16 October 2026}}</ref>
+
+The approach is intended to help boards and executive teams recognize developing threats, examine connections among risks, and make decisions before those risks become a crisis. The PARIMA Singapore Conference 2026 program presented it as a capability for identifying weak signals and connecting emerging risk patterns.<ref name="parima">{{cite web |title=Singapore Conference 2026 |url=https://parima.org/conference/singapore-conference-2026/ |website=Pan-Asia Risk and Insurance Management Association}}</ref>
+
+== Main concept ==
+The PARIMA session description places the framework in an environment in which connections across supply chains, finance, regulation, and data infrastructure can become sources of strategic pressure.<ref name="parima" />
+
+In reporting on Hassene's remarks at the conference, ''(Re)in Asia'' described an approach organized around detecting signals, interpreting them, deciding, and acting. Hassene emphasized assessing which signals matter and understanding the organization's exposure to the patterns they reveal.<ref name="reinasia">{{cite web |last=Ng |first=Ellis |date=19 October 2026 |title=Soft prices hide Asia’s ‘black dragon’ risks: PARIMA Singapore |url=https://reinasia.com/soft-prices-hide-asias-black-dragon-risks-parima-singapore/ |website=(Re)in Asia}}</ref>
+
+== Approach ==
+Hassene described four activities at the conference:<ref name="reinasia" />
+
+* '''Detect:''' Identifying relevant signs of emerging disruption and distinguishing meaningful evidence from the wider flow of information.<ref name="reinasia" />
+* '''Interpret:''' Examining connections among signals and assessing how the resulting patterns could affect the organization.<ref name="reinasia" />
+* '''Decide:''' Bringing the implications into board-level strategic discussions and evaluating possible responses.<ref name="reinasia" />
+* '''Act:''' Responding before disruption restricts the available choices.<ref name="reinasia" />
+
+=== Strategic applications ===
+''Commercial Risk'' reports that Hassene describes applications of the framework involving assessments of concentrated exposure in politically sensitive jurisdictions, supply-chain diversification before disruption, and reviews of capital allocation in light of geopolitical developments. His explanation also connects political risk insurance and regional diversification to organizational flexibility.<ref name="commercialrisk" />
+
+== Risk domains and interdependencies ==
+
+The figure groups risks into active conflicts, geopolitical flashpoints, high technology and artificial intelligence signals, commercial power competition, and ecological stress. Its connected globe illustrates links among these areas.
+
+<!-- The supplied figure and private presentation explain these five categories. A published source establishing their place in Hassene's framework is still needed before expanding this section. -->
+
+== Corporate strategic sovereignty ==
+Hassene connects Geopolitical Sonar to what he calls “corporate strategic sovereignty”: an organization's ability to make strategic decisions before external pressures restrict its options. ''Commercial Risk'' reports this explanation in its coverage of his PARIMA presentation.<ref name="commercialrisk" />
+
+== Relationship to the Black Dragon concept ==
+Hassene presents Geopolitical Sonar as complementary to his “Black Dragon” concept. The latter describes disruption arising from geopolitical, technological, economic, and ecological forces that converge and reinforce one another. The framework concerns how leaders can recognize and respond to that convergence. In his conference remarks, Hassene emphasized connecting visible signals and testing scenarios involving interacting risks.<ref name="reinasia" />
+
+== Attribution and public presentation ==
+The phrase Geopolitical Sonar also appears in a World Economic Forum publication dated 16 January 2025, which discusses understanding the forces underlying geopolitical events in international business.<ref name="wef">{{cite web |title=From Blind Spots to Insights: Enhancing Geopolitical Radar to Guide Global Business |date=16 January 2025 |url=https://www.weforum.org/publications/from-blind-spots-to-insights-enhancing-geopolitical-radar-to-guide-global-business |website=World Economic Forum}}</ref>

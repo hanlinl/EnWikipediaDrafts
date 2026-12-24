@@ -1,0 +1,94 @@
+{{AfC submission|d|corp|u=Meowposter|ns=118|decliner=Silvers Rayleigh|declinets=20261119163523|ts=20261118220429}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude to pull sources for me using /deep-research and to convert the article to markdown for formatting. The article itself was written by hand, i just didn't want to deal with formatting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Meowposter|Meowposter]] ([[User talk:Meowposter|talk]]) 22:04, 18 November 2026 (UTC)}}
+
+----
+
+{{Short description|American leadership and human resources consulting firm}}
+{{Draft topics|business-and-economics|stem}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox company
+| name             = RBL Group
+| former_name      = Results Based Leadership<!-- Name appears in US trademark records as "Results Based Leadership, Inc."; no source dates the change to "The RBL Group" -->
+| industry         = [[Management consulting]]
+| founded          = 1999 or 2000<ref name="byu" /><ref name="rbl-smallwood" />
+| founders         = [[Dave Ulrich]]<br />Norm Smallwood
+| hq_location_city = [[Provo, Utah]]
+| hq_location_country = United States
+| services         = Leadership development, human resources education and consulting<ref name="confboard" />
+| website          = {{URL|https://www.rbl.net}}
+}}
+'''RBL Group''' is an American consulting and education firm based in [[Provo, Utah]], that works in [[leadership development]] and [[human resources]] (HR) education.<ref name="confboard" /> It was co-founded by [[Dave Ulrich]] and Norm Smallwood; sources give the founding date as December 1999<ref name="byu" /> or 2000.<ref name="rbl-smallwood" /> With the [[Ross School of Business]] at the [[University of Michigan]], the firm co-leads the Human Resource Competency Study, a recurring survey of the competencies of HR professionals.<ref name="hrci2014" /><ref name="ahri" />
+
+== History ==
+Ulrich, Smallwood and Jack Zenger co-wrote ''Results-Based Leadership: How Leaders Build the Business and Improve the Bottom Line'', published by [[Harvard Business School Press]] in 1999.<ref name="rbl-book-rbl" /><ref name="readings-rbl" /><!-- The firm's name is widely said to derive from this book, but the only explicit source found is a company interview in The Enterprise World (not a reliable independent source). Add only if a better source is found. --> Before the firm was founded, Smallwood was a founding partner of Novations Group Inc. from 1985 to 1999, according to his company biography.<ref name="rbl-smallwood" /> ''Utah Business'' described Novations as "a startup he founded with other BYU professors".<ref name="utahbiz2019" />
+
+A [[Brigham Young University]] Marriott School of Business alumni profile states that Smallwood co-founded the RBL Group, "an education and consulting firm", in December 1999.<ref name="byu" /> The company's own biography of Smallwood gives the year as 2000.<ref name="rbl-smallwood" /> United States trademark records list "Results Based Leadership, Inc." as the owner of the marks INTANGIBLES AUDIT and ARCHITECTURE FOR INTANGIBLES.<ref name="justia" />
+
+According to the company, it formed the RBL Institute in 2007 as a membership community for sharing HR practices.<ref name="rbl-smallwood" /> The company lists regional operations for Asia, Europe, North America, and Latin America and Hispanic markets, as well as an online offering called RBL+.<ref name="rbl-about" /><ref name="rbl-people" />
+
+=== Leadership ===
+In 2019 ''Utah Business'' named Smallwood, identified as "Cofounder & CEO, The RBL Group", an honoree of its HR Achievement Awards.<ref name="utahbiz2019" /> [[The Conference Board]] describes him as a "partner and co-founder" of the firm.<ref name="confboard" /> As of 2026 the company's website lists Ulrich, Smallwood and Joe Hanson as partners, and names managing directors for its regional units and the RBL Institute. It does not list a chief executive.<ref name="rbl-people" />
+
+== Services and programs ==
+The Conference Board describes the RBL Group as a consultancy providing leadership development and HR education.<ref name="confboard" /> The company lists training programs including the Dave Ulrich HR Academy, a Talent Academy (also offered in Spanish), and a Leadership Code Academy, along with a strategic HR development service.<ref name="rbl-book-hrt" /> Several of these programs share names with frameworks set out in books by the firm's partners. ''[[Business Today (India)|Business Today]]'' summarized one of them, the "Leadership Code" from the 2009 book of that name, as five rules for leaders: shape the future, make things happen, engage today's talent, build the next generation, and invest in yourself.<ref name="bt2011" />
+
+== Human Resource Competency Study ==
+The Human Resource Competency Study (HRCS) is a [[360-degree feedback|360-degree]] survey in which HR professionals are rated by their colleagues. It has been conducted since 1987, roughly every four to five years.<ref name="ahri" /> A 2014 [[HR Certification Institute]] announcement described the study as "led by Ulrich's RBL Group and the Ross School of Business at the University of Michigan", with Ulrich and Wayne Brockbank as its leads.<ref name="hrci2014" /> Regional HR associations have taken part as partners. HRCI joined the seventh round as a regional partner,<ref name="hrci2014" /> and the [[Australian Human Resources Institute]] was a partner in the eighth.<ref name="ahri" />
+
+Reporting on the sixth round in 2012, the [[Society for Human Resource Management]]'s ''HR Magazine'' described the study as conducted "by researchers at the University of Michigan Ross School of Business and the RBL Group, a consulting firm", and quoted Jon Younger, an RBL partner who co-directed it.<ref name="shrm2012" /> ''[[Chief Learning Officer (magazine)|Chief Learning Officer]]'' reported the 2007 round as "a new study by The RBL Group and the Ross School of Business".<ref name="clo2007" />
+
+According to an RBL article, the rounds were conducted in 1987, 1992, 1997, 2002, 2007, 2012, 2016 and 2020–21, and the competency model was revised each round. The eighth round's model has five domains: "accelerates the business", "advances human capability", "mobilizes information", "fosters collaboration" and "simplifies complexity".<ref name="rbl-hrcs-r8-history" /> Reported participation rose from 10,291 respondents in the first round to 31,868 in the seventh.<ref name="rbl-30yr" />
+
+The eighth round ran from September 2020 to February 2021 and was co-sponsored by The RBL Group and Ross Executive Education. According to AHRI's summary, it collected ratings of 3,594 HR professionals from 28,640 colleagues across 1,013 organizational units. The summary reports that the model explained about 25 percent of the variance in business results. Of that explained variance, it attributed 3.5 percent to individual HR competencies, 48.2 percent to the HR department, and 48.3 percent to business capabilities.<ref name="ahri" /> Cumulative participation figures given by the study's sponsors have grown over time: more than 63,000 people by 2014 according to HRCI,<ref name="hrci2014" /> and more than 125,000 respondents across eight rounds according to RBL.<ref name="rbl-hrcs-r8-history" />
+
+Much of the published academic and practitioner literature on the study is written by members of the study team.
+
+== Publications ==
+Books by the firm's partners and associates include the following.<!-- Publishers are listed only where confirmed by a fetched source. Verify all publishers and years in WorldCat before submission. -->
+* {{cite book |last1=Ulrich |first1=Dave |last2=Zenger |first2=Jack |last3=Smallwood |first3=Norm |title=Results-Based Leadership: How Leaders Build the Business and Improve the Bottom Line |publisher=Harvard Business School Press |year=1999 |isbn=978-0-87584-871-6}}
+* {{cite book |last1=Ulrich |first1=Dave |last2=Smallwood |first2=Norm |title=Leadership Brand: Developing Customer-Focused Leaders to Drive Performance and Build Lasting Value |year=2007 |isbn=978-1-4221-1030-0}}<!-- year inferred from 13 July 2007 Rochester Business Journal coverage; publisher likely Harvard Business School Press (ISBN prefix) - verify -->
+* {{cite book |last1=Ulrich |first1=Dave |last2=Brockbank |first2=Wayne |last3=Johnson |first3=Dani |last4=Sandholtz |first4=Kurt |title=HR Competencies: Mastery at the Intersection of People and Business |year=2008 |isbn=978-1-58644-113-5}}<!-- publisher possibly SHRM (ISBN prefix) - verify -->
+* {{cite book |last1=Ulrich |first1=Dave |last2=Smallwood |first2=Norm |last3=Sweetman |first3=Kate |title=The Leadership Code: Five Rules to Lead By |publisher=Harvard Business Press |year=2009 |isbn=978-1-4221-1901-3}}
+* {{cite book |last1=Ulrich |first1=Dave |last2=Allen |first2=Justin |last3=Brockbank |first3=Wayne |last4=Younger |first4=Jon |last5=Nyman |first5=Mark |title=HR Transformation: Building Human Resources from the Outside In |year=2009 |isbn=978-0-07-163870-8}}<!-- publisher likely McGraw-Hill (ISBN prefix) - verify -->
+* {{cite book |last1=Ulrich |first1=Dave |last2=Ulrich |first2=Wendy |title=The Why of Work: How Great Leaders Build Abundant Organizations That Win |year=2010 |isbn=978-0-07-173935-1}}<!-- publisher likely McGraw-Hill (ISBN prefix) - verify -->
+* {{cite book |last1=Ulrich |first1=Dave |last2=Younger |first2=Jon |last3=Brockbank |first3=Wayne |last4=Allen |first4=Justin |last5=Ulrich |first5=Mike |title=HR from the Outside In: Six Competencies for the Future of Human Resources |isbn=978-0-07-180266-6}}<!-- year (2012?) and publisher (McGraw-Hill?) unverified - check WorldCat -->
+* {{cite book |last=Ulrich |first=Dave |title=The Leadership Capital Index: Realizing the Market Value of Leadership |isbn=978-1-62656-599-9}}<!-- year (2015?) and publisher (Berrett-Koehler?) unverified - check WorldCat -->
+* {{cite book |last1=Ulrich |first1=Dave |last2=Kryscynski |first2=David |last3=Ulrich |first3=Michael |last4=Brockbank |first4=Wayne |title=Victory Through Organization: Why the War for Talent Is Failing Your Company and What You Can Do About It |year=2017 |isbn=978-1-259-83764-7}}<!-- based on HRCS Round 7 data per RBL; publisher likely McGraw-Hill (ISBN prefix) - verify -->
+
+== See also ==
+* [[Dave Ulrich]]
+* [[Human resource management]]
+* [[Leadership development]]
+
+== References ==
+{{reflist|refs=
+<ref name="byu">{{cite web |title=Changed for the Better |url=https://marriott.byu.edu/magazine/alumni-spotlight/changed-for-the-better |website=Marriott Alumni Magazine |publisher=Brigham Young University Marriott School of Business |date=22 March 2024 |access-date=18 November 2026}}</ref>
+<ref name="rbl-smallwood">{{cite web |title=Norm Smallwood |url=https://www.rbl.net/about-us/our-people/norm-smallwood |publisher=The RBL Group |access-date=18 November 2026}}</ref>
+<ref name="rbl-about">{{cite web |title=About us |url=https://www.rbl.net/about-us |publisher=The RBL Group |access-date=18 November 2026}}</ref>
+<ref name="rbl-people">{{cite web |title=Our People |url=https://www.rbl.net/about-us/our-people |publisher=The RBL Group |access-date=18 November 2026}}</ref>
+<ref name="confboard">{{cite web |title=Norm Smallwood |url=https://www.conference-board.org/bio/norm-smallwood |publisher=The Conference Board |access-date=18 November 2026}}</ref>
+<ref name="utahbiz2019">{{cite news |title=2019 HR Achievement Awards honorees |url=https://www.utahbusiness.com/2019-hr-achievement-awards-honorees/ |work=Utah Business |year=2019 |access-date=18 November 2026}}</ref>
+<ref name="justia">{{cite web |title=Results Based Leadership, Inc. – Trademarks |url=https://trademarks.justia.com/owners/results-based-leadership-inc-1882785 |website=Justia Trademarks |access-date=18 November 2026}}</ref>
+<ref name="rbl-book-rbl">{{cite web |title=Results-Based Leadership: How Leaders Build the Business and Improve the Bottom Line |url=https://www.rbl.net/insights/books/results-based-leadership-how-leaders-build-the-business-and-improve-the-bottom-line |publisher=The RBL Group |access-date=18 November 2026}}</ref>
+<ref name="readings-rbl">{{cite web |title=Results-Based Leadership |url=https://www.readings.com.au/product/9780875848716/results-based-leadership-how-leaders-build-the-business-and-improve-the-bottom-line--david-ulrichjack-zengernorman-smallwood--1999--9780875848716 |publisher=Readings |access-date=18 November 2026}}</ref>
+<ref name="rbl-book-hrt">{{cite web |title=HR Transformation: Building Human Resources from the Outside In |url=https://rbl.net/insights/books/hr-transformation-building-human-resources-from-the-outside-in |publisher=The RBL Group |access-date=18 November 2026}}</ref>
+<ref name="bt2011">{{cite news |last=Dasgupta |first=Somnath |title=Review of book: The Leadership Code: Five Rules to Lead By |url=https://businesstoday.in/magazine/book/story/review-of-book-the-leadership-code-five-rules-to-lead-by-18951-2011-03-31 |work=Business Today |date=31 March 2011 |access-date=18 November 2026}}</ref>
+<ref name="hrci2014">{{cite press release |title=HRCI Partners With Dave Ulrich And Ross School Of Business On Global HR Competency Study |url=https://prnewswire.com/news-releases/hrci-partners-with-dave-ulrich-and-ross-school-of-business-on-global-hr-competency-study-276458361.html |publisher=HR Certification Institute via PR Newswire |location=Alexandria, Virginia |date=23 September 2014 |access-date=18 November 2026}}</ref>
+<ref name="ahri">{{cite web |title=Human Resource Competency Study – Round 8 |url=https://www.ahri.com.au/resources/hr-research/human-resource-competency-study-round-8 |publisher=Australian HR Institute |access-date=18 November 2026}}</ref>
+<ref name="shrm2012">{{cite news |last=Meinert |first=Dori |title=HR competency model updated |url=https://www.shrm.org/in/topics-tools/news/organizational-employee-development/hr-competency-model-updated |work=HR Magazine |publisher=Society for Human Resource Management |date=4 January 2012 |access-date=18 November 2026}}</ref>
+<ref name="clo2007">{{cite news |title=HR Skills More Critical Than Ever |url=https://www.chieflearningofficer.com/?p=45793 |work=Chief Learning Officer |date=18 April 2007 |access-date=18 November 2026}}</ref>
+<ref name="rbl-hrcs-r8-history">{{cite web |last1=Phillips |first1=Michael |last2=Wright |first2=Patrick |last3=Ulrich |first3=Mike |last4=Wilson Burns |first4=Erin |title=Where have we been and where are we going: The HRCS Competency Model from Round 1 to Round 8 |url=https://www.rbl.net/insights/articles/where-have-we-been-and-where-are-we-going-the-hrcs-competency-model-from-round-1-to-round-8 |publisher=The RBL Group |date=7 June 2021 |access-date=18 November 2026}}</ref>
+<ref name="rbl-30yr">{{cite web |last=Ulrich |first=Dave |title=Have HR professionals made progress? The 30 year evolution of HR competencies |url=https://www.rbl.net/insights/articles/have-hr-professionals-made-progress-the-30-year-evolution-of-hr-competencie |publisher=The RBL Group |date=9 May 2017 |access-date=18 November 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://www.rbl.net}}
+
+{{DEFAULTSORT:RBL Group, The}}
+[[:Category:Management consulting firms of the United States]]
+[[:Category:Companies based in Provo, Utah]]
+<!-- Add an establishment-year category only once the founding year is settled: [[:Category:Consulting firms established in 1999]] or 2000 -->

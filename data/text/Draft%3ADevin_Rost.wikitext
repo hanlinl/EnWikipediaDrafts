@@ -1,0 +1,27 @@
+{{AfC submission|d|bio|u=Malchiior|ns=118|decliner=Sulfurboy|declinets=20261128043311|ts=20261128043129}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to research sources, provide a sample draft for me to rewrite, format citations, and organize the draft.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Malchiior|Malchiior]] ([[User talk:Malchiior|talk]]) 04:31, 28 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Malchiior|Malchiior]] ([[User talk:Malchiior|talk]]) 04:14, 28 November 2026 (UTC)}}
+
+----
+
+{{Short description|AI project manager and developer}}
+{{Draft topics|software|stem}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+Devin Rost works in AI and software development at right click in Irvine CA. He is the developer of AnyAIAgent, an app for instantly deploying and managing AI assistants using multiple Ai handlers and CLI via Cloud or on your own machine. Apple’s U.S. App Store lists Rost as the app’s seller.<ref name="AppleAnyAIAgent">{{cite web |title=AnyAIAgent |url=https://apps.apple.com/us/app/anyaiagent/id6759326585 |website=App Store |publisher=Apple}}</ref>
+
+== Software development and workshops ==
+In October 2026, the Greater Irvine Chamber of Commerce listed Rost as an AI project manager and presenter of Claude Code: Build It, Ship It, Lock It Down, a workshop at Right Click’s Irvine office. The session covered building and deploying a web tool, managing access, keeping secrets out of code, and reviewing AI-generated code.<ref name="IrvineClaudeWorkshop">{{cite web |title=Claude Code: Build It, Ship It, Lock It Down |url=https://gz.greaterirvinechamber.com/calendar/Details/claude-code-build-it-ship-it-lock-it-down-1955002?sourceTypeId=Website |website=Greater Irvine Chamber of Commerce}}</ref>
+
+Rost says he worked on SiteMaxxing, a website review tool. The project was named one of five finalists in the AI Worth Using × OpenClaw 2.0 Hackathon. The organizer’s announcement confirms the finalist placement.<ref>{{cite web |title=AI Worth Using × OpenClaw 2.0 Hackathon finalists |url=https://www.teapawt.org/openclaw/reposts |website=OpenClaw reposts}}</ref>
+
+== Candy Clove ==
+[[File:Candy Clove CBD, C9 Computing article Madison Daily Leader.jpg|thumb|Candy Clove CBD, C9 Computing establish stores on egan ave. Madison Daily Leader]]
+Rost says he started Candy Clove & Madison IT & Essentials in Madison, South Dakota, during the COVID-19 pandemic. A business directory lists both businesses at 102 South Egan Avenue. The ''Madison Daily Leader'' documenting his role as founder.<ref>{{cite news |title=Candy Clove CBD, C9 Computing establish stores on Egan Ave. |newspaper=Madison Daily Leader}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

@@ -1,0 +1,29 @@
+{{AfC submission|d|ai|u=L-Finity|ns=118|decliner=S0091|declinets=20261211184311|ts=20261007102221}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>AI for eloquent writing, reviewed and re-edited by humans afterwards</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:L-Finity|L-Finity]] ([[User talk:L-Finity|talk]]) 10:22, 7 October 2026 (UTC)}}
+
+----
+{{Short description|Conditional result on Euler's 1785 conjecture about ζ(3)}}
+{{AfC topic|stem}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+In 2023 the mathematicians Payman Eskandari and [[V. Kumar Murty]] announced that [[Leonhard Euler]]'s 1785 conjecture on the value of <math>\zeta(3)</math> is inconsistent with a conjecture of [[Alexander Grothendieck|Grothendieck]] on periods of mixed motives. Under that conjecture the numbers <math>\zeta(3)</math>, <math>\log 2</math> and <math>\pi</math> are [[algebraic independence|algebraically independent]].<ref name="CMS2023" /> The result is conditional and has not been proved unconditionally.
+
+== Background ==
+The values of the [[Riemann zeta function]] at positive even integers are rational multiples of powers of <math>\pi</math>. The values at positive odd integers, beginning with <math>\zeta(3)</math> ([[Apéry's constant]]), are not understood in the same way.<ref name="CMS2023" /> [[Roger Apéry]] proved in 1978 that <math>\zeta(3)</math> is irrational.
+
+In a posthumous paper of 1785, Euler conjectured that there are rational numbers <math>\alpha</math> and <math>\beta</math> such that
+:<math>\zeta(3) = \alpha(\log 2)^3 + \beta\pi^2 \log 2.</math><ref name="CMS2023" />
+
+== Result ==
+Eskandari and Murty used Grothendieck's conjecture on periods of mixed [[Motive (algebraic geometry)|motives]] to show that <math>\zeta(3)</math>, <math>\log 2</math> and <math>\pi</math> are algebraically independent. Such an independence would rule out Euler's relation, since it would make <math>\zeta(3)</math> unequal to any rational combination of the two terms above.<ref name="CMS2023" /> Murty described the work as joint research with Eskandari in a plenary lecture at the Canadian Mathematical Society Summer Meeting in June 2023.<ref name="CMS2023" />
+
+== See also ==
+* [[Tannakian formalism]]
+* [[Motive (algebraic geometry)]]
+
+== References ==
+{{reflist|refs=
+<ref name="CMS2023">{{cite conference |last=Murty |first=V. Kumar |title=ζ(3), log 2, and π |conference=Canadian Mathematical Society Summer Meeting 2023 |date=June 2023 |url=https://www2.cms.math.ca/Events/summer23/abs/pdf/jp-dkm.pdf |publisher=Canadian Mathematical Society |access-date=7 October 2026}}</ref>
+}}

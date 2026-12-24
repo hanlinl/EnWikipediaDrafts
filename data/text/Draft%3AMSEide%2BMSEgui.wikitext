@@ -1,0 +1,187 @@
+{{AfC submission|d|nn|u=Alexander202511|ns=118|decliner=Sulfurboy|declinets=20261129095856|ts=20261129095533}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used DeepSeek to translate from Russian Wikipedia. Link: https://chat.deepseek.com/share/twocv3921bgjeof6ia</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Alexander202511|Alexander202511]] ([[User talk:Alexander202511|talk]]) 09:55, 29 November 2026 (UTC)}}
+
+----
+
+{{Short description|Article about MSEide+MSEgui FreePascal RAD IDE}}
+{{Draft topics|software|computing|technology}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{About|the software|other uses|MSE (disambiguation)}}
+{{Infobox software
+| name = MSEide+MSEgui
+| logo = msegui.png
+| screenshot = Mse.Screenshot.Basic.Layout.jpg
+| caption =
+| author =
+| developer = Martin Schreiber
+| programming_language = [[Pascal (programming language)|Pascal]]
+| user_interface =
+| language =
+| operating_system = [[Linux]] and other [[Unix-like]] systems, [[Windows]], [[macOS]]
+| released =
+| platform =
+| latest_release_version = 5.14.0
+| latest_release_date = {{start date and age|2026|05|07}}
+| latest_preview_version =
+| latest_preview_date =
+| latest_rc_version =
+| latest_rc_date =
+| latest_beta_version =
+| latest_beta_date =
+| latest_alpha_version =
+| latest_alpha_date =
+| license = [[GNU GPL]], [[GNU LGPL]]
+| website = https://github.com/mse-org
+}}
+
+'''MSE''' is a [[visual programming]] environment using the [[Free Pascal]] compiler. It consists of the '''MSEgui''' visual component library and the '''MSEide''' form and source editor.
+
+Unlike, for example, the [[Lazarus (IDE)|Lazarus]] project, MSE does not aim for compatibility with the [[Visual Component Library|Delphi VCL]], which in some cases simplifies development and frees it from bloat.
+
+It features: a built-in [[debugger]], syntax highlighting, class field autocompletion, code navigation, a [[report generator]], etc.
+
+== Features and advantages ==
+
+=== Unicode ===
+
+[[Unicode]] is used in all components. Unicode is also used for printing, which allows characters from multiple encodings to be output in a single document. Source code can also be in Unicode, which allows text constants to be used without portability issues between [[Win32]] and [[Linux]].
+
+=== Printing ===
+
+It has several printing mechanisms:
+
+* output in [[PostScript]] format (Win32 and Linux);
+* direct GDI printer printing (naturally, only for Win32);
+* in "contributed" — there is a class for text printing in the [[CP866]] output encoding (Russian DOS), with special formatting methods (truncation, word wrap, padding) for columns, and drawing frames — both pseudographic and simplified (from the characters "|-+");
+
+=== Databases ===
+
+Particular emphasis is placed on developing database applications:
+
+* access to [[PostgreSQL]], [[MySQL]], [[SQLite]] and [[Firebird (database server)|Firebird]] databases without intermediate drivers
+
+* access to Oracle, MSAccess, ASA, DB2 and others — provided the source code of the ZeosDBO intermediate library is available
+
+* has a very powerful TMSESQLQuery component, which provides:
+** reading and writing to the database via SQL queries, including SQLite3
+** "FieldDefs" implementation allows manually assigning field types for a selection if they were determined incorrectly (very useful for SQLite3)
+** parameterized queries
+** auto-generation of data modification queries
+** the ability to transparently replace automatically generated queries with "custom" ones
+** automatic detection of unique indexes and automatic assignment of key fields based on the found PRIMARY index
+** offline mode for modifying data after disconnection, with writing upon reconnection
+** local mode, replacing TMemDataset
+** local indexes on all field types except MEMO/BLOB (with automatic reordering of the selection when the index is activated) and filtering; these indexes can be composite
+** offline and local modes have the ability to store data (including BLOB and images) in a local file
+** fetching, caching and writing of BLOB fields
+** on-the-fly Unicode transcoding
+** separate transactions for reading and writing
+** optional dummy transaction mode (very useful for SQLite3 and other databases where nested transactions are not possible)
+** optional auto-commit of the transaction after writing changes
+** optional re-fetch of data after transaction commit
+** TDBWidgetGrid component:
+*** allows placing selection lists, checkboxes, images, etc. directly in table cells
+*** allows placing virtually any widgets in fixed rows (header and footer), which is convenient for implementing sort toggles, mode switches, etc.
+*** allows merging cells in fixed rows
+*** provides auto-numbered fixed columns
+* economical database table mode, where the table holds only the minimally necessary portion of data in memory
+* TDBLookupBuffer component allows copying one or more selection fields into an ultra-fast memory buffer used for servicing selection lists, searching one field via another and other operations, without causing re-navigation and other undesirable effects in the selection
+* each data type has its own component to speed up field access (if access via "FieldByName" turns out to be slow)
+* a component for working with auto-increment fields (very useful for inserting data in a "master-detail" mode)
+* components for transparent linking of "master-detail" tables
+
+=== Libraries ===
+It renders components entirely by itself. For example, on [[GNU]]/[[Linux]] it does not use any third-party widgets — on [[Linux]] it works directly with [[Xlib]], on [[Microsoft Windows|Windows]] it uses only [[Windows API|API]] functions. It adapts the built-in palette to non-TrueColor screen modes with a small number of colors (255 or fewer).
+
+The base class for GUI elements is '''twidget'''. Unlike Delphi, MSEgui does not distinguish between simple graphical elements and elements that can receive input focus — all widgets have access to the full functionality of the twidget class.
+
+'''twidget''' instances have two important properties — '''twidget.frame''' and '''twidget.face'''.
+
+'''frame''' is responsible for the border around the working area of the element — it can be either a "standard" pseudo-3D border or a composite construction assembled from raster elements.
+
+'''face''' renders the background of the GUI element's working area — it allows displaying color gradients, raster images and using transparency.
+
+The frame and face properties can be set centrally using '''tframecomp''' and '''tfacecomp''' — which simplifies the use of "skins".
+
+It has built-in support for raster formats: JPG, PNG, PNM, TGA, TIFF, WEBP, BMP/ICO, XPM.
+It also has capabilities provided by the libGraphicsMagickWand and libGraphicsMagick libraries.
+Raster capabilities can also be extended with bgrabitmap.
+
+For editing source data of simple types, MSEgui provides specialized widgets ('''tintegeredit''', '''trealedit''', '''tdatetimeedit'''…). The main message-handler property of these widgets is '''onsetvalue''', through which the widgets' reaction to user input is set.
+
+For working with fonts, it has built-in tools analogous to the Pango library.
+
+It can create non-rectangular windows, using the libXext library.
+
+It supports [[Wayland (protocol)|Wayland]] and [[Simple DirectMedia Layer|SDL]].
+
+Unlike Lazarus, MSEgui allows inheritance of visual forms and creation of [[Multiple document interface|MDI]] applications.
+
+It has an internal dynamic library loader.
+
+Another IDE was built on its basis: [https://github.com/fredvs/ideU ideU].
+
+== Projects on MSE ==
+
+Projects written in MSEide+MSEgui have a great influence on the development of the environment and subsequently have deep interaction with it.
+
+To an outstanding degree this concerns ideU: first, tools for creating custom IDEs were added to MSE, then ideU was created, and now ideU is used as the main environment for developing MSEide+MSEgui itself.
+
+Programs, often written for internal organizational needs (such as accounting and HR departments), prompted the development of powerful database support, although they themselves were rarely published.
+
+When creating Galaxy Organizer, support for non-rectangular windows, "always on top" window positioning and others were added to MSE. And now the full version of Galaxy Organizer has a tool for packaging MSEide and ideU into a .deb package.
+
+[[File:MSE prog collage.png|thumb|Collage of programs on MSEide+MSEgui]]
+
+Unlike the ascetic appearance of the development environment, MSE projects often have original visual design.
+
+== MSE University ==
+
+Since MSEide+MSEgui is a complex project, the question of documenting it and teaching its use arose. Then the mseuniverse project was created, in which the current capabilities of MSE are documented and examples of its use are created.
+
+== License ==
+Free, with open source. The shell is distributed under the [[GNU General Public License|GNU GPL]], the library — under a modified [[GNU LGPL]] with the ability to link to closed-source projects.
+
+== History ==
+Being mainly a Pascal programmer, Martin Schreiber developed MSEgui after [[Borland]] discontinued support for its [[Linux]] programming environment [[Kylix (software)|Kylix]]. He used the resulting software product for his main work — developing software for PCs and microcontrollers on a contract basis.<ref>{{Cite web|url=http://pascal.developpez.com/interviews/martin-schreiber/en/|title=Interview with Martin Schreiber|author=Équipe Pascal|date=2015-12-23|publisher=Developpez.com|language=fr|access-date=2019-02-07|archive-date=2019-02-09|archive-url=https://web.archive.org/web/20190209180456/https://pascal.developpez.com/interviews/martin-schreiber/en/|url-status=live}}</ref>
+
+In 2013, he began work on a Pascal-like programming language MSElang, simpler compared to [[Free Pascal]], using [[LLVM]] as a backend, and achieved certain results along this path.<ref>{{Cite web|url=https://gitlab.com/mseide-msegui/mselang/wikis/home|title=Home · Wiki · MSEide MSEgui / Mselang|publisher=GitLab|language=en|access-date=2019-02-07|archive-date=2019-02-09|archive-url=https://web.archive.org/web/20190209124137/https://gitlab.com/mseide-msegui/mselang/wikis/home|url-status=live}}</ref>
+
+On 29 November 2018, Martin Schreiber suffered a severe heart attack, and on 27 December 2018 he died.<ref>{{Cite web|url=http://www.lazarusforum.de/viewtopic.php?f=1&t=11923|title=Wir trauern um Martin Schreiber : Ankündigungen • Deutsches Lazarusforum|publisher=www.lazarusforum.de|language=de|access-date=2019-02-07|archive-date=2019-02-09|archive-url=https://web.archive.org/web/20190209124105/http://www.lazarusforum.de/viewtopic.php?f=1&t=11923|url-status=live}}</ref>
+Currently, the development of MSEgui and other projects by Martin Schreiber is continued by the community on [[GitHub]].<ref>{{github|mse-org|mseide-msegui}}</ref>
+
+== See also ==
+
+* [[Lazarus (IDE)|Lazarus]]
+* [[Free Pascal]]
+* [[fpGUI]]
+
+== Notes ==
+{{reflist}}
+
+== External links ==
+
+* [https://codeberg.org/mse-org/mseide-msegui/ Project ''MSEide+MSEgui''] on [[Codeberg]]
+* {{github|mse-org|mseide-msegui}}
+* [http://mseide-msegui.sourceforge.net/ Official website of ''MSEide+MSEgui''.]
+* [http://sourceforge.net/projects/mseide-msegui/ Project ''MSEide+MSEgui''] on [[SourceForge.net]].
+* [http://freepascal.ru/article/mse/ ''MSEide+MSEgui'' on FreePascal.ru.] {{in lang|ru}}
+* [https://www.youtube.com/watch?v=Y0Q9678wYt4 ''MSEide+MSEgui'' on YouTube]
+* {{cite magazine|author=Vadim Stankevich|title=MSEIDE and MSEGUI. A Critical Review|magazine=Computer News|year=2008|issue=4|url=http://www.kv.by/index2008041110.htm|language=ru}}
+* [https://www.msegui.net/ Class hierarchy of ''MSEide+MSEgui''.]
+* [https://github.com/mse-org/mseuniverse MSE University]
+* [https://codeberg.org/rchastain/msegui-studies/ MSE didactic projects]
+
+{{Widget toolkits}}
+
+[[:Category:Free Pascal]]
+[[:Category:Free integrated development environments]]
+[[:Category:Free software libraries]]
+[[:Category:Widget toolkits]]
+[[:Category:Linux software]]
+[[:Category:Windows software]]
+[[:Category:MacOS software]]

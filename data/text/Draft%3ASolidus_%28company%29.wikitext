@@ -1,0 +1,65 @@
+{{AfC submission|d|corp|u=Diorg|ns=118|decliner=CNMall41|declinets=20261125062430|ts=20261124222426}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Diorg|ns=118|decliner=Sulfurboy|declinets=20261124215124|small=yes|ts=20261124214538}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Sources still do not show [[WP:CORPDEPTH]] with the exception of one. There are also [[WP:LLM]] issues with the prose, Wikilinks, and sourcing. I would advise writing this from scratch with the assistance of AI. [[User:CNMall41|CNMall41]] ([[User talk:CNMall41|talk]]) 06:24, 25 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>In used Claude (Anthropic) to revise this draft: it searched for independent coverage, replaced company-published sources with independent articles, and rewrote the text so that each claim matches the cited articles.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Diorg|Diorg]] ([[User talk:Diorg|talk]]) 22:24, 24 November 2026 (UTC)}}
+
+----
+
+{{Short description|Italian fintech company}}
+{{Draft topics|europe|business-and-economics}}
+{{AfC topic|org}}
+
+{{Draft article}}
+{{Infobox company
+| name = Solidus S.r.l.
+| logo =
+| type = [[Società a responsabilità limitata]]
+| industry = [[Financial technology]]
+| founded = 2024
+| hq_location_city = [[Bussero]]
+| hq_location_country = Italy
+| products = Euro and physical gold account, debit card
+| website = {{URL|https://www.solidusgold.eu}}
+}}
+'''Solidus''' is an Italian [[financial technology]] company, founded in 2024, that operates a [[mobile app]] for buying, selling and holding physical investment [[gold]], and for spending its value in everyday payments.<ref name="aziendabanca" /><ref name="sole" /><ref name="mfprint" />
+
+== History ==
+The project originated within the Carrara group, a precious metals trader and refiner based in [[Bussero]] with about fifty years of activity in the sector.<ref name="mfprint" /><ref name="sole" /> The app became available in Italy in April 2025.<ref name="sole" /><ref name="mf2025" /> According to ''AziendaBanca'', in its first month about 4,000 people downloaded it and about 650 accounts were active.<ref name="aziendabanca" />
+
+In July 2026, after a beta phase, ''[[Milano Finanza]]'' reported that the platform had about 1,500 active accounts and around €9 million in transactions, and that the company planned to invest in marketing to reach a wider public.<ref name="mfprint" /><ref name="mf" /> In October 2026 ''FocusRisparmio'' reported on an analysis of the platform's users by age, according to which half of registered users are under 35, while users over 45 hold about 83% of the gold in custody.<ref name="focus" />
+
+== Services ==
+The app provides two linked wallets: a euro account with an [[International Bank Account Number|IBAN]] and a [[Mastercard]] debit card, and a gold wallet holding the purchased metal.<ref name="sole" /><ref name="sole2" /> When the euro balance is insufficient to cover a card payment, the app automatically converts the required amount of gold at market price.<ref name="sole" /><ref name="mfprint" />
+
+The gold is physical rather than a financial product such as an [[exchange-traded product]]; it is held in vaults and can be withdrawn by the customer on request.<ref name="aziendabanca" /><ref name="sole" /> Purchases start from 2 grams.<ref name="sole" /><ref name="sole2" /> According to ''AziendaBanca'', the gold is certified as recycled gold by the [[Responsible Jewellery Council]].<ref name="aziendabanca" />
+
+At launch the service had a single free plan, with a fixed fee of €1 per gram on gold transactions; differentiated paid plans were announced for later.<ref name="sole" /><ref name="aziendabanca" />
+
+== Regulation and partners ==
+Solidus operates as a payment services agent of Treezor, a Paris-based [[electronic money]] institution of the [[Société Générale]] group registered with the French [[Autorité de contrôle prudentiel et de résolution]] (ACPR).<ref name="mfprint" /><ref name="sole" /><ref name="finanzadigitale" /> The platform connecting the two wallets was developed with GrowishPay, an Italian embedded finance company.<ref name="sole" /> Gold custody and supply are provided by Carrara S.p.A.<ref name="aziendabanca" /><ref name="sole2" />
+
+== Name ==
+The name refers to the [[solidus (coin)|solidus]], the gold coin introduced by [[Constantine the Great]].<ref name="sole" />
+
+== References ==
+{{Reflist|refs=
+<ref name="sole">{{cite news |last=Soldavini |first=Pierangelo |url=https://en.ilsole24ore.com/art/app-arrives-that-allows-you-to-pay-shops-for-gold-and-buy-it-smartphone-AGiTLxyD |title=App arrives that allows you to pay in shops with gold and buy it on your smartphone |work=[[Il Sole 24 Ore]] |date=4 April 2025 |access-date=24 November 2026}}</ref>
+<ref name="sole2">{{cite news |last=Madeddu |first=Davide |url=https://en.ilsole24ore.com/art/ethical-gold-how-is-the-supply-chain-monitored-and-what-guarantees-are-in-place-AJOhcAHB |title=Ethical gold: how is the supply chain monitored and what guarantees are in place? |work=[[Il Sole 24 Ore]] |date=18 September 2026 |access-date=24 November 2026}}</ref>
+<ref name="mfprint">{{cite news |last=Fusi |first=Marco |url=https://www.milanofinanza.it/news/solidus-cambia-l-oro-in-moneta-2712591 |title=Solidus cambia l'oro in moneta |work=[[Milano Finanza|MF – Milano Finanza]] |issue=147 |page=15 |date=29 July 2026 |language=it |access-date=24 November 2026}}</ref>
+<ref name="mf2025">{{cite news |last=Dal Maso |first=Elena |url=https://www.milanofinanza.it/news/il-caffe-al-bar-si-puo-pagare-con-l-oro-ecco-come-funziona-202505091744513105 |title=Il caffè al bar si può pagare con l'oro. Ecco come funziona |work=[[Milano Finanza]] |date=9 May 2025 |language=it |access-date=24 November 2026}}</ref>
+<ref name="mf">{{cite news |last=Fusi |first=Marco |url=https://www.milanofinanza.it/mfnewswires/l-intervista-solidus-accelera-sulla-crescita-gia-oltre-9-mln-di-euro-transati-202607281100031481 |title=L'intervista: Solidus accelera sulla crescita, già oltre 9 mln di euro transati |work=MF-Newswires |date=28 July 2026 |language=it |access-date=24 November 2026}}</ref>
+<ref name="aziendabanca">{{cite web |url=https://www.aziendabanca.it/notizie/fintech-insurtech/solidus-conto-digitale-euro-e-in-oro |title=Un conto digitale in euro e in oro: arriva Solidus |website=AziendaBanca |date=23 June 2025 |language=it |access-date=24 November 2026}}</ref>
+<ref name="focus">{{cite web |last=Santilli |first=Chiara |url=https://www.focusrisparmio.com/news/oro-fisico-italiani-solidus |title=L'oro fisico si fa digitale e conquista i giovani. Ma a muovere i volumi sono gli over 45 |website=FocusRisparmio |date=19 October 2026 |language=it |access-date=24 November 2026}}</ref>
+<ref name="finanzadigitale">{{cite web |last=Ottaviano |first=Gennaro |url=https://www.finanzadigitale.com/investimenti/solidus/ |title=Solidus: come funziona, costi e recensioni dell'app per investire in oro |website=Finanza Digitale |date=2 May 2025 |language=it |access-date=24 November 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://www.solidusgold.eu}}
+
+<!-- Categories to enable on acceptance:
+[[:Category:Financial technology companies of Italy]]
+[[:Category:Companies based in the Metropolitan City of Milan]]
+[[:Category:Financial services companies established in 2024]]
+-->

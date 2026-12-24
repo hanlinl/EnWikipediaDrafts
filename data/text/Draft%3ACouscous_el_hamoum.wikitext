@@ -1,0 +1,72 @@
+{{AI-generated|date=October 2026}}
+{{AfC submission|d|ai|u=Hamza1694|ns=118|decliner=Sulfurboy|declinets=20261004014128|ts=20261003192137}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Hamza1694|ns=118|reviewer=ChrysGalley|reviewts=20261003121411|decliner=ChrysGalley|declinets=20261003121519|small=yes|ts=20261003115341}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=100% ai generated [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 01:41, 4 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Rewrote draft to remove ai phrasing provided full translation attribution per WP:TRANSLATE and added direct HAL link for Bekhouche 2013</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Hamza1694|Hamza1694]] ([[User talk:Hamza1694|talk]]) 19:21, 3 October 2026 (UTC)}}
+
+{{AfC comment|1=See editor's Talk page for full decline reason and suggested next steps. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 12:15, 3 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used AI tool for Wikitext layout formatting and English translation refinement</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Hamza1694|Hamza1694]] ([[User talk:Hamza1694|talk]]) 11:53, 3 October 2026 (UTC)}}
+
+----
+
+{{Short description|Traditional Algerian fermented wheat couscous}}
+{{Draft topics|food-and-drink|northern-africa}}
+{{AfC topic|other}}
+
+{{Use dmy dates|date=October 2026}}
+
+{{Infobox food
+| name             = Couscous el hamoum
+| image            = 
+| caption          = 
+| alternate_name   = {{rtl-lang|ar|المزيّت}} (''El mzeyet'')
+| type             = Main dish
+| course           = Main course
+| country          = [[Algeria]]
+| region           = [[High Plains (Algeria)|High Plains]], [[Dahra Range]], [[Ouarsenis]] ([[Tiaret Province|Tiaret]], [[Tissemsilt Province|Tissemsilt]], [[Chlef Province|Chlef]], [[Aïn Defla Province|Aïn Defla]], [[Relizane Province|Relizane]]), [[Constantinois]]
+| main_ingredient  = Fermented [[durum]] wheat, [[olive oil]] or [[smen]], water or curdled milk (''[[lben]]'')
+| variations       = Dry preparations (''mesfouf'') or in broth with seasonal vegetables
+}}
+
+'''Couscous el hamoum''' ([[Arabic]]: كسكس الحُمُوم), also known as '''el mzeyet''' (المزيّت) in eastern [[Algeria]] and notably around [[Constantine, Algeria|Constantine]], is a traditional specialty of [[Algerian cuisine]].
+
+It is a type of couscous prepared from [[durum]] wheat that undergoes controlled fermentation inside traditional underground grain storage silos known as ''[[matmora]]s''. This post-harvest conservation technique gives the cereal a distinctive dark color, ranging from golden brown to charcoal grey, as well as a pungent aroma and a characteristic tangy taste.<ref name="Bekhouche2013" />
+
+== History and origin ==
+The development of couscous el hamoum is tied to historical agricultural practices across [[North Africa]]. Since antiquity, rural communities in the [[Maghreb]] relied on ''matmoras'' (مطمرة), hermetically sealed subterranean pits, to protect cereal reserves against moisture, insects, and climatic fluctuations.
+
+In agricultural areas such as the [[Chelif River|Chelif Valley]] (including [[Aïn Defla Province]]), the [[Mitidja]] plain, and parts of the Constantinois like [[Sigus]] and [[Mila, Algeria|Mila]], moisture levels in subterranean pits sometimes triggered a natural lactic fermentation of the stored durum wheat.<ref name="Bekhouche2013" /> Instead of discarding the fermented grain, farmers adapted their processing methods by washing, milling, and steaming it into couscous. Over time, this necessity became a regional culinary tradition.
+
+== Preparation and process ==
+=== Grain fermentation ===
+The primary ingredient is whole durum wheat stored in subterranean pits for extended durations, typically between one and three years. During storage, natural microbial activity breaks down complex carbohydrates, softening the grain kernel and developing volatile organic compounds that yield its characteristic aroma.<ref name="Bekhouche2013" />
+
+=== Milling and rolling ===
+Once extracted from the ''matmora'', the grain is thoroughly washed, sun-dried, and ground into coarse semolina. The semolina is hand-rolled with water and a small amount of salt to form fine granules. Due to starch modification during fermentation, rolling requires specific handling compared to fresh durum semolina.<ref name="Bekhouche2013" />
+
+=== Cooking ===
+The couscous granules are steamed twice over a boiling liquid in a traditional steamer (''kiskas''). Smen (clarified fermented butter) or olive oil is worked into the grains between steamings to separate them and enhance flavor.
+
+== Culinary uses ==
+Couscous el hamoum is prepared in both savory and sweet dishes:
+* '''Mesfouf el hamoum''': A warm preparation tossed with butter or smen, served alongside [[fermented milk]] (''lben'') or buttermilk (''raib'').
+* '''Marqa''': A steamed main course served with a spiced broth containing root vegetables, legumes, and occasionally dried or fresh meat.
+
+== Nutritional aspects ==
+Lactic acid fermentation alters the cereal matrix, reducing phytic acid levels and making certain minerals, such as iron and zinc, more bioavailable. The process also degrades complex starches, rendering the couscous easier to digest than unfermented wheat preparations.<ref name="Bekhouche2013" />
+
+== See also ==
+* [[Algerian cuisine]]
+* [[Couscous]]
+* [[Fermented food]]
+
+== References ==
+<references>
+<ref name="Bekhouche2013">{{cite journal |vauthors=Bekhouche F, Merabti R, Bailly JD |title="Lemzeiet": Traditional couscous manufacture from fermented wheat (Algeria); investigation of the process and estimation of the technological and nutritional quality |journal=African Journal of Food Science and Technology |volume=4 |issue=8 |pages=167–175 |year=2013 |url=https://hal.science/hal-01431455v1/document }}</ref>
+</references>
+
+[[:Category:Algerian cuisine]]
+[[:Category:Fermented foods]]

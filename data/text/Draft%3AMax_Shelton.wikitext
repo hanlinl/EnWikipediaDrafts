@@ -1,0 +1,42 @@
+{{Short description|Australian agricultural scientist}}
+{{Draft topics|biography|oceania|politics-and-government}}
+{{AfC topic|blp}}
+{{AfC submission|||ts=20261023171452|u=Maryewe|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Thanks for the review. I've redone all the citations using the Cite button in Wikipedia's toolbar and also rewritten the infobox by following the reference at https://en.wikipedia.org/wiki/Template:Infobox_scientist. I did previously get AI to generate those but I wrote the article myself.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Maryewe|Maryewe]] ([[User talk:Maryewe|talk]]) 17:14, 23 October 2026 (UTC)}}
+{{AfC submission|d|ai|u=Maryewe|ns=118|decliner=Theroadislong|declinets=20261023160040|ts=20261023123151}} <!-- Do not remove this line! -->
+{{AfC submission|d|bio|u=Maryewe|ns=118|decliner=CNMall41|declinets=20261018233745|small=yes|ts=20261018104301}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Thanks for your review. I've updated the draft in response to feedback about WP:ACADEMIC and WP:GNG to include references that are in-depth, independent reports by ABC News and Beef Central to document his commercial cultivar releases (Redlands) and his 2022 AW Howard Medal award.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Maryewe|Maryewe]] ([[User talk:Maryewe|talk]]) 12:31, 23 October 2026 (UTC)}}
+
+{{AfC comment|1=Would not meet [[WP:ACADEMIC]]. The sources used would also not show [[WP:GNG]] as many are primary, not independent, routine coverage, or unreliable. [[User:CNMall41|CNMall41]] ([[User talk:CNMall41|talk]]) 23:37, 18 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used both ChatGPT and Gemini to help search for sources, provide guidance on Wikipedia markup, and get feedback on drafts.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Maryewe|Maryewe]] ([[User talk:Maryewe|talk]]) 10:43, 18 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Maryewe|Maryewe]] ([[User talk:Maryewe|talk]]) 08:57, 18 October 2026 (UTC)}}
+
+----
+
+
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox scientist
+|name=Max Shelton
+|image=
+MaxSheltonPortrait.jpg
+|alt=Portrait of Max Shelton
+|education=[[University of Queensland]]
+| known_for= ''[[Leucaena]] research
+| awards=[[Amos William Howard#Honours and legacy|AW Howard Medal]]
+}}
+'''Max Shelton''' is an Australian agricultural scientist and former Associate Professor at the [[University of Queensland]]. He is known for his research on tropical pastures and the development of a new insect-resistant cultivar of ''[[Leucaena leucocephala]]'', a variety called Redlands<ref>{{cite news |last1=McCosker |first1=Amy |title=Insect-resistant forage crop almost ready for commercial release |url=https://www.abc.net.au/news/rural/2016-03-31/new-insect-resistant-leucaena-commercial-release/7285218 |date=30 Mar 2016}}</ref>,  which is used in cattle farming. In 2022, Shelton was awarded the [[Amos William Howard#Honours and legacy|AW Howard Medal]] for significant contributions to the advancement of pastures in Australia.<ref>{{cite news |title=Leucaena research pioneer Max Shelton receives national honour |url=https://www.beefcentral.com/production/leucaena-research-pioneer-max-shelton-receives-national-honour |date=20 Sep 2022}}</ref>
+
+== Research and career ==
+Shelton graduated with honours from a degree in agricultural science at the University of Queensland in 1968. He then completed a PhD at the University of Queensland in 1972<ref>{{cite web |last1=Shelton |first1=Max |title=Factors influencing competition between upland rice (oryza Sativa Linn.) and undersown stylo (Stylosanthes Guyanensis Aubl.) |url=https://espace.library.uq.edu.au/view/UQ:7d10726 |website=University of Queensland library thesis |publisher=University of Queensland}}</ref> on the use of stylo pasture in farming in North-East Thailand. He returned to the University of Queensland in 1978 to the Department of Agriculture, where he spent much of the rest of his career before retiring in 2016 as associate professor.<ref>{{cite news |title=Celebrating the contribution of Dr Max Shelton |url=https://www.beefcentral.com/news/celebrating-the-contribution-of-dr-max-shelton/ |date=29 Nov 2016}}</ref>
+
+Shelton's research focussed on ''Leucaena'', a productive and profitable tree forage legume for cattle. With colleagues, he bred a new pest-resistant variety called Redlands.<ref>{{cite web |title=‘Redlands’ leucaena lifts beef productivity and profitability in coastal Queensland |url=https://www.beefcentral.com/production/redlands-leucaena-lifts-beef-productivity-and-profitability-in-coastal-queensland/}}</ref><ref>{{cite web |last1=Sarina |first1=Locke |title=AUDIO: Associate Professor Max Shelton on his pest resistant Leucaena forage research |url=https://www.abc.net.au/news/rural/2013-09-10/researcher-max-shelton-mla/4945798}}</ref> and was involved in the release of three other new pasture plant varieties (Sesbania cv Mt Cotton and Leucaena cvv Tarramba, and Wondergraze).<ref>{{cite news |title=Celebrating the contribution of Dr Max Shelton |url=https://www.beefcentral.com/news/celebrating-the-contribution-of-dr-max-shelton/ |date=29 Nov 2016}}</ref> In addition, Shelton worked with smallholder farmers in Indonesia to improve nutrition for cattle through better pasture management.<ref>{{cite web |last1=Max |first1=Shelton |title=Improving smallholder cattle fattening systems based on forage tree legume diets in eastern Indonesia and northern Australia - final report |url=https://www.aciar.gov.au/publication/technical-publications/improving-smallholder-cattle-fattening-systems-based-forage-tree-legume-diets-eastern |publisher=Australian Government}}</ref>
+
+Shelton has delivered a series of courses to graziers in northern Queensland and advised them on the establishment and management of grazed ''leucaena'' pastures.<ref>{{cite news |title=Five decades of leucaena R&D: Is it time to move on? |url=https://qaafi.uq.edu.au/event/session/2027 |publisher=University of Queensland |date=29 Nov 2016}}</ref> He has also carried out research on the environmental impact of cattle production, including methane production<ref>{{cite web |title=Leucaena The productive and sustainable forage legume |url=https://www.mla.com.au/globalassets/mla-corporate/research-and-development/program-areas/grazing-and-pasture-management/leucaena/introduction.pdf |website=Meat & Livestock Australia |publisher=Meat & Livestock Australia}}</ref><ref>{{cite journal |title=Soil organic carbon and total nitrogen under Leucaena leucocephala pastures in Queensland |journal=Crop & Pasture Science |date=April 2011 |volume=62 |issue=4 |url=https://connectsci.au/cp/article-abstract/62/4/337/27336/Soil-organic-carbon-and-total-nitrogen-under}}</ref> and investigated the drought-resistance potential of ''leucaena'' for farmers in dry, tropical regions.<ref>{{cite news |title=Drought fodder crop takes centre stage |url=https://news.uq.edu.au/2018-09-17-drought-fodder-crop-takes-centre-stage |publisher=University of Queensland |date=17 Sep 2018}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

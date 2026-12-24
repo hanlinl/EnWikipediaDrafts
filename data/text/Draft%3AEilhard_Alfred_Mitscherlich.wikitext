@@ -1,0 +1,256 @@
+{{AI-generated|reason=[[Special:Diff/1388509178]]|date=November 2026}}
+{{AfC submission|d|ai|u=AbelMDean|ns=118|decliner=Gurkubondinn|declinets=20261128144101|ts=20261128141404}} <!-- Do not remove this line! -->
+{{AfC submission|d|prof|u=AbelMDean|ns=118|decliner=Sulfurboy|declinets=20261128064114|small=yes|ts=20261128055601}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: {{Hidden begin}}nowikiLandwirtschaftliche Jahrbücher 1909 volume 38.pdf
+PDF
+
+From the attached PDF file, can you please extract as a smaller PDF file Mitscherlich's article across pages 537-552?
+
+Here it is: Mitscherlich_1909_Gesetz_des_Minimums.pdf, the full article on 16 pages at 0.6 MB, cut from the 38 MB volume.
+
+It runs from the title page, printed page 537 ("Dritte Mitteilung. Das Gesetz des Minimums und das Gesetz des abnehmenden Bodenertrages", by Eilhard Alfred Mitscherlich, Königsberg), to the end of printed page 552. The next article, Völtz on the metabolism of the domestic hen, starts on a fresh page, so nothing extra came along. Its two figures are printed in the text, and no plate at the back of the volume belongs to it. The scan's page numbers are 26 higher than the printed ones (scan pages 563–578), in case you want to find it in the full volume.
+
+Shall I also save it to your Publications folder and add it to Zotero? The citation would be:
+
+Mitscherlich, E. A. (1909). Das Gesetz des Minimums und das Gesetz des abnehmenden Bodenertrages. Landwirtschaftliche Jahrbücher, 38, 537–552.
+
+Mitscherlich 1909 Gesetz des Minimums
+Document
+·PDF
+
+I have it in Zotero already, but I would like more of the fields filled in, if you can gather such information from that attached volume. Thanks.
+
+The volume's title page and contents give the publisher, editor and series. I'll update the item, and also correct the title to the printed spelling "Bodenertrages".
+
+I've filled in your Zotero entry for the 1909 article from the volume's title page, contents page and the article's own first page. Your author, journal, volume, pages, date, URL, tags and collection are unchanged.
+
+Field	Now
+Title	Das Gesetz des Minimums und das Gesetz des abnehmenden Bodenertrages
+Short title	Das Gesetz des Minimums
+Publisher	Verlagsbuchhandlung Paul Parey
+Place	Berlin
+Series	Arbeiten aus dem landwirtschaftlichen Institute der Universität Königsberg i. Pr., Abteilung für Pflanzenbau
+Series text	Dritte Mitteilung
+Journal abbreviation	Landw. Jahrb.
+Language	de
+Library catalog	Google Books (scan of the Ohio State University Library copy)
+Extra	the journal's subtitle (Zeitschrift für wissenschaftliche Landwirtschaft und Archiv des Königlich Preussischen Landes-Ökonomie-Kollegiums); the editor, H. Thiel; volume 38 (17 plates, 68 figures); the article's 2 figures
+Title spelling: I changed "Bodenertrags" to "Bodenertrages", which is how the title is printed both in the article and in the volume's contents. Later citations often use the shorter "-ertrags", so you may see both.
+Left empty: the issue number, because the scan doesn't show which number of the volume the article appeared in, and the ISSN, because nothing in the volume gives one.
+Journal abbreviation: "Landw. Jahrb." is the form older citations commonly use; it isn't printed in the volume itself.
+
+Your library also has Mitscherlich's 1947 paper on more than 27,000 field fertilizer trials. I didn't change that entry.
+
+Shall I save the extracted PDF to your Publications folder? I could also attach it to this Zotero item.
+
+Thanks. Can you provide another PDF file that is a translation of that article to English?
+
+Here's the full English translation as a 16-page PDF: Mitscherlich_1909_English_translation.pdf. I worked from the page images rather than the scan's text layer, which runs words together, so the equations and tables come straight from the printed pages.
+
+Faithful to the original: it keeps Mitscherlich's equation numbers (1)–(22), Tables I–VI, his notation (log = base 10) and his units (dz = 100 kg, M. = Mark). The original page numbers 537–552 appear in grey brackets, so you can cite pages from the translation.
+Figures: Figs. 40 and 41 are reproduced from the scan, with every German label translated in the captions.
+Cost accounts: the farm-cost tables are fully translated (team-hours, horse gin, stubble-skimming and so on).
+A note at the top gives the source, says the original is public domain and lists the conventions.
+
+Where the printed text has an error, I left it as printed and added a short "[Tr.: …]" note. There are six:
+
+Fig. 40's axis label "0,1" should read 0.9.
+The middle step before equation (4) has a sign slip.
+Table III's title says "di- and tribasic" but the table covers mono- and dibasic.
+A second "Table IV" appears where Table VI should be.
+Equation (18) should read 32.50 = 36.57/2ˣ + 6.56x.
+Section e says "in the maximum" where "in the minimum" is meant.
+
+For your Section 5.1, the key passage is on pp. 540–541. There he rejects a linear response and assumes instead that "the increment of growth is proportional to the yield still missing from our maximum yield A", which is dy/dx = (A − y)·k. That gives y = A − c/kˣ, the same form as your F = 1 − exp(−M/M0). One further parallel: for the soluble phosphates his best fit used x^⅔ in place of x (equations 10 and 11), a free-exponent variant of the same curve. That's much like your test of k free against k = 1.
+
+Mitscherlich 1909 English translation
+Document
+·PDF
+
+Thanks. 
+
+Please generate the Wiki-formatted text for an English translation of this page so I can publish it using my account:
+
+https://de.wikipedia.org/wiki/Eilhard_Alfred_Mitscherlich
+
+The English wikitext is ready to paste: Eilhard_Alfred_Mitscherlich_en.txt. English Wikipedia has no article on him yet, so it can go in as a new page titled "Eilhard Alfred Mitscherlich". I translated the current German version in full, revision 266833560 of 6 May 2026.
+
+English Wikipedia requires attribution for translations, so please do both of these:
+
+In the edit summary of your first save, write: Translated from [[:de:Eilhard Alfred Mitscherlich]] (revision 266833560); see its history for attribution.
+On the new article's Talk page, add: {{Translated page|de|Eilhard Alfred Mitscherlich|version=266833560}}
+
+What I changed to fit English Wikipedia:
+
+Links: I pointed links to the matching English articles. Where English has no article (Rodewald, Boguslawski, Gerhard Mitscherlich and others), I used the interlanguage-link template {{ill|…|de}}. It shows a red link with a small link to the German article.
+Templates:
+The German Leopoldina reference is now a {{tlx|cite web}}.
+The "Wer war wer in der DDR?" entry is written out as a citation.
+The DNB portal is an ordinary external link.
+The German authority-data block is replaced by {{tlx|Authority control}}, which fills itself from Wikidata.
+The German person-data block is dropped; {{tlx|DEFAULTSORT}} takes over its sorting role.
+Additions:
+An infobox built only from facts already in the article.
+A short description.
+16 English categories, all checked to exist.
+English glosses after the German book titles.
+One link dropped: the German text links his yield curve to "Logarithmic distribution", which is the wrong concept (a probability distribution). I kept the wording "logarithmic function" without the link. The infobox instead links "law of physiological relations", English Wikipedia's article on his law.
+
+Before you save, please check in Preview:
+
+Two reference links I couldn't verify: the Leopoldina member page and the "Wer war wer in der DDR?" page blocked my automated checks. I built both URLs from the same patterns the German templates use, so they should work, but click them once.
+Since it's a new article from a new-ish account: it may go through new-page review. If you'd rather not publish straight to the main page, you can save it first as a draft at Draft:Eilhard Alfred Mitscherlich.
+Wikidata: once it's published, add the English page to his Wikidata item. That links it to the German, French, Polish, Russian, Swedish and Armenian versions.
+Eilhard Alfred Mitscherlich en
+TXT
+
+Thanks. Here is my current draft. Please edit to include that 1909 publication.
+{{Hidden end}}
+}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: {{Hidden begin}}
+The decline is about sources, not about how important Mitscherlich sounds. The reviewer needs references showing he meets Wikipedia's criteria for academics, and he meets three of them. The revised draft is in Draft_Eilhard_Alfred_Mitscherlich_v2.txt. Paste it over everything below the ---- line and keep the AfC lines at the top.
+
+The three criteria and their sources:
+
+Criterion	What qualifies him	Source in the draft
+1. Significant impact on his field	The Mitscherlich equation, still used and extended in agronomy and agricultural economics	Dhanoa et al. 2022, a review chapter in Advances in Agronomy; Frank, Beattie & Embleton 1990, American Journal of Agricultural Economics; Balba & Bray 1956, Soil Science
+3. Elected member of a highly selective society	Leopoldina, from 1925	NDB entry and Leopoldina member page
+6. Highest post at a major university	Rector of the University of Königsberg, 1915–16 and 1930–32	Rectorship database of the Bavarian Academy's historical commission
+
+Most of the biography now rests on the NDB entry. It's a reliable, independent biographical dictionary with significant coverage, which is what the reviewer asked for. I checked every fact I tied to it against the entry itself. The draft also has new sections on early life, career and honours, and an independent encyclopedia (Store norske leksikon) backs the law's contrast with Liebig.
+
+When you resubmit, add a short comment naming the criteria: "Meets WP:NPROF #1 (Mitscherlich equation; see Dhanoa et al. 2022, Frank et al. 1990), #3 (Leopoldina, 1925) and #6 (rector, University of Königsberg)."
+
+On Newton: yes, the mathematics is older. Newton's law of cooling (1701) says the rate of cooling is proportional to the remaining temperature difference. That is the same equation, and its solution is the same exponential approach to a limit. As far as I know, Mitscherlich's contribution was applying that rule to crop yield, and Spillman reached it independently a decade later.
+
+I would still leave the rediscovered-in-other-fields point out of the Wikipedia article. It fits your paper, but on Wikipedia it counts as original synthesis unless a published source makes the comparison. The draft keeps only the lineage a source documents: Spillman's independent version, Baule's extension to several nutrients and Bray's adaptation to soil testing, all from Dhanoa et al.
+
+Things I changed or couldn't confirm:
+
+Two categories removed: "Nazi Party members" and "Members of the German Academy of Sciences at Berlin". The NDB doesn't mention either, and I had no verified source for them. Waibel's 2011 book, cited in the German article, could restore the first if you can check it.
+Not verified: the rector years and the Leopoldina URL, both from the German article. Both sites blocked my checks, so click them once.
+Incomplete citations: the Advances in Agronomy volume number is missing, because Crossref doesn't list it. I took the chapter's authors from the paper itself.
+
+Zotero and downloads from last night: the Newton and Monsi & Saeki PDFs aren't in your Publications folder, so that step didn't run. I can rerun it now, along with the Zotero additions.
+
+Sources:
+
+Dhanoa et al. 2022, Advances in Agronomy (ScienceDirect)
+Dhanoa et al. 2022, open copy (University of Aberdeen)
+Dhanoa et al. 2022, Mitscherlich–Baule review (ResearchGate)
+Store norske leksikon: Eilhard Alfred Mitscherlich
+Neue Deutsche Biographie: Mitscherlich, Eilhard Alfred
+Draft Eilhard Alfred Mitscherlich v2
+TXT
+
+Thanks, but there are at least references with the name, "NDB"
+
+Most likely what you're seeing is the NDB entry listed once in the References section, followed by a row of backlink letters (a, b, c, …), one for each place it's cited. That's how a named reference displays when it's reused. It counts as one source cited about a dozen times, not a dozen duplicate references.
+
+You're right to flag it, though. Leaning that heavily on one source is a weakness, because the reviewer asked for multiple independent secondary sources. Right now the NDB carries almost all the biography, and only Store norske leksikon covers the man himself. The other sources cover his equation.
+
+The best way to broaden it is to move some citations to other independent biographical sources:
+
+"Wer war wer in der DDR?" (Kuntsche, 2010). It's a reliable German biographical reference with an online entry, and it could back the Berlin and Paulinenaue career and the GDR honours.
+Obituaries by independent scientists: Stubbe 1957 in the Academy's yearbook, and Sauerlandt 1956 in Landwirtschaftliche Forschung (with bibliography).
+The book-length biography: Bredel & Kaltofen, 1998.
+The Leopoldina member page and the Königsberg rector database, already in the draft, for those two facts.
+
+Wikipedia accepts German-language and offline sources. I can only check the ones I can open, though. The "Wer war wer" page blocked my automated access earlier. If you open it and paste the text, or confirm what it says, I'll spread the citations so each fact has two sources where possible.
+
+If you meant something else, such as a red "Cite error" message in the preview, paste it and I'll fix it.
+
+References
+
+Wolfgang Böhm (1994). "Mitscherlich, Eilhard Alfred". Neue Deutsche Biographie (in German). Vol. 17. Berlin: Duncker & Humblot. pp. 571–572. (full text online). Cite error: The named reference "NDB" was defined multiple times with different content (see the help page).
+Mitscherlich, Eilhard Alfred (1909). "Das Gesetz des Minimums und das Gesetz des abnehmenden Bodenertrages" [The law of the minimum and the law of diminishing soil returns]. Landwirtschaftliche Jahrbücher (in German). 38. Berlin: Paul Parey: 537–552 – via HathiTrust. Cite error: The named reference "Mitscherlich1909" was defined multiple times with different content (see the help page).
+
+The duplicate-reference errors come from the AI-disclosure comment at the top of the draft, not from the article. Its opening  tag lost its angle brackets, so the comment begins:
+
+{{tl|Hidden begin}}nowikiLandwirtschaftliche Jahrbücher 1909 volume 38.pdf
+
+Without the opening tag, the wikitext snippets quoted from our conversation inside that comment are read as real references. That includes the earlier versions of <ref name="NDB"/> and <ref name="Mitscherlich1909">…</ref>, without the URL. They have the same names as the article's references but different content, which causes both errors.
+
+The fix: in the AfC comment line near the top of the draft, restore the tag:
+
+{{tl|Hidden begin}}Landwirtschaftliche Jahrbücher 1909 volume 38.pdf
+
+The closing {{tl|hidden end}} at the end of that comment is still intact, so the whole transcript will display as plain text again. Both errors should disappear, and the References list should show only the article's own sources. Leave the article body as it is.
+
+If the errors persist after that, open the comment and delete the quoted wikitext blocks from the transcript. A one-line disclosure is enough for AfC, for example: "AI assistance (Claude) was used to translate the German article, draft text and format citations; all content was checked against the cited sources."{{hidden end}} <!--Comment automatically added by the Submission Wizard--> [[User:AbelMDean|AbelMDean]] ([[User talk:AbelMDean|talk]]) 14:14, 28 November 2026 (UTC)}}
+
+----
+
+{{Short description|German agronomist and soil scientist (1874–1956)}}
+{{Draft topics|western-europe|stem}}
+{{AfC topic|bdp}}
+
+{{Distinguish|Eilhard Mitscherlich}}
+{{Infobox scientist
+| name         = Eilhard Alfred Mitscherlich
+| image        = Fotothek df roe-neg 0006016 007 Eilhard Alfred Mitscherlich auf der Demonstrationstribüne.jpg
+| caption      = Mitscherlich in 1950
+| birth_date   = {{birth date|1874|8|29|df=y}}
+| birth_place  = [[Berlin]], [[German Empire]]
+| death_date   = {{death date and age|1956|2|3|1874|8|29|df=y}}
+| death_place  = [[Paulinenaue]], [[East Germany]]
+| fields       = [[Agronomy]], [[soil science]]
+| workplaces   = [[Kiel University]]<br>[[University of Königsberg]]<br>[[Humboldt University of Berlin]]<br>[[German Academy of Sciences at Berlin]]
+| education    = [[Kiel University]] (doctorate 1898)
+| doctoral_advisor = {{ill|Hermann Rodewald|de}}
+| known_for    = Mitscherlich equation (law of the effect of growth factors); Mitscherlich pot
+| awards       = [[National Prize of the German Democratic Republic|National Prize of the GDR]], 1st class (1949)<br>[[Patriotic Order of Merit]] in gold (1954)
+}}
+
+'''Eilhard Alfred Mitscherlich''' ({{IPA|de|ˈaɪlhaʁt ˈalfʁeːt ˈmɪtʃɐlɪç}}; 29 August 1874 – 3 February 1956) was a German [[Agronomy|agronomist]] and [[Soil science|soil scientist]], professor at the [[University of Königsberg]] from 1906 to 1941.<ref name="NDB">{{NDB|17|571|572|Mitscherlich, Eilhard Alfred|Wolfgang Böhm|118734237}}</ref> He is known for the ''Mitscherlich equation'', a mathematical law of the response of crop yield to fertilizer and other growth factors, first published in 1909, which became one of the standard crop-response models in agronomy and agricultural economics and is still applied and extended.<ref name="Dhanoa2022">{{cite journal |last1=Dhanoa |first1=M. S. |last2=Sanderson |first2=R. |last3=Cardenas |first3=L. M. |last4=Shepherd |first4=A. |last5=Chadwick |first5=D. R. |last6=Powell |first6=C. D. |last7=Ellis |first7=J. L. |last8=López |first8=S. |last9=France |first9=J. |date=2022 |title=Overview and application of the Mitscherlich equation and its extensions to estimate the soil nitrogen pool fraction associated with crop yield and nitrous oxide emission |journal=Advances in Agronomy |pages=269–295 |doi=10.1016/bs.agron.2022.03.005}}</ref><ref name="Frank1990">{{cite journal |last1=Frank |first1=Michael D. |last2=Beattie |first2=Bruce R. |last3=Embleton |first3=Mary E. |date=1990 |title=A comparison of alternative crop response models |journal=[[American Journal of Agricultural Economics]] |volume=72 |issue=3 |pages=597–603 |doi=10.2307/1243029}}</ref> He also developed the ''Mitscherlich pot'', a standardized vessel for pot experiments.<ref name="NDB"/> He was a member of the [[German National Academy of Sciences Leopoldina|Leopoldina]] from 1925 and twice rector of the University of Königsberg.<ref name="NDB"/><ref name="Leopoldina">{{cite web |title=Eilhard Alfred Mitscherlich |url=https://www.leopoldina.org/mitgliederverzeichnis/mitglieder/member/Member/show/eilhard-alfred-mitscherlich/ |publisher=Deutsche Akademie der Naturforscher Leopoldina |language=de}}</ref><ref name="HKM">{{cite web |title=Eilhard Alfred Mitscherlich |url=http://www.historische-kommission-muenchen-editionen.de/rektoratsreden/anzeige/index.php?type=rektor&id=1112931460 |work=Rektoratsreden im 19. und 20. Jahrhundert |publisher=Historische Kommission bei der Bayerischen Akademie der Wissenschaften |language=de}}</ref>
+
+== Early life and education ==
+Mitscherlich was born in Berlin, the son of the surgeon {{ill|Gustav Alfred Mitscherlich|de}} and grandson of the chemist [[Eilhard Mitscherlich]].<ref name="NDB"/> He enrolled at [[Kiel University]] in 1895 to study natural science and, under the agricultural scientist {{ill|Hermann Rodewald|de}}, changed to agriculture. After two semesters at the [[Agricultural University of Berlin]] he returned to Kiel and received his doctorate in 1898 with a dissertation on judging the physical properties of soil from its heat of wetting. He then spent a semester studying soil physics with [[Ewald Wollny]] in Munich.<ref name="NDB"/>
+
+== Career ==
+Mitscherlich worked as Rodewald's assistant at the agricultural institute in Kiel. His habilitation thesis of 1901, on the physical properties of soil, won the Liebig Prize of the [[Bavarian Academy of Sciences and Humanities|Bavarian Academy of Sciences]].<ref name="NDB"/> In 1906 he was appointed professor of crop production and soil science at the [[University of Königsberg]], where he remained until he became [[emeritus]] in 1941; he served as rector of the university in 1915–16 and 1930–32.<ref name="NDB"/><ref name="HKM"/>
+
+After the Second World War he helped rebuild the Faculty of Agriculture and Horticulture of the [[Humboldt University of Berlin]], where he took the chair of rural engineering (''Kulturtechnik'') in 1946 and was dean in 1949–50. From 1949 until his death he directed the Institute for Increasing Crop Yields (''Institut zur Steigerung der Pflanzenerträge'') of the [[German Academy of Sciences at Berlin]] at [[Paulinenaue]].<ref name="NDB"/>
+
+== Research ==
+At Königsberg, Mitscherlich's research centred on the growth factors that determine crop yield. Alongside chemical soil analyses, he carried out extensive pot experiments to quantify the effects of physical and biological growth factors on yield, and for these he developed a standardized vegetation pot, later named the ''Mitscherlich pot''.<ref name="NDB"/>
+
+=== The Mitscherlich equation ===
+In 1909 Mitscherlich published ''Das Gesetz des Minimums und das Gesetz des abnehmenden Bodenertrages'' ("The law of the minimum and the law of diminishing soil returns"), based on pot experiments with oats given increasing amounts of phosphate.<ref name="Mitscherlich1909">{{cite journal |last=Mitscherlich |first=Eilhard Alfred |date=1909 |title=Das Gesetz des Minimums und das Gesetz des abnehmenden Bodenertrages |trans-title=The law of the minimum and the law of diminishing soil returns |journal=Landwirtschaftliche Jahrbücher |volume=38 |pages=537–552 |publisher=Paul Parey |location=Berlin |language=de |url=https://catalog.hathitrust.org/Record/102634687 |via=[[HathiTrust]]}}</ref> He proposed that each increment of a growth factor raises the yield in proportion to the yield still lacking from the maximum attainable yield:
+
+:<math>\frac{dy}{dx} = c\,(A - y), \qquad y = A\left(1 - e^{-c\,(x + b)}\right),</math>
+
+where ''y'' is the yield, ''x'' the amount of the growth factor (such as a fertilizer), ''A'' the maximum yield, ''c'' a constant specific to that factor and ''b'' the amount of the factor already present in the soil.<ref name="Mitscherlich1909"/><ref name="Dhanoa2022"/> In the same paper he combined the curve with the costs of production to find the fertilizer dose that maximizes the farmer's net return.<ref name="Mitscherlich1909"/>
+
+Unlike the [[Liebig's law of the minimum|law of the minimum]] of [[Carl Sprengel]] and [[Justus von Liebig]], under which yield is set by the single scarcest nutrient, Mitscherlich held that yield depends on all growth factors, each with its own effect, and that each further unit of a factor adds less as the yield approaches its maximum.<ref name="NDB"/><ref name="SNL">{{cite encyclopedia |last=Emilsen |first=Ann-Sofi S. |title=Eilhard Alfred Mitscherlich – botaniker |encyclopedia=[[Store norske leksikon]] |url=https://snl.no/Eilhard_Alfred_Mitscherlich_-_botaniker |language=no}}</ref> The law attracted wide international interest and controversy; later research showed that it holds without restriction only under particular experimental conditions.<ref name="NDB"/>
+
+The same model was developed independently in the United States by the agricultural economist [[William Jasper Spillman|W. J. Spillman]], and is therefore also called the Mitscherlich–Spillman equation; Hermann Baule generalized it to several nutrients (the Baule–Mitscherlich equation), and R. H. Bray adapted it to soil testing (the Mitscherlich–Bray equation).<ref name="Dhanoa2022"/><ref name="Spillman1923">{{cite journal |last=Spillman |first=W. J. |date=1923 |title=Application of the law of diminishing returns to some fertilizer and feed data |journal=Journal of Farm Economics |volume=5 |issue=1 |pages=36 |doi=10.2307/1230266}}</ref> The equation and its extensions remain in use for fitting crop responses to fertilizer and for comparing crop-response models.<ref name="Dhanoa2022"/><ref name="Frank1990"/><ref name="Balba1956">{{cite journal |last1=Balba |first1=A. M. |last2=Bray |first2=R. H. |date=1956 |title=New fields for the application of the Mitscherlich equation |journal=Soil Science |volume=82 |pages=497–502 |doi=10.1097/00010694-195612000-00007}}</ref>
+
+=== Textbook ===
+His textbook ''Bodenkunde für Land- und Forstwirte'' (1905; 7th edition 1954) treated soil science primarily in terms of the soil's interaction with plants rather than from a geological standpoint.<ref name="NDB"/>
+
+== Honours ==
+Mitscherlich was elected to the [[German National Academy of Sciences Leopoldina]] in 1925 and was a member of numerous foreign academies and an honorary member of several scientific societies.<ref name="NDB"/><ref name="Leopoldina"/> He received honorary doctorates from Kiel University (1948), the University of Giessen (1949) and the Humboldt University of Berlin (1954), the [[National Prize of the German Democratic Republic|National Prize of the GDR]], 1st class (1949), and the [[Patriotic Order of Merit]] in gold (1954).<ref name="NDB"/>
+
+== References ==
+{{Reflist}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Mitscherlich, Eilhard Alfred}}
+[[:Category:1874 births]]
+[[:Category:1956 deaths]]
+[[:Category:Scientists from Berlin]]
+[[:Category:German soil scientists]]
+[[:Category:German agronomists]]
+[[:Category:20th-century German scientists]]
+[[:Category:Kiel University alumni]]
+[[:Category:Academic staff of Kiel University]]
+[[:Category:Academic staff of the University of Königsberg]]
+[[:Category:Academic staff of the Humboldt University of Berlin]]
+[[:Category:Members of the German National Academy of Sciences Leopoldina]]
+[[:Category:Recipients of the National Prize of East Germany]]
+[[:Category:Recipients of the Patriotic Order of Merit in gold]]
+[[:Category:People from East Prussia]]

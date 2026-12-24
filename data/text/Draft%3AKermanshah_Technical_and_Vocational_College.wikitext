@@ -1,0 +1,74 @@
+{{AfC submission|d|ai|u=Msudgh|ns=118|decliner=Sulfurboy|declinets=20261119180809|reason2=school|ts=20261119175530}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Also, please see [[WP:LLMTRANSLATE]] [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 18:08, 19 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Google Gemini to translate the main Persian article to English and establish an English page.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Msudgh|Msudgh]] ([[User talk:Msudgh|talk]]) 17:55, 19 November 2026 (UTC)}}
+
+----
+
+{{Short description|Public technical university branch in Kermanshah, Iran}}
+{{Draft topics|west-asia|education}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox university
+| name                 = Kermanshah Technical and Vocational College
+| native_name          = دانشگاه ملی مهارت کرمانشاه
+| native_name_lang     = fa
+| image                = 
+| caption              = 
+
+| type                 = [[Public university|Public]]
+| established          = {{Start date|1967}}
+| parent               = [[National University of Skill]] / [[Ministry of Science, Research and Technology (Iran)|Ministry of Science, Research and Technology]]
+| president            = Shapour Ebrahimi<ref name="irna_ksh">{{cite news |title=دانشگاه ملی مهارت کرمانشاه؛ پیشران توسعه مهارت‌محور و اشتغال پایدار |url=https://irna.ir |work=Islamic Republic News Agency (IRNA) |date=30 December 2025 |language=fa |access-date=19 November 2026}}</ref>
+| academic_staff       = 22 full-time faculty and official lecturers
+| administrative_staff = 60 (Mohammad Amin Bahrami, Vice Chancellor for Education)
+| students             = 1,996 (No. 1 campus); ~5,000 (provincial total)
+| city                 = [[Kermanshah]]
+| country              = [[Iran]]
+
+| website              = {{URL|https://tvu.ac.ir|Provincial portal}}
+}}
+
+'''Kermanshah Technical and Vocational College''' (also known as '''National University of Skill - Kermanshah''', {{langx|fa|دانشگاه ملی مهارت کرمانشاه}}) is a public higher education institution in [[Iran]] and the provincial branch of the [[National University of Skill]] in [[Kermanshah Province]].<ref name="irna_ksh" /> Its main campus and administrative building are located on Kasra Street in southwestern [[Kermanshah]]. It operates as a skill-oriented higher education institution under the supervision of the [[Ministry of Science, Research and Technology (Iran)|Ministry of Science, Research and Technology]].
+
+The university primarily admits graduates from technical and vocational high schools (''Honarestan'') and the ''Kar-o-Danesh'' (Work and Knowledge) secondary branch, as well as graduates of the former four-year vocational high school system. Following a decree by the Ministry of Science, Research and Technology, high school graduates from theoretical streams including mathematics and physics, experimental sciences, humanities, and arts are also eligible to enroll in selected programs. The institution focuses on organizing and regionally planning skill-based higher education.
+
+== History ==
+The Technical and Vocational University of Kermanshah Province was founded in 1967 (1346 [[Solar Hijri calendar|SH]]) under the name '''Kermanshah Institute of Technology''', initially offering two programs: Civil Engineering (Building) and Electrotechnics.<ref name="isna_ksh">{{cite news |title=رئیس دانشگاه فنی و حرفه‌ای کرمانشاه معرفی شد |url=https://isna.ir |work=Iranian Students' News Agency (ISNA) |date=16 September 2020 |language=fa |access-date=19 November 2026}}</ref>
+
+It later operated under the title "Payambar-e Azam Higher Education Complex" as a subsidiary of the [[Ministry of Education (Iran)|Ministry of Education]]. In 2011 (1390 SH), pursuant to legislation passed by the [[Islamic Consultative Assembly|Parliament of Iran]], it was renamed the '''Technical and Vocational University''' and transferred with all its assets and authorities to the Ministry of Science, Research and Technology.
+
+On 27 August 2024 (6 Shahrivar 1403 SH), President [[Masoud Pezeshkian]] formally promulgated the renaming of the Technical and Vocational University to the '''National University of Skill''', following approval by the [[Supreme Council of the Cultural Revolution]].<ref name="isna_rename">{{cite news |title=مصوبه «تغییر نام دانشگاه‌ فنی و حرفه‌ای به دانشگاه ملی مهارت» |url=https://isna.ir |work=Iranian Students' News Agency (ISNA) |date=13 October 2024 |language=fa |access-date=19 November 2026}}</ref>
+
+== Campuses and enrollment ==
+National University of Skill - Kermanshah enrolls approximately 5,000 male and female students across associate and discontinuous bachelor's degree programs.<ref name="irna_ksh" /> It operates four active campuses across Kermanshah Province:<ref name="irna_ksh" /><ref name="isna_ksh" />
+* National University of Skill - Kermanshah Boys' Campus No. 1
+* National University of Skill - Kermanshah Boys' Campus No. 2
+* National University of Skill - Kermanshah Girls' Campus
+* National University of Skill - Eslamabad-e Gharb Campus
+
+Two additional campuses in [[Sonqor]] and [[Kangavar]], whose construction began in 2007 (1386 SH), have not yet become operational.<ref name="isna_ksh" />
+
+== Academic programs ==
+National University of Skill - Kermanshah offers 41 associate degree (''Kardani'') and 22 discontinuous bachelor's degree (''Karshenasi-ye Napeyvasteh'') programs across its provincial campuses,<ref name="isna_ksh" /> including fields in:
+* Civil Engineering and Architecture
+* Electrical Power and Electrotechnics
+* Computer and Software Engineering
+* Mechanical and Automotive Engineering
+* Accounting and Management
+
+== See also ==
+* [[National University of Skill]]
+* [[Higher education in Iran]]
+
+== References ==
+{{reflist}}
+
+<!-- Categories (activate when moved to mainspace)
+[[:Category:Universities and colleges in Iran]]
+[[:Category:Kermanshah]]
+[[:Category:Educational institutions established in 1967]]
+-->

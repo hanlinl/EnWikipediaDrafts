@@ -1,0 +1,39 @@
+{{AfC submission|d|nn|u=Kbeauty Editor 91|ns=118|decliner=DoubleGrazing|declinets=20261216081816|ts=20261216080847}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Kbeauty Editor 91|ns=118|decliner=Rht bd|declinets=20261112210357|small=yes|ts=20261112153151}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Zero evidence of notability. [[User:DoubleGrazing|DoubleGrazing]] ([[User talk:DoubleGrazing|talk]]) 08:18, 16 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I revised the draft based on verified sources (JoongAng Ilbo and Swissmedic) and used an AI tool strictly for English phrasing and Wikitext formatting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Kbeauty Editor 91|Kbeauty Editor 91]] ([[User talk:Kbeauty Editor 91|talk]]) 08:08, 16 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I drafted the content manually based on verified news sources and used an AI tool strictly for Korean-to-English translation assistance and Wikitext formatting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Kbeauty Editor 91|Kbeauty Editor 91]] ([[User talk:Kbeauty Editor 91|talk]]) 15:31, 12 November 2026 (UTC)}}
+
+----
+{{Short description|South Korean cosmetic and aesthetics brand}}
+{{Draft topics|asia|business-and-economics}}
+{{AfC topic|product}}
+
+{{Infobox brand
+| name         = LemonBottle
+| product_type = Cosmetics and aesthetics products
+| current_owner = SID MEDICOS Co., Ltd.
+| country       = South Korea
+| markets      = International
+| website      = {{URL|https://lemonbottle.net/}}
+}}
+
+'''LemonBottle''' (also written '''Lemon Bottle''') is a South Korean cosmetics and aesthetics brand operated by '''SID MEDICOS Co., Ltd.'''<ref name="swissmedic">{{cite web |title=Swissmedic issues warning about the illegal medicinal product "Lemon Bottle" lipolysis solution |url=https://www.swissmedic.ch/en/product-safety/illegal-therapeutic-products/infos-illegaler-handel/swissmedic-warnt-vor-dem-illegalen-arzneimittel--lemon-bottle--lipolyse-loesung |publisher=Swissmedic |date=26 March 2024 |access-date=16 December 2026}}</ref><ref name="joongang">{{cite news |title=에스아이디메디코스, 2000만 불 수출의탑 수상 |trans-title=SID MEDICOS wins $20 Million Export Tower Award |url=https://www.joongang.co.kr/article/25308998 |work=[[JoongAng Ilbo]] |language=ko |date=21 January 2025 |access-date=16 December 2026}}</ref>
+
+== Background ==
+LemonBottle is distributed by SID MEDICOS, a South Korean cosmetics and aesthetics company that received the "$20 Million Export Tower" award at South Korea's 61st Trade Day following international export growth.<ref name="joongang" /> According to product packaging declarations cited by European regulators, the solution lists ingredients including riboflavin (vitamin B2), lecithin, and bromelain.<ref name="swissmedic" />
+
+== Regulatory classification and counterfeiting ==
+In March 2024, [[Swissmedic]], the Swiss agency for therapeutic products, classified injectable "Lemon Bottle" lipolysis solutions circulating in the market as unauthorized medicinal products prohibited from sale or use in Switzerland.<ref name="swissmedic" /> Laboratory analyses conducted by Swissmedic on samples obtained from various sources found that actual contents did not match declared packaging ingredients—with one sample containing only caffeine and another showing none of the listed ingredients—leading the agency to regard the tested samples as falsifications.<ref name="swissmedic" />
+
+In an addendum published by Swissmedic on 25 June 2024, SID MEDICOS stated that it was unable to verify the samples analyzed by Swissmedic as original products and emphasized that original LemonBottle Ampoule Solution is supplied exclusively for external use as a cosmetic product and is not intended for lipolysis or injection.<ref name="swissmedic" />
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://lemonbottle.net/}}
+* [https://sidmedicos.com/ SID MEDICOS corporate website]

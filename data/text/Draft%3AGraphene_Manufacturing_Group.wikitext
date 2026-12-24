@@ -1,0 +1,57 @@
+{{Short description|Australian graphene manufacturing company}}
+{{Draft topics|oceania|stem}}
+{{AfC topic|org}}
+{{AfC submission|||ts=20261107205405|u=Layz123|ns=118}}
+{{AfC submission|d|ai|u=~2026-54222-50|ns=118|decliner=Helpful Raccoon|declinets=20261009193705|reason2=corp|ts=20261009051704}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Layz123|ns=118|decliner=Helpful Raccoon|declinets=20261008015806|reason2=corp|small=yes|ts=20261007192928}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Sources that merely regurgitate executive interviews or company announcements do not count towards notability. Wikipedia is looking for in-depth analysis of the company. Also, you are only allowed to use LLMs for translation if you are translating from a pre-existing Wikipedia article in a different language. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 19:37, 9 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used ChatGPT to translate and format the draft. All content and sources were checked manually.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-54222-50|~2026-54222-50]] ([[User talk:~2026-54222-50|talk]]) 05:17, 9 October 2026 (UTC)}}
+
+----
+
+
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox company
+| name = Graphene Manufacturing Group Ltd
+| logo = 
+| type = [[Public company]]
+| traded_as = {{TSX-V|GMG}}<br />[[OTC Markets Group|OTCQX]]: GMGMF<br />[[Frankfurt Stock Exchange|FSE]]: 0GF
+| industry = [[Clean technology]], [[advanced materials]]
+| founded = {{Start date and age|2016}}
+| founder = Craig Nicol
+| hq_location_city = [[Richlands, Queensland|Richlands]], Brisbane
+| hq_location_country = Australia
+| key_people = Jack Perkowski (chair)<br />Craig Nicol (CEO and managing director)
+| products = Thermal-XR, G Lubricant, Supa G, G Fluid; G Cells graphene battery (in development)
+| website = {{URL|graphenemg.com}}
+}}
+'''Graphene Manufacturing Group Ltd (GMG)''' is a company from Brisbane, Australia. The company manufactures graphene and works in the development of graphene-based batteries and coatings. The technology it uses in battery development originates from the University of Queensland. <ref>{{Cite news |date=2022-11-06 |title=Queensland-developed battery technology a potential game changer for energy industry |url=https://www.abc.net.au/news/2022-11-07/brisbane-battery-uq-graphene-battery-solar-energy-power-grid/101611614 |access-date=2026-11-07 |work=ABC News |language=en-AU}}</ref>
+
+== History ==
+On August 15, 2016, the Australian Business Register recorded the company under the name Graphene Manufacturing Australia Pty Ltd. Later, on January 15, 2019, the business changed its name to Graphene Manufacturing Group Pty Ltd, and on April 7, 2021, to Graphene Manufacturing Group Ltd accordingly.
+
+== Partnerships and funding ==
+In October 2021, GMG signed a letter of intent with Bosch regarding the automated battery manufacturing facilities and its development. <ref>{{Cite web |title=Bosch to produce Aussie EV battery tech |url=https://www.carsales.com.au/editorial/details/bosch-to-produce-aussie-ev-battery-tech-132628/ |access-date=2026-11-07 |website=carsales.com.au |language=en-AU}}</ref>
+
+GMG announced an agreement with Rio Tinto in May of 2023, which focused on joint development of batteries for mining equipment and stationary energy storage. Due to this agreement, the initial objective was developing a proof-of-concept battery module using GMG’s pouch cells, with Rio Tinto consequently contributing A$6 million over an expected two-year term.<ref>{{Cite news |last=Carroll |first=David |date=2023-05-18 |title=GMG inks battery development deal with Rio Tinto - pv magazine Australia |url=https://www.pv-magazine-australia.com/2023/05/18/gmg-inks-battery-development-deal-with-rio-tinto/ |access-date=2026-11-07 |work=pv magazine Australia |language=en-US}}</ref>
+
+In April 2024, under Queensland’s Critical Minerals and Battery Technology Fund, GMG received a conditional A$2 million grant for an automated battery pilot plant at its Richlands facility, Brisbane. This grant was expected to cover half of the plant's capital costs.<ref>{{Cite web |last=Foley |first=Ev |date=2024-04-05 |title=Queensland battery manufacturer lands grant for automated pilot plant |url=https://www.pv-magazine-australia.com/2024/04/05/queensland-battery-manufacturer-lands-grant-for-automated-pilot-plant/ |access-date=2026-11-07 |website=pv magazine Australia |language=en-AU}}</ref>
+
+== Battery development ==
+GMG signed a research agreement with the University of Queensland’s Australian Institute for Bioengineering and Nanotechnology in April 2021. Its purpose was collaborative development of graphene aluminium-ion batteries. UniQuest, the university’s commercialisation company, patented and licensed the underlying technology.<ref>{{Cite news |last=Matich |first=Blake |date=2021-04-29 |title=Graphene aluminum ion batteries with ultra-fast charging - pv magazine Global |url=https://www.pv-magazine.com/2021/04/29/graphene-aluminum-ion-batteries-with-ultra-fast-charging/ |access-date=2026-11-07 |work=pv magazine Global |language=en-US}}</ref>
+
+In May 2021, while discussing reported coin-cell prototype results, New Atlas noted that the batteries have lower energy density compared to leading commercial lithium-ion cells. Besides that, New Atlas also discussed the timetable for commercial production, doubts regarding the manufacturing costs and the infrastructure needed for rapid vehicle charging.<ref>{{Cite web |last=Blain |first=Loz |date=2021-05-18 |title=Superfast-charging aluminum-ion batteries outpower lithium-ion |url=https://newatlas.com/energy/gmg-graphene-aluminium-ion-battery/ |access-date=2026-11-07 |website=New Atlas |language=en-US}}</ref>
+
+In November 2022, Craig Nicol, founder and managing director, reported to ABC News that battery production remained at laboratory scale. He also outlined energy storage, drones and vehicles as potential applications of the technology.<ref>{{Cite news |date=2022-11-06 |title=Queensland-developed battery technology a potential game changer for energy industry |url=https://www.abc.net.au/news/2022-11-07/brisbane-battery-uq-graphene-battery-solar-energy-power-grid/101611614 |access-date=2026-11-07 |work=ABC News |language=en-AU}}</ref>
+
+In November 2024, GMG developed a graphene slurry and named it Super G (now marketed as Supa G), intending to incorporate it into the anodes or cathodes of lithium-ion batteries, as reported by Forbes. In turn, GMG informed that it was in the process of discussing potential production with battery manufacturers.<ref>{{Cite news |last=Taylor |first=Michael |title=Breakthrough GMG Super G Graphene Slurry For Batteries |url=https://www.forbes.com/sites/michaeltaylor/2024/11/22/breakthrough-gmg-super-g-graphene-slurry-for-batteries/ |access-date=2026-11-07 |work=Forbes |language=en}}</ref>
+
+== Coatings ==
+The company's product, the Thermal-XR coating system that is used on heat-exchange surfaces, received the Product of the Year award at the 2024 AIRAH Awards.<ref>{{Cite web |date=2025-01-03 |title=AIRAH Awards 2024: Graphene wins with Thermal-XR |url=https://hvacrnews.com.au/events-and-conferences/airah-awards-2024-graphene-wins-with-thermal-xr/ |access-date=2026-11-07 |website=HVAC&R News |language=en-AU}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

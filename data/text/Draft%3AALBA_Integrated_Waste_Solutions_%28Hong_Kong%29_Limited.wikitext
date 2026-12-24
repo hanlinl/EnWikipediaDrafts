@@ -1,0 +1,118 @@
+{{AfC submission|t|corp|u=Kevinlee759|ns=118|ts=20261120041700}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Needs independent secondary sources. [[User:Stuartyeates|Stuartyeates]] ([[User talk:Stuartyeates|talk]]) 18:18, 19 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI chatbot to help draft the article from cited public sources; all claims carry inline citations.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Kevinlee759|Kevinlee759]] ([[User talk:Kevinlee759|talk]]) 12:32, 19 November 2026 (UTC)}}
+
+----
+
+{{Short description|Hong Kong e-waste management company}}
+{{Draft topics|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+
+ALBA Integrated Waste Solutions (Hong Kong) Limited (AIWS) operates WEEE·PARK, a government facility in Tuen Mun’s EcoPark that collects and treats regulated waste electrical and electronic equipment. The plant opened in stages from October 2017. Hong Kong’s Environmental Protection Department (EPD) oversees the contract.<ref name="s1">[https://www.epd.gov.hk/epd/tc_chi/about_epd/facility/facilities.html Environmental Protection Department, facilities directory].</ref><ref name="s2">[https://www.aud.gov.hk/pdf_e/e83ch03.pdf Director of Audit, Report No. 83, chapter 3].</ref>
+
+== Operating contract and material sales ==
+
+The EPD awarded the design, build and operate contract in March 2015.<ref>[https://www.scmp.com/news/hong-kong/health-environment/article/1790188/german-firm-will-run-first-e-waste-plant South China Morning Post, report on the 2015 contract award].</ref> The government calculates operating fees by the weight of appliances collected and treated. From October 2017 to March 2024, it paid the operator HK$1.256 billion, including HK$199.8 million in 2023/24. The EPD subsequently reported actual expenditure of HK$204 million on operating the plant in 2024/25.<ref name="s2" /><ref name="s3">[https://www.info.gov.hk/gia/general/201810/24/P2018102400423.htm Legislative Council written answer, 24 October 2018].</ref><ref name="s4">[https://www.epd.gov.hk/epd/sites/default/files/epd/tc_chi/news_events/legco/files/fc_26-27_chi.pdf Environment and Ecology Bureau, 2026/27 estimates].</ref>
+
+Hong Kong fully implemented its Producer Responsibility Scheme on Waste Electrical and Electronic Equipment on 1 August 2018. Known in Chinese as 「四電一腦」, it initially covered air conditioners, refrigerators, washing machines and televisions, as well as computers, printers, scanners and monitors. On 1 July 2024, the scheme expanded to include larger refrigerators and washing machines, stand-alone tumble dryers and dehumidifiers.<ref>[https://www.epd.gov.hk/epd/tc_chi/environmentinhk/waste/pro_responsibility/index.html Environmental Protection Department, producer responsibility schemes]</ref>
+
+Registered suppliers pay the government a recycling levy on regulated appliances. The EPD said market conditions determine how much of the levy suppliers pass on through the supply chain. When purchasing a new appliance, a customer can ask the retailer to arrange free removal of an old appliance of the same type. At the plant, appliances are dismantled to recover materials such as metals and plastics. The operator receives the proceeds from their sale. In 2023 the government told the Legislative Council that the operator was required to report collection volumes, treatment volumes and quantities of secondary raw materials recovered.<ref name="s5">[https://www.districtcouncils.gov.hk/st/doc/2016_2019/sc/committee_meetings_doc/HEC/13858/st_hec_2018_045_tc.pdf EPD reply to Sha Tin District Council, HE 45/2018].</ref><ref name="s3" /><ref name="s6">[https://www.legco.gov.hk/yr2023/english/panels/ea/ea_msw/minutes/msw20230131.pdf Legislative Council subcommittee minutes, 31 January 2023].</ref>
+
+<!-- Local illustration pending upload and licensing review. -->
+[[File:WEEE-PARK-operating-fees-EN.png|thumb|Government operating fees and payments from buyers of recovered materials.]]
+
+== Financial results and dividends ==
+
+Integrated Waste Solutions Group Holdings Limited (IWS) holds a 25% interest in AIWS. Its annual reports show that AIWS recorded a loss in the year ended March 2018 and a profit the following year. Profits over the seven financial years from 2020 to 2026 totalled approximately HK$355 million.<ref name="s7">[https://www.iwsgh.com/images/upload/20190726121729_27.pdf IWS, Annual Report 2019].</ref><ref name="s8">[https://www.iwsgh.com/irc_relations_financial.php IWS annual reports].</ref>
+
+In the year ended 31 March 2026, AIWS recorded revenue of HK$300.580 million and profit of HK$48.362 million, up from profit of HK$46.724 million a year earlier. IWS recognised HK$12.090 million as its share of AIWS’s profit and received HK$7.5 million in dividends. Note 14 gives figures for AIWS as a whole without a separate figure for material sales. IWS also reported HK$2.285 million in logistics revenue from a joint venture. The transaction table did not identify the paying entity.<ref name="s9">[https://www.iwsgh.com/images/upload/C923_AR%20%20FY2026.pdf IWS, Annual Report 2026, notes 14 and 27].</ref>
+
+{| class="wikitable"
+|+ Profit of AIWS and dividends received by IWS (HK$ million). A dash indicates that no figure is shown.
+! Year ended 31 March !! AIWS profit/(loss) !! Dividend received by IWS
+|-
+| 2018 || -113.472 || —
+|-
+| 2019 || 7.119 || —
+|-
+| 2020 || 61.368 || —
+|-
+| 2021 || 62.860 || —
+|-
+| 2022 || 41.752 || —
+|-
+| 2023 || 49.024 || 10.000
+|-
+| 2024 || 45.020 || 9.500
+|-
+| 2025 || 46.724 || 16.250
+|-
+| 2026 || 48.362 || 7.500
+|}
+
+Including the loss in the year the plant opened, AIWS’s cumulative profit from financial years 2018 to 2026 was approximately HK$249 million. Each financial year ends on 31 March.<ref name="s8" />
+
+IWS received HK$43.25 million in dividends from AIWS over financial years 2023 to 2026. Its 2025 dividend of HK$16.25 million exceeded its HK$11.681 million share of that year’s profit. Recognition of a shareholder’s share of profit and payment of a dividend can fall in different years.<ref name="s8" />
+
+== Collection service and temporary storage ==
+
+Some residents reported waits of more than ten days for collection when the scheme began in 2018. In August 2018, amid concerns about collection delays, the operator told the South China Morning Post that the plant was running at about a quarter of its normal capacity.<ref>[https://www.scmp.com/news/hong-kong/health-environment/article/2158280/company-responsible-recycling-hong-kongs South China Morning Post, 4 August 2018].</ref> By 21 October, the EPD had received 57 complaints about the scheme, including 19 concerning the government operator’s service. The government told legislators that demand had exceeded expectations and that part of the disused Kowloon Bay waste recycling centre had been made available for temporary storage. Oriental Daily News reported that legislators questioned whether making the site available rent-free without an open tender was fair to other recyclers. The EPD described the arrangement as temporary and said the operator had complied with the contract.<ref name="s3" /><ref name="s10">[https://hk.on.cc/hk/bkn/cnt/news/20181006/bkn-20181006000531837-1006_00822_001.html Oriental Daily News, 6 October 2018 (in Chinese)].</ref>
+
+== Audit of capacity planning and expenditure ==
+
+In its 2024 review, the Audit Commission examined the department’s estimate of 600 participating retailers. By December 2018 there were 3,296 retailers, almost all of whom had designated AIWS as their default collector. Additional collection and logistics fees came to HK$253.7 million between October 2018 and March 2024, about one fifth of the operating fees paid up to March 2024.<ref name="s2" /><ref name="s11">[https://www.legco.gov.hk/yr2025/chinese/pac/reports/83/m_7c.pdf Public Accounts Committee, Report No. 83, part 7].</ref>
+
+The facility was designed to treat 30,000 tonnes per year. From commissioning to March 2024 it averaged 20,947 tonnes a year, about 70% of that capacity. Demand varied by treatment line. Refrigerator and washing machine volumes exceeded their respective design capacities, resulting in HK$165.3 million in additional operating fees from October 2018 to March 2024, approximately 13% of cumulative operating fees. The HK$1.256 billion total includes both these fees and the additional logistics fees. Some washing machines were diverted to other licensed recyclers. The Audit Commission recommended reviewing the plant configuration and the cost-effectiveness of collection arrangements.<ref name="s2" /><ref name="s12">[https://www.tkww.hk/epaper/view/newsDetail/1861844007341133824.html Ta Kung Pao, 28 November 2024 (in Chinese)].</ref><ref name="s11" />
+
+== Construction delays and plant modifications ==
+
+Delays in approval of the water supply for firefighting and the chemical waste disposal licence pushed completion of a substantial part of the works 93 days beyond the revised schedule. Two of the four treatment lines began operating on 21 October 2017. The other two were ready that day but had to await dangerous goods licences, which were granted on 7 March 2018. In January 2019 the project consultant instructed the contractor to modify a line to handle the mix of appliances arriving at the plant. The modification was valued at HK$3.5 million.<ref name="s2" />
+
+== Washing machine transfers and logistics fees ==
+
+From November 2019 to March 2024, some washing machines in excess of design capacity were sent to other licensed recyclers. Fees were calculated using the quantities transferred and treated each month. AIWS received HK$23.1 million in handling fees, while the providers that treated the machines received HK$5 million.<ref name="s2" />
+
+The baseline for additional logistics fees was the quantity the contractor collected in July 2018, the month before the scheme began. When the EPD estimated that 600 retailers would participate, it had a 2011 estimate of approximately 795 retailers. The Audit Commission found that the department had neither conducted a fresh survey nor documented how it arrived at 600.<ref name="s2" />
+
+== Equipment failures, injuries and environmental monitoring ==
+
+Between February 2018 and October 2023, two treatment lines suffered 11 breakdowns lasting at least three days each, accounting for 56 days of downtime. The Audit Commission found that the contractor did not regularly detail maintenance and follow-up work in its operating reports. Between October 2017 and March 2024 the plant recorded 43 non-fatal occupational accidents. Fourteen of 18 contractor performance reports rated its site accident record “poor”. The EPD said it would continue pressing the contractor to improve safety.<ref name="s2" /><ref name="s11" />
+
+During the same period, six air samples and two water samples exceeded contractual limits in four incidents. In two cases the contractor notified the employer’s representative 20 days after detecting the exceedance. Follow-up samples in all four incidents met the requirements. The EPD told the auditors that it had made no deductions from the monthly fee for non-compliance with operational or environmental performance requirements from commissioning to March 2024.<ref name="s2" />
+
+== Licensing and treatment capacity ==
+
+The EPD awarded one contract for the design, construction and operation of WEEE·PARK. In its register of licensed facilities updated on 22 June 2026, AIWS’s EcoPark site was the only facility listed as authorised to treat all ten categories of regulated waste electrical equipment. Other sites held licences for particular categories. For example, the entry for 億達再生資源有限公司 permitted treatment of dehumidifiers and tumble dryers but only storage of air conditioners and refrigerators.<ref name="s2" /><ref name="s13">[https://weee.gov.hk/tc/recycler/ EPD register of licensed recyclers].</ref>
+
+In August 2024, the WEEE·PARK operator was the only recycler licensed to recycle air conditioners, refrigerators, tumble dryers, dehumidifiers and cathode-ray-tube televisions and monitors. In April 2021 the consultant had warned the EPD that one line was nearing capacity and that refrigerator treatment could soon pose a problem. The Audit Commission recommended helping applicants obtain licences for categories served by few recyclers.<ref name="s2" />
+
+== Levies and scheme performance ==
+
+The EPD kept the levies unchanged following reviews in 2022 and 2024. In May 2024 it forecast that the scheme’s cost recovery rate would fall from 96.2% in 2024/25 to 89.5% in 2028/29. Of 2,368 payment notices for returns approved between October 2020 and March 2024, 171 were issued after the department’s target date. They represented about HK$10 million in levies.<ref name="s2" />
+
+The Audit Commission found that landfilled waste electrical equipment rose from 15,343 tonnes in 2021 to 16,145 tonnes in 2022, approximately a quarter of the waste electrical equipment generated in Hong Kong that year. At the time of the audit, the EPD had yet to conduct a formal review of the scheme. The auditors recommended evaluating its effectiveness ahead of the operating contract’s expiry in 2027.<ref name="s2" />
+
+== Government response to the Public Accounts Committee ==
+
+In its May 2025 response to the Legislative Council’s Public Accounts Committee, the EPD said it was regularly collecting market data for regulated appliances and would survey the market when adding new categories. It would use these data to estimate capacity requirements for the follow-on contract and specify them in the tender documents. The measures addressed the auditors’ finding that early design work lacked a survey specifically assessing demand for the plant.<ref name="s14">[https://www.legco.gov.hk/yr2025/chinese/counmtg/papers/cm20250521-sp039-c.pdf Government minute, 21 May 2025].</ref>
+
+== Access to information requests ==
+
+In a reply under the Code on Access to Information dated 27 March 2026, the EPD said the operator ran five regional centres for receiving, sorting and consolidating regulated waste appliances. Members of the public could deliver items without an appointment or a per-visit quantity limit. The department said it inspected the centres monthly and had found no breaches of their operating requirements as of that date. It declined to release the requested documents under paragraphs 2.9(a) and 2.9(c) of the code.<ref name="s15">[https://accessinfo.hk/request/weeepark_contract_epsp6912_rcc_r EPD response, 27 March 2026, via AccessInfoHK].</ref>
+
+On 23 May 2026, the EPD identified four collection channels: statutory removal arranged by retailers, booked home collection without a new purchase, the GREEN@COMMUNITY network and collections for other government departments. Individuals, businesses and institutions could request collection. The department said it did not keep cumulative tonnage by source or a breakdown of cumulative requests and tonnage by whether premises had lifts.<ref name="s16">[https://www.accessinfo.hk/request/weeepark_source_collection_chann?unfold=1 EPD response, 23 May 2026, via AccessInfoHK].</ref>
+
+On 11 September 2026, the EPD said its approval allowed the operator to handle limited quantities of unregulated appliances, including kettles, hairdryers and induction cookers. The operator arranged collection and treatment without an additional government operating fee. The department declined to release internal documents defining what the plant could accept or do, citing commercial and contractual information under paragraph 2.9(a) of the code.<ref name="s17">[https://accessinfo.hk/request/cha_xun_fei_dian_qi_dian_zi_chan EPD response, 11 September 2026, via AccessInfoHK].</ref>
+
+== Follow-on tender ==
+
+On 28 August 2026 the EPD invited tenders for collection and operating services at WEEE·PARK under reference WMS25017.<ref name="s18">[https://www.epd.gov.hk/epd/english/business_job/business_opp/tender.html EPD tender notices, WMS25017].</ref>
+
+== References ==
+
+<references />

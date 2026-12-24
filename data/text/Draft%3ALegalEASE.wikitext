@@ -1,0 +1,66 @@
+{{Multiple issues|
+{{AI-generated|reason=positive according to ZeroGPT and GPTZero|date=November 2026}}
+{{COI|date=November 2026}}
+}}
+{{AfC submission|d|ai|u=Jasonleonwright|ns=118|decliner=Sulfurboy|declinets=20261118165747|reason2=npov|ts=20261118165630}} <!-- Do not remove this line! -->
+
+----
+
+{{Short description|American legal plan provider}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>In addition to my own knowledge, I used several AI tools. Gemini, Grok, Perplexity and Google's AI search were used to research the company's history and to find and classify sources as independent or company-published. I produced a first draft of the article text from that research. I checked each cited source myself before submitting. I no longer have a single shareable transcript for all of the tools.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Jasonleonwright|Jasonleonwright]] ([[User talk:Jasonleonwright|talk]]) 16:56, 18 November 2026 (UTC)}}{{Draft topics|north-america|business-and-economics|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Short description|American provider of group legal plans}}
+{{Infobox company
+| name = LegalEASE
+| type = [[Privately held company|Private]]
+| industry = [[Employee benefits]]; group legal plans
+| predecessor = Legal Access Companies
+| founded = {{Start date|1971}} in [[Los Angeles]], California
+| hq_location_city = [[Houston]], Texas
+| hq_location_country = U.S.
+| key_people = Robert L. Heston Jr. (president and CEO)
+| website = {{URL|https://www.legaleaseplan.com}}
+}}
+'''LegalEASE''' is an American company that sells group legal plans, a type of [[Employee benefits|employee benefit]]. It is based in [[Houston]], Texas, and operates through Legal Access Plans, LLC. The business began in 1971 as Legal Access Companies, serving credit union members in the Los Angeles area, and has used the LegalEASE name since 2006. It sells its plans through employers, [[Employee assistance program|employee assistance programs]] (EAPs) and benefits brokers.
+
+== History ==
+
+=== Los Angeles (1971–1986) ===
+According to the company, it started in 1971 as Legal Access Companies, a network of five Los Angeles-area law firms serving members of [[Credit union|credit unions]].<ref name="history3" /> In 1982 it set up a consultation center where attorneys answered members' calls, and hired Robert L. Heston Jr. as the first attorney there. Heston became chief executive in 1984.<ref name="history3" />
+
+The [[Better Business Bureau]] gives January 14, 1986, as the date Legal Access Plans, LLC started in business, and lists The LegalEase Group as another name for it.<ref name="bbb2" />
+
+=== Houston and employer plans (1987–2004) ===
+The company moved its headquarters to Houston in 1987 and afterwards began supplying legal services to EAP providers.<ref name="history2" /><ref name="about" /> In 2000 it began selling through employers, with the Family Legal Protection Plan and the Family Legal Access Plan.<ref name="history2" />
+
+The company says it entered the insured legal plan market in 2003 by buying LegalPlans USA, with Virginia Surety Company underwriting the insured products.<ref name="history" /> In February 2004 ''[[Insurance Journal]]'' reported that Houston-based Legal Access Plans LLC had joined the Consolidated Billing Company network, offering an insured indemnity plan together with access to free and discounted legal services.<ref name="ij20042" />
+
+=== LegalEASE brand (2006–present) ===
+The LegalEASE brand was introduced in 2006, when the company began marketing nationally to employers and brokers.<ref name="history4" /> In May 2012 it formed a partnership with [[Nationwide Mutual Insurance Company]].<ref name="benefitspro2" /><ref name="history4" />
+
+''[[Inc. (magazine)|Inc.]]'' has included the company in its Inc. 5000 list of fast-growing private companies eleven times between 2011 and 2026.<ref name="inc2" /> In May 2025 the company announced an arrangement with Hello Divorce, an online divorce service, for plan members.<ref name="hellodivorce2" />
+== Products and services ==
+LegalEASE plans are offered to employees through their employers. For covered matters a plan pays for the time of an attorney in the company's network; filing fees and court costs are not covered.<ref name="northwestern" />
+
+The company says its network has more than 23,000 attorneys, and elsewhere describes more than 20,500 credentialed attorneys.<ref name="about2" />
+
+== See also ==
+
+* [[Legal expenses insurance]]
+* [[Employee assistance program]]
+* [[Employee benefits]]
+== References ==
+{{Reflist|refs=<ref name="history">{{cite web |title=Our History |url=https://www.legaleaseplan.com/about-us/our-history |website=LegalEASE |access-date=November 18, 2026}}</ref>
+<ref name="about">{{cite web |title=About Us |url=https://www.legaleaseplan.com/about-us |website=LegalEASE |access-date=November 18, 2026}}</ref>
+<ref name="bbb">{{cite web |title=Legal Access Plans, LLC |url=https://www.bbb.org/us/tx/houston/profile/employee-benefit-plan/legal-access-plans-llc-0915-13007479 |publisher=Better Business Bureau |access-date=November 18, 2026}}</ref>
+<ref name="ij2004">{{cite news |title=Legal Access Plans Joins Consolidated Billing Network |url=https://www.insurancejournal.com/news/southcentral/2004/02/12/36752.htm |work=Insurance Journal |date=February 12, 2004 |access-date=November 18, 2026}}</ref>
+<ref name="benefitspro">{{cite news |title=Nationwide partners with LegalEASE |url=https://www.benefitspro.com/2012/05/14/nationwide-partners-with-legalease |work=BenefitsPRO |date=May 14, 2012 |access-date=November 18, 2026}}</ref>
+<ref name="inc">{{cite web |title=LegalEASE |url=https://www.inc.com/profile/legalease |website=Inc. |access-date=November 18, 2026}}</ref>
+<ref name="hellodivorce">{{cite press release |title=LegalEASE Teams Up with Hello Divorce to Provide Innovative Legal Support for Divorce Matters |url=https://www.legaleaseplan.com/post/legalease-teams-up-with-hello-divorce-to-provide-innovative-legal-support-for-divorce-matters |publisher=LegalEASE |date=May 5, 2025 |access-date=November 18, 2026}}</ref>
+<ref name="northwestern">{{cite web |title=LegalEASE FAQs |url=https://hr.northwestern.edu/benefits/discounts-transit/legal-services-benefit/legalease-faqs.html |publisher=Northwestern University Human Resources |access-date=November 18, 2026}}</ref>}}
+
+== External links ==
+
+* {{Official website|https://www.legaleaseplan.com}}

@@ -1,0 +1,70 @@
+{{AfC submission|d|bio|u=JGILStar|ns=118|decliner=Kisseran|declinets=20261022172413|ts=20261022170323}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I am paid to write this and have disclosed this. This is neutral and uses independent and credible sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:JGILStar|JGILStar]] ([[User talk:JGILStar|talk]]) 17:03, 22 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:JGILStar|JGILStar]] ([[User talk:JGILStar|talk]]) 17:01, 22 October 2026 (UTC)}}
+
+----
+
+{{Short description|Andrei Polevoi is a founder of Cayosoft.}}
+{{Draft topics|software|computing|technology}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''Andrei Polevoi''' is a technology executive and software engineer who is the co-founder and chief technology officer of Cayosoft, a software company focused on Microsoft identity infrastructure.<ref name="SPGlobal2024">{{cite report
+ |title=Coverage Initiation: Cayosoft looks to secure Microsoft-centric identity environments, protect against ransomware
+ |publisher=S&P Global Market Intelligence
+ |year=2024
+}}</ref>
+
+==Career==
+
+Polevoi worked at Aelita Software, a company that developed management software for Microsoft infrastructure. He remained with [[Quest Software]] after Quest acquired Aelita in 2004 and left Quest in 2012.<ref name="Ghose2024">{{cite news
+ |last=Ghose
+ |first=Carrie
+ |title=As ransomware made headlines in 2023, sales tripled for Westerville data recovery firm
+ |work=Columbus Inno
+ |publisher=American City Business Journals
+ |date=March 11, 2024
+ |url=https://www.bizjournals.com/columbus/inno/stories/fundings/2024/03/11/cayosoft-expansion-series-a-funding.html
+ |access-date=October 22, 2026
+}}</ref>
+
+Polevoi later joined [[Acronis]], where he worked on software-as-a-service backup and recovery products.<ref name="CayosoftBio">{{cite web
+ |title=Leadership Team
+ |website=Cayosoft
+ |url=https://www.cayosoft.com/about/leadership-team/
+ |access-date=October 22, 2026
+}}</ref>
+
+In 2018, Polevoi joined Robert Bobel at Cayosoft when the business was reincorporated under the Cayosoft name.<ref name="Ghose2024" /> S&P Global Market Intelligence has identified Polevoi as Cayosoft's chief technology officer and as a veteran of Quest Software.<ref name="SPGlobal2024" />
+
+==Cayosoft==
+
+At Cayosoft, Polevoi serves as chief technology officer. The company develops software for the management, monitoring and recovery of Microsoft identity environments.<ref name="SPGlobal2024" />
+
+S&P Global Market Intelligence reported that Cayosoft was incorporated by Quest Software veterans Robert Bobel and Polevoi. The publication traced members of the company's team to Aelita Software, which developed management software for Microsoft technologies including [[Active Directory]], Exchange and SharePoint before its acquisition by Quest.<ref name="SPGlobal2024" />
+
+==See also==
+
+* [[Active Directory]]
+* [[Identity management]]
+* [[Quest Software]]
+* [[Acronis]]
+
+==References==
+
+{{reflist}}
+
+==External links==
+
+* [https://www.cayosoft.com/about/leadership-team/ Andrei Polevoi] at Cayosoft
+
+[[:Category:Living people]]
+[[:Category:Chief technology officers]]
+[[:Category:Software engineers]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

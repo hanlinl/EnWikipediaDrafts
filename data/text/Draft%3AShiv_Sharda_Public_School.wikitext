@@ -1,0 +1,62 @@
+{{AI-generated|date=October 2026}}
+{{AfC submission|d|corp|u=Canbebest|ns=118|decliner=DoubleGrazing|declinets=20261001133304|ts=20261001125733}}<mapframe latitude="19.2219651" longitude="75.7548278" zoom="14" text="Shiv Sharda Public School " width="200" height="100" align="center">{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "Point",
+        "coordinates": [ 75.755225, 19.221775 ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [ 75.770668, 19.215351 ],
+            [ 75.770668, 19.218285 ],
+            [ 75.771768, 19.218285 ],
+            [ 75.771768, 19.215351 ],
+            [ 75.770668, 19.215351 ]
+          ]
+        ]
+      }
+    }
+  ]
+}</mapframe><!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: I actually didn't use AI only for a few sentences, other than that I found some sources through it <!--Comment automatically added by the Submission Wizard--> [[User:Canbebest|Canbebest]] ([[User talk:Canbebest|talk]]) 12:57, 1 October 2026 (UTC)}}
+
+----
+
+{{Short description|English boarding school in Maharashtra, India}}
+{{Draft topics|asia|education}}
+{{AfC topic|geo}}
+[[File:Shiv Sharda Public School.jpg|thumb|Shiv Sharda Public School Main building 1]]
+'''Shiv Sharda Public School''' is an English-medium, day-cum boarding school located in Shivajinagar, Gadhi within Georai taluka of Beed district in Maharashtra.<ref name=":1">{{Cite web |title=Hostel – Shiv Sharda Public School |url=https://shivshardapublicschool.com/hostel/ |access-date=2026-10-01 |website=shivshardapublicschool.com}}</ref> It was established in 2002 (some sources say 2003), the school was founded by Shivajirao Pandit, and was the first English-medium school in the Georai taluka. Currently the trust, managed by Shivajirao's sons Amarsinha and Jaisingh, runs 37 educational institutions across Maha­rashtra with an aggregate enrolment of 16,000 students.<mapframe latitude="19.2219651" longitude="75.7548278" zoom="12" width="400" height="300" text="Location of Shiv Sharda Public School ">
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "Point",
+        "coordinates": [ 75.754158, 19.221846 ]
+      }
+    }
+  ]
+}
+</mapframe>
+
+== Facilities ==
+The School has a 24-7 infirmary, managed by a license-holder staff. The school provides all the basic necessities like first-aid supplies and a dedicated medical room<ref name=":1" />
+
+The school has a central large dining hall for hostel students, while day scholars can also access for a monthly fee of ₹1,000. The dining hall is managed by staff, who cleans the table every day. The facility is under the surveil­lance of Mr. Amol Pandit (Manager of Food and Beverage).<ref name=":1" />
+
+== References ==
+{{reflist}}

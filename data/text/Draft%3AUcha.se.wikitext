@@ -1,0 +1,37 @@
+{{AfC submission|d|ai|u=Nikolik93|ns=118|decliner=MSK|declinets=20261106173011|reason2=corp|ts=20261105124840}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used a combination of Grammarly and Google Translate to translate an English draft that I originally wrote in Bulgarian, based on the existing Bulgarian Wikipedia article -> https://bg.wikipedia.org/wiki/%D0%A3%D1%87%D0%B0.%D1%81%D0%B5</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Nikolik93|Nikolik93]] ([[User talk:Nikolik93|talk]]) 12:48, 5 November 2026 (UTC)}}
+
+----
+
+{{Short description|Bulgarian online educational platform}}
+{{Draft topics|biography|eastern-europe}}
+{{AfC topic|org}}
+
+ {{Infobox website
+| name = Ucha.se
+| native_name = Уча.се
+| website = {{URL|https://ucha.se/}}
+| website_type = Educational platform
+| language = Bulgarian
+| country_of_origin = Bulgaria
+| creator = Darin Madzharov
+}}
+
+'''Ucha.se''' (Bulgarian: '''Уча.се''') is a Bulgarian online educational platform providing video lessons, tests and revision materials for school students. The lessons are organised by subject and follow the Bulgarian school curriculum.<ref name="Todorova2022">{{cite journal |last=Todorova |first=Teodora |title=Online Educational Sites: Between the Educational Mission and the Attention Market |url=https://seminar-bg.eu/spisanie-seminar-bg/special-issue-5/838-online-educational-sites.html |journal=Seminar_BG |date=2022 |access-date=5 November 2026}}</ref>
+
+== History ==
+
+The platform was founded by Darin Madzharov. The idea arose in 2011 while he was studying abroad and helping his younger sister with schoolwork. He began recording video lessons for her and later developed the project into a website. Ucha.se was established as a company in 2012.<ref name="Forbes2022">{{cite news |last=Petrov |first=Hristo |title=Уроци за милиони |trans-title=Lessons for millions |url=https://forbesbulgaria.com/2022/03/14/lessons-for-millions/ |work=Forbes Bulgaria |date=14 March 2022 |language=bg |access-date=5 November 2026}}</ref>
+
+In 2020, Ucha.se launched the international educational platform '''Eduboom'''. By 2022, it operated in Romania, Spain and Italy.<ref name="Forbes2022" />
+
+== Recognition ==
+
+In 2018, Ucha.se won first place in the ''Product Website'' and ''Services Website'' categories of Bulgaria's ''Site of the Year'' competition.<ref>{{cite web |title=Победители в конкурса „Сайт на годината 2018“ |trans-title=Winners of the Site of the Year 2018 competition |url=https://bgweb.bg/blog/Pobediteli-v-konkursa-Sayt-na-godinata-2018/ |website=Site of the Year |date=4 October 2018 |language=bg |access-date=5 November 2026}}</ref>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://ucha.se/ Ucha.se – Official website]

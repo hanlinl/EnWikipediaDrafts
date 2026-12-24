@@ -1,0 +1,96 @@
+{{AfC submission|d|ai|u=Bilgiİzinde|ns=118|decliner=Jishara|declinets=20260930214457|ts=20260930154443}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Hi! Unfortunately, Anadolu is an unreliable source, and the government source is non-independent. That leaves Haberler and Deutsche Welle, and both appear fine, but we generally want three if at all possible.
+
+Furthermore, from your disclosure the AI use doesn't appear to be pursuant to [[WP:NOLLM]] (only minor copyediting that's human-reviewed and source searching that's followed by you checking the sources to confirm both their existence and them supporting what AI claims they support - no actual prose, no major copyedits, etc). As such, I'd ask that you rewrite in your own words - don't forget, Wikipedia is absolutely willing to accept articles that have spelling, grammar, or other similar errors and work on them after approval, while articles that are LLM-generated are entirely non-permitted. [[User:Jishara|Jishara (please ping upon response)]] ([[User talk:Jishara|talk]]) 21:44, 30 September 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Submitting “Fatih Dönmez (prosecutor)” for Articles for Creation review. The draft cites published news coverage and official judicial sources concerning his prosecutorial career and appointments. The initial version was prepared with AI assistance. Please assess its sourcing, notability, neutrality and suitability for publication under Wikipedia’s policies on biographies of living people. I welcome feedback on any revisions required.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Bilgiİzinde|Bilgiİzinde]] ([[User talk:Bilgiİzinde|talk]]) 15:44, 30 September 2026 (UTC)}}
+
+----
+
+{{Short description|Turkish public prosecutor}}
+{{Draft topics|biography|west-asia}}
+{{AfC topic|blp}}
+
+{{Use dmy dates|date=September 2026}}
+{{About|the prosecutor|the politician|Fatih Dönmez}}
+
+{{Infobox officeholder
+| name          = Fatih Dönmez
+| office        = Chief Public Prosecutor of Istanbul
+| term_start    = February 2026
+| predecessor   = [[Akın Gürlek]]
+| office1       = Chief Public Prosecutor of Istanbul Anadolu
+| term_start1   = October 2025
+| term_end1     = February 2026
+| predecessor1  = Zafer Koç
+| successor1    = Mehmet Beşir Güven
+| birth_date    = 1984
+| birth_place   = [[Istanbul]], Turkey
+| alma_mater    = [[Selçuk University]]
+| occupation    = Public prosecutor
+}}
+
+'''Fatih Dönmez''' (born 1984) is a Turkish public prosecutor who has served as the chief public prosecutor of Istanbul since 2026.<ref name="official">{{cite web
+ | title = Cumhuriyet Başsavcısı
+ | trans-title = Chief Public Prosecutor
+ | url = https://istanbul.adalet.gov.tr/cumhuriyet-bassavcisi
+ | website = Istanbul Courthouse
+ | language = tr
+ | access-date = 30 September 2026
+}}</ref><ref name="biography">{{cite news
+ | last = Yeşil
+ | first = Elif
+ | title = İstanbul Cumhuriyet Başsavcısı Fatih Dönmez kimdir, nerelidir?
+ | trans-title = Who is Istanbul Chief Public Prosecutor Fatih Dönmez and where is he from?
+ | url = https://www.haberler.com/haberler/istanbul-cumhuriyet-bassavcisi-fatih-donmez-20250797-haberi/
+ | work = Haberler.com
+ | date = 18 September 2026
+ | language = tr
+ | access-date = 30 September 2026
+}}</ref> He previously served as chief public prosecutor of Istanbul Anadolu from 2025 to 2026.<ref name="aa2025">{{cite news
+ | title = İstanbul'da 3 adliyenin başsavcısı değişti
+ | trans-title = Chief prosecutors replaced at three Istanbul courthouses
+ | url = https://www.aa.com.tr/tr/gundem/istanbulda-3-adliyenin-bassavcisi-degisti/3706718
+ | agency = Anadolu Agency
+ | date = 3 October 2025
+ | language = tr
+ | access-date = 30 September 2026
+}}</ref><ref name="aa2026">{{cite news
+ | title = İstanbul Cumhuriyet Başsavcılığına Fatih Dönmez atandı
+ | trans-title = Fatih Dönmez appointed Istanbul chief public prosecutor
+ | url = https://www.aa.com.tr/tr/gundem/istanbul-cumhuriyet-bassavciligina-fatih-donmez-atandi/3834864
+ | agency = Anadolu Agency
+ | date = 19 February 2026
+ | language = tr
+ | access-date = 30 September 2026
+}}</ref>
+
+== Early life and education ==
+Dönmez was born in [[Istanbul]] in 1984. He graduated from the Faculty of Law at [[Selçuk University]] and later obtained a master's degree in [[European Union law]] from the same university.<ref name="biography" />
+
+== Career ==
+Dönmez began his legal career in [[Ankara]], where he worked from 2008 to 2010. His subsequent postings included [[Erdek]] (2010–2013), [[Silvan, Diyarbakır|Silvan]] (2013–2015) and [[Karasu]] (2015–2016). He served as a public prosecutor in Istanbul from 2016 to 2021 and at Istanbul Anadolu from 2021 to 2023.<ref name="biography" />
+
+He was deputy chief public prosecutor in [[Bakırköy]] from 2023 to 2024 and in Istanbul from 2024 to 2025.<ref name="biography" /> In the latter role, he was responsible for organised crime investigations. According to [[Deutsche Welle]], while serving under [[Akın Gürlek]], he directed operations that led to the detention of Istanbul mayor [[Ekrem İmamoğlu]].<ref name="dw2026">{{cite news
+ | title = Fatih Dönmez: Akın Gürlek yerine atanan İstanbul Başsavcısı
+ | trans-title = Fatih Dönmez: The Istanbul chief prosecutor appointed to replace Akın Gürlek
+ | url = https://amp.dw.com/tr/fatih-d%C3%B6nmez-ak%C4%B1n-g%C3%BCrlek-yerine-atanan-i%CC%87stanbul-ba%C5%9Fsavc%C4%B1s%C4%B1/a-76045753
+ | work = Deutsche Welle
+ | date = 19 February 2026
+ | language = tr
+ | access-date = 30 September 2026
+}}</ref>
+
+On 3 October 2025, the [[Council of Judges and Prosecutors]] appointed Dönmez chief public prosecutor of Istanbul Anadolu, succeeding Zafer Koç.<ref name="aa2025" />
+
+On 19 February 2026, the council appointed him chief public prosecutor of Istanbul following Gürlek's appointment as [[Ministry of Justice (Turkey)|Minister of Justice]]. Mehmet Beşir Güven was appointed to succeed Dönmez at Istanbul Anadolu.<ref name="aa2026" />
+
+== Personal life ==
+Dönmez is married and has three children.<ref name="biography" />
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://istanbul.adalet.gov.tr/cumhuriyet-bassavcisi Official profile] at Istanbul Courthouse {{in lang|tr}}

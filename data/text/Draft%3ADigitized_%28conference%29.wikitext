@@ -1,0 +1,90 @@
+{{AI-generated|date=November 2026}}
+{{AfC submission|d|ai|u=Penlix|ns=118|decliner=Sulfurboy|declinets=20261128201811|ts=20261128160325}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I have used AI tools while preparing this draft in order to improve grammar and fix typos, and, to an extent, correct names and certain citation titles and formatting. However, the content and the sources cited have all been entered and checked for accuracy by myself manually. Of course, I'm open to any changes any reviewer asks for. This is one of my first articles.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Penlix|Penlix]] ([[User talk:Penlix|talk]]) 16:03, 28 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Penlix|Penlix]] ([[User talk:Penlix|talk]]) 15:55, 28 November 2026 (UTC)}}
+
+----
+
+{{Short description|Digital design conference in Athens}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox recurring event
+| name         = Digitized
+| status       = Active
+| genre        = Conference on digital design
+| frequency    = Annual (not held 2020 to 2025)
+| location     = [[Athens]]
+| country      = Greece
+| years_active = 2011 to 2019, 2026
+| inaugurated  = 1 October 2011
+| organiser    = Demetrios Fakinos (+Design), Konstantinos Penlidis (Niceandneat.Digital), Lia Fakinou (Graphopress)<ref name="ntua2026" />
+| website      = {{URL|https://www.digitized.gr}}
+}}
+<!-- Wikidata item: Q142319744. Link this article to it once it is published. -->
+'''Digitized''' is a conference on digital design held in [[Athens]], Greece. First held in 2011, it took place every year until 2019 and returned in December 2026.<ref name="away2012" /><ref name="ntua2026" /> It is organised by the design magazine +Design and the digital studio Niceandneat.Digital.<ref name="about" /><ref name="pathfinder2011" /><ref name="pathfinder2012" /> Each edition has combined a day of talks by Greek and international speakers with workshops.<ref name="skroutz2013" /><ref name="wdl2015" />
+
+== History ==
+The first edition was held on Saturday 1 October 2011 at the new AKTO campus at Pedion tou Areos in Athens. Its speakers included Nassos Kyratzoglou of OgilvyOne Athens, Konstantinos Dimitriadis of Tribal DDB Athens and Haris Hararis of Radial,<ref name="pathfinder2011" /> as well as speakers from Fantasy Interactive and Hi-ReS!.<ref name="pathfinder2012" />
+
+The second edition took place on 15 September 2012 at the [[Onassis Stegi]].<ref name="away2012" /><ref name="pathfinder2012" /><ref name="zeroin2012" /> Speakers came from MediaMonks and North Kingdom, alongside Marios Linakis of Linakis+Associates, Dimitris Papaevangelou of Andefined and Karolos Leontaritis of Mozaik.<ref name="pathfinder2012" /> The edition's opening titles film, by Tony Zagoraios and Stavros Kypraios, was featured by the French technology site ''Journal du Geek''.<ref name="jdg2012" /><ref name="mattrunks2012" />
+
+The third edition, in 2013, ran over two days: three workshops at Vakalo Art & Design College on Friday 20 September, and the talks on the main stage of the Onassis Stegi on Saturday 21 September.<ref name="fullpc2013" /><ref name="news247_2013" /><ref name="archisearch2013" /><ref name="graphicarts2013" /> The programme had six international and five Greek speakers,<ref name="fullpc2013" /> among them Jan Martin of 6Wunderkinder, Sergio del Puerto of Serial Cut, Sarah Cutler of Unit9, Michael Volkart of Hinderling Volkart, Zacharenia Atzitzikaki of Workable and Grigoris Papadopoulos of Mindworks;<ref name="news247_2013" /><ref name="graphicarts2013" /> the workshops covered Facebook app design and WordPress themes, and the Greek startups BugSense, Pinnatta and Taxibeat were also present.<ref name="news247_2013" /><ref name="graphicarts2013" /> A recap by the engineering team of the Greek company [[Skroutz]] described it as the largest annual digital design conference in Athens and also summarised talks by Andrew Spooner of [[Microsoft]], Filip Williamsson of [[R/GA]] and Robert Bader of Unit9.<ref name="skroutz2013" />
+
+The fourth edition, in September 2014, held its workshops at Vakalo Art & Design College and its talks at the Onassis Stegi.<ref name="away2014a" /> Speakers included the studios HelloHikimori and Eden Spiekermann, and Vitaly Friedman of ''[[Smashing Magazine]]'', who also ran a workshop on responsive design.<ref name="naftemporiki2014" /> Away.gr's report on the conference day covered ten talks, including those by Friedman and by Rick Barraza of Microsoft;<ref name="away2014b" /> Barraza was also interviewed by Pestaola on the occasion.<ref name="pestaola2014" /> The fifth edition, in September 2015, included workshops on responsive typography, user experience design and creative coding, with keynotes from Unit9 and Stinkdigital.<ref name="wdl2015" />
+
+The sixth edition took place on 23 and 24 September 2016, with workshops at Vakalo and talks at the Onassis Stegi.<ref name="neolaia2016" /> Its speakers included Jane Austin, Yifei Chai of UNIT9<ref name="mozaik2016" /> and Vasilis Dimos of Skroutz.<ref name="neolaia2016dimos" /> The seventh edition, in September 2017, again held workshops at Vakalo and talks at the Onassis Stegi.<ref name="edee2017" /><ref name="protothema2017" />
+
+The eighth edition, from 23 to 25 November 2018, was the first held in November;<ref name="neolaia2018" /><ref name="dig2018" /> Rania Svoronou was among its speakers.<ref name="neolaia2018svoronou" /> The ninth, from 8 to 10 November 2019, held the conference day at the Pierce Theatre of the [[American College of Greece]], a meetup at Found.ation and workshops at Alba College.<ref name="neolaia2019" /> It included the first Digitized workshop for teenagers, on design thinking.<ref name="archisearch2019" />
+
+No edition was held from 2020 to 2025; the conference returned in December 2026.<ref name="ntua2026" />
+
+== Organisation ==
+The 2011 and 2012 editions were organised by the design magazine +design and niceandneat.gr.<ref name="pathfinder2011" /><ref name="pathfinder2012" /> +Design is a quarterly magazine founded in 1998; in 2012 Konstantinos Penlidis of niceandneat.gr was named as co-organiser,<ref name="zeroin2012" /> and the 2013 edition was organised by +Design and Penlidis.<ref name="graphicarts2013" /> As of 2026 the conference is organised by Demetrios Fakinos of +Design, Konstantinos Penlidis of Niceandneat.Digital and Lia Fakinou of Graphopress.<ref name="ntua2026" />
+
+== References ==
+{{reflist|refs=
+<ref name="away2012">{{cite web |url=http://away.gr/2012/07/09/digitized-2012/ |title=Digitized 2012: Το digital design της νέας εποχής |last=Kalogeropoulos |first=Dimitris |website=Away.gr |date=2012-07-09 |language=el |access-date=2026-11-28}}</ref>
+<ref name="ntua2026">{{cite web |url=https://career-net.ntua.gr/digitized26-synedrio-digital-design-workshops-draseis-gia-foitites-9-12-dekemvriou-2026/ |title=Digitized'26: Συνέδριο Digital Design, Workshops & Δράσεις για Φοιτητές, 9-12 Δεκεμβρίου 2026 |website=Γραφείο Διασύνδεσης ΕΜΠ |date=2026-11-18 |language=el |access-date=2026-11-28}}</ref>
+<ref name="about">{{cite web |url=https://www.digitized.gr/about/ |title=About |website=Digitized |access-date=2026-11-28}}</ref>
+<ref name="pathfinder2011">{{cite web |url=http://news.pathfinder.gr/periscopio/digitized2011.html |title=Digitized Athens 2011: Ένα event για την ψηφιακή δημιουργία |author=Χάρης Τζαννής |website=Pathfinder |date=2011-10-04 |language=el |archive-url=https://web.archive.org/web/20120107023623/http://news.pathfinder.gr/periscopio/digitized2011.html |archive-date=2012-01-07 |url-status=dead |access-date=2026-11-28}}</ref>
+<ref name="skroutz2013">{{cite web |url=https://engineering.skroutz.gr/blog/digitized-2013-it-was-double-rainbow-awesome/ |title=Digitized 2013 - It Was... Double Rainbow Awesome! |last=Pontiki |first=Grigoria |website=Skroutz Engineering |date=2013-09-21 |language=el |access-date=2026-11-28}}</ref>
+<ref name="wdl2015">{{cite web |url=https://webdesignledger.com/digitized-greece-2015/ |title=Digitized Design Conference 2015 in Athens, Greece |last=Rocheleau |first=Jake |website=Web Design Ledger |date=2015-09-18 |access-date=2026-11-28}}</ref>
+<ref name="pathfinder2012">{{cite web |url=http://news.pathfinder.gr/periscopio/digitized-2012.html |title=Digitized2012: Εκεί που γνωρίζουν καλά τι σημαίνει ψηφιακή εποχή! |website=Pathfinder |date=2012-09-19 |language=el |archive-url=https://web.archive.org/web/20121225102709/http://news.pathfinder.gr/periscopio/digitized-2012.html |archive-date=2012-12-25 |url-status=dead |access-date=2026-11-28}}</ref>
+<ref name="zeroin2012">{{cite web |url=http://www.zeroin.gr/editorials/2012/09/digitized-2012/ |title=Digitized 2012 |author=Marilena |website=zeroin.gr |date=2012-09-04 |language=el |archive-url=https://web.archive.org/web/20121009114659/http://www.zeroin.gr/editorials/2012/09/digitized-2012/ |archive-date=2012-10-09 |url-status=dead |access-date=2026-11-28}}</ref>
+<ref name="jdg2012">{{cite web |url=https://www.journaldugeek.com/2012/09/18/festival-digitized-2012-spot-ouverture/ |title=Festival Digitized 2012 : le spot d'ouverture |author=Auré |website=Journal du Geek |date=2012-09-18 |language=fr |access-date=2026-11-28}}</ref>
+<ref name="mattrunks2012">{{cite web |url=https://mattrunks.com/index.php/en/blog/motion/opening-digitized-2012 |title=Opening titles for Digitized 2012 |last=Peresini |first=Mattias |website=Mattrunks |date=2012-09-18 |access-date=2026-11-28}}</ref>
+<ref name="fullpc2013">{{cite web |url=http://fullpc.gr/news/events/ti-idame-sto-digitized-2013-digital-design-conference-videos |title=Τι είδαμε στο Digitized 2013 - Digital Design Conference &#91;VIDEOS&#93; |author=Βασίλης Ορφανίδης |website=fullpc.gr |date=2013 |language=el |archive-url=https://web.archive.org/web/20140331183955/http://fullpc.gr/news/events/ti-idame-sto-digitized-2013-digital-design-conference-videos |archive-date=2014-03-31 |url-status=dead |access-date=2026-11-28}}</ref>
+<ref name="news247_2013">{{cite web |url=http://news247.gr/eidiseis/texnologia/pshfiakh_dhmioyrgia_kai_kainotomia_to_digitized_einai_edw_gia_trith_xronia.2385302.html |title=Ψηφιακή δημιουργία και καινοτομία: Το Digitized είναι εδώ για τρίτη χρονιά |author=Χρήστος Δεμέτης |website=News247 |date=2013-08-31 |language=el |archive-url=https://web.archive.org/web/20140217152016/http://news247.gr/eidiseis/texnologia/pshfiakh_dhmioyrgia_kai_kainotomia_to_digitized_einai_edw_gia_trith_xronia.2385302.html |archive-date=2014-02-17 |url-status=dead |access-date=2026-11-28}}</ref>
+<ref name="archisearch2013">{{cite web |url=https://www.archisearch.gr/videos/digitized-digital-design-conference-20-amp-21-september-2013/ |title=Digitized: Digital Design Conference 20 & 21 September 2013 |website=Archisearch |date=2013-09-17 |access-date=2026-11-28}}</ref>
+<ref name="graphicarts2013">{{cite web |url=http://graphicarts.gr/portal/showitem.php?artlid=6379 |title=Με μεγάλη επιτυχία ολοκληρώθηκε το Digitized 2013 |website=GraphicArts.gr |date=2013-09-24 |language=el |archive-url=https://web.archive.org/web/20150322135103/http://graphicarts.gr/portal/showitem.php?artlid=6379 |archive-date=2015-03-22 |url-status=dead |access-date=2026-11-28}}</ref>
+<ref name="away2014a">{{cite web |url=http://www.away.gr/2014/09/10/digitized-2014-lineup/ |title=Ανακοινώθηκε το πλήρες line-up του Digitized 2014 |last=Tasioulis |first=Charis |website=Away.gr |date=2014-09-10 |language=el |access-date=2026-11-28}}</ref>
+<ref name="naftemporiki2014">{{cite web |url=http://www.naftemporiki.gr/story/859591/digitized-diorganosi-gia-ti-dimiourgikotita-sta-psifiaka-mesa |title=Digitized: Διοργάνωση για τη δημιουργικότητα στα ψηφιακά μέσα |website=Naftemporiki |date=2014-09-23 |language=el |archive-url=https://web.archive.org/web/20151031085553/http://www.naftemporiki.gr/story/859591/digitized-diorganosi-gia-ti-dimiourgikotita-sta-psifiaka-mesa |archive-date=2015-10-31 |url-status=dead |access-date=2026-11-28}}</ref>
+<ref name="away2014b">{{cite web |url=http://www.away.gr/2014/10/01/digitized-2014-impressions/ |title=Το Digitized 2014 μέσα από τα μάτια μιας... άσχετης |last=Cohen |first=Claire |website=Away.gr |date=2014-10-01 |language=el |access-date=2026-11-28}}</ref>
+<ref name="pestaola2014">{{cite web |url=https://services.naftemporiki.gr/story/870775/sunenteuksi-tou-rick-barraza-sto-pestaola |title=Συνέντευξη του Rick Barraza στο Pestaola |website=Naftemporiki |date=2014-10-21 |language=el |access-date=2026-11-28}}</ref>
+<ref name="neolaia2016">{{cite web |url=https://www.neolaia.gr/2016/09/06/to-megalitero-sunedrio-digital-design-ginetai-to-septemvrio/ |title=Το μεγαλύτερο συνέδριο Digital Design γίνεται το Σεπτέμβριο στην Αθήνα! #Digitized16 |website=neolaia.gr |date=2016-09-06 |language=el |access-date=2026-11-28}}</ref>
+<ref name="mozaik2016">{{cite web |url=https://www.mozaik.com/blog/mozaik-digitized-athens-2016/ |title=Mozaik at Digitized Athens 2016 |website=Mozaik |date=2016-09-26 |access-date=2026-11-28}}</ref>
+<ref name="neolaia2016dimos">{{cite web |url=https://www.neolaia.gr/2016/09/16/vasilis-dimos-skroutz-digitized16/ |title=Ο Βασίλης Δήμος, CTO & co-founder του Skroutz μιλάει στο neolaia.gr #digitized16 |website=neolaia.gr |date=2016-09-16 |language=el |access-date=2026-11-28}}</ref>
+<ref name="edee2017">{{cite web |url=https://www.edee.gr/deltia-tupou/digitized-2017/ |title=Digitized 2017 |website=ΕΔΕΕ |date=2017-07-10 |language=el |access-date=2026-11-28}}</ref>
+<ref name="protothema2017">{{cite web |url=http://www.protothema.gr/city-stories/article/702677/epaggelma-digital-product-designer/ |title=Επάγγελμα, digital product designer |last=Kastrinakis |first=Stefanos |website=Πρώτο Θέμα |date=2017-08-04 |language=el |access-date=2026-11-28}}</ref>
+<ref name="neolaia2018">{{cite web |url=https://www.neolaia.gr/2018/10/31/to-megalutero-sunedrio-digital-design-epistrefei-digitized18/ |title=Το μεγαλύτερο συνέδριο Digital Design επιστρέφει... #Digitized18 |website=neolaia.gr |date=2018-10-31 |language=el |access-date=2026-11-28}}</ref>
+<ref name="dig2018">{{cite web |url=https://www.digitized.gr/2018/ |title=Digitized 2018 |website=Digitized |access-date=2026-11-28}}</ref>
+<ref name="neolaia2018svoronou">{{cite web |url=https://www.neolaia.gr/2018/11/12/rania-svoronou-apanta-stis-erotiseis-toy-neolaia/ |title=Η Ράνια Σβορώνου απαντά στις ερωτήσεις του neolaia.gr! #Digitized18 |website=neolaia.gr |date=2018-11-12 |language=el |access-date=2026-11-28}}</ref>
+<ref name="neolaia2019">{{cite web |url=https://www.neolaia.gr/2019/09/27/digitized19-apo-tis-8-mexri-tis-10-noemvriou/ |title=Digitized19: Το ετήσιο ραντεβού ψηφιακού σχεδιασμού και δημιουργικότητας επιστρέφει από 8 μέχρι 10 Νοεμβρίου |website=neolaia.gr |date=2019-09-27 |language=el |access-date=2026-11-28}}</ref>
+<ref name="archisearch2019">{{cite web |url=https://www.archisearch.gr/press/digitized19-november-8-10-athens/ |title=Digitized19, November 8-10, Athens |website=Archisearch |date=2019-09-21 |access-date=2026-11-28}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://www.digitized.gr}}
+
+{{Draft categories|
+[[Category:Annual events in Greece]]
+[[Category:Culture in Athens]]
+[[Category:Design events]]
+[[Category:Technology conferences]]
+[[Category:Web design]]
+[[Category:Recurring events established in 2011]]
+[[Category:2011 establishments in Greece]]
+}}

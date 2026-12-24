@@ -1,0 +1,228 @@
+{{AfC submission|d|corp|u=~2026-54759-65|ns=118|decliner=S0091|declinets=20261025140002|reason2=ai|ts=20261021155004}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=~2026-54759-65|ns=118|decliner=Equivalent-Text2598|declinets=20261020233201|small=yes|ts=20261020213740}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=~2026-54759-65|ns=118|decliner=MSK|declinets=20261020212045|small=yes|ts=20261019223955}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=~2026-54475-73|ns=118|reviewer=Norellia.sh|reviewts=20261012023101|decliner=Norellia.sh|declinets=20261012025757|small=yes|ts=20261011212750}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I don't have the transcripts - they were done in a temporary session to avoid any interference from my memory/styling that I use personally.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-54759-65|~2026-54759-65]] ([[User talk:~2026-54759-65|talk]]) 15:50, 21 October 2026 (UTC)}}
+
+{{AfC comment|1=AI cannot be used except for basic copyediting. As stated before, please provide a transcript to prove this. AI checkers seem to show that it is AI [https://app.gptzero.me/documents/a5b45964-71a8-46d8-b82c-035f75238b79/share], and it does have some AI writing style.
+
+Of course, there is a margin for error, so please provide transcripts to prove this is not AI-generated. [[User:Equivalent-Text2598|Equivalent-Text2598]] ([[User talk:Equivalent-Text2598|talk]]) 23:32, 20 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Folks - this keeps getting declined. It's written by hand by there's a few sections that I asked ChatGPT to refine and polish from a flow sense.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-54759-65|~2026-54759-65]] ([[User talk:~2026-54759-65|talk]]) 21:37, 20 October 2026 (UTC)}}
+
+{{AfC comment|1=No indication of meeting [[WP:NCORP|Wikipedia's inclusion criteria]]. Media reports of the organization's research findings are not coverage of the organization itself. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 03:06, 12 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I did not</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-54475-73|~2026-54475-73]] ([[User talk:~2026-54475-73|talk]]) 21:27, 11 October 2026 (UTC)}}
+
+----
+
+{{Short description|Cybersecurity company}}
+{{Draft topics|internet-culture|software|computing|technology}}
+{{AfC topic|org}}
+
+{{Use American English|date=October 2026}}
+{{Use mdy dates|date=October 2026}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox company
+| name = Have I Been Squatted
+| logo = 
+| type = [[Privately held company|Privately held]]
+| industry = [[Cybersecurity]]
+| founded = 2024
+| founders = * Juxhin Dyrmishi Brigjaj
+* Ian Muscat
+* Charlie Kelly
+| products = Domain intelligence and threat intelligence platform
+| website = {{URL|https://haveibeensquatted.com}}
+}}
+
+'''Have I Been Squatted Inc.''' is a privately held [[cybersecurity]] company that works on domain intelligence. It builds a platform for finding [[typosquatting|typosquatted]] and lookalike domains, along with the websites and infrastructure tied to them, that may be used for [[phishing]], brand impersonation, or other abuse. According to the company's documentation, its monitoring draws on domain permutations, [[Domain Name System]] (DNS) data, [[Certificate Transparency]] logs, registration data, website analysis, and passive infrastructure telemetry.<ref name="hibs-docs">{{cite web
+ |title=Getting started with Have I Been Squatted
+ |url=https://docs.haveibeensquatted.com/guides/quickstart/
+ |website=Have I Been Squatted Documentation
+ |access-date=October 11, 2026
+}}</ref>
+
+The service started in 2022 as a public tool for spotting typosquatted domains. The company that now runs it, Have I Been Squatted Inc., was founded in 2024.<ref name="hibs-about">{{cite web
+ |title=About
+ |url=https://haveibeensquatted.com/about
+ |website=Have I Been Squatted
+ |access-date=October 11, 2026
+}}</ref><ref name="linkedin">{{cite web
+ |title=Have I Been Squatted
+ |url=https://www.linkedin.com/company/haveibeensquatted/
+ |website=LinkedIn
+ |access-date=October 11, 2026
+}}</ref>
+
+The company also publishes research on phishing, malicious infrastructure, malware delivery, and domain-name security. Its work has been covered by ''[[BBC News]]'', ''[[The Register]]'', Recorded Future News, ''BleepingComputer'', and ''FreightWaves''.<ref name="therecord">{{cite news
+ |last=Reddick
+ |first=James
+ |title=Phishing operation with links to Russia, Armenia compromised Western cargo companies, researchers find
+ |url=https://therecord.media/phishing-operation-russia-armenia-targeting-us-european-cargo
+ |work=Recorded Future News
+ |date=February 24, 2026
+ |access-date=October 11, 2026
+}}</ref><ref name="register-idn">{{cite news
+ |last=Jones
+ |first=Connor
+ |title=Two characters open up a world of typosquatting opportunities in Chromium browsers
+ |url=https://www.theregister.com/security/2026/10/10/two-characters-open-up-a-world-of-typosquatting-opportunities-in-chromium-browsers/5302383
+ |work=The Register
+ |date=October 10, 2026
+ |access-date=October 11, 2026
+}}</ref><ref name="bbc-recruitment" /><ref name="bleepingcomputer" /><ref name="freightwaves" />
+
+== History ==
+
+Have I Been Squatted began in 2022 as an experimental tool for finding possible typosquats. Users entered a domain name and the tool generated variations of it, showing registrations that could be used to impersonate the original organization. The company says the project was first released after an experiment was shared on [[Hacker News]], and that it grew as security practitioners started using it.<ref name="hibs-about" /> Part of the tool was built on twistrs, an open-source [[Rust (programming language)|Rust]] library for generating domain-name permutations that the company still maintains on [[GitHub]].<ref name="github">{{cite web
+ |title=Have I Been Squatted
+ |url=https://github.com/haveibeensquatted
+ |website=GitHub
+ |access-date=October 11, 2026
+}}</ref>
+
+Have I Been Squatted Inc. was founded in 2024 to develop and run the service on a commercial basis.<ref name="hibs-about" /><ref name="terms">{{cite web
+ |title=Terms of Service
+ |url=https://haveibeensquatted.com/about/terms
+ |website=Have I Been Squatted
+ |access-date=October 11, 2026
+}}</ref>
+
+The commercial service moved beyond one-off typosquatting searches to continuous monitoring and investigation of external infrastructure, and later added tools for investigations, alerts, and domain takedowns.<ref name="hibs-docs" />
+
+== Platform ==
+
+The platform looks for internet infrastructure that may be impersonating an organization, its domains, or its brands. Customers add domains for monitoring, and the platform regularly generates permutations of them and checks for related registrations and infrastructure. It adds context to what it finds using DNS records, HTTP responses, [[WHOIS]] and [[Registration Data Access Protocol|RDAP]] registration data, Certificate Transparency observations, screenshots, classification data, and passive infrastructure telemetry.<ref name="hibs-docs" />
+
+Monitoring is not limited to typos of a protected domain. The platform also surfaces domains found through Certificate Transparency, passive DNS, and other infrastructure signals.<ref name="hibs-docs" />
+
+Separately from monitoring, the platform includes tools for investigating individual domains and larger datasets. Infrastructure it identifies can be classified, investigated, and linked to alerts or response work. The company later added workflows for submitting domain takedown requests and tracking their progress.<ref name="hibs-docs" />
+
+== Threat intelligence research ==
+
+=== Diesel Vortex ===
+
+In February 2026, Have I Been Squatted and the threat intelligence group Ctrl-Alt-Intel published an investigation into a cybercrime operation they called '''Diesel Vortex'''. The group went after freight and logistics companies in the United States and Europe, using phishing sites built to take over accounts on load boards, fleet-management systems, fuel-card services, and other logistics platforms.<ref name="therecord" /><ref name="freightwaves">{{cite news
+ |last=Mahoney
+ |first=Noi
+ |title=Russian cybercrime ring targeted freight firms in US, Europe, report says
+ |url=https://www.freightwaves.com/news/russian-cybercrime-ring-targeted-freight-firms-in-us-europe-report-says
+ |work=FreightWaves
+ |date=February 27, 2026
+ |access-date=October 11, 2026
+}}</ref>
+
+According to Recorded Future News, Have I Been Squatted researchers found an exposed <code>.git</code> directory belonging to the operation. It held source code and the group's communications, which showed how the campaign was organized and indicated that the group was building a [[phishing as a service|phishing-as-a-service]] platform to support a wider criminal operation.<ref name="therecord" />
+
+''FreightWaves'' reported that the campaign had compromised 1,649 unique credentials, drawn from 3,474 stolen login pairs. The investigation also identified 52 deployed phishing domains, more than 75,000 targeted contact email addresses, and 35 confirmed attempts at fraud using Electronic Funds Source checks.<ref name="freightwaves" />
+
+The exposed material pointed to an organized operation, with separate roles and infrastructure for stealing credentials, communicating with logistics staff, and managing victim sessions. Recorded Future News reported that the compromised accounts could be used for freight diversion, double brokering, and check fraud.<ref name="therecord" />
+
+Have I Been Squatted and Ctrl-Alt-Intel worked with technology and security companies to disrupt the campaign's infrastructure. Recorded Future News named Google Threat Intelligence Group (GTIG), [[Cloudflare]], [[GitLab]], IPinfo, and [[Ping Identity]] among those involved.<ref name="therecord" />
+
+In April 2026, ''BleepingComputer'' referred to the Diesel Vortex investigation in its report on an [[Federal Bureau of Investigation|FBI]] warning about a sharp rise in cyber-enabled cargo theft. It cited Have I Been Squatted's finding that the group had used dozens of phishing domains against freight and logistics operators since 2025.<ref name="bleepingcomputer">{{cite news
+ |last=Gatlan
+ |first=Sergiu
+ |title=FBI links cybercriminals to sharp surge in cargo theft attacks
+ |url=https://www.bleepingcomputer.com/news/security/fbi-links-cybercriminals-to-sharp-surge-in-cargo-theft-attacks/
+ |work=BleepingComputer
+ |date=April 30, 2026
+ |access-date=October 11, 2026
+}}</ref>
+
+=== Recruitment malware campaigns ===
+
+In August 2026, Have I Been Squatted published a technical analysis of a malware campaign that used a fake hiring process to target a job seeker in the [[Web3]] sector. The attackers approached the victim on [[LinkedIn]], ran what looked like a normal interview process using [[Calendly]] and Google-hosted services, and then sent technical assessment material that was malicious.<ref name="clickonce">{{cite web
+ |last1=Coller
+ |first1=Cameron
+ |last2=Folland
+ |first2=Ben
+ |title=From fake interview to signed ClickOnce: inside a three-payload Windows chain
+ |url=https://haveibeensquatted.com/blog/from-fake-interview-to-signed-clickonce-three-payload-windows-chain
+ |website=Have I Been Squatted
+ |date=August 13, 2026
+ |access-date=October 11, 2026
+}}</ref>
+
+On Windows, the attack used a digitally signed [[ClickOnce]] application. Installing it eventually delivered three payloads: a version of NeedleStealer, a separate information stealer written in Rust, and a custom [[Go (programming language)|Go]] remote-access trojan with remote shell access, file management, proxying, keylogging, and hidden virtual network computing.<ref name="clickonce" />
+
+The same infrastructure could also serve a [[macOS]] delivery chain that ended in Odyssey Stealer. The researchers said the mix of legitimate online platforms, signed software, and targeted social engineering made the fake recruitment process far more convincing than ordinary phishing.<ref name="clickonce" />
+
+In September 2026, ''BBC News'' cited analysis by Have I Been Squatted in a report on fake recruitment scams. The report followed a victim who was approached on LinkedIn and lost about £18,000 in cryptocurrency after installing malicious software during what seemed to be a real hiring process. It highlighted the attackers' use of genuine Google services and digitally signed software.<ref name="bbc-recruitment">{{cite news
+ |title=I lost my savings after a job interview scam
+ |url=https://www.bbc.co.uk/news/articles/crk3xd8j3k5o
+ |work=BBC News
+ |date=September 4, 2026
+ |access-date=October 11, 2026
+}}</ref>
+
+=== Internationalized domain name and Chromium research ===
+
+In October 2026, Have I Been Squatted published research on how [[Chromium (web browser)|Chromium]]-based browsers handle [[internationalized domain name]]s (IDNs). They tested whether deceptive lookalike domains could get past Chromium's protections and be shown to users in Unicode, rather than in their [[Punycode]] form, which is easier to recognize as suspicious.<ref name="hibs-idn">{{cite web
+ |last1=Muscat
+ |first1=Ian
+ |last2=Briffa
+ |first2=Leanne
+ |title=Turning IDN edge cases into typosquats
+ |url=https://haveibeensquatted.com/blog/turning-idn-edge-cases-into-typosquats
+ |website=Have I Been Squatted
+ |date=October 3, 2026
+ |access-date=October 11, 2026
+}}</ref>
+
+The researchers found edge cases involving two characters: the Cyrillic letter '''ө''', used in languages such as Kazakh and Mongolian, and the Latin letter '''ƙ''', used in languages such as Hausa. Using these characters, they built lookalikes of well-known domains that passed Chromium's display checks.<ref name="hibs-idn" /><ref name="register-idn" />
+
+Have I Been Squatted registered 20 proof-of-concept lookalike domains for the research, including ones resembling Apple, SpaceX, Okta, and Nike. ''The Register'' covered the findings on October 10, 2026, explaining how the two characters could get around Chromium's checks for suspicious internationalized domains.<ref name="register-idn" />
+
+Chromium runs several checks before deciding whether to show an internationalized domain in Unicode. One set looks for characters and scripts often used for impersonation. Another reduces each domain to a simplified comparison string, called a ''skeleton'', and compares it against a built-in list of popular domains.<ref name="register-idn" />
+
+The research found that Cyrillic ө was missing from Chromium's whole-script lookalike list, so adding it to an otherwise confusable Cyrillic domain could stop that check from triggering. The Latin ƙ caused a related problem at the skeleton stage. Its hook was kept as a combining mark, so the skeleton never exactly matched the ASCII domain it imitated.<ref name="register-idn" /><ref name="hibs-idn" />
+
+The researchers also looked at Chromium's Safety Tips, which warn users when they navigate to a site by comparing it, exactly and approximately, against well-known sites and sites the user visits often. They found cases where a lookalike differed enough from the comparison skeleton to avoid a warning, as well as limitations affecting domains with fewer than five characters before the [[top-level domain]].<ref name="register-idn" /><ref name="hibs-idn" />
+
+As part of the work, the company analyzed the [[.com]] zone for internationalized domains and found about 162,000 pairs in which an IDN resembled an ASCII .com domain. The researchers noted that this did not mean 162,000 malicious typosquats, since such pairs can include legitimate multilingual domains and defensive registrations.<ref name="hibs-idn" />
+
+The research also compared email clients. [[Gmail]] showed the tested internationalized sender domains in Unicode, while [[Outlook on the web|Outlook Web]] showed the same domains as Punycode A-labels. ''The Register'' noted that the two services had made different trade-offs in how they present internationalized email domains to users.<ref name="register-idn" />
+
+== Public and open-source tools ==
+
+Alongside its commercial service, Have I Been Squatted releases free and open-source security tools.
+
+'''twistrs''' is a Rust library for generating and enumerating domain-name permutations. It is released under the [[MIT License]], hosted in the company's public GitHub organization, and was one of the building blocks of the original typosquatting service.<ref name="github" />
+
+In December 2025, the company launched '''certgrep''', a free search service for Certificate Transparency data. It lets users search certificate records with regular expressions, wildcards, and substring queries. The company built it after using similar functionality internally to find domains that matched suspicious patterns.<ref name="certgrep">{{cite web
+ |title=Announcing certgrep
+ |url=https://haveibeensquatted.com/blog/announcing-certgrep
+ |website=Have I Been Squatted
+ |date=December 24, 2025
+ |access-date=October 11, 2026
+}}</ref>
+
+The company also maintains an open-source [[Python (programming language)|Python]] software development kit for its application programming interface (API). It gives programmatic access to features including domain-squatting analysis, domain investigation, and Certificate Transparency search.<ref name="python-sdk">{{cite web
+ |title=haveibeensquatted-python
+ |url=https://github.com/haveibeensquatted/haveibeensquatted-python
+ |website=GitHub
+ |access-date=October 11, 2026
+}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+
+{{reflist}}
+
+== External links ==
+
+* {{Official website|https://haveibeensquatted.com}}
+* [https://github.com/haveibeensquatted Have I Been Squatted on GitHub]
+<!--
+Potential categories if/when accepted. These should be checked against
+existing Wikipedia category conventions before adding.
+
+[[:Category:Cybersecurity companies]]
+[[:Category:Computer security companies]]
+[[:Category:Companies established in 2024]]
+-->

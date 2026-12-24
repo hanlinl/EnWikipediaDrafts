@@ -1,0 +1,85 @@
+{{AfC submission|d|ai|u=ResearchContributor294|ns=118|decliner=Taking Out The Trash|declinets=20261204220823|ts=20261204220529}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Please take a moment to read [[WP:BOSS]], and then show it to your boss. &#x2011;&#x2011;[[User:gurkubondinn|gurkubondinn]] ([[User talk:gurkubondinn|talk]]) 23:16, 4 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used an AI assistant to help organize and summarize publicly available sources. All content was reviewed and edited by me before submission.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:ResearchContributor294|ResearchContributor294]] ([[User talk:ResearchContributor294|talk]]) 22:05, 4 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:ResearchContributor294|ResearchContributor294]] ([[User talk:ResearchContributor294|talk]]) 21:59, 4 December 2026 (UTC)}}
+
+----
+{{AI-generated|reason=[[Special:Diff/1389643076]]|date=December 2026}}
+
+{{Short description|Artificial intelligence company}}
+{{Draft topics|business-and-economics|technology}}
+{{AfC topic|other}}
+
+= Simile =
+'''Simile''' is an American artificial intelligence company that develops models designed to simulate human behavior for research and decision-making applications. The company was founded by Joon Sung Park, Michael Bernstein, Percy Liang, and Lainie Yallen. Its technology is intended to help organizations evaluate products, services, marketing campaigns, and other business decisions by generating responses from simulated individuals and populations. <nowiki>[https://ww...nding.html]</nowiki>, <nowiki>[https://ww...h-4f818890]</nowiki>, <nowiki>[https://te...-series-a/]</nowiki>
+
+== History ==
+Simile emerged from research conducted at Stanford University concerning generative agents and the simulation of human behavior. Co-founder Joon Sung Park previously researched AI agents capable of simulating individual and social behavior, including work on the 2023 paper Generative Agents: Interactive Simulacra of Human Behavior. <nowiki>[https://ar...2304.03442]</nowiki>, <nowiki>[https://ha...e-behavior]</nowiki>
+
+The company publicly emerged in 2026 and focused on developing AI systems designed to model the likely behavior and preferences of individuals and groups. According to independent reporting, the company sought to apply advances in large language models and behavioral research to commercial decision-making. <nowiki>[https://ww...nding.html]</nowiki>, <nowiki>[https://ww...h-4f818890]</nowiki>
+
+== Technology ==
+Simile develops AI models intended to simulate how people might respond to products, policies, communications, and other scenarios. The company's approach combines information obtained through interviews, surveys, and other data sources to create models representing individual users or broader populations. <nowiki>[https://ww...nding.html]</nowiki>, <nowiki>[https://ww...h-4f818890]</nowiki>
+
+The company has stated that these simulations are intended to supplement, rather than replace, traditional forms of market research and customer analysis. Simile's technology has been used in applications including product testing, customer experience evaluation, and marketing research. <nowiki>[https://ww...nding.html]</nowiki>, <nowiki>[https://ww...h-4f818890]</nowiki>, <nowiki>[https://ww...in-2026-10]</nowiki>
+
+== Business ==
+Simile's reported customers have included CVS Health, Deloitte, and Wealthfront. Independent reporting has described organizations using the company's technology to evaluate customer experiences, investigate consumer behavior, and test potential business decisions. <nowiki>[https://ww...nding.html]</nowiki>, <nowiki>[https://ww...h-4f818890]</nowiki>, <nowiki>[https://te...-series-a/]</nowiki>
+
+In 2026, Gallup announced a research partnership with Simile to evaluate the use of AI-generated simulated responses in survey research. Gallup stated that further study would be necessary before such methods could be considered a substitute for traditional survey practices. <nowiki>[https://ne...onses.aspx]</nowiki>
+
+== Funding ==
+In February 2026, Simile announced a $100 million Series A funding round led by Index Ventures. <nowiki>[https://ww...h-4f818890]</nowiki>
+
+In July 2026, the company announced a $200 million Series B funding round led by Greenoaks at a reported valuation of approximately $2 billion. Investors participating in the round included Index Ventures, Hanabi, Bain Capital Ventures, A*, Factory, Definition, and CVS Health Ventures. <nowiki>[https://te...-series-a/]</nowiki>, <nowiki>[https://ww...nding.html]</nowiki>
+
+== Reception ==
+Coverage of Simile has focused on both the potential and limitations of AI-generated simulations of human behavior. The Wall Street Journal discussed the company's technology in the context of market research and examined questions regarding the reliability of simulated responses compared with traditional human research methods. <nowiki>[https://ww...h-4f818890]</nowiki>
+
+The New York Times and TechCrunch described Simile as part of a growing market focused on AI-generated representations of consumers and human populations. Coverage has highlighted both the commercial interest in such systems and debate regarding the extent to which human behavior can be accurately modeled. <nowiki>[https://ww...nding.html]</nowiki>, <nowiki>[https://te...-series-a/]</nowiki>
+
+== See also ==
+
+* Generative artificial intelligence
+* Agent-based modeling
+* Generative Agents: Interactive Simulacra of Human Behavior <nowiki>[https://ar...2304.03442]</nowiki>
+
+== References ==
+'''[1]''' "To Know What Your Customers Think, Just Ask Their A.I. Twins," ''The New York Times'', July 30, 2026.
+
+<nowiki>https://www.nytimes.com/2026/07/30/business/dealbook/simile-ai-agents-funding.html</nowiki>
+
+'''[2]''' "Can AI Replace Humans for Market Research?," ''The Wall Street Journal'', March 6, 2026.
+
+<nowiki>https://www.wsj.com/cio-journal/can-ai-replace-humans-for-market-research-4f818890</nowiki>
+
+'''[3]''' Julie Bort, "Synthetic-user startup Simile raises $200M at $2B valuation 5 months after $100M Series A," ''TechCrunch'', July 30, 2026.
+
+<nowiki>https://techcrunch.com/2026/07/30/synthetic-user-startup-simile-raises-200m-at-2b-valuation-5-months-after-100m-series-a/</nowiki>
+
+'''[4]''' "This AI startup raised $300 million to build digital versions of consumers," ''Business Insider'', October 27, 2026.
+
+<nowiki>https://www.businessinsider.com/ai-startup-simile-digital-consumer-twin-2026-10</nowiki>
+
+'''[5]''' Joon Sung Park et al., "Generative Agents: Interactive Simulacra of Human Behavior," 2023.
+
+<nowiki>https://arxiv.org/abs/2304.03442</nowiki>
+
+'''[6]''' "Computational Agents Exhibit Believable Humanlike Behavior," Stanford Institute for Human-Centered Artificial Intelligence, September 21, 2023.
+
+<nowiki>https://hai.stanford.edu/news/computational-agents-exhibit-believable-humanlike-behavior</nowiki>
+
+'''[7]''' Joon Sung Park et al., "LLM Agents Grounded in Self-Reports Enable General-Purpose Simulation of Individuals," revised June 28, 2026.
+
+<nowiki>https://arxiv.org/abs/2411.10109</nowiki>
+
+'''[8]''' "Gallup Begins Research on Simulated Responses," Gallup, May 11, 2026.
+
+<nowiki>https://news.gallup.com/opinion/methodology/709373/gallup-begins-research-synthetic-responses.aspx</nowiki><!-- Important, do not remove anything above this line before article has been created. -->
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

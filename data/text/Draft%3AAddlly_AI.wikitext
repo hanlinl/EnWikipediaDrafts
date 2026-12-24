@@ -1,0 +1,69 @@
+{{AfC submission|d|ai|u=VishalParmarResearch|ns=118|decliner=EaglesFan37|declinets=20261001195436|ts=20261001191119}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to assist with research organization, drafting, and editing of this submission. I reviewed the resulting text and checked the article's claims and citations against the cited sources before submitting the draft.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:VishalParmarResearch|VishalParmarResearch]] ([[User talk:VishalParmarResearch|talk]]) 19:11, 1 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:VishalParmarResearch|VishalParmarResearch]] ([[User talk:VishalParmarResearch|talk]]) 18:55, 1 October 2026 (UTC)}}
+
+----
+
+{{Short description|AI marketing software company}}
+{{Draft topics|internet-culture|software|business-and-economics|technology}}
+{{AfC topic|org}}
+
+----{{Infobox company
+| name = Addlly AI Pte. Ltd.
+| logo = 
+| type = [[Private company|Private]]
+| industry = [[Software]], [[generative artificial intelligence]]
+| founded = 2023
+| founders = Tina Chopra<br />Ronie Ganguly
+| key_people = Tina Chopra ([[Chief executive officer|CEO]])
+| products = AI marketing agents; AI search visibility (GEO) platform
+| website = {{URL|https://addlly.ai/}}
+| headquarters = [[Singapore]]
+}}
+'''Addlly AI''' is an enterprise software platform that provides [[Artificial intelligence|AI]] search visibility, [[Generative Engine Optimization]] (GEO), [[search engine optimization]] (SEO), and AI-assisted marketing tools. Founded in 2023, the company initially developed generative AI tools for marketing content and later expanded into AI search visibility, with software for auditing how brands are represented and cited in AI-generated answers, optimizing content for search, and creating marketing content through AI agents.<ref name="about">{{cite web |title=About Addlly AI |url=https://addlly.ai/about-us/ |access-date=1 October 2026 |publisher=Addlly AI}}</ref><ref name="block71">{{cite web |title=GenAI 2024 |url=https://block71.co/programmes/genai-2024/ |access-date=1 October 2026 |publisher=BLOCK71}}</ref><ref name="geo">{{cite web |title=AI Agents for Marketing Built for AI Search Visibility |url=https://addlly.ai/ai-agents/ |access-date=1 October 2026 |publisher=Addlly AI}}</ref>
+
+== History ==
+Addlly AI was founded in 2023 by Tina Chopra and Ronie Ganguly as a generative AI company focused on helping businesses create and optimize digital marketing content.<ref name="finsmes">{{cite web |date=12 February 2025 |title=Addlly AI Raises SGD1.2M Seed Funding |url=https://www.finsmes.com/2025/02/addlly-ai-raises-sgd1-2m-seed-funding.html |access-date=29 September 2026 |website=FinSMEs}}</ref><ref name="imda">{{cite web |title=Addlly |url=https://www.imda.gov.sg/resources/innovative-tech-companies-directory/addlly |access-date=29 September 2026 |website=Innovative Tech Companies Directory |publisher=[[Infocomm Media Development Authority]]}}</ref> Its early platform combined multiple [[Large language model|large language models]], first-party brand data, social listening, and [[Search engine optimization|SEO]] capabilities to help businesses produce content across blogs, social media, newsletters, advertising, and e-commerce.<ref name="spark">{{cite web |date=1 October 2024 |title=Addlly |url=https://www.imda.gov.sg/resources/innovative-tech-companies-directory/addlly |access-date=29 September 2026 |website=Infocomm Media Development Authority}}</ref> <ref name="block71" />
+
+During 2024, Addlly AI expanded its enterprise AI capabilities through its AI Playground, which integrated multiple AI models, brand and product data, market insights, and social listening into a unified content workflow.<ref name="spark" /> The company also participated in programs involving [[Microsoft]], [[Amazon Web Services|AWS]], [[Nvidia]], and Singapore's [[Infocomm Media Development Authority]] (IMDA), while expanding its enterprise and international market activities.<ref name="aws">{{cite press release |title=Addlly AI Joins AWS GenAI BuildPad 2024 Program |date=4 June 2024 |publisher=EIN Presswire |url=https://www.einpresswire.com/article/717039263/addlly-ai-joins-aws-genai-buildpad-2024-program |access-date=30 September 2026}}</ref><ref name="block71" /><ref name="backscoop">{{cite web |date=25 February 2025 |title=Ice Breakers with Tina Chopra (Co-founder and CEO, Addly AI) |url=https://www.backscoop.com/newsletter-posts/ice-breakers-with-tina-chopra-co-founder-and-ceo-addly-ai |access-date=30 September 2026 |website=BackScoop}}</ref> In September 2024, it received accreditation under IMDA's IMDA Spark programme.<ref name="spark" />
+
+In February 2025, Addlly AI announced that it had closed a seed round, bringing the total capital raised since inception to more than S$1.2&nbsp;million. The company did not disclose its investors.<ref name="finsmes" /><ref name="e27">{{cite web |date=14 March 2025 |title=Addlly AI closes seed funding round to expand AI content agents |url=https://e27.co/addlly-ai-closed-seed-funding-round-to-expand-ai-content-agents-20250314/ |access-date=29 September 2026 |website=e27}}</ref>
+
+In 2025, Addlly AI began shifting its focus from AI-assisted content creation toward generative engine optimization (GEO) and AI search visibility. In July, the company launched its GEO Audit Agent and GEO AI Agent, introducing tools designed to analyze how brands appear in AI-generated answers and to help organizations optimize their content for AI-powered search platforms.<ref name="geo-launch">{{cite press release |title=Addlly AI Launches Asia's First GEO AI Agents To Help Brands Dominate AI Search Visibility |date=10 July 2025 |publisher=EIN Presswire |url=https://www.kark.com/business/press-releases/ein-presswire/828934338/addlly-ai-launches-asias-first-geo-ai-agents-to-help-brands-dominate-ai-search-visibility/ |access-date=30 September 2026}}</ref> The company subsequently expanded its GEO capabilities and joined the HP Garage 2.0 program to further develop its enterprise AI search offering.<ref name="hp">{{cite press release |title=Addlly AI Joins HP Garage 2.0 to Expand Generative Engine Optimization Suite for Corporate Clients |date=10 October 2025 |publisher=EIN Presswire |url=https://www.kxan.com/business/press-releases/ein-presswire/856974158/addlly-ai-joins-hp-garage-2-0-to-expand-generative-engine-optimization-suite-for-corporate-clients |access-date=30 September 2026}}</ref> In October 2025, Addlly AI was also named as a participating startup in Microsoft's AI Accelerate programme, run with Enterprise Singapore and NUS Enterprise.<ref name="nus">{{cite press release |title=Microsoft, Enterprise Singapore and NUS Enterprise to Fast-Track Growth for 150 AI Startups |date=29 October 2025 |publisher=NUS Enterprise |url=https://enterprise.nus.edu.sg/news/microsoft-enterprise-singapore-and-nus-enterprise-to-fast-track-growth |access-date=30 September 2026}}</ref>
+
+By 2026, Addlly AI had positioned its platform around enterprise AI search visibility, combining AI visibility auditing, citation analysis, competitor benchmarking, GEO recommendations, and AI-powered execution within a single platform.<ref name="soc2">{{cite web |date=31 March 2026 |title=Addlly AI Secures SOC 2 and ISO 27001 as Enterprise Demand for Its AI Visibility Platform Accelerates |url=https://addlly.ai/press/addlly-ai-soc2-iso27001-certification/ |access-date=29 September 2026 |website=Addlly AI}}</ref> <ref name="homepage">{{cite web |title=AI Search Visibility Platform For Enterprise Brands |url=https://addlly.ai/ |access-date=30 September 2026 |website=Addlly AI}}</ref> Its platform is designed to help organizations understand how their brands are interpreted, cited, and surfaced across AI-powered search environments, including ChatGPT, [[AI Overviews|Google AI Overviews]], [[Gemini (chatbot)|Gemini]], [[Claude (language model)|Claude]], and Perplexity.<ref name="soc2" /><ref name="homepage" />
+
+In March 2026, Addlly AI announced [[System and Organization Controls|SOC 2]] compliance and [[ISO/IEC 27001]] certification as part of its expansion into enterprise deployments. The company described its platform as an audit-to-execution system in which AI visibility insights can be converted into optimization actions through brand-trained AI agents.<ref name="soc2" />
+
+In June 2026, Addlly AI announced that it had been selected for the Genesis Top 50 Startup cohort at SuperAI 2026.<ref name="superai">{{cite press release |title=Addlly AI Named SuperAI Genesis Top 50 Startup, Strengthening Its Position as a Trusted Enterprise GEO Platform |date=2 June 2026 |publisher=EIN Presswire |url=https://www.einpresswire.com/article/916758240/addlly-ai-named-superai-genesis-top-50-startup-strengthening-its-position-as-a-trusted-enterprise-geo-platform |access-date=30 September 2026}}</ref>In 2026, Addlly AI was selected as part of the Genesis Top 50 Startup cohort at [[SuperAI]].<ref name="superai" /><ref name="addllygenesis">{{cite web |date=2 June 2026 |title=Addlly AI Named SuperAI Genesis Top 50 Startup |url=https://addlly.ai/press/addlly-ai-named-superai-genesis-top-50-startup/ |access-date=2 October 2026 |website=Addlly AI}}</ref> The company described its platform at the time as an enterprise AI Search Visibility and Generative Engine Optimization platform, supporting organizations in measuring AI visibility, analyzing citations and competitors, and executing GEO improvements through specialized AI agents.<ref name="superai" />
+
+== Products and services ==
+According to the company, Addlly AI provides an enterprise platform for [[Generative Engine Optimization]] (GEO), [[search engine optimization]] (SEO), and [[Generative artificial intelligence|generative AI]]-assisted marketing workflows.<ref name="addlly-home" />
+
+Products and services described by the company include:
+
+* A GEO Audit tool that analyzes how brands are represented, mentioned and cited in [[Artificial intelligence|AI]]-generated answers, and compares their visibility with competitors.<ref name="addlly-geo" />
+* AI agents for GEO and SEO, including agents for auditing AI search visibility, generating content, and optimizing existing content.<ref name="addlly-agents" />
+* SEO auditing and optimization capabilities covering content quality, keyword coverage, technical SEO, [[structured data]] and competitive positioning.<ref name="addlly-agents" />
+* AI-assisted content creation and optimization for websites, blogs, product content and [[social media]], including multilingual content generation.<ref name="addlly-home" />
+* AI search visibility and citation analysis across platforms including [[ChatGPT]], [[Google Gemini|Gemini]], [[Claude (language model)|Claude]], [[Perplexity AI]] and [[AI Overviews]].<ref name="addlly-home" />
+
+== Security certifications ==
+On 31 March 2026, Addlly AI announced that it had achieved [[System and Organization Controls|SOC 2]] compliance and received [[ISO/IEC 27001]] certification.<ref name="soc2" />
+
+== Recognition ==
+In 2024, Addlly AI received a Bronze award in the Digital Content category at the [[ASEAN Digital Awards]].<ref name="ada2024">{{cite web |title=Addlly AI's AI Playground Recognised By IMDA Spark |url=https://addlly.ai/press/addlly-ai-playground-recognised-by-imda-spark/ |access-date=2 October 2026 |publisher=Addlly AI}}</ref>
+
+In 2025, Addlly AI received a Silver award in the Digital Content category at the [[ASEAN Digital Awards]]. The company had previously been selected as one of two Singapore finalists in the category.<ref name="ada2025">{{cite web |date=15 July 2025 |title=From Content Expert to AI Trailblazer—This Founder Raised $1.2m In Just 2 Years |url=https://block71.co/from-content-expert-to-ai-trailblazer-this-founder-raised-1-2m-in-just-2-years/ |access-date=1 October 2026 |publisher=BLOCK71, NUS Enterprise}}</ref><ref name="imda2025">{{cite web |date=17 January 2025 |title=SG concludes fruitful chairmanship of ADGMIN |url=https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches/press-releases/2025/5th-asean-digital-ministers-meeting |access-date=2 October 2026 |publisher=Infocomm Media Development Authority}}</ref>
+
+In 2026, Addlly AI was selected among the 50 startups in the [[SuperAI]] Genesis Startup Competition.<ref name="superai2026">{{cite web |title=Genesis Startup Competition |url=https://www.superai.com/genesis-startup-competition |access-date=2 October 2026 |publisher=SuperAI}}</ref><ref name="addllygenesis2026">{{cite web |date=2 June 2026 |title=Addlly AI Named SuperAI Genesis Top 50 Startup |url=https://addlly.ai/press/addlly-ai-named-superai-genesis-top-50-startup/ |access-date=2 October 2026 |publisher=Addlly AI}}</ref>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+
+* {{Official website|https://addlly.ai/}}
+{{reflist}}

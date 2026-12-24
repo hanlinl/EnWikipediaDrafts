@@ -1,0 +1,64 @@
+{{Multiple issues|
+{{AI-generated|date=December 2026}}
+{{Only primary sources|date=December 2026}}
+}}
+{{AfC submission|d|nn|u=Nosausiomoifo|ns=118|decliner=Sulfurboy|declinets=20261211105453|reason2=ai|ts=20261211105227}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I am the creator of siraOS (COI disclosed on User:Nosausiomoifo). I used an AI assistant to help structure MediaWiki markup, Infobox OS syntax, citation templates, and neutral encyclopedic phrasing from technical specifications and public repository references that I authored and verified.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Nosausiomoifo|Nosausiomoifo]] ([[User talk:Nosausiomoifo|talk]]) 10:52, 11 December 2026 (UTC)}}
+
+----
+{{Short description|Unix-like desktop operating system}}
+{{Draft topics|software|computing|technology}}
+{{AfC topic|product}}
+
+{{Infobox OS
+| name                   = siraOS
+| developer              = [[Draft:Nosakhare Alex Usiomoifo|Nosakhare Alex Usiomoifo]] (Sir A Studios / NT Network Solutions)
+| family                 = [[Unix-like]] ([[Linux]] / [[POSIX]])
+| working_state          = Current
+| latest_release_version = 9.9.0 LTS ("Resolute Sovereign")
+| latest_release_date    = {{Start date and age|2026|12|10}}
+| platforms              = [[x86-64]], [[AArch64|ARM64]] (UEFI)
+| kernel_type            = Patched [[Linux kernel]] 7.0 with signed Ring-0 telemetry module (<code>siraos_platform.ko</code>); experimental C17 microkernel core (<code>SiraCore</code>)
+| ui                     = Native C++20 / [[GTK|GTK4]] desktop shell and X11/XRender/XDamage compositor (<code>siraOSQuartzWM</code>)
+| default_user_interface = Sovereign Graphite
+| website                = {{URL|https://github.com/discointrade/siraOS}}
+}}
+
+'''siraOS''' (short for '''Sir A Operating System''') is a [[Unix-like]] desktop, workstation, and gaming [[operating system]] designed and developed by Nigerian systems architect Nosakhare Alex Usiomoifo (known as Sir A) through Sir A Studios and NT Network Solutions.<ref name="github-siraos">{{cite web |url=https://github.com/discointrade/siraOS |title=siraOS Public Specification, Benchmark Datasets & Evaluator Kit |publisher=GitHub |date=2026-12-10 |access-date=2026-12-11}}</ref> Targeted at [[x86-64]] and [[AArch64|ARM64]] [[UEFI]] hardware, siraOS focuses on native C++20/GTK4 desktop rendering without [[Electron (software framework)|Electron]], per-application process isolation, local artificial intelligence inference, [[post-quantum cryptography]], and low-latency [[Vulkan]] gaming.<ref name="siraos-release">{{cite web |url=https://github.com/discointrade/siraOS/releases/tag/v9.9.0-lts |title=siraOS 9.9.0 LTS (Resolute Sovereign) Public Release |publisher=GitHub |date=2026-12-10 |access-date=2026-12-11}}</ref>
+
+<!-- Add 2-3 independent secondary press citations once published before submitting to WP:AfC -->
+
+== Architecture ==
+
+=== Kernel and process isolation ===
+siraOS 9.9.0 LTS runs on a patched [[Linux kernel]] 7.0 (<code>PREEMPT_DYNAMIC</code>) configured with EEVDF autogroup scheduling and [[TCP BBR]] congestion control, extended by a [[PKCS 7|PKCS#7]]/SHA-512-signed Ring-0 telemetry module (<code>siraos_platform.ko</code>).<ref name="siraos-release"/> Alongside the production Linux kernel base, the project includes <code>SiraCore</code>, a standalone C17 microkernel test core evaluating real-time UI preemption, 64-bit capability-based [[inter-process communication]], and per-domain memory quotas.<ref name="github-siraos"/>
+
+Desktop applications are launched as isolated processes managed through [[cgroups]] v2 slices and monitored by a Linux Pressure Stall Information (PSI) memory watchdog daemon.<ref name="github-siraos"/>
+
+=== Desktop environment and compositor ===
+Rather than bundling web-wrapper shells, the siraOS desktop environment is compiled in C++20 and [[GTK|GTK4]] with a custom X11/XRender/XDamage compositor (<code>siraOSQuartzWM</code>) supporting 2× HiDPI scaling and partial dirty-rectangle presentation.<ref name="github-siraos"/>
+
+=== Browser engine ===
+The operating system includes '''Sir A Browser''', which combines <code>SiraEngine 1.0</code>—a clean-room C++20 rendering and semantic DOM engine verified via <code>ldd</code> to carry no [[Chromium (web browser)|Chromium]], [[Blink (browser engine)|Blink]], [[WebKit]], or [[Gecko (software)|Gecko]] shared-library dependencies—with <code>SiraHyperCore</code> for compatibility with commercial banking and web-application standards.<ref name="github-siraos"/>
+
+=== Security and storage ===
+siraOS uses [[UEFI]] [[Secure Boot]], [[Trusted Platform Module|TPM 2.0]], [[LUKS|LUKS2]] full-disk encryption, [[Btrfs]] atomic subvolumes for single-step rollback, enforcing [[AppArmor]] profiles, and a default-drop [[nftables]] firewall.<ref name="github-siraos"/> System binaries, daemons, and configuration manifests are sealed using [[Ed25519]] and [[SHA-256]] integrity verification.<ref name="siraos-release"/> For post-quantum key management, the system incorporates '''SiraQuantum OmniVault (SQOV-1024)''', built on [[OpenSSL]] 3.5.5 implementations of [[NIST Post-Quantum Cryptography Standardization|NIST]] ML-KEM-1024, ML-DSA-87, and SLH-DSA combined with X25519, ChaCha20-Poly1305, AES-256-GCM, and [[Shamir's secret sharing]].<ref name="github-siraos"/>
+
+=== Local AI and applications ===
+Local inference is served via <code>SiraNeurald</code> over loopback and coordinated with <code>siraos-ai-governor</code>, an adaptive power and SQLite WAL optimizer daemon.<ref name="github-siraos"/> The operating system bundles a catalog of 94 integrated first-party applications spanning office productivity (''SiraWork Office''), relational/NoSQL data management (''SiraVaultDB''), mail, audio/video production (''PulseStudio'', ''SoundBooster''), Vulkan gaming (''SiraGameHub''), software development (''CodePilot AI'', <code>siraos-sdk</code>), and personal finance tools.<ref name="siraos-release"/>
+
+== Distribution and hardware OEM support ==
+siraOS supports bare-metal x86-64 and ARM64 UEFI installations and provides unattended factory provisioning templates (<code>oem-autoinstall.yaml</code>) and a 30-gate automated verification suite (<code>siraos-qa</code>) for independent evaluators and hardware OEMs.<ref name="siraos-release"/>
+
+== See also ==
+* [[Comparison of operating systems]]
+* [[List of Linux distributions]]
+* [[Post-quantum cryptography]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://github.com/discointrade/siraOS siraOS Public Specification & Evaluator Repository on GitHub]
+* [[d:Q142464120|siraOS on Wikidata (Q142464120)]]

@@ -1,0 +1,90 @@
+{{AfC submission|d|n|u=Jordanh6783|ns=118|reviewer=Helpful Raccoon|reviewts=20261006011317|decliner=Helpful Raccoon|declinets=20261006011413|reject=yes|ts=20261006002110}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Wikipedia only accepts articles about organizations that have received in-depth analysis in independent, reliable sources. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 01:14, 6 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to assist with drafting and revising Wikipedia-formatted text, neutral wording, citation formatting, and identifying potential sources. I independently reviewed the draft and sources before submission.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Jordanh6783|Jordanh6783]] ([[User talk:Jordanh6783|talk]]) 00:21, 6 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Jordanh6783|Jordanh6783]] ([[User talk:Jordanh6783|talk]]) 23:43, 5 October 2026 (UTC)}}
+
+----
+
+{{Short description|American political organization}}
+{{Draft topics|internet-culture|north-america|business-and-economics|politics-and-government}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox political party
+| name = Centercratic Party
+| country = United States
+| founder = Paul Chapman
+| founded = {{Start date and age|2025|11|4}}
+| headquarters = [[San Mateo, California]]
+| website = {{URL|https://centercratic.party/}}
+}}
+
+The '''Centercratic Party''' is an American political organization incorporated in [[California]] in 2025.<ref name="BizProfile">{{cite web
+ |title=Centercratic Party
+ |url=https://www.bizprofile.net/ca/san-mateo/centercratic-party
+ |website=BizProfile
+ |access-date=October 5, 2026
+}}</ref> The organization describes itself as [[centrism|centrist]] and as an alternative to the [[Democratic Party (United States)|Democratic]] and [[Republican Party (United States)|Republican]] parties.<ref name="Launch">{{cite press release
+ |title=New Centrist Party Launches Soon After SCOTUS Highlights Inaction of Congress on Tariffs
+ |publisher=Centercratic Party
+ |agency=PR Newswire
+ |date=February 24, 2026
+ |url=https://www.prnewswire.com/news-releases/new-centrist-party-launches-soon-after-scotus-highlights-inaction-of-congress-on-tariffs-302695413.html
+ |access-date=October 5, 2026
+}}</ref>
+
+The party officially launched on February 24, 2026, under founder Paul Chapman.<ref name="Launch" /> At its launch, the organization said it intended to recruit candidates for the [[United States House of Representatives]] and seek to establish a centrist caucus in the [[United States Congress]].<ref name="Launch" />
+
+== History ==
+
+According to the party, its framework was developed over approximately two years before its public launch.<ref name="Launch" /> The organization was incorporated in California as a nonprofit public benefit corporation on November 4, 2025, and is listed as active in California business records.<ref name="BizProfile" /><ref name="CA">{{cite web
+ |title=Business Search
+ |url=https://bizfileonline.sos.ca.gov/search/business
+ |publisher=California Secretary of State
+ |access-date=October 5, 2026
+}}</ref>
+
+The Centercratic Party officially launched on February 24, 2026. Its launch announcement described a strategy centered on recruiting candidates for U.S. House races and seeking to establish a centrist congressional caucus.<ref name="Launch" />
+
+In a June 2026 episode of ''Outrage Overload'', the program described the Centercratic Party as a new third-party movement and discussed its strategy, voter coalition and nine governing principles.<ref name="Outrage">{{cite podcast
+ |title=Can You Build a Political Tribe Out of the Moderates Left Behind? – Paul Chapman
+ |url=https://podcasts.apple.com/ke/podcast/outrage-overload-rethinking-politics-division-and-media/id1648992512
+ |website=Outrage Overload
+ |publisher=Apple Podcasts
+ |date=June 17, 2026
+ |access-date=October 5, 2026
+}}</ref> Chapman also discussed the origins of the organization and its approach to third-party politics in a March 2026 episode of the ''Shades of Jade Podcast''.<ref name="Shades">{{cite podcast
+ |title=The Centercratic Party: A New Hope for American Politics
+ |url=https://podcasts.apple.com/us/podcast/the-centercratic-party-a-new-hope-for-american-politics/id1784808364?i=1000753752690
+ |website=Shades of Jade Podcast
+ |publisher=Apple Podcasts
+ |date=March 7, 2026
+ |access-date=October 5, 2026
+}}</ref>
+
+The organization also publishes political commentary through ''Center Voter'', which identifies itself as the Substack home of the Centercratic Party.<ref name="CenterVoter">{{cite web
+ |title=Center Voter
+ |url=https://centervoter.com/
+ |website=Center Voter
+ |access-date=October 5, 2026
+}}</ref>
+
+== See also ==
+
+* [[Centrism]]
+* [[Political polarization in the United States]]
+* [[Electoral reform in the United States]]
+
+== References ==
+
+{{Reflist}}
+
+== External links ==
+
+* {{Official website|https://centercratic.party/}}
+
+[[:Category:Political parties established in 2025]]
+[[:Category:2025 establishments in California]]

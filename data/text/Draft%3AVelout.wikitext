@@ -1,0 +1,118 @@
+{{AfC submission|d|ai|u=Theodorachatzi|ns=118|decliner=Kisseran|declinets=20261106184635|ts=20261106182401}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Theodorachatzi|ns=118|decliner=S0091|declinets=20261106164330|reason2=adv|small=yes|ts=20261106163322}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In addition to the above, also need to format the citations.  See [[WP:Your first article]] for guidance.  [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 16:43, 6 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiI used OpenAI's ChatGPT to assist with researching, structuring, and drafting this article about Velout.
+
+AI assistance included organizing publicly available information, identifying potential references, developing a neutral encyclopedic writing style, and formatting the article for Wikipedia.
+
+I provided factual information about the company's history, founders, products, and recognition. The article was subsequently revised based on these details. AI-generated content and references require independent verification before publication.
+
+I am a co-founder of Velout and acknowledge my conflict of interest in submitting this article.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Theodorachatzi|Theodorachatzi]] ([[User talk:Theodorachatzi|talk]]) 16:33, 6 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Theodorachatzi|Theodorachatzi]] ([[User talk:Theodorachatzi|talk]]) 16:26, 6 November 2026 (UTC)}}
+
+----
+
+{{Short description|German travel technology company}}
+{{Draft topics|media|technology}}
+{{AfC topic|org}}
+
+= Velout =
+''German travel technology company''
+
+'''Velout''', formerly known as '''Travelout''', is a German travel technology company developing an artificial intelligence-based platform for connecting solo travelers. Founded in 2024 and based in Stuttgart, Germany, the company operates a mobile application that matches users according to their travel personalities, interests, and preferences.
+
+The company was founded by Theodora Chatzipavlidis, and Bhupendra Singh. Its platform focuses on travel companion matching, communication between travelers, and the discovery of local travel experiences. Velout identifies reducing loneliness during independent travel and encouraging social interaction as objectives of its service.
+
+== History ==
+
+=== Origins and founding ===
+The concept behind Velout originated during a university project undertaken by Theodora Chatzipavlidis at Nürtingen-Geislingen University of Applied Sciences in Germany. Drawing on her experience of independent travel, Chatzipavlidis developed the idea of a digital platform connecting people with compatible travel preferences.
+
+The project was initially developed under the name Travelout. Chatzipavlidis subsequently collaborated with Parashos Nikoloudis, and Bhupendra Singh joined the founding team to lead the technical development of the platform.
+
+The concept was publicly presented in January 2023 at the Travel Start-up Night during the CMT tourism fair in Stuttgart. At the event, the team introduced an AI-based approach to matching travelers by personality and travel style.
+
+The company was formally established in 2024 under the legal name TGU Velout GmbH, with its registered office in Stuttgart. The startup initially operated under the Travelout name before rebranding to Velout later that year.
+
+In February and July 2024, German regional newspapers reported on the startup's development and its proposed use of artificial intelligence to connect solo travelers. The reporting described the company's early matching concept, planned verification measures, and preparation for the application launch.
+
+=== Product development ===
+Velout subsequently developed and released a mobile application for iOS and Android. The application expanded from its initial matching concept to include user communication, trip creation and management, identity verification, and location-based discovery features.
+
+The company also introduced a Partner Map, a feature intended to help travelers discover local businesses, accommodations, activities, and travel experiences.
+
+== Platform and technology ==
+Velout operates a mobile application focused on connecting people traveling independently. Its principal functionality is compatibility-based travel companion matching.
+
+=== Artificial intelligence and matching ===
+The platform uses artificial intelligence and machine learning to generate travel companion recommendations based on user preferences and characteristics.
+
+The matching approach considers different aspects of travel behavior, including travel personality, interests, preferred activities, and expectations for a trip. The system is intended to identify compatibility between users rather than relying exclusively on geographical proximity.
+
+The application provides tools through which users can discover potential travel companions and communicate with them.
+
+=== Trip creation and user interaction ===
+Velout allows users to create and manage planned trips and connect with other travelers. The application includes messaging functionality to support communication between matched users.
+
+The platform incorporates phone-number and live-video verification processes, together with reporting and blocking features, as part of its approach to user safety.
+
+=== Partner Map ===
+Velout's Partner Map is a location-based discovery feature highlighting tourism-related businesses and experiences.
+
+The map includes categories such as accommodation, cafés, restaurants, social events, and tours or activities. Users can explore listed locations and submit recommendations.
+
+The company states that its partner selection approach emphasizes local businesses, cultural experiences, community-oriented tourism, and responsible travel practices.
+
+== Social and environmental objectives ==
+Velout identifies loneliness among people traveling independently as one of the social challenges addressed by its platform. Its approach focuses on facilitating individual connections between travelers with compatible interests and expectations.
+
+The company also incorporates objectives related to cultural exchange and sustainable tourism into its activities. Through its travel discovery and partnership features, Velout seeks to increase the visibility of local tourism providers and community-based experiences.
+
+These objectives form part of the company's stated business approach; their measurable social and environmental effects have not been independently established.
+
+== Awards and recognition ==
+In May 2024, Travelout won the Travelsoft Startup Contest, a travel technology startup competition organized by Travelsoft.
+
+In November 2024, co-founder Theodora Chatzipavlidis received the Digital Female Leader Award in the Mobility category. The award recognizes women involved in digital innovation and entrepreneurship. Chatzipavlidis was nominated under the company's former name, Travelout.
+
+In 2025, Velout was selected as one of ten finalists in the Social Entrepreneurs in Tourism Competition. The company participated in the Growth Track, which included tourism initiatives addressing social and environmental challenges. The competition received 196 applications from 66 countries.
+
+== Media coverage ==
+Velout and its predecessor Travelout have been covered by German regional newspapers, startup media, and radio programs.
+
+In February 2024, ''Kreiszeitung Böblinger Bote'' published an article about the company's concept for AI-based travel companion matching. In July of the same year, ''Zeitungsverlag Waiblingen'' published a profile examining the founding team, the application's planned matching system, and its approach to solo travel.
+
+In 2025, Chatzipavlidis appeared on ''Plus Forty Nine'', associated with JazzRadio Berlin, to discuss her background, independent travel, and the development of Velout.
+
+On 10 May 2026, the German public broadcaster WDR featured Velout in an episode of its Greek-language radio program ''COSMO sta ellinika''. The episode, titled "Velout: swipe, match, travel – βρες παρέα για τα ταξίδια σου", discussed the application, entrepreneurship, and the experiences of its founder.
+
+== See also ==
+
+* Travel technology
+* Solo travel
+* Recommender system
+* Social entrepreneurship
+* Sustainable tourism
+<!-- Important, do not remove anything above this line before article has been created. -->== References ==
+
+# Smakici, Sofie (2 July 2024). "Reise-Buddy finden: 'Travelout' aus Stuttgart bringt App für Solo-Traveller raus". ''Zeitungsverlag Waiblingen''. Independent newspaper reporting.
+# Wolf, Julika (15 February 2024). "Mit KI zum perfekten Reisepartner." ''Kreiszeitung Böblinger Bote'', p. 17. Archived newspaper page. Newspaper reporting; original publication and archive should be checked.
+# Verband Internet Reisevertrieb (20 January 2023). "Rückblick: 1. Travel Start-up Night 2023 auf der CMT in Stuttgart". Event organizer report.
+# Travelsoft (2024). "Travelsoft Startup Contest 2024 – Winner Announcement". Official competition announcement.
+# Digital Female Leader Award (2024). "Theodora Chatzipavlidis – DFLX24". Official nominee profile.
+# Chatzipavlidis, Theodora (2024). Announcement of the Digital Female Leader Award Mobility win. First-person announcement.
+# Social Entrepreneurs in Tourism Competition (2025). "Finalists & Shortlisted – 2025 SET Competition". Competition organizer.
+# WDR COSMO (10 May 2026). "Velout: swipe, match, travel – βρες παρέα για τα ταξίδια σου". ''COSMO sta ellinika''. ARD Sounds.
+# TTI Technologie-Transfer-Initiative GmbH (2025). "TGU im Spotlight: Velout". Startup support organization profile.
+# Velout. "Official website". Company information and platform description.
+# Velout. "Partner Map". Official product feature.
+
+== External links ==
+
+* [https://velout.app Official website]
+* [https://velout.app/map Velout Partner Map]<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+
+{{reflist}}

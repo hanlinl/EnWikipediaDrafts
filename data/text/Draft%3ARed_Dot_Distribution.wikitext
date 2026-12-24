@@ -1,0 +1,62 @@
+{{AfC submission|d|v|u=Brianagoi77|ns=118|decliner=CF-501 Falcon|declinets=20261207164559|reason2=corp|ts=20261207141545}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Source number one cannot be used to establish notability because it is a [[WP:PRIMARY|primary source]]. Try to find two to three more [[WP:RS|reliable sources]]. [[User:CF-501 Falcon|'''''CF-501''''']] ([[User talk:CF-501 Falcon|talk]] · [[Special:Contributions/CF-501_Falcon|contribs]]) 16:45, 7 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to draft the wikitext of this article from three cited sources, which I supplied. I then reviewed the text against those sources myself. I work for Red Dot Distribution and have a conflict of interest, which I have disclosed on my user page.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Brianagoi77|Agoi]] ([[User talk:Brianagoi77|talk]]) 14:15, 7 December 2026 (UTC)}}
+
+----
+{{Short description|ICT distributor, Africa and Middle East}}
+{{Draft topics|business-and-economics|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox company
+| name = Red Dot Distribution
+| type = Private
+| industry = Information and communications technology distribution
+| founded = 2001
+| area_served = Africa and the Middle East
+| website = {{URL|https://www.reddotdistribution.com}}
+}}
+
+'''Red Dot Distribution''' (abbreviated '''RDD ''') is an information and communications technology (ICT) distributor that supplies hardware, software and related services from international technology brands to resellers. It was founded in 2001 and serves markets across Africa and the Middle East.<ref name="Nation2026" /> The company began as an authorised dealer for Compaq HP in Tanzania.<ref name="CIO2021" />
+
+== History ==
+Red Dot Distribution was founded in 2001 with four employees. The company started as an authorised dealer for Compaq HP products in Tanzania.<ref name="CIO2021" /> CIO Africa later described it as a major East African distribution company and a leading ICT distributor in the region, and reported that the company had stated an aim of growing into a Fortune 500 company.<ref name="CIO2021" />
+
+In 2026, in material sponsored by the company, the Daily Nation described Red Dot Distribution as a homegrown business with deep roots in the Kenyan market that had grown into a regional distribution business over 25 years.<ref name="Nation2026" />
+
+== Operations ==
+Red Dot Distribution describes itself with the motto "Technology with a Difference".<ref name="NBM2019" /> Nairobi Business Monthly reported in 2019 that the company operates across the Middle East and Eastern and Southern Africa, and that it acts as a national distributor for Hikvision and other global brands. The same report said the company offers its partners a customer service focus, regular training, marketing support, a logistics model and locally held stock at competitive prices.<ref name="NBM2019" />
+
+According to the 2026 Daily Nation piece, the company's role expanded beyond traditional IT distribution to include technology partnerships, technical enablement, marketing support and after sales capabilities. The piece linked this change to growing business interest in cloud computing, cybersecurity, modern workplace solutions and artificial intelligence.<ref name="Nation2026" />
+
+== Partnerships ==
+=== Hikvision ===
+On 11 September 2019, Red Dot Distribution took part in a corporate event at the Hotel Neelkanth Sarovar Premiere in Lusaka, Zambia, that showcased security and surveillance products from Hikvision, a manufacturer of video surveillance equipment. Satish Upadhyay, head of international sales, and Milton Ziwira, country manager for Zambia, presented for Red Dot Distribution. Hikvision representatives Alex Xia, Julien Li, Wallace Yang and Jackie Shen also presented. The event was reported as part of an effort to strengthen the security sector across Africa.<ref name="NBM2019" />
+
+=== Lenovo ===
+According to CIO Africa, Lenovo's end to end solutions and product line helped Red Dot Distribution build a niche in the market for Lenovo products.<ref name="CIO2021" />
+
+=== Microsoft ===
+Red Dot Distribution works with Microsoft among other global technology brands.<ref name="Nation2026" /> On 10 November 2026, the two companies held a workshop for technology resellers, industry stakeholders and business professionals at the Nairobi Marriott Hotel. The event was called Akili Kazini and carried the theme "AI That Works for African Business".<ref name="Nation2026" />
+
+The programme included demonstrations of Microsoft Copilot for workplace productivity and sessions on agentic artificial intelligence. In one interactive technical session, staff from Red Dot Distribution guided participating resellers through setting up and working with AI agents. The event also featured a panel discussion with Syed Bilal, the company's General Manager for Value, and representatives of Microsoft.<ref name="Nation2026" />
+
+The Daily Nation piece framed the event as part of the company's effort to help its reseller network prepare to advise customers on AI adoption.<ref name="Nation2026" />
+
+== Recognition ==
+In September 2021, CIO Africa reported that Red Dot Distribution had won Lenovo's SMB Distributor of the Year Award for the 2020/21 financial year. The article presented the award as recognition of the company's performance during the preceding fifteen months of the COVID-19 pandemic, a period it described as difficult for many industries.<ref name="CIO2021" />
+
+== References ==
+{{Reflist|refs=
+<ref name="CIO2021">{{cite web |last=Chudasama |first=Sid |title=Red Dot Distribution scoops Lenovo SMB Distributor of the Year award |url=https://cioafrica.co/red-dot-distribution-scoops-lenovo-smb-distributor-of-the-year-award/ |website=CIO Africa |date=23 September 2021 |access-date=7 December 2026}}</ref>
+<ref name="NBM2019">{{cite news |title=Africa's tech driven security gets a shot in the arm |url=https://nairobibusinessmonthly.com/africas-tech-driven-security-gets-a-shot-in-the-arm/ |work=Nairobi Business Monthly |date=7 October 2019 |access-date=7 December 2026}}</ref>
+<ref name="Nation2026">{{cite news |title=Red Dot Distribution and Microsoft turn AI ambition into business opportunity through Akili Kazini |url=https://nation.africa/kenya/brand-book/red-dot-distribution-microsoft-ai-business-akili-kazini-11239654 |work=Daily Nation |department=Brand Book, sponsored by Red Dot Distribution |access-date=7 December 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://www.reddotdistribution.com}}
+
+[[:Category:Companies established in 2001]]

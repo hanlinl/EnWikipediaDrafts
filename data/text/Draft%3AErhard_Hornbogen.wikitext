@@ -1,0 +1,113 @@
+{{AfC submission|d|reason|See prong 5 of [[WP:LLMTRANSLATE]], also please confirm you have complied with the other prongs as well. |u=Alx-ww|ns=118|decliner=Sulfurboy|declinets=20261222081638|ts=20261222063629}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>This is the translated version of the article in the German wikipedia. The translation and transform of source code was assisted by Claude Opus 5.5 based on example files and a manual translation. "I need a translation of the following wikipedia page into English. Preserve/transform the links and other functionalities into the new version if possible or adopt it to the structure of the English wikipedia. Consider the draft translation, I had previously started as well."</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Alx-ww|Alx-ww]] ([[User talk:Alx-ww|talk]]) 06:36, 22 December 2026 (UTC)}}
+
+----
+{{Short description|German materials scientist}}
+{{Draft topics|stem}}
+{{AfC topic|stem}}
+
+{{Infobox scientist
+| name              = Erhard Hornbogen
+| birth_date        = {{birth date|1930|2|2|df=y}}
+| birth_place       = [[Greiz]], [[Thuringia]], Germany
+| death_date        = {{death date and age|2020|4|16|1930|2|2|df=y}}
+| death_place       = [[Potsdam]], [[Brandenburg]], Germany
+| fields            = [[Materials science]], [[metallurgy]]
+| workplaces        = [[U.S. Steel]]<br />[[Max Planck Institute for Intelligent Systems|Max Planck Institute for Metals Research]]<br />[[University of Göttingen]]<br />[[Ruhr University Bochum]]
+| education        = [[Clausthal University of Technology]]<br />[[University of Stuttgart]]
+| thesis_year       = 1956
+| doctoral_advisor  = {{ill|Günter Wassermann|de}}
+| known_for         = [[Martensite|Martensitic transformations]], [[shape-memory alloy]]s
+| awards            = Masing Memorial Prize (1965)<br />R. F. Mehl Award (1979)<br />Heyn Commemorative Medal (1991)
+}}
+'''Erhard Hornbogen''' (2 February 1930 – 16 April 2020) was a German [[Materials science|materials scientist]] and professor at [[Ruhr University Bochum]].<ref name="Persönliches-1" /><ref name="dgm.de-1" />
+
+== Career ==
+Hornbogen was born in [[Greiz]], Thuringia.<ref name="Persönliches-1" /> After completing an apprenticeship as a toolmaker there, he was denied admission to study at [[TU Bergakademie Freiberg|Freiberg]].<ref name="Persönliches-1" /> He instead studied [[metallurgy|physical metallurgy]] (''Metallkunde'') at the universities of [[Clausthal University of Technology|Clausthal]] and [[University of Stuttgart|Stuttgart]] from 1949 to 1954, and took part in a student exchange with Sweden.<ref name="Persönliches-1" /> In 1956 he received his doctorate under {{ill|Günter Wassermann|de}} in Clausthal with a thesis on the [[Shape-memory alloy|shape-memory effect]] in β-[[brass]].<ref name="Persönliches-1" /><ref name="Hornbogen1956-1" />
+
+From 1958 to 1962 he worked as a research engineer at the [[U.S. Steel|US Steel Corporation]] in Pennsylvania, United States.<ref name="Persönliches-1" /> He subsequently conducted research at the [[Max Planck Institute for Intelligent Systems|Max Planck Institute for Metals Research]] in Stuttgart and at the Central Institute for Industrial Research in [[Oslo]]. In 1964 he completed his [[habilitation]] at the Technische Hochschule Stuttgart (now the University of Stuttgart) with a thesis on the influence of [[crystallographic defect|lattice defects]] on [[nucleation]] in solids (''Einfluss von Gitterbaufehlern auf die Keimbildung in Festkörpern'').<ref name="Persönliches-1" /> In 1965 he was appointed professor at the Institute for Metal Physics of the [[University of Göttingen]].<ref name="Persönliches-1" /> In 1968 he accepted a chair at the newly founded [[Ruhr University Bochum]], where he became full professor of materials science and established the Institute for Materials.<ref name="Persönliches-1" />
+
+Hornbogen held visiting professorships at numerous universities abroad, including the [[Mines Nancy|École des Mines]] in Nancy (France), [[Tongji University]] in Shanghai (China), [[National Tsing Hua University]] (Taiwan) and the [[University of Virginia]] (United States), and spent a research stay at the [[IBM Almaden Research Center|IBM Almaden Laboratory]] in California.<ref name="Persönliches-1" />
+
+He died in [[Potsdam]] on 16 April 2020.<ref name="dgm.de-1" />
+
+== Research ==
+Hornbogen worked on a broad range of topics in materials science and developed fundamental concepts concerning [[Microstructure|microstructure]]–property relationships in metallic and non-metallic materials. His early work dealt with, among other things, [[aluminium]]-,<ref name="Hornbogen1993-1" /> [[copper]]-<ref name="Saji1978-1" /><ref name="Hornbogen1967-1" /> and [[iron]]-based alloys,<ref name="Hornbogen1976-1" /><ref name="Hornbogen1962-1" /> and addressed fundamental problems such as [[Precipitation hardening|precipitation]],<ref name="Hornbogen1962-1" /><ref name="Hornbogen1979-1" /><ref name="Gleiter1968-1" /> [[Recrystallization (metallurgy)|recrystallization]]<ref name="Ahlborn1969-1" /><ref name="Kreye1970-1" /> and the interaction of [[Dislocation|dislocations]] with other elements of microstructure.<ref name="Gleiter1968-1" /><ref name="Blankenship1993-1" />
+
+A central theme of his research was the systematic investigation of the relationship between [[microstructure]],<ref name="Hornbogen1989-1" /> [[Strength of materials|strength]],<ref name="Hornbogen1993-1" /> [[Fatigue (material)|fatigue]], [[Fracture mechanics|crack propagation and fracture behaviour]],<ref name="Hornbogen1976-1" /><ref name="Hornbogen2004-1" /><ref name="Eggeler2004-1" /><ref name="Hornbogen1980-1" /> as well as [[friction]] and [[wear]] of metallic materials.<ref name="Hornbogen1975-1" /> He later extended his research to other classes of materials such as [[polymer]]s.<ref name="Hornbogen2006-1" /><ref name="Quach1989-1" /><ref name="Sandt1981-1" />
+
+Hornbogen became particularly well known for his work on [[Martensite|martensitic transformations]]<ref name="Hornbogen1985-1" /><ref name="Hornbogen1978-1" /> and [[shape-memory alloy]]s,<ref name="Hornbogen2004-1" /><ref name="Eggeler2004-1" /> a subject he had begun with his doctoral thesis in 1956<ref name="Hornbogen1956-1" /> and later developed systematically.
+
+== Honours and awards ==
+Hornbogen received numerous national and international awards, including:
+* 1962/1963: Grossmann Award of the [[ASM International (society)|American Society for Metals (ASM)]]<ref name="Persönliches-1" />
+* 1965: Masing Memorial Prize of the {{ill|German Society for Materials Science|de|Deutsche Gesellschaft für Materialkunde|lt=Deutsche Gesellschaft für Materialkunde}} (DGM)<ref name="dgm-masing" />
+* 1979: R. F. Mehl Award of the [[The Minerals, Metals & Materials Society|TMS (The Minerals, Metals & Materials Society)]]<ref name="Persönliches-1" />
+* 1984: Médaille Réaumur of the Société Française de Métallurgie<ref name="Persönliches-1" />
+* 1990: Roland Mitsche Prize of the DGM and the Eisenhütte Österreich<ref name="dgm-mitsche" />
+* 1991: Heyn Commemorative Medal of the DGM<ref name="dgm-heyn" />
+* 1991: Full member of the [[North Rhine-Westphalian Academy of Sciences, Humanities and the Arts]]<ref name="Persönliches-1" /><ref name="awk-2020" />
+* 2002: Member of the [[acatech|German Academy of Science and Engineering (acatech)]]<ref name="dgm.de-1" /><ref name="acatech-2020" />
+
+== Selected publications ==
+Hornbogen was author and co-author of numerous books and articles in peer-reviewed journals, including:
+
+=== Books ===
+* {{cite book |last1=Werner |first1=Ewald |last2=Hornbogen |first2=Erhard |last3=Jost |first3=Norbert |last4=Eggeler |first4=Gunther |title=Fragen und Antworten zu Werkstoffe |trans-title=Questions and answers on materials |publisher=Springer |location=Berlin, Heidelberg |year=2019 |isbn=978-3-662-58844-4 |doi=10.1007/978-3-662-58845-1 |language=de}}
+* {{cite book |last1=Hornbogen |first1=Erhard |last2=Bode |first2=Ralf |last3=Donner |first3=Petra |title=Recycling |publisher=Springer |location=Berlin, Heidelberg |year=1993 |isbn=978-3-642-48079-9 |doi=10.1007/978-3-642-48078-2 |language=de}}
+* {{cite book |last1=Hornbogen |first1=Erhard |last2=Eggeler |first2=Gunther |last3=Werner |first3=Ewald |title=Werkstoffe: Aufbau und Eigenschaften von Keramik-, Metall-, Polymer- und Verbundwerkstoffen |trans-title=Materials: structure and properties of ceramic, metal, polymer and composite materials |publisher=Springer |location=Berlin, Heidelberg |year=2019 |isbn=978-3-662-58846-8 |doi=10.1007/978-3-662-58847-5 |language=de}}
+* {{cite book |last1=Hornbogen |first1=Erhard |last2=Warlimont |first2=Hans |last3=Skrotzki |first3=Birgit |author-link3=:de:Birgit Skrotzki |title=Metalle: Struktur und Eigenschaften der Metalle und Legierungen |trans-title=Metals: structure and properties of metals and alloys |publisher=Springer |location=Berlin, Heidelberg |year=2019 |isbn=978-3-662-57762-2 |doi=10.1007/978-3-662-57763-9 |language=de}}
+
+=== Journal articles ===
+* {{cite journal |last1=Hornbogen |first1=Erhard |last2=Wassermann |first2=Günter |title=Über den Einfluß von Spannungen und das Auftreten von Umwandlungsplastizität bei der β<sub>1</sub>–β″-Umwandlung des Messings |trans-title=On the influence of stresses and the occurrence of transformation plasticity in the β<sub>1</sub>–β″ transformation of brass |journal=Zeitschrift für Metallkunde |volume=47 |issue=6 |date=1 June 1956 |pages=427–433 |doi=10.1515/ijmr-1956-470614 |language=de}}
+* {{cite journal |last1=Gleiter |first1=H. |author-link1=Herbert Gleiter |last2=Hornbogen |first2=E. |title=Precipitation hardening by coherent particles |journal=Materials Science and Engineering |volume=2 |issue=6 |date=March 1968 |pages=285–302 |doi=10.1016/0025-5416(68)90047-5}}
+* {{cite journal |last1=Hornbogen |first1=Erhard |last2=Zum Gahr |first2=Karl-Heinz |title=Microstructure and fatigue crack growth in a γ-Fe-Ni-Al alloy |journal=Acta Metallurgica |volume=24 |issue=6 |date=June 1976 |pages=581–592 |doi=10.1016/0001-6160(76)90104-8}}
+* {{cite journal |last1=Hornbogen |first1=E. |last2=Friedrich |first2=K. |title=On the use of partial properties to interpret the bulk crack propagation behaviour of coarse two-phase materials |journal=Journal of Materials Science |volume=15 |issue=9 |date=September 1980 |pages=2175–2182 |doi=10.1007/BF00552304}}
+* {{cite journal |last1=Hornbogen |first1=E. |last2=Starke |first2=E. A. |title=Overview no. 102: Theory assisted design of high strength low alloy aluminum |journal=Acta Metallurgica et Materialia |volume=41 |issue=1 |date=January 1993 |pages=1–16 |doi=10.1016/0956-7151(93)90334-O}}
+* {{cite journal |last1=Eggeler |first1=G. |last2=Hornbogen |first2=E. |last3=Yawny |first3=A. |last4=Heckmann |first4=A. |last5=Wagner |first5=M. |title=Structural and functional fatigue of NiTi shape memory alloys |journal=Materials Science and Engineering: A |volume=378 |issue=1–2 |date=July 2004 |pages=24–33 |doi=10.1016/j.msea.2003.10.327}}
+
+== References ==
+{{Reflist|refs=
+<ref name="Persönliches-1">{{cite journal |title=Persönliches / Personal Notes |journal=Practical Metallography |volume=32 |issue=4 |date=1 April 1995 |pages=214–215 |doi=10.1515/pm-1995-320409 |issn=2195-8599}}</ref>
+<ref name="dgm.de-1">{{cite web |url=https://dgm.de/jahresbericht/2020/artikel-1?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=4741&cHash=0fbbb33e64bf42ff6a35fa9ec56f861d0ca990d5f63e2f5dfdf66818e70b5661 |title=Die DGM trauert um Prof. em. Dr.-Ing. Dr. h.c. Erhard Hornbogen |trans-title=The DGM mourns Prof. em. Dr.-Ing. Dr. h.c. Erhard Hornbogen |publisher=Deutsche Gesellschaft für Materialkunde |date=27 April 2020 |access-date=22 November 2026 |language=de}}</ref>
+<ref name="dgm-masing">{{cite web |url=https://dgm.de/de/die-dgm/ehrungen-auszeichnungen/masing-gedaechtnispreis |title=Masing-Gedächtnispreis |trans-title=Masing Memorial Prize |publisher=Deutsche Gesellschaft für Materialkunde |access-date=22 November 2026 |language=de}}</ref>
+<ref name="dgm-mitsche">{{cite web |url=https://dgm.de/de/die-dgm/ehrungen-auszeichnungen/roland-mitsche-preis |title=Roland-Mitsche-Preis |trans-title=Roland Mitsche Prize |publisher=Deutsche Gesellschaft für Materialkunde |access-date=22 November 2026 |language=de}}</ref>
+<ref name="dgm-heyn">{{cite web |url=https://dgm.de/de/die-dgm/ehrungen-auszeichnungen/heyn-denkmuenze |title=Heyn-Denkmünze |trans-title=Heyn Commemorative Medal |publisher=Deutsche Gesellschaft für Materialkunde |access-date=22 November 2026 |language=de}}</ref>
+<ref name="awk-2020">{{cite book |title=Jahrbuch 2019/2020 der Nordrhein-Westfälischen Akademie der Wissenschaften und der Künste |trans-title=Yearbook 2019/2020 of the North Rhine-Westphalian Academy of Sciences, Humanities and the Arts |publisher=Nordrhein-Westfälische Akademie der Wissenschaften und der Künste |year=2021 |url=https://www.awk.nrw/fileadmin/user_upload/img/Publikationen_der_Akademie/AWK_Jahrbuch_2020_165x240_RZ_Ansicht_EINZEL.pdf |language=de}}</ref>
+<ref name="acatech-2020">{{cite report |title=acatech Jahresbericht 2020 |trans-title=acatech Annual Report 2020 |publisher=acatech – Deutsche Akademie der Technikwissenschaften |year=2021 |url=https://www.acatech.de/publikation/jahresbericht-2020/ |language=de}}</ref>
+<ref name="Hornbogen1956-1">{{cite journal |last1=Hornbogen |first1=Erhard |last2=Wassermann |first2=Günter |title=Über den Einfluß von Spannungen und das Auftreten von Umwandlungsplastizität bei der β<sub>1</sub>–β″-Umwandlung des Messings |trans-title=On the influence of stresses and the occurrence of transformation plasticity in the β<sub>1</sub>–β″ transformation of brass |journal=Zeitschrift für Metallkunde |volume=47 |issue=6 |date=1 June 1956 |pages=427–433 |doi=10.1515/ijmr-1956-470614 |issn=2195-8556 |language=de}}</ref>
+<ref name="Hornbogen1993-1">{{cite journal |last1=Hornbogen |first1=E. |last2=Starke |first2=E. A. |title=Overview no. 102: Theory assisted design of high strength low alloy aluminum |journal=Acta Metallurgica et Materialia |volume=41 |issue=1 |date=January 1993 |pages=1–16 |doi=10.1016/0956-7151(93)90334-O}}</ref>
+<ref name="Saji1978-1">{{cite journal |last1=Saji |first1=Shigeoki |last2=Hornbogen |first2=Erhard |title=Combined Recrystallization and Precipitation Reactions in a Cu-4 Wt.% Ti-Alloy |journal=Zeitschrift für Metallkunde |volume=69 |issue=12 |date=1 December 1978 |pages=741–746 |doi=10.1515/ijmr-1978-691202 |issn=2195-8556}}</ref>
+<ref name="Hornbogen1967-1">{{cite journal |last1=Hornbogen |first1=E. |last2=Warlimont |first2=H. |title=Die bainitische Umwandlung des β-Messings |trans-title=The bainitic transformation of β-brass |journal=Acta Metallurgica |volume=15 |issue=5 |date=May 1967 |pages=943–951 |doi=10.1016/0001-6160(67)90376-8 |language=de}}</ref>
+<ref name="Hornbogen1976-1">{{cite journal |last1=Hornbogen |first1=Erhard |last2=Zum Gahr |first2=Karl-Heinz |title=Microstructure and fatigue crack growth in a γ-Fe-Ni-Al alloy |journal=Acta Metallurgica |volume=24 |issue=6 |date=June 1976 |pages=581–592 |doi=10.1016/0001-6160(76)90104-8}}</ref>
+<ref name="Hornbogen1962-1">{{cite journal |last=Hornbogen |first=E. |title=The role of strain energy during precipitation of copper and gold from alpha iron |journal=Acta Metallurgica |volume=10 |issue=5 |date=May 1962 |pages=525–533 |doi=10.1016/0001-6160(62)90197-9}}</ref>
+<ref name="Hornbogen1979-1">{{cite journal |last=Hornbogen |first=Erhard |title=Combined reactions |journal=Metallurgical Transactions A |volume=10 |issue=8 |date=August 1979 |pages=947–972 |doi=10.1007/BF02811643 |issn=0360-2133}}</ref>
+<ref name="Gleiter1968-1">{{cite journal |last1=Gleiter |first1=H. |author-link1=Herbert Gleiter |last2=Hornbogen |first2=E. |title=Precipitation hardening by coherent particles |journal=Materials Science and Engineering |volume=2 |issue=6 |date=March 1968 |pages=285–302 |doi=10.1016/0025-5416(68)90047-5}}</ref>
+<ref name="Ahlborn1969-1">{{cite journal |last1=Ahlborn |first1=H. |last2=Hornbogen |first2=E. |last3=Köster |first3=U. |title=Recrystallisation mechanism and annealing texture in aluminium-copper alloys |journal=Journal of Materials Science |volume=4 |issue=11 |date=November 1969 |pages=944–950 |doi=10.1007/BF00555308 |issn=0022-2461}}</ref>
+<ref name="Kreye1970-1">{{cite journal |last1=Kreye |first1=H. |last2=Hornbogen |first2=E. |title=Recrystallisation of supersaturated copper-cobalt solid solutions |journal=Journal of Materials Science |volume=5 |issue=2 |date=February 1970 |pages=89–95 |doi=10.1007/BF00554625 |issn=0022-2461}}</ref>
+<ref name="Blankenship1993-1">{{cite journal |last1=Blankenship |first1=C. P. |last2=Hornbogen |first2=E. |last3=Starke |first3=E. A. |title=Predicting slip behavior in alloys containing shearable and strong particles |journal=Materials Science and Engineering: A |volume=169 |issue=1–2 |date=September 1993 |pages=33–41 |doi=10.1016/0921-5093(93)90596-7}}</ref>
+<ref name="Hornbogen1989-1">{{cite journal |last=Hornbogen |first=E. |title=Fractals in microstructure of metals |journal=International Materials Reviews |volume=34 |issue=1 |date=January 1989 |pages=277–296 |doi=10.1179/imr.1989.34.1.277 |issn=0950-6608}}</ref>
+<ref name="Hornbogen2004-1">{{cite journal |last=Hornbogen |first=E. |title=Review: Thermo-mechanical fatigue of shape memory alloys |journal=Journal of Materials Science |volume=39 |issue=2 |date=January 2004 |pages=385–399 |doi=10.1023/B:JMSC.0000011492.88523.d3 |issn=0022-2461}}</ref>
+<ref name="Eggeler2004-1">{{cite journal |last1=Eggeler |first1=G. |last2=Hornbogen |first2=E. |last3=Yawny |first3=A. |last4=Heckmann |first4=A. |last5=Wagner |first5=M. |title=Structural and functional fatigue of NiTi shape memory alloys |journal=Materials Science and Engineering: A |volume=378 |issue=1–2 |date=July 2004 |pages=24–33 |doi=10.1016/j.msea.2003.10.327}}</ref>
+<ref name="Hornbogen1980-1">{{cite journal |last1=Hornbogen |first1=E. |last2=Friedrich |first2=K. |title=On the use of partial properties to interpret the bulk crack propagation behaviour of coarse two-phase materials |journal=Journal of Materials Science |volume=15 |issue=9 |date=September 1980 |pages=2175–2182 |doi=10.1007/BF00552304 |issn=0022-2461}}</ref>
+<ref name="Hornbogen1975-1">{{cite journal |last=Hornbogen |first=E. |title=The role of fracture toughness in the wear of metals |journal=Wear |volume=33 |issue=2 |date=July 1975 |pages=251–259 |doi=10.1016/0043-1648(75)90280-X}}</ref>
+<ref name="Hornbogen2006-1">{{cite journal |last=Hornbogen |first=E. |title=Comparison of Shape Memory Metals and Polymers |journal=Advanced Engineering Materials |volume=8 |issue=1–2 |date=February 2006 |pages=101–106 |doi=10.1002/adem.200500193 |issn=1438-1656}}</ref>
+<ref name="Quach1989-1">{{cite journal |last1=Quach |first1=L. |last2=Hornbogen |first2=E. |last3=Volksen |first3=W. |last4=Economy |first4=J. |title=Structure and morphology of the 60/40 poly(''p''-oxybenzoate-co-ethylene terephthalate) copolymer |journal=Journal of Polymer Science Part A: Polymer Chemistry |volume=27 |issue=3 |date=February 1989 |pages=775–784 |doi=10.1002/pola.1989.080270303 |issn=0887-624X}}</ref>
+<ref name="Sandt1981-1">{{cite journal |last1=Sandt |first1=A. |last2=Hornbogen |first2=E. |title=Normal and anomalous fatigue crack propagation (FCP) of thermoplastic polymers |journal=Journal of Materials Science |volume=16 |issue=10 |date=October 1981 |pages=2915–2919 |doi=10.1007/BF02402860 |issn=0022-2461}}</ref>
+<ref name="Hornbogen1985-1">{{cite journal |last=Hornbogen |first=E. |title=The effect of variables on martensitic transformation temperatures |journal=Acta Metallurgica |volume=33 |issue=4 |date=April 1985 |pages=595–601 |doi=10.1016/0001-6160(85)90024-0}}</ref>
+<ref name="Hornbogen1978-1">{{cite journal |last=Hornbogen |first=Erhard |title=Martensitic transformation at a propagating crack |journal=Acta Metallurgica |volume=26 |issue=1 |date=January 1978 |pages=147–152 |doi=10.1016/0001-6160(78)90211-0}}</ref>
+}}
+
+{{DEFAULTSORT:Hornbogen, Erhard}}
+[[:Category:1930 births]]
+[[:Category:2020 deaths]]
+[[:Category:People from Greiz]]
+[[:Category:German materials scientists]]
+[[:Category:20th-century German physicists]]
+[[:Category:Clausthal University of Technology alumni]]
+[[:Category:University of Stuttgart alumni]]
+[[:Category:Academic staff of the University of Göttingen]]
+[[:Category:Academic staff of Ruhr University Bochum]]
+[[:Category:Members of the North Rhine-Westphalian Academy of Sciences, Humanities and the Arts]]
+[[:Category:Members of acatech]]

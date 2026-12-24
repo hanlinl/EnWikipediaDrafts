@@ -1,0 +1,158 @@
+
+{{AfC submission|d|corp|u=AbuS1975|ns=118|decliner=DoubleGrazing|declinets=20261110080529|ts=20261110075255}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Primary sources do not establish notability per [[WP:ORG]]. [[User:DoubleGrazing|DoubleGrazing]] ([[User talk:DoubleGrazing|talk]]) 08:05, 10 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT & Claude to organise my draft, understand Wikipedia formatting and check the citations. They also helped me with some wording. I checked the facts and references using the available documents and sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:AbuS1975|AbuS1975]] ([[User talk:AbuS1975|talk]]) 07:52, 10 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:AbuS1975|AbuS1975]] ([[User talk:AbuS1975|talk]]) 12:06, 30 October 2026 (UTC)}}
+
+----
+
+{{Short description|Engineering college in Coimbatore, India}}
+{{Draft topics|south-asia|education}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox university
+| name = Dhaanish Ahmed Institute of Technology
+| image = Dhaanish Ahmed Institute of Technology main building.jpg
+| caption = Main building of Dhaanish Ahmed Institute of Technology, Coimbatore
+| type = Private engineering college
+| established = 2013
+| undergrad = 761 (2024–25)<ref name="NIRF">{{cite web
+ |title=Submitted Institute Data for NIRF 2026 – Overall: Dhaanish Ahmed Institute of Technology
+ |url=https://www.dhaanishitech.ac.in/nirf
+ |publisher=Dhaanish Ahmed Institute of Technology
+ |access-date=4 November 2026
+}}</ref>
+| affiliations = [[Anna University]]
+| accreditation = [[National Assessment and Accreditation Council|NAAC]] (B++)
+| city = [[Coimbatore]]
+| state = [[Tamil Nadu]]
+| country = India
+| coordinates = {{coord|10.8483|76.8788|type:edu|display=inline,title}}
+| website = {{URL|https://www.dhaanishitech.ac.in}}
+}}
+
+'''Dhaanish Ahmed Institute of Technology''' (also known as '''Dhaanish iTech''') is a private engineering institution located in Coimbatore, Tamil Nadu, India. Established in 2013, the institution is managed by the M. R. Educational Trust. It is provisionally affiliated with Anna University and approved by the All India Council for Technical Education (AICTE).<ref name="AICTE">{{cite web
+ |title=Extension of Approval 2026–27
+ |url=https://media.dhaanishitech.ac.in/uploads/1779526537196-EOA_Report_2026-2027.pdf
+ |publisher=All India Council for Technical Education
+ |date=22 April 2026
+ |access-date=31 October 2026
+}}</ref><ref name="Affiliation">{{cite web
+ |title=Anna University Affiliation 2025–26
+ |url=https://media.dhaanishitech.ac.in/uploads/1779526463630-AU_Affiliation_-_2025-26.pdf
+ |publisher=Anna University
+ |date=31 July 2025
+ |access-date=31 October 2026
+}}</ref> The institution is a co-educational minority institution.<ref name="MD">{{cite web
+ |title=AICTE Mandatory Disclosure 2026
+ |url=https://media.dhaanishitech.ac.in/uploads/1780557997583-AICTE-Mandatory-Disclosure-2026.pdf
+ |publisher=Dhaanish Ahmed Institute of Technology
+ |date=6 January 2026
+ |access-date=4 November 2026
+}}</ref>
+
+== History ==
+
+According to the college's About page, the group's first school opened in Ayanavaram, Chennai, in 1975.<ref name="AboutDAIT">{{cite web
+ |title=About Us
+ |url=https://www.dhaanishitech.ac.in/about
+ |publisher=Dhaanish Ahmed Institute of Technology
+ |access-date=5 November 2026
+}}</ref> Dhanish Matriculation Higher Secondary School, Kolathur, was founded in 1989 under the Ayanavaram Educational Trust by K. Moosa, according to the school's website.<ref name="KolathurSchool">{{cite web
+ |title=Dhanish School at a Glance
+ |url=https://www.dhanishschool.com/index.php
+ |publisher=Dhanish Matriculation Higher Secondary School
+ |access-date=5 November 2026
+}}</ref>
+
+In a 2022 petition before the Madras High Court, the Ayanavaram Educational Trust stated that it was formed on 10 November 1989 and that Dhaanish Ahmed College of Engineering was established in 2002.<ref name="HC2022">{{cite web
+ |title=Ayanavaram Educational Trust vs The Sub-Registrar Officer, W.P. No. 5862 of 2022
+ |url=https://ecourtsindia.com/cnr/HCMA010338292022/order-1
+ |publisher=Madras High Court
+ |via=eCourtsIndia
+ |date=24 March 2022
+ |access-date=5 November 2026
+}}</ref>
+
+The institution was established in 2013, according to the All India Council for Technical Education's approval records.<ref name="AICTE" /> The Information Technology programme began in the 2025–26 academic year, according to the affiliation record.<ref name="Affiliation" /> The 2026–27 AICTE approval lists the M. R. Educational Trust as the society or trust managing the institution.<ref name="AICTE" />
+
+== Academics ==
+
+The institute offers undergraduate programmes in engineering and technology across nine disciplines:<ref name="AICTE" />
+
+* B.E. Biomedical Engineering
+* B.E. Computer Science and Engineering
+* B.E. Computer Science and Engineering (Artificial Intelligence and Machine Learning)
+* B.E. Computer Science and Engineering (Cyber Security)
+* B.E. Electronics and Communication Engineering
+* B.E. Robotics and Automation
+* B.Tech. Artificial Intelligence and Data Science
+* B.Tech. Food Technology
+* B.Tech. Information Technology
+
+== Accreditation and recognition ==
+
+The institution was accredited by the National Assessment and Accreditation Council (NAAC) with a B++ grade in July 2024.<ref name="NAAC">{{cite web
+ |title=NAAC Accreditation Certificate
+ |url=https://media.dhaanishitech.ac.in/uploads/1779534053367-NAAC_Certificate.pdf
+ |publisher=National Assessment and Accreditation Council
+ |date=19 July 2024
+ |access-date=31 October 2026
+}}</ref>
+
+It is recognised under Section 2(f) of the University Grants Commission Act, 1956.<ref name="UGC">{{cite web
+ |title=UGC Section 2(f) Approval
+ |url=https://media.dhaanishitech.ac.in/uploads/1779535809339-2F_Approval_Copy.pdf
+ |publisher=University Grants Commission
+ |date=16 January 2025
+ |access-date=31 October 2026
+}}</ref>
+
+The University Grants Commission lists Dhaanish Ahmed Institute of Technology among its approved autonomous colleges for the period 2025–26 to 2029–30, in its list dated 30 June 2026.<ref name="Autonomous">{{cite web
+ |title=List of 1877 Approved Autonomous Colleges as on 30.06.2026
+ |url=https://www.ugc.gov.in/pdfnews/8688705_List-of-Autonomous-Colleges.pdf
+ |publisher=University Grants Commission
+ |date=30 June 2026
+ |access-date=16 November 2026
+}}</ref>
+
+The Directorate of Technical Education, Government of Tamil Nadu, also lists Dhaanish Ahmed Institute of Technology (college code 2349) in its section for autonomous self-financing engineering colleges.<ref name="DoTE">{{cite web
+ |title=Self Financing Engineering Colleges – Autonomous
+ |url=https://dte.tn.gov.in/self-financing-engineering-colleges
+ |publisher=Directorate of Technical Education, Government of Tamil Nadu
+ |at=College code 2349
+ |access-date=16 November 2026
+}}</ref>
+
+In 2026, the Ministry of Education's Innovation Cell gave the Institution's Innovation Council at Dhaanish Ahmed Institute of Technology a four-star rating for its activities during the 2024–25 academic year.<ref name="IICrating">{{cite web
+ |title=Institution's Innovation Council Rating Certificate – Dhaanish Ahmed Institute of Technology
+ |url=https://media.dhaanishitech.ac.in/uploads/1791369907159-Dhaanish_iTech_4Star_IIC_Certifications.webp
+ |publisher=Ministry of Education's Innovation Cell
+ |date=16 April 2026
+ |access-date=4 November 2026
+}}</ref><ref name="IICperformance">{{cite web
+ |title=IIC Annual Performance for the Academic Year 2024–25
+ |url=https://iic.mic.gov.in/iic-ratings2025
+ |publisher=Institution's Innovation Council, Ministry of Education's Innovation Cell
+ |at=Dhaanish Ahmed Institute of Technology, Coimbatore, Tamil Nadu, Southern Zone
+ |access-date=4 November 2026
+}}</ref>
+
+== Campus ==
+
+The campus has a library, digital classrooms, an auditorium and sports facilities.<ref name="MD" />
+
+== References ==
+
+{{reflist}}
+
+{{Draft categories|
+[[Category:Engineering colleges in Coimbatore]]
+[[Category:Colleges affiliated to Anna University]]
+[[Category:Educational institutions established in 2013]]
+}}

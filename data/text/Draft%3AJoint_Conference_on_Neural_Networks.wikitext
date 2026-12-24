@@ -1,0 +1,109 @@
+{{Short description|Neural network research conference}}
+{{Draft topics|computing}}
+{{AfC topic|other}}
+{{AfC submission|||ts=20261030165701|u=~2026-49997-34|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://chatgpt.com/c/6ae4cb2b-861c-83ed-86f6-55d0ab079e23</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-49997-34|~2026-49997-34]] ([[User talk:~2026-49997-34|talk]]) 16:57, 30 October 2026 (UTC)}}
+{{AfC submission|d|nn|u=~2026-49997-34|ns=118|decliner=DoubleGrazing|declinets=20261030131950|ts=20261030124724}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Primary sources do not establish notability, we need to see significant coverage, directly of this subject, in multiple secondary sources that are reliable and entirely independent. [[User:DoubleGrazing|DoubleGrazing]] ([[User talk:DoubleGrazing|talk]]) 13:19, 30 October 2026 (UTC)}}
+{{AfC comment|1=Note that references 2 and 8 are duplicates of the same primary source ("IJCNN Past Conferences"). please merge them using a [[WP:REFNAME|named reference]]. [[User:Suitskvarts|Suitskvarts]] ([[User talk:Suitskvarts|talk]]) 18:49, 19 November 2026 (UTC)}}
+----
+
+The '''International Joint Conference on Neural Networks''' ('''IJCNN''') is an annual scientific conference devoted to [[artificial neural network]]s and related areas of [[machine learning]] and [[computational neuroscience]]. It is jointly organized by the [[International Neural Network Society]] (INNS) and the [[IEEE Computational Intelligence Society]] (IEEE CIS).<ref name="INNS">{{cite web
+|url=https://www.inns.org/events-footer
+|title=International Joint Conference on Neural Networks (IJCNN)
+|publisher=International Neural Network Society
+|access-date=30 October 2026
+}}</ref>
+
+The first conference held under the IJCNN name took place in [[Washington, D.C.]], in June 1989.<ref>{{cite web
+|url=https://www.inns.org/ijcnn-past-conferences
+|title=IJCNN Past Conferences
+|publisher=International Neural Network Society
+|access-date=30 October 2026
+}}</ref> A contemporary volume on international neural-network research reported that the meeting attracted more than 2,200 participants, at a time when attendance at neural-network conferences had previously remained below 300.<ref>{{cite book
+|title=INNC 90 Paris: International Neural Network Conference
+|publisher=Kluwer Academic Publishers
+|year=1990
+|doi=10.1007/978-94-009-0643-3
+}}</ref>
+
+IJCNN continued to be held in Washington and other cities during the following years. The January 1990 Washington meeting was the subject of a report in the journal ''[[Neurocomputing]]''.<ref>{{cite journal
+|last=Johnson
+|first=Ron
+|title=International joint conference on neural networks - IJCNN-WASH-DC-90, January 15–19, 1990, Washington, DC
+|journal=Neurocomputing
+|volume=2
+|issue=1
+|year=1990
+|pages=39–41
+|doi=10.1016/0925-2312(90)90016-K
+}}</ref>
+
+By the 2000s, the conference covered a broad range of neural-network research and applications. A report on IJCNN 2007 published in ''IEICE ESS Fundamentals Review'' described a program of about 60 sessions and 550 papers, with work on neural networks, robotics, data analysis, signal processing and neural hardware.<ref>{{cite journal
+|title=International Joint Conference on Neural Networks
+|journal=IEICE ESS Fundamentals Review
+|volume=1
+|issue=3
+|year=2008
+|page=79
+|doi=10.1587/essfr.1.3_79
+|url=https://www.jstage.jst.go.jp/article/essfr/1/3/1_3_3_79/_article/-char=en
+}}</ref>
+
+An editorial published in Wiley's ''[[Expert Systems]]'' following IJCNN 2017 described it as a leading conference in neural-network research.<ref>{{cite journal
+|last1=García-Rodríguez
+|first1=José
+|last2=Escalera
+|first2=Sergio
+|last3=Psarrou
+|first3=Alexandra
+|last4=Guyon
+|first4=Isabelle
+|title=Expert systems: Special issue on Machine Learning Methods Neural Networks applied to Vision and Robotics (MLMVR)
+|journal=Expert Systems
+|volume=35
+|issue=2
+|year=2018
+|doi=10.1111/exsy.12258
+}}</ref> IJCNN received an A ranking in several editions of the CORE conference ranking between 2008 and 2020, and a B ranking in CORE 2021 and 2023 and ICORE 2026.<ref>{{cite web
+|url=https://portal.core.edu.au/conf-ranks/685/
+|title=IEEE International Joint Conference on Neural Networks
+|website=ICORE Conference Portal
+|access-date=30 October 2026
+}}</ref>
+
+In even-numbered years, IJCNN is generally held as part of the [[IEEE World Congress on Computational Intelligence]] (WCCI).<ref>{{cite web
+|url=https://www.inns.org/ijcnn-past-conferences
+|title=IJCNN Past Conferences
+|publisher=International Neural Network Society
+|access-date=30 October 2026
+}}</ref>
+
+== Program and scope ==
+
+The conference includes research on neural networks and related areas such as machine learning, deep learning, computational neuroscience, computer vision, robotics and reinforcement learning. Its program consists of peer-reviewed papers together with plenary talks, tutorials, workshops, competitions and special sessions.<ref name="INNS"/>
+
+== See also ==
+
+* [[Artificial neural network]]
+* [[Computational intelligence]]
+* [[Computational neuroscience]]
+* [[IEEE Computational Intelligence Society]]
+* [[International Neural Network Society]]
+* [[IEEE World Congress on Computational Intelligence]]
+
+== References ==
+
+{{reflist}}
+
+== External links ==
+
+* [https://www.inns.org/events-footer Official IJCNN page]
+* [https://www.inns.org/ijcnn-past-conferences Past conferences]
+
+[[:Category:Artificial intelligence conferences]]
+[[:Category:Computer science conferences]]
+[[:Category:Neural networks]]
+[[:Category:Computational neuroscience]]
+[[:Category:IEEE conferences]]

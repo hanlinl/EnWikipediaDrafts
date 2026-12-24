@@ -1,0 +1,40 @@
+{{AfC submission|d|bio|u=Katie Schneider 34|ns=118|decliner=Dan arndt|declinets=20261224035036|reason2=ilc|ts=20261224030154}} <!-- Do not remove this line! -->
+{{AfC submission|d|reason|Resubmitted without improvement.|u=Katie Schneider 34|ns=118|decliner=Mwwv|declinets=20261216143841|small=yes|ts=20261215233911}} <!-- Do not remove this line! -->
+{{AfC submission|d|v|u=Katie Schneider 34|ns=118|decliner=S0091|declinets=20261201210727|reason2=ai|small=yes|ts=20261201204429}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Is almost entirely reliant on [[WP:PST|primary sources]], which are not independent of the subject. [[User:Dan arndt|Dan arndt]] ([[User talk:Dan arndt|talk]]) 03:50, 24 December 2026 (UTC)}}
+
+{{AfC comment|1=In addition to the above, none of the sources are reliable [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 21:07, 1 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: I used Google Gemini for tips on how to structure the entry and what to include or omit. <!--Comment automatically added by the Submission Wizard--> [[User:Katie Schneider 34|Katie Schneider 34]] ([[User talk:Katie Schneider 34|talk]]) 20:44, 1 December 2026 (UTC)}}
+
+----
+{{Draft topics|biography|north-america|computing|technology}}
+{{AfC topic|blp}}
+
+'''Margy Ross''' is a thought leader on the subject of [[Data warehouse|data warehousing]] and [[dimensional modeling]]. The former president of DecisionWorks Consulting, The Kimball Group and co-author of The Data Warehouse Toolkit series, Margy established the foundational concepts of dimensional modeling and business intelligence (BI) methodology. She has consulted for the majority of the Fortune 100 and her books have sold over 450,000 copies worldwide.<ref>{{Cite web |title=About DecisionWorks {{!}} Dimensional Modeling and DW/BI Experts |url=https://decisionworks.com/about-decisionworks/ |access-date=2026-12-01 |website=DecisionWorks Consulting |language=en-US}}</ref>
+
+== Early Life and Education ==
+Margy was born in 1959 and grew up in Chesterland, OH. She attended Northwestern University, earning a Bachelor of Science degree in Industrial Engineering in 1981.<ref>{{Cite web |title=About DecisionWorks {{!}} Dimensional Modeling and DW/BI Experts |url=https://decisionworks.com/about-decisionworks/ |access-date=2026-12-01 |website=DecisionWorks Consulting |language=en-US}}</ref>
+
+== Career ==
+Following her graduation from college in 1981, Margy joined Arthur Andersen & Co. in the consulting division. In 1984, she relocated to Los Angeles to join Metaphor Computer Systems, Inc., a decision support software startup backed by Hambrecht & Quist. Margy  served as a sales engineer before managing the company's Minneapolis and Cincinnati sales operations. Following IBM's acquisition of Metaphor, Margy departed the company.<ref>{{Cite web |title=About DecisionWorks {{!}} Dimensional Modeling and DW/BI Experts |url=https://decisionworks.com/about-decisionworks/ |access-date=2026-12-16 |website=DecisionWorks Consulting |language=en-US}}</ref>
+
+In 1994, Margy co-founded DecisionWorks Consulting, Inc. alongside Bob Becker and Nancy Rinn in Minnesota. DecisionWorks specialized in data warehouse and business intelligence consulting, project strategy, and business requirements analysis.<ref>{{Cite web |title=About DecisionWorks {{!}} Dimensional Modeling and DW/BI Experts |url=https://decisionworks.com/about-decisionworks/ |access-date=2026-12-01 |website=DecisionWorks Consulting |language=en-US}}</ref>
+
+In 2003, DecisionWorks Consulting began business with The Kimball Group, partnering with [[Ralph Kimball|Ralph]] and Julie Kimball, Joy Mundy, and Warren Thornthwaite. As president of The Kimball Group, Margy helped establish the "Kimball methodology" as an industry standard. Outside of consulting, Margy contributed to leading academic journals on the subject of dimensional modeling and the data warehouse lifecycle. Through Kimball University, she taught courses to tens of thousands of data practitioners worldwide. Following the closure of The Kimball Group in late 2015, Margy resumed operations as DecisionWorks Consulting.<ref>{{Cite web |title=Kimball Group {{!}} Dimensional Data Warehousing Experts |url=https://www.kimballgroup.com/ |access-date=2026-12-01 |website=Kimball Group |language=en-US}}</ref> <ref>{{Cite web |title=Kimball University: The 10 Essential Rules of Dimensional Modeling |url=https://www.informationweek.com/it-sectors/kimball-university-the-10-essential-rules-of-dimensional-modeling |access-date=2026-12-20 |website=Information Week |language=en-US}}</ref> <ref>{{Cite web |title=DecisionWorks Consulting {{!}} Dimensional DW/BI Experts |url=https://decisionworks.com/ |access-date=2026-12-01 |website=DecisionWorks Consulting |language=en-US}}</ref>
+
+=== Data Warehousing and Dimensional Modeling ===
+Margy's work centers on the practical application of dimensional modeling, a database design technique to support end-user queries in a data warehouse and the overall business intelligence lifecycle. The bottoms-up approach established standardized methodologies for structuring fact and dimension tables, handling slowly changing dimensions, and designing enterprise data warehouse bus architectures. This technique emphasized translating complex, business-driven analytical requirements into scalable data models, bridging the gap between technical database design and business intelligence stakeholders.<ref>{{Cite web |title=The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling, 3rd Edition {{!}} Wiley |url=https://www.wiley.com/en-us/the-data-warehouse-toolkit-the-definitive-guide-to-dimensional-modeling-3rd-edition-p-9781118732281 |access-date=2026-12-01 |website=Wiley.com |language=en}}</ref>
+
+== Publications ==
+Margy has authored and co-authored several widely cited books and articles on data warehousing and dimensional modeling:
+
+* [https://www.wiley.com/en-us/shop/general-introductory-computer-science/the-data-warehouse-lifecycle-toolkit-2nd-edition-p-9780470149775 The Data Warehouse Lifecycle Toolkit] (with Ralph Kimball, Laura Reeves, and Warren Thornthwaite; 1st ed. 1998, 2nd ed. 2008)
+* [https://www.wiley.com/en-us/shop/general-introductory-computer-science/the-data-warehouse-toolkit-the-definitive-guide-to-dimensional-modeling-3rd-edition-p-9781118732281 The Data Warehouse Toolkit: The Definitive Guide to Dimensional Modeling] (with Ralph Kimball; 2nd ed. 2002, 3rd ed. 2013)
+* [https://www.wiley.com/en-us/shop/general-introductory-computer-science/the-kimball-group-reader-relentlessly-practical-tools-for-data-warehousing-and-business-intelligence-remastered-collection-p-9781119216599 The Kimball Group Reader: Relentlessly Practical Tools for Data Warehousing and Business Intelligence] (with Ralph Kimball; 2010, remastered ed. 2016)
+
+== References ==
+{{Reflist}}
+
+#

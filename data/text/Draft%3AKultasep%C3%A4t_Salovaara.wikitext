@@ -1,0 +1,76 @@
+{{AfC submission|d|corp|u=NordicCraftArchive|ns=118|decliner=DoubleGrazing|declinets=20261221072718|ts=20261221001051}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=NordicCraftArchive|ns=118|decliner=TurquoiseGoose|declinets=20261220234438|small=yes|ts=20261220233413}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Of the sources cited, #4 does not provide significant coverage of Salovaara, and three of the others are the same (Velvet Matter), which leaves us a net total of two relevant sources; even if both of them were fully reliable and independent (which may or may not be the case), two isn't quite enough to satisfy [[WP:NCORP]]. [[User:DoubleGrazing|DoubleGrazing]] ([[User talk:DoubleGrazing|talk]]) 07:27, 21 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>AI was used to check references and format Wikicode. The original research and source articles are my own work.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:NordicCraftArchive|NordicCraftArchive]] ([[User talk:NordicCraftArchive|talk]]) 00:10, 21 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used an AI assistant to format the Wikicode and citation templates based on verified primary archival research and published sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:NordicCraftArchive|NordicCraftArchive]] ([[User talk:NordicCraftArchive|talk]]) 23:34, 20 December 2026 (UTC)}}
+
+----
+{{Short description|Finnish goldsmithing workshop (1955–1988)}}
+{{Draft topics|northern-europe|business-and-economics|stem}}
+{{AfC topic|soc}}
+
+{{Infobox company
+| name = Kultasepät Salovaara
+| type = Limited partnership (Ky)
+| industry = Goldsmithing, jewellery manufacturing
+| founded = 1955 in [[Turku]], Finland
+| hq_location_city = [[Turku]] / [[Kaarina]]
+| hq_location_country = [[Finland]]
+| products = Silver, gold and bronze jewellery
+}}
+
+'''Kultasepät Salovaara''' was a Finnish goldsmithing workshop and jewellery manufacturer active from 1955 to 1988.<ref name="scandi">{{cite web
+ |title=Kalevi Sara and Kultasepät Salovaara: Velvet Matter Opens Online Exhibition on Finnish Modernist Jewellery
+ |url=https://scandinaviandesign.com/kalevi-sara-kultasepat-salovaara-velvet-matter-exhibition/
+ |website=ScandinavianDesign.com
+ |date=20 December 2026
+}}</ref> Founded in [[Turku]], the firm expanded into a new factory on Pohjanpellonkatu in neighbouring [[Kaarina]] by 1976.<ref name="vm-exhibition">{{cite web
+ |title=The Discipline of Quiet Forms
+ |url=https://velvetmatter.art/exhibitions/the-discipline-of-quiet-forms-kalevi-sara/
+ |website=Velvet Matter
+ |access-date=21 December 2026
+}}</ref>
+
+== History and organisation ==
+
+During the 1960s and 1970s, Kultasepät Salovaara ranked among the leading precious-metal workshops in Turku, a major centre of post-war Finnish goldsmithing.<ref name="aamuset">{{cite news
+ |title=Turun kultaseppien yhdistys täyttää 70 vuotta
+ |url=https://aamuset.fi/artikkeli/1613526203
+ |work=Aamuset
+ |date=25 September 2015
+ |language=fi
+ |access-date=21 December 2026
+}}</ref> In its early years, Veikko Salovaara oversaw product design and model-making while Reino Salovaara managed manufacturing and commercial operations.<ref name="scandi" />
+
+At its peak, the workshop employed approximately 70 staff, including sixteen goldsmith positions across four shared benches alongside specialised departments for toolmaking, die pressing, casting, stone setting, and polishing.<ref name="vm-exhibition" /><ref name="vm-monograph">{{cite web
+ |title=Kultasepät Salovaara — A Modernist Jewellery Workshop in Turku (1955–1988)
+ |url=https://velvetmatter.art/kultasepat-salovaara-a-modernist-jewellery-workshop-in-turku-1955-1988/
+ |website=Velvet Matter
+ |date=14 January 2026
+ |access-date=21 December 2026
+}}</ref>
+
+== Design and production ==
+
+The workshop's principal authorial line was created under the pseudonym '''Kalevi Sara''', adopted by Veikko Kalevi Salovaara in the 1960s following a naming competition won by Kirsti Wahlroos, and marketed on presentation boxes as ''DESIGN kalevi sara OF FINLAND''.<ref name="vm-exhibition" /> Conceptual sketches by Sara were translated into three-dimensional metal prototypes in collaboration with workshop specialists such as prototype maker Pentti Kiviluoto.<ref name="vm-exhibition" /> Other designers documented in connection with the workshop include [[Jorma Laine]] and Pertti Peuri.<ref name="vm-monograph" />
+
+Kultasepät Salovaara worked in silver, gold, and cast bronze.<ref name="vm-monograph" /> Silver pieces were primarily sold domestically in Finland, whereas gold jewellery was largely exported, with alloy colour and fineness adapted to national regulations.<ref name="vm-monograph" /> In 1961, the workshop produced a bespoke pair of cufflinks for [[Harald V of Norway|Prince Harald of Norway]].<ref name="scandi" /><ref name="vm-monograph" />
+
+== Hallmarks ==
+
+The company's registered Finnish responsibility mark depicts a polar bear walking on an ice floe, used in Turku from 1955 until the workshop closed in 1988.<ref name="vm-maker">{{cite web
+ |title=Kultasepät Salovaara Ky
+ |url=https://velvetmatter.art/makers/kultasepaet-salovaara-turku-finland-1955-1988/
+ |website=Velvet Matter
+ |access-date=21 December 2026
+}}</ref> Following 1988, the polar-bear responsibility mark was subsequently registered to Kaarinan Kulta Oy, Perring Oy, Perkko Oy, and Heimo-Koru Oy.<ref name="vm-maker" />
+
+== References ==
+{{Reflist}}
+
+[[:Category:Jewellery companies of Finland]]
+[[:Category:Companies based in Turku]]
+[[:Category:1955 establishments in Finland]]

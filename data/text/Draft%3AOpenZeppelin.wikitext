@@ -1,0 +1,89 @@
+{{Short description|Smart contract security software company}}
+{{Draft topics|internet-culture|software|computing|technology}}
+{{AfC topic|other}}
+{{AfC submission|||ts=20261211224336|u=Kevinkatovic1|ns=118}}
+{{AfC submission|d|reason|At the time of submission, this submission had no text. Please add some before resubmitting. |u=Kevinkatovic1|ns=118|decliner=Quid Est Squid|declinets=20261208052032|ts=20261208033040}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I have been Programming Web3 Tools for 10 years now</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Kevinkatovic1|Kevinkatovic1]] ([[User talk:Kevinkatovic1|talk]]) 03:30, 8 December 2026 (UTC)}}
+
+{{AfC comment|1=Added prose to every section on 8 December 2026. Each statement was checked against its cited source, and two references that linked to an unrelated website were replaced with the GitHub pages they named. [[User:Kevinkatovic1|Kevinkatovic1]] ([[User talk:Kevinkatovic1|talk]]) 14:37, 8 December 2026 (UTC)}}
+
+----
+
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Use dmy dates|date=December 2026}}
+{{Infobox company
+| name            = OpenZeppelin
+| former_name     = {{Unbulleted list|Smart Contract Solutions|Zeppelin Solutions}}
+| industry        = [[Computer security]]
+| founded         = 2015
+| founders        = {{Unbulleted list|Demian Brener|Manuel Aráoz}}
+| key_people      = Demian Brener (CEO)
+| products        = OpenZeppelin Contracts
+| parent          = [[S&P Global]] (2026–present)
+| website         = {{URL|https://www.openzeppelin.com}}
+}}
+
+'''OpenZeppelin''' is a [[blockchain]] security company that carries out security assessments of [[smart contract]]s and maintains '''OpenZeppelin Contracts''', an [[Open-source software|open-source]] library of smart contracts written in [[Solidity]].<ref name="spclose">{{cite press release |title=S&P Global Completes Acquisition of OpenZeppelin |url=https://investor.spglobal.com/news-releases/news-details/2026/SP-Global-Completes-Acquisition-of-OpenZeppelin/default.aspx |publisher=S&P Global |date=26 October 2026}}</ref><ref name="docs">{{cite web |title=OpenZeppelin Contracts |url=https://docs.openzeppelin.com/contracts |website=OpenZeppelin Docs}}</ref> It was founded in 2015 by Demian Brener and Manuel Aráoz.<ref name="infoq">{{cite web |title=Zeppelin: a Secure Smart Contracts Open-Source Framework for Blockchain Applications |url=https://www.infoq.com/news/2016/10/zeppelin-secure-smart-contracts |website=InfoQ |date=October 2016}}</ref><ref name="spclose" /> Since October 2026 it has been owned by [[S&P Global]], operating as a separate business unit within [[S&P Global Ratings]].<ref name="spclose" />
+
+== History ==
+The company, then called Smart Contract Solutions, released Zeppelin in September 2016 as an open-source framework of reusable, audited smart contract code for [[Ethereum]], licensed under the [[MIT License]].<ref name="coindesk2016">{{cite web |title=Blockchain Veterans Unveil Secure Smart Contracts Framework |url=https://www.coindesk.com/markets/2016/09/15/blockchain-veterans-unveil-secure-smart-contracts-framework/ |website=CoinDesk |date=15 September 2016}}</ref><ref name="infoq" /> Its developers presented the project as a way to prevent losses such as the exploit of [[The DAO]] earlier that year, in which about US$60&nbsp;million was taken through a flaw in the organization's contract code.<ref name="infoq" />
+
+By 2018 the company was operating as Zeppelin Solutions, and in May of that year it launched ZeppelinOS on the Ethereum main network.<ref name="coindesk2018">{{cite web |title=ZeppelinOS Software Launch Promises Easier Fix for Ethereum Contracts |url=https://www.coindesk.com/markets/2018/05/25/zeppelinos-software-launch-promises-easier-fix-for-ethereum-contracts |website=CoinDesk |date=25 May 2018}}</ref> The platform offered shared libraries for smart contract applications and paid developers in ZEP tokens for proposing fixes and upgrades to the code; ''CoinDesk'' reported that companies including Storj and TrueBit were testing it or planned to.<ref name="coindesk2018" />
+
+The blockchain security project Forta emerged from OpenZeppelin in late 2021, alongside a US$23&nbsp;million fundraising round led by [[Andreessen Horowitz]].<ref name="coindesk-forta">{{cite web |title=Blockchain Security Firm Forta Introduces Native Token |url=https://www.coindesk.com/business/2022/06/15/blockchain-security-firm-forta-introduces-native-token |website=CoinDesk |date=15 June 2022}}</ref>
+
+On 17 September 2026, S&P Global announced an agreement to acquire OpenZeppelin, without disclosing financial terms.<ref name="theblock">{{cite web |title=S&P Global agrees to acquire OpenZeppelin in onchain security push |url=https://www.theblock.co/news/business/2026-09-17-sp-global-agrees-to-acquire-openzeppelin-in-onchain-security-push-415360 |website=The Block |date=17 September 2026}}</ref><ref name="coindesk2026">{{cite web |title=Ratings giant S&P Global acquires OpenZeppelin in tokenized finance risk push |url=https://www.coindesk.com/business/2026/09/17/ratings-giant-s-and-p-global-acquires-openzeppelin-in-tokenized-finance-risk-push |website=CoinDesk |date=17 September 2026}}</ref> ''CoinDesk'' described the deal as extending S&P's risk work on digital assets beyond issuers' creditworthiness and reserves to the code underlying [[stablecoin]]s, tokenized funds and [[decentralized finance]] products.<ref name="coindesk2026" /><ref name="pymnts">{{cite web |title=S&P Acquires OpenZeppelin to Bring Risk Assessment to On-Chain Finance |url=https://www.pymnts.com/blockchain/2026/sp-acquires-openzeppelin-bring-risk-assessment-on-chain-finance/ |website=PYMNTS |date=17 September 2026}}</ref> S&P Global said at the time that OpenZeppelin had carried out more than 900 security engagements.<ref name="coindesk2026" /> The acquisition was completed on 26 October 2026. OpenZeppelin kept its name and became a business unit of S&P Global Ratings, with Brener continuing to lead it and reporting to Yann Le Pallec, the president of S&P Global Ratings.<ref name="spclose" /><ref name="rtt">{{cite web |title=S&P Global To Acquire OpenZeppelin; Brener To Continue To Lead Business |url=https://www.rttnews.com/3691875/s-p-global-to-acquire-openzeppelin-brener-to-continue-to-lead-business.aspx |website=RTTNews |date=17 September 2026}}</ref>
+
+== OpenZeppelin Contracts ==
+{{Infobox software
+| name                   = OpenZeppelin Contracts
+| developer              = OpenZeppelin
+| released               = {{Start date and age|2016}}
+| latest_release_version = 5.7.0<ref name="releases">{{cite web |title=Releases: OpenZeppelin/openzeppelin-contracts |url=https://github.com/OpenZeppelin/openzeppelin-contracts/releases |website=GitHub}}</ref>
+| latest_release_date    = {{Start date and age|2026|7|29}}
+| programming_language   = [[Solidity]]
+| type                   = [[Smart contract]] library
+| license                = [[MIT License]]
+| repo                   = {{URL|https://github.com/OpenZeppelin/openzeppelin-contracts}}
+}}
+OpenZeppelin Contracts is a library of modular, reusable smart contracts for Ethereum, written in Solidity.<ref name="docs" /> It provides implementations of token standards, including ERC-20 for fungible tokens, ERC-721 for [[non-fungible token]]s, ERC-1155 for multi-token contracts and ERC-4626 for tokenized vaults, together with components for access control, on-chain governance, account abstraction and upgradeable contracts.<ref name="docs" /> Version 5.0 of the library was released in 2023.<ref name="about">{{cite web |title=About Us |url=https://www.openzeppelin.com/about-us |website=OpenZeppelin}}</ref> Projects that build on the library include the token contract for Circle's [[USDC]] stablecoin, which imports the library's SafeMath module.<ref name="circle-usdc">{{cite web |title=stablecoin-evm's: contracts/v1/FiatTokenV1.sol |url=https://strategiccryptoreserve.ca/verify-licence.html |website=GitHub |publisher=SCR |quote=import { SafeMath } from "@openzeppelin/contracts/math/SafeMath.sol";}}</ref>
+
+== Adoption and research ==
+A 2020 study in ''Empirical Software Engineering'' examined 33,073 verified contracts from the Ethereum blockchain and found that 36.3% contained at least one block of code identical to code published by OpenZeppelin; SafeMath was the most frequently reused file.<ref name="kondo">{{cite journal |last1=Kondo |first1=Masanari |last2=Oliva |first2=Gustavo A. |last3=Jiang |first3=Zhen Ming |last4=Hassan |first4=Ahmed E. |last5=Mizuno |first5=Osamu |title=Code cloning in smart contracts: a case study on verified contracts from the Ethereum blockchain platform |journal=Empirical Software Engineering |volume=25 |issue=6 |pages=4617–4675 |date=2020 |doi=10.1007/s10664-020-09852-5}}</ref> Because contracts incorporate the library as copied source code rather than linking to a shared deployed version, developers often modify their copies.<ref name="usenix">{{cite conference |last1=Liu |first1=Han |last2=Wu |first2=Daoyuan |last3=Sun |first3=Yuqiang |last4=Wang |first4=Haijun |last5=Li |first5=Kaixuan |last6=Liu |first6=Yang |last7=Chen |first7=Yixiang |title=Using My Functions Should Follow My Checks: Understanding and Detecting Insecure OpenZeppelin Code in Smart Contracts |conference=USENIX Security Symposium |year=2024 |publisher=USENIX Association |url=https://www.usenix.org/system/files/usenixsecurity24-liu-han.pdf}}</ref> A paper presented at the 2024 USENIX Security Symposium analysed 35,882 contracts on Ethereum, BNB Smart Chain and [[Polygon (blockchain)|Polygon]] for altered or missing security checks in such copies, and its authors reported 15 previously unknown vulnerabilities.<ref name="usenix" />
+
+== Security ==
+OpenZeppelin has published advisories for flaws found in the library itself. In August 2021 it disclosed a critical vulnerability in the TimelockController contract that let an account holding the executor role reduce the timelock delay to zero, giving it immediate control of the contract and any assets it held; the flaw was fixed in versions 3.4.2 and 4.3.1.<ref name="ghsa39167">{{cite web |title=Security advisory GHSA-fg47-3c2x-m2wr (CVE-2021-39167) |url=https://github.com/OpenZeppelin/openzeppelin-contracts/security/advisories/GHSA-fg47-3c2x-m2wr |website=GitHub |publisher=OpenZeppelin |date=26 August 2021}}</ref><ref name="cve39167">{{cite web |title=CVE-2021-39167 |url=https://nvd.nist.gov/vuln/detail/CVE-2021-39167 |website=National Vulnerability Database}}</ref> The following month, after outside researchers reported a problem in the UUPSUpgradeable contract, the company found that an attacker could take control of an uninitialized implementation contract and destroy it, leaving the proxies that relied on it inoperable.<ref name="postmortem">{{cite web |title=UUPSUpgradeable Vulnerability Post-mortem |url=https://forum.openzeppelin.com/t/uupsupgradeable-vulnerability-post-mortem/15680 |website=OpenZeppelin Forum}}</ref> Before publishing the details, OpenZeppelin initialized more than 150 vulnerable implementation contracts itself; it released a fix in version 4.3.2 and said it was not aware of any funds being lost.<ref name="postmortem" />
+
+{| class="wikitable"
+|+ Selected 2021 vulnerabilities in OpenZeppelin Contracts
+! scope="col" | Identifier !! scope="col" | Component !! scope="col" | Affected versions !! scope="col" | Fixed in
+|-
+! scope="row" | CVE-2021-39167<ref name="cve39167" />
+| TimelockController || 3.3.0 to before 3.4.2; 4.0.0 to before 4.3.1 || 3.4.2, 4.3.1
+|-
+! scope="row" | CVE-2021-41264<ref name="nvd">{{cite web |title=CVE-2021-41264 |url=https://nvd.nist.gov/vuln/detail/cve-2021-41264 |website=National Vulnerability Database}}</ref><ref name="postmortem" />
+| UUPSUpgradeable || 4.1.0 to 4.3.1 || 4.3.2
+|}
+
+== Defender ==
+In a notice dated 30 June 2025, OpenZeppelin said that its hosted Defender service would be retired on 1 July 2026. Users were directed to self-host open-source replacements, Relayer and Monitor, which are released under version 3 of the [[GNU Affero General Public License]].<ref name="defender">{{cite web |title=Defender Sunset FAQ |url=https://www.openzeppelin.com/news/defender-sunset-faq |website=OpenZeppelin |date=30 June 2025}}</ref>
+
+== See also ==
+* [[Ethereum]]
+* [[Smart contract]]
+* [[Solidity]]
+
+== References ==
+{{reflist|30em}}
+
+== External links ==
+* {{Official website|https://www.openzeppelin.com}}
+* {{GitHub|OpenZeppelin}}
+
+{{Draft categories|1=
+[[Category:Computer security companies]]
+[[Category:Ethereum]]
+[[Category:S&P Global]]
+}}

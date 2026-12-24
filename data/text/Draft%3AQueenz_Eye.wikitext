@@ -1,0 +1,242 @@
+{{AfC submission|d|ai|u=BankSforLifez|ns=118|decliner=TurquoiseGoose|declinets=20261220231002|ts=20261217025149}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>used chinese article to add NEW references (checked) before debut and discography </nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:BankSforLifez|BankSforLifez]] ([[User talk:BankSforLifez|talk]]) 02:51, 17 December 2026 (UTC)}}
+
+----
+{{Short description|Korean girl group}}
+{{Draft topics|biography|media}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox musical artist
+| name              = Queenz Eye
+| image             = Queenz Eye (cropped).jpg
+| caption           = Queenz Eye performing at [[Camp Humphreys]] in June 2023
+| native_name       = 퀸즈아이
+| native_name_lang  = ko
+| origin            = [[Seoul]], South Korea
+| genre             = {{hlist|[[K-pop]]|[[dance-pop]]}}
+| years_active      = 2022–present
+| label             = Big Mountain Entertainment
+| current_members   = {{plainlist|
+* Wonchae
+* Ahyoon
+* Seovin
+* Jinyul
+* Seoha
+}}
+| past_members      = {{plainlist|
+* Jenna
+* Hannah
+* Narin
+* Damin
+* Kiirii
+}}
+| website           = 
+}}
+
+'''Queenz Eye''' ({{Korean/auto|hangul=퀸즈아이|rr=yes}}) is a South Korean [[girl group]] formed by Big Mountain Entertainment. The group consists of five members: Wonchae, Ahyoon, Seovin, Jinyul, and Seoha. They originally debuted as a six-member group on October 24, 2022, with the single album ''Queenz Table''.<ref>{{Cite web|title=‘10월 24일 데뷔’ 퀸즈아이, 퍼포먼스 영상으로 탄탄한 실력 자랑|url=http://mksports.co.kr/view/2022/913343/|date=2022-10-16|website=MK Sports|language=ko}}</ref>
+
+== History ==
+=== 2022–2024: Debut, ''Uni-Q'', and ''This Is Love'' ===
+
+=== 2024-2025 ===
+
+=== 2026-Present ===
+== Members ==
+=== Current ===
+* Wonchae (원채) – leader, sub-vocalist
+* Ahyoon (아윤) – rapper
+* Seovin (서빈) – main vocalist
+* Jinyul (진율) – rapper, main dancer
+* Seoha (서하) – vocalist
+
+=== Former ===
+* Jenna (제나) – rapper (2022–2023)
+* Hannah (해나) – main dancer, rapper (2022–2025)
+* Narin (나린) – main dancer, sub-vocalist (2022–2025)
+* Damin (다민) – sub-vocalist (2022–2025)
+* Kiirii (키리) – sub-vocalist (2025–2026)
+
+=== Timeline ===
+{{#tag:timeline|ImageSize=width:700 height:auto barincrement:25
+PlotArea   = left:95   bottom:80 top:20 right:5
+Alignbars  = justify
+DateFormat = mm/dd/yyyy
+Period     = from:10/24/2022 till:{{#time:m/d/Y}}
+TimeAxis   = orientation:horizontal format:yyyy
+Legend     = orientation:vertical position:bottom columns:4
+ScaleMajor = unit:year increment:1 start:12/31/2022 gridcolor:black
+
+Colors =
+ id:active   value:red       legend:Active
+ id:inactive value:gray(0.75) legend:Inactive
+ id:leader   value:green     legend:Leader
+ id:single   value:blue      legend:Single_album_release
+ id:EP       value:purple    legend:EP_release
+ id:bars     value:gray(0.95)
+
+BackgroundColors = bars:bars
+
+LineData =
+ layer:back
+  color:single
+  at:10/24/2022
+  at:07/06/2023
+  at:10/15/2023
+
+  color:EP
+  at:08/07/2025
+  at:05/28/2026
+
+BarData =
+  bar:Wonchae text:"Wonchae"
+  bar:Ahyoon  text:"Ahyoon"
+  bar:Seovin  text:"Seovin"
+  bar:Jinyul  text:"Jinyul"
+  bar:Seoha   text:"Seoha"
+  bar:Kiirii  text:"Kiirii"
+  bar:Hannah  text:"Hannah"
+  bar:Narin   text:"Narin"
+  bar:Damin   text:"Damin"
+  bar:Jenna   text:"Jenna"
+
+PlotData =
+  width:11 textcolor:black align:left
+  bar:Wonchae from:start till:end        color:active
+  bar:Wonchae from:start till:end        color:leader width:3
+
+  bar:Ahyoon  from:start till:end        color:active
+
+  bar:Seovin  from:07/07/2025 till:end   color:active
+  bar:Jinyul  from:07/08/2025 till:end   color:active
+  bar:Seoha   from:07/09/2025 till:end   color:active
+
+  bar:Kiirii  from:07/08/2025 till:11/20/2026 color:active
+
+  bar:Hannah  from:start till:01/24/2025 color:active
+  bar:Narin   from:start till:01/24/2025 color:active
+  bar:Damin   from:start till:01/24/2025 color:active
+
+  bar:Jenna   from:start till:04/01/2023 color:active
+  bar:Jenna   from:04/01/2023 till:07/06/2023 color:inactive
+}}
+
+== Discography ==
+
+=== Single albums ===
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" | Title
+! rowspan="2" | Album details
+! Peak chart<br/>positions
+! rowspan="2" | Sales
+|-
+![[Circle Album Chart|KOR]]
+|-
+| ''Queenz Table''
+|
+* Released: October 24, 2022
+* Label: Big Mountain Entertainment
+* Formats: CD, digital download, streaming
+{{hidden|Track listing|
+{{Track listing
+| headline = 
+| title1  = Yummy Yummy
+| title2  = Before&After
+| title3  = Yummy Yummy (Instrumental)
+| title4  = Before&After (Instrumental)
+}}
+}}
+| —
+| —
+|-
+|-
+| ''Uni-Q''
+|
+* Released: July 6, 2023
+* Label: Big Mountain Entertainment
+* Formats: CD, digital download, streaming
+{{hidden|Track listing|
+{{Track listing
+| headline = 
+| title1  = UN-NORMAL
+| title2  = Domino
+| title3  = UN-NORMAL (English Version)
+| title4  = UN-NORMAL (Instrumental)
+| title5  = Domino (Instrumental)
+}}
+}}
+| —
+| —
+|}
+=== Extended Plays === 
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" | Title
+! rowspan="2" | Album details
+! Peak chart<br/>positions
+! rowspan="2" | Sales
+|-
+! [[Circle Album Chart|KOR]]
+<ref name="circle2026w22">{{Cite web |url=https://circlechart.kr/page_chart/album.circle?nationGbn=T&targetTime=22&hitYear=2026&termGbn=week&yearTime=3 |title=Circle Album Chart – Week 22, 2026 |website=[[Circle Chart]] |language=ko |access-date=December 16, 2026}}</ref>
+|-
+| ''Prism Ep.01''
+|
+* Released: August 7, 2025
+* Label: Big Mountain Entertainment
+* Formats: CD, digital download, streaming
+{{hidden|Track listing|
+{{Track listing
+| headline = 
+| title1  = Feel the Vibe
+| title2  = ACHA!
+| title3  = TRIPPIN′
+}}
+}}
+| —
+| —
+|-
+| ''Prism Ep.02''
+|
+* Released: May 28, 2026
+* Label: Big Mountain Entertainment
+* Formats: CD, digital download, streaming
+{{hidden|Track listing|
+{{Track listing
+| headline = 
+| title1  = Y2K
+| title2  = LBD
+| title3  = This Is Love (Korean ver.)
+| title4  = This Is Love (English ver.)
+| title5  = Y2K (Sped Up ver.)
+| title6  = Y2K (Instrumental)
+| title7  = LBD (Instrumental)
+}}
+}}
+| 93
+|
+* KOR: 571<ref name="circle2026w22"/>
+|}
+
+== Videography ==
+=== Music videos ===
+{| class="wikitable"
+|-
+! Title !! Year !! Notes
+|-
+| "Yummy Yummy" || 2022 ||<ref>{{Cite web|title=[Queenz Eye] 'Yummy Yummy' M/V|url=https://www.youtube.com/watch?v=N0pGnRX1mb8|date=2022-10-24|website=YouTube|language=ko|access-date=2022-10-24|archive-date=2023-02-06|archive-url=https://web.archive.org/web/20230206212848/https://www.youtube.com/watch?v=N0pGnRX1mb8|url-status=live}}</ref>
+|-
+| "UN-NORMAL" || rowspan="2" | 2023 ||<ref>{{Cite web|title=[Queenz Eye] 'UN-NORMAL' M/V|url=https://www.youtube.com/watch?v=C3HDIYnQnkw|date=2023-07-06|website=YouTube|language=ko|access-date=2023-07-08|archive-date=2023-07-08|archive-url=https://web.archive.org/web/20230708213448/https://www.youtube.com/watch?v=C3HDIYnQnkw|url-status=live}}</ref>
+|-
+| "THIS IS LOVE" ||<ref>{{Cite web|title=[Queenz Eye] ‘THIS IS LOVE’ Official Music Video|url=https://www.youtube.com/watch?v=cjNIQmBstXs&pp=ygULcXVlZW56IGV5ZXM%3D|date=2023-10-15|website=YouTube|language=ko|access-date=2023-10-15|archive-date=2023-10-15|archive-url=https://web.archive.org/web/20231015192258/https://www.youtube.com/watch?v=cjNIQmBstXs&pp=ygULcXVlZW56IGV5ZXM%3D|url-status=live}}</ref>
+|-
+| "Feel the Vibe" || 2025 ||<ref>{{Cite web|title=Queenz Eye 'Feel the Vibe' MV|url=https://www.youtube.com/watch?v=eUe2iugtdKw&pp=ygUKcXVlZW56IGV5ZdIHCQmtCQGHKiGM7w%3D%3D|date=2025-08-07|website=YouTube|language=ko|access-date=2025-08-07|archive-date=2025-08-07|archive-url=https://web.archive.org/web/20250807180448/https://www.youtube.com/watch?v=eUe2iugtdKw&pp=ygUKcXVlZW56IGV5ZdIHCQmtCQGHKiGM7w%3D%3D|url-status=live}}</ref>
+|-
+| "Y2K" || 2026 ||<ref>{{Cite web|title=Queenz Eye 2nd Mini Album [PRISM EP.02] 'Y2K' MV|url=https://www.youtube.com/watch?v=tqGcOmgTq_U|date=2026-05-28|website=YouTube|language=ko|access-date=2026-05-28|archive-date=2026-05-30|archive-url=https://web.archive.org/web/20260530094548/https://www.youtube.com/watch?v=tqGcOmgTq_U|url-status=live}}</ref>
+|}
+
+== Notes ==
+{{notelist}}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

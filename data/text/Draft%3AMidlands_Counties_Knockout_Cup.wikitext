@@ -1,0 +1,116 @@
+{{AfC submission|d|v|u=Finchgold|ns=118|decliner=Vestrian24Bio|declinets=20261010082327|reason2=event|ts=20261006184301}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>the bot helped with filling in the template but made some mistakes so I corrected them.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Finchgold|Finchgold]] ([[User talk:Finchgold|talk]]) 18:43, 6 October 2026 (UTC)}}
+
+----
+
+{{Short description|1962 limited-over cricket competition held in England}}
+{{Draft topics|sports|northern-europe}}
+{{AfC topic|other}}
+
+{{Infobox cricket tournament main
+| name = Midlands Knock-Out Competition
+| country = England
+| cricket format = [[List A cricket]]
+| tournament format = Knockout
+| first = 1962
+| last = 1962
+| participants = 4
+|champions=[[Northamptonshire County Cricket Club|Northamptonshire]]}}
+
+The '''Midlands Counties Knockout Cup''' was a 65-over [[limited overs cricket]] competition held in [[England]] in 1962 between four [[County cricket|county]] sides from the [[East Midlands]]; [[Derbyshire CCC|Derbyshire]], [[Leicestershire CCC|Leicestershire]], [[Northamptonshire CCC|Northamptonshire]] and [[Nottinghamshire CCC|Nottinghamshire]].<ref>[https://www.cricinfo.com/series/midlands-knock-out-competition-1962-350581/match-schedule-fixtures-and-results Cricinfo]</ref><ref>[https://cricketarchive.com/Archive/Events/4/Midlands_Knock-Out_Competition_1962.html Cricket Archive]</ref> It was the first [[Limited overs cricket|limited overs]] competition played by [[First-class cricket|first-class]] sides.<ref name=":0" />
+
+The Cup was organised by [[Mike Turner (cricketer)|Mike Turner]], secretary of the [[Leicestershire County Cricket Club]].  The competition was a straight [[knock-out competition]], with the semi-finals seeing Leicestershire play Derbyshire and Northamptonshire take on Nottinghamshire.  In the final, Northamptonshire overcame Leicestershire at Grace Road.
+
+In 1963 the [[Gillette Cup (England)|Gillette Cup]] began, expanding from 4 teams to 17.  Its significance arises mainly as being a precursor to this competition and demonstrating that such a competition could be successful. It drew commercial television coverage and positive commentary by journalists, who noted the potential to attract sponsors and spectators amid declining attendance levels for the first-class game.<ref name=":0">{{Cite web|date=2013-09-19|title=Rewind: The birth of one-day cricket, in 1962|work=ESPN Cricinfo|url=http://www.espncricinfo.com/magazine/content/story/510124.html|access-date=2021-11-11|archive-url=https://web.archive.org/web/20130919032251/http://www.espncricinfo.com/magazine/content/story/510124.html|archive-date=19 September 2013}}</ref><ref>{{Cite web|date=2021-11-11|title=Pioneer of one-day cricket dies|url=https://www.espncricinfo.com/story/pioneer-of-one-day-cricket-dies-901499|access-date=2021-11-11|archive-url=https://web.archive.org/web/20211111231350/https://www.espncricinfo.com/story/pioneer-of-one-day-cricket-dies-901499|archive-date=11 November 2021}}</ref>
+
+The tournament drew some criticism at the time for the format with commentators saying, "[it] is too contrived" but they noted that the audiences were entertained.<ref>{{Cite magazine |last=Felix |first= |date=May 26, 1962 |title=Welcome and Instructive |url=https://magazine.cricketarchive.com/Magazine/1962/vol_43_no_3/2/index.html |access-date=November 13, 2026 |magazine=The Cricketer |page=1 |volume=XLIII |issue=3}}</ref>
+
+== Bracket ==
+{{4TeamBracket
+| RD1=Semi-finals
+| RD2=Final
+
+| RD1-seed1=
+| RD1-team1=[[Leicestershire County Cricket Club|Leicestershire]]
+| RD1-score1=250/5
+
+| RD1-seed2=
+| RD1-team2=[[Derbyshire County Cricket Club|Derbyshire]]
+| RD1-score2=243
+
+| RD1-seed3=
+| RD1-team3=[[Northamptonshire County Cricket Club|Northamptonshire]]
+| RD1-score3=168/9
+
+| RD1-seed4=
+| RD1-team4=[[Nottinghamshire County Cricket Club|Nottinghamshire]]
+| RD1-score4=137
+
+| RD2-seed1=
+| RD2-team1=[[Leicestershire County Cricket Club|Leicestershire]]
+| RD2-score1=218
+
+| RD2-seed2=
+| RD2-team2=[[Northamptonshire County Cricket Club|Northamptonshire]]
+| RD2-score2=219/5
+}}
+== Semi-finals ==
+
+{{Single-innings cricket match
+| date = 2 May 1962
+| team1 = [[Leicestershire County Cricket Club|Leicestershire]]
+| score1 = 250/5 (65 overs)
+| score2 = 243 (61.4 overs)
+| team2 = [[Derbyshire County Cricket Club|Derbyshire]]
+| runs1 = [[Maurice Hallam]] 86
+| runs2 = [[Donald Carr]] 62
+| wickets2 = [[Jack van Geloven]] 3/60 (15)
+| result = Leicestershire won by 7 runs
+| report = [https://www.espncricinfo.com/series/midlands-knock-out-competition-1962-350581/leicestershire-vs-derbyshire-semi-final-350582/full-scorecard Scorecard]
+| venue = [[Grace Road]]
+| umpires = [[Bill Ashdown]] and [[Bill Copson]]
+| motm =
+| rain =
+}}
+
+{{Single-innings cricket match
+| date = 2 May 1962
+| team1 = [[Northamptonshire County Cricket Club|Northamptonshire]]
+| score1 = 168/9 (65 overs)
+| score2 = 137 (54.2 overs)
+| team2 = [[Nottinghamshire County Cricket Club|Nottinghamshire]]
+| runs1 = [[Keith Andrew]] 38*
+| wickets1 = [[John Cotton (cricketer)|John Cotton]] 4/24 (15)
+| runs2 = [[Geoff Millman]] 60
+| wickets2 = [[Malcolm Scott (English cricketer)|Malcolm Scott]] 5/23 (15)
+| result = Northamptonshire won by 31 runs
+| report = [https://www.espncricinfo.com/series/midlands-knock-out-competition-1962-350581/nottinghamshire-vs-northamptonshire-semi-final-350583/full-scorecard Scorecard]
+| venue = [[Trent Bridge]]
+| umpires = [[Frank Shipston]] and [[N. Fisher]]
+| motm =
+| rain =
+}}
+
+==Final ==
+
+{{Single-innings cricket match
+| date = 9 May 1962
+| team1 = [[Leicestershire County Cricket Club|Leicestershire]]
+| score1 = 218 (57.2 overs)
+| score2 = 219/5 (59.2 overs)
+| team2 = [[Northamptonshire County Cricket Club|Northamptonshire]]
+| runs1 = [[Robin Gardner]] 56
+| wickets1 = [[John Gordon Williamson|John Williamson]] 5/58 (18.2)
+| runs2 = [[Brian Reynolds (cricketer)|Brian Reynolds]] 55
+| wickets2 = [[David Kirby (cricketer)|David Kirby]] 3/42 (12)
+| result = Northamptonshire won by 5 wickets (with 34 balls remaining)
+| report = [https://www.cricinfo.com/series/midlands-knock-out-competition-1962-350581/leicestershire-vs-northamptonshire-final-350584/full-scorecard Scorecard]
+| venue = [[Grace Road]]
+| umpires = [[Charlie Elliott]] and [[Fred Gardner (cricketer)|Fred Gardner]]
+| motm =
+| rain =
+}}
+
+== References ==
+<references/>

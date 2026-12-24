@@ -1,0 +1,74 @@
+{{AfC submission|d|exists|Adoxophyes orana|u=GiuliaVGhoulia|ns=118|decliner=Sulfurboy|declinets=20261201033712|ts=20261201032426}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Grammarly to help with avoiding typos and wording things better/clearer.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:GiuliaVGhoulia|GiuliaVGhoulia]] ([[User talk:GiuliaVGhoulia|talk]]) 03:24, 1 December 2026 (UTC)}}
+
+----
+{{Short description|Summer fruit tortrix moth}}
+{{Draft topics|biology}}
+{{AfC topic|stem}}
+
+<!-- EDIT BELOW THIS LINE -->{{Redirect|Summer fruit tortrix|the other moth with this common name|Adoxophyes honmai{{!}}''Adoxophyes honmai''}}{{Speciesbox
+| image = Adoxophyes.orana.7500.jpg
+| image_caption = 
+| image2 = Adoxophyes_orana.jpg
+| image2_caption = 
+| genus = Adoxophyes
+| species = orana
+| authority = ([[Josef Emanuel Fischer von Röslerstamm|Fischer von Röslerstamm]], 1834)
+| synonyms = *''Tortrix orana'' <small>Fischer von Röslerstamm, 1834</small>
+}}
+
+'''''Adoxophyes orana''''', the '''summer fruit tortrix''', is a [[moth]] of the family [[Tortricidae]].
+[[File:Adoxophyes_orana1.jpg|left|thumb|281x281px]]
+The [[wingspan]] is usually between 17 and 22 mm. Males and females differ slightly in colouration. Male forewings are typically a light gray-brown or yellow-brown with distinct darker brown markings, and their hindwings are also light gray. Female forewings are a dull gray-brown colour with much less distinct brown markings compared to the males, and brown-gray hindwings. The larvae are known to overwinter in loosely woven cocoons attached to a host plant.<ref name="web.archive.org2013-1">[http://www.massnrc.org/pests/pestFAQsheets/summer%20fruit%20tortrix%20moth.htm Massachusetts Introduced Pests Outreach Project factsheet] {{webarchive|url=https://web.archive.org/web/20131110195023/http://www.massnrc.org/pests/pestFAQsheets/summer%20fruit%20tortrix%20moth.htm|date=November 10, 2013}}</ref>
+
+The species is considered a significant agricultural pest due to the damage the larvae do to the fruits or leaves of the trees or plants while feeding.
+
+== Lifestyle & Behaviour ==
+
+=== Navigation & Sensation ===
+Hair-like structures on insect antennae (called trichoid [[Sensillum|sensilla]]) act as olfactory receptors, which can detect the sex [[Pheromone|pheromones]] of other individuals. Male moths possess significantly more of these pores on their trichoid sensilla compared to females (~1,050 in male individuals vs ~600 in females). The trichoid sensilla of females are known to be at least 10 times less sensitive to the reception of sex pheromones than those of males, which is likely related to their lower number of pores. Higher numbers of these pores result in more sex pheromones reaching receptors in a given period of time. An additional sensillum type found in both male and female ''A. orana'' is called auricillic sensilla, also known as "rabbit ear sensilla".<ref>{{Cite journal |last=Cuperus |first=P.L. |date=1985 |title=Inventory of pores in antennal sensilla of Yponomeuta spp. (Lepidoptera : Yponomeutidae) and ''Adoxophyes orana'' F.v.R. (Lepidoptera : Tortricidae) |url=https://linkinghub.elsevier.com/retrieve/pii/0020732285900157 |journal=International Journal of Insect Morphology and Embryology |volume=14 |issue=6 |pages=347–359 |doi=10.1016/0020-7322(85)90015-7 |issn=0020-7322}}</ref>
+[[File:Adoxophyes orana female head.jpg|thumb|259x259px|Head of a female ''A. orana'']]
+
+== Reproduction & Development ==
+
+=== Nutrition & Metabolism ===
+The larvae feed on various trees and shrubs with a preference for [[Rosaceae|Rosaceous]] plants, particularly [[apple]] (''Malus domestica'') and [[pear]] (''Prunus pyrifolia'').<ref>[http://www.massnrc.org/pests/pestFAQsheets/summer%20fruit%20tortrix%20moth.htm HYPP Zoology Fact Sheet] {{webarchive|url=https://web.archive.org/web/20131110195023/http://www.massnrc.org/pests/pestFAQsheets/summer%20fruit%20tortrix%20moth.htm|date=November 10, 2013}}</ref> However, they are also known to feed on [[Tea Plant|tea plants]] in Asian countries, such as Japan.<ref name="Tamaki1961-1" /> 
+
+Results suggest that tea leaves contain some components which promote larval growth and then promote the completion of adult emergence. These components are known as the larval growth-promoting factor and the adult emergence factor. Without receiving tea leaf material containing these two factors, the larvae grow poorly, and the majority of them do not survive past the late larval stages. Moreover, linolenic acid (found in linseed oil) is an essential fatty acid for ''A. orana'' emergence. When given 50-200 mg of linseed oil or 10-40 mg of linolenic acid instead of 1 g of tea leaf material, adult emergence still occurs.<ref name="Tamaki1961-1">{{Cite journal |last=Tamaki |first=Yoshio |date=1961 |title=Studies on nutrition and metabolism of the smaller tea tortrix, ''Adoxophyes orana'' (Fisher Von Röslerstamm) |url=https://www.jstage.jst.go.jp/article/jjaez1957/5/1/5_1_58/_article/-char/ja/ |journal=Japanese Journal of Applied Entomology and Zoology |volume=5 |issue=1 |pages=58–63 |doi=10.1303/jjaez.5.58 |issn=1347-6068}}</ref>
+
+A 2006 study by Milonas et al. reported that peak larval numbers and superficial damage caused to fruit often occur in the late summer, around the time of harvest, which is especially concerning to farmers in terms of economic impact.<ref name="MilonasSavopoulou-Soultani2006-1" />
+
+=== Mating Disruption ===
+Synthetic insecticides have been commonly used as a method of controlling ''A. orana'' populations in agricultural contexts. These insecticide sprays are most effective when applications are timed to coincide with the hatching of new larvae.<ref>{{Cite journal |last1=Minks |first1=A. K. |last2=De Jong |first2=D. J. |date=1975-10-15 |title=Determination of Spraying Dates for ''Adoxophyes orana'' by Sex Pheromone Traps and Temperature Recordings |url=https://doi.org/10.1093/jee/68.5.729 |journal=Journal of Economic Entomology |volume=68 |issue=5 |pages=729–732 |doi=10.1093/jee/68.5.729 |issn=0022-0493}}</ref> However, some ''A. orana'' populations have been found to be more resistant to insecticides, such as [[Organophosphate|organophosphates]].<ref>{{Cite journal |last1=Kocourek |first1=František |last2=Stará |first2=Jitka |date=2005-04-30 |title=Predictive value of a model of the flight activity of ''Adoxophyes orana'' (Lep.: Tortricidae) |url=http://link.springer.com/10.1007/s10340-005-0093-6 |journal=Journal of Pest Science |language=en |volume=78 |issue=4 |pages=205–211 |doi=10.1007/s10340-005-0093-6 |bibcode=2005JPesS..78..205K |issn=1612-4758}}</ref> Additionally, synthetic insecticide sprays can be costly and leave undesirable residues behind. An alternative and more environmentally friendly method disrupts the mating process by using synthetic sex pheromones. The synthetic pheromones are thought to prevent males from finding female mates by masking the signals of females, thereby disrupting their pheromone-based communication method.<ref>{{Cite journal |last1=Navrozidis |first1=E. |last2=Thomidis |first2=T. |last3=Sipouridis |first3=T. |last4=Xatzicharisis |first4=I. |last5=Fotiadis |first5=I. |last6=Servis |first6=D. |date=2005-03-10 |title=Pheromone-based communication disruption of ''Adoxophyes orana'' on peach using the new RAK 3+4 dispensers and their effect on development of fruit rot diseases |url=http://link.springer.com/10.1007/BF03029973 |journal=Phytoparasitica |language=en |volume=33 |issue=2 |pages=149–153 |doi=10.1007/BF03029973 |bibcode=2005Phyto..33..149N |issn=0334-2123}}</ref>
+
+=== Parasitoids ===
+In Northern Greece, three [[Parasitoid|parasitoids]] were identified, with ''Colpoclypeus florus'' being the most abundant among parasitized larvae, accounting for 90% of the parasitised larvae. The other two parasitoids found were ''[[Habrobracon hebetor]]'' and ''Brachymeria rugulosa''. All three parasitoids are species of parasitic wasps. The parasitism levels of ''A. orana'' larvae were found to increase by 10% in August.<ref name="MilonasSavopoulou-Soultani2006-1">{{Cite journal |last1=Milonas |first1=Panagiotis G. |last2=Savopoulou-Soultani |first2=M. |date=2006 |title=Seasonal abundance and population dynamics of ''Adoxophyes orana'' (Lepidoptera: Tortricidae) in northern Greece |url=http://www.tandfonline.com/doi/abs/10.1080/09670870600552562 |journal=International Journal of Pest Management |language=en |volume=52 |issue=1 |pages=45–51 |doi=10.1080/09670870600552562 |issn=0967-0874}}</ref>
+
+=== Genome & Genetic Sequencing ===
+The [[mitochondrial genome]] of ''A. orana'' was determined to be 15,343 base pairs long and contains 37 typical animal mitochondrial genes, including an A+T-rich region.<ref>{{Cite journal |last1=Wu |first1=Qiu-Ling |last2=Liu |first2=Wei |last3=Shi |first3=Bao-Cai |last4=Gu |first4=Yun |last5=Wei |first5=Shu-Jun |date=2013-06-01 |title=The complete mitochondrial genome of the summer fruit tortrix moth ''Adoxophyes orana'' (Lepidoptera: Tortricidae) |url=https://doi.org/10.3109/19401736.2012.748044 |journal=Mitochondrial DNA |publisher=Taylor & Francis |volume=24 |issue=3 |pages=214–216 |doi=10.3109/19401736.2012.748044 |pmid=23245567 |issn=1940-1736}}</ref>
+
+== Distribution & Diversity ==
+
+=== Lineages ===
+''A. orana'' is commonly found in the [[Palearctic realm]] and [[Taiwan]].<ref>[http://www.sinica.edu.tw/zool/zoolstud/39.4/319-327.pdf Tortricidae (Lepidoptera) Collected in Taiwan, with Description of one new genus and eight new species] {{webarchive|url=https://web.archive.org/web/20120414191634/http://www.sinica.edu.tw/zool/zoolstud/39.4/319-327.pdf|date=2012-04-14}}</ref> A study revealed that the ''A. orana'' species can be split into two main lineages based on studies of their mitochondrial DNA: the Palearctic and East Asian lineages. For decades, multiple species within what is known as the ''Adoxophyes orana'' complex (AOC) were difficult to distinguish from one another because of their exceedingly subtle differences in morphology and colouration. The species traditionally included in the AOC were ''A. orana, [[Adoxophyes dubia|A. dubia]], [[Adoxophyes honmai|A. honmai]],'' and ''A. paraorana.'' Furthermore, these species appeared to have a tendency to be specifically geographically located. ''A. dubia'' and ''A. honmai'' tend to be found in China and Japan, while ''A. paraorana'' tended to be in Korea, and ''A. orana'' in Taiwan and much of Europe.<ref>{{Cite journal |last1=Tsai |first1=Cheng-Lung |last2=Shih |first2=Li-Cheng |last3=Yeh |first3=Wen-Bin |last4=Byun |first4=Bong-Kyu |last5=Jinbo |first5=Utsugi |last6=Ning |first6=Fang-Yu |last7=Sung |first7=I-Hsin |date=2023-10-01 |title=Genetic differentiation and species diversification of the ''Adoxophyes orana'' complex (Lepidoptera: Tortricidae) in East Asia |url=https://doi.org/10.1093/jee/toad155 |journal=Journal of Economic Entomology |volume=116 |issue=5 |pages=1885–1893 |doi=10.1093/jee/toad155 |pmid=37543864 |issn=0022-0493}}</ref>
+
+=== Activity ===
+Sampling conducted on A. orana larvae at the end of the summer showed that by early September, naturally occurring populations entered [[diapause]].<ref name="MilonasSavopoulou-Soultani2006-1" />
+
+The [[Poikilotherm|polikilothermic]] nature of ''A. orana'' means that they depend upon adequate environmental temperatures for their seasonal growth and development rates. A 2022 study by Damos et al. showed that the lower temperature threshold (LTT) for ''A. orana'' is estimated to be 7.2°C, meaning that their development will cease when the ambient temperature drops below that level.<ref>{{Cite journal |last1=Damos |first1=Petros T. |last2=Soulopoulou |first2=Polyxeni |last3=Gkouderis |first3=Dimitrios |last4=Monastiridis |first4=Dimitrios |last5=Vrettou |first5=Marianna |last6=Sakellariou |first6=Dimitrios |last7=Thomidis |first7=Thomas |date=2022-05-19 |title=Degree-day risk thresholds for predicting the occurrence of ''Anarsia lineatella'', ''Grapholita molesta'' and ''Adoxophyes orana'' in northern Greece peach orchards |url=https://doi.org/10.17221/137/2021-PPS |journal=Plant Protection Science |language=en |volume=58 |issue=3 |pages=234–244 |doi=10.17221/137/2021-PPS |bibcode=2022PProS..58..234D }}</ref>
+
+During the first documented presence of ''A. orana'' in northwestern Turkish fruit orchards, they demonstrated a trimodal flight pattern with three reproductive generations each year. The three distinct peaks in flight typically occurred in May, early July, and mid-August, with flight activity continuing into late September.<ref>{{Cite journal |last1=Pehlevan |first1=Bilgi |last2=Kovancı |first2=Orkun |date=2014-01-01 |title=First report of ''Adoxophyes orana'' in northwestern Turkey: population fluctuation and damage on different host plants |url=https://journals.tubitak.gov.tr/agriculture/vol38/iss6/9 |journal=Turkish Journal of Agriculture and Forestry |volume=38 |issue=6 |pages=847–856 |doi=10.3906/tar-1402-11 |doi-access=free |issn=1300-011X}}</ref> In peach orchards of Northern Greece, they also exhibited three distinct generations per year, whereas in central and northern European apple plantations, ''A. orana'' typically demonstrated only two generations per year.<ref name="MilonasSavopoulou-Soultani2006-1" /> 
+
+== References ==
+<references responsive="1"></references>
+
+== External links ==
+
+* [https://web.archive.org/web/20090802222039/http://webh01.ua.ac.be/vve/Checklists/Lepidoptera/Tortricidae/Aorana.htm Lepidoptera of Belgium]
+* [https://web.archive.org/web/20150414151536/http://www.ukmoths.org.uk/show.php?id=1954 Summer fruit tortrix at UKmoths]
+* [https://caps.ceris.purdue.edu/wp-content/uploads/2025/07/Adoxophyes-orana-CAPS-Datasheet.pdf Adoxophyes orana CAPS Datasheet from CERIS at Purdue]
+* [https://www.niab.com/summer-fruit-tortrix-moth-adoxophyes-orana-fischer-von-roslerstamm Summer fruit tortrix moth from NIAB (National Institute of Agricultural Botany)]
+
+{{italic title}}{{Taxonbar|from=Q1301905}}
+{{adoxophyes-stub}}

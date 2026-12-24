@@ -1,0 +1,288 @@
+{{AfC submission|d|ai|u=Maryl16|ns=118|decliner=Helpful Raccoon|declinets=20261102061947|ts=20261027155924}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=The Polish Wikipedia article [[:pl:Ryszard Chojnowski]] is blatantly LLM-generated in a way that goes beyond simple spellchecking, so translating from it violates [[WP:LLMTRANSLATE]]. Please ''delete'' (not just rewrite) all text, while keeping the review templates, and start over without an LLM. See [[Help:Your first article]] for general advice. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 06:19, 2 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Grammarly and DEEPL to some extent to translate words accurately and check my grammar.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Maryl16|Maryl16]] ([[User talk:Maryl16|talk]]) 15:59, 27 October 2026 (UTC)}}
+
+----
+
+{{Short description|Polish video game translator and localization specialist}}
+{{Draft topics|biography|internet-culture|video-games}}
+{{AfC topic|blp}}
+
+{{Use dmy dates|date=October 2026}}
+
+{{Infobox person
+| name         = Ryszard Chojnowski
+| other_names  = Rysław
+| image        =
+| alt          =
+| caption      =
+| birth_date   =
+| birth_place  =
+| education    = [[University of Wrocław]] (English philology)
+| occupation   = Video game translator, localization specialist, podcaster
+| years_active = 1996–present
+| known_for    = Polish video game localization
+| website      = {{URL|https://ryslaw.pl/}}
+}}
+
+'''Ryszard Chojnowski''', also known by his pseudonym '''Rysław''', is a Polish video game translator, localization specialist, and podcaster. He is the founder and head of Albion Localisations, a Polish company specializing in the localization of video games. His work has been associated with the Polish-language versions of games including ''[[Baldur's Gate II: Shadows of Amn]]'', ''[[Planescape: Torment]]'', ''[[Diablo II]]'', ''[[Warcraft III: Reign of Chaos]]'', and ''[[Gothic II]]''.<ref name="GOL2024">{{cite web
+|last=Garas
+|first=Anna
+|title=„Żeby gra była w Polsce kultowa, musi mieć pełny dubbing, i to dobrze zrobiony” – rozmawiamy z Rysławem o przyszłości polskich tłumaczeń, najlepszych lokalizacjach i AI
+|url=https://www.gry-online.pl/opinie/zeby-gra-byla-w-polsce-kultowa-musi-miec-pelny-dubbing-i-to-dobrz/z54665
+|website=GRYOnline.pl
+|date=15 May 2024
+|access-date=27 October 2026
+|language=pl
+}}</ref><ref name="RadioRAM">{{cite web
+|last=Majewski
+|first=Krzysztof
+|title=Strefa Gier: Jak tłumaczyć gry, żeby dobrze się kłapało?
+|url=https://radioram.pl/articles/view/44906/Strefa-Gier-Jak-tlumaczyc-gry-zeby-dobrze-sie-klapalo-PODCAST
+|website=Radio RAM
+|date=19 April 2022
+|access-date=27 October 2026
+|language=pl
+}}</ref>
+
+Chojnowski has worked in the Polish video game localization industry since the 1990s. Polish gaming publications have described him as an influential figure in the country's game translation sector, particularly for his work on Polish versions of role-playing and other major video games.<ref name="Arytmia">{{cite web
+|last=Kubaszewski
+|first=Adam
+|title=Szósty zmysł tłumacza. Wywiad z Ryszardem Chojnowskim
+|url=https://arytmia.eu/ryslaw-chojnowski-wywiad/
+|website=Arytmia.eu
+|date=17 April 2020
+|access-date=27 October 2026
+|language=pl
+}}</ref><ref name="GOL2024" />
+
+He is also a gaming commentator and content creator, hosting the ''Grysław'' podcast and co-hosting ''Rysław i UV – GRUV'' with Polish games journalist Krystian "UV" Smoszna.<ref name="GRUV">{{cite web
+|title=Rysław i UV – GRUV
+|url=https://podcasts.apple.com/pl/podcast/rys%C5%82aw-i-uv-gruv/id1749004896
+|website=Apple Podcasts
+|access-date=27 October 2026
+|language=pl
+}}</ref>
+
+== Early career ==
+
+Chojnowski studied English philology at the [[University of Wrocław]]. He began working as a professional translator in 1996, initially translating printed materials and documentation for computer games.<ref name="Polygamia">{{cite web
+|title=„Słaby dubbing położy nawet najlepsze tłumaczenie” – rozmawiamy z Ryszardem Chojnowskim, zawodowym tłumaczem gier i producentem pierwszego Wiedźmina
+|url=https://polygamia.pl/slaby-dubbing-polozy-nawet-najlepsze-tlumaczenie-rozmawiamy-z-ryszardem-chojnowskim-zawodowym-tlumaczem-gier-i-producentem-pierwszego-wiedzmina,6561739772905601a
+|website=Polygamia.pl
+|date=3 March 2015
+|access-date=27 October 2026
+|language=pl
+}}</ref>
+
+In 1997, Chojnowski began working with [[CD Projekt]], then primarily a Polish distributor of video games. His first assignments included translating game manuals, packaging descriptions, and other printed materials. Among the titles he worked on during this period were ''Overboard!'', ''Monster Truck Madness'', and ''Adidas Power Soccer''.<ref name="SpiderWeb">{{cite web
+|last=Czubkowska
+|first=Sylwia
+|title=„Nie śpię, bo jestem Redem”. Tak wygląda CD Projekt bez różowych okularów
+|url=https://spidersweb.pl/plus/2021/05/crunch-cdprojekt-wiedzmin-cyberpunk-praca-marsze-smierci
+|website=Spider's Web+
+|date=4 May 2021
+|access-date=27 October 2026
+|language=pl
+}}</ref>
+
+As CD Projekt expanded its localization activities, Chojnowski became involved in translating text and dialogue within games. One of his early major assignments was the Polish localization of ''[[Baldur's Gate: Tales of the Sword Coast]]'', the expansion to the original ''Baldur's Gate''.
+
+In a 2015 interview, he clarified that he had not worked on the localization of the original ''[[Baldur's Gate (video game)|Baldur's Gate]]'', although he had provided feedback on its Polish translation before working on the expansion.<ref name="Polygamia" />
+
+He subsequently worked on the Polish localization of ''Baldur's Gate II: Shadows of Amn'', one of the major computer role-playing games released in Poland during the early 2000s.<ref name="GOL2024" />
+
+== Albion Localisations ==
+
+In 1999, Chojnowski founded Albion Localisations, a company specializing in Polish-language versions of video games.
+
+The company has worked on translating in-game text, adapting dialogue, producing voice recordings, and coordinating voice actors for localized releases.
+
+Its projects have included Polish versions of ''Baldur's Gate II'', ''Planescape: Torment'', ''Diablo II'', ''Diablo III'', ''[[BioShock]]'', and ''[[The Elder Scrolls IV: Oblivion]]''.<ref name="Albion2013">{{cite web
+|last=Skierski
+|first=Marcin
+|title=Albion Localisations – zobacz jak lokalizuje się gry w Polsce
+|url=https://www.gry-online.pl/newsroom/albion-localisations-zobacz-jak-lokalizuje-sie-gry-w-polsce/z912402
+|website=GRYOnline.pl
+|date=12 February 2013
+|access-date=27 October 2026
+|language=pl
+}}</ref>
+
+In February 2013, Polish gaming website GRYOnline.pl described Albion Localisations as one of the country's most experienced game localization companies. The publication reported that the company had participated in the localization of approximately 200 games since its establishment.<ref name="Albion2013" />
+
+A 2022 Radio RAM interview reported that Chojnowski had contributed to nearly 400 game translations over the course of his professional career.<ref name="RadioRAM" />
+
+=== Diablo series ===
+
+Among Chojnowski's notable localization projects was the Polish version of ''[[Diablo II]]'', released by [[Blizzard Entertainment]] in 2000.
+
+During the localization process, Chojnowski and fellow translator Marcin Bojko traveled to [[Dublin]], where they worked on implementing and testing the game's Polish translation.<ref name="NaTemat">{{cite web
+|title=Diablo II wraca po 20 latach. 30 i 40-latkowie biorą urlop, by móc pograć w legendarną grę
+|url=https://rozrywka.natemat.pl/374689,diablo-2-resurrected-kultowa-gra-wraca-30-latkowie-biora-urlop-wywiad
+|website=naTemat.pl
+|access-date=27 October 2026
+|language=pl
+}}</ref>
+
+A significant challenge involved adapting procedurally generated item names to the grammatical structure of the Polish language. The game's item-naming system combined prefixes and suffixes, requiring adjustments to account for grammatical gender and declension.<ref name="NaTemat" />
+
+Chojnowski later participated in the Polish localization of ''[[Diablo II: Resurrected]]'', which revisited aspects of the original translation.<ref name="NaTemat" />
+
+== Work on The Witcher ==
+
+During the early 2000s, Chojnowski was involved in the initial development efforts for a video game adaptation of [[Andrzej Sapkowski]]'s ''[[The Witcher]]'' literary series.
+
+He participated in the production management and evaluation of early versions of the project before the game entered the development process that ultimately resulted in ''[[The Witcher (video game)|The Witcher]]'', released by [[CD Projekt Red]] in 2007.<ref name="WitcherHistory">{{cite web
+|title=Wiedźmin: krwawy szlak, naiwność i miliony
+|url=https://spidersweb.pl/plus/2021/05/wiedzmin-kulisy-gra-problemy-cdprojekt-gamedev
+|website=Spider's Web+
+|date=May 2021
+|access-date=27 October 2026
+|language=pl
+}}</ref><ref name="Polygamia" />
+
+His involvement was discussed in a 2021 historical report on CD Projekt published by ''Spider's Web+'', which examined the company's early game development efforts and the production challenges surrounding ''The Witcher''.<ref name="WitcherHistory" />
+
+In 2015, Chojnowski shared archival materials and development footage from early, unreleased versions of the project. The material was subsequently covered by Polish technology and gaming publications.<ref name="Antyweb">{{cite web
+|last=Winiarski
+|first=Paweł
+|title=Poznajcie nieznaną historię serii gier Wiedźmin
+|url=https://antyweb.pl/poznajcie-nieznana-historie-serii-gier-wiedzmin
+|website=Antyweb
+|date=23 May 2015
+|access-date=27 October 2026
+|language=pl
+}}</ref>
+
+== Later localization work ==
+
+Chojnowski continued working on Polish localizations of video games throughout the 2010s and 2020s.
+
+In November 2024, it was reported that Albion Localisations would be responsible for the Polish voice localization of the remake of ''[[Gothic (video game)|Gothic]]'', developed by [[Alkimia Interactive]]. As head of the company, Chojnowski oversaw the Polish-language project.<ref name="Gothic2024">{{cite web
+|last=Zechenter
+|first=Adam
+|title=Rysław, twórca dubbingu do gry Gothic Remake: „Chcę, żeby gracze poczuli się, jakby założyli ulubione papcie”
+|url=https://www.gry-online.pl/opinie/ryslaw-tworca-dubbingu-do-gry-gothic-remake-chce-zeby-gracze-pocz/ze46bb
+|website=GRYOnline.pl
+|date=26 November 2024
+|access-date=27 October 2026
+|language=pl
+}}</ref>
+
+In interviews, he discussed the challenges of retaining the style and atmosphere of the original game's Polish voice acting while adapting dialogue to updated animation and lip-synchronization requirements.<ref name="Gothic2024" />
+
+== Publications and commentary ==
+
+Chojnowski has discussed game localization and its technical and linguistic challenges in both industry media and academic publications.
+
+In 2016, he published an essay titled "The Practical Aspects of Video Game Localization" in the journal ''Styles of Communication''. The article examined distinctions between translation and localization, contextual adaptation, grammatical challenges, and the technical constraints encountered when preparing video games for different language markets.<ref name="Academic">{{cite journal
+|last=Chojnowski
+|first=Ryszard
+|title=The Practical Aspects of Video Game Localization
+|journal=Styles of Communication
+|year=2016
+|volume=8
+|issue=1
+|url=https://journals.indexcopernicus.com/api/file/viewByFileId/96835
+|access-date=27 October 2026
+}}</ref>
+
+He has also discussed the costs and commercial viability of full Polish-language dubbing. In a 2024 interview with GRYOnline.pl, he examined the increasing use of subtitles rather than recorded dialogue and the potential impact of artificial intelligence on the localization industry.<ref name="GOL2024" /><ref name="Dubbing2024">{{cite web
+|last=Bukowski
+|first=Marcin
+|title=„Polska jest chyba najmniejszym z krajów, gdzie dubbing jeszcze się czasem opłaca”. Ryszard Chojnowski wyjaśnia, jaka przyszłość czeka polskie wersje gier
+|url=https://www.gry-online.pl/newsroom/polska-jest-chyba-najmniejszym-z-krajow-gdzie-dubbing-jeszcze-sie/z72934e
+|website=GRYOnline.pl
+|date=14 May 2024
+|access-date=27 October 2026
+|language=pl
+}}</ref>
+
+== Podcasting and online activities ==
+
+In addition to his professional translation work, Chojnowski produces online content focused on video games, gaming history, and language-related subjects.
+
+He hosts the Polish-language podcast ''Grysław'', which covers video games, their development, gaming culture, and historical topics.<ref name="StaryGracz">{{cite web
+|title=#67 Boomerzy, Miraże, Historie Lokalizacji Gier
+|url=https://www.starygracz.pl/67-boomerzy-miraze-historie-lokalizacji-gier/
+|website=Stary Gracz
+|date=25 September 2023
+|access-date=27 October 2026
+|language=pl
+}}</ref>
+
+Since 2024, he has co-hosted the podcast ''Rysław i UV – GRUV'' with Polish video game journalist Krystian "UV" Smoszna. The podcast covers contemporary and historical video games, industry developments, and the hosts' experiences in gaming journalism and localization.<ref name="GRUV" />
+
+Chojnowski also publishes video content concerning game translations, the history of video games, and English-language pronunciation.<ref name="Arytmia" />
+
+== Selected video game localization credits ==
+
+Chojnowski has contributed to Polish-language versions of numerous video games, either directly as a translator or through work performed by Albion Localisations. The following is a selected list of projects associated with his work.<ref name="GOL2024" /><ref name="Albion2013" /><ref name="Polygamia" />
+
+{| class="wikitable sortable"
+! Game
+! Original release year
+|-
+| ''[[Baldur's Gate: Tales of the Sword Coast]]''
+| 1999
+|-
+| ''[[Planescape: Torment]]''
+| 1999
+|-
+| ''[[Diablo II]]''
+| 2000
+|-
+| ''[[Baldur's Gate II: Shadows of Amn]]''
+| 2000
+|-
+| ''[[Warcraft III: Reign of Chaos]]''
+| 2002
+|-
+| ''[[Gothic II]]''
+| 2002
+|-
+| ''[[The Elder Scrolls IV: Oblivion]]''
+| 2006
+|-
+| ''[[BioShock]]''
+| 2007
+|-
+| ''[[Fallout 3]]''
+| 2008
+|-
+| ''[[Diablo III]]''
+| 2012
+|-
+| ''[[Diablo II: Resurrected]]''
+| 2021
+|}
+
+The list includes collaborative projects and does not imply that Chojnowski was the sole translator or localization director of every title.
+
+== See also ==
+
+* [[Video game localization]]
+* [[Video game industry in Poland]]
+* [[CD Projekt]]
+* [[The Witcher (video game)]]
+
+== References ==
+
+{{Reflist}}
+
+== External links ==
+
+* [https://ryslaw.pl/ Official website] {{in lang|pl}}
+* [https://www.youtube.com/@ryslaw Rysław on YouTube] {{in lang|pl}}
+* [https://podcasts.apple.com/pl/podcast/rys%C5%82aw-i-uv-gruv/id1749004896 ''Rysław i UV – GRUV'' podcast] {{in lang|pl}}
+
+{{Authority control}}
+
+[[:Category:Living people]]
+[[:Category:Polish translators]]
+[[:Category:University of Wrocław alumni]]
+[[:People from Wrocław]]
+[[:Category:Podcasters]]

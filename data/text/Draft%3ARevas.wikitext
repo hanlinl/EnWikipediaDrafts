@@ -1,0 +1,45 @@
+{{AI-generated|date=December 2026}}
+{{AfC submission|d|corp|u=Shape-of-the-box|ns=118|decliner=Sulfurboy|declinets=20261201051146|reason2=ai|ts=20261130140751}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I wrote the article text myself. I used an AI chatbot (Claude) only to help check sources and format citation templates.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Shape-of-the-box|Shape-of-the-box]] ([[User talk:Shape-of-the-box|talk]]) 14:07, 30 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Shape-of-the-box|Shape-of-the-box]] ([[User talk:Shape-of-the-box|talk]]) 14:03, 30 November 2026 (UTC)}}
+
+----
+{{Short description|Polish educational technology company}}
+{{Draft topics|education|business-and-economics}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox company
+| name = Revas
+| native_name = Revas sp. z o.o.
+| type = Private (sp. z o.o.)
+| industry = Educational technology
+| founded = 2016
+| founders = Wojciech Pitura, Elżbieta Szczepaniak, Paweł Cudek
+| hq_location_city = Rzeszów
+| hq_location_country = Poland
+| website = {{URL|revas.online}}
+}}
+
+'''Revas''' (Revas sp. z o.o.) is a Polish educational technology (edtech) company based in [[Rzeszów]]. It develops browser-based business simulation games used in schools, universities and corporate training.<ref name="czyzewska2020">{{cite journal |last=Czyżewska |first=M. |year=2020 |title=Platformy Startowe w finansowaniu rozwoju start-upów w Polsce Wschodniej z perspektywy organizatora i uczestników Platformy TechnoparkBiznesHub |trans-title=Startup platforms in financing the development of start-ups in Eastern Poland from the perspective of the organiser and participants of the TechnoparkBiznesHub platform |url=https://econjournals.sgh.waw.pl/SiP/article/download/2365/2091/4095 |journal=Zeszyty Naukowe SGH |language=pl |issue=177 |pages=47-59}}</ref><ref name="faron2023">{{cite conference |last1=Faron |first1=Agnieszka |last2=Kabashi |first2=Atdhe |year=2023 |title=Virtual business simulation as a tool fostering modern teaching methods in higher education institutions |conference=42nd International Conference on Organizational Science Development: Interdisciplinarity Counts |location=Maribor |publisher=University of Maribor Press |pages=278-288 |doi=10.18690/um.fov.3.2023.23}}</ref>
+
+== History ==
+The company was founded by Wojciech Pitura, Elżbieta Szczepaniak and Paweł Cudek.<ref name="czyzewska2020" /> It was entered in the Polish [[National Court Register]] on 23 September 2016.<ref name="krs">{{cite web |title=Revas sp. z o.o., KRS 0000638640 |url=https://wyszukiwarka-krs.ms.gov.pl |access-date=2026-11-30 |website=Krajowy Rejestr Sądowy |publisher=Ministry of Justice (Poland) |language=pl}}</ref> In 2016 the team qualified for the TechnoparkBiznesHub startup platform, with incubation provided by the Rzeszów Regional Development Agency.<ref name="czyzewska2020" /> The company received funding from the [[Polish Agency for Enterprise Development]] (PARP) under sub-measure 1.1.2 of the Operational Programme Eastern Poland 2014-2020.<ref name="czyzewska2020" /><ref name="parp">{{cite web |date=2021-03-19 |title=Revas - Business Simulation Games |url=https://www.parp.gov.pl/component/content/article/69080:revas-business-simulation-games |access-date=2026-11-30 |publisher=Polska Agencja Rozwoju Przedsiębiorczości |language=pl}}</ref>
+
+== Simulations ==
+In the simulations, teams of participants manage virtual companies.<ref name="faron2023" /> Simulations are available for several industries, including a travel agency, an IT service company and a transport company.<ref name="czyzewska2020" /> A standard game consists of 12 rounds, corresponding to the months of a company's first year of operation.<ref name="czyzewska2020" /><ref name="czyzewska2018">{{cite journal |last1=Czyżewska |first1=M. |last2=Pitura |first2=W. |last3=Szczepaniak |first3=E. |year=2018 |title=Gry symulacyjne jako metoda rozwijania kompetencji przedsiębiorczych w szkołach średnich na przykładzie branżowych symulacji biznesowych |trans-title=Simulation games as a method of developing entrepreneurial competences in secondary schools based on the example of industry business simulations |journal=Przedsiębiorczość - Edukacja |language=pl |volume=14 |pages=483-494 |doi=10.24917/20833296.14.33}}</ref> The "Chocolate Factory" simulation was used in the OECS Business Simulator of the [[Organisation of Eastern Caribbean States]].<ref>{{cite web |title=OECS Business Simulator |url=https://oecs.int/en/oecs-business-simulator |access-date=2026-11-30 |publisher=Organisation of Eastern Caribbean States}}</ref>
+
+== Competitions ==
+Revas organises competitions based on its simulations. These include the nationwide School Managerial Championships (''Szkolne Mistrzostwa Menadżerskie'') for secondary school students, co-organised with the INUP Foundation and co-funded by the [[National Bank of Poland]],<ref>{{cite news |date=2019-06-13 |title=Uczniowie z Łańcuta i Tczewa zwycięzcami w ogólnopolskim konkursie biznesowym |trans-title=Students from Łańcut and Tczew win nationwide business competition |url=https://dzieje.pl/node/105424 |work=dzieje.pl |language=pl |agency=Polska Agencja Prasowa}}</ref> and the international University BOSS competition for university students.<ref>{{cite web |date=2022-12-07 |title=Rzeszów students take third place in the international University BOSS competition |url=https://www.polishscience.pl/en/?p=253823 |website=Polish Science}}</ref>
+
+== Awards and recognition ==
+In 2018 the company received the Polish Smart Development Award (''Polska Nagroda Inteligentnego Rozwoju'') in the "Innovation in Education" category.<ref>{{cite news |date=2018-10-30 |title=Revas otrzymał Polską Nagrodę Inteligentnego Rozwoju |trans-title=Revas receives the Polish Smart Development Award |url=http://gospodarkapodkarpacka.pl/news/view/28035/revas-otrzymal-polska-nagrode-inteligentnego-rozwoju |work=Gospodarka Podkarpacka |language=pl}}</ref> In 2021 it was ranked 27th in the Deloitte Technology Fast 50 Central Europe, with revenue growth of 787% between 2017 and 2020.<ref>{{cite report |url=https://www2.deloitte.com/content/dam/Deloitte/rs/Documents/technology/ce-technology-fast-50-report-2021.pdf |title=Deloitte Technology Fast 50 Central Europe 2021 |year=2021 |publisher=Deloitte |page=12}}</ref><ref>{{cite web |title=Rzeszowski startup Revas w rankingu Deloitte Technology Fast 50 Central Europe |trans-title=Rzeszów startup Revas in the Deloitte Technology Fast 50 Central Europe ranking |url=https://erzeszow.pl/print/41/1713/44622 |access-date=2026-11-30 |website=erzeszow.pl |publisher=Rzeszów City Office |language=pl}}</ref>
+
+== References ==
+{{reflist}}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

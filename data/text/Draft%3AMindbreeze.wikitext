@@ -1,0 +1,68 @@
+{{AI-generated|date=October 2026}}
+{{AfC submission|d|corp|u=Nwiles1414|ns=118|decliner=Mcmatter|declinets=20261019192046|ts=20261019190517}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Press releases, standard busniess announcments and non-notable industry award offer no indication of notability. [[User:Mcmatter|McMatter]] <sup>([[User talk:Mcmatter|talk]])</sup>/<sub>([[Special:Contributions/Mcmatter|contrib]])</sub> 19:20, 19 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The draft was based on research materials and source references assembled for Mindbreeze. AI assistance was also used only to ensure the content met all standards and to revise the draft to improve neutrality and remove weaker references. I am reviewing the content and citations for accuracy.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Nwiles1414|Nwiles1414]] ([[User talk:Nwiles1414|talk]]) 19:05, 19 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Nwiles1414|Nwiles1414]] ([[User talk:Nwiles1414|talk]]) 19:01, 19 October 2026 (UTC)}}
+
+----
+
+{{Short description|Austrian knowledge management and applied artificial intelligence software company}}
+{{Draft topics|software|business-and-economics|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox company
+| name = Mindbreeze
+| type = Subsidiary
+| industry = Enterprise software
+| founded = {{Start date|2005|04|13}}
+| founders = Daniel Fallmann; Jakob Praher
+| hq_location_city = Linz
+| hq_location_country = Austria
+| key_people = Daniel Fallmann (CEO); Jakob Praher (CTO)
+| products = Mindbreeze InSpire; Mindbreeze Insight Workplace
+| parent = Fabasoft AG
+| website = {{URL|https://www.mindbreeze.com}}
+}}
+
+'''Mindbreeze GmbH''' is an Austrian enterprise software company that develops enterprise search, knowledge management and artificial intelligence software. It was founded in Linz in 2005 by Daniel Fallmann and Jakob Praher.<ref name="management">[https://www.mindbreeze.com/management "Management". ''Mindbreeze''. Accessed 7 October 2026.]</ref><ref name="register">[https://kompany.ie/p/at/262155y "Mindbreeze GmbH, FN 262155y". Austrian commercial register extract via kompany. Accessed 7 October 2026.]</ref> The company operates in Austria and the United States.<ref name="company">[https://www.mindbreeze.com/company "Company". ''Mindbreeze''. Accessed 7 October 2026.]</ref> It is majority-owned by the Austrian software company Fabasoft AG.<ref name="fabasoft">[https://at.cloud.fabasoft.com/folio/public/0s5n1dd48kq2w2vz00fbpdjvw3/download "Fabasoft AG has increased its stake in Mindbreeze GmbH". ''Fabasoft AG'', 20 April 2021.]</ref>
+
+== History ==
+
+Mindbreeze was entered in the Austrian commercial register as a limited liability company (GmbH) on 13 April 2005.<ref name="register" /> Its early software was marketed under the Fabasoft name, including Fabasoft Mindbreeze Enterprise, which searched information across corporate file systems, email and document management systems.<ref name="km2010">[https://www.kmworld.com/Articles/Editorial/Features/Trend-Setting-Products-of-2010Fabasoft-and-FTI-Technology-69607.aspx "Trend-Setting Products of 2010: Fabasoft and FTI Technology". ''KMWorld'', 2010.]</ref>
+
+Mindbreeze subsequently developed Mindbreeze InSpire, initially offered as enterprise search software preinstalled on dedicated hardware. The company later expanded its offerings to cloud and hybrid deployment. In May 2024, InSpire became available through Google Cloud Marketplace.<ref name="google">[https://www.destinationcrm.com/Articles/CRM-News/CRM-Across-the-Wire/Mindbreeze-InSpire-Available-on-Google-Cloud-Marketplace-164213.aspx "Mindbreeze InSpire Available on Google Cloud Marketplace". ''Destination CRM'', 24 May 2024.]</ref>
+
+In April 2021, Fabasoft increased its ownership interest in Mindbreeze from 76% to 85.5%.<ref name="fabasoft" /> In a May 2026 article, ''Diginomica'' reported that Mindbreeze worked directly with approximately 2,000 large companies, with partners serving smaller customers.<ref name="diginomica">[https://diginomica.com/cast-setting-sail-enterprise-scale-ai-mindbreeze Ring, Katy. "Cast off! Setting sail for enterprise scale AI with Mindbreeze". ''Diginomica'', 13 May 2026.]</ref>
+
+In 2024 the company introduced Mindbreeze Insight Workplace, a product built on its enterprise search technology. In August 2025, the company added multimodal large-language-model capabilities to InSpire, including processing of audio, video and image content.<ref name="crm2025">[https://www.destinationcrm.com/Articles/CRM-News/CRM-Across-the-Wire/Mindbreeze-Adds-Multimodal-LLM-Integration-to-InSpire-170822.aspx "Mindbreeze Adds Multimodal LLM Integration to InSpire". ''Destination CRM'', 5 August 2025.]</ref><ref name="km2025">[https://www.kmworld.com/Articles/News/News/Mindbreeze-adds-multimodal-LLM-integration-to-refine-enterprise-data-intelligence-171064.aspx Simone, Stephanie. "Mindbreeze adds multimodal LLM integration to refine enterprise data intelligence". ''KMWorld'', 19 August 2025.]</ref>
+
+== Products ==
+
+=== Mindbreeze InSpire ===
+
+Mindbreeze InSpire is enterprise search and information-retrieval software designed to index structured and unstructured information from multiple business systems. The software supports search and question answering across connected sources and can be deployed on premises or through cloud infrastructure.<ref name="google" /><ref name="diginomica" /> Its newer functions use retrieval-augmented generation and multimodal large language models.<ref name="crm2025" /><ref name="km2025" />
+
+=== Mindbreeze Insight Workplace ===
+
+Mindbreeze Insight Workplace is a software interface built on InSpire for accessing enterprise information and configuring AI-assisted workflows. ''Diginomica'' reported that its Insight Touchpoints can be configured by subject-matter experts through an Insight App Designer and that the software records information about user requests and responses.<ref name="diginomica" />
+
+== GenAI Confidence Index ==
+
+Mindbreeze publishes a survey series called the ''GenAI Confidence Index'', which examines business attitudes toward generative AI. In February 2026, ''Crowdfund Insider'' reported on findings from the company's survey, including differences in confidence between executive and implementation-focused roles.<ref name="survey">[https://www.crowdfundinsider.com/2026/02/264243-genai-focus-narrowing-mindbreeze-survey/ Zerucha, Tony. "GenAI Focus Narrowing: Mindbreeze Survey". ''Crowdfund Insider'', 27 February 2026.]</ref>
+
+== Industry recognition ==
+
+Mindbreeze appeared in ''KMWorld''’s AI 100 lists in 2023, 2025 and 2026.<ref name="ai2023">[https://kmworld.com/Articles/Editorial/Features/The-KMWorld-AI-100-The-Companies-Empowering-Intelligent-Knowledge-Management-158690.aspx Ojala, Marydee. "The KMWorld AI 100: The Companies Empowering Intelligent Knowledge Management". ''KMWorld'', 12 July 2023.]</ref><ref name="ai2025">[https://www.kmworld.com/Articles/Editorial/Features/2025-The-KMWorld-AI-100-The-Companies-Empowering-Intelligent-Knowledge-Management-169468.aspx Ojala, Marydee. "2025 The KMWorld AI 100: The Companies Empowering Intelligent Knowledge Management". ''KMWorld'', 7 July 2025.]</ref><ref name="ai2026">[https://www.kmworld.com/Articles/Editorial/Features/2026-The-KMWorld-AI-100-The-Impact-of-AI-on-KM-is-Inescapable-174988.aspx Ojala, Marydee. "2026 The KMWorld AI 100: The Impact of AI on KM is Inescapable". ''KMWorld'', 6 July 2026.]</ref> InSpire was also included in the publication's 2024 Trend-Setting Products list.<ref name="trends">[https://kmworld.com/Articles/Editorial/Features/KMWorld-Trend-Setting-Products-of-2024-165019.aspx Ojala, Marydee. "KMWorld Trend-Setting Products of 2024". ''KMWorld'', 9 September 2024.]</ref>
+
+== References ==
+
+{{reflist}}
+
+== External links ==
+
+* [https://www.mindbreeze.com Official website]

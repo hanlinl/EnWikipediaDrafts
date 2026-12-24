@@ -1,0 +1,36 @@
+{{Short description|Novel class of metal-carbon composites}}
+{{Draft topics|technology}}
+{{AfC topic|stem}}
+{{AfC submission|||ts=20261223170137|u=Howard-734|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>no AI used whatsoever</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Howard-734|Howard-734]] ([[User talk:Howard-734|talk]]) 17:01, 23 December 2026 (UTC)}}
+{{AfC submission|t||ts=20261223140232|u=Howard-734|ns=118|demo=}}
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''Covetics'''{{Efn|Also known as Nano-carbon-infused metals}} are a novel class of metal-carbon [[Composite material|composites]] that are traditionally fabricated in an induction furnace. This furnace passes a high power electrical current through the liquid metal-carbon mixture, which features high concentration of nanoscale carbon.<ref name="Nanoscale_Advances2022-1" /><ref>{{Cite web |last1=R.A. |first1=Issacs |last2=A. |first2=Herzing |last3=D.R. |first3=Forrest |last4=A.N. |first4=Mansour |last5=M.C. |first5=Lemieux |last6=J. |first6=Shugart |last7=L. |first7=Salamanca-Riba |date=March 2013 |title=Structural and compositional characterization of ''covetics'' a new class of materials containing high C concentration |url=https://scixplorer.org/abs/2013APS..MARN22006I/abstract |website=Scixplorer}}</ref> Covetics feature several useful properties, including the ability to conduct electricity and heat efficiently, contributing to their application in power lines, transportation systems, and consumer products.<ref name="Argonne_National_Laboratory-1">{{Cite web |title=Covetics |url=https://www.anl.gov/manufacturing/covetics |access-date=2026-12-23 |website=Argonne National Laboratory |language=en}}</ref>
+
+== Etymology ==
+The term covetic is derived from the words 'covalent' and 'metallic', due to the hypothesis of the bonding between the nanocarbon and the host metal potentially being a type of carbon-carbon bond (covalent) in addition to a metal-metal bond (metallic).<ref name="davidrforrest.com-1">{{Cite web |title=Covetic Nanomaterials |url=https://davidrforrest.com/covetics.html |access-date=2026-12-23 |website=davidrforrest.com}}</ref>
+
+== Synthesis and development ==
+
+Several methodologies to synthesis covetics have been published. The first [[patent]] detailing covetics, filed in 2010 by Shugart ''et al.'', outlines using synthetic processes for copper covetic formation. It involves using a graphite crucible as an electrical ground, which was itself placed inside an induction furnace or gas heated furnace, to which the copper is charged. Following this, carbon, in the form of activated carbon or exfoliated graphite, was introduced to the molten copper. An arc welder carbon electrode was inserted into the mixture, with a selected current between 135 to 240 [[Ampere|amperes]] applied whilst mixing. This electrical current facilitates the conversion of carbon feedstock into graphene-metal crystalline structures and the formation of covalent bonds with the host metal matrix.<ref name="Nanoscale_Advances2022-1">{{Cite journal |last1=Rana |first1=Devyesh |last2=Lachmayr |first2=Kätchen |last3=Lustig |first3=Steven Raymond |date=2022-12-20 |title=A review of covetics – current understanding and future perspectives |journal=Nanoscale Advances |language=en-US |volume=5 |issue=1 |pages=11–26 |doi=10.1039/d2na00500j |pmid=36605798 |pmc=9765602 |bibcode=2022NanoA...5...11R |issn=2516-0230}}</ref><ref name="JasiukBakir-1">{{Cite journal |last1=Jasiuk |first1=Iwona |last2=Bakir |first2=Mete |title=Novel metal-carbon nanomaterials: A review on covetics |journal=Advanced Materials Letters |date=2017 |volume=8 |issue=9 |pages=884–890 |doi=10.5185/amlett.2017.1598 |url=https://aml.iaamonline.org/article_15096.html |access-date=23 December 2026}}</ref>
+
+A second patent, filed in 2011 to expand upon the original by Shugart ''et al.'', involves synthesising [[gold]], [[silver]], [[tin]], [[lead]] and [[zinc]] covetics. It refines the process of synthesis by specifying to include AC and DC currents and that the current may be applies intermittently. This patent also includes separating negative and positive electrodes by atleast 2 inches, which is hypothesised to affect the bonding rate between the host metal and carbon.<ref name="Nanoscale_Advances2022-1" />
+
+Further patents for covetics involve the synthesis of aluminium covetics and iron covetics.<ref name="Nanoscale_Advances2022-1" />
+
+== Properties ==
+*Covetics feature the ability to conduct electricity and heat efficiently, contributing to their application in power lines, transportation systems, and consumer products.<ref name="Argonne_National_Laboratory-1" /><ref>{{Cite journal |last1=Degroh |first1=Henry C. |last2=Balachandran |first2=U. Balu |date=2018-05-01 |title=Conductivity of a Copper-Carbon Covetic Composite |url=https://ntrs.nasa.gov/citations/20180003330 |journal=NASA |language=en}}</ref>
+
+*Covetics feature lower densities compared to traditional alloys and metal composites, giving them an advantage in weight sensitive operations.<ref name="Nanoscale_Advances2022-1" />
+
+*The resulting composite from the original covetic patent method by Shugart ''et al.'' featured the ability to withstand more than 1500°C.<ref>{{Cite web |title=Covetics - Rare new hybrid fuses nanocarbons and metal in bond stronger than sp2 |url=https://www.nanowerk.com/spotlight/spotid=32673.php |access-date=2026-12-23 |website=www.nanowerk.com}}</ref>
+
+== Structure ==
+Analyses of the covetic nanoscale structure have revealed single-phase carbon-metal lattice morphologies.<ref name="JasiukBakir-1" /> Contradictive research of this nanocarbon structure and how it interacts with the host metal has been published. Different techniques suggest nanoscale particles, carbon ribbons, or carbon layers between metal atoms, though these findings do not agree, with no hypothesis being conclusively verified.<ref name="davidrforrest.com-1" />
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+== Notes ==
+{{notelist}}

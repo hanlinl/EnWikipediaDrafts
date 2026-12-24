@@ -1,0 +1,64 @@
+{{AfC submission|d|bio|u=~2026-60869-20|ns=118|decliner=Sulfurboy|declinets=20261118015002|ts=20261118014737}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Chaiteayorkie|ns=118|decliner=Helpful Raccoon|declinets=20261117055949|small=yes|ts=20261117050717}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Ai for citation as i do not know how to do citation. Also for formating. Thank you!!</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-60869-20|~2026-60869-20]] ([[User talk:~2026-60869-20|talk]]) 01:47, 18 November 2026 (UTC)}}
+
+{{AfC comment|1=Please ''delete'' (not just rewrite) all text, while keeping the review templates, and start over without an LLM. See [[Help:Your first article]] for general advice. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 05:59, 17 November 2026 (UTC)}}
+
+----
+
+{{Short description|Dental instrument }}
+{{Draft topics|biography|medicine-and-health}}
+{{AfC topic|other}}
+
+'''David Fyffe''' is an American dentist and dental instrument inventor. He practiced dentistry in Dallas, Texas, and is the founder of ArtCraft Dental. His instrument designs include TempOff, a temporary crown remover, and Xpanders, a dental elevator used for atraumatic extractions.<ref name="Farran">{{cite web |last=Farran |first=Howard |title=Atraumatic Tooth Extraction: Dr. David Fyffe's Xpanders and the Science of Bone Preservation |website=Dentaltown |date=November 7, 2026 |url=https://www.dentaltown.com/news/details/15507/atraumatic-tooth-extraction-dr-david-fyffes-xpanders-and-the-science-of-bone-preservation}}</ref><ref name="Watson">{{cite web |title=Dental Spotlight: David Fyffe, DDS |website=Watson Brown |date=November 14, 2018 |url=https://watsonbrownsales.com/resources/articles/dental-spotlight-david-fyffe-dds/}}</ref>
+
+== Early life and education ==
+
+Dr. Fyffe grew up in the Dallas, Texas, area. He attended John J. Pershing Elementary School in Dallas before moving to Richardson, Texas, where he attended North Junior High School and J. J. Pearce High School.<ref name="Watson"/>
+
+Dr. Fyffe earned a bachelor's degree in chemistry from Texas Tech University in 1979 and a Doctor of Dental Surgery degree from the University of Texas Health Science Center at Houston in 1983.<ref name="Blog">{{cite web |last=Fyffe |first=David |title=How It All Started: ArtCraft Dental, Inc. |website=Dr. David Fyffe |url=https://drdavidfyffe.com/how-it-all-started-artcraft-dental-inc/}}</ref><ref name="Watson"/>
+
+== Dental career ==
+
+Following dental school, Dr. Fyffe practiced dentistry in Dallas, Texas. In a 2018 interview with Watson Brown, he identified dentist Martin Rinker as an early professional mentor who influenced his approach to clinical diagnosis, treatment, and patient relations.<ref name="Watson"/>
+
+During his career as a dentist, Dr. Fyffe started designing and developing instruments for restorative dentistry and atraumatic extractions. He later founded ArtCraft Dental which distributes many of these instruments today.<ref name="Watson"/>
+
+== Dental instrument development ==
+
+Dr. Fyffe developed dental instruments for extraction and restorative procedures.
+
+=== Dental forceps ===
+
+In April 1992, Dr. Fyffe filed a United States patent application for a dental forceps design. The patent, titled ''Dental Forceps'', was granted on June 6, 1995.<ref name="Forceps">{{cite web |title=US5421721A - Dental forceps |website=Google Patents |url=https://patents.google.com/patent/US5421721A/en}}</ref>
+
+=== TempOff ===
+
+Dr. Fyffe developed TempOff, a forceps-type dental instrument designed for removing temporary crowns and provisional dental restorations. The instrument uses specially designed tips with four sharp points of contact which engage a faster temporary restoration during removal.<ref name="TempPatent">{{cite web |title=US20100047740A1 - Dental Crown Remover |website=Google Patents |url=https://patents.google.com/patent/US20100047740A1/en}}</ref>
+
+Dr. Fyffe filed a United States patent application titled ''Dental Crown Remover'' in August 2008. The application was published in February 2010 as US20100047740A1.<ref name="TempPatent"/>
+
+=== Xpanders ===
+
+Fyffe also developed Xpanders, a line of double-pronged dental elevators used during extractions. The instruments are designed to establish two points of contact between the alveolar bone and the tooth, allowing lateral tooth movement before extraction with forceps.<ref name="DPS">{{cite web |title=Atraumatic Extractions, One Twist at a Time |website=Dental Product Shopper |date=September 1, 2026 |url=https://www.dentalproductshopper.com/article/atraumatic-extractions--one-twist-at-a-time}}</ref>
+
+In a September 2026 article published by ''Dental Product'', Dr. Fyffe described the development of Xpanders from a modified dental elevator. The article also included clinical commentary from dentist Ross Isbell regarding the instrument's design and application.<ref name="DPS"/>
+
+In January 2024, Dr. Fyffe filed a United States patent application titled ''Double Bladed Dental Elevator''. The application was published in July 2025 as US20250241729A1.<ref name="XpandersPatent">{{cite web |title=US20250241729A1 - Double Bladed Dental Elevator |website=Google Patents |url=https://patents.google.com/patent/US20250241729A1/en}}</ref>
+
+In November 2026, dentist Howard Farran discussed Fyffe's development of Xpanders in an article published by ''Dentaltown''. The article examined the instrument's design in the context of tooth extraction techniques and preservation of alveolar bone.<ref name="Farran"/>
+
+=== Max Crown Spreader ===
+
+Dr. Fyffe designed the Max Crown Spreader, an instrument intended to assist with the removal of permanent dental crowns in under a minute.
+
+In February 2026, dentist Dr. Howard Glazer discussed the instrument in his ''I Have It—You Need It!'' column in ''Dental Economics''. Glazer described its use for expanding a sectioned dental crown and identified Fyffe as its designer.<ref name="Glazer">{{cite web |last=Glazer |first=Howard S. |title=February 2026 I Have It—You Need It! |website=Dental Economics |date=February 2026 |url=https://www.dentaleconomics.com/science-tech/restorative-dentistry/article/55342533/february-2026-i-have-ityou-need-it}}</ref>
+
+== References ==
+
+{{reflist}}
+
+[[:Category:American dentists]]
+[[:Category:American inventors]]
+[[:Category:Living people]]

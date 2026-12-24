@@ -1,0 +1,200 @@
+{{AI-generated|date=December 2026}}
+{{AfC submission|d|bio|u=MariaKollia|ns=118|decliner=Jishara|declinets=20261205061142|ts=20261203120131}} <!-- Do not remove this line! -->
+{{AfC submission|d|bio|u=MariaKollia|ns=118|decliner=Sulfurboy|declinets=20261202190928|small=yes|ts=20261202190145}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>ChatGPT was  to assist with formatting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:MariaKollia|MariaKollia]] ([[User talk:MariaKollia|talk]]) 19:01, 2 December 2026 (UTC)}}
+
+----
+{{Short description|Greek independent researcher and author}}
+{{Draft topics|women|computing}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''Maria Kollia''' (Greek: Μαρία Κόλλια) is a Greek independent researcher, author and software developer whose work focuses on artificial intelligence governance, human authority, institutional accountability, autonomous systems and sustainable AI infrastructure.<ref name="Gfiles">{{cite web |title=AI's Thirst: The Growing Battle for Water |url=https://gfilesindia.com/hidden-water-cost-artificial-intelligence/ |website=Gfiles India}}</ref>
+
+Her research includes the ZERO framework for environmental resource governance in AI data centres, which has received coverage in scientific news media and has been referenced in research examining the environmental impacts of artificial intelligence.<ref name="Scienmag">{{cite web |last=Callahan |first=Sloane |title=New ZERO framework puts AI data-centre water and carbon decisions before consumption |url=https://scienmag.com/new-zero-framework-puts-ai-data-centre-water-and-carbon-decisions-before-consumption/ |website=Scienmag |date=28 October 2026}}</ref>
+
+== Education and professional training ==
+
+Kollia studied Statistics and Actuarial-Financial Mathematics at the [[University of the Aegean]] in Greece.<ref name="Gfiles"/>
+
+Her continuing professional education includes artificial intelligence governance, cybersecurity, responsible AI, digital transformation and open science.
+
+In 2026, she completed the following educational programmes:
+
+* University of Oxford and UNESCO: AI, Justice, and the Rule of Law, 19 June 2026.<ref>{{cite web |title=Maria Kollia: AI, Justice, and the Rule of Law |url=https://certify.sbs.ox.ac.uk/a802a55e-852d-4d5c-9645-cda7f1558599 |publisher=University of Oxford, Saïd Business School |date=19 June 2026}}</ref>
+
+* University of Oxford and UNESCO: AI and Digital Transformation in Government, 5 July 2026.<ref>{{cite web |title=Maria Kollia: AI and Digital Transformation in Government |url=https://certify.sbs.ox.ac.uk/af9e6000-eadd-4cc1-8d4e-a2eada8c8f4a |publisher=University of Oxford, Saïd Business School |date=5 July 2026}}</ref>
+
+<!-- Additional credentials requiring individual public verification:
+NASA Open Science Essentials.
+University of Helsinki and MinnaLearn: Elements of AI, 2 ECTS course.
+University of Helsinki: Cyber Security Base: Securing Software, 3 ECTS course.
+UKAS / AIQI: ISO/IEC 42001 eLearning.
+GAICC: Certified Generative AI Professional (CGAIP).
+Microsoft Learn: Introduction to Microsoft's Responsible AI Approach.
+STANAIC: Governance Before Execution: AI Authority & Control.
+-->
+
+== Research ==
+
+=== ZERO framework ===
+
+In September 2026, Kollia published the ZERO framework in ''Carbon Neutral Systems'', a scientific journal published by Springer Nature.
+
+The framework proposes incorporating environmental constraints into decisions concerning AI workloads before computational resources are committed. It considers water availability, electricity consumption, carbon intensity, local environmental conditions and resource recovery.
+
+The research includes a retrospective evaluation using publicly available environmental data from 2024 covering six Google data-centre locations in the United States.<ref name="ZERO">{{cite journal |last=Kollia |first=Maria |title=Governing AI data-centre resources before consumption: the zero framework |journal=Carbon Neutral Systems |year=2026 |volume=2 |article-number=15 |doi=10.1007/s44438-026-00037-z |url=https://link.springer.com/article/10.1007/s44438-026-00037-z}}</ref>
+
+The article was published through the journal's open-access programme. Supported by Kunming University of Science and Technology, the journal waives article processing charges for authors until the end of 2028.<ref>{{cite journal |title=Editorial: toward Carbon Neutral Systems |journal=Carbon Neutral Systems |year=2025 |doi=10.1007/s44438-025-00007-x |url=https://link.springer.com/article/10.1007/s44438-025-00007-x}}</ref>
+
+=== External coverage and research reception ===
+
+On 28 October 2026, Scienmag published an article examining Kollia's ZERO framework and its approach to environmental decision-making before resource consumption.<ref name="Scienmag"/>
+
+The article was also published by Bioengineer.org.<ref>{{cite web |title=New ZERO framework puts AI data-centre water and carbon decisions before consumption |url=https://bioengineer.org/new-zero-framework-puts-ai-data-centre-water-and-carbon-decisions-before-consumption/ |website=Bioengineer.org |date=28 October 2026}}</ref>
+
+The environmental organisation GLOBAÏA referenced Kollia's research in its project ''AI and the Earth: Where the Cloud Lands'', discussing environmental constraints affecting the selection of AI data-centre locations.<ref>{{cite web |title=AI and the Earth: Where the Cloud Lands |url=https://globaia.org/ai/earth/ |website=GLOBAÏA |at=Reference 18}}</ref>
+
+The ZERO framework was also cited by José Damico in ''Data Centers de IA no Brasil: Oportunidades e Riscos'', a literature review examining the environmental and socioeconomic implications of AI data centres in Brazil.<ref>{{cite web |last=Damico |first=José |title=Data Centers de IA no Brasil: Oportunidades e Riscos |url=https://www.academia.edu/176608013/Data_Centers_de_IA_no_Brasil_Oportunidades_e_Riscos |website=Academia.edu |language=Portuguese |at=Reference 61}}</ref>
+
+In 2026, GuoMing Xu published a professional profile entitled ''Global Talent: Mastering 'Governance Before Execution' with the ZERO Framework Blueprint''.<ref>{{cite web |last=Xu |first=GuoMing |title=Global Talent: Mastering 'Governance Before Execution' with the ZERO Framework Blueprint |url=https://www.linkedin.com/pulse/global-talent-mastering-governance-before-execution-zero-guoming-xu-9rhqc |website=LinkedIn}}</ref>
+
+=== Artificial intelligence governance ===
+
+Kollia's research examines the distinction between technical capability and legitimate institutional authority in AI-enabled systems.
+
+In 2026, she published ''From Technical Capability to Institutional Authority: Human Responsibility Before AI Execution'' in ''Dia-noesis: A Journal of Philosophy''.
+
+The article discusses institutional authority, decision ownership, authorization and human responsibility before consequential actions are executed by AI-enabled systems.<ref name="Dianoesis">{{cite journal |last=Kollia |first=Maria |title=From Technical Capability to Institutional Authority: Human Responsibility Before AI Execution |journal=Dia-noesis: A Journal of Philosophy |year=2026 |volume=20 |pages=325–350 |doi=10.12681/dia.46982 |url=https://ejournals.epublishing.ekt.gr/index.php/dianoesis/article/view/46982}}</ref>
+
+=== Collaborative research ===
+
+Kollia has collaborated with researchers on artificial intelligence governance, infrastructure sustainability and statistical evaluation.
+
+Together with Alexander Tsigkas and Christos Kountzakis, she co-authored the preprint ''P·L·T-ZERO: Non-compensable Validity, Suspended Admissibility and Proemial Authority in AI Infrastructure Governance''.<ref name="PLTZERO">{{cite web |title=P·L·T-ZERO: Non-compensable Validity, Suspended Admissibility and Proemial Authority in AI Infrastructure Governance |url=https://ssrn.com/abstract=7596960 |website=SSRN |year=2026}}</ref>
+
+Together with Christos Kountzakis and Adan Ignacio Ramalho Méndez, she co-authored ''Predeclared Nonparametric Robustness Analysis for Outcome-Blinded Evaluation of AI Governance Systems: The Sensentia Evaluation Framework''.<ref>{{cite web |title=Predeclared Nonparametric Robustness Analysis for Outcome-Blinded Evaluation of AI Governance Systems: The Sensentia Evaluation Framework |url=https://doi.org/10.2139/ssrn.7533939 |website=SSRN |year=2026}}</ref>
+
+Her research also includes ''Local Authority, Revocable Evidence and Pre-Execution Water Governance for AI Infrastructure: The AQUA-EXEC Research Prototype''.<ref name="AQUAEXEC">{{cite web |title=Local Authority, Revocable Evidence and Pre-Execution Water Governance for AI Infrastructure: The AQUA-EXEC Research Prototype |url=https://doi.org/10.2139/ssrn.7662602 |website=SSRN |year=2026}}</ref>
+
+== Professional activities ==
+
+Kollia serves as Co-Chair of the Global Advisory Board of the International Artificial Intelligence Committee (STANAIC) and has been designated Lead Technical Expert for Enterprise AI Compliance Auditing.<ref>{{cite web |title=Appointment as Co-Chair and Lead Technical Expert |url=https://www.linkedin.com/posts/maria-kollia-64520a245_im-pleased-to-share-my-official-appointment-activity-7497846100884697089-v5BP |website=LinkedIn}}</ref><ref name="Cretalive">{{cite web |title=Maria Kollia |url=https://www.cretalive.gr/authors/maria-kollia |website=Cretalive |language=Greek}}</ref>
+
+She is a Strategic Advisor to AI Universal Engine (AIUE).<ref>{{cite web |title=The Minds Behind the Engine |url=https://aiuniversalengine.com/team/ |website=AI Universal Engine}}</ref>
+
+She is associated with the AI Execution Governance Forum (AEG Forum), in connection with her research on CEOS and ARG.<ref name="AEGF">{{cite web |title=AI Execution Governance Forum |url=https://aegforum.org/ |website=AI Execution Governance Forum}}</ref>
+
+<!-- Founding Member status requires explicit public confirmation. -->
+
+She is listed among the international contributors of the Global AI Observatory (GAIO).<ref>{{cite web |title=GAIO International Contributors |url=https://www.globalaiobservatory.com/contributors/ |website=Global AI Observatory}}</ref>
+
+=== STANAIC Learning and Certification Platform ===
+
+Kollia has participated in the development and launch of the STANAIC Learning and Certification Platform, an online educational infrastructure dedicated to responsible artificial intelligence, AI governance, professional training and human oversight.<ref>{{cite web |title=Launch of the STANAIC Learning Platform |url=https://www.linkedin.com/posts/maria-kollia-64520a245_stanaic-artificialintelligence-aigovernance-activity-7512597007958728704-5LNN |website=LinkedIn}}</ref>
+
+The platform provides professional learning programmes, assessments, digital certificates and credential verification.
+
+<!-- Official platform:
+https://learn.stanaic.org
+Public attribution of sole creator and developer remains to be confirmed.
+-->
+
+=== STANAIC Journal of AI Governance and Assurance ===
+
+Kollia has been involved in the establishment and editorial organisation of the STANAIC Journal of AI Governance and Assurance.
+
+STANAIC's public announcement identified her as the proposed Chair / Editor-in-Chief.<ref>{{cite web |title=STANAIC Journal of AI Governance and Assurance Launches with Healthcare Division |url=https://www.linkedin.com/posts/stanaic_aigovernance-aiassurance-responsibleai-activity-7511993779323604992-BMe- |publisher=International Artificial Intelligence Committee}}</ref>
+
+<!-- Official journal portal:
+https://journal.stanaic.org/stanaic
+Public confirmation of creator and Managing Editor status remains to be checked.
+-->
+
+== Technology and research projects ==
+
+Kollia's research and software development projects include:
+
+* '''ZERO''': Environmental resource governance for sustainable AI infrastructure.<ref name="ZERO"/>
+
+* '''CEOS''': Cognitive-Ethical Operating System, addressing governance and human authority before AI execution.<ref name="CEOS">{{cite web |title=CEOS |url=https://devpost.com/software/ceos |website=Devpost}}</ref>
+
+* '''ARG''': AI Responsibility Gate, addressing human authorization, execution governance and accountability.<ref name="AEGF"/>
+
+* '''SENSENTIA''': An AI governance research and evaluation framework.<ref name="SENSENTIA">{{cite web |title=Sensentia |url=https://devpost.com/software/sensentia |website=Devpost}}</ref>
+
+* '''AQUA-EXEC''': Pre-execution governance of water resources.<ref name="AQUAEXEC"/>
+
+* '''CINE-GATE''': An AI-assisted rights clearance and human review system for film and media production.<ref name="CINEGATE">{{cite web |title=CINE-GATE |url=https://devpost.com/software/cine-gate |website=Devpost}}</ref>
+
+* '''P·L·T-ZERO''': A collaborative research framework for AI infrastructure governance.<ref name="PLTZERO"/>
+
+== Innovation competitions ==
+
+In 2026, Kollia submitted research and technology projects to innovation competitions, including:
+
+* All Things Agentic Hackathon, CEOS.<ref name="CEOS"/>
+
+* Agentic Cinema: The Blockbuster Hackathon, CINE-GATE.<ref name="CINEGATE"/>
+
+* DevNetwork API + Cloud + AI Hackathon 2026, SENSENTIA.<ref name="SENSENTIA"/>
+
+<!-- Additional participation confirmed by private email:
+MiyahThon 3, AQUA-EXEC.
+Devpost X Hackathons Level 3 (Silver), Generalist and Dual Boot achievements, September 2026.
+These are participation achievements rather than competitive prizes. Public verification required.
+-->
+
+== Selected scientific publications ==
+
+=== Journal articles ===
+
+* Kollia, Maria (2026). "Governing AI data-centre resources before consumption: the zero framework". ''Carbon Neutral Systems'', 2, Article 15. Springer Nature. {{doi|10.1007/s44438-026-00037-z}}.
+
+* Kollia, Maria (2026). "From Technical Capability to Institutional Authority: Human Responsibility Before AI Execution". ''Dia-noesis: A Journal of Philosophy'', 20, pp. 325–350. {{doi|10.12681/dia.46982}}.
+
+=== Research preprints ===
+
+* "P·L·T-ZERO: Non-compensable Validity, Suspended Admissibility and Proemial Authority in AI Infrastructure Governance" (2026). With Alexander Tsigkas and Christos Kountzakis. [https://ssrn.com/abstract=7596960 SSRN].
+
+* "Predeclared Nonparametric Robustness Analysis for Outcome-Blinded Evaluation of AI Governance Systems: The Sensentia Evaluation Framework" (2026). With Christos Kountzakis and Adan Ignacio Ramalho Méndez. SSRN. {{doi|10.2139/ssrn.7533939}}.
+
+* "Local Authority, Revocable Evidence and Pre-Execution Water Governance for AI Infrastructure: The AQUA-EXEC Research Prototype" (2026). SSRN. {{doi|10.2139/ssrn.7662602}}.
+
+* "The Temporal Authority Gap in AI-Enabled Execution: A Failure Taxonomy and Evidence-Bounded Runtime Governance Study" (2026). [https://ssrn.com/abstract=7632158 SSRN].
+
+== Books and contributions to collective volumes ==
+
+=== Monograph ===
+
+* Kollia, Maria (2026). ''Governance Before Execution: Human Authority, Organizational Accountability, and the Architecture of AI Control''. ISBN 9798175528238.<ref>{{cite web |title=Governance Before Execution: Human Authority, Organizational Accountability, and the Architecture of AI Control |url=https://www.amazon.com/dp/B0HTD3TT6Q |website=Amazon}}</ref>
+
+=== Contributions to collective volumes ===
+
+* Kollia, Maria (2026). "Why Accountability Must Exist Before AI Execution". In ''The AI Misalignment Problem: Selected Expert Perspectives on AI, Work, Value and Institutions''. AI Notebook No. 1. Global AI Observatory. Libri X Business. ISBN 9791257640613.<ref>{{cite web |title=The AI Misalignment Problem: Selected Expert Perspectives on AI, Work, Value and Institutions |url=https://www.librerie.coop/libri/9791257640613-the-ai-misalignment-problem-selected-expert-perspectives-on-ai-work-value-and-institutions-libri-x-business/ |website=Librerie.coop}}</ref><ref name="GAIOBooks">{{cite web |title=AI Barometer: Books published |url=https://www.globalaiobservatory.com/ai-barometer-books-published/ |website=Global AI Observatory}}</ref>{{citation needed|reason=Individual chapter attribution requires direct bibliographic confirmation}}
+
+* Kollia, Maria (2026). "When Compliance Becomes an Attack Surface". In ''The AI Governability Problem''. AI Notebook No. 3. Global AI Observatory.<ref name="GAIOBooks"/><ref>{{cite web |last=Kollia |first=Maria |title=Published: AI Notebook No. 3, The AI Governability Problem |url=https://www.linkedin.com/posts/maria-kollia-64520a245_gaio-ai-aigovernance-activity-7504715309916786689-Mzpi |website=LinkedIn}}</ref>
+
+== Media contributions ==
+
+Kollia has contributed articles concerning artificial intelligence, sustainable digital infrastructure and natural resource governance to Cretalive in Greece and Gfiles India.
+
+* "AI's Thirst: The Growing Battle for Water". ''Gfiles India''.<ref name="Gfiles"/>
+
+* "Η Τεχνητή Νοημοσύνη δεν ζει στο σύννεφο - Καταναλώνει νερό, ενέργεια και φυσικούς πόρους" (Artificial Intelligence Does Not Live in the Cloud: It Consumes Water, Energy and Natural Resources). ''Cretalive''.<ref>{{cite web |title=Η Τεχνητή Νοημοσύνη δεν ζει στο σύννεφο - Καταναλώνει νερό, ενέργεια και φυσικούς πόρους |url=https://www.cretalive.gr/apopseis/i-tehniti-noimosyni-den-zei-sto-synnefo-katanalonei-nero-energeia-kai-fysikoys-poroys |website=Cretalive |language=Greek}}</ref>
+
+== Political activity ==
+
+Kollia was a candidate in the [[2024 European Parliament election in Greece]], representing the Conservatives (Συντηρητικοί). Her candidacy is documented in the official list published by the Greek Ministry of Foreign Affairs.<ref>{{cite web |title=Ανακήρυξη των υποψηφίων Ευρωβουλευτών κατά συνδυασμούς κομμάτων και συνασπισμούς συνεργαζόμενων κομμάτων σε όλη την Επικράτεια |url=https://www.mfa.gr/switzerland/geniko-proxeneio-geneva/news/anakeruxe-ton-upopsephion-eurobouleuton-kata-sunduasmous-kommaton-kai-sunaspismous-sunergazomenon-kommaton-se-ole-ten-epikrateia.html |publisher=Greek Ministry of Foreign Affairs |date=3 May 2024 |language=Greek |at=Συντηρητικοί, candidate 16}}</ref>
+
+== References ==
+
+{{reflist}}
+
+== External links ==
+
+* [https://orcid.org/0009-0002-9018-2567 ORCID profile]
+* [https://ssrn.com/author=13344048 SSRN author profile]
+* [https://www.cretalive.gr/authors/maria-kollia Cretalive author profile]

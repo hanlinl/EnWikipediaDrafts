@@ -1,0 +1,33 @@
+{{AfC submission|d|ai|u=A1ien7|ns=118|decliner=Quid Est Squid|declinets=20261023190801|ts=20261002002345}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Thank you for disclosing your use of AI. However, wording and structure must be done by a human. [[User:Quid Est Squid|Quid Est Squid]] ([[User talk:Quid Est Squid|talk]]) 19:08, 23 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help draft and revise the article based on the cited sources. The AI was used for wording, structure, and English translation. The factual claims were checked against the cited sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:A1ien7|A1ien7]] ([[User talk:A1ien7|talk]]) 00:23, 2 October 2026 (UTC)}}
+
+----
+
+{{Short description|South Korean software company}}
+{{Draft topics|media|business-and-economics|stem}}
+{{AfC topic|org}}
+
+SaeumSoft is a South Korean software company established in 2005. The company develops enterprise software, collaboration tools, and artificial intelligence–based services.<ref>{{Cite web |title=새움소프트 {{!}} 말을 알아듣는 AI로, 매일의 일을 바꿉니다 |url=https://saeumsoft.com/ |access-date=2026-10-01 |website=새움소프트 |language=ko}}</ref>
+
+== History ==
+SaeumSoft introduced OfficeON, an enterprise messaging and groupware product, in 2006.<ref>{{Cite web |last=www.etnews.com |date=2006-03-20 |title=새움소프트, 기업 업무용 메신저 출시 |url=https://www.etnews.com/200603170010?SNS=00002 |access-date=2026-10-01 |website=미래를 보는 창 - 전자신문 |language=ko}}</ref>
+
+In 2014, SaeumSoft released OfficeON 3.0, expanding the product into a groupware platform.<ref>{{Cite web |date=2014-01-20 |title=새움소프트, 그룹웨어 오피스온3.0 출시 |url=https://zdnet.co.kr/view/?no=20140120122911 |access-date=2026-10-01 |website=zdnet.co.kr |language=ko}}</ref>
+
+The company later expanded into software for apartment administration. In 2019, Electronic Times reported that SaeumSoft had operated Apartment123, an electronic approval service for apartment management offices, and had participated in Seoul's apartment electronic-approval pilot program since 2017.<ref>{{Cite web |last=www.etnews.com |date=2019-02-22 |title=새움소프트 ‘아파트123’, 아파트 전자결재 서비스 활성화 나서 |url=https://www.etnews.com/20190222000117?SNS=00002 |access-date=2026-10-01 |website=미래를 보는 창 - 전자신문 |language=ko}}</ref>
+
+== Products and services ==
+SaeumSoft has developed enterprise software including OfficeON and apartment-management software such as Apartment123.<ref>{{Cite web |date=2014-01-20 |title=새움소프트, 그룹웨어 오피스온3.0 출시 |url=https://zdnet.co.kr/view/?no=20140120122911 |access-date=2026-10-01 |website=zdnet.co.kr |language=ko}}</ref>
+
+In 2019, Electronic Times reported on SaeumSoft's Apartment123, an electronic approval service for apartment management offices.<ref>{{Cite web |last=www.etnews.com |date=2019-02-22 |title=새움소프트 ‘아파트123’, 아파트 전자결재 서비스 활성화 나서 |url=https://www.etnews.com/20190222000117?SNS=00002 |access-date=2026-10-01 |website=미래를 보는 창 - 전자신문 |language=ko}}</ref>
+
+In the 2020s, the company also expanded into artificial intelligence–based software, including conversational AI and digital-human systems.<ref>{{Cite web |last=www.etnews.com |date=2026-04-28 |title=새움소프트, 2026 월드IT쇼에서 AI 아바타봇 키오스크 공개 |url=https://m.etnews.com/20260428000045?SNS=00002 |access-date=2026-10-01 |website=미래를 보는 신문 - 전자신문 |language=ko}}</ref>
+
+SaeumSoft developed an AI-based conversational bus information system in collaboration with Anyang City. In 2026, the system was introduced at four major bus stops in Anyang, allowing users to ask about bus arrivals, routes, destinations, and transfer information through voice interaction.<ref>{{Cite web |title=안양시청 |url=https://www.anyang.go.kr/main/selectPressRelease.do?bbsNo=1687&key=4107&nttNo=439103&utm |access-date=2026-10-01 |website=안양시청 |language=ko}}</ref>
+
+SaeumSoft also developed AnyTalk 2.0, an enterprise AI chatbot designed to process text, voice, images, and documents and to connect with internal business documents and systems.<ref>{{Cite web |title=2026 K-ICT WEEK in BUSAN |url=https://ictweek.kr/ |access-date=2026-10-01 |website=ictweek.kr |language=ko}}</ref>
+<references />
+[[:Category:Software companies]]

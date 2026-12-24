@@ -1,0 +1,55 @@
+{{Short description|Cable-stayed bridge in India}}
+{{Draft topics|architecture|asia}}
+{{AfC topic|geo}}
+{{AfC submission|||ts=20261205135842|u=Strexeng|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The first version was drafted with Claude (Anthropic) and was declined. I have now rewritten the text myself in my own words. I used Claude only for help with wiki formatting, the infobox and citations, and for feedback on my text. All facts are checked against the cited sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Strexeng|Strexeng]] ([[User talk:Strexeng|talk]]) 13:58, 5 December 2026 (UTC)}}
+{{AfC submission|d|ai|u=Strexeng|ns=118|decliner=Gurkubondinn|declinets=20261205124831|ts=20261205123938}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to help me to draft the text and format the citations from sources I collected (my own conference papers, Indian Highways, Lokmat, Loktantra Ki Awaaz). I am the bridge's designer (COI declared on my user page) and I have checked every statement against the sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Strexeng|Strexeng]] ([[User talk:Strexeng|talk]]) 12:39, 5 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Strexeng|Strexeng]] ([[User talk:Strexeng|talk]]) 12:32, 5 December 2026 (UTC)}}
+
+----
+
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox bridge
+| bridge_name = Irai River Bridge
+| other_name  = Ram Setu
+| image       = Irai River Bridge, Chandrapur (2020).jpg
+| caption     = The bridge in October 2020
+| caption     = The bridge in October 2020
+| carries     = Major District Road 39, four lanes
+| crosses     = [[Erai river|Irai River]]
+| locale      = Datala, [[Chandrapur district]], [[Maharashtra]], India
+| design      = [[Cable-stayed bridge]]
+| material    = [[Reinforced concrete]] and [[post-tensioned concrete]]
+| length      = {{convert|235|m|ft|abbr=on}} (cable-stayed section)
+| width       = {{convert|21.75|m|ft|abbr=on}}
+| mainspan    = {{convert|120|m|ft|abbr=on}}
+| spans       = 3
+| designer    = Pietro Paolo Mossone
+}}
+The '''Irai River Bridge''' <ref name="LKA2023" /> is a four-lane [[cable-stayed bridge]] across the [[Erai river|Irai River]] in [[Chandrapur district]], [[Maharashtra]], India. It carries Major District Road 39 (MDR 39) on the Datala road between the MIDC Datala industrial area and [[Chandrapur]].<ref name="PTI2021" /><ref name="LKA2023" /> The cable-stayed section is {{convert|235|m|ft}} long, with a main span of {{convert|120|m|ft}}, and its deck is {{convert|21.75|m|ft}} wide.<ref name="PTI2021" /> A photograph of the bridge appeared on the cover of the January 2023 issue of ''Indian Highways'', the journal of the [[Indian Roads Congress]].<ref name="IH2023" /> The bridge was designed by the Italian structural engineer Pietro Paolo Mossone.<ref name="PTI2021" /><ref name="ICD2021" />
+== Design ==
+The bridge has three spans: a {{convert|120|m|ft|adj=on}} main span between two pylons and two equal side spans of 57.5 m.<ref name="PTI2021" /> The two planes of stays are arranged in hybrid harpa-fan shape.<ref name="PTI2021" />  The deck is a solid concrete slab with a transversal variable section minimum 30 and maximum 70 cm (average {{convert|50|cm|in}}), without beams or internal voids, and is only lightly prestressed. The design describes it as a "very slender deck".<ref name="PTI2021" /> The two pylons are H-shaped with inclined legs and are built entirely of reinforced concrete, with no steel elements; their upper and lower cross-beams are post-tensioned.<ref name="PTI2021" /> The stays are connected to the pylons with fork anchors and clevis plates.<ref name="PTI2021" /> Shock transmitter units link the deck to the cross-beam of one pylon, and steel shear keys restrain the deck at the abutments and pylons in transversal direction.<ref name="PTI2021" />
+== Construction and load testing ==
+Before opening, the bridge was load tested with the loads specified by IRC:6.<ref name="PTI2021" />
+== Name and lighting ==
+The Chandrapur Municipal Corporation named the bridge Ram Setu by a unanimous resolution.<ref name="LKA2023" /> On 5 July 2023 [[Sudhir Mungantiwar]], Guardian Minister of Chandrapur district, inaugurated an architectural lighting system on the bridge.<ref name="Lokmat2023a" /><ref name="Lokmat2023b" /><ref name="LKA2023" /> It uses 128 lights, two on each of the 64 stays, lights the H-shaped pylons on all four sides, and can change colour for festivals; an LED screen at the bridge entrance shows information about the bridge.<ref name="LKA2023" />
+== See also ==
+* 
+[[List of bridges in India]]
+== References ==
+{{reflist|refs=
+<ref name="PTI2021">{{cite conference |last=Mossone |first=Pietro Paolo |title=Design and Load Test of a 4 Line Cable Stayed Bridge with a Slender Concrete Deck in Chandrapur, India |conference=2021 PTI Convention (virtual) |publisher=[[Post-Tensioning Institute]] |year=2021 |url=https://www.post-tensioning.org/Portals/13/Files/PDFs/Events/Conventions/2021Virtual/Technical%20Sessions/PIETRO%20PAOLO%20MOSSONE%20-%202021PTIConvPP_Mossone01.pdf |access-date=5 December 2026}}</ref>
+<ref name="ICD2021">{{cite conference |last=Mossone |first=Pietro Paolo |title=Irai River Cable Stayed Bridge |conference=Italian Concrete Days 2021 |publisher=CTE – AICAP |date=April 2021}}</ref>
+<ref name="IH2023">{{cite magazine |title=A View of Cable Stayed Bridge on Irai River Chandrapur, Maharashtra |department=Cover photograph |magazine=Indian Highways |publisher=[[Indian Roads Congress]] |location=New Delhi |volume=51 |issue=1 |date=January 2023 |page=Cover |issn=0376-7256}}</ref>
+<ref name="Lokmat2023a">{{cite news |title=राम सेतू पुलाला येणार झळाळी! ५ जुलैला दर्शनीय विद्युत रोषणाईचे लोकार्पण |trans-title=Ram Setu bridge to shine: lighting to be inaugurated on 5 July |last=Bhojekar |first=Rajesh |work=[[Lokmat]] |language=mr |date=3 July 2023 |url=https://www.lokmat.com/chandrapur/inauguration-of-electric-lighting-of-ram-setu-bridge-on-july-5-by-guardian-minister-sudhir-mungantiwar-a-a452-c736/ |access-date=5 December 2026}}</ref>
+<ref name="Lokmat2023b">{{cite news |title=इरई नदीवरील रामसेतू प्रेम व सर्वधर्मसमभावाचा सेतू - सुधीर मुनगंटीवार |trans-title=Ram Setu on the Irai river is a bridge of love and harmony: Sudhir Mungantiwar |last=Madavi |first=Rajesh |work=[[Lokmat]] |language=mr |date=6 July 2023 |url=https://www.lokmat.com/chandrapur/ram-setu-bridge-of-on-irai-river-is-a-bridge-of-love-and-equality-says-sudhir-mungantiwar-a-a864-c736/ |access-date=5 December 2026}}</ref>
+<ref name="LKA2023">{{cite news |title=रामसेतू हा प्रेमाचा आणि सर्वधर्मसमभावाचा सेतू |trans-title=Ram Setu is a bridge of love and pan-religious harmony |work=Loktantra Ki Awaaz |language=mr |date=6 July 2023 |url=https://www.loktantrakiawaaz.co.in/2023/07/ram-setu-is-bridge-of-love-and-pan.html |access-date=5 December 2026}}</ref>
+}}
+{{Coord missing|Maharashtra}}
+[[:Category:Cable-stayed bridges in India]]
+[[:Category:Bridges in Maharashtra]]
+[[:Category:Chandrapur district]]

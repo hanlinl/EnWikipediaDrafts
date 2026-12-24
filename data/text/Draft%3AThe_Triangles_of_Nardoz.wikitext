@@ -1,0 +1,59 @@
+{{Short description|Local landmark}}
+{{Draft topics|architecture|north-america}}
+{{AfC topic|geo}}
+{{AfC submission|||ts=20261023193432|u=Mirix101|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>AI was utilized to streamline the text and better the formatting. AI was fed the facts, sources and locations, they were not AI generated.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Mirix101|Mirix101]] ([[User talk:Mirix101|talk]]) 19:34, 23 October 2026 (UTC)}}
+{{AfC submission|t||ts=20261023192907|u=Mirix101|ns=118|demo=}}
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{coord|45.3232|N|75.8951|W|region:CA-ON_type:landmark|display=inline,title}}
+{| class="wikitable" style="float: right; width: 22em; margin: 0 0 1em 1em; font-size: 88%; text-align: left;"
+
+|+ style="font-weight: bold; font-size: 125%; margin-bottom: 0.2em;" | Triangles of Nardoz
+|-
+
+| colspan="2" style="text-align: center;" | [[File:The Triangles of Nardoz.jpg|250px|The two triangular concrete structures on Beaverbrook Road]]<br><small>The 2 triangular concrete structures on Beaverbrook Rd in Kanata North</small>
+|-
+! Type
+| Local landmark / Public art
+|-
+! Location
+
+| [[Beaverbrook, Ottawa|Beaverbrook]], [[Kanata North Ward|Kanata North]], [[Ottawa]], Canada
+|-
+! Address
+| 50 Callaghan Private
+|-
+! Built
+| c. 1965
+|-
+! Material
+| [[Concrete]]
+|-
+! Designer
+
+| Associated with [[William Teron|Bill Teron]]
+|}
+
+The '''Triangles of Nardoz''' are a pair of prominent, identical triangular concrete structures located in the community of [[Beaverbrook, Ottawa|Beaverbrook]] within [[Kanata North Ward|Kanata North]], [[Ottawa]], Canada. Built as functional or decorative components during the early phase of Kanata's suburban planning, they have since become notable local landmarks and objects of community folklore.
+
+== History and construction ==
+[[File:The original gateway of Beaverbrook.png|thumb|1960s photo of the gateway overhanging The Parkway in Beaverbrook.]]
+The original official name of the structures remain undocumented in surviving architectural archives. However, historical aerial photography from the City of Ottawa's interactive mapping service indicates that they were constructed around 1965.<ref>{{cite web |title=geoOttawa Interactive Map Service |url=https://ottawa.ca |publisher=City of Ottawa |access-date=October 23, 2026}}</ref> 
+
+Historical photographs from an archival binder titled ''Early photos of Beaverbrook'', publicly available at the Beaverbrook branch of the Ottawa Public Library, confirm that the structures originally formed an overarching gateway spanning across the road.<ref name="OPL_Binder">{{cite book |title=Early photos of Beaverbrook |publisher=[[Ottawa Public Library]] (Beaverbrook Branch) |type=Archival binder collection}}</ref> According to the Historical Society of Ottawa, this gateway component was removed approximately in the 1970s because its low overhead clearance resulted in commercial trucks crashing into it.<ref>{{cite web |author=Historical Society of Ottawa |title=Historical Society of Ottawa |url=https://historicalsocietyottawa.ca |access-date=October 26, 2026}}</ref>
+
+Their installation coincided directly with the initial phase of the Beaverbrook residential development spearheaded by visionary Canadian developer [[William Teron|Bill Teron]], often regarded as the "Father of Kanata."<ref>{{cite news |last=MacPherson |first=Adrienne |title=Bill Teron, 1932–2018: 'Father of Kanata' left his mark around the world |url=https://ottawacitizen.com |work=[[Ottawa Citizen]] |date=March 12, 2018 |access-date=October 23, 2026}}</ref> Teron designed Beaverbrook as a mid-century "Garden City" meant to integrate residential housing clusters seamlessly with preserved natural green spaces.<ref name="HeritageTour">{{cite web |title=Beaverbrook Walking Tour: Mid-Century Modern Concepts |url=https://heritageottawa.org |publisher=Heritage Ottawa |date=May 31, 2026 |access-date=October 23, 2026}}</ref>
+
+== Etymology ==
+The designation "Triangles of Nardoz" is an eponym derived from local street slang and pop culture. Originally, residents colloquially dubbed them the "Triangles of Zardoz"—a humorous reference to the surreal 1974 science fiction film ''[[Zardoz]]'' directed by John Boorman and starring [[Sean Connery]], which prominently features a giant, floating stone head structure.<ref>{{cite book |last=Boorman |first=John |title=Zardoz: The Screenplay |publisher=Pan Books |year=1974 |isbn=978-0330242592}}</ref> Over decades of local oral tradition and linguistic drift, the name mutated from "Zardoz" to "Nardoz." By 2026, the term "Triangles of Nardoz" achieved widespread community acceptance, becoming the recognized everyday name used by Kanata North residents and listed on digital mapping platforms.<ref>{{cite web |url=https://trianglesofnardoz.com |title=Triangles of Nardoz |website=Triangles of Nardoz |access-date=16 November 2026}}</ref>
+
+== Design and features ==
+The installation consists of two standalone triangular structures cast entirely out of raw concrete. Reflecting the [[Brutalist architecture|brutalist architecture]] movement popular in civic and Canadian suburban design during the 1960s, the structures feature unadorned, textured geometric surfaces designed to emphasize rugged materials and weather naturally within the surrounding landscape.<ref>{{cite book |last=Banham |first=Reyner |title=The New Brutalism: Ethic or Aesthetic? |publisher=Architectural Press |year=1966 |isbn=978-0851394602}}</ref> According to regional architectural surveys compiled by Heritage Ottawa, early installations in the community stand as an artifact of the mid-century modern design ethos established during Kanata's inception.<ref name="HeritageTour" /> Archival materials preserved in the library's local history collection note that these distinctive triangle motifs were also adapted into other community logos and promotional branding during Beaverbrook's early development.<ref name="OPL_Binder" />
+
+== See also ==
+* [[Kanata, Ontario]]
+* [[Suburbs|Suburban development in Canada]]
+* [[Architecture of Ottawa|Brutalist structures in Ottawa]]
+
+== References ==
+{{reflist}}

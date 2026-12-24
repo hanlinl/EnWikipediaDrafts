@@ -1,0 +1,61 @@
+{{AfC submission|d|nn|u=~2026-52864-40|ns=118|decliner=Theroadislong|declinets=20261015082431|ts=20261015081201}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=~2026-52864-40|ns=118|decliner=Helpful Raccoon|declinets=20261012022032|reason2=nn|small=yes|ts=20261012013217}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=no independent sources? [[User:Theroadislong|Theroadislong]] ([[User talk:Theroadislong|talk]]) 08:24, 15 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I did not use AI</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-52864-40|~2026-52864-40]] ([[User talk:~2026-52864-40|talk]]) 08:12, 15 October 2026 (UTC)}}
+
+{{AfC comment|1=No indication of meeting Wikipedia's notability criteria [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 02:20, 12 October 2026 (UTC)}}
+
+----
+
+{{Short description|community building platform}}
+{{Draft topics|internet-culture|software|stem}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+=== Tribe Chat ===
+Tribe Chat, or Tribe, is a community building and group-messaging platform operated by 10X Groupchat LLC. The platform is designed around topic-based online communities, known as "tribes," which users can discover, join, or create around shared interests..<ref>{{Cite web |title=Find Interest-Based Group Chats {{!}} Tribe Chat |url=https://tribechat.com/ |access-date=2026-10-12 |website=Tribe |language=en-US}}</ref>.
+
+Unlike messaging services primarily organized around a user's existing contacts, Tribe places an emphasis on the discovery of group conversations. Public communities on the platform cover subjects including technology, artificial intelligence, entrepreneurship, investing, film, books, parenting, fitness, sports, and local interests.
+
+The company is based in the South Bay Area and is led by entrepreneur [[Rajat Suri]], who serves as chief executive officer.<ref>{{Cite web |title=About Our Interest-Based Group Chat Platform {{!}} Tribe Chat |url=https://tribechat.com/about |access-date=2026-10-12 |website=Tribe |language=en-US}}</ref>
+
+=== Platform ===
+Tribe combines conventional group-messaging functions with features intended for building online communities. Individual communities may contain multiple topics or discussion areas and can be configured with different levels of visibility and access.
+
+Tribe emphasizes building communities around real profiles and identities to build trust, meaning that users are required to create profiles with real names. Photographs, biographical information, and links to external social media profiles are encouraged.
+
+The service is available on mobile apps and desktop<ref>{{Cite web |date=2026-02-25 |title=Tribe Chat - Find Your Tribe App |url=https://apps.apple.com/us/app/tribe-chat-find-your-tribe/id6504957520 |access-date=2026-10-12 |website=App Store |language=en-US}}</ref>.
+
+=== Community Discovery ===
+A central feature of Tribe is the ability to discover communities outside a user's existing social network. Users may search or browse available communities and, depending on the settings selected by the host, either join directly or apply for membership<ref>{{Cite web |title=Interest-Based Group Chat App {{!}} Find Groups Around Your Passions {{!}} Tribe Chat |url=https://tribechat.com/interest-based-group-chat |access-date=2026-10-12 |website=Tribe |language=en-US}}</ref>.
+
+This model differs from contact-oriented messaging applications such as WhatsApp<ref>{{Cite web |title=WhatsApp vs Tribe Chat: Which Is Better for Communities and Interest-Based Group Chats? |url=https://www.linkedin.com/pulse/whatsapp-vs-tribe-chat-which-better-communities-interest-based-tplkc |access-date=2026-10-12 |website=www.linkedin.com |language=en}}</ref>, where group participation has traditionally depended primarily on invitations or existing social connections, and from server-based community platforms such as Discord. Tribe describes its approach as combining group messaging with community discovery.
+
+=== Managed and professional communities ===
+In addition to user-created interest communities, Tribe operates a managed community service known as Tribe Curator<ref>{{Cite web |title=Boost conversion rate with a curated community {{!}} Tribe Curator |url=https://tribechat.com/curator |access-date=2026-10-12 |website=tribechat.com |language=en}}</ref>
+
+Through the service, organizations can commission communities designed around a particular professional audience or area of interest. Tribe's team assists with community design, member recruitment, onboarding, moderation, content and ongoing community management. 
+
+Tribe has notably organized an online community for the South Bay Renaissance<ref>{{Cite web |title=South Bay Renaissance |url=https://southbayrenaissance.com/ |access-date=2026-10-15 |website=South Bay Renaissance |language=en}}</ref>. 
+
+=== Business model ===
+Tribe states that its consumer platform does not display advertising and that it does not operate a business model based on selling user data<ref>{{Cite web |title=Our Manifesto and Values {{!}} Tribe Chat |url=https://tribechat.com/manifesto |access-date=2026-10-12 |website=Tribe |language=en-US}}</ref>
+
+The company offers an optional paid membership called Tribe Insider, which provides additional platform features. It also generates revenue through services associated with professionally managed communities.
+
+=== See also ===
+
+* [[Discord]]
+* [[Telegram (software)|Telegram]]
+* [[WhatsApp]]
+* [[Signal (software)|Signal]]
+* [[Slack (software)|Slack]]
+* [[Online community]]
+* [[Social networking service]]
+* [[Instant messaging]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

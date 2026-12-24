@@ -1,0 +1,57 @@
+{{AfC submission|d|bio|u=~2026-65895-53|ns=118|decliner=Zzz plant|declinets=20261224023053|ts=20261221142352}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Pacficc|ns=118|decliner=Kisseran|declinets=20261220125445|reason2=bio|small=yes|ts=20261219231919}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Grammarly to check my spelling and grammar, but I did not use generative AI to write this.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-65895-53|~2026-65895-53]] ([[User talk:~2026-65895-53|talk]]) 14:23, 21 December 2026 (UTC)}}
+
+----
+{{Short description|Software developer}}
+{{Draft topics|software|computing}}
+{{AfC topic|other}}
+
+ -->
+{{Infobox person
+| name        = Mohammed Ammar
+| image       = Mohammed Ammar.png
+| caption     = Mohammed Ammar in 2026
+| occupation  = Software developer
+
+| known_for   = PxlNova, [[Draft:Bliss Ai|Bliss-AI]], browser-based machine learning
+}}
+
+'Mohammed Ammar' is a software developer who built the web proxy PxlNova<ref name="pxlnova-site">{{cite web |url=https://pages.dev |title=PXLNOVA - pxlnova proxy |website=pxlnova2.pages.dev |access-date=December 19, 2026}}</ref> and is the founder of [[Draft:Bliss Ai|Bliss-AI]].<ref name="bliss-github">{{cite web |url=https://github.com |title=BlissfulAl (Bliss-AI) · GitHub |website=GitHub |access-date=December 19, 2026}}</ref> His primary focus is on model compression so that ML models can run locally within standard web browsers and on low end consumer hardware without the need for remote cloud servers.
+
+== Career ==
+
+=== PxlNova and web proxy utilities ===
+Ammar's first foray into the world was building web routing tools and HTML/JS frontends on GitHub (pxlnova, pxlnova-x, Radon-Games etc). From that came Pxlnova, a web proxy application which acted as an intermediary between a user's browser and the external websites they were trying to access. In a restricted or filtered network environment it would be used to route search queries and web requests through proxy endpoints rather than through a direct connection. A number of public mirrors of the proxy site are still online, though Ammar eventually pulled back from the proxy work and moved on to browser based machine learning.<ref name="pxlnova-site" /><ref name="bliss-github" />
+
+=== Transition to browser-based AI ===
+In 2023 Ammar moved from web proxy routing to AI. The vast majority of modern language models require expensive GPUs, large amounts of RAM and a constant connection to a centralised cloud of data centres. Rather than wrapping proprietary cloud APIs he started writing lightweight neural network runtimes in JavaScript so that models could run entirely inside a standard browser tab, without any Python backends or external servers.<ref name="bliss-github" />
+
+Running neural nets inside a browser tab is subject to very strict memory limits (desktop and mobile browsers typically impose a per-tab heap limit of between 2 GB and 4 GB). To get around the single-threaded performance limitations of Javascript and the memory ceiling, his browser implementations split the computation across two of the native web APIs depending on the users' hardware:<ref name="webllm">{{cite arXiv |last1=Ruan |first1=Charlie F. |last2=Qin |first2=Yucheng |last3=Parthasarathy |first3=Akaash R. |last4=Chen |first4=Tianqi |title=WebLLM: A High-Performance In-Browser LLM Inference Engine |eprint=2412.15803 |class=cs.LG |date=December 20, 2024}}</ref>
+
+* When a supported GPU is present matrix multiplications are offloaded to the local graphics hardware via WebGPU compute shaders written in the WebGPU Shading Language (WGSL), enabling direct control of memory buffers and parallel workgroup execution.<ref name="webllm" />
+* On machines without WebGPU support the computation drops down to the central processing unit (CPU) via WebAssembly (Wasm). The Wasm path pairs [[SIMD]] instructions to vectorize linear algebra across CPU cores with [[Web Workers]] so token generation does not freeze the main browser interface.<ref name="webllm" />
+
+=== Model compression methods ===
+Because consumer laptops and phones are typically memory bandwidth bound rather than compute bound during the token generation phase, Ammar's architectures make use of a number of compression and runtime techniques:<ref name="dispatch">{{cite arXiv |last1=Maczan |first1=Jędrzej |title=Dispatch Overhead, Not Kernel Quality: The Performance Bottleneck in Single-Stream WebGPU LLM Inference |eprint=2608.08730 |class=cs.LG |date=August 9, 2026}}</ref>
+
+* '''Low-bit quantisation:''' Rather than storing the model weights in 16-bit or 32-bit floating point (FP16/FP32), the models use 8-bit (INT8) and 4-bit (INT4) block-wise [[Quantisation (signal processing)|quantisation]] as well as 1.58-bit ternary which is a direct adaptation of [[Microsoft]]'s BitNet.<ref name="bitnet">{{cite arXiv |last1=Ma |first1=Shuming |last2=Wang |first2=Hongyu |last3=Ma |first3=Lingxiao |last4=Wei |first4=Furu |title=The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits |eprint=2402.17764 |class=cs.CL |date=February 27, 2024}}</ref> Constraining weights to <math>\{-1, 0, 1\}</math> cuts memory usage and replaces floating-point multiply-accumulate math with integer additions and subtractions.<ref name="bitnet" />
+* KV-cache compression and operator fusion: the attention keys and values from previous steps are quantised to prevent the memory from filling up during long sessions. Consecutive steps (e.g. Layernorm, SiLU/GELU activations and linear projections) are fused into a single WebGPU compute pass to reduce the number of memory read/write trips.<ref name="webllm" /><ref name="dispatch" />
+* Client side caching: the model weight shards stream asynchronously and are persisted locally via the IndexedDB or the Cache API so that on subsequent visits the browser doesn't have to re-download the weights.<ref name="webllm" />
+* 'Pruning and distillation': Unstructured and structured pruning involve removing low-importance weights, attention heads and layers respectively. Knowledge distillation involves training a smaller student model to mimic the output logits and intermediate representations of a larger teacher model.<ref name="bitnet" />
+
+=== [[Draft:Bliss Ai|Bliss-AI]] ===
+{{Main|Draft:Bliss Ai}}
+Ammar set up '''[[Draft:Bliss Ai|Bliss-AI]]''' with the aim of building and releasing small, compact models that could run entirely on the consumer hardware that people already have. The Bliss-AI project is hosted via its GitHub organisation (`BlissfulAl`) which currently contains around 35 public repos. These include a range of browser tools, a number of Chromium forks (including `COMET-browse`) and various client side web interfaces, with the main Bliss-AI model suite being prepared for public release.<ref name="bliss-github" />
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://github.com/blissfulal Bliss-AI on GitHub]
+* [https://pxlnova2.pages.dev PxlNova mirror]
+
+[[:Category:Living people]]
+[[:Category:Free software programmers]]
+[[:Category:JavaScript]]

@@ -1,0 +1,172 @@
+{{AfC submission|||u=Astrowinnie|ns=118|ts=20261006031210}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In what way did you use Google Gemini for "scientist syntax"? We have strong guidelines against adding words written by AI assistance to Wikipedia. The phrasing and tone is often inappropriate. [[User:StarryGrandma|StarryGrandma]] ([[User talk:StarryGrandma|talk]]) 00:45, 21 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Google gemini for citations and proof-read/grammar check. I also used it for citation syntax and scientist syntax.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Astrowinnie|Astrowinnie]] ([[User talk:Astrowinnie|talk]]) 03:12, 6 October 2026 (UTC)}}
+
+----
+
+{{Short description|Canadian astronomer and observational cosmologist}}
+{{Multiple issues|
+{{AI-generated|date=October 2026}}
+{{Resume-like|date=October 2026}}
+{{COI|date=October 2026}}
+}}
+{{Draft topics|biography|north-america|physics}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox scientist
+| name = Matt Dobbs
+| fields = [[Experimental physics]], [[observational cosmology]], astronomical instrumentation
+| workplaces = [[McGill University]]<br />[[Lawrence Berkeley National Laboratory]]
+| education = [[McGill University]] (BSc)<br />[[University of Victoria]] (PhD)
+}}
+
+'''Matt Dobbs''' is a Canadian experimental physicist and observational cosmologist at [[McGill University]] where he is a professor of physics and Tier 1 [[Canada Research Chair]] in Radio Cosmology and Instrumentation.
+<ref name="RSC">{{cite web
+ |title=Prof. Matt Dobbs
+ |url=https://rsc-src.ca/en/users/mattdobbsmcgillca
+ |publisher=Royal Society of Canada
+ |access-date=5 October 2026
+}}</ref>
+His research focuses on astronomical instrumentation and observational cosmology at millimetre and radio wavelengths, including the [[cosmic microwave background]], [[21 cm line|21-cm cosmology]], and [[fast radio burst]]s. He contributed instrumentation developments for the [[South Pole Telescope]], the [[Canadian Hydrogen Intensity Mapping Experiment]] (CHIME), and is director of CHIME's successor, the Canadian Hydrogen Observatory and Radio-transient Detector (CHORD).<ref name="RSC"/><ref name="NRCCHORD"/>
+
+Dobbs received the [[Canadian Association of Physicists]] Herzberg Medal and the inaugural Canadian Astronomical Society Dunlap Award in 2014, and was elected a Fellow of the [[Royal Society of Canada]] in 2023.<ref name="CAPHerzberg2014"/><ref name="CASCADunlap2014"/><ref name="RSC"/>
+
+== Education and career ==
+
+Dobbs received a BSc in physics from [[McGill University]] in 1997 and a PhD in experimental particle physics from the [[University of Victoria]] in 2002.<ref name="CASCADobbs"/> After completing his doctorate, he held the inaugural Owen Chamberlain Fellowship at [[Lawrence Berkeley National Laboratory]].<ref name="LBNLChamberlain"/><ref name="CASCADobbs"/>
+
+Dobbs joined the faculty of McGill University in 2006 as a Tier 2 [[Canada Research Chair]] in Astro-particle Physics, a position he held for two terms through 2015.<ref name="NASDobbs">{{cite web
+|title=Matt Dobbs
+|url=https://www.nationalacademies.org/projects/DEPS-SSB-19-10/event/33233
+|publisher=National Academies of Sciences, Engineering, and Medicine
+|access-date=5 October 2026
+}}</ref>
+
+He later was appointed Tier 1 Canada Research Chair in Radio Cosmology and Instrumentation.<ref name="RSC"/> He has been a Senior Fellow of the [[Canadian Institute for Advanced Research]] (CIFAR) since 2013.<ref name="CIFARDobbs"/><ref name="CRAQDobbs"/>
+
+== Research ==
+
+Dobbs's research has included the development of instrumentation for observations of the [[cosmic microwave background]] and radio astronomy. He co-designed and led the end-to-end implementation of frequency-domain multiplexed readout systems for large arrays of superconducting [[transition-edge sensor]] bolometers, technology used in experiments including the [[South Pole Telescope]], POLARBEAR and EBEX.<ref name="CASCADunlap2014"/> The Canadian Astronomical Society cited this work in awarding him the inaugural Dunlap Award for Innovation in Astronomical Research Tools in 2014.<ref name="CASCADunlap2014"/>
+
+The [[Canadian Association of Physicists]] also recognized Dobbs's leadership in project design, detector and readout development, and data analysis when it awarded him the 2014 Herzberg Medal.<ref name="CAPHerzberg2014"/> The association cited these contributions as supporting the development of a new generation of cosmology telescopes.<ref name="CAPHerzberg2014"/>
+
+Dobbs subsequently contributed to the development of instrumentation for the [[Canadian Hydrogen Intensity Mapping Experiment]] (CHIME). His group at McGill developed custom electronics for digitizing, channelizing and transmitting the telescope's radio signals.<ref name="CHIMEelectronics">{{cite web
+ |title=Canadian ingenuity crafts game-changing technology for CHIME telescope
+ |url=https://www.mcgill.ca/newsroom/article/canadian-ingenuity-crafts-game-changing-technology-chime-telescope
+ |publisher=McGill University
+ |access-date=5 October 2026
+}}</ref> He is director and co-principal investigator of the Canadian Hydrogen Observatory and Radio-transient Detector (CHORD), a successor to CHIME under construction at the [[Dominion Radio Astrophysical Observatory]].<ref name="NRCCHORD">{{cite web
+ |title=CHORD will be a huge leap forward for Canadian radio astronomy
+ |url=https://www.nrc.canada.ca/en/stories/chord-will-be-huge-leap-forward-canadian-radio-astronomy
+ |publisher=National Research Council Canada
+ |date=27 August 2025
+ |access-date=5 October 2026
+}}</ref>
+
+== Honours and awards ==
+
+* Inaugural Owen Chamberlain Fellowship, [[Lawrence Berkeley National Laboratory]], 2002–2005<ref name="LBNLChamberlain">{{cite web
+ |title=Owen Chamberlain Postdoctoral Fellowship in Experimental Particle Physics & Cosmology |url=https://commons.lbl.gov/spaces/physics/pages/120063371/Owen+Chamberlain+Postdoctoral+Fellowship
+ |publisher=Lawrence Berkeley National Laboratory
+ |access-date=5 October 2026
+}}</ref><ref name="CASCADobbs">{{cite web
+ |title=2014 Dunlap Award: Matt Dobbs
+ |url=https://www.casca.ca/past-dunlap
+ |publisher=Canadian Astronomical Society
+ |access-date=5 October 2026
+}}</ref>
+* [[Alfred P. Sloan Foundation|Sloan Research Fellowship]], 2010<ref name="Sloan2010">{{cite report |title=2010 Annual Report
+|url=https://sloan.org/storage/app/media/files/annual_reports/2010_annual_report_vff.pdf
+|publisher=Alfred P. Sloan Foundation
+|year=2010
+|access-date=5 October 2026
+}}</ref><ref>{{cite web
+|title=Prestigious Sloan Fellowship awarded to McGill astrophysicist
+|url=https://www.mcgill.ca/newsroom/channels/news/prestigious-sloan-fellowship-awarded-mcgill-astrophysicist-115138
+|publisher=McGill University
+|date=1 March 2010
+|access-date=5 October 2026
+}}</ref>
+* Senior Fellow, [[Canadian Institute for Advanced Research]] (CIFAR), 2013–present<ref name="CIFARDobbs">{{cite report |title=CIFAR Annual Report 2017–2018
+ |url=https://cifar.ca/wp-content/uploads/2020/11/annualreport_20172018.pdf
+ |publisher=Canadian Institute for Advanced Research
+ |year=2018
+ |access-date=5 October 2026
+}}</ref><ref name="CRAQDobbs">{{cite web
+ |title=Matt Dobbs
+ |url=https://www.craq-astro.ca/un_membre/?id=MattDobbs
+ |publisher=Centre de recherche en astrophysique du Québec
+ |access-date=5 October 2026
+}}</ref>
+<ref name="Sloan2010"/>
+* [[Canadian Association of Physicists]] Herzberg Medal, 2014<ref name="CAPHerzberg2014">{{cite web
+ |title=2014 CAP Medal and Award Winners
+ |url=https://services.cap.ca/medal/publicity/recipients.php?lang=en&type=medals&year=2014
+ |publisher=Canadian Association of Physicists
+ |access-date=5 October 2026
+}}</ref>
+* Inaugural Dunlap Award for Innovation in Astronomical Research Tools, [[Canadian Astronomical Society]], 2014<ref name="CASCADunlap2014">{{cite web
+ |title=Past Dunlap Citations
+ |url=https://www.casca.ca/past-dunlap
+ |publisher=Canadian Astronomical Society
+ |access-date=5 October 2026
+}}</ref>
+* Killam Research Fellowship in Natural Sciences, 2019<ref name="Killam">{{cite web
+ |title=Matt Dobbs awarded 2019 Killam Research Fellowship in Natural Sciences
+ |url=https://www.mcgill.ca/newsroom/channels/news/matt-dobbs-awarded-2019-killam-research-fellowship-natural-sciences-296432
+ |publisher=McGill University
+ |date=25 April 2019
+ |access-date=4 October 2026
+}}</ref>
+* Governor General's Innovation Award, as a member of the CHIME team, 2020 <ref name="GGIA">{{cite web
+ |title=Canadian Hydrogen Intensity Mapping Experiment (CHIME)
+ |url=https://innovation.gg.ca/winner/chime/
+ |website=Governor General's Innovation Awards
+ |publisher=Office of the Governor General of Canada
+ |access-date=2 October 2026
+}}</ref>
+* Lancelot M. Berkeley – New York Community Trust Prize for Meritorious Work in Astronomy, co-recipient as member of the CHIME/FRB collaboration, 2022<ref name="AASBerkeley2022">{{cite web
+ |title=CHIME Fast Radio Burst Team to Receive 2022 Berkeley Prize
+ |url=https://aas.org/press/chime-fast-radio-burst-team-receive-2022-berkeley-prize
+ |publisher=American Astronomical Society
+ |date=16 November 2021
+ |access-date=5 October 2026
+}}</ref><ref name="CIFARBerkeley2022">{{cite report
+ |title=Impact Report 2021/22
+ |url=https://cifar.ca/wp-content/uploads/2022/09/CIFAR-IR2122-web-EN.pdf
+ |publisher=Canadian Institute for Advanced Research
+ |year=2022
+ |access-date=5 October 2026
+}}</ref>
+* Brockhouse Canada Prize for Interdisciplinary Research in Science and Engineering, as a member of the CHIME team, 2022 <ref name="NSERCBrockhouse">{{cite web
+ |title=Canadian Hydrogen Intensity Mapping Experiment (CHIME) team
+ |url=https://nserc-crsng.canada.ca/en/profile/canadian-hydrogen-intensity-mapping-experiment-chime-team
+ |publisher=Natural Sciences and Engineering Research Council of Canada
+ |access-date=2 October 2026
+}}</ref><ref name="CIFARBrockhouse">{{cite web
+ |title=CHIME team wins Brockhouse Canada Prize; CIFAR members among recipients
+ |url=https://cifar.ca/cifarnews/2022/10/27/chime-team-wins-brockhouse-canada-prize-cifar-members-among-recipients/
+ |publisher=Canadian Institute for Advanced Research
+ |date=27 October 2022
+ |access-date=2 October 2026
+}}</ref>
+* Fellow of the [[Royal Society of Canada]], 2023<ref name="RSC"/>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+
+{{Authority control}}
+
+[[:Category:Canadian physicists]]
+[[:Category:Canadian astronomers]]
+[[:Category:Cosmologists]]
+[[:Category:McGill University alumni]]
+[[:Category:McGill University faculty]]
+[[:Category:University of Victoria alumni]]
+[[:Category:Fellows of the Royal Society of Canada]]
+[[:Category:Living people]]

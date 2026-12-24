@@ -1,0 +1,35 @@
+{{AfC submission|d|corp|u=Sami at Memorygram|ns=118|decliner=Quid Est Squid|declinets=20261020193009|reason2=ai|ts=20261020192007}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (an AI assistant by Anthropic) to help draft this article. It reviewed the three sources I provided, drafted the text using only facts stated in those sources, and formatted the citations. I reviewed the draft and checked it against the sources before submitting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Sami at Memorygram|Sami at Memorygram]] ([[User talk:Sami at Memorygram|talk]]) 19:20, 20 October 2026 (UTC)}}
+
+----
+
+{{Short description|American memory preservation company}}
+{{Draft topics|literature|media|stem}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = Memorygram
+| industry = Memory preservation
+| founded = {{start date|2021}}
+| founders = Paul Damiano<br />Larry Scharra
+| products = Legacy Book<br />Memorial Medallion<br />Tribute Books
+| website = {{URL|memorygram.com}}
+}}
+'''Memorygram''' is an American company that produces printed memoir books from personal stories collected through written, recorded, and telephone responses to guided questions. It also sells memorial products that link to online memorial pages.<ref name="gwg" />
+
+== History ==
+According to a 2022 interview published by ''The Ancestor Hunt'', Memorygram began operating in August 2021 and launched its service in November 2021. The founder interviewed, Sara Damiano, described herself as a clinical social worker and gerontologist and said the company was created as a legacy-building tool for individuals and families.<ref name="ancestorhunt" />
+
+== Products ==
+=== Legacy Book ===
+The Legacy Book is a service in which a storyteller answers questions about their life, family, and experiences. Responses can be typed, recorded in a web browser, sent by text message, or given during an automated, AI-based telephone interview.<ref name="gwg" /> Spoken answers are transcribed and edited into written prose, and users can attach photographs to each story.<ref name="gwg" /> The finished stories are printed as an 8.5 by 11 inch hardcover book that includes a QR code linking to the original audio recordings.<ref name="gwg" /> More than one storyteller can contribute to a single book, and a Spanish-language version is offered.<ref name="gwg" />
+
+=== Other products ===
+Memorygram also offers Tribute Books for occasions such as graduations, retirements, weddings, and memorials.<ref name="gwg" />
+
+== References ==
+{{reflist|refs=
+<ref name="ancestorhunt">{{cite web |last=Marks |first=Kenneth R. |title=Interview with CEO of Memorygram |url=https://theancestorhunt.com/blog/interview-with-ceo-of-memorygram/ |website=The Ancestor Hunt |date=January 2, 2022 |access-date=October 20, 2026}}</ref>
+<ref name="gwg">{{cite web |last=Grant |first=Scott |title=Memorygram Review: Is Turning Mom's Stories Into a Book Really That Easy? |url=https://www.grayingwithgrace.com/memorygram-legacy-book-review/ |website=Graying With Grace |date=September 22, 2026 |access-date=October 20, 2026}}</ref>
+}}

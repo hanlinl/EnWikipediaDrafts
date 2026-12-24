@@ -1,0 +1,38 @@
+{{Short description|Microsoft Word add-in}}
+{{AfC topic|product}}
+{{AfC submission|||ts=20261203125526|u=~2026-60933-10|ns=118}}
+{{AfC submission|d|ai|u=~2026-60933-10|ns=118|decliner=Sulfurboy|declinets=20261121013907|ts=20261120153629}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI chatbot to help draft the text and format the citations. I then reviewed every statement against the sources, removed unsupported claims, added relevant content and corrected the wording and terminology.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-60933-10|~2026-60933-10]] ([[User talk:~2026-60933-10|talk]]) 15:36, 20 November 2026 (UTC)}}
+
+----
+
+{{Draft topics|technology}}
+
+
+OnStyle is an add-in for Microsoft Word designed for authoring and checking documents against predefined formatting and structural standards, including company style guides or regulatory templates.<ref name="Székely2026-1">{{Cite journal |last=Székely |first=Eszter |date=June 2026 |title=Improving consistency and reducing structural risk in regulatory writing through rule-based automation: A practical example using a Microsoft Word add-in |url=https://emwa.org/journal/vol35issue2/regulatory-matters/ |journal=Medical Writing |volume=35 |issue=2 |pages=124-127}}</ref><ref name="Kovács2025-1">{{Cite journal |last=Kovács |first=Zoltán |date=2025-06-16 |title=How Rule-Based and Hybrid Automated Checks Support Consistency, Compliance, and Risk Reduction in Regulatory Writing: A Case Study Using OnStyle |url=https://amwajournal.org/index.php/amwa/article/view/554 |journal=AMWA Journal |volume=41 |issue=2 |pages=36-39}}</ref> The available product documentation concentrates primarily on its application in regulatory and medical writing.<ref name="Székely2026-1" /><ref name="Kovács2025-1" />It is developed by DACHS Computing & Biosciences, based in Basel, Switzerland.<ref name="Székely2026-1" /><ref name="Kovács2025-1" /><ref name="OnStyle-1">{{Cite web |title=OnStyle |url=https://onstyle.ch/ |url-status=live |access-date=2026-10-09 |website=OnStyle |publisher=DACHS Computing & Biosciences}}</ref> OnStyle is commercial software product.<ref name="OnStyle-1" />
+
+== Functionality ==
+=== Authoring ===
+The layout and formatting rules and style definitions that govern a document are incorporated into configurable rule sets called DocConfigs (Document Configurations). A DocConfig can be utilized for either a new or existing document to establish standard styles, page layout and language settings.<ref name="Kovács2025-1" /> OnStyle also has features for creating abbreviation tables, backed by an extendable dictionary.<ref name="Kovács2025-1" />
+
+=== Validation ===
+The checks configured through DocConfigs apply to various elements such as text styles, tables, captions, abbreviations, hyperlinks and symbols.<ref name="Székely2026-1" /> <ref name="Kovács2025-1" /> Individual checks, called inspection modules, can be organized into inspection groups and run together or separately. These groups can be tailored to match company standards, such as in-house standards built to align with FDA and EMA template requirements. <ref name="Székely2026-1" /> Rule sets can be updated centrally.<ref name="Székely2026-1" />
+
+Checks described in the sources include:<ref name="Székely2026-1" /><ref name="Kovács2025-1" />
+
+* the presence and placement of required sections in US prescribing information documents, such as the Boxed Warning and Recent Major Changes
+* the consistency of section hierarchy and mandatory structural elements following revisions
+* the alignment of table of contents, column spacing and consistency with headings
+* the consistency between captions and in-text references to tables and figures, including unlinked references
+* the presence, formatting and targets of hyperlinks, including mismatches between display text and target
+* the comparsion of abbreviation tables against in-text usage, including missing, unwanted or out-of-order entries
+* table formatting, hidden text and unsupported symbols
+
+Findings appear in a results pane that groups them by inspection module and inspection group, and links to each issue’s location. <ref name="Kovács2025-1" />
+
+=== Correction ===
+Issues that require no user determination, such as style or formatting mismatches, can be fixed automatically, individually or in groups, and table formatting can be standardised. Other issues may require human decision and judgement and are flagged for manual review. <ref name="Székely2026-1" /><ref name="Kovács2025-1" /> Inspections can be rerun after the corrections. <ref name="Kovács2025-1" />
+
+== Limitations ==
+OnStyle runs only in desktop versions of Microsoft Word on Windows <ref>{{Cite web |title=OnStyle System Requirements |url=https://onstyle.ch/docs/system-requirements/ |url-status=live |access-date=2026-10-16 |website=OnStyle |publisher=DACHS Computing & Biosciences}}</ref> and is currently not supported on macOS or in browser-based Word. Corporate IT policies that restrict the use of add-ins can limit its implementation. It does not assess scientific accuracy or fact-check content.<ref name="Kovács2025-1" />

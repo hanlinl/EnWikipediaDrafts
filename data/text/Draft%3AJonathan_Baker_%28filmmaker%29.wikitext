@@ -1,0 +1,54 @@
+{{AfC submission|d|ai|u=FH Writes|ns=118|decliner=Sulfurboy|declinets=20261208080820|ts=20261208064353}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=FH Writes|ns=118|decliner=Gurkubondinn|declinets=20261207174625|small=yes|ts=20261207172739}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=None of what you disclosed is allowed LLM usage, particularly the part where you allowed Claude to list the facts for you. AIs are terrible at hallucinating info. This needs to be re-written from the top down using your own words and info you collect. If you continue to submit drafts using [[WP:LLM]]s this will very likely be outright rejected and not considered further. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 08:08, 8 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The first version of this draft was written with Claude, an AI assistant made by Anthropic. That version was declined for LLM-generated text. I have since rewritten the article text myself, sentence by sentence, from the sources. Claude only gave me the list of facts and sources, pointed out factual, grammar and spelling mistakes, and helped with wiki markup and reference formatting. I wrote the sentences.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:FH Writes|FH Writes]] ([[User talk:FH Writes|talk]]) 06:43, 8 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude, an AI assistant made by Anthropic, to help find independent sources and write the first draft. I reviewed the draft before submitting it.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:FH Writes|FH Writes]] ([[User talk:FH Writes|talk]]) 17:27, 7 December 2026 (UTC)}}
+
+----
+{{Short description|American film director and producer}}
+{{Draft topics|films}}
+{{AfC topic|blp}}
+
+{{AI-generated|reason=[[Special:Diff/1390123083]]|date=December 2026}}
+
+{{Infobox person
+| name        = Jonathan Baker
+| occupation  = Film director, producer
+| known_for   = ''Inconceivable'' (2017)
+}}
+
+'''Jonathan Baker''' is an American film director and producer, associated with Baker Entertainment Group. His feature directorial debut was ''Inconceivable'', which was released in 2017.
+
+== Career ==
+=== Baker Entertainment Group ===
+In May 2015, Deadline reported that Jonathan Baker and Mike Burns (Baker Entertainment Group president) had signed a deal with Emmett/Furla/Oasis Films to co-finance and co-produce three films.<ref name="deadline2015">{{cite news |last=Fleming Jr. |first=Mike |title=Emmett/Furla/Oasis Sets Baker Entertainment Deal With 'Inconceivable' |work=Deadline Hollywood |date=May 29, 2015 |url=https://deadline.com/2015/05/emmett-furla-oasis-baker-entertainment-inconceivable-1201434102/ |access-date=November 30, 2026}}</ref>
+
+=== ''Inconceivable'' ===
+Chloe King wrote ''Inconceivable'' and this film was released in June 2017 by Lionsgate Premiere.<ref name="thr">{{cite news |last=Scheck |first=Frank |title='Inconceivable': Film Review |work=The Hollywood Reporter |date=June 30, 2017 |url=https://www.hollywoodreporter.com/movies/movie-reviews/inconceivable-1018261/ |access-date=November 30, 2026}}</ref> ''Inconceivable'' features Gina Gershon, Nicolas Cage, Nicky Whelan and Faye Dunaway.<ref name="thr" /> Frank Scheck of ''The Hollywood Reporter'' and Noel Murray of the ''Los Angeles Times'' reviewed it unfavorably, while Jennie Kermode of ''Eye for Film'' gave the film three out of five stars and praised Gina Gershon's acting.<ref name="thr" /><ref name="lat">{{cite news |last=Murray |first=Noel |title=Thriller 'Inconceivable' wastes Gina Gershon and Nicolas Cage in creaky throwback |work=Los Angeles Times |date=June 30, 2017 |url=https://www.latimes.com/entertainment/movies/la-et-mn-inconceivable-review-20170630-story.html |access-date=November 30, 2026}}</ref><ref name="eff">{{cite web |last=Kermode |first=Jennie |title=Inconceivable (2017) - Film Review |website=Eye for Film |date=October 12, 2017 |url=https://www.eyeforfilm.co.uk/review/inconceivable-2017-film-review-by-jennie-kermode |access-date=November 30, 2026}}</ref>
+
+=== Baker Film Fund ===
+''The East Hampton Star'' reported Baker's company launched the Baker Film Fund with the aim of supporting the completion of films with very small budgets.<ref name="eh2017">{{cite news |last=Segal |first=Mark |title=Jonathan Baker: Making a Film Against All Odds |work=The East Hampton Star |date=June 29, 2017 |url=https://easthamptonstar.com/archive/jonathan-baker-making-film-against-all-odds |access-date=November 30, 2026}}</ref>
+
+=== ''Becoming Iconic'' ===
+Deadline reported that ''Becoming Iconic: Jonathan Baker'' is a documentary about first-time directing featuring Jodie Foster, Taylor Hackford, Adrian Lyne and John Badham who talk about their first films.<ref name="busch2017">{{cite news |last=Busch |first=Anita |title='Inconceivable' Producer/Director Jonathan Baker, Who Filed Fraud, Embezzlement Suit Against Emmett/Furla, Says He Has What Happened On Film |work=Deadline Hollywood |date=August 19, 2017 |url=https://deadline.com/2017/08/inconceivable-movie-lawsuit-producer-director-jonathan-baker-emmett-furla-oasis-1202152390/ |access-date=November 30, 2026}}</ref>
+
+Peter Martin of ''ScreenAnarchy'' reviewed it favorably and praised the openness of the interviews, while Ulises Duenas of ''Highbrow Magazine'' reviewed it unfavorably and criticized the editing and the film's focus on Baker.<ref name="sa">{{cite web |last=Martin |first=Peter |title=Review: BECOMING ICONIC: JONATHAN BAKER Wrestles With Filmmaking |website=ScreenAnarchy |date=September 13, 2022 |url=https://screenanarchy.com/2022/09/review-becoming-iconic-jonathan-baker-wrestles-with-filmmaking.html |access-date=November 30, 2026}}</ref><ref name="hb">{{cite web |last=Duenas |first=Ulises |title='Becoming Iconic' Tells Confusing, Messy Stories About Film Directing |website=Highbrow Magazine |date=September 15, 2022 |url=https://www.highbrowmagazine.com/21635-becoming-iconic-tells-confusing-messy-stories-about-film-directing |access-date=November 30, 2026}}</ref>
+
+=== Executive producer credits ===
+Baker was credited as an executive producer on ''Force of Nature'' (2020) and ''Survive the Night'' (2020).<ref name="fon">{{cite news |last=Rooney |first=David |title='Force of Nature' Review |work=The Hollywood Reporter |date=June 29, 2020 |url=https://www.hollywoodreporter.com/review/force-nature-review-1300753 |access-date=November 30, 2026}}</ref><ref name="stn">{{cite news |last=Scheck |first=Frank |title='Survive the Night' Review |work=The Hollywood Reporter |date=May 21, 2020 |url=https://www.hollywoodreporter.com/review/survive-night-1295496 |access-date=November 30, 2026}}</ref>
+
+=== ''Fate'' and ''Icon'' ===
+In May 2024, Deadline reported that Baker was directing and producing ''Fate'', a supernatural romance which features Faye Dunaway, Harvey Keitel and Andrew McCarthy.<ref name="fate">{{cite news |last=Grobar |first=Matt |title=Faye Dunaway, Harvey Keitel & Andrew McCarthy To Star In Jonathan Baker's 'Fate' |work=Deadline Hollywood |date=May 6, 2024 |url=https://deadline.com/2024/05/faye-dunaway-harvey-keitel-andrew-mccarthy-join-fate-movie-1235905954/ |access-date=November 30, 2026}}</ref> Highland Film Group was responsible for sales outside of the United States.<ref name="fate" />
+
+In May 2024, Deadline also reported that Baker was preparing his final film ''Icon'' and production was planned to begin in 2025 and the script was co-written by Baker and Michael Buhlman.<ref name="icon">{{cite news |last=Grobar |first=Matt |title=Director Jonathan Baker Prepping Final Film 'Icon' |work=Deadline Hollywood |date=May 31, 2024 |url=https://deadline.com/2024/05/jonathan-baker-to-direct-icon-as-final-film-1235945881/ |access-date=November 30, 2026}}</ref>
+
+== References ==
+{{reflist}}
+
+{{DEFAULTSORT:Baker, Jonathan}}
+[[:Category:American film directors]]
+[[:Category:American film producers]]
+[[:Category:Living people]]

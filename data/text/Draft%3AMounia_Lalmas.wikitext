@@ -1,0 +1,41 @@
+{{Short description|computer scientist}}
+{{Draft topics|women|computing}}
+{{AfC topic|blp}}
+{{AfC submission|||ts=20261110102408|u=Mlfix|ns=118}}
+{{AfC submission|d|ai|u=Mlfix|ns=118|decliner=MSK|declinets=20261109203150|ts=20261108193543}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>ChatGPT was used for language correction (grammar) and flow.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Mlfix|Mlfix]] ([[User talk:Mlfix|talk]]) 19:35, 8 November 2026 (UTC)}}
+
+----
+
+
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''Mounia Lalmas''' is a [[computer scientist]] known for contributions to research on [[information retrieval]], [[user engagement]], and [[recommender systems]]. Lalmas is an industry researcher and is Senior Director of Research and Head of Tech Research in Personalization at [[Spotify]].<ref name="recsys">{{cite web |title=Keynotes |url=https://recsys.acm.org/recsys24/keynotes/ |website=ACM RecSys 2024 |publisher=Association for Computing Machinery |access-date=8 November 2026}}</ref>
+== Career and research ==
+
+Prior to moving industry roles, Lalmas was Professor of Information Retrieval at [[Queen Mary University of London]]. Following this, she held a Microsoft Research/Royal Academy of Engineering Research Chair at the [[University of Glasgow]]. 
+
+Later, she was Director of Research at [[Yahoo! Research|Yahoo]], moving to Spotify in 2017.<ref name="recsys"/><ref>{{cite book |last=Lalmas |first=Mounia |title=XML Retrieval |publisher=Morgan & Claypool |year=2009 |isbn=9781598297867}}</ref>
+
+Lalmas is known for leading the Evaluation of XML Retrieval (INEX). INEX was an international initiative developing evaluation methods for (structured) document retrieval.<ref name="sigir"/><ref>{{cite web |title=Measuring User Engagement |url=https://link.springer.com/book/10.1007/978-3-031-02289-0 |publisher=Springer |access-date=8 November 2026}}</ref>
+She is the author of ''XML Retrieval'' (2009). <ref>{{cite journal |last=Calvert |first=Philip |title=XML Retrieval |journal=The Electronic Library |year=2011 |volume=29 |issue=3 |pages=410–411 |doi=10.1108/02640471111141151}}</ref> and co-authored ''Measuring User Engagement'' (2014) with Heather O'Brien and Elad Yom-Tov.<ref>{{cite book |last1=Lalmas |first1=Mounia |last2=O'Brien |first2=Heather |last3=Yom-Tov |first3=Elad |title=Measuring User Engagement |publisher=Morgan & Claypool |year=2014 |doi=10.2200/S00605ED1V01Y201410ICR038}}</ref>
+
+At Spotify, she has investigated the long-term effects of algorithms on listening behavior.<ref>{{cite news |last=Ferguson |first=Sharon |title=How does Spotify know what you like? Expert sheds light on 'recommender' systems at U of T event |url=https://www.utoronto.ca/news/how-does-spotify-know-what-you-expert-sheds-light-recommender-systems-u-t-event |work=University of Toronto News |date=3 May 2023 |access-date=8 November 2026}}</ref>
+
+== Recognition ==
+
+[[ACM SIGIR]] Academy in 2024 for her contributions to INEX and the understanding of user engagement.<ref name="sigir">{{cite journal |last=Dietz |first=Laura |title=ACM SIGIR Annual Business Meeting 2024: Secretary's Notes |journal=ACM SIGIR Forum |volume=58 |issue=2 |date=December 2024 |page=5 |url=https://sigir.org/wp-content/uploads/2025/01/p02.pdf |access-date=8 November 2026}}</ref>
+
+Honorary doctorate by the Faculty of Science and Technology at the [[University of Gothenburg]] in 2026 for work on user engagement, recommender systems, and personalization.<ref name="gothenburg">{{cite web |title=Spotify's researcher Mounia Lalmas new honorary doctor |url=https://www.gu.se/en/news/spotifys-researcher-mounia-lalmas-new-honorary-doctor |publisher=University of Gothenburg |date=24 April 2026 |access-date=8 November 2026}}</ref>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://mounia-lalmas.blog/ Official research blog]
+
+[[:Category:Living people]]
+[[:Category:Computer scientists]]
+[[:Category:Women computer scientists]]

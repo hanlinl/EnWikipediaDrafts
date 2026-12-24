@@ -1,0 +1,32 @@
+{{AfC submission|d|n|u=HARSH.SINGH.007|ns=118|decliner=Mcmatter|declinets=20261015144836|reject=yes|ts=20261015144655}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (an AI assistant from Anthropic) to draft this from pages on the subject's own website, kundli.online, which are cited for each statement; no transcript link is available. I am connected to the subject, as declared on my user page.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:HARSH.SINGH.007|HARSH.SINGH.007]] ([[User talk:HARSH.SINGH.007|talk]]) 14:46, 15 October 2026 (UTC)}}
+
+----
+
+{{Short description|Indian Vedic astrology website}}
+{{Draft topics|philosophy-and-religion}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove this line before article has been created. -->
+{{Infobox website
+| name = Kundli Online
+| url = {{URL|https://kundli.online}}
+| type = [[Hindu astrology]]
+| language = English, Hindi
+| country_of_origin = India
+| commercial = Yes
+}}
+'''Kundli Online''' is an Indian website that offers [[Hindu astrology|Vedic astrology]] services, including birth charts (''janam kundli''), horoscope matching for marriage, palm reading and timings for Hindu festivals, with an AI chat assistant.<ref name="home">{{cite web |url=https://kundli.online/ |title=Kundli Online – Free AI Kundli, Horoscope & Jyotish Chat |website=Kundli Online |access-date=15 October 2026}}</ref> The site is operated by an individual named Harsh.<ref name="about">{{cite web |url=https://kundli.online/about/ |title=About Us |website=Kundli Online |access-date=15 October 2026}}</ref>
+
+== Services ==
+The website generates a [[horoscope|birth chart]] from a user's date, time and place of birth,<ref name="home"/> and offers horoscope matching for marriage on the 36-point ''guna milan'' system.<ref name="gun">{{cite web |url=https://kundli.online/gun-milan/ |title=Gun Milan – Free Kundli Matching for Marriage by Date of Birth |website=Kundli Online |access-date=15 October 2026}}</ref> Other tools check for [[Mangala Dosha|Manglik dosha]], Kaal Sarp dosh and [[Sade Sati]], and give a daily [[Panchangam|panchang]].<ref name="home"/> Its palm reader analyses a photograph of the user's hand in the tradition of [[palmistry]].<ref name="palm">{{cite web |url=https://kundli.online/palm-reading/ |title=Free Palm Reading Online – AI Palm Reader & Scanner |website=Kundli Online |access-date=15 October 2026}}</ref> Most tools are free; detailed readings and a full report in PDF form are paid.<ref name="report">{{cite web |url=https://kundli.online/kundli-report/ |title=Full Janam Kundli Report PDF |website=Kundli Online |access-date=15 October 2026}}</ref> A service called Pujari Connect lists Hindu priests who can be booked for rituals.<ref name="pujari">{{cite web |url=https://kundli.online/pujari-connect/ |title=Connect with Pujari & Pandit Near You |website=Kundli Online |access-date=15 October 2026}}</ref>
+
+== Festival timings ==
+For Hindu festivals the site publishes timings worked out separately for 20 cities in India and abroad, such as the moonrise on [[Karva Chauth]]<ref name="karva">{{cite web |url=https://kundli.online/karva-chauth/ |title=Karva Chauth 2026 Moonrise Time |website=Kundli Online |access-date=15 October 2026}}</ref> and the [[Lakshmi Puja]] [[muhurta]] on [[Diwali]].<ref name="diwali">{{cite web |url=https://kundli.online/diwali/ |title=Lakshmi Puja Muhurat 2026 |website=Kundli Online |access-date=15 October 2026}}</ref> The Lakshmi Puja muhurta is taken as the period when [[Pradosha|Pradosh kaal]], the [[Taurus (astrology)|Vrishabha]] ascendant and [[Amavasya]] coincide, with positions computed using the Lahiri [[ayanamsa]].<ref name="diwali"/>
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://kundli.online}}

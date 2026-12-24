@@ -1,0 +1,122 @@
+{{AfC submission|d|reason|You need to properly attribute the article this was translated from, see prong 5 of [[WP:LLMTRANSLATE]]. Can you also confirm whether or you are fluent in both English and Chinese? |u=Taiwanwilderness|ns=118|decliner=Sulfurboy|declinets=20261214084248|ts=20261213234610}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used a Google translation from the Chinese wiki and a science book regarding local reservoirs.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Taiwanwilderness|Taiwanwilderness]] ([[User talk:Taiwanwilderness|talk]]) 23:46, 13 December 2026 (UTC)}}
+
+----
+{{Short description|Reservoir in Nanjing, Jiangsu, China}}
+{{Draft topics|east-asia}}
+{{AfC topic|geo}}
+
+{{AI-generated}}
+{{Draft article|nomove=yes}}
+
+<!-- Note: The following pages were redirects to [[Fangbian_Reservoir]] before draftification:
+*[[Dongping Lake Wetland Park]]
+-->
+{{Infobox body of water
+| name = Fangbian Reservoir
+| other_name = Dongping Lake
+| location = [[Lishui District]], [[Nanjing]], [[Jiangsu]]
+| coordinates = {{coord|31|41|54.34|N|119|07|50.71|E|type:waterbody_region:CN|display=inline,title}}
+| pushpin_map = China Jiangsu
+| type = Reservoir
+| outflow = {{ill|Ergan River|zh|二干河}}
+| catchment = {{convert|77.1|km2|sqmi|abbr=on}}
+| area = {{convert|6.68|km2|sqmi|abbr=on}}
+| depth = {{convert|4.7|m|ft|abbr=on}}
+| volume = {{convert|49000000|m3|acre.ft|abbr=on}}
+| date_built = 1958–1959
+}}
+The '''Fangbian Reservoir''' ({{zh|s=方便水库}}), also known as '''Dongping Lake''' (东屏湖), is a reservoir in Dongping Subdistrict, [[Lishui District]], [[Nanjing]], [[Jiangsu]], China. It is situated in the upper reaches of the [[Ergan River]], a tributary of the [[Qinhuai River]], and is used for flood control, irrigation and drinking water supply.<ref name="report">{{cite report
+ |title=溧水区方便水库饮用水源地陈墩库区生态修复工程环境影响报告书
+ |trans-title=Environmental impact assessment report for the ecological restoration of the Chendun section of Fangbian Reservoir
+ |url=https://www.njls.gov.cn/lsqrmzf/202210/P020221025605808674259.pdf
+ |date=October 2022
+ |page=1
+ |language=zh
+}}</ref><ref name="news">{{cite news
+ |title=万顷清波抱云天 溧水东屏湖跻身省级湿地公园
+ |trans-title=Dongping Lake in Lishui becomes a provincial wetland park
+ |url=https://www.jujiaojiangsu.com/mobile/news/show.php?itemid=3019
+ |work=Nanjing Daily
+ |date=May 28, 2019
+ |language=zh
+}}</ref>
+
+== Geography ==
+Construction of the reservoir was underway by September 1958, and water impoundment started in November 1959.<ref>{{Cite web |title=方便水库 · 溧水山水 |url=https://shanshui.lishui.org/waters/fangbian-reservoir/ |access-date=2026-12-13 |website=溧水山水 · Lishui, Nanjing |language=zh-Hans}}</ref>
+
+In 2007, it was identified as one of the first major centralized drinking water sources in Jiangsu Province.<ref name="history">{{cite web
+ |title=对区十七届人大二次会议第027号建议的办理答复
+ |url=https://www.njls.gov.cn/zwgk/qrddbjy/rddechy/202311/t20231129_4110364.html
+ |publisher=Lishui District People's Government
+ |date=November 29, 2023
+ |language=zh
+}}</ref><ref name="report"/> The reservoir has a drainage basin of 77.1 square kilometers and a total storage capacity of 49 million cubic meters. The lake is 6.68 km² in area and at its normal operating water level has an average depth of 4.7 m.<ref name="report"/><ref name="Chen2022">{{cite journal
+ |last1=Chen
+ |first1=Wenquan
+ |last2=Meng
+ |first2=Yangyang
+ |last3=Shan
+ |first3=Yangong
+ |last4=Li
+ |first4=Xianghua
+ |last5=Wang
+ |first5=Wei
+ |last6=Zhang
+ |first6=Min
+ |title=The driving forces of sporadic cyanobacterial blooms in oligo-meso trophic waters: A case study of Fangbian Reservoir, Nanjing
+ |journal=Journal of Lake Sciences
+ |year=2022
+ |volume=34
+ |issue=5
+ |pages=1452–1460
+ |doi=10.18307/2022.0504
+ |url=https://jlakes.alljournals.cn/html/2022/5/20220505.html
+ |language=zh
+}}</ref>
+
+The [[Dongping Lake Provincial Wetland Park]] ({{lang-zh|东屏湖省级湿地公园}}) was approved for establishment by the [[Jiangsu Provincial Forestry Bureau]] here in 2019.<ref>{{cite web
+ |title=江苏省林业局关于同意建立溧水东屏湖省级湿地公园的批复
+ |trans-title=Approval for the establishment of Dongping Lake Provincial Wetland Park in Lishui
+ |url=https://lyj.jiangsu.gov.cn/art/2019/3/22/art_86517_10576267.html
+ |publisher=Jiangsu Provincial Forestry Bureau
+ |date=March 22, 2019
+ |language=zh
+}}</ref>
+
+== Water Supply ==
+Besides [[Zhongshan Reservoir]], it is also a local drinking water source for Lishui District.<ref>{{cite web
+ |title=对市十七届人大二次会议第0135号建议的答复
+ |url=https://www.nanjing.gov.cn/xxgkn/jytabljggk/2024njytabl/shirddbjy/202411/t20241114_5009117.html
+ |publisher=Nanjing Municipal People's Government
+ |date=November 14, 2024
+ |language=zh
+}}</ref> 
+
+In 2016, Zhongshan Reservoir, Fangbian Reservoir, and [[Gucheng Lake]] were designated as emergency water sources for Nanjing. A reverse water supply project completed in 2017 enabled Lishui and Gaochun districts to supply treated water to central Nanjing during emergencies.<ref>{{cite news
+ |title=溧水高淳向主城反供水工程完工 日供水量15万吨，可满足主城六区应急用水
+ |trans-title=Reverse water supply project from Lishui and Gaochun to central Nanjing completed
+ |url=https://js.cri.cn/20171115/f7ee1d11-a913-3f1e-4ad2-d135937ff9f9.html
+ |work=Nanjing Daily
+ |via=CRI Online
+ |date=November 15, 2017
+ |language=zh
+}}</ref>
+
+== See also ==
+* [[Zhongshan Reservoir]]
+* [[Qinhuai River]]
+* [[Shijiu Lake]]
+
+== References ==
+{{reflist}}
+
+{{Draft categories|
+[[Category:Reservoirs in China]]
+[[Category:Bodies of water of Jiangsu]]
+[[Category:Geography of Nanjing]]
+[[Category:1959 establishments in China]]
+}}
+
+{{Drafts moved from mainspace|date=December 2026}}

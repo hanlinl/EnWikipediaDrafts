@@ -1,0 +1,41 @@
+{{AfC submission|d|corp|u=ZapJoseph|ns=118|decliner=S0091|declinets=20261215181350|ts=20261215165950}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used Gemini to help format Wikitext syntax and citation templates; all company facts and sources were verified and edited manually.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:ZapJoseph|ZapJoseph]] ([[User talk:ZapJoseph|talk]]) 16:59, 15 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:ZapJoseph|ZapJoseph]] ([[User talk:ZapJoseph|talk]]) 16:56, 15 December 2026 (UTC)}}
+
+----
+{{Short description|Heavy Equipment rental company in Texas}}
+{{Draft topics|north-america|business-and-economics}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox company
+| name               = Skyblack Rentals
+| legal_name         = Skyblack LLC
+| type               = [[Limited liability company]]
+| industry           = [[Equipment rental]]
+| founded            = December 2020
+| founders           = {{Plainlist|
+* Jose Estevez
+* Daniela Linares
+}}
+| hq_location_city   = [[Houston]]
+| hq_location_state  = [[Texas]]
+| hq_location_country= United States
+| area_served        = Greater Houston, Texas
+| services           = Heavy equipment rental, used equipment sales, maintenance and hauling
+| website            = {{URL|https://skyblackrentals.com/}}
+}}
+
+'''Skyblack LLC''', doing business as '''Skyblack Rentals''', is an American heavy equipment rental company headquartered in [[Houston]], [[Texas]].<ref name="sbr-home">{{cite web |url=https://skyblackrentals.com/ |title=Skyblack Rentals |website=skyblackrentals.com |access-date=December 15, 2026}}</ref>
+
+== History ==
+Skyblack LLC was founded in December 2020 by Jose Estevez and Daniela Linares in Houston, Texas.<ref name="rer-mag">{{cite web |url=https://www.rermag.com/news-analysis/headline-news/media-gallery/55266029/houston-rental-company-grows-skyward |title=Houston Rental Company Grows Skyward |work=Rental Equipment Register (RER) |date=February 6, 2025 |access-date=December 15, 2026}}</ref><ref name="sbr-move">{{cite web |url=https://skyblackrentals.com/skyblog/our-work/skyblack-rentals-opens-new-flagship-facility-on-houstons-north-freeway/ |title=SkyBlack Rentals Opens New Flagship Facility on Houston's North Freeway |website=skyblackrentals.com |date=May 2026 |access-date=December 15, 2026}}</ref> In May 2026, the company relocated its operations to a larger facility on Houston's North Freeway, serving commercial, residential, and municipal construction contractors across the Greater Houston area.<ref name="ara-news">{{cite web |url=https://news.ararental.org/skyblack-rentals-expands-to-new-flagship-facility-in-houston |title=SkyBlack Rentals expands to new flagship facility in Houston |work=Rental Management Media Group |publisher=American Rental Association |date=May 20, 2026 |access-date=December 15, 2026}}</ref><ref name="sbr-about">{{cite web |url=https://skyblackrentals.com/about/ |title=About Skyblack Rentals |website=skyblackrentals.com |access-date=December 15, 2026}}</ref>
+
+== Operations ==
+Skyblack Rentals supplies heavy and compact construction machinery on short-term and long-term rental contracts, including [[excavator]]s, [[bulldozer]]s, [[loader (equipment)|loader]]s, [[forklift]]s, [[telescopic handler]]s, and [[aerial work platform]]s.<ref name="rer-mag" /><ref name="sbr-equip">{{cite web |url=https://skyblackrentals.com/reliable-equipment-rental/ |title=Equipment Rental |website=skyblackrentals.com |access-date=December 15, 2026}}</ref> In addition to rentals, the company sells used heavy machinery and provides field equipment repairs, equipment parts sales, and equipment transportation services.<ref name="sbr-home" />
+
+== References ==
+{{reflist}}

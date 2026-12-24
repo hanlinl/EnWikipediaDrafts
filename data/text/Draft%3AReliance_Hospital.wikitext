@@ -1,0 +1,66 @@
+{{Multiple issues|
+{{Notability|1=Companies|date=December 2026}}
+{{Paid contributions|date=December 2026}}
+}}
+{{AfC submission|d|ai|u=Hafiiz Waqar Ahmad|ns=118|decliner=Gurkubondinn|declinets=20261209075455|ts=20261209074617}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to restructure and rewrite an existing article draft into Wikipedia format (neutral tone, infobox, citation templates), and to remove promotional content and unreliable directory sources. I reviewed the final text, and every statement is cited to the listed sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Hafiiz Waqar Ahmad|Hafiiz Waqar Ahmad]] ([[User talk:Hafiiz Waqar Ahmad|talk]]) 07:46, 9 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Hafiiz Waqar Ahmad|Hafiiz Waqar Ahmad]] ([[User talk:Hafiiz Waqar Ahmad|talk]]) 07:40, 9 December 2026 (UTC)}}
+
+----
+{{Short description|Private hospital in Bahria Town, Pakistan}}
+{{Draft topics|medicine-and-health}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Use dmy dates|date=December 2026}}
+{{Infobox hospital
+| name         = Reliance Hospital
+| image        =
+| caption      =
+| location     = Civic Center, [[Bahria Town]] Phase IV
+| region       = [[Islamabad]]–[[Rawalpindi]]
+| country      = Pakistan
+| healthcare   = Private
+| type         = General
+| beds         = 70
+| founded      = 2014
+| website      = {{URL|https://www.reliancehospital.org/}}
+}}
+
+'''Reliance Hospital''' is a private general hospital in [[Bahria Town]] Phase IV, serving the [[Islamabad]]–[[Rawalpindi]] area of Pakistan. It was established in 2014 and has a reported capacity of 70 beds.<ref name="about" /><ref name="ihra" />
+
+== History ==
+Reliance Hospital was established in 2014. According to the hospital, it was founded by Javed Iqbal, and its chief executive officer is Burhan Ul Haque Ansari.<ref name="about" />
+
+The hospital is registered with the [[Islamabad Healthcare Regulatory Authority]] (IHRA) under registration number IHRA-00514.<ref name="ihra" /> In 2025, it was listed among the hospitals added to the medical e-referral system of [[Fauji Fertilizer Company]].<ref name="ffc" />
+
+Between 2024 and 2026, the hospital announced expansions to its intensive care unit, a neonatal intensive care unit, and a new ophthalmology department.<ref name="icu" /><ref name="eye" />
+
+== Services ==
+The hospital provides general medicine, general and laparoscopic surgery, emergency medicine, obstetrics and gynaecology, paediatrics and neonatology, cardiology, orthopaedics, neurology, gastroenterology, nephrology and dialysis, urology, dermatology, ophthalmology, otorhinolaryngology, dentistry, psychiatry, physiotherapy and radiology services.<ref name="about" /> Its facilities include three operating theatres, a labour room, adult and neonatal intensive care, a pharmacy and an ambulance service.<ref name="about" /><ref name="icu" />
+
+=== Use of clinical artificial intelligence ===
+In 2026, the hospital began using IntelliSist, an [[artificial intelligence]] documentation assistant developed by the Pakistani company D-RIGHT Technologies, in its outpatient department, and later extended its use to inpatient care.<ref name="opd" /><ref name="ipd" /> According to the hospital, the software records consultations with patient consent, converts speech into structured medical notes, and flags possible drug interactions and allergies for review by the treating physician; diagnosis and prescribing remain the responsibility of physicians.<ref name="opd" /><ref name="workflow" />
+
+== References ==
+{{Reflist|refs=
+<ref name="about">{{cite web |title=About Us |url=https://www.reliancehospital.org/about |website=Reliance Hospital |access-date=1 December 2026}}</ref>
+<ref name="ihra">{{cite web |title=Registered Healthcare Establishments |url=https://ihra.gov.pk/registered-hces-list/ |publisher=Islamabad Healthcare Regulatory Authority |access-date=1 December 2026}}</ref>
+<ref name="ffc">{{cite report |title=Annual Integrated Report 2025 |publisher=Fauji Fertilizer Company Limited |page=143 |url=https://financials.psx.com.pk/lib/DownloadPDF.php?id=270829 |access-date=1 December 2026}}</ref>
+<ref name="icu">{{cite web |title=Advanced ICU Facility Now Available at Reliance Hospital – 24/7 Critical Care Services |url=https://www.reliancehospital.org/news/detail/advanced-icu-facility-now-available-at-reliance-hospital-247-critical-care-services |website=Reliance Hospital |access-date=1 December 2026}}</ref>
+<ref name="eye">{{cite web |title=Reliance Hospital Launches Advanced Ophthalmology Department for Comprehensive Eye Care in Islamabad |url=https://www.reliancehospital.org/news/detail/reliance-hospital-launches-advanced-ophthalmology-department-for-comprehensive-eye-care-in-islamabad |website=Reliance Hospital |access-date=1 December 2026}}</ref>
+<ref name="opd">{{cite web |title=Reliance Hospital Introduces IntelliSist AI-Powered OPD in Rawalpindi |url=https://www.reliancehospital.org/news/detail/reliance-hospital-introduces-intellisist-ai-powered-opd-in-rawalpindi |website=Reliance Hospital |date=November 2026 |access-date=1 December 2026}}</ref>
+<ref name="workflow">{{cite web |title=IntelliSist AI OPD: Doctor-Led Workflow |url=https://www.reliancehospital.org/news/detail/intellisist-ai-opd-doctor-led-workflow-rawalpindi |website=Reliance Hospital |date=November 2026 |access-date=1 December 2026}}</ref>
+<ref name="ipd">{{cite web |title=Reliance Hospital Uses IntelliSist AI Assistant to Support OPD and IPD Care |url=https://www.reliancehospital.org/news/detail/reliance-hospital-uses-intellisist-ai-assistant-to-support-opd-and-ipd-care |website=Reliance Hospital |date=November 2026 |access-date=1 December 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://www.reliancehospital.org/}}
+
+[[:Category:Hospitals in Islamabad]]
+[[:Category:Hospitals in Rawalpindi]]
+[[:Category:Hospitals established in 2014]]
+[[:Category:2014 establishments in Pakistan]]

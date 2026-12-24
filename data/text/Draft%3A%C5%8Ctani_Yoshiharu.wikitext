@@ -1,0 +1,49 @@
+{{AfC submission|d|ai|u=Johan Elijah|ns=118|decliner=QuicoleJR|declinets=20261129223434|ts=20261129083413}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Thank you for admitting that you used Google Translate to create this draft. Unfortunately, we cannot accept this draft until you confirm that someone competent in both English and the origin language (which I assume is Japanese) has reviewed the draft and corrected any translation errors that may be present. Once this has been done, please confirm that it has been done and resubmit. Thanks, [[User:QuicoleJR|QuicoleJR]] ([[User talk:QuicoleJR|talk]]&#124;[[Special:Contributions/QuicoleJR|edits]]) 22:34, 29 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Google Translate to translate.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Johan Elijah|Johan Elijah]] ([[User talk:Johan Elijah|talk]]) 08:34, 29 November 2026 (UTC)}}
+
+----
+{{Short description|Japanese samurai}}
+{{Draft topics|biography|east-asia|military-and-warfare}}
+{{AfC topic|other}}
+
+{{AI-generated|reason=[[Wikipedia:AI noticeboard/JohannKarl847]]|date=November 2026}}
+{{Draft article|nomove=yes}}
+{{Infobox military person
+| name              = Ōtani Yoshiharu
+| native_name       = 大谷 吉治
+| native_name_lang  = ja
+| image             = Ohtani Yoshikatsu.jpg
+| caption           = Ōtani Yoshiharu
+| birth_date        = {{circa|1581}}
+| birth_place       = Japan
+| death_date        = June 3, 1615
+| death_place       = [[Osaka]], Japan
+| allegiance        = [[Ōtani clan]]<br>[[Toyotomi clan]]
+| battles           = [[Battle of Sekigahara]] (1600)<br>[[Siege of Osaka]] (1614–1615)
+* [[Battle of Dōmyōji]] (1615)
+| parents           = [[Ōtani Yoshitsugu]]
+| relatives         = [[Kinoshita Yoritsugu]] (brother)<br>[[Chikurin-in]] (sister)<br>[[Sanada Yukimura]] (brother-in-law)
+}}
+
+'''Ōtani Yoshiharu''' ({{nihongo2|大谷 吉治}}; {{circa|1581}} – June 3, 1615), also read as '''Yoshikatsu''', was a Japanese [[samurai]] of the late [[Sengoku period]] and early [[Edo period]], and the eldest son of [[Ōtani Yoshitsugu]].<ref name="Hanagasaki">{{Cite book |last=Hanagasaki |first=Moriaki |script-title=ja:大谷刑部のすべて |trans-title=All About Ōtani Gyōbu |language=ja |publisher=Shinjinbutsu Ōraisha |location=Tokyo |year=2000 |page=61 |isbn=4-404-02857-1}}</ref><ref name="Abe">{{Cite book |editor1-last=Abe |editor1-first=Takeshi |editor2-last=Nishimura |editor2-first=Keiko |title=Sengoku Jinmei Jiten Konpakuto-ban |trans-title=Biographical Dictionary of the Sengoku Period, Compact Edition |language=ja |publisher=Shinjinbutsu Ōraisha |location=Tokyo |year=1990 |page=187 |isbn=4-404-01752-9}}</ref>
+
+== Biography ==
+Yoshikatsu was the eldest son of Ōtani Yoshitsugu, although some historical theories suggest he may have been Yoshitsugu's younger brother.<ref name="Hanagasaki" /> When [[Toyotomi Hideyoshi]] and [[Tokugawa Ieyasu]] visited Yoshitsugu's residence in [[Fushimi, Kyoto|Fushimi]] on September 24, 1597, Yoshikatsu acted as host in place of his father, whose health had deteriorated due to [[leprosy]].<ref name="Hanagasaki" />
+
+During the [[Battle of Sekigahara]] in 1600, Yoshikatsu fought alongside his father on the right flank of the Western Army together with his brother [[Kinoshita Yoritsugu]], where their forces were overwhelmed following the defection of [[Kobayakawa Hideaki]].<ref name="Bryant">{{Cite book |last=Bryant |first=Anthony J. |title=Sekigahara 1600: The Final Struggle |publisher=Osprey Publishing |year=1995 |pages=62–63 |isbn=1-85532-395-8}}</ref> Surviving the defeat, he went into hiding before reemerging in 1614 to join the Toyotomi defenders during the [[Siege of Osaka]].<ref name="Hanagasaki" /><ref name="Abe" /> Commanding a unit of around 100 men, he fought at the [[Battle of Dōmyōji]] alongside [[Sanada Yukimura]], who was married to Yoshikatsu's sister [[Chikurin-in]], and was killed in action fighting the troops of [[Matsudaira Tadanao]] on June 3, 1615.<ref name="Hanagasaki" /><ref name="Abe" />
+
+According to some contemporary accounts, a son or grandson of Yoshikatsu named Shigemasa later entered the service of the [[Fukui Domain|Fukui clan]] ([[Echizen Matsudaira clan]]).<ref name="Hanagasaki" />
+
+== References ==
+{{Reflist}}
+
+{{Draft categories|
+[[Category:1581 births]]
+[[Category:1615 deaths]]
+[[Category:Samurai]]
+}}
+
+{{Drafts moved from mainspace|date=November 2026}}

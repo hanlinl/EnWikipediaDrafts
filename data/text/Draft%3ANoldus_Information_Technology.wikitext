@@ -1,0 +1,330 @@
+{{AfC submission|d|ai|u=Xaveig|ns=118|decliner=Gurkubondinn|declinets=20261222221145|reason2=npov|ts=20261222215710}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: {{Hidden begin}}nowikiDraft:Noldus Information Technology
+AI assistance disclosure and selected excerpts
+
+I work for Noldus Information Technology. I wrote both the company draft and the biography of Lucas Noldus. Claude helped edit my drafts, checked sources and assessed notability. ChatGPT checked sources, interpreted Dutch articles, suggested edits, converted my Word draft to wikitext, added citations and an infobox, and removed some claims and promotional language. ChatGPT also helped prepare this disclosure. I reviewed the draft and made the final editorial decisions.
+
+The following material is a partial record. Part 1 contains redacted ChatGPT exchanges. Part 2 contains my supplied account of a Claude exchange, including quotations and summaries. Neither section is a full chat export.
+
+Part 1 | ChatGPT
+Redacted ChatGPT transcript excerpts | December 22, 2026
+
+This section contains excerpts from one ChatGPT conversation. The separate Claude material follows in Part 2. Speaker labels and numbered headings are editorial. Wording and spelling are preserved, with Markdown formatting and citation markers removed. […] marks omitted material. Bracketed notes identify redactions or attachments. Private identifiers, screenshots, source files, unrelated biography details, routine navigation and repeated exchanges are omitted. This is not a complete chat export or an independent verification of the speakers’ statements.
+
+1. Initial review
+
+User
+I can't remember if I told you or asked for your help, but I'm making a wikipedia page for Lucas Noldus and the company as a whole. Lucas asked for the two attached pdfs be added the external validation, but otherwise, how does it look? Is it ready to publish, and if so, can you help walk me through the process?
+
+[User supplied existing Word drafts, wiki markup, a source table and two scanned articles. Attachments omitted.]
+
+ChatGPT
+[…]
+Company article
+
+- Remove the named customer list. Bayer, Microsoft, Oracle and Volvo make the paragraph feel slightly promotional.
+- Remove subjective descriptions such as “best-known products.”
+- Keep the historical employee growth figures, provided each figure has a corresponding citation. The 2008 figure currently lacks one in the wiki file.
+- Include the new PhenoTyper coverage.
+- Clarify the company's role in Measuring Behavior. Noldus was one of the conference's founders in 1996 and works alongside local organizers.
+- Remove the two tangential further-reading articles.
+[…]
+Did you write these drafts yourself, or did you and Claude (or another AI) develop them together? That will determine how much work remains before we submit.
+
+User
+Ok, I can confidently say these were written by me, checked by you and Claude.
+
+[User supplied version 4 Word drafts. Attachments omitted.]
+
+ChatGPT
+[…]
+- Both documents specify British English in their metadata but predominantly use American English. I'd stick with American English.
+[…]
+- The company article still contains the customer list and “best-known” language, which I'd remove for neutrality.
+- The draft metadata tables should be excluded from submission.
+
+[…]
+
+2. Disclosure and conversion to wiki markup
+
+User
+We're starting from scratch. account created!
+
+ChatGPT
+[…]
+Since you're an employee of Noldus, we want to be completely transparent from the beginning.
+[…]
+{{paid|employer=Noldus Information Technology}}
+
+[Personal introduction redacted.]
+
+== Conflict of interest disclosure ==
+I am contributing to Wikipedia as part of my employment
+with Noldus Information Technology. My contributions concern
+Noldus Information Technology and its founder, Lucas Noldus.
+
+I will submit proposed articles through Articles for
+Creation for independent editorial review.
+
+[User supplied screenshots of the disclosure and draft editor. Account details and navigation omitted.]
+
+ChatGPT
+[…]
+I've converted your v4 company document into Wikipedia markup, including the infobox, internal links, inline citations and both additional PDF references.
+
+[ChatGPT supplied a text file containing the converted draft. File omitted.]
+
+I also removed the customer list, unsupported 2008 employee figure and promotional qualifiers we discussed. The publication details for the two PDFs remain provisional.
+[…]
+5. Paste the contents of the file into the blank space below that line and above the existing References heading.
+6. Leave the existing References heading and {{reflist}} intact.
+
+[User supplied a preview screenshot.]
+
+ChatGPT
+[…]
+In the left-hand editor, find these two lines near the top:
+
+| location_city = [[Wageningen]]
+| location_country = Netherlands
+
+Replace both with this single line:
+
+| headquarters_location = [[Wageningen]], Netherlands
+
+[Preview, save instructions and screenshots omitted.]
+
+3. Source review and citation changes
+
+User
+The two pdf's are just images. Here's teh Kennislink: https://www.nemokennislink.nl/publicaties/honderden-muizen-tegelijk-in-de-gaten-houden/. The second is a newspaper article from local dutch print editions of the Renkum/Wageningen area paper, Rijn en Veluwe, but they don't have web archives.
+
+[User supplied two archives. Files and private correspondence omitted.]
+
+ChatGPT
+[…]
+Replace reference 14's existing markup with:
+
+<ref name="NeuroBasic">{{cite web
+ |last=Voogt
+ |first=Rineke
+ |title=Honderden muizen tegelijk in de gaten houden
+ |website=NEMO Kennislink
+ |date=12 January 2016
+ |url=https://www.nemokennislink.nl/publicaties/honderden-muizen-tegelijk-in-de-gaten-houden/
+ |language=nl
+ |access-date=22 December 2026
+}}</ref>
+[…]
+Keep the existing reference, changing Rijn & Veluwe to Rijn en Veluwe if that's the newspaper's official masthead. Retain the year and page number. We shouldn't invent an exact publication date.
+[…]
+Reference | Currently | Correct
+#4 Scientific Computing World | pages=42–43 | pages=42–44
+#5 Academia | page=6 | pages=6–7
+#10 Link Magazine | page=28 | pages=28–29
+[…]
+Neither ZIP contained these two newspaper articles:
+
+- NRC Handelsblad, July 25, 2006.
+- Het Financieele Dagblad, February 16, 2017.
+
+Those are the sources underpinning the 85- and 150-employee figures. I was unable to independently verify them online.
+
+[…]
+
+User
+Het Financieele Dagblad, February 16, 2017 is a print article, but it's page 9. I found the NRC Handelsblad but it's all in Dutch, the text is too small, and it's behind a paywall. https://www.nrc.nl/nieuws/2006/07/25/volautomatisch-muizen-volgen-11167088-a230884
+
+[Newspaper scan omitted.]
+
+ChatGPT
+[…]
+The article confirms:
+
+- 85 employees.
+- Approximately half working in research and development.
+- Annual revenue of €6 million.
+- 90% of revenue generated outside the Netherlands.
+- The company's origins in Lucas's doctoral research.
+- Applications spanning animal behavior and human-computer interaction.
+[…]
+Update the existing NRC citation to include the URL:
+
+<ref name="NRC2006">{{cite news
+ |last=aan de Brugh
+ |first=Marcel
+ |title=Volautomatisch muizen volgen
+ |language=nl
+ |work=NRC Handelsblad
+ |date=25 July 2006
+ |url=https://www.nrc.nl/nieuws/2006/07/25/volautomatisch-muizen-volgen-11167088-a230884
+ |url-access=subscription
+}}</ref>
+[…]
+Het Financieele Dagblad — February 16, 2017 [check mark omitted]
+
+Beloften voor innovatie staan ver af van praktijk
+Ilse Zeemeijer, page 9.
+
+I verified the original PDF. It confirms:
+
+- 150 employees.
+- 45 employees working in R&D.
+- Software used in 97 countries.
+- Approximately €3 million in annual research expenditure.
+[…]
+One small qualification. The international offices claim should have its own supporting citation. The 2024 NeuroIS Society Magazine article you supplied documents those offices.
+
+[…]
+
+4. Offices and EthoVision history
+
+User
+How do I support an international office? They're listed on the website as offices (https://noldus.com/contact). This article establishes Noldus in Loudoun County for the US (https://www.leesburgva.gov/Home/Components/News/News/10163/5957), and this is best I can do for the China office ([Baidu Baike URL omitted. This source was considered for the China office and was not cited in the draft.])
+
+ChatGPT
+[…]
+Since the contact page establishes current locations, I'd separate the office information from the historical employee figures and put it in the opening paragraph.
+
+Immediately following your statement about the company's current international offices, insert:
+
+<ref name="NoldusOffices">{{cite web
+ |title=Contact us to discuss your research needs
+ |url=https://noldus.com/contact
+ |website=Noldus Information Technology
+ |access-date=22 December 2026
+}}</ref>
+[…]
+That creates a discrepancy with the 1993 EthoVision presentation claim. It's possible the software was presented by academic collaborators before Noldus attended as an exhibitor, but I'd remove the conference-specific claim until that's established. The 1993 software release itself is documented.
+
+User
+I looked through all the 1993 abstracts and cannot find anything. So we'll delete it. The 2001 paper gives the history of EV
+
+ChatGPT
+Agreed. The 2001 EthoVision paper explicitly documents the 1992 collaboration with Utrecht University and the first DOS-based release in 1993.
+
+Keep the 1993 release date, remove the SfN presentation claim, and retain the existing 2001 citation. The published history is sufficient.
+[…]
+
+User
+Can you write that sentence for me? It reads weird. In the early 1990s the company expanded from behavioral coding into automated video tracking. A video-tracking and motion-analysis system developed with the ethologist Berry Spruijt of Utrecht University was commercialized as EthoVision, first presented to the scientific community at the annual meeting of the Society for Neuroscience in 1993
+
+a 2001 paper in Behavior Research Methods, Instruments, & Computers described the system
+
+ChatGPT
+The awkwardness comes from trying to fit the collaboration, commercialization and publication history into one sentence.
+
+Given Wikipedia's AI writing policy, I'd suggest making these edits yourself:
+
+- Keep your opening sentence.
+- End the second sentence after “EthoVision”, adding “in 1993.”
+- Remove the entire SfN clause.
+- Delete the sentence about the 2001 paper and simply cite it after the 1993 release date.
+
+The publication belongs in the references anyway. That will make the paragraph much cleaner and more chronological.
+
+[User supplied a revised draft preview. Screenshot omitted.]
+
+ChatGPT
+[…]
+You've also omitted the 1993 release date entirely, which is fine.
+
+[…]
+
+5. Submission form
+
+[User supplied a screenshot of the Articles for Creation submission form.]
+
+ChatGPT
+[…]
+Short description
+
+I'd use:
+
+Dutch behavioral research technology firm
+[…]
+An accurate description of our work would be:
+
+I wrote the original article using published research, newspaper articles and historical magazine coverage. I used ChatGPT and Claude to assist with source verification, interpretation of Dutch-language publications, proofreading, editorial feedback, citation formatting and conversion of my draft into Wikipedia markup. ChatGPT also assisted with removing unsupported and potentially promotional material. I reviewed the resulting draft and made the final editorial decisions.
+
+[The preceding paragraph was ChatGPT’s suggested disclosure. The conversation does not establish what the user entered on the form.]
+
+User
+what do you mean Include the relevant transcript as requested
+
+ChatGPT
+[…]
+You can provide a redacted transcript of the relevant exchanges and include the disclosure paragraph I suggested. The form also allows you to skip fields if you're unsure, although I recommend being transparent about your AI usage.
+
+User
+provide a redacted transcript
+
+[End of excerpts.]
+
+Part 2 | Claude
+[Selected quotations and summaries supplied by the editor. The section heading has been corrected to reflect the editor’s clarification of authorship. The account describes an earlier stage of source review.]
+Review and editing of two existing drafts
+Editor:
+"It was recommended that we make a Wikipedia page to improve AI-based searches and overall GEO. I made one for Lucas and for the company as well. Attached is what I've done so far. Can you verify the acceptability for Wikipedia?"
+Claude: [tool activity: read the editor's Lucas draft, source table, CV and the 16-page internal company document.] [tool activity: web searches and page fetches to verify every citation in the existing Lucas draft — the Radboud University profile, the Netherlands Academy of Engineering fellowship pages, the Springer book chapter, the 2001 EthoVision paper, and the May 2025 CEO-transition press release. All were confirmed to be real, correctly described sources (not fabricated).] [tool activity: web searches for independent coverage of the company; at this stage only company-directory/aggregator and vendor-listing sites were found.]
+Claude then (a) confirmed the existing citations checked out; and (b) gave the following honest editorial assessment, quoted here because it is directly relevant to the disclosure:
+"The company page has a real problem that the Lucas page doesn't — notability sourcing. … Companies are judged by a stricter rule (WP:NCORP) that requires several independent, in-depth articles about the company itself — not papers that merely use its software, and explicitly not Crunchbase, ZoomInfo, Owler, vendor directories, or press releases. … as it stands an AfC reviewer would most likely decline it for insufficient independent sourcing."
+On the stated "GEO / AI-search" motivation, Claude advised against treating Wikipedia as a visibility tool:
+"Wikipedia is explicitly not an SEO or GEO channel, and pages created primarily for visibility, especially by employees, are the ones most likely to be declined, tagged, or nominated for deletion… A Wikipedia article is not controlled by its subject — anyone can edit it, including adding critical material."
+Editorial decisions recorded this turn:
+•	Company-size and customer figures drawn from the internal document (employee counts, customer numbers, country counts) were deliberately excluded from the company draft as unverifiable and promotional.
+•	The CV's personal data was excluded per WP:BLP.
+•	Both articles were set up as Articles-for-Creation drafts with a conflict-of-interest / paid-contribution disclosure.</nowiki>{{hidden end}} <!--Comment automatically added by the Submission Wizard--> [[User:Xaveig|Xaveig]] ([[User talk:Xaveig|talk]]) 21:57, 22 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Xaveig|Xaveig]] ([[User talk:Xaveig|talk]]) 19:29, 22 December 2026 (UTC)}}
+
+----
+{{Short description|Dutch behavioral research technology firm}}
+{{AI-generated|reason=[[Special:Diff/1392900592]]|date=December 2026}}
+{{Draft topics|internet-culture|media|stem}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox company
+| name          = Noldus Information Technology
+| logo          =
+| type          = [[Privately held company|Private]] ([[besloten vennootschap|BV]])
+| industry      = Scientific software and instrumentation
+| founder       = Lucas Noldus
+| founded    = {{start date and age|1989|11}}
+| headquarters_location = [[Wageningen]], Netherlands
+| key_people    = Jay de Groot ([[Chief executive officer|CEO]]); Lucas Noldus (founder, Chief Scientist)
+| products      = The Observer, EthoVision, CatWalk, PhenoTyper, NoldusViso, FaceReader
+| website      = {{URL|https://www.noldus.com}}
+}}
+
+'''Noldus Information Technology''' is a Dutch company headquartered in [[Wageningen]]<ref name="RijnVeluwe">{{cite news |title=Noldus verdient Mijlpaal: helemaal zonder gas |work=Rijn en Veluwe |year=2018 |page=2 |language=nl}}</ref> that develops software, hardware, and integrated systems for the measurement and analysis of the behavior of humans and animals.<ref name="Elfring2003">{{cite journal |last1=Elfring |first1=Tom |last2=Hulsink |first2=Willem |title=Networks in Entrepreneurship: The Case of High-technology Firms |journal=Small Business Economics |volume=21 |issue=4 |pages=409–422 |year=2003 |doi=10.1023/A:1026180418357}}</ref><ref name="NRC2006">{{cite news |last=aan de Brugh
+ |first=Marcel |title=Volautomatisch muizen volgen |language=nl |work=NRC Handelsblad |date=25 July 2006
+ |url=https://www.nrc.nl/nieuws/2006/07/25/volautomatisch-muizen-volgen-11167088-a230884 |url-access=subscription
+}}</ref> Its products, which include the behavioral coding software The Observer and the video-tracking system EthoVision, are used in research fields such as [[neuroscience]], [[psychology]], [[ethology]], education and human-factors research.<ref name="Elfring2003" /><ref name="SCW2002">{{cite magazine |last=Wilkie |first=Tom |title=Observing behaviour by computer |magazine=Scientific Computing World |date=May–June 2002 |pages=42–44}}</ref><ref name="Academia2000">{{cite magazine |last=Obbink |first=Hanne |title=Het knutselwerk van Lucas Noldus |language=nl |magazine=Academia |date=November 2000 |pages=6-7}}</ref>
+
+== History ==
+
+The company grew out of software that Lucas Noldus wrote during his doctoral research on the behavioral ecology of parasitic wasps at [[Wageningen University & Research|Wageningen Agricultural University]] in the 1980s. The program, designed to let observers record behavioral events using keyboard shortcuts without looking away from the subject, attracted interest from other researchers and became the basis of the company's first product, later named The Observer.<ref name="Springer2013">{{cite book |last1=van Cann |first1=Roderick |last2=Jansen |first2=Slinger |last3=Brinkkemper |first3=Sjaak |chapter=Noldus Information Technology |title=Software Business Start-up Memories |publisher=Palgrave Macmillan |location=London |year=2013 |pages=57–65 |doi=10.1057/9781137280473_6 |isbn=978-1-137-28047-3}}</ref><ref name="Elfring2003" /> Noldus founded Noldus Information Technology BV in November 1989, shortly after completing his doctorate, and started the business in a business-incubator building in Wageningen.<ref name="Springer2013" /><ref name="Academia2000" />
+
+In the early 1990s the company expanded from behavioral coding into automated video tracking. A video-tracking and motion-analysis system developed with the ethologist Berry Spruijt of [[Utrecht University]] was commercialized as EthoVision.<ref name="Springer2013" /><ref name="EthoVision2001">{{cite journal |last1=Noldus |first1=Lucas P. J. J. |last2=Spink |first2=Andrew J. |last3=Tegelenbosch |first3=Ruud A. J. |title=EthoVision: A versatile video tracking system for automation of behavioral experiments |journal=Behavior Research Methods, Instruments, & Computers |volume=33 |pages=398–414 |year=2001 |doi=10.3758/BF03195394}}</ref>
+
+The company grew from a one-person start-up into an internationally operating firm. Independent reports described it as employing around 40 people by the end of the 1990s, about 85 by 2006 and about 150 by the late 2010s, with offices in several countries and most of its sales abroad.<ref name="NoldusOffices">{{cite web |title=Contact us to discuss your research needs |url=https://noldus.com/contact |website=Noldus Information Technology |access-date=22 December 2026}}</ref><ref name="Quote1999">{{cite magazine |last=den Tex |first=Niek |title=Sluipvoetballers |language=nl |magazine=Quote |date=November 1999 |pages=30–31}}</ref><ref name="NRC2006" /><ref name="FD2017">{{cite news |last=Zeemeijer |first=Ilse |title=Beloften voor innovatie staan ver af van praktijk |language=nl |work=Het Financieele Dagblad |date=16 February 2017 |page=9}}</ref> A 2003 academic case study reported over 1,500 clients in more than 65 countries.<ref name="Elfring2003" /> Over the following decades the company broadened its portfolio through partnerships with academic groups and moved from being a pure software developer towards supplying combined hardware-and-software research systems.<ref name="Springer2013" /><ref name="LinkMag2004">{{cite magazine |last=Oonk |first=Jan |title=Innovatie op het raakvlak van gezondheid en technologie |language=nl |magazine=Link Magazine |date=October 2004 |pages=28-29}}</ref>
+
+In May 2025 the company announced that Jay de Groot would become chief executive officer and that founder Lucas Noldus would move to the role of chief scientist, ending Noldus's tenure as CEO since the company's founding in 1989.<ref name="NoldusCEO2025">{{cite web |title=Noldus Information Technology welcomes Jay de Groot as its new CEO |url=https://noldus.com/newsroom/noldus-welcomes-new-ceo |website=Noldus Information Technology |date=1 May 2025 |access-date=2 October 2026}}</ref>
+
+== Products ==
+
+Noldus develops software and integrated systems for behavioral research. Its products are The Observer, software for the recording, coding and analysis of observational data, and EthoVision, a video-tracking system used to record the activity, movement and interactions of laboratory animals automatically.<ref name="Elfring2003" /><ref name="SCW2002" /> Its wider range has included the video observation system NoldusViso,<ref name="Viso">{{cite web |title=NoldusViso |website=Noldus Information Technology |url=https://noldus.com/noldusviso}}</ref> the gait-analysis system CatWalk,<ref name="CatWalk">{{cite web |title=CatWalk 11 Technical Specifications |website=Noldus Information Technology |url=https://noldus.com/shared/resources/book/noldus-white-papers-resources/chapter/catwalk-xt/page/catwalk-11-technical-specifications}}</ref> the ultrasonic-vocalization analysis tool UltraVox, and the rodent-testing system PhenoTyper.<ref name="NeuroBasic">{{cite web |last=Voogt |first=Rineke |title=Honderden muizen tegelijk in de gaten houden |website=NEMO Kennislink |date=12 January 2016 |url=https://www.nemokennislink.nl/publicaties/honderden-muizen-tegelijk-in-de-gaten-houden/ |language=nl |access-date=22 December 2026}}</ref><ref name="Elfring2003" /><ref name="Resource2004">{{cite magazine |last=Versluis |first=Korné |title=Mouse Phenomics |language=nl |magazine=Resource |issue=11 |date=2004 |page=23}}</ref><ref name="Proef2018">{{cite magazine |title=Basketballers Pluto naar hoger niveau dankzij digitale videotechniek Noldus |language=nl |magazine=Proef Wageningen |date=2018 |page=60}}</ref> The company also markets FaceReader, a program for the automatic analysis of facial expressions that is developed by VicarVision.<ref name="Springer2013" />
+
+Noldus products have been applied across a range of fields, including neuroscience, developmental and consumer psychology, ergonomics and human-factors research, driver-behavior and automotive-safety studies, and sports analysis.<ref name="SCW2002" /><ref name="Academia2000" /><ref name="Proef2018" /><ref name="CarsFuture2022">{{cite web |last=Kennett |first=Neil |title=Connected and self-driving car safety: Noldus keeps more than an eye on distracted driving |website=Cars of the Future |date=6 January 2022 |url=https://carsofthefuture.co.uk/connected-and-self-driving-car-safety-noldus/ |access-date=22 December 2026}}</ref>
+
+== Measuring Behavior conference ==
+
+Since 1996 Noldus has organized Measuring Behavior, a recurring international conference on methods and techniques in behavioral research that brings together researchers from fields including ethology, behavioral ecology, neuroscience, developmental psychology and human-factors research.<ref name="Springer2013" /><ref name="Conference">{{cite web |title=Organisation |website=Measuring Behavior |url=https://www.measuringbehavior.org/about-organisation/}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

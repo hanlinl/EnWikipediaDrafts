@@ -1,0 +1,74 @@
+{{Short description|Task management software}}
+{{Draft topics|internet-culture|software|computing|technology}}
+{{AfC topic|product}}
+{{AfC submission|||ts=20261019071323|u=Mijam23|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>i refined my own text with AI to improve references</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Mijam23|Mijam23]] ([[User talk:Mijam23|talk]]) 07:13, 19 October 2026 (UTC)}}
+{{AfC submission|t||ts=20261016084827|u=Mijam23|ns=118|demo=}}{{AFC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Mijam23|Mijam23]] ([[User talk:Mijam23|talk]]) 08:48, 16 October 2026 (UTC)}}
+
+----
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Use dmy dates|date=October 2026}}
+{{Infobox software
+| name             = Nozbe
+| author           = Michał Śliwiński
+| developer        = Nozbe sp. z o.o.
+| released         = {{Start date and age|2007|02|01|df=yes}}
+| operating_system = [[Microsoft Windows|Windows]], [[macOS]], [[iOS]], [[Android (operating system)|Android]]
+| platform         = [[Web application|Web]]
+| genre            = [[Task management]], [[project management software]]
+| license          = [[Proprietary software|Proprietary]]
+| website          = {{URL|https://nozbe.com}}
+}}
+
+'''Nozbe''' is a [[Software as a service|software-as-a-service]] [[task management]], work management and [[collaborative software|team collaboration]] application developed by the Polish company Nozbe [[Spółka z ograniczoną odpowiedzialnością|sp. z o.o.]] It was created by Michał Śliwiński and released in 2007 as a [[web application]] based on ''[[Getting Things Done]]'' (GTD), the productivity method of [[David Allen (author)|David Allen]]. The original application, now called Nozbe Classic, was replaced as the company's main product in 2022 by a new application developed under the name Nozbe Teams. Nozbe is available for Windows, macOS, iOS, Android and the web.
+
+== History ==
+Śliwiński developed Nozbe as a digital implementation of the GTD method. The [[Ajax (programming)|Ajax]]-based web application was launched on 1 February 2007.<ref name="10years" /> Later that year Śliwiński released iNozbe, a web application for the iPhone.<ref name="spidersweb" />
+
+The first native iPhone app was released in 2009.<ref name="10years" /><ref name="iculture" /> Subsequent iPhone and [[iPad]] apps were developed by the Warsaw-based company Macoscope; the iPad app was released in June 2010.<ref name="10years" /><ref name="bankier" /><ref name="spidersweb" /> Native desktop applications for macOS and Windows were released in March 2012.<ref name="10years" /><ref name="lifehackerjp" /><ref name="imagazine" /> In 2014 the company released Nozbe 2.0, redesigned around a single mobile-first interface for all platforms.<ref name="10years" /><ref name="spidersweb" /> Nozbe 3.0, released in February 2016, introduced business accounts and team and project roles.<ref name="10years" />
+
+In 2019 the company announced Nozbe Teams, a separate team collaboration application, as the successor to Nozbe.<ref name="nozbe4" /> Since 2022 development has focused on this application, which took over the Nozbe name; the original application, renamed Nozbe Classic, no longer receives new features.<ref name="press" /> The company states that Nozbe has been used by more than 700,000 people.<ref name="press" />
+
+== Features ==
+Nozbe organizes work into projects containing tasks, which can be assigned to team members and given due dates, comments and attachments. The company promotes discussion in task comments in place of [[email]], an approach it calls "task-based communication".
+* Direct and group messages not tied to a task or project.<ref name="messages" />
+* Nozbe AI: generation of project structures, including sections, tasks and checklists, from text prompts using [[generative AI]], and import of projects from [[comma-separated values|CSV]] files.<ref name="nozbe-ai" />
+* A remote [[Model Context Protocol]] server for connecting AI assistants.<ref name="mcp" />
+* Integrations with [[Google Calendar]], [[Microsoft Outlook|Outlook]] calendar, [[Slack (software)|Slack]], [[Evernote]], [[OneDrive]], [[Dropbox]] and [[Zapier]].<ref name="integrations" />
+* Offline use, with changes synchronized when the device reconnects.<ref name="appstore" />
+
+== Reception ==
+Nozbe was covered by ''[[ZDNET]]''<ref name="zdnet" /> and ''[[Lifehacker]]''<ref name="lifehacker" /> in February 2007. In 2012 the Polish technology site iMagazine described it as one of the best and most comprehensive GTD tools on the market.<ref name="imagazine" /> In a 2019 review, ''[[PCMag]]'' rated Nozbe 3 out of 5, crediting its cross-platform support, GTD tools and collaboration features, and criticizing its price, the lack of a free version (at that time), and the absence of natural-language input and time tracking.<ref name="pcmag" />
+
+== See also ==
+* [[Comparison of project management software]]
+* [[Productivity software]]
+
+== References ==
+{{Reflist|refs=
+<ref name="10years">{{cite web |title=The history of Nozbe – from the beginning to our 10th anniversary |url=https://nozbe.com/blog/10-years/ |publisher=Nozbe |date=3 February 2017 |access-date=16 October 2026}}</ref>
+<ref name="zdnet">{{cite web |last=Orchant |first=Marc |title=Nozbe – a new GTD web app that keeps it simple |url=https://www.zdnet.com/article/nozbe-a-new-gtd-web-app-that-keeps-it-simple/ |website=[[ZDNET]] |date=10 February 2007 |access-date=16 October 2026}}</ref>
+<ref name="lifehacker">{{cite web |last=Trapani |first=Gina |author-link=Gina Trapani |title=Getting Things Done with Nozbe |url=http://lifehacker.com/237167/getting-things-done-with-nozbe |website=[[Lifehacker]] |date=15 February 2007 |archive-url=https://web.archive.org/web/20170713235652/http://lifehacker.com:80/237167/getting-things-done-with-nozbe |archive-date=13 July 2017 |url-status=dead}}</ref>
+<ref name="spidersweb">{{cite web |title=Historie polskich aplikacji: Nozbe |trans-title=Stories of Polish apps: Nozbe |url=https://spidersweb.pl/2014/11/historie-polskich-aplikacji-nozbe.html |website=Spider's Web |date=5 November 2014 |language=pl |access-date=16 October 2026}}</ref>
+<ref name="iculture">{{cite web |last=van der Zwaag |first=Gonny |title=Nozbe – gratis takenlijst voor Getting Things Done |trans-title=Nozbe – free to-do list for Getting Things Done |url=https://www.iculture.nl/apps/nozbe-gratis-takenlijst-voor-getting-things-done/ |website=iCulture |date=7 February 2009 |language=nl |access-date=16 October 2026}}</ref>
+<ref name="bankier">{{cite web |title=Polska aplikacja na iPada |trans-title=A Polish app for the iPad |url=https://www.bankier.pl/wiadomosc/Polska-aplikacja-na-iPada-2168315.html |website=Bankier.pl |date=28 June 2010 |language=pl |access-date=16 October 2026}}</ref>
+<ref name="imagazine">{{cite web |last=Łada |first=Dominik |title=Nozbe – polskie aplikacje w App Store i Mac App Store |trans-title=Nozbe – Polish apps in the App Store and Mac App Store |url=https://imagazine.pl/2012/05/31/nozbe-polskie-aplikacje-w-app-store-i-mac-app-store |website=iMagazine |date=31 May 2012 |language=pl |access-date=16 October 2026}}</ref>
+<ref name="lifehackerjp">{{cite web |title=Macユーザー必見！ To Do管理アプリ『Nozbe for Mac』がついにリリース！ |trans-title=A must for Mac users: to-do app Nozbe for Mac finally released |url=https://www.lifehacker.jp/article/120320nozbeformac/ |website=Lifehacker Japan |date=30 March 2012 |language=ja |access-date=16 October 2026}}</ref>
+<ref name="pcmag">{{cite web |last=Duffy |first=Jill |title=Nozbe Review |url=https://www.pcmag.com/reviews/nozbe |website=[[PCMag]] |date=29 May 2019 |archive-url=https://web.archive.org/web/20241207184541/https://www.pcmag.com/reviews/nozbe |archive-date=7 December 2024 |url-status=live |access-date=16 October 2026}}</ref>
+<ref name="press">{{cite web |title=Nozbe Press Kit |url=https://nozbe.com/press/ |publisher=Nozbe |access-date=16 October 2026}}</ref>
+<ref name="nozbe4">{{cite web |title=Nozbe 4 Becomes the New Nozbe and an Even Better Team Collaboration Tool |url=https://nozbe.com/blog/nozbe-teams-progress/ |publisher=Nozbe |date=17 October 2019 |access-date=16 October 2026}}</ref>
+<ref name="messages">{{cite web |title=Nozbe Messages – seamless communication |url=https://nozbe.com/messages |publisher=Nozbe |access-date=16 October 2026}}</ref>
+<ref name="nozbe-ai">{{cite web |title=Nozbe AI: Create Projects Faster and Manage Work Smarter |url=https://nozbe.com/blog/creating-projects-with-ai-in-nozbe/ |publisher=Nozbe |date=12 March 2026 |access-date=16 October 2026}}</ref>
+<ref name="mcp">{{cite web |title=Nozbe & MCP |url=https://nozbe.com/mcp |publisher=Nozbe |access-date=16 October 2026}}</ref>
+<ref name="appstore">{{cite web |title=Nozbe App |url=https://apps.apple.com/us/app/nozbe/id1457232572 |website=[[App Store (Apple)|App Store]] |access-date=16 October 2026}}</ref>
+<ref name="integrations">{{cite web |title=Connect our task management tool with the apps you love |url=https://nozbe.com/integrations/ |publisher=Nozbe |access-date=16 October 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://nozbe.com}}
+
+{{Draft categories|
+[[Category:Task management software]]
+[[Category:Productivity software]]
+[[Category:2007 software]]
+}}

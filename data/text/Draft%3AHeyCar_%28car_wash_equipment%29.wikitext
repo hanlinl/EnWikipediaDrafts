@@ -1,0 +1,111 @@
+{{AfC submission|d|nn|u=Jackey2026|ns=118|decliner=Sulfurboy|declinets=20261121071144|reason2=ai|ts=20261121070913}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI chatbot (WorkBuddy) to help organize source notes and review Wikipedia markup, structure and punctuation. Some draft sentences were prepared with AI assistance; I checked every statement against the cited sources and take responsibility for the final text.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Jackey2026|Jackey2026]] ([[User talk:Jackey2026|talk]]) 07:09, 21 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Jackey2026|Jackey2026]] ([[User talk:Jackey2026|talk]]) 05:18, 21 November 2026 (UTC)}}
+
+----
+
+{{Short description|Chinese touchless car wash machine maker}}
+{{Draft topics|business-and-economics|stem}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Distinguish|text=Not to be confused with hey.car, a German used-car online platform.}}
+
+{{Infobox company
+ | name         = HeyCar
+ | type         = Private
+ | industry     = Car wash equipment manufacturing
+ | founded      = 2014<ref name="cctv" /><ref name="hbut" />
+ | headquarters = Wuhan, Hubei, China
+ | products     = Touchless car wash machines; rollover and tunnel wash systems
+ | website      = {{URL|www.autowashmachine.com}}
+}}
+
+Hubei Kinetic Equipment Co., Ltd., doing business as HeyCar, is a Chinese manufacturer of touchless car wash equipment based in Wuhan, China.
+The company was founded in 2014.<ref name="cctv" /><ref name="hbut" />
+
+== History ==
+HeyCar was established in 2014.<ref name="hd1" />
+In December 2023, CCTV-2 Finance reported on the company's collaboration with a university.<ref name="cctv" /><ref name="hbut" />
+In 2024, the company was listed in the CCFA Top 50 list of Chinese automotive aftermarket chain enterprises.<ref name="ccfa" />
+In 2026, it won third prize at a Hubei cross-border e-commerce innovation contest.<ref name="contest" /><ref name="swt" />
+
+== Products ==
+Its product lines include touchless car wash machines (models TS-2, TS-3, TS-5, TS-7 and TS-8), rollover wash systems (Hey-3) and tunnel wash systems (Hey-5).<ref name="official" />
+The company also produces self-service machines and steam car wash machines.<ref name="official" />
+
+== References ==
+<ref name="cctv">{{cite web
+ | title       = 财经榜 (2023财经榜, 31 December 2023)
+ | url         = https://tv.cctv.com/2023/12/31/VIDEYkyVxwJqCsA9XqJTpPQw231231.shtml
+ | publisher   = CCTV-2 Finance, China Central Television
+ | date        = 2023-12-31
+ | language    = zh
+ | at          = 01:37:45–01:39:08
+ | archive-url = https://web.archive.org/web/20261121061724/https://tv.cctv.com/2023/12/31/VIDEYkyVxwJqCsA9XqJTpPQw231231.shtml
+ | archive-date= 2026-11-21
+ | url-status  = live
+ | access-date = 2026-11-21
+}}</ref>
+<ref name="hbut">{{cite web
+ | title       = 央视报道我校产学研合作
+ | url         = http://gysjxy.hbut.edu.cn/info/1037/3024.htm
+ | publisher   = Hubei University of Technology, School of Industrial Design
+ | date        = 2024-01-04
+ | language    = zh
+ | archive-url = https://web.archive.org/web/20261121063148/http://gysjxy.hbut.edu.cn/info/1037/3024.htm
+ | archive-date= 2026-11-21
+ | url-status  = live
+ | access-date = 2026-11-21
+}}</ref>
+<ref name="hd1">{{cite web
+ | title       = 金融活水精准滴灌 智能无人洗车拓点升级
+ | url         = https://news.hubeidaily.net/pc/c_5022443.html
+ | publisher   = Hubei Daily (湖北日报)
+ | language    = zh
+ | archive-url = https://web.archive.org/web/20261121063340/https://news.hubeidaily.net/pc/c_5022443.html
+ | archive-date= 2026-11-21
+ | url-status  = live
+ | access-date = 2026-11-12
+}}</ref>
+<ref name="ccfa">{{cite web
+ | title       = 2024年中国汽车后市场连锁企业TOP50
+ | url         = http://www.ccfa.org.cn/por/article/downFiles.do?attaId=302709
+ | publisher   = China Chain-Store & Franchise Association (CCFA)
+ | date        = 2025-07-07
+ | language    = zh
+ | access-date = 2026-11-12
+}}</ref>
+<ref name="contest">{{cite web
+ | title       = 单日上新破万件 湖北跨境电商创新大赛解码产业升级路径
+ | url         = https://news.hubeidaily.net/pc/c_5939032.html
+ | publisher   = Hubei Daily (湖北日报)
+ | language    = zh
+ | archive-url = https://web.archive.org/web/20261121063335/https://news.hubeidaily.net/pc/c_5939032.html
+ | archive-date= 2026-11-21
+ | url-status  = live
+ | access-date = 2026-11-21
+}}</ref>
+<ref name="swt">{{cite web
+ | title       = 2026湖北省"AI+跨境电商"创新大赛圆满落幕
+ | url         = https://swt.hubei.gov.cn/stdt/dtyw/202609/t20260904_6007950.shtml
+ | publisher   = Hubei Provincial Department of Commerce
+ | language    = zh
+ | archive-url = https://web.archive.org/web/20261121063333/https://swt.hubei.gov.cn/stdt/dtyw/202609/t20260904_6007950.shtml
+ | archive-date= 2026-11-21
+ | url-status  = live
+ | access-date = 2026-11-21
+}}</ref>
+<ref name="official">{{cite web
+ | title       = About HeyCar
+ | url         = https://www.autowashmachine.com/about-heycar
+ | publisher   = HeyCar
+ | access-date = 2026-11-21
+}}</ref>
+{{reflist}}
+
+== External links ==
+* {{Official website|https://www.autowashmachine.com}}

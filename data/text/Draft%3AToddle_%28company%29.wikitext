@@ -1,0 +1,61 @@
+{{AfC submission|d|corp|u=Methodical Reviewer|ns=118|decliner=CNMall41|declinets=20261126233626|ts=20261126222406}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=The sources are mainly routine coverage. We need to see sources that meet [[WP:CORPDEPTH]] to establish notability. [[User:CNMall41|CNMall41]] ([[User talk:CNMall41|talk]]) 23:36, 26 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI assistant (Claude) to find and read sources, draft the text and format the citations. The assistant checked each claim against its cited source, and I reviewed and edited the final text myself before submitting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Methodical Reviewer|Methodical Reviewer]] ([[User talk:Methodical Reviewer|talk]]) 22:24, 26 November 2026 (UTC)}}
+
+----
+
+{{Short description|Educational technology company}}
+{{Draft topics|internet-culture|education|technology}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = Toddle
+| logo =
+| type = [[Privately held company|Private]]
+| industry = [[Educational technology]]
+| founded = {{start date and age|2019}}
+| founders = Deepanshu Arora, Gautam Arora, Misbah Jafary, Nikhil Poonawala, Parita Parekh
+| hq_location_city = [[Bengaluru]]
+| hq_location_country = India
+| area_served = Worldwide
+| key_people = Deepanshu Arora (CEO)
+| products = Toddle ([[learning management system]])
+| website = {{URL|https://www.toddleapp.com}}
+}}
+'''Toddle''' is an [[educational technology]] company based in [[Bengaluru]]. It has built a [[learning management system]] of the same name for K-12 schools.<ref name="mint2026">{{cite news |last=Verma |first=Mansi |date=25 June 2026 |title=Toddle eyes up to $100 million in one of India's biggest edtech fundraises since downturn |url=https://www.livemint.com/companies/start-ups/toddle-seeks-up-to-100-million-dollars-edtech-revival-11782317497756.html |url-access=subscription |work=[[Mint (newspaper)|Mint]] |access-date=26 November 2026}}</ref><ref name="etr2023">{{cite web |last=Pathak |first=Shalini |date=10 January 2023 |title=Teaching and Learning Platform Toddle Raises $17M in Series A Round Led by Sequoia Capital, Others |url=https://www.edtechreview.in/news/teaching-and-learning-platform-toddle-raises-17m-in-series-a-round-led-by-sequoia-capital-others/ |website=EdTechReview |access-date=16 November 2026}}</ref> The company's legal name is Teacher Tools Private Limited.<ref name="toddle-site">{{cite web |title=Toddle |url=https://www.toddleapp.com/ |website=Toddle |access-date=26 November 2026}}</ref> It was founded in 2019 by a group of educators and first built its platform for schools offering the [[International Baccalaureate]] (IB), later adding support for other curricula.<ref name="etr2023" /><ref name="inc42-2020">{{cite web |last=Naik |first=Amit Raja |date=15 January 2020 |title=Edtech Startup Toddle Gets Seed Funding From Matrix Partners, Others |url=https://inc42.com/buzz/edtech-startup-toddle-gets-seed-funding-from-matrix-partners-others/ |website=Inc42 |access-date=16 November 2026}}</ref>
+
+== History ==
+Toddle was founded in 2019 by Deepanshu Arora, Gautam Arora, Misbah Jafary, Nikhil Poonawala and Parita Parekh.<ref name="etr2023" /> According to Deepanshu Arora, the company's chief executive, the product began as a passion project after the founders, then working as teachers, found themselves using five different tools for their work.<ref name="inc42-2023">{{cite web |last=Kaur |first=Jaspreet |date=10 January 2023 |title=Edtech Startup Toddle Secures $17 Mn Funding From Sequoia Capital, Others |url=https://inc42.com/buzz/edtech-startup-toddle-secures-17-mn-funding-from-sequoia-capital-others/ |website=Inc42 |access-date=16 November 2026}}</ref>
+
+In January 2020, Toddle raised an undisclosed seed round led by Matrix Partners India, with participation from Better Capital and angel investors including [[Swiggy]] co-founder Rahul Jaimini.<ref name="inc42-2020" />
+
+In January 2023, it raised US$17 million in a [[Series A round]] led by Sequoia Capital India, with Tenacity Ventures and Trifecta Capital joining existing investors Matrix Partners, Beenext and Better Capital.<ref name="etr2023" /><ref name="inc42-2023" /> The company reports that more than 2,500 schools in over 100 countries use Toddle, including schools in India, the United States, the United Kingdom, Australia, China and the United Arab Emirates.<ref name="toddle-overview">{{cite web |title=AI-powered LMS for K12 Schools |url=https://www.toddleapp.com/product/product-overview/ |website=Toddle |access-date=27 November 2026}}</ref><ref name="etr2023" />
+
+== Platform ==
+Toddle's first product was a teaching and learning platform for independent schools.<ref name="entrackr2024">{{cite web |last=Upadhyay |first=Harsh |date=12 November 2024 |title=Exclusive: Edtech SaaS startup Toddle set to raise $15-18 Mn |url=https://entrackr.com/exclusive/exclusive-edtech-saas-startup-toddle-set-to-raise-15-18-mn-7573605 |website=Entrackr |access-date=26 November 2026}}</ref> The early version was built for IB schools: teachers could plan together, record classroom learning with photos, videos and audio notes, and share each student's progress with parents. It also included a library of more than 200 learning standards, including the [[Common Core]], US state standards and the Australian and New Zealand curricula.<ref name="inc42-2020" /> By 2023 the company had added support for Cambridge, British and American curricula.<ref name="inc42-2023" />
+
+A 2025 review by the [[International Society for Technology in Education]] (ISTE) described unit planning linked to learning standards, with a library of PreK–12 units; assignments and formative assessments in several formats; a gradebook; feedback through rubrics, checklists, written comments, audio messages and live chat; student portfolios; messaging and discussion tools; and a dashboard of student logins, submissions and attendance.<ref name="iste">{{cite web |title=Toddle App ISTE Seal Findings Report 2026 |url=https://cms-live-media.iste.org/iste-seal/reports/Toddle_App_ISTE_Seal_Findings_Report_2026.pdf |publisher=[[International Society for Technology in Education]] |access-date=26 November 2026}}</ref> Schools also use it for progress reports and communication with families.<ref name="mis2026">{{cite web |author=MIS Communications |date=23 January 2026 |title=Why Parents Should Become Toddle-ers |url=https://www.mis-munich.de/news-features/why-parents-should-become-toddle-ers |website=Munich International School |access-date=26 November 2026}}</ref><ref name="sas">{{cite web |title=Toddle Guide |url=https://www.sas.edu.sg/mysas-portal/schoolwide/toddle-guide |website=Singapore American School |access-date=26 November 2026}}</ref>
+
+[[Munich International School]] in Germany partnered with Toddle in 2024 and uses it across its junior, middle and senior schools.<ref name="mis2026" /> [[Singapore American School]] adopted it as its learning management system for elementary, middle and high school, replacing tools including Seesaw, [[Google Classroom]] and [[Schoology]].<ref name="sas" /> In 2025, [[Castilleja School]] in California replaced Schoology with Toddle.<ref name="castilleja">{{cite news |last=Venkat |first=Deeksha |date=14 December 2025 |title=Castilleja replaces Schoology with Toddle as LMS |url=https://castillejacounterpoint.com/3561/news/castilleja-replaces-schoology-with-toddle-as-lms/ |work=Counterpoint |access-date=26 November 2026}}</ref>
+
+The company has since added generative AI tools to the platform, including assistants for curriculum design, grading and feedback, and progress reports, as well as AI tutors for students.<ref name="castilleja" /><ref name="toddle-ai">{{cite web |title=AI Assistant For Teachers |url=https://www.toddleapp.com/ai/ |website=Toddle |access-date=16 November 2026}}</ref> ISTE's review noted AI support for writing lesson plans, student worksheets and report card comments.<ref name="iste" />
+
+== Recognition ==
+Toddle was among the winners of the Service Provider Awards run by ''The Educator'', an Australian education magazine, in 2024 and 2025,<ref name="educator2024">{{cite web |date=27 August 2024 |title=Best Educational Service Providers in Australia: Service Provider Awards |url=https://www.theeducatoronline.com/k12/best-in-education/best-educational-service-providers-in-australia--service-provider-awards/285414 |website=The Educator |access-date=26 November 2026}}</ref><ref name="educator2025">{{cite web |date=26 August 2025 |title=Best Educational Service Providers in Australia: Service Provider Awards |url=https://www.theeducatoronline.com/k12/best-in-education/best-educational-service-providers-in-australia--service-provider-awards/287767 |website=The Educator |access-date=26 November 2026}}</ref> and in 2026 it won in the awards' learning management systems and AI in schools categories.<ref name="educator2026">{{cite web |date=29 September 2026 |title=Best Educational Service Providers in Australia: Service Provider Awards |url=https://www.theeducatoronline.com/k12/best-in-education/best-educational-service-providers-in-australia--service-provider-awards/289169 |website=The Educator |access-date=26 November 2026}}</ref> In 2025 the trade magazine ''Tech & Learning'' gave it a Best of Show award at the ISTELive conference, in both the primary and the secondary education categories.<ref name="techlearning2025">{{cite web |date=2 July 2025 |title=Tech & Learning Announces Winners of Best of Show at ISTELive 2025 |url=https://www.techlearning.com/news/tech-and-learning-announces-winners-of-best-of-show-at-iste-2025 |website=Tech & Learning |access-date=26 November 2026}}</ref>
+
+The platform received the ISTE Seal from the International Society for Technology in Education in September 2025.<ref name="iste" /> In July 2026, 1EdTech certified it for the OneRoster 1.2 data standard and for data privacy.<ref name="1edtech">{{cite web |title=Toddle |url=https://site.imsglobal.org/certifications/toddle/toddle |publisher=1EdTech |access-date=26 November 2026}}</ref>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://www.toddleapp.com}}
+
+<!-- Categories to add only after the draft is accepted:
+Category:Educational technology companies of India
+Category:Companies based in Bengaluru
+Category:Learning management systems
+Category:Indian companies established in 2019
+-->

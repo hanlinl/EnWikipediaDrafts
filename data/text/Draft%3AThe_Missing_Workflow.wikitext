@@ -1,0 +1,55 @@
+{{AfC submission|d|nn|u=Uonders|ns=118|decliner=Sulfurboy|declinets=20261018150738|ts=20261018150114}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to assist with drafting, translating, and structuring the article in English. I provided the information about The Missing Workflow and its software products as the project's founder and developer. ChatGPT also assisted with Wikipedia formatting and submission guidance.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Uonders|Uonders]] ([[User talk:Uonders|talk]]) 15:01, 18 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Uonders|Uonders]] ([[User talk:Uonders|talk]]) 14:52, 18 October 2026 (UTC)}}
+
+----
+
+{{Short description|Independent Blender add-on project}}
+{{Draft topics|internet-culture|software|technology}}
+{{AfC topic|product}}
+
+= The Missing Workflow =
+'''The Missing Workflow''' ('''T/M/W''' or '''TMW''') is an independent software development project founded by Italian 3D artist and technical director Danilo Caliro. It focuses on developing add-ons and workflow tools for Blender®, an open-source 3D creation application.<ref>{{Cite web |title=LinkedIn |url=https://www.linkedin.com/company/the-missing-workflow |access-date=2026-10-18 |website=LinkedIn |language=en}}</ref>
+
+== Background ==
+The Missing Workflow develops utilities intended to extend existing digital content creation tools. Its areas of development include look development, shading, lighting, UV mapping and texture color management.<ref>{{Cite web |title=LinkedIn |url=https://www.linkedin.com/company/the-missing-workflow |access-date=2026-10-18 |website=LinkedIn |language=en}}</ref>
+
+The project focuses on integrating additional production tools within Blender®, including operations commonly associated with professional digital content creation workflows.<ref>{{Cite web |title=LinkedIn |url=https://www.linkedin.com/company/the-missing-workflow |access-date=2026-10-18 |website=LinkedIn |language=en}}</ref>
+
+== Software ==
+
+=== Emission Pro ===
+'''Emission Pro''' is a shader-based add-on for Blender® designed for use with the Cycles rendering engine.<ref>{{Cite web |title=Emission Pro — For Blender® 5.2+ and Cycles |url=https://superhivemarket.com/products/emission-pro |access-date=2026-10-18 |website=Superhive (formerly Blender Market) |language=en}}</ref>
+
+It provides controls for emissive materials, including light contribution, color variation, volumetric effects and artistic lighting adjustments.<ref>{{Cite web |title=Emission Pro — For Blender® 5.2+ and Cycles |url=https://superhivemarket.com/products/emission-pro |access-date=2026-10-18 |website=Superhive (formerly Blender Market) |language=en}}</ref>
+
+The software includes configurations for general emissive surfaces, LED-style materials and electronic displays.<ref>{{Cite web |title=Emission Pro — For Blender® 5.2+ and Cycles |url=https://superhivemarket.com/products/emission-pro |access-date=2026-10-18 |website=Superhive (formerly Blender Market) |language=en}}</ref>
+
+=== Color Space Converter ===
+'''Color Space Converter''' is a Blender® utility for auto-assigning texture color spaces.<ref>{{Cite web |title=Color Space Converter — For Blender® 4.2+ |url=https://superhivemarket.com/products/color-space-converter |access-date=2026-10-18 |website=Superhive (formerly Blender Market) |language=en}}</ref>
+
+It identifies texture naming conventions and uses the available OpenColorIO configuration to determine color-space assignments for different texture types.<ref>{{Cite web |title=Color Space Converter — For Blender® 4.2+ |url=https://superhivemarket.com/products/color-space-converter |access-date=2026-10-18 |website=Superhive (formerly Blender Market) |language=en}}</ref>
+
+=== UV Edit Pro ===
+'''UV Edit Pro''' is a UV editing add-on for Blender®.
+
+It provides tools for UV projection, selection, cutting and sewing, unwrapping, transformation, texel density management and layout.<ref>{{Cite web |title=UV Edit Pro — For Blender® 4.5+ and 5.0+ |url=https://superhivemarket.com/products/uv-edit-pro |access-date=2026-10-18 |website=Superhive (formerly Blender Market) |language=en}}</ref>
+
+The add-on incorporates shell-oriented editing operations, viewport overlays and interactive editing tools intended to support manual UV editing.<ref>{{Cite web |title=UV Edit Pro — For Blender® 4.5+ and 5.0+ |url=https://superhivemarket.com/products/uv-edit-pro |access-date=2026-10-18 |website=Superhive (formerly Blender Market) |language=en}}</ref>
+
+== Development and distribution ==
+The Missing Workflow develops and distributes its software independently through digital marketplaces, including Superhive and Gumroad.<ref>{{Cite web |title=Superhive (formerly Blender Market) |url=https://superhivemarket.com/creators/danilo-caliro |access-date=2026-10-18 |website=Superhive (formerly Blender Market) |language=en}}</ref>
+
+Technical documentation and video tutorials accompany its software releases.<ref>{{Cite web |title=Superhive (formerly Blender Market) |url=https://superhivemarket.com/creators/danilo-caliro |access-date=2026-10-18 |website=Superhive (formerly Blender Market) |language=en}}</ref>
+
+== External links ==
+
+** [https://www.linkedin.com/company/the-missing-workflow/ The Missing Workflow – Official LinkedIn page]
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

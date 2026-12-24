@@ -1,0 +1,27 @@
+{{AfC submission|d|corp|u=Consitini|ns=118|decliner=Sulfurboy|declinets=20261214073547|ts=20261214042444}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Didn't use AI, wrote myself from referencing policies and other similar company articles to understand wording and conventions.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Consitini|Consitini]] ([[User talk:Consitini|talk]]) 04:24, 14 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Consitini|Consitini]] ([[User talk:Consitini|talk]]) 04:22, 14 December 2026 (UTC)}}
+
+----
+{{Short description|Australian software company}}
+{{Draft topics|internet-culture|software|business-and-economics|computing|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''AutoRFP.ai''' is a [[Privately held company|privately owned]] software-as-a-service company of that builds AI [[Request for proposal|request for proposa]]<nowiki/>l (RFP) software headquartered in [[Brisbane|Brisbane, Australia]].<ref name="News-1">{{Cite news |last=Herde |first=Chris |date=Jul 7, 2025 |title=Seven New QLD Tech Startups that are Breaking New Ground |url=https://www.couriermail.com.au/news/queensland/seven-new-qld-tech-start-ups-that-are-breaking-new-ground/news-story/0c2e288d5fb8f9c577630aeb199dfb93 |url-status=live |work=The Courier Mail |publisher=Newscorp}}</ref><ref>{{Cite web |last=CPA (inactive) |first=Robbie Bishop-Monroe, DBA, CPA, CFE, Lesia Quamina, JD, LLM |date=2025-09-01 |title=Strategies for CPAs to Become Artificial Intelligence (AI) Savvy |url=https://www.cpajournal.com/2025/09/01/strategies-for-cpas-to-become-artificial-intelligence-ai-savvy/ |access-date=2026-12-14 |website=The CPA Journal |language=en-US}}</ref> The company also maintains offices in [[Vancouver]], [[Stockholm]] and [[New York City|New York]].<ref name="News-1" /> Founded in 2022, the company has more than 200 customers worldwide after achieving [[Nvidia]]'s QLD AI Awards Start up the Year in 2024.<ref>{{Cite web |title=QLD AI Awards - SEPT 19, 2024 |url=https://qldaihub.com/awards/ |access-date=2026-12-09 |website=Queensland AI Hub |language=en-US}}</ref>
+
+== History ==
+The company was founded in March 2022 by Jasper Cooper and Louis Lloyd-Besson without external funding.<ref name="News-2">{{Cite news |last=Herde |first=Chris |date=Dec 2, 2026 |title=Could Australia’s next Unicorn be among these nine Qld start-ups? |url=https://www.couriermail.com.au/business/queensland/could-australias-next-unicorn-be-among-these-nine-qld-startups/news-story/29ba9765c6ce912a8fe2bd90142e8c84 |url-status=live |work=The Courier Mail |publisher=Newscorp}}</ref> Childhood friends from [[Manly West State School]], Cooper and Lloyd-Besson later worked together at software-as-a-service company [[Workforce.com]]. Cooper led a global RFP response team before founding AutoRFP.ai and had first hand experience in managing global RFP response teams.
+
+In 2024, it expanded to North America with their office in Vancouver and increased team headcount by 80% to 11 people.<ref name="News-1" />
+
+In 2025, global asset management firm [[Partners Group]] selected AutoRFP.ai as their global AI [[due diligence questionnaire]] (DDQ) provider.<ref name="News-2" /> AutoRFP.ai reported 734 per cent revenue growth over the past three years and ranked No. 5 in [[Deloitte|Deloitte's]] 2025 Rising Star Awards.<ref>{{Cite web |title=Deloitte Tech Fast 50 winners pair agility with discipline amid global and economic uncertainty {{!}} Deloitte Australia |url=https://www.deloitte.com/au/en/about/press-room/tech-fast-50-winners-pair-agility-with-discipline-201125 |access-date=2026-12-09 |website=www.deloitte.com |language=en}}</ref>
+
+In 2026, it reported revenue growth between 10 to 20 per cent month-on-month and the AI RFP response platform writes 10,000,000 words per day.<ref name="News-2" /> It achieved #44 out of 100 of the fastest growing companies on [[G2 (company)|G2]], alongside peers such as [[Ramp (company)|Ramp]], [[Replit]] and [[Perplexity AI|Perplexity]].<ref>{{Cite web |title=Fastest Growing Products for 2026 |url=https://www.g2.com/best-software-companies/fastest-growing |access-date=2026-12-14 |website=G2 |language=en}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

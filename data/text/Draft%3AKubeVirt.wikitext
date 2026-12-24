@@ -1,0 +1,53 @@
+{{AI-generated|draft|certain=yes|reason=[[Special:Diff/1382079595|Diff/1382079595]]|date=October 2026}}
+{{AfC submission|d|ai|u=Fabiand|ns=118|decliner=SK2242|declinets=20261026134927|ts=20261026133801}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Gemini assisted to create this article, however, I am not able to share the transcript, inestead I can share the initial prompt: ```please draft a concise wikipedia article for KubeVirt. speak about use-case, history, timeline, dependencies, add links/references ```</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Fabiand|Fabiand]] ([[User talk:Fabiand|talk]]) 13:38, 26 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Fabiand|Fabiand]] ([[User talk:Fabiand|talk]]) 13:34, 26 October 2026 (UTC)}}
+
+----
+
+{{Short description|This is an article about the 10 years old KubeVirt project from the Kubernetes ecosystem.}}
+{{Draft topics|computing|technology}}
+{{AfC topic|stem}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''KubeVirt''' is an [[Open-source software|open-source]] [[Virtualization|virtualization]] project that extends [[Kubernetes]] to manage traditional [[Virtual machine]] (VM) workloads. It allows organizations to deploy, run, and manage [[Virtual machine|VMs]] side-by-side with [[OS-level virtualization|containerized]] applications within the same Kubernetes [[Cluster (computing)|cluster]], utilizing the same underlying [[Container orchestration|orchestration]], [[Computer network|networking]], and tooling.<ref>{{cite web |title=What is KubeVirt? |url=https://www.redhat.com/en/topics/virtualization/what-is-kubevirt |website=Red Hat}}</ref> The project is heavily adopted by organizations seeking to unify their infrastructure platforms and is an incubating project under the [[Cloud Native Computing Foundation]] (CNCF).<ref>{{cite web |title=KubeVirt - Cloud Native Computing Foundation |url=https://landscape.cncf.io/projects/kubevirt |website=CNCF}}</ref>
+
+== History and timeline ==
+KubeVirt was developed as [[Kubernetes]] emerged as a standard platform for application deployment. The project was designed to directly complement Kubernetes by extending its [[Control plane|control plane]] to natively host and manage legacy [[Virtual machine|VM]] workloads alongside [[OS-level virtualization|containers]]. This design allowed organizations adopting Kubernetes to use a single foundational layer for both modern containerized applications and traditional virtual machines. KubeVirt entered the [[Cloud Native Computing Foundation|CNCF]] Sandbox and later graduated to an Incubating project as its adoption across the [[Cloud native computing|cloud-native]] ecosystem grew. 
+
+KubeVirt aligns its release cycle closely with Kubernetes, typically trailing standard Kubernetes minor releases by roughly two months to allow for proper stabilization. 
+
+'''Key milestones:'''
+* '''June 2016:''' Initial commit.
+* '''September 2019:''' KubeVirt was accepted into the [[Cloud Native Computing Foundation|CNCF]] Sandbox.
+* '''April 2022:''' The project was promoted to the [[Cloud Native Computing Foundation|CNCF]] Incubating maturity level.
+* '''July 2023:''' KubeVirt v1.0 was officially released, marking a major maturity milestone for the project.
+* '''August 2025:''' A formal [https://github.com/cncf/toc/issues/1822 pull request] for [[Cloud Native Computing Foundation|CNCF]] Graduation was opened, signaling the project's push toward the foundation's highest maturity tier.
+
+== Architecture and dependencies ==
+KubeVirt extends the Kubernetes [[API]] using [[Kubernetes#Custom_resources|custom resource definitions (CRDs)]] to represent [[Virtual machine|virtual machine]] objects. It relies on the [[Linux]] [[Virtualization|virtualization]] stack rather than inventing a new [[Hypervisor|hypervisor]] stack. From the perspective of Kubernetes, a KubeVirt [[Virtual machine|VM]] is simply treated as a [[Kubernetes#Pods|pod]] with specific resource requests. From the Kubernetes perspective KubeVirt is a cloud-native application and implemented using the [[Kubernetes#Custom_resources,_controllers_and_operators|Kubernetes controller (VM life-cycle management) and operator (KubeVirt lfie-cycle management) patterns]].
+
+=== Core dependencies ===
+* '''[[Kubernetes]]:''' The foundational orchestration engine.
+* '''[[Kernel-based Virtual Machine|KVM]]:''' The underlying [[Linux]] hypervisor used to execute the virtual machines.
+* '''[[QEMU]]''' & '''[[libvirt]]:''' Used to configure, execute, and manage the [[Virtual machine|VM]] processes.
+
+== See also ==
+* [[Cloud Native Computing Foundation]]
+* [[Hardware virtualization]]
+* [[Kubernetes]]
+* [[KVM]]
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [https://kubevirt.io/ Official KubeVirt Website]
+* [https://github.com/kubevirt/kubevirt KubeVirt source code] on [[GitHub]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

@@ -1,0 +1,31 @@
+{{AfC submission|d|nn|u=~2026-56238-65|ns=118|decliner=PARAKANYAA|declinets=20261025155017|ts=20261022184743}} <!-- Do not remove this line! -->
+{{AfC submission|d|nn|u=~2026-56238-65|ns=118|decliner=MSK|declinets=20261020211718|small=yes|ts=20261020185542}} <!-- Do not remove this line! -->
+{{AfC submission|d|v|u=Iovan Radenkovich|ns=118|decliner=S0091|declinets=20261018172726|reason2=nn|small=yes|ts=20261018165112}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=None of your sources support the content. [[User:Theroadislong|Theroadislong]] ([[User talk:Theroadislong|talk]]) 17:52, 25 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used it for help to cite reliable sources only.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-56238-65|~2026-56238-65]] ([[User talk:~2026-56238-65|talk]]) 18:55, 20 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used AI just for help to get the reliable source and the corresponding link.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Iovan Radenkovich|Iovan Radenkovich]] ([[User talk:Iovan Radenkovich|talk]]) 16:51, 18 October 2026 (UTC)}}
+
+----
+
+{{Short description|Minimalist vocal dance music}}
+{{Draft topics|media}}
+{{AfC topic|media}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''681''' is the genre of music that consist of exactly [[vocals]] and [[percussion]] instruments. It combines [[a capella]] with minimalist [[dance music]]. An example is the song Crabapples<ref>{{Cite web |last=Granzin |first=Amy |title=Bruce Peninsula: "Crabapples" |url=https://pitchfork.com/reviews/tracks/11066-bruce-peninsula-crabapples/ |access-date=2026-10-22 |website=Pitchfork |language=en-US}}</ref> by [[Bruce Peninsula]].<ref name="Interrobang2010">{{cite web |last=Medina |first=John |title=Bruce Peninsula climbing the musical ladder |url=https://theinterrobang.ca |website=Interrobang |date=March 1, 2010 |access-date=October 18, 2026}}</ref>
+
+It follows that this is the alternative name of the genre of minimalist vocal dance music.
+
+Many genres have a given alternative name. For example, an alternative name [[trance music|trance]] is given to usually minimalist [[ambient music|ambient]] rhythmic dance music with tempo between [[120 (number)|120]] and [[150 (number)|150]] BPM.
+
+== Name origin ==
+
+The name origin of this genre is [[Mathematics|mathematical]]. The name 681 originates from the list of [[natural number]]s. The main values are taken as the rank of the dominance of elements of vocal music in general. Call them a, b, c, etc. We have <math>a=1</math> because of the existence of vocals as the primary element of most vocal songs.<ref>{{cite web |title=Musical Texture |url=https://pressbooks.pub |website=Fundamentals: Music in World Cultures |publisher=University of Arkansas Pressbooks |access-date=2026-10-20}}</ref> Then we skip 2 because there are no instruments other than percussion in this genre to function as the secondary element of most vocal songs. Hence we take <math>b=3</math> as the next notable number because there is percussion in this genre and is the tertiary element of most vocal songs. The formula of the [[square of a binomial]] is <math>(a+b)^2=a^2+2\cdot a\cdot b+b^2</math>. If we square the exponents of b in each addend, i.e., raise them to the 2nd power, because 2 is the skipped natural number, we get the addends <math>a^2</math>, <math>2\cdot a \cdot b</math> and <math>b^4</math>, respectively. The addends are equal to [[1 (number)|1]], [[6 (number)|6]] and [[81 (number)|81]], respectively. The ratio when the second addend is divided by the first addend is <math>6/1=6</math>, while the ratio when the third addend is divided by the first addend is <math>81/1=81</math>. Its concatenation gives <math>681</math>.
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

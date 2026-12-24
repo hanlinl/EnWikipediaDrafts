@@ -1,0 +1,38 @@
+{{AfC submission|d|bio|u=4nu81x|ns=118|decliner=Kisseran|declinets=20261022215414|ts=20261022202414}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used Claude by Anthropic to help structure and format the draft article from source material.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:4nu81x|4nu81x]] ([[User talk:4nu81x|talk]]) 20:24, 22 October 2026 (UTC)}}
+
+----
+
+{{Short description|American Cybersecurity researcher }}
+{{Draft topics|biography|internet-culture|software|technology}}
+{{AfC topic|blp}}
+
+{{Draft article}}{{Infobox person
+| name               = Richie Vinson
+| other_names        = 4NU81X
+| occupation         = Security researcher
+| employer           = Cobalt
+| known_for          = Founder of Hack Myrtle
+| website            = {{URL|4nu81x.com}}
+}}
+
+'''Richie Vinson''', known online as '''4NU81X''', is an American [[Computer security|cybersecurity]] researcher. He is an associate security researcher at [[Cobalt (company)|Cobalt]].io and the founder of 4sec and of Hack Myrtle, a cybersecurity conference held in [[Myrtle Beach, South Carolina]].<ref name="cache83">{{cite podcast |host=Clark, Kyser |title=Cybersecurity Is Evolving Fast. Can Your Career Keep Up? ft. Richie Vinson (4NU81X) |series=The Hacker's Cache |number=83 |date=August 25, 2026 |url=https://podcast.kyserclark.com/2380786/episodes/19690557-83-cybersecurity-is-evolving-fast-can-your-career-keep-up-ft-richie-vinson-4nu81x |access-date=October 22, 2026}}</ref>
+
+== Career ==
+Vinson entered the [[Red team|red teaming]] field without a college degree or the [[Offensive Security Certified Professional]] (OSCP) certification, and has described volunteering at cybersecurity conferences as a factor in his early career.<ref name="cache50">{{cite podcast |host=Clark, Kyser |title=No OSCP. No Degree. Still Landed a Red Team Job ft. Richie Vinson (4NU81X7H3H4CK3r) |series=The Hacker's Cache |number=50 |date=June 20, 2025 |url=https://podcast.kyserclark.com/2380786/episodes |access-date=October 22, 2026}}</ref> He returned to the same program in 2026 to discuss AI security, AI red teaming, and non-traditional entry paths into the industry.<ref name="cache83" />
+
+Vinson has presented at events organized by SEC Conferences, including a talk titled "Shadow Tunnel: The Human VPN  Bypassing HR Firewalls the Hacker's Way" on career networking in the security industry.<ref>{{cite AV media |url=https://www.youtube.com/watch?v=cDp0CQ0etbs |title=Shadow Tunnel: The Human VPN – Bypassing HR Firewalls the Hacker's Way {{!}} 4NU81X7H3H4CK3r |date=January 27, 2026 |publisher=SEC Conferences |access-date=October 22, 2026 |via=YouTube}}</ref> <!-- If you know the event name, change "events organized by SEC Conferences" to e.g. "Hack Space Con 2025" --> In May 2026, he spoke at Hack Space Con, a cybersecurity conference held at the [[Kennedy Space Center Visitor Complex]] in Florida.<ref>{{cite web |title=Hack Space Con 2026 |url=https://www.hackspacecon.com/ |access-date=October 22, 2026 |website=Hack Space Con}}</ref>
+
+In 2025 he was interviewed by [[Len Noe]] for the SEC Conferences podcast, recorded at Hack Red Con 2025.<ref name="secconf">{{cite AV media |url=https://www.youtube.com/watch?v=earSLiDqZgY |title=4NU81X {{!}} Offensive Security with a Community Focus |date=November 21, 2025 |publisher=SEC Conferences |others=Len Noe (host) |access-date=October 22, 2026 |via=YouTube}}</ref><!-- ADD WHEN THE EPISODE IS POSTED:
+He has also appeared on ''The Phillip Wylie Show''.<ref>{{cite podcast |host=Wylie, Phillip |title=EPISODE TITLE |series=Phillip Wylie Show |date=DATE |url=URL |access-date=October 22, 2026}}</ref>
+-->
+
+== Community involvement ==
+Vinson was past co-organizer of DC865, the [[DEF CON]] local group in [[Knoxville, Tennessee]], and a co-founder of the Snack Space Con [[Capture the flag (cybersecurity)|capture-the-flag]] competition. He received a Black Badge at Hack Space Con in 2025 and has volunteered at conferences including Hack Space Con, Hack Red Con, and the Red Team Village at DEF CON.<ref name="secconf" />
+
+== Hack Myrtle ==
+Vinson founded Hack Myrtle, a small-format cybersecurity conference in Myrtle Beach, South Carolina. Its 2026 edition is scheduled for December 5, 2026, with a keynote by Louis DeWeaver III.<ref>{{cite web |title=Hack Myrtle |url=https://hackmyrtle.com/ |access-date=October 22, 2026 |website=Hack Myrtle}}</ref>
+
+== References ==
+{{reflist}}[[:Category:American computer security specialists]] [[:Category:Living people]] [[:Category:Year of birth missing (living people)]]

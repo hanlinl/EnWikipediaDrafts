@@ -1,0 +1,83 @@
+{{AI-generated|date=December 2026}}
+{{AfC submission|d|ai|u=Amvresh|ns=118|decliner=Sulfurboy|declinets=20261223105559|ts=20261223060726}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Meta AI to help draft the article structure and format Census data. I verified population data from Census of India 2011.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Amvresh|Amvresh]] ([[User talk:Amvresh|talk]]) 06:07, 23 December 2026 (UTC)}}
+
+----
+{{Short description|Village in Karnataka, India}}
+{{Draft topics|south-asia}}
+{{AfC topic|geo}}
+
+{{Draft article|nomove=yes}}
+{{Use dmy dates|date=June 2026}}
+{{Use Indian English|date=June 2026}}
+{{Infobox settlement
+| name = Lachankera
+| native_name = ಲಾಚನಕೇರಿ
+| native_name_lang = kn
+| type = Village
+| pushpin_map = India Karnataka
+| pushpin_label_position = right
+| pushpin_caption = Location in Karnataka, India
+| coordinates = {{coord|15.272356|76.224152|display=inline,title}}
+| subdivision_type = Country
+| subdivision_name = {{flag|India}}
+| subdivision_type1 = [[States and territories of India|State]]
+| subdivision_name1 = [[Karnataka]]
+| subdivision_type2 = [[List of districts of India|District]]
+| subdivision_name2 = [[Koppal district|Koppal]]
+| subdivision_type3 = [[Taluks of Karnataka|Taluk]]
+| subdivision_name3 = [[Koppal]]
+| government_type = [[Panchayati raj (India)|Panchayat raj]]
+| governing_body = Gram panchayat
+| unit_pref = Metric
+| area_total_km2 = 21.11
+| population_total = 3282
+| population_as_of = 2011
+| demographics_type1 = Languages
+| demographics1_title1 = Official
+| demographics1_info1 = [[Kannada]]
+| time_zone1 = [[Indian Standard Time|IST]]
+| utc_offset1 = +5:30
+| postal_code_type = [[Postal Index Number|PIN]]
+| postal_code = 583228
+| registration_plate = KA-37
+| website = {{URL|https://karnataka.gov.in}}
+| iso_code = [[ISO 3166-2:IN|IN-KA]]
+}}
+
+'''Lachankera''' is a village in [[Koppal]] taluk of [[Koppal district]] in the Indian state of [[Karnataka]].<ref name="PCA">{{cite web |title=Population Search - Primary Census Abstract Indicators, Census of India 2011 |url=https://censusindia.gov.in/census.website/data/data-visualizations/PopulationSearch_PCA_Indicators |publisher=[[Office of the Registrar General and Census Commissioner, India]] |access-date=23 December 2026}}</ref> It is governed by a [[Gram panchayat]] under the [[Panchayati raj (India)|Panchayat raj]] system. Its Census village code is 601784.
+
+== Geography ==
+Lachankera is located in [[Koppal]] taluk of [[Koppal district]], [[Karnataka]], at {{coord|15.272356|76.224152|display=inline}}. The village covers a total geographical area of 2,111.30 hectares (21.11 km²). It is located about 15 km from [[Koppal]].
+
+== Demographics ==
+As per the [[2011 Census of India]], Lachankera had a total population of 3,282, comprising 1,675 males and 1,607 females, living in 574 households.<ref name="PCA" /> The sex ratio was 959 females per 1,000 males. The literacy rate was 68.94%.
+
+== Administration ==
+Lachankera is governed by Kunikeri [[Gram panchayat]], which covers 3 villages - Koppal (Rural), Kunikera and Lachankera. The village falls under [[Koppal]] taluk and [[Koppal district]] administration. It falls under Koppal Assembly Constituency and Koppal Parliamentary Constituency.
+
+== Language ==
+[[Kannada]] is the official language and the most widely spoken language in Lachankera.
+
+== Economy ==
+The economy of Lachankera is primarily agrarian, as is typical of rural villages in [[Koppal district]]. Agriculture and agricultural labour are the main sources of livelihood for most working residents.
+
+== Transport ==
+Lachankera is connected by road to [[Koppal]] and neighbouring villages. The nearest major town and transport hub is [[Koppal]].
+
+== See also ==
+* [[Koppal district]]
+* [[Koppal]]
+* [[Muslapur]]
+* [[List of villages in Koppal district]]
+
+== References ==
+{{reflist}}
+* {{cite book |title=District Census Handbook, Koppal, Part XII-B - Village and Town Wise Primary Census Abstract (PCA) |series=Census of India 2011, Karnataka, Series-30 |publisher=Directorate of Census Operations, Karnataka |year=2014 |url=https://censusindia.gov.in/census.website/data/handbooks |access-date=23 December 2026}}
+
+{{Koppal district}}
+{{Karnataka}}
+
+[[:Category:Villages in Koppal district]]
+[[:Category:Koppal taluk]]

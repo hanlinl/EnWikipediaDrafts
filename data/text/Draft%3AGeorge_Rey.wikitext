@@ -1,0 +1,85 @@
+{{AI-generated|date=December 2026}}
+{{AfC submission|d|ai|u=~2026-64931-92|ns=118|decliner=Sulfurboy|declinets=20261211001050|ts=20261211000510}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Greygoooo|ns=118|decliner=SK2242|declinets=20261210131451|small=yes|ts=20261210121304}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow AI usage such as you disclosed and is present in this draft. Please see [[WP:NOLLM]] . This draft will need to be fully re-written, not merely re-phrased, using your own words and citing sources that you check before it should be submitted again. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 00:10, 11 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiI have of course used modern tooling to prepare this text. however, i remain personally responsible for all the content presented here.
+
+General Prompt used: """
+Please check this starter text against what you can find about me in the University libraries, conference announcements, and other public sources; select key relevant facts about me out of my official portfolio at  https:://rey.wiki/george/portfolio ; Then format it to match the page of https://en.wikipedia.org/wiki/Owen_Sansom ; in particular, use the "Person: Scientist" template ; 
+When happy, use our `third-opinion` tool to send to Codex, Kimi and Qwen to review; ask reviewers to check for factual correctness, readability;  
+Once all doubt is resolved, use my browser to prepare it for submission. Then await my final approval and I will submit it. 
+"""
+
+Note that some non-open-source tooling has been used, including my own private computing stack for qwen4.0 and Kimi 3.1</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-64931-92|~2026-64931-92]] ([[User talk:~2026-64931-92|talk]]) 00:05, 11 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I have used a custom, self-made AI tool.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Greygoooo|Greygoooo]] ([[User talk:Greygoooo|talk]]) 12:13, 10 December 2026 (UTC)}}
+
+----
+{{Short description|Engineer and ultrasound researcher}}
+{{Draft topics|biography|computing|physics}}
+{{AfC topic|blp}}
+
+<!-- Conflict of interest: this draft is written by its subject. See User:Greygoooo. -->
+{{EngvarB|date=December 2026}}
+{{Use dmy dates|date=December 2026}}
+{{Infobox scientist
+| name              = George Rey
+| birth_name        =
+| image             = <!--(as myimage.jpg, no 'File:')-->
+| alt               =
+| caption           =
+| birth_date        =
+| birth_place       =
+| other_names       = Jerzy Dziewierz
+| fields            = {{Plainlist|
+* [[Ultrasound|Ultrasonics]]
+* [[Nondestructive testing|Non-destructive testing]]
+* [[Embedded system]]s}}
+| workplaces        = {{Plainlist|
+* [[University of Strathclyde]]
+* [[Leap Motion|Ultraleap]]
+* [[Luko]]
+* STL-Tech}}
+| education         = {{Plainlist|
+* [[AGH University of Kraków]] (MEng)
+* [[University of Strathclyde]] (PhD)}}
+| thesis_title      = 2D ultrasonic phased arrays for quantitative characterisation of complex defects
+| thesis_url        = https://pureportal.strath.ac.uk/en/studentTheses/2d-ultrasonic-phased-arrays-for-quantitative-characterisation-of--2/
+| thesis_year       = 2015
+| doctoral_advisor  = Anthony Gachagan
+| doctoral_students = Alexandru Moldovan<ref name="Moldovan" />
+| known_for         = Design of two-dimensional [[Phased array ultrasonics|ultrasonic phased arrays]]; fast refracted-ray imaging algorithms
+| awards            =
+| website           = {{URL|www.rey.wiki/george}}
+}}
+'''George Rey''' (published until 2020 as '''Jerzy Dziewierz''') is an engineer and researcher who works in [[Ultrasound|ultrasonics]], [[nondestructive testing|non-destructive testing]] (NDT) and embedded systems. He is known for his work at the [[University of Strathclyde]] on the design of two-dimensional [[Phased array ultrasonics|ultrasonic phased arrays]] and on computationally efficient imaging through refracting interfaces.<ref name="Thesis" /><ref name="Snell" />
+
+==Education==
+Rey obtained an MEng in Automatics and Metrology from the AGH University of Science and Technology (now [[AGH University of Kraków]]) in 2007.<ref name="CV">{{Cite web |url=https://www.rey.wiki/george/cv/ |title=Curriculum Vitae: Dr George Rey |website=rey.wiki |access-date=10 December 2026}}</ref> He then moved to the [[University of Strathclyde]] in Glasgow, where he was awarded a PhD in Electronic and Electrical Engineering in July 2015 for the thesis ''2D ultrasonic phased arrays for quantitative characterisation of complex defects''.<ref name="Thesis">{{Cite thesis |last=Dziewierz |first=Jerzy |title=2D ultrasonic phased arrays for quantitative characterisation of complex defects |type=PhD |publisher=University of Strathclyde |year=2015 |url=https://pureportal.strath.ac.uk/en/studentTheses/2d-ultrasonic-phased-arrays-for-quantitative-characterisation-of--2/}}</ref>
+
+==Career==
+From 2010 to 2018 Rey worked at the Centre for Ultrasonic Engineering of the University of Strathclyde, first as a research assistant and then as a research associate.<ref name="CV" /> From October 2015 to March 2017 he was principal investigator of the internally funded project ''A new paradigm for ultrasonic non-destructive inspection method'' (short title DopplerTFM), which studied the fusion of micro-[[Doppler effect|Doppler]] techniques with conventional ultrasonic NDT.<ref name="DopplerTFM">{{Cite web |url=https://pureportal.strath.ac.uk/en/projects/a-new-paradigm-for-ultrasonic-non-destructive-inspection-method/ |title=A new paradigm for ultrasonic non-destructive inspection method |publisher=University of Strathclyde |access-date=10 December 2026}}</ref>
+
+He was also one of the two supervisors, with Anthony Gachagan, of the doctoral thesis of Alexandru Moldovan on a phased ultrasonic array for intravascular [[sonoporation]], awarded in 2021.<ref name="Moldovan">{{Cite thesis |last=Moldovan |first=Alexandru |title=Development of a 1D phased ultrasonic array for intravascular sonoporation |type=PhD |publisher=University of Strathclyde |year=2021 |url=https://pureportal.strath.ac.uk/en/studentTheses/development-of-a-1d-phased-ultrasonic-array-for-intravascular-son/}}</ref>
+
+In 2018 he joined Ultrahaptics in Bristol (renamed [[Leap Motion|Ultraleap]] in 2019) as a senior scientist, where he worked on signal processing for ultrasonic [[Haptic technology|mid-air haptics]].<ref name="CV" /> While there he wrote HandyBeam, a software package for the simulation of ultrasonic beam propagation from transducer arrays, which the company released as open-source software in 2019.<ref name="HandyBeam">{{Cite web |url=https://github.com/ultraleap/HandyBeam |title=HandyBeam |publisher=Ultraleap |website=GitHub |access-date=10 December 2026}}</ref> From 2020 to 2021 he was lead engineer at the insurance company [[Luko]], and from 2021 to 2026 he worked at the technology consultancy STL-Tech in Bristol.<ref name="CV" />
+
+He has used the name George Rey professionally since 2020; his earlier research is published under the name Jerzy Dziewierz.<ref name="CV" />
+
+==Research==
+===Two-dimensional ultrasonic arrays===
+Rey's doctoral work, supervised by Anthony Gachagan, concerned the design of two-dimensional ultrasonic phased arrays for the inspection of components that contain defects of complex shape.<ref name="Thesis" /> He proposed a 2D array made of hexagonal elements on a [[Piezoelectricity|piezoelectric]] ceramic composite cut into triangular pillars, and built a 3&nbsp;MHz prototype.<ref name="Hexagonal">{{Cite conference |last1=Dziewierz |first1=J. |last2=Ramadas |first2=S. N. |last3=Gachagan |first3=A. |last4=O'Leary |first4=R. L. |last5=Hayward |first5=G. |title=A 2D ultrasonic array design incorporating hexagonal-shaped elements and triangular-cut piezocomposite substructure for NDE applications |book-title=2009 IEEE International Ultrasonics Symposium |pages=422–425 |year=2009 |doi=10.1109/ULTSYM.2009.5441447}}</ref> He is a co-author of a study that applied [[conformal map]] theory to the layout of 2D arrays for NDT imaging,<ref name="Conformal">{{Cite journal |last1=Ramadas |first1=S. N. |last2=Jackson |first2=J. C. |last3=Dziewierz |first3=J. |last4=O'Leary |first4=R. |last5=Gachagan |first5=A. |title=Application of conformal map theory for design of 2-D ultrasonic array structure for NDT imaging application: a feasibility study |journal=IEEE Transactions on Ultrasonics, Ferroelectrics, and Frequency Control |volume=61 |issue=3 |pages=496–504 |year=2014 |doi=10.1109/TUFFC.2014.2933}}</ref> and he described a method to design sparse 2D arrays with the help of an efficient implementation of refracted-ray total focusing method imaging.<ref name="Sparse">{{Cite conference |last1=Dziewierz |first1=J. |last2=Lardner |first2=T. |last3=Gachagan |first3=A. |title=A design methodology for 2D sparse NDE arrays using an efficient implementation of refracted-ray TFM |book-title=2013 IEEE International Ultrasonics Symposium |pages=136–138 |year=2013 |doi=10.1109/ULTSYM.2013.0035}}</ref>
+
+===Imaging through refracting interfaces===
+Ultrasonic imaging of a component through a coupling medium needs the refracted ray path for each combination of array element and image point, which is found from [[Snell's law]]. In 2013 Rey and Anthony Gachagan published a computationally efficient solution of this problem, intended for implementation on [[General-purpose computing on graphics processing units|graphics processing units]].<ref name="Snell">{{Cite journal |last1=Dziewierz |first1=J. |last2=Gachagan |first2=A. |title=Correspondence: Computationally efficient solution of Snell's law of refraction |journal=IEEE Transactions on Ultrasonics, Ferroelectrics, and Frequency Control |volume=60 |issue=6 |pages=1256–1259 |year=2013 |doi=10.1109/TUFFC.2013.2689}}</ref> The paper is the reference for the chapter on three-dimensional time delay laws in Lester W. Schmerr's textbook ''Fundamentals of Ultrasonic Phased Arrays'',<ref name="Schmerr">{{Cite book |last=Schmerr |first=Lester W. |chapter=Time Delay Laws (3-D) |title=Fundamentals of Ultrasonic Phased Arrays |series=Solid Mechanics and Its Applications |publisher=Springer |year=2015 |pages=169–177 |doi=10.1007/978-3-319-07272-2_8 |isbn=978-3-319-07271-5}}</ref> and a 2024 study of [[acoustic tweezers]] for layered media took from it the formulation of the point at which a ray crosses a planar interface.<ref name="Pham">{{Cite journal |last1=Pham |first1=Huy Q. |last2=Nguyen |first2=Nhung |last3=Tran |first3=Quang |last4=Le |first4=Trung B. |last5=Le |first5=Trung Q. |title=Efficient Snell's law solution for generating robust acoustic tweezers in dual-layered media |journal=Frontiers in Acoustics |volume=2 |article-number=1485372 |year=2024 |doi=10.3389/facou.2024.1485372 |doi-access=free}}</ref>
+
+===Process analytics for pharmaceutical crystallisation===
+At Strathclyde Rey also contributed to work on in-line measurement for continuous pharmaceutical manufacturing. He is a co-author of studies on image-based early detection of fouling in [[crystallization|crystallisation]] processes<ref name="Fouling">{{Cite journal |last1=Tachtatzis |first1=C. |last2=Sheridan |first2=R. |last3=Michie |first3=C. |last4=Atkinson |first4=R. C. |last5=Cleary |first5=A. |last6=Dziewierz |first6=J. |last7=Andonovic |first7=I. |last8=Briggs |first8=N. E. B. |display-authors=6 |title=Image-based monitoring for early detection of fouling in crystallisation processes |journal=Chemical Engineering Science |volume=133 |pages=82–90 |year=2015 |doi=10.1016/j.ces.2015.01.038}}</ref> and on the combination of in situ imaging with chord length distribution measurements to estimate particle size and shape.<ref name="CLD">{{Cite journal |last1=Agimelen |first1=O. S. |last2=Jawor-Baczynska |first2=A. |last3=McGinty |first3=J. |last4=Dziewierz |first4=J. |last5=Tachtatzis |first5=C. |last6=Cleary |first6=A. |last7=Haley |first7=I. |last8=Michie |first8=C. |display-authors=6 |title=Integration of in situ imaging and chord length distribution measurements for estimation of particle size and shape |journal=Chemical Engineering Science |volume=144 |pages=87–100 |year=2016 |doi=10.1016/j.ces.2016.01.007}}</ref>
+
+==References==
+{{Reflist}}
+
+==External links==
+* {{Official website|https://www.rey.wiki/george/}}

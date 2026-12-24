@@ -1,0 +1,121 @@
+{{AfC submission|d|ai|u=JoaoKoepke|ns=118|decliner=CNMall41|declinets=20261020202451|ts=20261020133408}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=The amount of run on sentences is clearly coming from AI. Please rewrite this in Wiki-voice, taking into considering the length of each statement being made. [[User:CNMall41|CNMall41]] ([[User talk:CNMall41|talk]]) 20:24, 20 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://claude.ai/artifact/GaaokeXTkHCXJVWy4Hx5sP?sk=vaSyfVIBhH5SsFzdfn3rUA#d0663b38-7eb0.mwbrs8sebt6.4327</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:JoaoKoepke|JoaoKoepke]] ([[User talk:JoaoKoepke|talk]]) 13:34, 20 October 2026 (UTC)}}
+
+----
+
+{{Short description|Chilean hotel company operating lodges in South America}}
+{{Draft topics|south-america}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name             = Awasi
+| type             = Private
+| industry         = [[Hospitality industry|Hospitality]]
+| founded          = {{start date|2007}}
+| founder          = Matías de Cristóbal
+| owner            = Grupo Faro Verde
+| hq_location_city = [[Santiago]], Chile<ref name="hospitalitynet" />
+| area_served      = [[Chile]], [[Argentina]], [[Brazil]]
+| key_people       = Nicolás Peluffo ([[Chief executive officer|CEO]])
+| num_locations    = 5 lodges (2026)
+| website          = {{URL|awasi.com}}
+}}
+'''Awasi''' is a [[Chile]]an hospitality company, headquartered in [[Santiago]], that operates five small lodges in Chile, [[Argentina]] and [[Brazil]].<ref name="neofeed-2026" /><ref name="natgeo-2026" /> Founded in 2007 with the opening of Awasi Atacama in [[San Pedro de Atacama]], it built lodges near [[Torres del Paine National Park]] (2013) and [[Iguazu Falls]] (2018), and acquired existing hotels in [[Santa Catarina (state)|Santa Catarina]], Brazil, in 2024 and in [[Mendoza Province|Mendoza]], Argentina, in 2025.<ref name="lanacion-iguazu" /><ref name="neofeed-2026" /><ref name="drift-2025" /> Each room is assigned its own guide and four-wheel-drive vehicle, and excursions are planned individually rather than on a fixed schedule.<ref name="natgeo-2026" /><ref name="lanacion-iguazu" /> All five lodges hold [[Michelin Guide|Michelin Keys]], with Awasi Patagonia holding three.<ref name="michelin-patagonia" />
+
+== History ==
+The name ''Awasi'' derives from the [[Quechuan languages|Quechua]] word ''wasi'', meaning "house".<ref name="natgeo-2026" /> The company was founded by Matías de Cristóbal, an Argentine former banker.<ref name="natgeo-2026" /> Its first lodge, Awasi Atacama, opened in 2007 as one of the first high-end hotels in the area,<ref name="cnt-atacama" /> followed by Awasi Patagonia in November 2013 and Awasi Iguazú in 2018, the company's first property in Argentina.<ref name="lanacion-iguazu" /><ref name="cnt-patagonia" /><ref name="cnt-patagonia-2013" /><ref name="bloomberg-2018" /> Since 2024, Awasi has been owned by the Argentine group Grupo Faro Verde.<ref name="lanacion-iguazu" /> <!-- A La Nación cita a compra de Awasi Iguazú pela Faro Verde; idealmente acrescentar fonte que diga que a Faro Verde é dona do grupo -->
+
+At the end of 2024 Awasi acquired Ponta dos Ganchos, a resort that opened in 2002 in [[Governador Celso Ramos]], Santa Catarina, and had been a Relais & Châteaux member from 2005 to 2014, and renamed it Awasi Santa Catarina.<ref name="neofeed-2026" /><ref name="cnt-santacatarina" /><ref name="drift-2025" /> In 2025 it took over Cavas Wine Lodge in [[Luján de Cuyo]], Mendoza, which had opened in 2005 as one of the first hotels built within a winery, and renamed it Awasi Mendoza.<ref name="lanacion-mendoza" /><ref name="drift-2025" /> Both properties adopted Awasi's fully hosted model, which includes meals, beverages and private guided excursions.<ref name="drift-2025" /><ref name="lanacion-mendoza" />
+
+In 2025–2026 the company invested about R$20 million (US$4 million) in Awasi Santa Catarina, moving the pool to the cliff edge and adding a spa, gym, boats and a larger guiding team,<ref name="cnt-santacatarina" /> and renewed vehicles and facilities at its other lodges.<ref name="neofeed-2026" /><ref name="ltm-2026" />
+
+== Properties ==
+{| class="wikitable sortable"
+! Lodge !! Location !! Country !! Opened !! Units !! Michelin Keys
+|-
+| Awasi Atacama || [[San Pedro de Atacama]] || Chile || 2007 || 12 || 2<ref name="michelin-atacama" />
+|-
+| Awasi Patagonia || [[Torres del Paine National Park|Torres del Paine]] || Chile || 2013 || 16 || 3<ref name="michelin-patagonia" />
+|-
+| Awasi Iguazú || [[Puerto Iguazú]], [[Misiones Province|Misiones]] || Argentina || 2018 || 14 || 2<ref name="michelin-iguazu" /><ref name="losandes" />
+|-
+| Awasi Santa Catarina || [[Governador Celso Ramos]] || Brazil || 2002; Awasi since 2024 || 25 || 2<ref name="michelin-sc" />
+|-
+| Awasi Mendoza || [[Luján de Cuyo]], [[Mendoza Province|Mendoza]] || Argentina || 2005; Awasi since 2025 || 17 || 2<ref name="michelin-mendoza" />
+|}
+
+Awasi Atacama has 12 rooms built of stone, adobe and thatch in San Pedro de Atacama, a town at about 2,400 m at the foot of the [[Licancabur]] volcano; its architect worked with a local historian to model the rounded buildings on nearby pre-Inca ruins.<ref name="michelin-atacama" /><ref name="times-2026" /><ref name="cnt-atacama" />
+
+Awasi Patagonia, designed by Chilean architect Felipe Assadi, consists of 16 villas and a main lodge built of native [[Nothofagus pumilio|lenga]] wood on a private conservation area northeast of Torres del Paine National Park, on a hillside above [[Lake Sarmiento]] facing the Torres del Paine peaks.<ref name="dezeen-2015" /><ref name="cnt-patagonia" /> <!-- CONFIRMAR: fonte publicada para 16 villas (as fontes citadas falam em 12) -->
+
+Awasi Iguazú has 14 villas on stilts, each with a private pool, set on a slope above the [[Iguazu River|Iguazú River]] in a private [[Atlantic Forest]] reserve about 20 minutes from the falls. The lodge was designed by Argentine designer Eugenia Chorén with the Awasi team, using local stone and wood and decoration by nearby [[Guaraní people|Guaraní]] communities.<ref name="natgeo-2026" /><ref name="lanacion-iguazu" /><ref name="cnt-iguazu" />
+
+Awasi Santa Catarina occupies a peninsula on the Emerald Coast, about 45 km from [[Florianópolis]], with 25 standalone villas.<ref name="neofeed-2026" /><ref name="drift-2025" /><ref name="cnt-santacatarina" /> 
+
+Awasi Mendoza has 17 villas on a vineyard estate in the Agrelo wine district, at the foot of the [[Andes]].<ref name="drift-2025" /><ref name="lanacion-mendoza" />
+
+== Operations ==
+Awasi assigns each room a private guide and a four-wheel-drive vehicle, so guests set their own itineraries instead of joining group excursions.<ref name="times-2026" /><ref name="natgeo-2026" /><ref name="lanacion-iguazu" /> All five lodges are members of [[Relais & Châteaux]].<ref name="lanacion-iguazu" /><ref name="lanacion-mendoza" /> Awasi Santa Catarina, Awasi Iguazú and Awasi Mendoza offer guests the choice between a fully hosted stay and a bed-and-breakfast rate.<ref name="cnt-santacatarina" /><ref name="lanacion-mendoza" /> <!-- CONFIRMAR: fonte publicada para a tarifa B&B em Iguazú -->
+
+== Conservation and community ==
+Awasi Iguazú and Awasi Patagonia together protect about 340 hectares of native forest, and the company describes its operations as carbon neutral. Awasi Patagonia runs on a combination of solar and diesel power, reuses wastewater for irrigation, and leases part of the surrounding ranch to move livestock off the land and restore wildlife habitat.<ref name="lanacion-iguazu" /><ref name="natgeo-2026" /><ref name="cnt-patagonia" /> In Misiones, the Iguazú lodge runs workshops with a local [[Guaraní people|Guaraní]] community and sells its crafts to guests; in Patagonia, guides run nature and outdoor-skills workshops in rural schools.<ref name="awasi-story" /> Awasi Santa Catarina keeps hives of native [[Stingless bee|stingless bees]], grows its own leafy greens and uses no pesticides on the property.<ref name="cnt-santacatarina" />
+
+== Recognition ==
+* [[Michelin Guide]] (2026 edition): three Keys for Awasi Patagonia and two Keys for each of the other four lodges; Awasi Santa Catarina rose from one Key to two in 2026. The guide lists Awasi Patagonia as one of two Three-Key hotels in Torres del Paine.<ref name="michelin-3keys" /><ref name="michelin-patagonia" /><ref name="michelin-atacama" /><ref name="michelin-iguazu" /><ref name="michelin-sc" /><ref name="michelin-mendoza" />
+* ''[[Condé Nast Traveler]]'': Readers' Choice Awards (2017) and Gold List (2019) for Awasi Atacama.<ref name="cnt-atacama" />
+* ''[[Condé Nast Traveller]]'' Triple Crown (2026), awarded to hotels on its Hot List, Gold List and Readers' Choice Awards: Awasi Patagonia and Awasi Mendoza.<ref name="cnt-triplecrown" />
+* ''[[Travel + Leisure]]'' World's Best Awards (2026): Awasi Atacama, Awasi Iguazú and Awasi Santa Catarina among the World's 100 Best Hotels; all five lodges among the Best Resorts in South America.<ref name="tl-top100" /><ref name="tl-southamerica" />
+* ''Travel + Leisure'' Most Luxurious New Hotels in the World (2025): Awasi Santa Catarina.<ref name="tl-newhotels" />
+* ''Travel + Leisure'' It List: Awasi Iguazú (2019) and Awasi Santa Catarina (2026). <!-- CONFIRMAR: link do artigo original da It List (o link enviado é da lista Most Luxurious New Hotels, já citada acima) -->
+* ''[[The Daily Telegraph|The Telegraph]]'' World's 50 Greatest Hotels (2024): Awasi Patagonia.<ref name="telegraph-2024" />
+* [[La Liste]] Top 1000 Hotels (2026): Awasi Patagonia, with a score of 99.<ref name="laliste" />
+
+== See also ==
+* [[Tourism in Chile]]
+* [[Tourism in Argentina]]
+* [[Tourism in Brazil]]
+
+== References ==
+{{reflist|refs=
+<ref name="neofeed-2026">{{cite news |last=Fernandes |first=Vitória |title=Silêncio, tempo e nenhuma decisão a tomar: a nova fase do Ponta dos Ganchos |url=https://neofeed.com.br/finde/silencio-tempo-e-nenhuma-decisao-a-tomar-a-nova-fase-do-ponta-dos-ganchos/en/ |work=NeoFeed |date=2026-03-07 |language=pt |access-date=2026-10-09}}</ref>
+<ref name="natgeo-2026">{{cite magazine |last=Chheda |first=Tanvi |title=What It's Like to Sleep in a Rainforest Retreat in Argentina's Iguazú Falls |url=https://www.nationalgeographic.com/travel/article/where-to-stay-awasi-iguazu-falls |magazine=National Geographic |date=2026-08-28 |access-date=2026-10-09}}</ref>
+<ref name="drift-2025">{{cite magazine |title=Awasi Santa Catarina in Brazil and Awasi Mendoza in Argentina |url=https://drifttravel.com/awasi-santa-catarina-in-brazil-and-awasi-mendoza-in-argentina/ |magazine=DRIFT Travel Magazine |date=2025-08-14 |access-date=2026-10-09}}</ref>
+<ref name="lanacion-mendoza">{{cite news |last=Colangelo |first=Cintia |title=El primer hotel boutique de lujo entre viñedos renace como eslabón de una prestigiosa cadena |url=https://www.lanacion.com.ar/revista-lugares/el-primer-hotel-boutique-de-lujo-entre-vinedos-renace-como-eslabon-de-una-prestigiosa-cadena-nid27122025/ |work=La Nación |date=2025-12-27 |language=es |access-date=2026-10-09}}</ref>
+<ref name="lanacion-iguazu">{{cite news |last=Gechter |first=Constanza |title=En plena selva, 14 villas exclusivas con pileta privada y estadía a medida |url=https://www.lanacion.com.ar/revista-lugares/en-plena-selva-14-villas-exclusivas-con-pileta-privada-y-estadia-a-medida-nid02072025/ |work=La Nación |date=2025-07-02 |language=es |access-date=2026-10-09}}</ref>
+<ref name="ltm-2026">{{cite web |title=Awasi Enters a New Chapter of Thoughtful Evolution |url=https://www.luxurytravelmagazine.com/news-articles/awasi-enters-a-new-chapter-of-thoughtful-evolution |website=Luxury Travel Magazine |date=2026-02-05 |access-date=2026-10-09}}</ref>
+<ref name="times-2026">{{cite news |last=Wood |first=Levison |author-link=Levison Wood |title=Levison Wood: Why Chile's Atacama Desert surprised me |url=https://www.thetimes.com/travel/destinations/south-america-travel/chile/chile-atacama-awasi-hotel-bcbcg8mdj |work=The Times |date=2026-03-25 |access-date=2026-10-09}}</ref>
+<ref name="cnt-atacama">{{cite magazine |last=Moss |first=Chris |title=Awasi Atacama |url=https://www.cntraveler.com/hotels/chile/san-pedro-de-atacama/awasi |magazine=Condé Nast Traveler |access-date=2026-10-09}}</ref>
+<ref name="cnt-patagonia-2013">{{cite magazine |last=Moss |first=Chris |title=Awasi, Patagonia |url=https://www.cntraveller.com/gallery/awasi-lodge-patagonia |magazine=Condé Nast Traveller |date=2013-10-29 |access-date=2026-10-09}}</ref>
+<ref name="cnt-patagonia">{{cite magazine |last=Ditaranto |first=Jamie |title=Awasi Patagonia, Chile |url=https://www.cntraveller.com/hotels/torres-del-paine-national-park/awasi-patagonia |magazine=Condé Nast Traveller |year=2026 |access-date=2026-10-09}}</ref>
+<ref name="cnt-iguazu">{{cite magazine |last=Laing |first=Tom |title=Awasi Iguazú |url=https://www.cntraveler.com/hotels/puerto-iguazu/awasi-iguazu |magazine=Condé Nast Traveler |year=2018 |access-date=2026-10-09}}</ref>
+<ref name="cnt-santacatarina">{{cite magazine |last=Ditaranto |first=Jamie |title=Awasi Santa Catarina |url=https://www.cntraveler.com/hotels/governador-celso-ramos/awasi-santa-catarina |magazine=Condé Nast Traveler |access-date=2026-10-09}}</ref>
+<ref name="bloomberg-2018">{{cite news |title=Awasi Iguazú Review: Luxury Adventure Beyond the Falls |url=https://www.bloomberg.com/news/articles/2018-05-04/awasi-iguazu-review-luxury-adventure-beyond-the-falls |work=Bloomberg |date=2018-05-04 |access-date=2026-10-09}}</ref>
+<ref name="michelin-patagonia">{{cite web |title=Awasi Patagonia |url=https://guide.michelin.com/mx/es/hotels-stays/torres-del-paine-national-park/awasi-patagonia-7055 |website=Michelin Guide |access-date=2026-10-09}}</ref>
+<ref name="michelin-atacama">{{cite web |title=Awasi Atacama |url=https://guide.michelin.com/lv/en/hotels-stays/san-pedro-de-atacama/awasi-atacama-388 |website=Michelin Guide |access-date=2026-10-09}}</ref>
+<ref name="michelin-iguazu">{{cite web |title=Awasi Iguazu |url=https://guide.michelin.com/hu/en/hotels-stays/iguazu/awasi-iguazu-14958 |website=Michelin Guide |access-date=2026-10-09}}</ref>
+<ref name="michelin-sc">{{cite web |title=Awasi Santa Catarina |url=https://guide.michelin.com/gb/en/hotels-stays/santa-catarina/awasi-santa-catarina-6305 |website=Michelin Guide |access-date=2026-10-09}}</ref>
+<ref name="michelin-mendoza">{{cite web |title=Awasi Mendoza |url=https://guide.michelin.com/br/pt_BR/hotels-stays/mendoza/awasi-mendoza-7448 |website=Michelin Guide |access-date=2026-10-09}}</ref>
+<ref name="losandes">{{cite news |title=Guía Michelin premió 15 hoteles de Argentina y 6 son de Mendoza |url=https://www.losandes.com.ar/economia/guia-michelin-premio-15-hoteles-argentina-y-6-son-mendoza-cuales-obtuvieron-llaves-michelin-n5965857 |work=Los Andes |date=2025-10-09 |language=es |access-date=2026-10-09}}</ref>
+<ref name="michelin-3keys">{{cite web |title=Every Three-Key Hotel in the World: A Guide to the Best of the Best |url=https://guide.michelin.com/us/en/article/travel/every-three-michelin-key-hotel-best-world |website=Michelin Guide |date=2026-10-01 |access-date=2026-10-09}}</ref>
+<ref name="cnt-triplecrown">{{cite magazine |title=Condé Nast Traveller Triple Crown Awards: Central and South America |url=https://www.cntraveller.com/triple-crown-central-south-america |magazine=Condé Nast Traveller |date=2026-06-02 |access-date=2026-10-09}}</ref> <!-- VERIFICAR -->
+<ref name="tl-top100">{{cite magazine |title=Readers' Choice: World's 100 Best Hotels of 2026 |url=https://www.travelandleisure.com/worlds-best-awards-top-100-hotels-in-the-world-11952519 |magazine=Travel + Leisure |date=2026-07-07 |access-date=2026-10-09}}</ref> <!-- VERIFICAR -->
+<ref name="tl-southamerica">{{cite magazine |title=Readers' Choice: Best Resorts in South America |url=https://www.travelandleisure.com/worlds-best-awards-south-america-resorts-11952485 |magazine=Travel + Leisure |date=2026-07-07 |access-date=2026-10-09}}</ref> <!-- VERIFICAR -->
+<ref name="tl-newhotels">{{cite magazine |title=The Most Luxurious New Hotels in the World |url=https://www.travelandleisure.com/most-luxurious-new-hotels-of-2025-11914452 |magazine=Travel + Leisure |access-date=2026-10-09}}</ref> <!-- VERIFICAR -->
+<ref name="telegraph-2024">{{cite news |title=The world's 50 greatest hotels, ranked and rated by our experts |url=https://www.telegraph.co.uk/travel/hotels/best-hotels-in-world-telegraph-awards/ |work=The Telegraph |date=2024-09-05 |access-date=2026-10-09}}</ref> <!-- VERIFICAR -->
+<ref name="laliste">{{cite web |title=Top 1000 Hotels |url=https://www.laliste.com/lists/top-1000-hotels |website=La Liste |year=2026 |access-date=2026-10-09}}</ref> <!-- VERIFICAR -->
+<ref name="dezeen-2015">{{cite web |last=Mairs |first=Jessica |title=Timber cabins provide guest suites for Patagonia's remote Awasi Hotel |url=https://www.dezeen.com/2015/11/27/awasi-hotel-felipe-assadi-architects-cabins-beech-wood-torres-del-paine-national-park-patagonia-chile-south-america/ |website=Dezeen |date=2015-11-27 |access-date=2026-10-09}}</ref>
+<ref name="hospitalitynet">{{cite web |title=Awasi Group |url=https://www.hospitalitynet.org/organization/17024723/awasi-group |website=Hospitality Net |access-date=2026-10-09}}</ref>
+<ref name="awasi-story">{{cite web |title=Our story |url=https://awasi.com/our-story/ |website=Awasi |access-date=2026-10-09}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://awasi.com}}
+
+[[:Category:Hotel chains]]
+[[:Category:Hotels in Chile]]
+[[:Category:Hotels in Argentina]]
+[[:Category:Hotels in Brazil]]
+[[:Category:Hotels established in 2007]]

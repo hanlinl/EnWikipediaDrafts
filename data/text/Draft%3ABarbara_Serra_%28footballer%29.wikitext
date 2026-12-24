@@ -1,0 +1,69 @@
+{{Short description|Luxembourgish-Portuguese footballer}}
+{{Draft topics|women|sports}}
+{{AfC topic|blp}}
+{{AfC submission|||ts=20261207120025|u=Bakanovsky|ns=118}}
+{{AfC submission|d|athlete|u=Bakanovsky|ns=118|decliner=Hurricane Wind and Fire|declinets=20261206161032|reason2=npov|ts=20261206104321}} <!-- Do not remove this line! -->
+{{AfC submission|d|athlete|u=Bakanovsky|ns=118|decliner=Quinntropy|declinets=20261107195056|small=yes|ts=20261103131405}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Reference 1 does not seem to make a mention of the subject, although I may be missing something. Reference 3 leads to a 404 error page, please check the URL. References 4 and 5 do not provide [[WP:SIGCOV|significant coverage]].
+
+"She made an immediate impact" is not a neutral, encyclopedic description of what she did. We can simply put "She scored three goals in her first five league appearances for the German side." "featuring for the national team in competitions such as the UEFA Women's Euro qualifiers" suggests played a critical role, but the source says she only played seven minutes in one match. Ensure we are giving [[WP:DUE|due weight]]. Cover all aspects of the subject, even those that are neutral or unfavorable towards the subject. 🌀[[User:Hurricane Wind and Fire|Hurricane Wind and Fire]], [[User:Hurricane Wind and Fire/draft|why'd you decline my draft?]] [[User talk:Hurricane Wind and Fire|(talk,]] [[Special:Contribs/Hurricane Wind and Fire|contribs)]]🔥 16:10, 6 December 2026 (UTC)}}
+
+{{AfC comment|1=No functioning sources. &bull;&nbsp;[[user:quinntropy|<b style="color:#065">Quinn</b>]]&nbsp;([[user talk:quinntropy|<span style="color:#000">talk</span>]]) 19:50, 7 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI assistant to help format the Wikipedia code, structure the Infobox football biography, and correct the English translation based on official sports databases like Soccerdonna and UEFA."</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Bakanovsky|Bakanovsky]] ([[User talk:Bakanovsky|talk]]) 13:14, 3 November 2026 (UTC)}}
+
+----
+
+
+{{Infobox football biography
+| name            = Barbara Serra
+| image           = BarbaraSerra(Footballer).jpg
+| image_size      = 230
+| caption         = Barbara Serra playing for SpVg Aurich in 2026
+
+| birth_date      = {{birth date and age|2007|4|17|df=yes}}
+| birth_place     = 
+
+| position        = [[Forward (association football)|Forward]] / [[Midfielder]]
+| current_club    = SpVg Aurich
+| club_number     = 
+| youth_years1    = 2017–2020
+| youth_clubs1    = FC Wiltz 71
+| youth_years2    = 2020–2024
+| youth_clubs2    = SC Ell
+| youth_years3    = 2024–2026
+| youth_clubs3    = Standard Liège
+| years1          = 2026–
+| clubs1          = SpVg Aurich
+| caps1           = 5
+| goals1          = 3
+| national_years1 = 2022–2023
+| national_team1  = Luxembourg U17
+| national_caps1  = 2
+| national_goals1 = 0
+| national_years2 = 2024–
+| national_team2  = Luxembourg
+| national_caps2  = 1
+| national_goals2 = 0
+}}
+
+'''Barbara Serra''' (born 17 April 2007) is a Portuguese-Luxembourgish footballer who plays as a forward or midfielder for German club SpVg Aurich and the Luxembourg women's national team.<ref name="Soccerdonna">{{cite web |title=Barbara Serra - Spielerinnenprofil |url=https://soccerdonna.de/de/barbara-serra/profil/spieler_71158.html |website=Soccerdonna.de |access-date=7 December 2026}}</ref>
+
+==Club career==
+Serra began her football development in Luxembourg with FC Wiltz 71 and SC Ell, before joining Belgian club Standard Liège.<ref name="Soccerdonna" /><ref name="WortMarch2026">{{cite news |title=Für Barbara Serra kann 2026 ein besonderes Jahr werden |url=https://www.wort.lu/sport/fuer-barbara-serra-kann-2026-ein-besonderes-jahr-werden/144746355.html |work=Luxemburger Wort |date=19 March 2026 |access-date=7 December 2026}}</ref> In 2026, she transferred to Germany to play for SpVg Aurich in the Regionalliga Nord, where she scored three goals in her first five league appearances.<ref name="Soccerdonna" /><ref name="WortOct2026">{{cite news |title=Barbara Serra genießt in Ostfriesland den besonderen Service einer Mitspielerin |url=https://wort.lu/sport/barbara-serra-geniesst-in-ostfriesland-den-besonderen-service-einer-mitspielerin/162940319.html |work=Luxemburger Wort |date=12 October 2026 |access-date=7 December 2026}}</ref>
+
+==International career==
+Serra played for Luxembourg at under-17 level, making two appearances during the 2023 UEFA Women's Under-17 Championship qualification.<ref name="FLF">{{cite web |title=Barbara Serra - Player Profile |url=https://www.flf.lu/spiller-80239v4/players/304141 |website=Fédération Luxembourgeoise de Football |access-date=7 December 2026}}</ref> She later debuted for the senior Luxembourg women's national team as a substitute in UEFA Women's Euro qualifying.<ref name="UEFA">{{cite web |title=Barbara Serra Profile |url=https://www.uefa.com/womenseuropeanqualifiers/teams/players/250170654--barbara-serra/ |website=UEFA.com |publisher=UEFA |access-date=7 December 2026}}</ref>
+
+==References==
+{{Reflist}}
+
+{{DEFAULTSORT:Serra, Barbara}}
+[[:Category:2007 births]]
+[[:Category:Living people]]
+[[:Category:Luxembourgish women's footballers]]
+[[:Category:Portuguese women's footballers]]
+[[:Category:Luxembourgish women's international footballers]]
+[[:Category:Expatriate women's footballers in Germany]]
+[[:Category:Women's association football forwards]]

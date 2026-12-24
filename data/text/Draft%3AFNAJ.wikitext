@@ -1,0 +1,97 @@
+{{AfC submission|d|ns|u=Ikirumi|ns=118|decliner=Qcne|declinets=20261013092033|ts=20261013091715}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://chatgpt.com/c/6acdf47b-576c-83ed-81d0-73b0d344b51e</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Ikirumi|Ikirumi]] ([[User talk:Ikirumi|talk]]) 09:17, 13 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Ikirumi|Ikirumi]] ([[User talk:Ikirumi|talk]]) 09:14, 13 October 2026 (UTC)}}
+
+----
+
+{{Short description|fnaj is a fnaf fan game made by 3 idiots}}
+{{Draft topics|internet-culture|video-games}}
+{{AfC topic|product}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox video game
+| title = Five Nights at Jølle
+| developer = 3 Idiots
+| genre = Survival horror
+| platform = Windows PC
+| release = TBA
+}}
+
+'''Five Nights at Jølle''' (abbreviated '''FNAJ''') is an independently developed survival horror video game inspired by the ''Five Nights at Freddy's'' franchise. The game is developed by 3 Idiots and features a fictional horror story involving a character named Jølle, security cameras, and a series of overnight shifts.
+
+The planned gameplay centres on surviving five nights while monitoring different rooms through security cameras, managing limited power, and using luring mechanics to influence character movement.
+
+As of October 2026, the game was in development, with a public release planned for late 2026 or early 2027.
+
+== Gameplay ==
+
+[[File:FNAJ-gameplay-screenshot.jpg|thumb|A gameplay screenshot from Five Nights at Jølle.]]
+
+The game follows a night-based survival horror format. The player must survive shifts running from midnight until 6 a.m. while monitoring the surrounding area through a security camera system.
+
+The planned gameplay includes the following mechanics:
+
+* '''Security cameras:''' Players monitor different rooms to track character movements.
+* '''Luring mechanics:''' Players can attempt to influence character movement using lures.
+* '''Power management:''' The player must manage limited power while using the available systems.
+* '''Night progression:''' The game is planned around five consecutive nights, with threats and story elements developing as the game progresses.
+
+== Story ==
+
+The game's story centres on Jølle, a character portrayed as an unusually strong and dangerous presence. Information about the setting and its history is revealed through recordings, notes, and security footage.
+
+The narrative uses these materials to gradually reveal events that occurred before the player's shifts. The camera system is also part of the presentation, concealing some character movements and limiting what the player can see.
+
+=== Timmy ===
+
+Timmy is a character associated with the game's backstory. He is connected to the creation of tapes, cameras, and notes that provide information about the location and its events.
+
+A planned story sequence involves a recording associated with the fifth night, revealing further information about Timmy and the events surrounding the location.
+
+== Characters ==
+
+=== Jølle ===
+
+Jølle is the central threatening character in the game's story. The character is described as unusually strong, and the camera system is designed to conceal certain movements and details.
+
+=== Timmy ===
+
+Timmy is connected to the recordings and documentation used to reveal the game's backstory. His materials provide information about the location and events that took place before the main gameplay.
+
+== Development ==
+
+[[File:FNAJ-development-screenshot.jpg|thumb|A development screenshot from Five Nights at Jølle.]]
+
+Five Nights at Jølle is an independent horror game project developed under the name 3 Idiots. Its development involves gameplay programming, environmental design, character development, audio production, and narrative design.
+
+The project combines survival gameplay with recordings and other story materials to present its horror narrative. Development materials and promotional content are shared through the project's website and online community.
+
+The game's official website is hosted using GitHub Pages and includes sections for information about the game, images, videos, audio, and project links.
+
+As of October 2026, the game remained in development. A release window of late 2026 or early 2027 had been planned, although the final release date and price had not been confirmed.
+
+== Website and community ==
+
+The project maintains an official website containing information and media related to the game.
+
+The website includes a gallery for project images and other media.
+
+* Official website: https://123idkgames456.github.io/FNAJ/
+
+== Release ==
+
+As of October 2026, Five Nights at Jølle had not received a confirmed public release date. The project had a planned release window of late 2026 or early 2027.
+
+Information about the final price, release date, and supported platforms remained subject to change during development.
+
+== See also ==
+
+* ''Five Nights at Freddy's''
+* Survival horror
+
+== References ==
+
+<references />

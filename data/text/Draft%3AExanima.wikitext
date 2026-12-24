@@ -1,0 +1,85 @@
+{{AfC submission|d|nn|u=Gub1337|ns=118|decliner=Zxcvbnm|declinets=20261209171402|ts=20261208212823}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=I don't think there are sufficient instances of [[WP:SIGCOV]], due to Sword Sorcery being likely unreliable as a source.  [[User:Zxcvbnm|ᴢxᴄᴠʙɴᴍ]] ([[User talk:Zxcvbnm|ᴛ]]) 17:14, 9 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Gemini to translate the Gameplay section from the Italian Wikipedia article (it:Exanima), to translate my own Italian notes for the Development section into English, and to check grammar and citation template formatting. I personally verified all sources and text.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Gub1337|Gub1337]] ([[User talk:Gub1337|talk]]) 21:28, 8 December 2026 (UTC)}}
+
+----
+{{Short description|2015 video game}}
+{{Draft topics|internet-culture|video-games}}
+{{AfC topic|product}}
+
+{{Infobox video game
+| title = Exanima
+| developer = Bare Mettle Entertainment
+| publisher = Bare Mettle Entertainment
+| director = Madoc Evans
+| programmer = Madoc Evans
+| artist = Agnes Hittich
+| composer = Bethain Lee-Lewis
+| platforms = [[Microsoft Windows]]
+| released = 29 April 2015 (early access)
+
+| genre = [[Role-playing video game|Role-playing]], [[dungeon crawler]]
+| modes = [[Single-player video game|Single-player]]
+}}
+
+'''''Exanima''''' is a [[dark fantasy]] [[dungeon crawl|dungeon crawler]] [[role-playing video game]] developed and published by Bare Mettle Entertainment, released in [[early access]] for [[Microsoft Windows]] on 29 April 2015. Conceived as a standalone prelude set twenty years before the events of the studio's upcoming open-world RPG ''Sui Generis'', the game takes place in a subterranean dungeon complex and emphasizes realistic [[game physics|physics]]-based combat and environmental interaction. It features two primary modes: a single-player dungeon-crawling story campaign and an arena mode.
+
+== Gameplay ==
+''Exanima'' is a [[role-playing video game]] featuring a dynamic, [[game physics|physics]]-based combat system played from an [[isometric video game graphics|isometric]] [[third-person view|third-person perspective]]. The game offers two primary modes: Story Mode and Arena Mode.<ref name="RPS" />
+
+In both modes, players can customize their character's physical appearance, select starting attire, and choose an initial skill before unlocking additional abilities over time by accumulating [[experience point]]s.
+
+=== Story Mode ===
+Story Mode serves as the core single-player campaign, allowing players to explore a multi-level [[dungeon crawl|dungeon]] featuring distinct environments and creatures. During exploration, players can scavenge equippable items, such as weapons and armor, alongside consumables, and unlock magical abilities known as "Thaumaturgy".
+
+At the start of a playthrough, players can choose from three [[player character]] backgrounds: ''Unknown'', ''Villager'', and ''Proctor'', with ''Unknown'' being the only character capable of utilizing Thaumaturgy to its fullest extent. Each character begins with a torch, which is essential for navigating the many unlit areas of the dungeon.<ref name="RPS" />
+
+=== Arena Mode ===
+Arena Mode puts the player in the role of a manager leading a [[gladiator]] [[guild (video games)|guild]] that competes in paid matches against [[artificial intelligence]]-controlled opponents. The player manages the guild's finances, recruits fighters, oversees their skill progression, and outfits them with weapons and armor. Fighters suffer [[permadeath]] only if their entire health bar is depleted by permanent damage, which is indicated in red.
+
+Guild fighters are divided into three main categories:
+* '''Guild Leader''': The initial character created and controlled by the player; suffering fatal damage results in permanent death, ending the run and deleting the save file.
+* '''Recruits''': Fighters created and directly controlled by the player in combat; unlike the guild leader, their death does not trigger a game over.
+* '''Hirelings''': Randomly generated fighters controlled by the artificial intelligence, required for team-based matches, whose equipment can still be managed by the player.
+
+In addition to combatants, players can hire three non-combatant support staff members: the '''Merchant''', who sources weapons and armor of specific types and tiers; the '''Physician''', who provides a chance to save gladiators from otherwise fatal injuries; and the '''Trainer''', who accelerates the skill progression of guild members.
+
+==== Ranks and match types ====
+By gaining experience in matches and unlocking skills, gladiators advance through six progressive ranks: ''Inept'', ''Aspirant'', ''Novice'', ''Adept'', ''Expert'', and ''Master''. Advancing in rank grants access to higher-tier equipment and more challenging matches with larger monetary rewards.
+
+Matches are divided into several formats, each with specific rules and rank requirements:
+* '''Pugilism''': A one-on-one unarmed fistfight restricted to the ''Inept'' rank.
+* '''Duel''': A one-on-one fight against an opponent of the same rank as the match.
+* '''Challenger''': A one-on-one fight against an opponent of an unspecified rank.
+* '''Doubles''': A two-versus-two team match pairing the player with one hireling.
+* '''Fray''': A six-way free-for-all brawl.
+* '''Skirmish''': A three-versus-three team match pairing the player with two hirelings.
+* '''Elimination''': A five-round gauntlet tournament for a single fighter, during which permanent damage is not healed between rounds.
+* '''The Beast''': A cooperative challenge in which the player and two hirelings face an [[ogre]] (available starting at the ''Novice'' rank).
+
+== Development ==
+''Exanima'' originally began as a small demonstration of the combat system and gameplay mechanics of ''Sui Generis'' intended for [[Kickstarter]] backers.<ref name="ForbesInterview">{{cite web|url=https://www.forbes.com/sites/erikkain/2012/11/28/an-interview-with-sui-generis-developer-madoc-evans/|title=An Interview With 'Sui Generis' Developer Madoc Evans|last=Kain|first=Erik|website=[[Forbes]]|date=28 November 2012|access-date=8 December 2026}}</ref> As development progressed, Bare Mettle Entertainment decided to expand it into a standalone title set within the same universe as ''Sui Generis'', approximately twenty years prior to the main game's events.<ref name="SteamPage">{{cite web|url=https://store.steampowered.com/app/362490/Exanima/|title=Exanima on Steam|website=[[Steam (service)|Steam]]|access-date=8 December 2026}}</ref>
+
+Following its [[early access]] release on [[Steam (service)|Steam]] and [[GOG.com]] on 29 April 2015,<ref name="SteamPage" /><ref name="GOGPage">{{cite web|url=https://www.gog.com/en/game/exanima|title=Exanima|website=[[GOG.com]]|access-date=8 December 2026}}</ref> the slow pace of updates drew criticism from some Kickstarter backers and players. However, the studio has never abandoned the project, continuing to release periodic updates over the years and publishing monthly "Coffee Diary" posts on the Steam community forums to detail ongoing development progress.<ref name="SteamPage" />
+
+== Reception ==
+During its early access period, reviewers focused primarily on ''Exanima''{{'}}s physics-driven combat, atmosphere, and difficulty. Reviewing the early access build for ''[[Rock Paper Shotgun]]'', Marsh Davies praised the game's interactive environments and tense melee combat, humorously comparing the stumbling fights to drunken brawls, while noting that its cumbersome, mouse-controlled movement scheme can feel at odds with player intent.<ref name="RPS">{{cite web |last=Davies |first=Marsh |title=Premature Evaluation: Exanima |url=https://www.rockpapershotgun.com/exanima-review-beta |website=[[Rock Paper Shotgun]] |date=4 May 2015 |access-date=8 December 2026}}</ref>
+
+Carl Bertelsen of ''Sword Sorcery'' similarly wrote that the isometric perspective and counter-intuitive controls can initially feel like a hindrance, and described the dungeon levels as exhausting given the limited availability of healing, though he considered the interactive environments and the Arena Mode useful for practicing combat mechanics.<ref>{{cite web|url=https://www.swordsorcery.com/exanima-game-review/|title=Exanima Game Review|last=Bertelsen|first=Carl|website=Sword Sorcery|date=24 December 2018|access-date=8 December 2026}}</ref> Writing for ''[[The Daily Star (Bangladesh)|The Daily Star]]'', Wasique Hasan described the melee combat as tactical due to its reliance on momentum and impact positioning, and noted the game's dynamic lighting and environmental storytelling through scattered notes and letters, while pointing out that the storyline remained unfinished and the controls required time to learn.<ref>{{cite news|url=https://www.thedailystar.net/shout/overclock/news/exanima-isometric-rpg-meets-mordhau-1775830|title=Exanima: Isometric RPG meets Mordhau|last=Hasan|first=Wasique|newspaper=[[The Daily Star (Bangladesh)|The Daily Star]]|date=24 July 2019|access-date=8 December 2026}}</ref>
+
+On [[Steam (service)|Steam]], ''Exanima'' holds a "Mostly Positive" user review rating, with 79% of over 9,300 English-language reviews being positive as of December 2026,<ref name="SteamPage" /> while on [[GOG.com]] it holds an average user rating of 3.6 out of 5 based on 92 reviews.<ref name="GOGPage" />
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://baremettle.com}}
+* {{MobyGames|id=156293/exanima}}
+
+[[:Category:Indie games]]
+[[:Category:Windows games]]
+[[:Category:Video games developed in the United Kingdom]]
+[[:Category:Role-playing video games]]
+[[:Category:2015 video games]]

@@ -1,0 +1,106 @@
+{{AfC submission|d|ai|u=Lilith Haroutiounian|ns=118|decliner=Theroadislong|declinets=20261218142243|ts=20261218141258}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiI used ChatGPT to assist with source discovery, article structure, drafting, editing, Armenian-to-English translation, and Wikipedia markup formatting.
+
+The draft requires independent editorial review, including verification of its references and compliance with Wikipedia's policies.
+
+I have a personal connection to the subject and have undertaken this initiative without compensation. I am requesting an independent review of the draft.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Lilith Haroutiounian|Lilith Haroutiounian]] ([[User talk:Lilith Haroutiounian|talk]]) 14:12, 18 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Lilith Haroutiounian|Lilith Haroutiounian]] ([[User talk:Lilith Haroutiounian|talk]]) 14:10, 18 December 2026 (UTC)}}
+
+----
+{{Short description|Armenian engineer and entrepreneur}}
+{{Draft topics|biography|west-asia|stem}}
+{{AfC topic|stem}}
+
+[[File:Vazgen_Hakobjanyan.jpg|right|thumb|Vazgen Hakobjanyan]]<!-- Important, do not remove anything above this line before article has been created. -->
+{{LLM-assisted translation}}<!-- Working translation of the Armenian user-space draft. Not ready for mainspace publication. Verify every citation, the source article's authorship and the translation with an independent bilingual editor. --> <!-- Source: https://hy.wikipedia.org/wiki/Մասնակից:Lilith_Haroutiounian/Ավազարկղ/Վազգեն_Հակոբջանյան --> <!-- Add the following image only after its free license is confirmed on Wikimedia Commons:
+[[File:Vazgen Hakobjanyan.jpg|thumb|Vazgen Hakobjanyan]]
+-->
+
+'''Vazgen Hakobjanyan''' (Armenian: Վազգեն Հակոբջանյան) is an Armenian software engineer, entrepreneur and venture capital investor.<ref name="source1">[https://tumo.org/ai-for-good/ AI for Good]. TUMO.</ref><ref name="source2">[https://itel.am/index.php/en/news/13662 SmartGateVC's history and investments]. iTel.am, 12 July 2022.</ref> He founded Magical Labs and co-founded Teamable and the venture capital fund SmartGateVC.<ref name="source3">[https://evnreport.com/creative-tech/self-driven-chinar-movsisyan-and-the-making-of-manot/ Self-Driven Chinar Movsisyan and the Making of manot]. EVN Report.</ref><ref name="source4">[https://techcrunch.com/2017/04/12/teamable-raises-5-million-series-a-led-by-true-ventures/ Teamable raises $5 million Series A led by True Ventures]. Connie Loizos, TechCrunch, 2017.</ref> He has taught at [[Yerevan State University]] and the [[American University of Armenia]].<ref name="source5">[https://www.ysu.am/faculty/520/educational-program-500/1181 Information Systems Management programme: teaching staff]. Yerevan State University (in Armenian).</ref><ref name="source6">[https://people.aua.am/team_member/vazgen-hakobjanyan/ Vazgen Hakobjanyan, BUS282]. American University of Armenia, 3 December 2025.</ref>
+
+== Early life and education ==<!-- The birth date, birthplace, parents' names and occupations, and attendance at Pushkin School in the Armenian draft require reliable published sources before inclusion. -->
+
+In a 2019 interview, Hakobjanyan recalled visiting the Mergelyan Institute with his aunt at the age of five, where he became interested in computers and applied mathematics. At the age of ten, he learned the fundamentals of programming in a free course at the Khnko Aper Children's Library.<ref name="source7">[https://mediamax.am/am/specialprojects/mathart/33287/ Վազգեն Հակոբջանյան. Մեքենայական ուսուցումն անվերջ պայքար է (Vazgen Hakobjanyan: Machine learning is an endless struggle)]. Mediamax, 25 April 2019 (in Armenian).</ref>
+
+He received his higher education at the Faculty of Informatics and Applied Mathematics of Yerevan State University, graduating with a master's degree with honours in applied mathematics and computer science.<ref name="source8">[https://mirrorspectator.com/wp-content/uploads/2019/03/March-30-2019.pdf#page=5 CYSCA to Host Panel Discussion at Tufts University on Artificial Intelligence]. The Armenian Mirror-Spectator, 30 March 2019, p. 5.</ref> While still a student, he began working in image processing and later worked for equipment manufacturers.<ref name="source7" /> He subsequently worked as a senior research and development engineer in electronic design automation (EDA) and image processing.<ref name="source8" />
+
+In 2009, Hakobjanyan was among the winners of the Science and Technology Entrepreneurship Program (STEP) grant competition. His project concerned the development of tools for preparing parallel computations for multiprocessor devices.<ref name="source9">[https://www.eif.am/eng/news/venture-conference-of-science-and-technology-entrepreneurship-program/ Science and Technology Entrepreneurship Program venture conference]. Enterprise Incubator Foundation, 3 December 2009.</ref>
+
+== Teaching ==
+Hakobjanyan teaches machine learning and neural networks in the Information Systems Management master's programme at Yerevan State University.<ref name="source5" /> He has also taught in the university's Applied Statistics and Data Science master's programme.<ref name="source10">[https://www.ysu.am/en/node/9485 Applied Statistics and Data Science]. Yerevan State University, 4 April 2019.</ref><ref name="source11">[https://asds.ysu.am/en/node/93032 Applied Statistics and Data Science: former lecturers]. Yerevan State University.</ref>
+
+As of 2019, he also taught in the Master of Business Administration (MBA) programme at the American University of Armenia.<ref name="source8" /> The university's directory, updated in December 2025, lists him as a visiting lecturer for the course Modern Tools for Decision Making (BUS282).<ref name="source6" />
+
+Hakobjanyan was an instructor in Python programming, data processing and machine learning at a data analysis workshop jointly organised by the American University of Armenia and Datamotus.<ref name="source12">[https://cse.aua.am/files/2015/02/Data-mining-workshop-ERC.pdf Data Mining Workshop]. American University of Armenia.</ref>
+
+In 2018, he led the Technosharzh (Տեխնոշարժ) club at Ayb School. He also participated in the concluding event of the student-led educational project Hello from the Future, where he discussed technological development. The project focused on applications of artificial intelligence in art.<ref name="source13">[https://itel.am/am/news/9989 Rostelecom and Ayb School conclude the Hello from the Future project]. iTel.am, 16 July 2018 (in Armenian).</ref><ref name="source14">[https://arkatelecom.am/en/news/telecom/rostelecom_in_armenia_and_ayb_school_sum_up_results_of_joint_project_/ Rostelecom in Armenia and Ayb School sum up results of joint project]. ARKA Telecom, 16 July 2018.</ref>
+
+== Entrepreneurship and investment ==
+
+=== Teamable ===
+In 2011, Hakobjanyan and a colleague created an online platform for building work teams. In 2013, he founded Teamable Software with Meruzhan Danielyan, Hovhannes Nurijanyan and Laura Bilazarian.<ref name="source15">[https://vc.ru/services/57290-na-rabotu-po-znakomstvu-armyanskie-predprinimateli-sozdali-servis-dlya-poiska-sotrudnikov-cherez-druzey-v-socsetyah The founding and operation of Teamable]. vc.ru, 1 February 2019 (in Russian).</ref><ref name="source16">[https://itel.am/am/news/interviews/6952 Teamable will manage your human resources]. iTel.am, 2015 (in Armenian).</ref> In 2017, he served as the company's vice president of engineering.<ref name="source4" />
+
+The platform used machine learning to analyse employees' social connections and recommend candidates for job openings.<ref name="source15" /> Its users in 2017 included Uber, Lyft and Stripe.<ref name="source17">[https://2022.itel.am/am/news/8889 IT yesterday, today and tomorrow: Vazgen Hakobjanyan]. iTel.am, 20 March 2017 (in Armenian).</ref>
+
+In 2017, the company raised US$5 million in a funding round led by True Ventures.<ref name="source4" /> In 2018, it raised another US$5 million and acquired Simppler, which developed candidate sourcing and referral software.<ref name="source18">[https://techcrunch.com/2018/10/23/teamable-the-tinder-for-hiring-raises-5m-and-acquires-simppler/ Teamable, the Tinder for hiring, raises $5M and acquires Simppler]. Kate Clark, TechCrunch, 2018.</ref>
+
+On 1 July 2021, TopFunnel announced its acquisition of Teamable.<ref name="source19">[https://www.prnewswire.com/news-releases/ai-powered-recruiting-startup-topfunnel-announces-acquisition-of-referral-based-company-teamable-to-offer-end-to-end-sourcing-platform-301323972.html TopFunnel announces acquisition of Teamable]. TopFunnel, PR Newswire, 1 July 2021.</ref> In September 2022, TopFunnel began operating under the Teamable name.<ref name="source20">[https://support.teamable.com/article/339-release-notes Release notes: name change]. Teamable, 21 September 2022.</ref> On 28 May 2024, Humanly announced that it had acquired the combined company.<ref name="source21">[https://www.humanly.io/blog/humanly-acquires-teamable-introducing-an-ai-first-end-to-end-recruiting-powerhouse Humanly Acquires Teamable]. Humanly, 28 May 2024.</ref>
+
+=== SmartGateVC ===
+In 2017, Hakobjanyan, Ashot Arzumanyan and Hambardzum Kaghketsyan founded SmartGateVC.<ref name="source2" /> The fund made its first investment in January 2018 in 2Hz, which was later renamed Krisp.<ref name="source2" /><ref name="source22">[https://starthub.am/news/4174/ 2Hz officially renamed Krisp]. StartHub Armenia, 6 November 2019 (in Armenian).</ref> Other recipients of the fund's investments included XCloud Networks, SuperAnnotate and Podcastle.<ref name="source23">[https://www.smartgate.vc/post/smartgatevc-invested-in-2hz-and-xcloud-networks SmartGateVC invested in 2Hz and XCloud Networks]. SmartGateVC, 3 March 2018.</ref><ref name="source24">[https://www.smartgate.vc/post/smartgatevc-invests-in-superannotate-ai SmartGateVC invests in SuperAnnotate AI]. SmartGateVC, 13 October 2018.</ref><ref name="source2" />
+
+SmartGateVC lists Hakobjanyan as a co-founder and partner of its first fund (Fund I).<ref name="source25">[https://www.smartgate.vc/team Founders and Fund I partners]. SmartGateVC.</ref> A filing submitted to the United States Securities and Exchange Commission in 2023 listed him as a managing partner of SmartGate VC LLC, the investment adviser.<ref name="source26">[https://www.sec.gov/Archives/edgar/data/1901177/000190117723000005/xslFormDX08/primary_doc.xml SmartGate Seed Fund II, L.P. – Form D, section 3]. US Securities and Exchange Commission, 31 August 2023.</ref><!-- Check whether source 25 establishes the end date of the partnership. -->
+
+== Research and inventions ==
+
+=== YerevaNN, Hero House and Gate42 ===
+In 2016, Hakobjanyan joined the inaugural board of trustees of the YerevaNN research and education foundation alongside Gor Vardanyan and Ruben Meschyan. The foundation's director is Hrant Khachatryan.<ref name="source27">[https://yerevann.github.io/2016/10/17/announcing-yerevann-non-profit-foundation/ Announcing YerevaNN non-profit foundation]. YerevaNN, 17 October 2016.</ref><ref name="source28">[https://evnreport.com/raw-unfiltered/powerfulsciencepowerfularmenia-a-case-study-of-yerevann/ A Case Study of YerevaNN]. EVN Report, section The Beginning.</ref> The Yerevan-based laboratory conducts research in machine learning. Hakobjanyan is listed as a member of its board.<ref name="source29">[https://yerevann.com/ Research laboratory and board of trustees]. YerevaNN.</ref>
+
+Hakobjanyan is also a co-founder of Hero House, a technology centre in Yerevan.<ref name="source30">[https://euneighbourseast.eu/wp-content/uploads/2021/07/final-report-smeda-2019-web.pdf#page=34 EU-SMEDA final report]. EU–GIZ, 2019, pp. 34 and 39.</ref> At his initiative, a group of physicists and computer scientists assembled at the centre to study quantum computing. In April 2018, the group participated in a Rigetti Computing hackathon in Berkeley. In August of that year, the Gate42 laboratory was formed.<ref name="source31">[https://hetq.am/en/article/97651 One Way Ticket to Armenia. Project #landed by Hero House]. Mane Gevorgyan, Hetq, 2018.</ref><ref name="source32">[https://www.smartgate.vc/post/embracing-quantum-computing-in-yerevan Embracing Quantum Computing in Yerevan]. SmartGateVC, 12 April 2018.</ref>
+
+As an adviser to Gate42, Hakobjanyan participated in developing the group's strategy.<ref name="source33">[https://evnreport.com/economy/placing-armenia-on-the-global-tech-map/ Placing Armenia on the Global Tech Map]. EVN Report, section on Gate42.</ref> He also participated in a project in which the group conducted an experiment using a Rigetti quantum computer.<ref name="source34">[[github:gate42qc/quantum_supremacy|Quantum supremacy]]. Gate42, GitHub.</ref>
+
+=== Magical Labs and Sovere AI ===
+Hakobjanyan is the founder and chief executive officer of Magical Labs.<ref name="source3" /><ref name="source35">[https://gituzh.am/hy/community Community: Vazgen Hakobjanyan, Magical Labs]. Gituzh (in Armenian).</ref> He was listed as a speaker at DataFest Tbilisi's 2021 conference in his capacity as founder of the laboratory.<ref name="source36">[https://datafesttbilisi.wixsite.com/datafest2021 DataFest Tbilisi 2021 speakers]. DataFest Tbilisi.</ref> The company operates in Yerevan under the legal name ML Labs LLC and conducts research and engineering development in artificial intelligence.<ref name="source37">[https://yerevann.com/ai-ecosystem-2026/ The AI Ecosystem in Armenia]. YerevaNN, 2026, section on Magical Labs.</ref> According to the company, its specialists also work on complex mathematical and engineering problems.<ref name="source38">[https://www.linkedin.com/company/magicallabs Company profile]. Magical Labs, LinkedIn.</ref>
+
+Magical Labs developed the technology for BandM8, which converts audio into MIDI data in real time and generates musical accompaniment.<ref name="source37" /> According to BandM8, Hakobjanyan assembled the engineering team for the project.<ref name="source39">[https://www.linkedin.com/posts/bandm8official_three-years-ago-i-had-an-idea-for-a-fun-activity-7443378824475766784-KAbI Post on the engineering team]. BandM8, LinkedIn.</ref>
+
+Sovere AI identifies Hakobjanyan and Harut Nahapetyan as its co-founders. According to the company, the first version of its artificial intelligence system was developed at Magical Labs. The system is designed to run on organisations' own infrastructure.<ref name="source40">[https://sovere.ai/about About Us]. Sovere AI.</ref>
+
+=== Patents ===
+Hakobjanyan is named as a co-inventor on two granted United States patents. US12051393B1, granted on 30 July 2024, concerns the real-time conversion of audio into digital music notes.<ref name="source41">[https://patents.google.com/patent/US12051393B1/en US12051393B1 – Real-time audio to digital music note conversion]. Google Patents, 2024.</ref> US12266330B2, granted on 1 April 2025, concerns the generation of musical accompaniment.<ref name="source42">[https://patents.google.com/patent/US12266330B2/en US12266330B2 – Generating music accompaniment]. Google Patents, 2025.</ref> MacDougal Street Technology, Inc. is listed as the assignee of both patents.<ref name="source41" /><ref name="source42" />
+
+== Public speaking and advisory activities ==
+In 2017, Hakobjanyan gave an interview to Startup Grind Yerevan.<ref name="source43">[https://www.youtube.com/watch?v=PnEsKvjybZ0 Startup Grind Yerevan Hosts Vazgen Hakobjanyan]. Startup Grind, 10 February 2017.</ref> At a workshop at the American University of Armenia that year, he spoke about building a data science team in Armenia.<ref name="source44">[https://dsw2017.aua.am/index.php/speakers/ Data Science Workshop 2017]. American University of Armenia.</ref> The TUMO Center for Creative Technologies lists him as one of the instructors in machine learning and artificial intelligence for its AI for Good programme.<ref name="source1" />
+
+On 16 April 2019, Hakobjanyan presented research and entrepreneurial projects in artificial intelligence in Armenia at a panel discussion at [[Tufts University]].<ref name="source45">[https://tert.nla.am/archive/NLA%20TERT/Mirror-Spectator/2019/40.pdf#page=20 Tufts University panel discussion]. The Armenian Mirror-Spectator, 27 April 2019, p. 20.</ref>
+
+In 2019, he advised the 3 DZUK team on artificial intelligence.<ref name="source46">[https://itel.am/index.php/am/news/10938 Armenia Startup Academy graduates: 3 DZUK]. iTel.am, 26 June 2019 (in Armenian).</ref> In 2020, he and Hrant Davtyan assumed scientific leadership of Hero House's artificial intelligence incubation programme.<ref name="source47">[https://itel.am/en/news/12187 Hero House AI Incubator Program launches the 2020 batch]. iTel.am.</ref>
+
+The Bazoomq space research laboratory lists him as an adviser.<ref name="source48">[https://arm.bazoomq.org/ Space research laboratory advisers]. Bazoomq.</ref> In 2024, Haibrid founder Tigran Atoyan told ''Life in Armenia'' that Hakobjanyan helped him assemble the company's initial team and establish professional contacts.<ref name="source49">[https://img1.wsimg.com/blobby/go/449ae38c-7612-4247-bb01-01007285f4f0/downloads/LIFE%20IN%20ARMENIA%20-%20JULY%202024.pdf?ver=1735544414584#page=36 The UK Startup Leveraging Young Tech Talent in Armenia]. Life in Armenia, July 2024, p. 36.</ref>
+
+On 20 May 2026, Hakobjanyan was a speaker at Startup Grind Yerevan.<ref name="source50">[https://www.startupgrind.com/events/details/startup-grind-yerevan-presents-building-companies-building-yourself-11-lessons-learned-the-hard-way/ Building companies, building yourself: 11 lessons learned the hard way]. Startup Grind Yerevan, 20 May 2026.</ref> In August 2026, he served as a jury member at the Hack Armenia hackathon.<ref name="source51">[https://en.armradio.am/2026/08/10/hack-armenia-24-hour-hackathon-brings-together-ai-specialists-to-develop-practical-solutions/ Hack Armenia: 24-hour hackathon brings together AI specialists to develop practical solutions]. Public Radio of Armenia, 10 August 2026.</ref>
+
+== Views on science and education ==
+In a 2019 interview with ''Mediamax'', Hakobjanyan discussed the development of machine learning, the importance of mathematical education and artificial intelligence research.<ref name="source7" />
+{{blockquote|text=Machine learning is also very much like an endless struggle. You have to put your heart into it in order to achieve results.|author=Vazgen Hakobjanyan|source=''Mediamax'', 2019 (translated from Armenian)<ref name="source7" />}}
+In a 2017 interview with iTel.am, he emphasised the importance of education for Armenia's technological development.<ref name="source52">[https://2022.itel.am/am/news/8889 IT yesterday, today and tomorrow: Vazgen Hakobjanyan]. iTel.am, 20 March 2017 (in Armenian).</ref>
+{{blockquote|text=Armenia has good traditions in education; I believe it should become our brand.|author=Vazgen Hakobjanyan|source=iTel.am, 2017 (translated from Armenian)<ref name="source52" />}}
+
+== References ==
+{{reflist}}
+
+== External links ==
+
+* [https://mediamax.am/am/specialprojects/mathart/33287/ Vazgen Hakobjanyan: Machine learning is an endless struggle], ''Mediamax'', 25 April 2019 (in Armenian)
+* [https://2022.itel.am/am/news/8889 IT yesterday, today and tomorrow: Vazgen Hakobjanyan], iTel.am, 20 March 2017 (in Armenian)
+* [https://www.youtube.com/watch?v=wgT3NR34oXM Interview with Vazgen Hakobjanyan]<!-- Verify title, channel and date before publication. -->
+* [https://www.youtube.com/watch?v=tlVnfP2zXRA Video interview with Vazgen Hakobjanyan]
+
+<!-- Verify title, channel and date before publication. -->
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

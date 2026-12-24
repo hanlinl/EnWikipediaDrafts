@@ -1,0 +1,56 @@
+{{AfC submission|d|bio|u=Jaipur.historian|ns=118|decliner=S0091|declinets=20261020190652|ts=20261016114833}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Almost all the sources are her work which are [[WP:primary]] and not independent. Need sources that meet the above criteria.  [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 19:06, 20 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I rewrote the LLM stuff out</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Jaipur.historian|Jaipur.historian]] ([[User talk:Jaipur.historian|talk]]) 11:48, 16 October 2026 (UTC)}}
+
+----
+
+{{Short description|Author of Indian Cook Books}}
+{{Draft topics|biography|south-asia}}
+{{AfC topic|bdp}}
+
+{{AI-generated}}
+{{Infobox writer
+| name             = Manju Shivraj Singh
+| birth_name       = Manju Kumari
+| death_date       = 2020
+| occupation       = Cookery writer
+| language         = English
+| nationality      = Indian
+| notableworks     = ''Royal Indian Cookery: A Taste of Palace Life'' (1987)
+}}
+
+'''Manju Shivraj Singh''' (also published as '''Manju Kumari Singh''') was an Indian cookery writer. She was the author of ''The Spice Box'' (1981), ''Royal Indian Cookery: A Taste of Palace Life'' (1987) and ''Shaakaahaari: Indian Vegetarian Cookery'' (1997).<ref name="spicebox"/><ref name="ric1987"/><ref name="shaakaahaari"/>
+
+== Writing ==
+Her first book, ''The Spice Box: Vegetarian Indian Cookbook'', was published by the [[Crossing Press]] of [[Trumansburg, New York]], in 1981.<ref name="spicebox">{{cite book |last=Singh |first=Manju Shivraj |title=The Spice Box: Vegetarian Indian Cookbook |publisher=Crossing Press |location=Trumansburg, New York |year=1981 |isbn=0-89594-053-1 |lccn=81003179 |url=https://archive.org/details/spiceboxvegetari0000sing}}</ref>
+
+''Royal Indian Cookery: A Taste of Palace Life'' followed in 1987, published by Windward in Britain and [[McGraw-Hill]] in the United States.<ref name="ric1987">{{cite book |last=Singh |first=Manju Shivraj |title=Royal Indian Cookery: A Taste of Palace Life |publisher=Windward |location=Leicester |year=1987 |isbn=0-7112-0466-7 |url=https://archive.org/details/royalindiancooke0000manj}}</ref><ref name="ric1987us">{{cite book |last=Singh |first=Manju Shivraj |title=Royal Indian Cookery: A Taste of Palace Life |publisher=McGraw-Hill |location=New York |year=1987 |isbn=0-07-057534-7}}</ref> It was reissued in India by Zaika, Mumbai, in 2002.<ref name="ric2002">{{cite book |last=Singh |first=Manju Shivraj |title=Royal Indian Cookery: A Taste of Palace Life |publisher=Zaika |location=Mumbai |year=2002 |isbn=81-86982-68-X |lccn=2002292777 |url=https://archive.org/details/royalindiancooke0000sing}}</ref>
+
+Writing as Manju Kumari Singh, she published ''Shaakaahaari: Indian Vegetarian Cookery'' with [[HarperCollins India]] in 1997,<ref name="shaakaahaari">{{cite book |last=Singh |first=Manju Kumari |title=Shaakaahaari: Indian Vegetarian Cookery |publisher=HarperCollins Publishers India |location=New Delhi |year=1997 |isbn=81-7223-226-8 |oclc=1412557572 |url=https://archive.org/details/shaakaahaariindi0000sing}}</ref> and ''Vegetarian Indian Cooking'' with India Research Press, New Delhi, in 2002.<ref name="vic">{{cite book |last=Singh |first=Manju Kumari |title=Vegetarian Indian Cooking |publisher=India Research Press |location=New Delhi |year=2002 |isbn=81-87943-24-6}}</ref>
+
+== Death ==
+Manju Shivraj Singh died in 2020. Her husband survived her and died in Jaipur on 13 December 2022.<ref name="toi2022">{{cite news |title=Obituary: Dr. Shivraj Singh |work=[[The Times of India]] |location=Hyderabad |date=December 2022}}</ref>
+
+== Bibliography ==
+* ''The Spice Box: Vegetarian Indian Cookbook''. Trumansburg, NY: Crossing Press, 1981. {{ISBN|0-89594-052-3}} (hbk), {{ISBN|0-89594-053-1}} (pbk).
+* ''Royal Indian Cookery: A Taste of Palace Life''. Leicester: Windward, 1987. {{ISBN|0-7112-0466-7}}; New York: McGraw-Hill, 1987. {{ISBN|0-07-057534-7}}; Mumbai: Zaika, 2002. {{ISBN|81-86982-68-X}}.
+* (as Manju Kumari Singh) ''Shaakaahaari: Indian Vegetarian Cookery''. New Delhi: HarperCollins India, 1997. {{ISBN|81-7223-226-8}}.
+* (as Manju Kumari Singh) ''Vegetarian Indian Cooking''. New Delhi: India Research Press, 2002. {{ISBN|81-87943-24-6}}.
+
+== References ==
+{{reflist}}
+
+{{DEFAULTSORT:Singh, Manju Shivraj}}
+{{Draft categories|
+[[Category:2020 deaths]]
+[[Category:Indian cookbook writers]]
+[[Category:Indian women cookbook writers]]
+[[Category:Writers from Jaipur]]
+[[Category:Rajasthani people]]
+[[Category:20th-century Indian women writers]]
+[[Category:Year of birth missing]]
+}}
+
+{{Drafts moved from mainspace|date=October 2026}}

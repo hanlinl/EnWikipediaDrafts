@@ -1,0 +1,42 @@
+{{AfC submission|d|corp|u=Checkered Coffee Mug|ns=118|decliner=DoubleGrazing|declinets=20261027141128|ts=20261027140706}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude to help with research, drafting, source formatting, and wikitext/citation formatting. All content is based on cited reliable sources, and I have reviewed the material. I am a paid editor and have disclosed this on my user page.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Checkered Coffee Mug|Checkered Coffee Mug]] ([[User talk:Checkered Coffee Mug|talk]]) 14:07, 27 October 2026 (UTC)}}
+
+----
+
+{{Short description|American professional employer organization}}
+{{Draft topics|north-america|business-and-economics}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = Barrett Business Services, Inc.
+| logo = 
+| type = [[Public company|Public]]
+| traded_as = {{NASDAQ|BBSI}}
+| industry = [[Professional employer organization]]
+| founded = {{start date and age|1965}} (incorporated in [[Maryland]])
+| founder = Nancy Barrett
+| hq_location_city = [[Vancouver, Washington]]
+| hq_location_country = U.S.
+| key_people = Gary Kramer ([[Chief executive officer|CEO]])
+| revenue = US$1.14 billion (2024)
+| website = {{URL|https://www.bbsi.com}}
+}}
+'''Barrett Business Services, Inc.''' ('''BBSI''') is an American [[professional employer organization]] (PEO) headquartered in [[Vancouver, Washington]]. The company provides payroll, human resources, [[workers' compensation]] coverage, and related administrative services to small and mid-sized businesses through a [[co-employment]] arrangement, and also operates a staffing business.<ref name="10k2024" /> It is listed on the [[Nasdaq]] under the ticker symbol BBSI.<ref name="10k2024" />
+
+The company traces its origins to a temporary-staffing business founded in [[Baltimore]] in 1951 and was incorporated in [[Maryland]] in 1965.<ref name="idch" /><ref name="10k2016" /> It became a public company through an [[initial public offering]] on the Nasdaq in June 1993.<ref name="idch" /> The company reported revenue of $1.14&nbsp;billion for 2024.<ref name="earnings2024" />
+
+== History ==
+The business that became Barrett Business Services was founded in Baltimore in 1951 by Nancy Barrett, who operated a temporary-help office there for about two decades.<ref name="idch" /> The company was incorporated in Maryland in 1965, and in 1971 it merged with Barry Temporary Services, a Portland, Oregon, temporary-employment firm led by William W. Sherertz, who became president of the combined company.<ref name="idch" /> BBSI became publicly traded through an initial public offering on the Nasdaq in June 1993.<ref name="idch" /> Sherertz led the company until his death in 2011; he was succeeded as chief executive by Michael Elich, and in 2020 by Gary Kramer.<ref name="columbian2011" /><ref name="mgmt2020" />
+
+== Operations ==
+BBSI operates primarily as a professional employer organization, entering into a client services agreement to establish a [[co-employment]] relationship with each client company and assuming responsibility for payroll, payroll taxes, workers' compensation coverage, and certain other administrative functions.<ref name="10k2024" /> It reports its services in two categories, professional employer services and staffing.<ref name="10k2024" /> In a 2024 interview, chief executive Gary Kramer said the company operated in 68 markets and that its average client employed about 26 people.<ref name="columbian2024" />
+
+== References ==
+{{reflist|refs=<ref name="idch">{{cite book |title=International Directory of Company Histories |chapter=Barrett Business Services, Inc. |publisher=St. James Press |via=Encyclopedia.com |url=https://www.encyclopedia.com/books/politics-and-business-magazines/barrett-business-services-inc |access-date=2026-07-21}}</ref>
+<ref name="10k2016">{{cite web |title=Form 10-K (fiscal year 2016) |publisher=U.S. Securities and Exchange Commission |date=March 8, 2017 |url=https://www.sec.gov/Archives/edgar/data/902791/000156459017003697/bbsi-10k_20161231.htm |access-date=2026-07-21}}</ref>
+<ref name="10k2024">{{cite web |title=Form 10-K (fiscal year 2024) |publisher=U.S. Securities and Exchange Commission |date=February 28, 2025 |url=https://www.sec.gov/Archives/edgar/data/902791/000095017025029516/bbsi-20241231.htm |access-date=2026-07-21}}</ref>
+<ref name="columbian2011">{{cite news |title=Barrett chairman Sherertz has died |work=The Columbian |date=January 22, 2011 |url=https://www.columbian.com/news/2011/jan/22/barrett-chairman-sherertz-has-died/ |access-date=2026-07-21}}</ref>
+<ref name="mgmt2020">{{cite press release |title=BBSI Announces Executive Management Changes |publisher=Barrett Business Services, Inc. |date=March 5, 2020 |url=https://www.globenewswire.com/en/news-release/2020/03/05/1996204/0/en/BBSI-Announces-Executive-Management-Changes.html |access-date=2026-07-21}}</ref>
+<ref name="columbian2024">{{cite news |title=Vancouver-based Barrett Business Services expanding its offerings and partnering with Kaiser |work=The Columbian |date=April 4, 2024 |url=https://www.columbian.com/news/2024/apr/04/vancouver-based-bbsi-going-strong-expanding-its-offerings-and-partnering-with-kaiser/ |access-date=2026-07-21}}</ref>
+<ref name="earnings2024">{{cite press release |title=BBSI Reports Strong Fourth Quarter and Full Year 2024 Financial Results |publisher=Barrett Business Services, Inc. |date=February 26, 2025 |url=https://ir.bbsi.com/news-events/press-releases/detail/384/bbsi-reports-strong-fourth-quarter-and-full-year-2024 |access-date=2026-07-21}}</ref>}}

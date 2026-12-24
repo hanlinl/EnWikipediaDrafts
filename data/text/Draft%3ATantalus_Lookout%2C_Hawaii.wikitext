@@ -1,0 +1,104 @@
+{{AfC submission|d|ai|u=123HELLOITSJE|ns=118|decliner=Nil NZ|declinets=20261014214253|reason2=ns|ts=20261014211524}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=123HELLOITSJE|ns=118|decliner=Sulfurboy|declinets=20261014210533|small=yes|ts=20261014210254}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Thank you for disclosing your LLM use. Unfortunately, how you've used LLM is contrary to Wikipedia policy, and the draft needs to be rewritten from scratch by a human. Please see [[WP:NEWLLM]] for more. [[User:Nil NZ|<span style="color:#000;font-family:Comic Sans MS;border-radius:30px;background-color:#8ACE00;padding:4px 7px 5px 7px">nil</span>]]<sup> [[User talk:Nil NZ|<span style="color:#000">nz</span>]]</sup> 21:42, 14 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: {{Hidden begin}}nowikiI have gathered all the necessary facts and text for an encyclopedic entry about Mount Tantalus and the Tantalus Lookout. Act as an expert encyclopedic writer to expand and smooth my notes below into a seamless, professionally written Wikipedia article. 
+
+Please write the article entirely in standard, flowing text. Use an objective, detached, and completely third-person perspective. Avoid any travel-guide adjectives like "beautiful" or "stunning"—keep the tone completely matter-of-fact.
+
+Please structure the written text into the following sequential sections:
+
+1. INTRODUCTION (LEAD PARAGRAPH)
+Write a formal introductory summary based on my notes. Define what Mount Tantalus is, its phonetic pronunciation, its precise elevation, its parent mountain range, and its geographical prominence directly north of downtown Honolulu. Mention that it serves as a foundation for a significant portion of modern Honolulu.
+
+2. GEOLOGY
+Expand my notes on its geological origin into a formal paragraph. Explain its status as an extinct cinder cone formed during the rejuvenated-stage volcanism of southeastern Oʻahu. Explicitly mention its classification under the Honolulu Volcanics group and connect it to its sister landmarks: Punchbowl Crater, Diamond Head, and Koko Head.
+
+3. TRANSPORTATION AND INFRASTRUCTURE (TANTALUS-ROUND TOP ROAD)
+Write a detailed paragraph about the primary access corridor. Detail the physical characteristics of the Tantalus-Round Top Road, describing it as a winding 7-mile loop that scales the steep terrain to provide access to the peak.
+
+4. HISTORICAL DEVELOPMENT
+Weave my chronological timeline notes into a cohesive historical narrative paragraph. Describe the commencement of construction in 1892 to grant access to cooler mountain elevations, and detail its official designation on August 14, 2009, when it was added to the National Register of Historic Places due to its engineering and cultural significance.
+
+5. TOURISM AND RECREATION
+Incorporate my details about the Puʻu ʻUalakaʻa State Wayside Park and the Tantalus Lookout. Write a smooth descriptive passage listing the specific points visible from the panoramic vantage point: the downtown Honolulu urban skyline, Manoa Valley, Diamond Head crater, Pearl Harbor, and the Pacific Ocean. Conclude the section by describing the recreational hiking activity and the forest trail network managed by the Hawaii Na Ala Hele Trail & Access Program.
+
+---
+MY RAW SOURCE TEXT TO USE FOR THE WRITING:
+"Mount Tantalus ([ˈtæntələs], en) is an extinct cinder cone rising 2,014 ft (614 m) above the southern Koʻolau Range on the Hawaiian island of Oʻahu. Located directly north of downtown Honolulu, the peak serves as one of the most prominent vantage points on the island. A significant portion of modern Honolulu is built upon ancient cinders produced by the mountain.
+
+Geology
+The cinder cone at Mount Tantalus formed during a period known as the rejuvenated-stage volcanism in southeastern Oʻahu, occurring long after the primary shield volcano of the Koʻolau Range went extinct. It is classified as part of the Honolulu Volcanics group, a series of volcanic eruptions that also created landmarks such as Punchbowl Crater, Diamond Head, and Koko Head.
+
+Tantalus-Round Top Road
+Access to the peak and its famous viewing areas is provided by the Tantalus-Round Top Road, a winding 7-mile (11 km) loop that scales the steep mountainside.
+
+History
+1892: Construction first began on the scenic roadway to allow residents and visitors easier access to the cooler mountain elevations.
+2009: On August 14, the road was officially added to the National Register of Historic Places due to its historic engineering and cultural impact.
+
+Tourism and Recreation
+The Puʻu ʻUalakaʻa State Wayside Park is located along the corridor, featuring the designated Tantalus Lookout. This location provides sweeping, panoramic views of:
+The downtown Honolulu urban skyline
+Manoa Valley
+Diamond Head crater
+Pearl Harbor and the Pacific Ocean
+The area is also heavily trafficked by hikers due to its extensive network of interconnecting forest trails managed by the Hawaii Na Ala Hele Trail & Access Program."</nowiki>{{hidden end}} <!--Comment automatically added by the Submission Wizard--> [[User:123HELLOITSJE|123HELLOITSJE]] ([[User talk:123HELLOITSJE|talk]]) 21:15, 14 October 2026 (UTC)}}
+
+----
+
+{{Short description|geographic location in honolulu}}
+{{Draft topics|north-america|earth-and-environment}}
+{{AfC topic|geo}}
+
+{{AI-generated|date=October 2026|reason=[[Special:AbuseLog/45393267|AbuseLog/45393267]]}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox mountain
+| name = Mount Tantalus
+| native_name = {{lang|haw|Puʻu ʻŌhiʻa}}
+| photo = Oahu Tantalus Lookout View.jpg
+| photo_caption = Panoramic view of Honolulu and Diamond Head from the Tantalus Lookout
+| elevation_ft = 2014
+| elevation_m = 614
+| location = [[Oahu|Oʻahu]], [[Hawaii]], U.S.
+| range = [[Koʻolau Range]]
+| coordinates = {{coord|21|19|58|N|157|49|28|W|type:mountain_region:US-HI|display=inline,title}}
+| topo = USGS Honolulu
+| type = [[Cinder cone]]
+| age = [[Pleistocene]]
+| volcanic_arc/belt = [[Honolulu Volcanics]]
+}}
+
+'''Mount Tantalus''' ({{IPA|[ˈtæntələs], en}}) is an extinct [[cinder cone]] rising {{convert|2014|ft|m|0|abbr=on}} above the southern [[Koʻolau Range]] on the Hawaiian island of [[Oahu|Oʻahu]]. Located directly north of downtown [[Honolulu]], the peak serves as one of the most prominent vantage points on the island. A significant portion of modern Honolulu is built upon ancient cinders produced by the mountain.
+
+== Geology ==
+The cinder cone at Mount Tantalus formed during a period known as the rejuvenated-stage volcanism in southeastern Oʻahu, occurring long after the primary shield volcano of the Koʻolau Range went extinct. It is classified as part of the '''Honolulu Volcanics''' group, a series of volcanic eruptions that also created landmarks such as [[Punchbowl Crater]], [[Diamond Head, Hawaii|Diamond Head]], and [[Koko Head]].
+
+== Tantalus-Round Top Road ==
+Access to the peak and its famous viewing areas is provided by the '''Tantalus-Round Top Road''', a winding 7-mile (11 km) loop that scales the steep mountainside. 
+
+=== History ===
+* '''1892:''' Construction first began on the scenic roadway to allow residents and visitors easier access to the cooler mountain elevations.
+* '''2009:''' On August 14, the road was officially added to the [[National Register of Historic Places]] due to its historic engineering and cultural impact.
+
+=== Tourism and Recreation ===
+The '''Puʻu ʻUalakaʻa State Wayside Park''' is located along the corridor, featuring the designated '''Tantalus Lookout'''. This location provides sweeping, panoramic views of:
+* The downtown Honolulu urban skyline
+* [[Manoa Valley]]
+* Diamond Head crater
+* Pearl Harbor and the Pacific Ocean
+
+The area is also heavily trafficked by hikers due to its extensive network of interconnecting forest trails managed by the Hawaii Na Ala Hele Trail & Access Program.
+
+== See also ==
+* [[List of mountain peaks of Hawaii|List of mountains in Hawaii]]
+* [[National Register of Historic Places listings in Oahu]]
+
+== References ==
+{{Reflist}}
+
+[[:Category:Volcanoes of Oahu]]
+[[:Category:National Register of Historic Places in Honolulu]]

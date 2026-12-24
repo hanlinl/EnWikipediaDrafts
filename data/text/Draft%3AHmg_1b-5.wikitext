@@ -1,0 +1,59 @@
+{{Short description|Ion channel toxin}}
+{{orphan|date=November 2026}}
+'''Hmg 1b-5''' is a [[neurotoxin]] derived from the sea anemone ''[[Radianthus magnifica|Heteractis magnifica]]''. Hmg 1b-5 interacts with [[Nicotinic acetylcholine receptor|nicotinic acetylcholine receptors]] and it inhibits the acid-sensing ion channel [[ASIC3]].
+{| class="infobox" style="width: 45 em;"
+! colspan="2" style="text-align:center; font-size:125%;" |Hmg 1b-5
+|-
+| colspan="2" style="text-align:center;" |[[File:AF-C0HLS4-F1.png|frameless|367x367px]]
+|-
+| colspan="2" style="text-align:center;" |Structural image of Hmg 1b-5  -  [[AlphaFold|Alphafold]]-model<ref>{{Cite journal |last1=Fleming |first1=Jennifer |last2=Magana |first2=Paulyna |last3=Nair |first3=Sreenath |last4=Tsenkov |first4=Maxim |last5=Bertoni |first5=Damian |last6=Pidruchna |first6=Ivanna |last7=Lima Afonso |first7=Marcelo Querino |last8=Midlik |first8=Adam |last9=Paramval |first9=Urmila |last10=Žídek |first10=Augustin |last11=Laydon |first11=Agata |last12=Kovalevskiy |first12=Oleg |last13=Pan |first13=Joshua |last14=Cheng |first14=Jun |last15=Avsec |first15=Žiga |date=2025-08-01 |title=AlphaFold Protein Structure Database and 3D-Beacons: New Data and Capabilities |url=https://www.sciencedirect.com/science/article/pii/S0022283625000336 |journal=Journal of Molecular Biology |series=Computation Resources for Molecular Biology |volume=437 |issue=15 |article-number=168967 |doi=10.1016/j.jmb.2025.168967 |pmid=40133787 |issn=0022-2836|doi-access=free }}</ref><ref>{{Cite web |title=AlphaFold Protein Structure Database |url=https://alphafold.ebi.ac.uk/entry/C0HLS4?activeTab=summary |access-date=2026-11-10 |website=alphafold.ebi.ac.uk}}</ref>
+|-
+! colspan="2" style="background:#ccccff; text-align:center;" |Identifiers
+|-
+!Species
+|''[[Radianthus magnifica|Heteractis magnifica]]''
+|-
+!UniProt
+|[https://www.uniprot.org/uniprotkb/C0HLS4/entry C0HLS4 BDSB5_HETMG]
+|-
+! colspan="2" style="background:#ccccff; text-align:center;" |Properties
+|-
+!Length
+|77 amino acids<ref name="KalinaKasheverovKoshelevSintsova2022-1">{{Cite journal |last1=Kalina |first1=Rimma S. |last2=Kasheverov |first2=Igor E. |last3=Koshelev |first3=Sergey G. |last4=Sintsova |first4=Oksana V. |last5=Peigneur |first5=Steve |last6=Pinheiro-Junior |first6=Ernesto Lopes |last7=Popov |first7=Roman S. |last8=Chausova |first8=Victoria E. |last9=Monastyrnaya |first9=Margarita M. |last10=Dmitrenok |first10=Pavel S. |last11=Isaeva |first11=Marina P. |last12=Tytgat |first12=Jan |last13=Kozlov |first13=Sergey A. |last14=Kozlovskaya |first14=Emma P. |last15=Leychenko |first15=Elena V. |date=2022-10-11 |title=Nicotinic Acetylcholine Receptors Are Novel Targets of APETx-like Toxins from the Sea Anemone Heteractis magnifica |journal=Toxins |volume=14 |issue=10 |pages=697 |doi=10.3390/toxins14100697 |doi-access=free |issn=2072-6651 |pmc=9611977 |pmid=36287966}}</ref><ref name="UniProt-1">{{Cite web |title=UniProt C0HLS4 · BDSB5_HETMG |url=https://www.uniprot.org/uniprotkb/C0HLS4/entry |access-date=2026-11-10 |website=UniProt |language=en}}</ref>
+|-
+!Mass
+|4.57 KDa<ref name="KalinaKasheverovKoshelevSintsova2022-1" />
+|-
+!Modifications
+|[[Disulfide bond]] positions:<ref name="UniProt-1" />
+40↔73
+42↔66
+56↔74
+|-
+!amino acid sequence of 
+Hmg 1b-5                                                                                 <span style="color:#008000;">- Signal peptide</span> <span style="color:#ff8c00;">- Propeptide</span><span style="color:#0000ff;">- Mature peptide</span>
+|<span style="color:#008000;">Met-Asp-Tyr-Gln-Arg-Leu-Leu-Phe-Leu-Phe-Ala-Val-Ala-Met-Val-Ile-Thr-Thr-Thr-Val-Ala</span>-<span style="color:#ff8c00;">Leu-Pro-Gln-Asp-Thr-Ala-Leu-Met-Asp-Gly-Gln-Leu-Gln</span>-Lys-Arg-<span style="color:#0000ff;">Gly-Thr-Pro-Cys-Lys-Cys-Leu-Gly-Tyr-Thr-Gly-Val-Tyr-Trp-Phe-Met-Ile-Thr-Arg-Cys-Pro-Asn-Gly-His-Gly-Tyr-Asn-Leu-Ser-Cys-Pro-Tyr-Phe-Leu-Gly-Val-Cys-Cys-Val-Lys-Lys</span>
+|}
+
+== Etymology ==
+Hmg 1b-5 is a neurotoxin named after the sea anemone ''Heteractis magnifica'', from which it is derived.<ref name="KalinaKasheverovKoshelevSintsova2022-1" /> The 1b refers to its classification within class 1b of the APETx-like peptides, while the number 5 distinguishes it from other related peptides in the same group.<ref name="KalinaKasheverovKoshelevSintsova2022-1" />
+
+== Source ==
+''Heteractis magnifica'' is also known as the magnificent sea anemone, or Ritteri anemone, and belongs to the [[Family (taxonomy)|family]] ''[[Stichodactylidae]].''<ref name="KalinaKasheverovKoshelevSintsova2022-1" /> ''Heteractis magnifica'' produces and stores toxins within the [[Nematocyst (dinoflagellate)|nematocyst]] organelle of nematoblast cells.<ref name="LiMaoHuangLiao2024-1" /> A short extension of the nematocyst located on the surface of the cell initiates a mechanism that causes penetration of the target organism and release of the toxins.<ref name="LiMaoHuangLiao2024-1">{{Cite journal |last1=Li |first1=Ming |last2=Mao |first2=Kailin |last3=Huang |first3=Meiling |last4=Liao |first4=Yanling |last5=Fu |first5=Jinxing |last6=Pan |first6=Kun |last7=Shi |first7=Qiong |last8=Gao |first8=Bingmiao |date=2024-01-28 |title=Venomics Reveals the Venom Complexity of Sea Anemone Heteractis magnifica |journal=Marine Drugs |volume=22 |issue=2 |pages=71 |doi=10.3390/md22020071 |doi-access=free |issn=1660-3397 |pmc=10890322 |pmid=38393042}}</ref> ''Heteractis magnifica'' and other anemones use toxins to deter predators and capture prey.<ref name="LiMaoHuangLiao2024-1" /> Hmg 1b-5 is one of the many toxins that are produced. Its specific role is not yet understood.<ref name="KalinaKasheverovKoshelevSintsova2022-1" />
+== Chemistry ==
+Hmg 1b-5 belongs to the APETx-like peptide family class 1b, a group of related peptides found in ''Heteractis magnifica''.<ref name="KalinaKasheverovKoshelevSintsova2022-1" /> These peptides share similarities with other toxins, including APETx1–4 and BDS toxins.<ref name="KalinaKasheverovKoshelevSintsova2022-1" /> Hmg 1b-5 counts 77 amino acids in total, containing a 21-amino-acid [[signal peptide]], and 13-amino acid propeptide, both part of the [[Protein precursor|precursor protein]] together with the mature [[peptide]] consisting of 41 amino acids.<ref name="KalinaKasheverovKoshelevSintsova2022-1" /> The molecular mass of Hmg 1b-5 was determined to be 4572.06 Da.<ref name="KalinaKasheverovKoshelevSintsova2022-1" /> The 21-amino-acid signal peptide forms an [[Alpha helix|α-helix]] at the N-terminal of the protein. The 13-amino-acid propeptide adopts a coil conformation that connects the [[N-terminus|N-terminal]] α-helix with the [[C-terminus|C-terminal]] [[Beta sheet|β-sheet]] domain.<ref name="UniProt-1" />
+
+== Target and mode of action ==
+Hmg 1b-5 acts on acid-sensing ion channel 3 ([[ASIC3]]) and on nicotinic acetylcholine receptors (nAChR).<ref name="KalinaKasheverovKoshelevSintsova2022-1" /> It inhibits the rat ASIC3 channel with an [[IC50|IC₅₀]] of 13.8 ± 0.6 μM.<ref name="KalinaKasheverovKoshelevSintsova2022-1" /> At a concentration of 100 μM, Hmg 1b-5 produced a maximum inhibition of approximately 78% of the inward ion current.<ref name="KalinaKasheverovKoshelevSintsova2022-1" /> ASIC3 is a proton-activated [[ion channel]] that is highly selective for sodium ions. It is abundantly expressed in sensory neurons. When exposed to acidic conditions, the channel opens and sodium ions flow into the cell. ASIC3 converts prolonged tissue acidity into pain signals.<ref>{{Cite journal |last1=Dulai |first1=Jasdip Singh |last2=Smith |first2=Ewan St. John |last3=Rahman |first3=Taufiq |date=2021-01-01 |title=Acid-sensing ion channel 3: An analgesic target |url=https://doi.org/10.1080/19336950.2020.1852831 |journal=Channels |publisher=Taylor & Francis |volume=15 |issue=1 |pages=94–127 |doi=10.1080/19336950.2020.1852831 |issn=1933-6950 |pmc=7801124 |pmid=33258401}}</ref><ref>{{Cite web |title=Q9UHC3 · ASIC3_HUMAN UniProt |url=https://www.uniprot.org/uniprotkb/Q9UHC3/entry |access-date=2026-11-10 |website=UniProt |language=en}}</ref> Inhibition of ASIC3 channel activity by Hmg 1b-5, reduces the inward current by an unknown mechanism.<ref name="KalinaKasheverovKoshelevSintsova2022-1" />
+
+At 20 μM Hmg 1b-5 binds to muscle-type nicotinic acetylcholine receptors, and at 40 μM to human [[α7 nAChR]]s.<ref name="KalinaKasheverovKoshelevSintsova2022-1" /> nAChRs are [[Ligand-gated ion channel|ligand-gated ion channels]] that open when [[acetylcholine]] binds.<ref name="Dani2015-1" /><ref name="KalinaKasheverovKoshelevSintsova2022-1" /> They can contribute to the release of [[neurotransmitter]]s and neuronal excitability.<ref name="Dani2015-1">{{Cite book |last=Dani |first=John A. |chapter=Neuronal Nicotinic Acetylcholine Receptor Structure and Function and Response to Nicotine |date=2015 |title=Nicotine Use in Mental Illness and Neurological Disorders |series=International Review of Neurobiology |volume=124 |pages=3–19 |doi=10.1016/bs.irn.2015.07.001 |issn=2162-5514 |pmc=4795468 |pmid=26472524 |isbn=978-0-12-801583-4 }}</ref> At nAChRs, Hmg 1b-5 competes for receptor binding with other toxins such as [[Α-Bungarotoxin|α-bungarotoxin]].<ref name="KalinaKasheverovKoshelevSintsova2022-1" /> However, its precise mechanism of binding and its effect on receptor function have not yet been established.
+
+== Toxicity ==
+The effects of Hmg 1b-5 inhibition of ASIC3 channels on pain signaling have not been established. No investigation of Hmg 1b-5 toxicity has been reported, and its effects are therefore unknown. Similar to ASIC3 channels, the effects of Hmg 1b-5 on nAChRs and regulating neuronal activity have not been established.<ref name="KalinaKasheverovKoshelevSintsova2022-1" />
+
+== References ==
+<references />
+
+[[Category:Ion channel toxins]]
+[[Category:Peptides]]
+[[Category:Sea anemone toxins]]

@@ -1,0 +1,96 @@
+{{AfC submission|d|ai|u=JohnVeloso|ns=118|decliner=Helpful Raccoon|declinets=20261117054749|ts=20261112185921}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Please ''delete'' (not just rewrite) all text, while keeping the review templates, and start over without an LLM. See [[Help:Your first article]] for general advice. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 05:47, 17 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to assist with formatting this article in English. I provided biographical information, exhibition history, publications and references to existing articles and interviews. I reviewed the content and made corrections based on my knowledge of the subject.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:JohnVeloso|JohnVeloso]] ([[User talk:JohnVeloso|talk]]) 18:59, 12 November 2026 (UTC)}}
+
+----
+
+{{Short description|Italian contemporary artist (born 1982)}}
+{{Draft topics|biography|visual-arts|philosophy-and-religion}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox artist
+| name = Giovanni Ozzola
+| birth_date = {{Birth date and age|1982|3|13|df=yes}}
+| birth_place = Florence, Italy
+| nationality = Italian
+| field = Photography, video art, installation, sculpture, engraving
+| awards = Premio Cairo (2011)
+}}
+
+'''Giovanni Ozzola''' (born 13 March 1982) is an Italian contemporary artist working in photography, video, installation, sculpture and engraving. His works often feature horizons, natural light, abandoned architecture and traces of human activity. Born in [[Florence]], he lives and works in [[Tenerife]], in the [[Canary Islands]].<ref name="gazelli">{{cite web |title=Giovanni Ozzola |url=https://gazelliarthouse.com/artists/giovanni-ozzola/overview/ |website=Gazelli Art House |access-date=12 November 2026}}</ref><ref name="valentini">{{cite news |last=Valentini |first=Manuela |title=Giovanni Ozzola, sulla sottile linea di confine tra interno ed esterno |url=https://www.exibart.com/mostre/giovanni-ozzola-sulla-sottile-linea-di-confine-tra-interno-ed-esterno/ |work=Exibart |date=31 March 2026 |language=it |access-date=12 November 2026}}</ref>
+
+His work has been shown in exhibitions in Europe, Asia and Africa, including at the [[Mori Art Museum]] in Tokyo, the [[Fosun Foundation]] in Shanghai and the District Six Museum in Cape Town. In 2011 he won the [[Premio Cairo]] for the photographic diptych ''Don't Ask Me Ask Yourself''.<ref name="gazelli"/><ref name="cairo">{{cite web |title=Giovanni Ozzola: 12° Premio Cairo |url=https://premiocairo.it/en/12-premio-cairo/giovanni-ozzola |website=Premio Cairo |access-date=12 November 2026}}</ref>
+
+== Early life and career ==
+Ozzola was born in Florence in 1982. After spending time in London, he returned to Italy in 2001. He participated in ''Spread in Prato'' in 2002. In the early stages of his career, he worked with curator [[Pier Luigi Tazzi]], who was involved in several exhibitions featuring Ozzola. In 2003, Ozzola participated in ''Happiness: A Survival Guide for Art and Life'', the inaugural exhibition of the [[Mori Art Museum]] in Tokyo, for which Tazzi was a guest curator alongside museum director David Elliott.<ref name="siviero">{{cite web |title=Giovanni Ozzola |url=https://casamuseosiviero.toscana.it/evento/-/descrizione/giovanni-ozzola/14ba07f8-ed4b-4cc8-850f-3a3003d50522 |website=Casa Museo Rodolfo Siviero, Regione Toscana |language=it |access-date=12 November 2026}}</ref><ref name="mori">{{cite web |title=Mori Art Museum Inaugural Exhibition: Happiness: A Survival Guide for Art and Life |url=https://www.mori.art.museum/english/contents/happiness/public/main.html |publisher=Mori Art Museum |access-date=12 November 2026}}</ref>
+
+Tazzi curated Ozzola's first solo exhibition at Dryphoto in Prato in 2004, which extended to several venues in the city and was accompanied by the book ''Looking for Adventures in a Blue Planet''. Ozzola later participated in ''Rites de Passage'' at SCHUNCK-Glaspaleis in Heerlen, Netherlands (2009), an exhibition to which Tazzi contributed as guest curator.<ref name="siviero"/><ref name="heerlen">{{cite news |title=Rites de Passage |url=https://1995-2015.undo.net/it/mostra/89007 |work=UnDo.Net |date=18 June 2009 |access-date=12 November 2026}}</ref><ref name="exibart-heerlen">{{cite news |title=Molta Italia per il debutto di Schunck, nuovo centro d’arte olandese |url=https://doc.exibart.com/onpaper/pdf/20090720.pdf |work=Exibart |date=20 July 2009 |language=it |access-date=12 November 2026}}</ref>
+
+He began exhibiting with Galleria Continua in San Gimignano in the mid-2000s. During the 2010s and early 2020s, he presented solo exhibitions in London, Beijing, Seoul, Cape Town, Havana and Shanghai.<ref name="seoul">{{cite web |title=Soul and Metal |url=https://313artproject.com/exhibitions/117-soul-and-metal-giovanni-ozzola-solo-exhibition/ |website=313 Art Project |access-date=12 November 2026}}</ref><ref name="seoul21">{{cite web |title=Giovanni Ozzola: No One Could Save Me But You |url=https://www.mutualart.com/Exhibition/Giovanni-Ozzola--No-One-Could-Save-Me-Bu/2DE00F5FDFED9DFC |website=MutualArt |access-date=12 November 2026}}</ref><ref name="gazelli-bio">{{cite web |title=Giovanni Ozzola: Biography |url=https://gazelliarthouse.com/artists/giovanni-ozzola/biography/ |website=Gazelli Art House |access-date=12 November 2026}}</ref>
+
+== Work and critical reception ==
+Ozzola's practice includes photographs, videos and sculptural installations. Light, horizons and architectural openings are recurring visual elements. Reviewing ''Il cielo dentro'' in Rome in 2026, Manuela Valentini of ''Exibart'' discussed the way his photographs use abandoned buildings and openings towards the landscape to connect interior and exterior spaces.<ref name="valentini"/>
+
+The artist has photographed abandoned coastal bunkers, incorporating their weathered surfaces, graffiti and views of the sea into his images. In ''Il Giornale dell'Arte'', Andrea Tinterri discussed these photographs alongside ''Scars – towards ourselves'', a project in which Ozzola engraves historical navigational routes on slate. Tinterri also considered works made from nautical bells and casts of marked walls.<ref name="tinterri">{{cite news |last=Tinterri |first=Andrea |title=Giovanni Ozzola: rotte e mappe per scrutare l'orizzonte |url=https://www.ilgiornaledellarte.com/Articolo/Giovanni-Ozzola-rotte-e-mappe-per-scrutare-lorizzonte |work=Il Giornale dell'Arte |date=26 June 2025 |language=it |access-date=12 November 2026}}</ref>
+
+The video installation ''Garage'' (2011) shows a garage shutter opening and closing on a view of the sea. In an essay on Ozzola's 2026 Venice exhibition, critic Aurelio Andrighetto considered the work in relation to changing light and visual perception.<ref name="andrighetto">{{cite news |last=Andrighetto |first=Aurelio |title=Respiri fotografici da un rio all'altro |url=https://www.doppiozero.com/respiri-fotografici-da-un-rio-allaltro |work=Doppiozero |date=24 August 2026 |language=it |access-date=12 November 2026}}</ref>
+
+''Sin tiempo'' (2017) is a video involving the [[Silbo Gomero]], the whistled language of [[La Gomera]]. The work was discussed in an interview published by ''Artforum China'' in February 2018, on the occasion of ''Fallen Blossom – Whispering'' in Beijing. The interview also addressed Ozzola's use of light, personal memory and the relationship between natural and manufactured objects.<ref name="artforum-cn">{{cite interview |title=乔瓦尼·欧祖拉谈“陨落之花——窃语” |url=https://www.artforum.com.cn/interviews/11206 |interviewer=郭锦泓 |subject=Giovanni Ozzola |work=Artforum China |date=22 February 2018 |language=zh |access-date=12 November 2026}}</ref>
+
+His 2019 exhibition ''Octillion'' at Galleria Continua, San Gimignano, was reviewed by Giorgio Verzotti in the May 2019 issue of ''Artforum International''.<ref name="artforum-us">{{cite magazine |last=Verzotti |first=Giorgio |title=Giovanni Ozzola |url=https://www.artforum.com/print/reviews/201905/giovanni-ozzola-79633 |magazine=Artforum International |date=May 2019 |access-date=12 November 2026}}</ref>
+
+In a 2021 interview with Annalisa D'Amelio for the British publication ''ARTeyes'', Ozzola described stars as symbols of orientation and discussed his preference for arranging different media into unified exhibitions.<ref name="arteyes">{{cite news |last=D'Amelio |first=Annalisa |title=Giovanni Ozzola |url=https://www.arteyes.co.uk/2021/10/20/giovanni-ozzola-interview/ |work=ARTeyes |date=20 October 2021 |access-date=12 November 2026}}</ref> In an interview with Ilaria Baratta for ''Finestre sull'Arte'' in July 2026, he described the horizon as both an external, geographical reference and a metaphor for interior experience and memory.<ref name="baratta">{{cite news |last=Baratta |first=Ilaria |title=Intervista a Giovanni Ozzola: I miei orizzonti sono le mie opere: il modo d'indagare l'ignoto e noi stessi |url=https://www.finestresullarte.info/interviste/giovanni-ozzola-intervista-i-miei-orizzonti-sono-le-mie-opere-ignoto-noi-stessi |work=Finestre sull'Arte |date=29 July 2026 |language=it |access-date=12 November 2026}}</ref>
+
+In 2026, his Venice exhibition ''Albedo – You See Me in the Twilight'', curated by Giorgio Galotti and Shen Qilan, combined photographic works, nautical bells and video across two spaces separated by a canal. It took place in the city in occasion of the 61st Venice Biennale.<ref name="andrighetto"/>
+
+== Selected exhibitions ==
+=== Solo exhibitions ===
+* 2026 – ''Albedo – You See Me in the Twilight'', Beatrice Burati Anderson, Venice, Italy.<ref name="andrighetto"/>
+* 2026 – ''Il cielo dentro'', Galleria Continua / The St. Regis Rome, Rome, Italy.<ref name="valentini"/>
+* 2023 – ''Senza te, senza nord, senza titolo'', Manifattura Tabacchi, Florence, Italy.<ref name="gazelli-bio"/>
+* 2023 – ''For a Little While'', Galleria Continua, Paris, France.<ref name="gazelli-bio"/>
+* 2022 – ''Traces of Wind'', Galleria Continua, Beijing, China.<ref name="gazelli-bio"/>
+* 2021 – ''No One Could Save Me But You'', 313 Art Project, Seoul, South Korea.<ref name="seoul21"/>
+* 2021 – ''Contando Estrellas'', Gazelli Art House, London, United Kingdom.<ref name="arteyes"/>
+* 2019 – ''If I Had to Explain, You Wouldn't Understand'', Fosun Foundation, Shanghai, China.<ref name="gazelli"/>
+* 2019 – ''Octillion'', Galleria Continua, San Gimignano, Italy.<ref name="artforum-us"/>
+* 2018 – ''Rutas de Sangre'', Convent of San Francisco de Asís, Havana, Cuba.<ref name="gazelli"/>
+* 2017–2018 – ''Fallen Blossom – Whispering'', Galleria Continua, Beijing, China.<ref name="artforum-cn"/>
+* 2016 – ''Adrift'', District Six Museum Homecoming Centre, Cape Town, South Africa.<ref name="gazelli"/>
+* 2015 – ''Dove nasce il vento'', Gazelli Art House, London, United Kingdom.<ref name="gazelli"/>
+* 2015 – Solo exhibition, 313 Art Project, Seoul, South Korea.<ref name="seoul"/>
+* 2004 – ''Giovanni Ozzola'', Dryphoto and other venues, Prato, Italy (curated by Pier Luigi Tazzi).<ref name="siviero"/>
+
+=== Group exhibitions ===
+* 2025 – ''Fantastica'', 18th Quadriennale d'Arte, Rome, Italy.<ref name="tinterri"/>
+* 2023 – Chengdu Biennale, Chengdu, China.<ref name="gazelli-bio"/>
+* 2018 – ''Recto Verso'', Fondation Louis Vuitton, Paris, France.<ref name="gazelli-bio"/>
+* 2009 – ''Rites de Passage'', SCHUNCK-Glaspaleis, Heerlen, Netherlands.<ref name="heerlen"/><ref name="exibart-heerlen"/>
+* 2003 – ''Happiness: A Survival Guide for Art and Life'', Mori Art Museum, Tokyo, Japan.<ref name="mori"/>
+
+== Awards ==
+* 2011 – Premio Cairo, for ''Don't Ask Me Ask Yourself''.<ref name="cairo"/>
+* 2010 – Talent Prize.<ref name="more">{{cite web |title=Giovanni Ozzola |url=https://moremuseum.org/omeka/collections/show/39 |website=MoRE Museum |access-date=12 November 2026}}</ref>
+* 2008 – Premio Terna.<ref name="more"/>
+
+== Publications ==
+* Ozzola, Giovanni. ''Atlas''. Quodlibet, 2025. ISBN 9788822924070.<ref>{{cite web |title=Atlas. Ediz. italiana e inglese |url=https://www.ibs.it/atlas-ediz-italiana-inglese-libro-giovanni-ozzola/e/9788822924070 |website=IBS |access-date=12 November 2026}}</ref>
+
+* ''Looking for Adventures in a Blue Planet''. Gli Ori, 2004 (curated by Pier Luigi Tazzi).<ref name="siviero"/>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://giovanniozzola.com/ Official website]
+* [https://www.galleriacontinua.com/artists/giovanni-ozzola-57 Giovanni Ozzola at Galleria Continua]
+
+[[:Category:1982 births]]
+[[:Category:Living people]]
+[[:Category:Artists from Florence]]
+[[:Category:Italian contemporary artists]]
+[[:Category:Italian installation artists]]
+[[:Category:Italian video artists]]

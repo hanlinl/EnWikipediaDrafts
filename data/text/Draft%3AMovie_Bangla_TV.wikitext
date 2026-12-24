@@ -1,0 +1,48 @@
+{{AfC submission|d|corp|u=Shadi Muktadir|ns=118|decliner=Rht bd|declinets=20261201174632|ts=20261201164541}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=No significant coverage in independent reliable sources. [[User:Rht bd|Rht bd]] ([[User talk:Rht bd|talk]]) 17:46, 1 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Gemini to help format my verified research notes and citations into neutral Wikipedia Wikitext markup, and manually verified all facts and sources before submitting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Shadi Muktadir|Shadi Muktadir]] ([[User talk:Shadi Muktadir|talk]]) 16:45, 1 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Shadi Muktadir|Shadi Muktadir]] ([[User talk:Shadi Muktadir|talk]]) 16:43, 1 December 2026 (UTC)}}
+
+----
+{{Short description|Bangladeshi Internet Protocol television channel}}
+{{Draft topics|media|south-asia}}
+{{AfC topic|media}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox television channel
+| name          = Movie Bangla TV
+| country       = [[Bangladesh]]
+| broadcast_area = Online ([[Internet Protocol television|IPTV]])
+| owner         = Alve Tech Limited
+| key_people    = Golam Muktadir (Managing Director)
+| launch_date   = {{Start date|2021|11|07}}
+| headquarters  = [[Mirpur Model Thana|Mirpur]], [[Dhaka]], Bangladesh
+| website       = {{URL|https://moviebangla.tv}}
+}}
+
+'''Movie Bangla TV''' ({{lang-bn|মুভি বাংলা টিভি}}) is a Bangladeshi [[Internet Protocol television]] (IPTV) channel based in [[Dhaka]]. It was among the first group of 14 IPTV channels granted conditional approval by the [[Ministry of Information and Broadcasting (Bangladesh)|Ministry of Information and Broadcasting]] in November 2021.
+
+== History ==
+According to the broadcaster, Movie Bangla TV initially began experimental operations in 2014 under the ownership of Alvi Tech Limited.
+
+On 7 November 2021 (announced in a ministry circular on 8 November 2021), the Ministry of Information and Broadcasting issued conditional registration approval to 14 Bangladeshi IPTV channels, including Movie Bangla TV, subject to compliance with national broadcasting policies. According to self-published statements on the channel's website and mobile application listings, the channel subsequently received a No Objection Certificate (NOC) from the [[Bangladesh Telecommunication Regulatory Commission]] (BTRC) on 10 January 2022.
+
+== Programming ==
+Movie Bangla TV distributes Bengali-language entertainment, films, news, and cultural programming online via its official website and social media platforms.
+
+== See also ==
+* [[Television in Bangladesh]]
+* [[List of television stations in Bangladesh]]
+
+== References ==
+{{Reflist|refs=
+<ref name="DailyStar2021">{{cite news |title=14 IPTV channels get conditional approval |url=https://www.thedailystar.net/news/bangladesh/news/14-iptv-channels-get-conditional-approval-2225036 |work=[[The Daily Star (Bangladesh)|The Daily Star]] |date=8 November 2021 |access-date=1 December 2026}}</ref>
+<ref name="OfficialAbout">{{cite web |title=About Us – Movie Bangla TV |url=https://moviebangla.tv/about-founder/ |website=Movie Bangla TV |language=bn |access-date=1 December 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://moviebangla.tv}}

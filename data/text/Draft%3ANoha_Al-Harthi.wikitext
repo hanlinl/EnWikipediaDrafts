@@ -1,0 +1,57 @@
+{{AfC submission|d|ai|u=Nohaalharthi01|ns=118|decliner=Mwwv|declinets=20261112142636|ts=20261111183601}} <!-- Do not remove this line! -->
+
+{{AfC comment|1={{tq|[D]rafting and refining}}, unless the refining was limited to solely basic copy-editing and none of the initially generated wording made it into the final product, is still [[WP:LLM|prohibited LLM usage]]. [[User:mwwv|<span style="color:#f80;font-family:'Cascadia Code',monospace">'''mwwv'''</span>]] [[User Talk:mwwv|<span style="color:#f80"><sup>converse</sup></span>]]∫[[Special:Contribs/Mwwv|<span style="color:#f80"><sub>edits</sub></span>]] 14:26, 12 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to assist with researching publicly available sources, organizing references, and drafting and refining the article’s text. The draft concerns my own biography, and I have disclosed this conflict of interest on my Wikipedia user page. The article draws on published academic and media sources and is submitted for independent editorial review.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Nohaalharthi01|Nohaalharthi01]] ([[User talk:Nohaalharthi01|talk]]) 18:36, 11 November 2026 (UTC)}}
+
+----
+
+{{Short description|Saudi computer scientist and technology executive working in artificial intelligence}}
+{{Draft topics|women|computing}}
+{{AfC topic|blp}}
+
+{{Infobox person
+| name = Noha Ahmed Al-Harthi
+| occupation = Computer scientist and technology executive
+| education = [[Effat University]] (BSc)<br />[[King Abdullah University of Science and Technology]] (MSc, PhD)
+| employer = [[NEOM]]
+| known_for = Work in artificial intelligence and emerging technologies; high-performance computing research
+}}
+
+'''Noha Ahmed Al-Harthi''' is a Saudi computer scientist and technology executive whose work includes [[artificial intelligence]], [[emerging technologies]] and [[robotics]]. She has held technology leadership positions at [[NEOM]], where her responsibilities have included artificial intelligence and machine learning.<ref name="Hia2024">{{cite news |last=Hisham |first=Shorouq |title=الدكتورة "نهى الحارثي".. قصة نجاح ملهمة تُتوج بحصولها على جائزة المرأة العربية للعلوم والتكنولوجيا لعام 2024 |url=https://www.hiamag.com/لايف-ستايل/مهن-وأعمال/1774444-الدكتورة-نهى-الحارثي-قصة-نجاح-ملهمة-تُتوج-بحصولها-على-جائزة-المرأة |work=هي |date=10 November 2024 |language=ar |access-date=11 November 2026}}</ref> Earlier, she conducted research in [[high-performance computing]] (HPC) at the [[King Abdullah University of Science and Technology]] (KAUST). She was the lead author of a research paper associated with a KAUST team's receipt of the 2020 Gauss Centre for Supercomputing Award.<ref name="Gauss2020">{{cite web |title=KAUST Research Team Wins 2020 GCS Award |url=https://www.gauss-centre.eu/news/newsflashes/kaust-research-team-wins-2020-gcs-award |website=Gauss Centre for Supercomputing |year=2020 |access-date=11 November 2026}}</ref>
+
+== Education ==
+
+Al-Harthi earned a bachelor's degree in information systems from [[Effat University]] in 2011, a master's degree in computer science from KAUST in 2012 and a PhD in computer science from KAUST in 2019.<ref name="KAUSTprofile">{{cite web |title=Noha AlHarthi |url=https://cemse.kaust.edu.sa/profiles/noha-alharthi |website=Computer, Electrical and Mathematical Sciences and Engineering, KAUST |access-date=11 November 2026}}</ref> At KAUST's Extreme Computing Research Center, she studied algorithms and computational approaches to acoustic and electromagnetic wave propagation under the supervision of David Keyes and Hakan Bagci.<ref name="KAUSTprofile" />
+
+== Career ==
+
+=== Technology leadership ===
+
+Al-Harthi joined NEOM in 2020 as a technology lead. In a 2021 interview with KAUST Alumni, she discussed robotics projects, plans for a robotics development center and collaborations with universities and other research institutions.<ref name="KAUSTalumni">{{cite web |last=Pappas |first=Melissa |title=Noha Ahmed Al-Harthi (PhD '19, MS '12) |url=https://alumni.kaust.edu.sa/home/meet-alumni/blog/alumni-spotlight/2021/11/01/noha-ahmed-al-harthi |website=KAUST Alumni |date=1 November 2021 |access-date=11 November 2026}}</ref>
+
+In January 2024, ''[[Arab News]]'' profiled her as NEOM's robotics and emerging technologies manager. It reported work in robotics, human–machine interfaces and computing, and stated that she had been appointed to a NEOM executive committee.<ref name="ArabNews2024">{{cite news |title=Who's Who: Noha Al-Harthi, NEOM's robotics and emerging technologies manager |url=https://www.arabnews.pk/saudi-arabia/whos-who-noha-al-harthi-neoms-robotics-and-emerging-technologies-manager-2442141 |work=Arab News |date=15 January 2024 |access-date=11 November 2026}}</ref>
+
+=== Artificial intelligence and emerging technologies ===
+
+Her work at NEOM has encompassed AI, machine learning, advanced robotics and high-performance computing, as described in a November 2024 profile published by ''Hia'' magazine.<ref name="Hia2024" /> A 2025 Women in Data Science conference programme at [[Prince Sultan University]] listed her as a keynote speaker and identified her as Head of Emerging Technologies at NEOM.<ref name="WiDS2025">{{cite web |title=WiDS PSU 2025: Eighth International Women in Data Science Conference |url=https://easychair.org/cfp/WIDSPSU2025 |website=EasyChair |access-date=11 November 2026}}</ref>
+
+Al-Harthi also contributed to research collaborations on connected devices and aerial data collection. In journal articles published in 2024 and 2025, she was listed as a co-author on studies of low-power collection of [[Internet of things]] data using [[unmanned aerial vehicles]].<ref name="IEEE2024">{{cite journal |last1=Khalifa |first1=Omar |last2=Kouzayha |first2=Nour |last3=Hussaini |first3=Mohammed Abdullah |last4=ElSawy |first4=Hesham |last5=Al-Harthi |first5=Noha |last6=Elmirghani |first6=Jaafar |last7=Hanif |first7=Mansoor |last8=Al-Naffouri |first8=Tareq Y. |title=Energy Conservative Data Aggregation for IoT Devices: An Aerial Wake-Up Radio Approach |journal=IEEE Internet of Things Journal |year=2024 |volume=11 |issue=2 |pages=2006–2026 |doi=10.1109/JIOT.2023.3292305}}</ref><ref name="IEEE2025">{{cite journal |last1=Khalifa |first1=Omar |last2=Mohammed |first2=Anas S. |last3=Alhejab |first3=Ali |last4=Abdelrahman |first4=Abdelrahman S. |last5=Al-Radhwan |first5=Ahmed |last6=Zhagypar |first6=Ruslan |last7=ElSawy |first7=Hesham |last8=Kouzayha |first8=Nour |last9=Al-Harthi |first9=Noha |last10=Elmirghani |first10=Jaafar |last11=Aksoy |first11=Zekeriya |last12=Al-Naffouri |first12=Tareq Y. |title=Energy-Efficient Aerial Data Aggregation for IoT: From Prototyping to Large-Scale Implementation |journal=IEEE Transactions on Instrumentation and Measurement |year=2025 |volume=74 |pages=1–18 |doi=10.1109/TIM.2024.3497061}}</ref>
+
+== Scientific research ==
+
+Al-Harthi co-authored the 2019 paper ''Extreme Scale FMM-Accelerated Boundary Integral Equation Solver for Wave Scattering'', published in ''[[SIAM Journal on Scientific Computing]]''. The paper addressed large-scale computation for wave-scattering problems through accelerated numerical methods.<ref name="SIAM2019">{{cite journal |last1=Abduljabbar |first1=Mustafa |last2=Al Farhan |first2=Mohammed |last3=Al-Harthi |first3=Noha |last4=Chen |first4=Rui |last5=Yokota |first5=Rio |last6=Bagci |first6=Hakan |last7=Keyes |first7=David |title=Extreme Scale FMM-Accelerated Boundary Integral Equation Solver for Wave Scattering |journal=SIAM Journal on Scientific Computing |year=2019 |volume=41 |issue=3 |pages=C245–C268 |doi=10.1137/18M1173599}}</ref>
+
+She was the lead-listed author of ''Solving Acoustic Boundary Integral Equations Using High Performance Tile Low-Rank LU Factorization'', which appeared in the proceedings of the 2020 ISC High Performance conference. The paper investigated methods of solving acoustic boundary integral equations efficiently on high-performance computing systems. A KAUST research team including Al-Harthi received the 2020 Gauss Centre for Supercomputing Award for this work.<ref name="Springer2020">{{cite conference |last1=Al-Harthi |first1=Noha |last2=Alomairy |first2=Rabab |last3=Akbudak |first3=Kadir |last4=Chen |first4=Rui |last5=Ltaief |first5=Hatem |last6=Bagci |first6=Hakan |last7=Keyes |first7=David |title=Solving Acoustic Boundary Integral Equations Using High Performance Tile Low-Rank LU Factorization |book-title=High Performance Computing: ISC High Performance 2020 |year=2020 |pages=209–229 |publisher=Springer |doi=10.1007/978-3-030-50743-5_11}}</ref><ref name="Gauss2020" />
+
+== Recognition ==
+
+* '''2020:''' Gauss Centre for Supercomputing Award, as part of a KAUST research team.<ref name="Gauss2020" />
+* '''2022:''' Science and Technology Woman of the Year at the Arabian Business KSA Women Excellence Awards.<ref name="Sabq2022">{{cite news |title=نهى الحارثي تتوج بجائزة أريبيان بزنس لفئة العلوم والتكنلوجيا |url=https://sabq.org/article/KwzvZrr |work=سبق |date=22 March 2022 |language=ar |access-date=11 November 2026}}</ref>
+* '''2024:''' Arab Woman Award for Science and Technology, reported by ''Hia'' and ''Sabq''.<ref name="Hia2024" /><ref name="Sabq2024">{{cite news |title="الحارثي" تفوز بجائزة المرأة العربية للعلوم والتكنولوجيا لعام 2024 |url=https://sabq.org/article/7ScwJ6v |work=سبق |date=2 November 2024 |language=ar |access-date=11 November 2026}}</ref>
+* '''2024:''' Ada Lovelace Special Recognition Award for Women in ICT, recorded in the WomenTech Network's winners list.<ref name="WomenTech2024">{{cite web |title=Winners: WomenTech Global Awards 2024 |url=https://www.womentech.net/women-tech-awards/winners/2024 |website=WomenTech Network |access-date=11 November 2026}}</ref>
+
+== References ==
+{{reflist}}
+
+<!-- This draft concerns its submitter, who should disclose a conflict of interest and request independent editorial review. Independent media coverage must be evaluated for notability before submission. -->

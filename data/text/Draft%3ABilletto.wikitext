@@ -1,0 +1,50 @@
+{{AfC submission|d|ai|u=JohanBilletto|ns=118|decliner=ChrysGalley|declinets=20261111102949|reason2=corp|ts=20261111091837}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Unfortunately you cannot use AI at all in Wikipedia, with 2 narrow exceptions. See [[WP:NOLLM]]. So text drafted by AI (and it looks to be an AI draft, including source attribution) needs to be deleted and rewritten by a human.  The second and perhaps bigger problem is the requirement for Corporate Depth as itemised in [[WP:NCORP]]. Very few companies can meet this hurdle, so that if you want to improve this draft you need to be sure that your reliable sources give that level of information according to the NCORP guideline. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 10:29, 11 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to research and verify the sources and to write the draft text.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:JohanBilletto|JohanBilletto]] ([[User talk:JohanBilletto|talk]]) 09:18, 11 November 2026 (UTC)}}
+
+----
+
+{{Short description|Danish online event ticketing platform}}
+{{Draft topics|northern-europe|business-and-economics}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = Billetto
+| logo = 
+| type = Private ([[Anpartsselskab]])
+| industry = Event ticketing
+| founded = {{start date and age|2009}}
+| hq_location_city = [[Copenhagen]]
+| hq_location_country = Denmark
+| key_people = Patrick Borre (CEO)
+| parent = Ballroom ApS
+| website = {{URL|https://go.billetto.com}}
+}}
+'''Billetto''' is a Danish online ticketing platform and event marketplace headquartered in [[Copenhagen]]. Event organisers use the platform to create their own event pages and sell tickets; the platform is free for organisers, and a fee is added to the ticket price paid by buyers.<ref name="v2">{{cite news |date=31 January 2011 |title=Gør-det-selv billetsalg udfordrer Billetnet og Billetlugen |url=https://www.version2.dk/artikel/goer-det-selv-billetsalg-udfordrer-billetnet-og-billetlugen |access-date=11 November 2026 |work=[[Version2]] |language=da}}</ref>
+
+== History ==
+Billetto ApS was registered in the Danish Central Business Register in November 2009.<ref name="cvr">{{cite web |title=BILLETTO ApS (CVR 32569080) |url=https://datacvr.virk.dk/enhed/virksomhed/32569080 |access-date=11 November 2026 |website=Det Centrale Virksomhedsregister |publisher=Danish Business Authority |language=da}}</ref> It was started by a group of six founders with technical and financial backgrounds, among them Henrik Teisbæk, who was its chief executive in 2011,<ref name="v2" /> and Patrick Borre.<ref name="tb2023">{{cite news |last=Lewis |first=Genevieve |date=8 June 2023 |title=Management completes buy-out of Billetto |url=https://www.theticketingbusiness.com/?p=84916 |access-date=11 November 2026 |work=TheTicketingBusiness}}</ref>
+
+In 2011, the technology news site [[Version2]] described Billetto as a self-service challenger to the established Danish ticket sellers Billetnet and Billetlugen. At the time, the platform was free for organisers, and a fee of DKK 4.75 was added to each ticket. The largest event it had handled was an annual party at [[Roskilde University]] with up to 3,000 tickets.<ref name="v2" />
+
+In 2013, following an investment from the [[Danish Growth Fund]] (Vækstfonden), Billetto expanded to London.<ref name="os-growth">{{cite web |date=9 August 2013 |title=Billetto: fast growth and internationalization to revolutionize the culture |url=https://oresundstartups.com/billetto-fast-growth-and-internationalization-to-revolutionize-the-culture/ |access-date=11 November 2026 |website=Øresund Startups}}</ref> In December 2013, Teisbæk received the IVÆKST prize for "Growth Adventure of the Year" (''Årets Væksteventyrer''), with the jury citing Billetto's position as a Nordic event marketplace and its expansion to London.<ref name="bureaubiz">{{cite news |date=6 December 2013 |title=Bureauejer blev Årets Idealist |url=https://bureaubiz.dk/bureauejer-blev-aarets-idealist/ |access-date=11 November 2026 |work=Bureaubiz |language=da}}</ref><ref name="os-ivaekst">{{cite web |date=18 December 2013 |title=Danish IVÆKST prize: awards to Billetto and Zerved |url=https://oresundstartups.com/danish-ivaekst-prize-awards-billetto-zerved/ |access-date=11 November 2026 |website=Øresund Startups}}</ref>
+
+In May 2014, Billetto launched an [[iOS]] app focused on event discovery; ''[[The Next Web]]'' described the company as a European rival to [[Eventbrite]].<ref name="tnw">{{cite news |last=Woods |first=Ben |date=13 May 2014 |title=European Eventbrite rival Billetto launches an iOS app focused on live event discovery |url=https://thenextweb.com/news/european-eventbrite-rival-billetto-launches-ios-app-focused-live-event-discovery |access-date=11 November 2026 |work=[[The Next Web]]}}</ref> By 2017, the Danish Growth Fund was a part-owner and the platform had 30,000 registered event organisers.<ref name="ou2017">{{cite news |date=11 July 2017 |title=Langers Skarpe: Vi ser Conferize i kurs 5 kroner |url=https://ugebrev.dk/flashnews/langers-skarpe-vi-ser-conferize-i-kurs-5-kroner/ |access-date=11 November 2026 |work=[[Økonomisk Ugebrev]] |language=da}}</ref>
+
+Billetto was hit hard by the [[COVID-19 pandemic]] and the resulting crisis in the events industry; in 2020, its latest accounts showed negative equity of DKK 50 million.<ref name="ou2020">{{cite news |last=Steno |first=Carsten |date=20 November 2020 |title=Slemme røde tal i Vækstfondens ventureportefølje |url=https://ugebrev.dk/finans/nyhedsanalyser/slemme-roede-tal-i-vaekstfondens-ventureportefoelje/ |url-access=subscription |access-date=11 November 2026 |work=[[Økonomisk Ugebrev]] |language=da}}</ref> In 2021, it integrated [[Facebook]]'s Official Events API, allowing organisers to publish events from Billetto directly to Facebook.<ref name="tb2021">{{cite news |date=4 March 2021 |title=Ticketing platform Billetto integrates Facebook Events API |url=https://www.theticketingbusiness.com/2021/03/ticketing-platform-billetto-integrates-facebook-events-api/ |access-date=11 November 2026 |work=TheTicketingBusiness}}</ref>
+
+In June 2023, Ballroom ApS, a holding company led by Billetto's management including Borre, acquired all of Billetto's debt and equity.<ref name="tb2023" />
+
+== Operations ==
+Billetto operates in 14 European countries.<ref name="pr2023">{{cite press release |title=Management and New Investors Complete Buy-out of Billetto |date=June 2023 |publisher=Billetto |url=https://press.billetto.com/management-and-new-investors-complete-buy-out-of-billetto |access-date=11 November 2026}}</ref> In Denmark, it is one of the ticket providers approved for the state ''Kulturpas'' scheme, a prepaid card that young people can use for cultural and leisure activities.<ref name="slks">{{cite web |title=Bliv kulturpasaktør |url=https://slks.dk/omraader/kultursamarbejde/forsoeg-med-kulturpas/bliv-kulturpasaktoer |access-date=11 November 2026 |publisher=[[Agency for Culture and Palaces]] |language=da}}</ref>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+
+* {{Official website|https://go.billetto.com}}
+
+[[:Category:Ticket sales companies]] [[:Category:Companies based in Copenhagen]] [[:Category:Danish companies established in 2009]]

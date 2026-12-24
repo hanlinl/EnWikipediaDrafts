@@ -1,0 +1,90 @@
+{{AfC submission|d|ai|u=JGILStar|ns=118|decliner=Helpful Raccoon|declinets=20261023100933|reason2=corp|ts=20261021221056}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=JGILStar|ns=118|decliner=Silvers Rayleigh|declinets=20261021191330|small=yes|ts=20261021190437}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Zero indication of meeting Wikipedia's notability criteria; Wikipedia needs sources with in-depth analysis of the company that aren't just brief mentions, list entries, corporate award wins, executive interviews, company announcements, etc. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 10:09, 23 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I do not have the chat transcript. I used grounding documents I wrote and fed into Microsoft Copilot. These are documents about company history and timeline, products. Then I asked the AI to add in references and citations to Gartner and other materials that needed citations.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:JGILStar|JGILStar]] ([[User talk:JGILStar|talk]]) 19:04, 21 October 2026 (UTC)}}
+
+----
+
+{{Short description|Cayosoft is a Microsoft Hybrid Active Directory management, monitoring, and recovery software compan}}
+{{Draft topics|internet-culture|software|computing|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->'''Cayosoft''' is a privately held American software company that develops administration, monitoring, and recovery tools for Microsoft identity environments, including [[Active Directory]], [[Microsoft Entra ID]], and [[Microsoft 365]]. Independent product analyses have described the company’s approach as combining day-to-day hybrid identity administration with change monitoring, rollback, and directory recovery.<ref>{{cite web |date=19 June 2026 |title=Cayosoft Review |url=https://startwithidentity.com/vendors/itdr/cayosoft/ |access-date=21 October 2026 |website=Start with Identity}}</ref><ref>{{cite web |date=22 September 2026 |title=Cayosoft Administrator: In-Depth Review & Analysis |url=https://expertinsights.com/identity-and-access-management/cayosoft-administrator |access-date=21 October 2026 |website=Expert Insights}}</ref>
+
+== History ==
+Cayosoft was founded in 2013 by Robert Bobel and Andrey Polevoy. In a 2024 profile, ''Pulse 2.0'' discussed the founders’ backgrounds in enterprise identity software, the company’s focus on hybrid Microsoft environments, and its development from administration software into monitoring and recovery products.<ref>{{cite web |last=Talati |first=Dan |date=2024 |title=Cayosoft: Helping Organizations Manage And Protect Their Microsoft Infrastructures |url=https://pulse2.com/cayosoft-profile-robert-bobel-interview/ |access-date=21 October 2026 |website=Pulse 2.0}}</ref>
+
+The company initially concentrated on automating user, group, licensing, and delegated-administration tasks across on-premises Active Directory and Microsoft cloud services. It later expanded into change auditing, threat monitoring, rollback, and disaster recovery. ''Start with Identity'' characterized the resulting platform as strongest for Microsoft-centric organizations seeking administration and resilience in one product, while noting that its narrower Microsoft focus and limited cross-cloud behavioral analytics may make it less suitable for organizations seeking a detection-only or broad software-as-a-service identity-security platform.<ref>{{cite web |date=19 June 2026 |title=Cayosoft Review |url=https://startwithidentity.com/vendors/itdr/cayosoft/ |access-date=21 October 2026 |website=Start with Identity}}</ref>
+
+In 2021, Cayosoft added automated Active Directory forest recovery to its Guardian product line. Independent reviews subsequently examined Guardian as a combined monitoring and recovery product rather than solely as a backup utility. PeerSpot describes it as software for automated protection, anomaly detection, permissions oversight, and recovery, while ''Start with Identity'' places it in the identity threat detection and response market but emphasizes its operational-resilience focus.<ref>{{cite web |title=Cayosoft Guardian reviews 2026 |url=https://www.peerspot.com/products/cayosoft-guardian-reviews |access-date=21 October 2026 |website=PeerSpot}}</ref><ref>{{cite web |date=19 June 2026 |title=Cayosoft Review |url=https://startwithidentity.com/vendors/itdr/cayosoft/ |access-date=21 October 2026 |website=Start with Identity}}</ref>
+
+In March 2024, Cayosoft raised $22.5 million from Centana Growth Partners. Coverage of the financing described the company as a provider of hybrid directory-management and recovery software and reported that the investment was intended to support product development and international expansion.<ref>{{cite web |date=8 March 2024 |title=Cayosoft attracts $22.5m from Centana Growth Partners |url=https://fintech.global/2024/03/08/cayosoft-attracts-22-5m-from-centana-growth-partners/ |access-date=21 October 2026 |website=FinTech Global}}</ref>
+
+== Products ==
+=== Cayosoft Administrator ===
+Cayosoft Administrator automates identity-lifecycle and delegated-administration tasks across hybrid Microsoft environments. In its detailed review, Expert Insights examined onboarding and offboarding, group lifecycle management, license optimization, delegated help-desk access, workflow controls, and audit history. The review identified broad hybrid-Microsoft coverage and policy-based delegation as strengths, while observing that the product is primarily suited to organizations already centered on Microsoft identity services.<ref>{{cite web |date=22 September 2026 |title=Cayosoft Administrator: In-Depth Review & Analysis |url=https://expertinsights.com/identity-and-access-management/cayosoft-administrator |access-date=21 October 2026 |website=Expert Insights}}</ref>
+
+=== Cayosoft Guardian ===
+Cayosoft Guardian provides identity-change monitoring, threat detection, rollback, and recovery. Independent reviews describe its principal distinction as combining administration and monitoring with recovery of individual directory objects and entire Active Directory environments. Reviews also note limits associated with its Microsoft-specific scope and its emphasis on resilience rather than broader cross-cloud identity analytics.<ref>{{cite web |date=19 June 2026 |title=Cayosoft Review |url=https://startwithidentity.com/vendors/itdr/cayosoft/ |access-date=21 October 2026 |website=Start with Identity}}</ref><ref>{{cite web |title=Cayosoft Guardian reviews 2026 |url=https://www.peerspot.com/products/cayosoft-guardian-reviews |access-date=21 October 2026 |website=PeerSpot}}</ref>
+
+== Patents ==
+Cayosoft is the assignee of United States patents covering directory-service recovery and administrative-unit management. U.S. Patent Nos. 12,093,141, 12,399,791, and 12,743,349, granted between September 2024 and September 2026, are related patents in a continuation family titled ''Systems and methods for directory service backup and recovery''. They describe maintaining a standby directory service that can be implemented when a host directory service is interrupted. U.S. Patent No. 12,254,107, granted in March 2025, is titled ''Orchestration of administrative unit management'' and covers methods for evaluating and implementing directory-object membership changes across administrative units.<ref>{{cite web |title=Patents Assigned to CAYOSOFT, INC. |url=https://patents.justia.com/assignee/cayosoft-inc |access-date=21 October 2026 |website=Justia Patents Search}}</ref><ref>{{cite web |title=U.S. Patent No. 12,093,141 |url=https://patents.google.com/patent/US12093141B2/en |access-date=21 October 2026 |website=Google Patents}}</ref>
+
+== Gartner research mentions ==
+Since 2024, Cayosoft has appeared in Gartner research concerning Microsoft identity administration, governance, backup, rollback, and recovery. Inclusion in Gartner research does not constitute an endorsement, ranking, or product recommendation.
+
+=== 2024 ===
+
+* ''Address Top IAM Hygiene Issues to Enhance Security and Reduce Risk'' (10 December 2024), which discussed specialized management tools for Active Directory Domain Services and Microsoft Entra ID.<ref>{{cite web |date=10 December 2024 |title=Address Top IAM Hygiene Issues to Enhance Security and Reduce Risk |url=https://www.gartner.com/en/documents/5999803 |access-date=21 October 2026 |website=Gartner}}</ref>
+
+=== 2025 ===
+
+* ''Microsoft Intune: The Top 10 Considerations'' (26 February 2025), concerning administration and governance.<ref>{{cite web |date=26 February 2025 |title=Microsoft Intune: The Top 10 Considerations |url=https://www.gartner.com/en/documents/6214487 |access-date=21 October 2026 |website=Gartner}}</ref>
+* ''A Well-Run Active Directory Requires Strong Identity Controls'' (8 May 2025), concerning specialized Active Directory management and backup tools.<ref>{{cite web |date=8 May 2025 |title=A Well-Run Active Directory Requires Strong Identity Controls |url=https://www.gartner.com/en/documents/6451307 |access-date=21 October 2026 |website=Gartner}}</ref>
+* ''Hype Cycle for Backup and Data Protection Technologies, 2025'' (9 July 2025), concerning identity and access management backup.<ref>{{cite web |date=9 July 2025 |title=Hype Cycle for Backup and Data Protection Technologies, 2025 |url=https://www.gartner.com/en/documents/6701434 |access-date=21 October 2026 |website=Gartner}}</ref>
+
+=== 2026 ===
+
+* ''Market Guide for Microsoft 365 Governance Tools'' (12 January 2026), concerning Microsoft 365 governance.<ref>{{cite web |date=12 January 2026 |title=Market Guide for Microsoft 365 Governance Tools |url=https://www.gartner.com/en/documents/7329830 |access-date=21 October 2026 |website=Gartner}}</ref>
+* ''Calculate Google Workspace vs. Microsoft 365 Licensing Costs'' (27 May 2026), concerning Microsoft 365 licensing.<ref>{{cite web |date=27 May 2026 |title=Calculate Google Workspace vs. Microsoft 365 Licensing Costs |url=https://www.gartner.com/en/documents/7919109 |access-date=21 October 2026 |website=Gartner}}</ref>
+* ''Market Guide for SaaS Backup'' (1 June 2026), concerning Microsoft Entra ID backup and recovery.<ref>{{cite web |date=1 June 2026 |title=Market Guide for SaaS Backup |url=https://www.gartner.com/en/documents/7934309 |access-date=21 October 2026 |website=Gartner}}</ref>
+* ''Hype Cycle for AI Governance Technologies, 2026'' (7 August 2026), concerning rollback of AI-agent actions.<ref>{{cite web |date=7 August 2026 |title=Hype Cycle for AI Governance Technologies, 2026 |url=https://www.gartner.com/en/documents/8241393 |access-date=21 October 2026 |website=Gartner}}</ref>
+* ''Establish an Identity Data Layer to Reduce Technical Debt and Secure AI'' (31 August 2026), concerning identity resilience.<ref>{{cite web |date=31 August 2026 |title=Establish an Identity Data Layer to Reduce Technical Debt and Secure AI |url=https://www.gartner.com/en/documents/8332317 |access-date=21 October 2026 |website=Gartner}}</ref>
+* ''Innovation Insight: IVIP and IAM Augmentation Vendors Are Disrupting Light IGA'' (11 September 2026), concerning identity lifecycle workflows and light identity governance.<ref>{{cite web |date=11 September 2026 |title=Innovation Insight: IVIP and IAM Augmentation Vendors Are Disrupting Light IGA |url=https://www.gartner.com/en/documents/8376349 |access-date=21 October 2026 |website=Gartner}}</ref>
+* ''2027 Planning Guide for Identity and Access Management'' (7 October 2026), concerning identity and access management resilience, backup, and recovery.<ref>{{cite web |date=7 October 2026 |title=2027 Planning Guide for Identity and Access Management |url=https://www.gartner.com/en/documents/8459945 |access-date=21 October 2026 |website=Gartner}}</ref>
+* ''Create an Application Recovery Strategy That Prevents Ransomware Reinfection'' (9 October 2026), concerning recovery of Active Directory and Microsoft Entra ID.<ref>{{cite web |date=9 October 2026 |title=Create an Application Recovery Strategy That Prevents Ransomware Reinfection |url=https://www.gartner.com/en/documents/8494145 |access-date=21 October 2026 |website=Gartner}}</ref>
+
+== Awards and recognition ==
+In 2020, ''Cyber Defense Magazine'' named Cayosoft an Identity Management Innovator.{{citation needed|date=October 2026}} 
+
+In 2024, Cayosoft Guardian Forest Recovery won the ''InfoWorld'' Technology of the Year Award in the Cloud Backup and Disaster Recovery category.<ref>{{cite web |date=12 December 2024 |title=InfoWorld's 2024 Technology of the Year Award winners |url=https://www.infoworld.com/article/3622688/infoworlds-2024-technology-of-the-year-award-winners.html |access-date=21 October 2026 |website=InfoWorld}}</ref>
+
+The product was also a finalist in the 2024 SC Awards for Best Business Continuity, Disaster and Ransomware Recovery Solution.<ref>{{cite web |date=29 August 2024 |title=2024 SC Awards Finalists: Best Business Continuity/Disaster/Ransomware Recovery Solution |url=https://www.scworld.com/news/2024-sc-awards-finalists-best-business-continuity-disaster-ransomware-recovery-solution |access-date=21 October 2026 |website=SC Media}}</ref>
+
+Cayosoft also received finalist recognition in the 2024 CRN Tech Innovator Awards and the 2024 SINET16 Innovator Awards.<ref>{{cite web |title=2024 Tech Innovators Awards |url=https://www.crn.com/rankings-and-lists/ti2024 |access-date=21 October 2026 |website=CRN}}</ref><ref>{{cite web |title=Past SINET16 Award Winners |url=https://www.security-innovation.org/sinet16-award/past-award-winners/ |access-date=21 October 2026 |website=SINET}}</ref>
+
+In 2025, Cayosoft Guardian was named Enterprise IT Product of the Year in the Entra ID and Active Directory Backup and Recovery category by the publishers of ''Redmond Magazine'', ''Virtualization & Cloud Review'', ''MedCloudInsider'', and ''PureAI''.<ref>{{cite web |date=2025 |title=Product of the Year |url=https://redmondmag.com/pages/product-of-the-year.aspx |access-date=21 October 2026 |website=Redmond Magazine}}</ref>
+
+Guardian Forest Recovery was a finalist in the Cloud Backup and Disaster Recovery category of the 2025 ''InfoWorld'' Technology of the Year Awards.<ref>{{cite web |date=15 December 2025 |title=InfoWorld's 2025 Technology of the Year Award winners |url=https://www.infoworld.com/article/4104098/infoworlds-2025-technology-of-the-year-award-winners.html |access-date=21 October 2026 |website=InfoWorld}}</ref>
+
+Cayosoft was also named a finalist for the Secure Access Trailblazer category of the 2026 Microsoft Security Excellence Awards.<ref>{{cite press release |title=Cayosoft recognized as a Microsoft Security Excellence Awards finalist for Secure Access Trailblazer |date=24 November 2025 |publisher=PRWeb |url=https://www.prweb.com/releases/cayosoft-recognized-as-a-microsoft-security-excellence-awards-finalist-for-secure-access-trailblazer-302623296.html |access-date=21 October 2026}}</ref>
+
+In 2026, Cayosoft received the Global InfoSec Editor’s Choice Cyber Resilience Award from ''Cyber Defense Magazine''.<ref>{{cite web |date=2026 |title=Global InfoSec Awards for 2026 Winners by Company |url=https://cyberdefenseawards.com/global-infosec-awards-for-2026-winners-by-company/ |access-date=21 October 2026 |website=Cyber Defense Awards}}</ref> Guardian Protector received a Gold Stevie Award in the American Business Awards.<ref>{{cite web |date=2026 |title=Search All Past Stevie Winners and Finalists |url=https://stevieawards.com/search-past-winners/search-past-winners/ |access-date=21 October 2026 |website=The Stevie Awards}}</ref>
+
+Cayosoft was included on ''Inc.'' magazine’s 2026 Best Workplaces list.<ref>{{cite web |date=2026 |title=Cayosoft is a 2026 Inc. Best Workplace |url=https://www.inc.com/profile/cayosoft |access-date=21 October 2026 |website=Inc.}}</ref>
+
+Guardian Instant Forest Recovery also won the 2026 Cybersecurity Stars Award for Most Innovative Ransomware Recovery Platform.<ref>{{cite web |date=2026 |title=Cayosoft Guardian Instant Forest Recovery |url=https://awards.thehackernews.com/winners/2026/cayosoft-guardian-instant-forest-recovery/ |access-date=21 October 2026 |website=Cybersecurity Stars Awards}}</ref>
+
+Cayosoft co-founder and chief executive Robert Bobel was named a 2026 Central Ohio Smart 50 honoree. The program recognizes executives for organizational leadership, innovation, impact, and sustainability.<ref>{{cite web |date=1 August 2026 |title=2026 Columbus Smart 50: Celebrating leadership and impact in Central Ohio |url=https://sbnonline.com/article/2026-columbus-smart-50-celebrating-leadership-and-impact-in-central-ohio/ |access-date=21 October 2026 |website=Smart Business}}</ref>
+
+== Reception ==
+Cayosoft products have been reviewed on Gartner Peer Insights. The reviews represent the views of individual users and are separate from Gartner research.<ref>{{cite web |title=Cayosoft vendor profile |url=https://www.gartner.com/reviews/vendor/cayosoft |access-date=21 October 2026 |website=Gartner Peer Insights}}</ref>
+
+== References ==
+{{Reflist}}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

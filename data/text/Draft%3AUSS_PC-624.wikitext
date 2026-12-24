@@ -1,0 +1,103 @@
+{{Short description|World War II submarine chaser}}
+{{Draft topics|military-and-warfare|transportation}}
+{{AfC topic|soc}}
+{{AfC submission|||ts=20261104171444|u=Exiled Mountaineer|ns=118}}
+{{AfC submission|d|nn|u=Exiled Mountaineer|ns=118|decliner=Emmanbotan|declinets=20261029083954|ts=20261021012436}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Only used Gemini for the creation of references using the standard citation format.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Exiled Mountaineer|Exiled Mountaineer]] ([[User talk:Exiled Mountaineer|talk]]) 01:24, 21 October 2026 (UTC)}}
+
+----
+
+
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox ship|section1={{Infobox ship/image
+| image          = 
+| image_size     = 
+| image_caption  = 
+| image_alt      = 
+}}|section2={{Infobox ship/career
+| hide_header    = 
+| country        = United States
+| flag           = {{USN flag|1945}}
+| name           = USS PC-624
+| namesake       = 
+| owner          = 
+| operator       = 
+| registry       = 
+| ordered        = 
+| builder        = Jeffboat, [[Jeffersonville, Indiana]]
+| laid_down      = 19 March 1942
+| launched       = 4 July 1942
+| commissioned   =29 August 1942
+| acquired       = 
+| in_service     = 
+| out_of_service = 
+| fate           = 
+| status         = 
+}}|section4={{Infobox ship/characteristics
+| hide_header    = 
+| header         = 
+| class          = 
+| type           = 
+| tonnage        = 
+| displacement   = 450 tons
+ |length={{convert|173|ft|8|in|m|abbr=on}}
+ |beam={{convert|23|ft|0|in|m|abbr=on}}
+ |draft={{convert|10|ft|10|in|m|abbr=on}}
+| propulsion     = Two General Motors 16-258S diesel engines, Farrel-Birmingham single reduction gear with two shafts.
+| speed          = 20.2 knots
+| range          = 
+| capacity       = 
+| crew           = 65
+| armament       = one 3"/50 dual purpose gun mount, one single 40mm gun mount, three 20mm guns, two rocket launchers, four depth charge projectiles, two depth charge tracks.
+| armor          = 
+| notes          = 
+}}|section3={{Infobox ship/career
+| hide_header    = 
+| country        = France
+| flag           = {{shipboxflag|France|naval}}
+| name           = YWN-120
+| namesake       = 
+| owner          = 
+| operator       = 
+| registry       = 
+| ordered        = 
+| builder        = 
+| laid_down      = 
+| launched       = 
+| commissioned   =
+| acquired       = 22 November 1944
+| in_service     = 
+| out_of_service =  21 March 1949
+| fate           = Unknown
+| status         = 
+}}}}
+
+'''USS ''PC-624''''' was a was a [[PC-461-class submarine chaser|''PC-461''-class]] [[submarine chaser]] built for the [[United States Navy]] during [[World War II]] by [[Jeffboat]] in [[Jeffersonville, Indiana|Jeffersonville, Indiana,]] in 1942. She later was converted into a water tanker (''YW/YWN-120'') and saw service with the [[Free French Naval Forces|Free French Navy]].<ref>{{Cite web |title=Water Tankers YW YWN |url=https://navalmarinearchive.com/sbh/smallships/yw.html |access-date=2026-11-04 |website=navalmarinearchive.com}}</ref> 
+
+== Career ==
+''PC-624'' was laid down by Jeffboat in Jeffersonville, Indiana, on 19 March 1942. She was launched on July 4th, and commissioned into the United States Navy on August 29th. 
+
+On 11 December 1942, the boat was off the coast of the island of [[Trinidad]] when she rescued thirty survivors from the British steamer ''[[List of shipwrecks in December 1942#9 December|Nigerian]]'' that had been torpedoed by the [[Nazi Germany|German]] U-boat ''[[German submarine U-508|U-508]]'' a few days earlier.<ref>{{Cite web |title=Nigerian (British Steam merchant) - Ships hit by German U-boats during WWII - uboat.net |url=https://uboat.net/allies/merchants/ship/2497.html |access-date=2026-10-21 |website=uboat.net}}</ref> She was soon sent over to the [[Mediterranean U-boat campaign of World War II|Mediterranean Theater]] and saw some action there defending Allied convoys from Axis submarines. On 30 July 1943, the ''PC-624'' was north west of the island of [[Malta]] escorting a convoy of [[Landing Ship, Tank|Landing Ship]] transports when she attacked a contact. This was thought to be directed at the German U-boat ''[[German submarine U-375|U-375]]'', which never returned to port following a patrol in the general area at that time. Later, it was determined to be directed at the Italian submarine ''[[Italian submarine Velella (1936)|Velella]]'', which escaped with no damage.<ref>{{Cite web |title=uboat.net - Italian submarines |url=https://uboat.net/italian_submarines/boats/32 |access-date=2026-10-20 |website=uboat.net}}</ref> On March 12th, 1944, she ran aground off the coast of [[Palermo|Palermo, Sicily]].<ref>{{Cite web |title=The Official Chronology of the U.S. Navy in World War II--1944 |url=https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1944.html |access-date=2026-11-04 |website=www.ibiblio.org}}</ref> 
+
+With the need for submarine chasers diminishing as more [[Destroyer escort|destroyer escorts]] came on line, she was converted from a submarine chaser to a self-propelled water tanker. ''PC-624'' was then reclassified as the self-propelled water tanker ''YW-120''. In November 1944, she was transferred to the [[Free French Naval Forces|Free French Navy]].<ref>{{Cite web |title=Water Tankers and Barges ~ Shipbuilding History |url=https://shipbuildinghistory.njscuba.net/us-navy-small/yw/ |access-date=2026-10-20 |language=en-US}}</ref>
+
+On 21 March 1949, she was returned to the United States, and again reclassified as the non self-propelled water tank ''YWN-120.'' As keeping track and disposing of the thousands of landing craft, barges, patrol boats, and transports left over from World War II was difficult, the boat's final disposal or fate was never properly recorded by either the [[United States Maritime Administration|US Maritime Administration (MARAD)]] or the Department of State's Foreign Liquidation Commission.   
+
+== See Also ==
+
+* [[:Category:PC-461-class submarine chasers|List of PC-461 class submarine chasers]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+
+{{cite web |url=https://www.navsource.net/archives/12/010624.htm |title=YWN-120 ex-YW-120 ex-PC-624 |website=NavSource Online: Submarine Chaser Photo Archive |author=Radigan, Joseph M. |access-date=October 19, 2026}} 
+
+{{cite web |url=https://navalmarinearchive.com/sbh/smallships/pc2.html |title=Sub Chasers Built During WWII (SC, PC, PCE, PCER, PCS) |website=Naval Marine Archive — The Canadian Collection |access-date=October 19, 2026}}
+
+{{cite web |url=https://www.ibiblio.org/hyperwar/USN/ships/ships-sc.html |title=US Navy Sub Chasers, 1940-1945 |website=HyperWar Foundation |author=Clancey, Patrick |access-date=October 19, 2026}}
+
+{{cite web |url=https://uboat.net/allies/warships/ship/8601.html |title=USS PC-624 |website=Uboat.net |access-date=November 4, 2026}}

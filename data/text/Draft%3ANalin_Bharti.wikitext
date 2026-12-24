@@ -1,0 +1,27 @@
+{{AfC submission|d|prof|u=Lead82|ns=118|decliner=Sulfurboy|declinets=20261201221521|ts=20261201195011}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I wrote the facts and sentences myself. I used Claude (an AI assistant) to find and check the sources, fix my grammar, format the citations and the infobox, and lay out the two TV appearances as a short list. Its small wording changes: "As of 2026", and the 2023 appointment year, taken from the IIT Patna source. It did not write the article content. My original wording: "prof. nalin bharti is a professor of economics, he is working in IIT Patna since 2008, he is currently the HOD of HSS, and currently holding the dpiit chair also, his research areas are FDI, ipr, and infrastructure, he taught two online nptel courses; he conducted a workshop and certificate course."</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Lead82|Lead82]] ([[User talk:Lead82|talk]]) 19:50, 1 December 2026 (UTC)}}
+
+----
+{{Short description|Indian economist}}
+{{Draft topics|biography|south-asia}}
+{{AfC topic|blp}}
+
+{{Infobox academic
+| name         = Nalin Bharti
+| institutions = [[Indian Institute of Technology Patna]]
+| discipline   = [[Economics]]
+}}
+
+'''Nalin Bharti''' is a professor of economics. He has worked at the [[Indian Institute of Technology Patna]] since 2008.<ref name="vidwan">{{cite web |title=Prof Nalin Bharti |url=https://vidwan.inflibnet.ac.in/profile/99892 |website=Vidwan |publisher=INFLIBNET Centre |access-date=2 December 2026}}</ref> As of 2026, he is the head of the Department of Humanities and Social Sciences,<ref name="iitp-faculty">{{cite web |title=Faculty – Humanities & Social Sciences |url=https://www.iitp.ac.in/departments/humanities-social-sciences/faculty |publisher=Indian Institute of Technology Patna |access-date=2 December 2026}}</ref> and he also holds the IPR Chair of the [[Department for Promotion of Industry and Internal Trade]] (DPIIT), to which he was appointed in 2023.<ref name="iitp-awards">{{cite web |title=Awards & Honours – Humanities and Social Sciences |url=https://www.iitp.ac.in/departments/humanities-and-social-sciences/awards-honours |publisher=Indian Institute of Technology Patna |access-date=2 December 2026}}</ref>
+
+His research areas are [[foreign direct investment]], [[intellectual property]] and infrastructure.<ref name="vidwan"/> He has taught two online courses on [[NPTEL]], ''Economics of IPR''<ref>{{cite web |title=Economics of IPR |url=https://nptel.ac.in/courses/109106100 |publisher=NPTEL |access-date=2 December 2026}}</ref> and ''Infrastructure Economics''.<ref>{{cite web |title=Infrastructure Economics |url=https://nptel.ac.in/courses/109106089 |publisher=NPTEL |access-date=2 December 2026}}</ref> In February 2026, he conducted a workshop and a certificate course on intellectual property rights at IIT Patna.<ref>{{cite news |title=IIT Patna Concludes 5-Day IPR Certificate Course cum One-Day MSME Workshop, Emphasises Innovation and Commercialisation |url=https://kknlive.com/en/education/iit-patna-concludes-5-day-ipr-certificate-course-cum-one-day-msme-workshop/ |work=KKN Live |date=28 February 2026 |access-date=2 December 2026}}</ref><ref>{{cite news |title=IIT Patna Hosts Workshop to Help Start-Ups and MSMEs Understand Intellectual Property Rights |url=https://patnapress.com/iit-patna-ipr-workshop-msme-startups-innovation/ |work=Patna Press |date=28 February 2026 |access-date=2 December 2026}}</ref>
+
+== Media appearances ==
+* ''Prime Time'', [[NDTV India]] (2015)<ref>{{cite AV media |title=Will e-learning provide a solution to the scarcity of institutes of higher learning? |series=Prime Time |publisher=NDTV India |date=1 July 2015 |url=https://www.youtube.com/watch?v=jV2AVnySgtc |access-date=2 December 2026 |language=hi}}</ref>
+* ''Bihar Bihan'', [[DD Bihar]] (2022)<ref>{{cite AV media |title=Bihar Bihan – Nalin Bharti, Professor, IIT Patna |series=Bihar Bihan |publisher=DD Bihar (Doordarshan Kendra, Patna) |date=10 October 2022 |url=https://www.youtube.com/watch?v=Sp2VPypKecI |access-date=2 December 2026 |language=hi}}</ref>
+
+== References ==
+{{reflist}}
+
+{{DEFAULTSORT:Bharti, Nalin}}

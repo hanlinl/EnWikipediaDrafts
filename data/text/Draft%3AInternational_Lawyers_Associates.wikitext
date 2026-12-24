@@ -1,0 +1,44 @@
+{{AfC submission|d|ai|u=AliDellaFenice|ns=118|decliner=Sulfurboy|declinets=20261014155607|ts=20261014114716}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=See [[WP:LLM]], particularly [[WP:LLMTRANSLATE]] [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 15:56, 14 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used a local instance of Qwen (a free LLM by Google), running on my PC, to help me translate from Italian to English (it works much better than Google Translate, btw). Sorry but I don't have the chat anymore.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:AliDellaFenice|AliDellaFenice]] ([[User talk:AliDellaFenice|talk]]) 11:47, 14 October 2026 (UTC)}}
+
+----
+
+{{Short description|Italian law firm}}
+{{Draft topics|europe}}
+{{AfC topic|other}}
+
+{{Infobox law firm
+| name = International Lawyers Associates
+| num_offices = 3<ref name="IlRoma2026">{{cite news |last=Marini |first=Alberto |title=Interpol, aeroporti e arresti all’estero: quando un viaggio può trasformarsi in un incubo giudiziario |url=https://www.ilroma.net/news/costume/865970/interpol-aeroporti-e-arresti-allestero-quando-un-viaggio-puo-trasformarsi-in-un-incubo-giudiziario.html |work=Il Roma |date=13 October 2026 |language=it}}</ref>
+| practice_areas = [[Criminal law]]; [[family law]]<ref name="IlRoma2026" /><ref name="IlTempo2026" />
+| key_people = [[Alexandro Tirelli|Alexandro Maria Tirelli]] (founder)
+| homepage = {{URL|https://www.internationallawyersassociates.com/}}
+}}
+'''International Lawyers Associates''' ('''ILA''') is an Italian law firm founded by lawyer [[Alexandro Tirelli|Alexandro Maria Tirelli]]. Its work includes criminal defence in cases involving multiple jurisdictions and legal representation in intellectual property disputes.<ref name="IlRoma2026" /><ref name="Corriere2025">{{cite news |last=Nerozzi |first=Massimiliano |title=«Un’associazione a delinquere per contraffare brevetti»: la spystory delle biotecnologie |url=https://torino.corriere.it/notizie/cronaca/25_gennaio_03/un-associazione-a-delinquere-per-contraffare-brevetti-la-spystory-delle-biotecnologie-c1f299ee-cc7b-4392-ac2d-b0f608be4xlk.shtml |work=Corriere della Sera |date=4 January 2025 |language=it}}</ref>
+
+==Organization==
+ILA operates in [[Milan]], [[Rome]], and [[Naples]], with professional contacts in [[Madrid]], [[Bogotá]], and [[Dubai]]. Its criminal practice mainly includes [[Extradition|extraditions]], [[European Arrest Warrant|European arrest warrants]], and [[Interpol notice|Interpol notices]].<ref name="IlRoma2026" />
+
+The firm announced two additions to its practice in 2026. In April, it announced a sports law practice for matters involving athletes and supporters.<ref name="Stylo2026">{{cite news |author=Redazione |title=International Lawyers Associates cresce tra diritto penale e sport |url=https://www.stylo24.it/international-lawyers-associates-potenzia-dipartimento-diritto-penale/ |work=Stylo24 |date=28 April 2026 |language=it}}</ref> In June, it announced a new family law department intended to handle civil family disputes and related criminal proceedings.<ref name="IlTempo2026">{{cite news |last=Rossignoli |first=Luca |title=International Lawyers Associates cresce ancora: Benedetta D’Aloisi guiderà il Dipartimento di Diritto di Famiglia e tutela della persona |url=https://www.iltempo.it/general/2026/06/30/news/international-lawyers-associates-benedetta-daloisi-guida-dipartimento-diritto-famiglia-tutela-persona-48371406/ |work=Il Tempo |date=30 June 2026 |language=it}}</ref>
+
+==Reported work==
+In 2020, ILA arranged bail for two men arrested in [[Florida]]; Tirelli handled the matter with the [[Orange County]] bail office.<ref name="LaRegione2020">{{cite news |last=Marelli |first=Marco |title=Ticinese in manette in Florida: pagata la cauzione |url=https://www.laregione.ch/cantone/mendrisiotto/1422354/cauzione-ufficio-ketamina-immigrazione-florida |work=laRegione |date=1 March 2020 |language=it}}</ref> The following year, the firm handled the case of Alejandro Mateo Meroño, a Spanish businessman detained in Italy following an Interpol notice issued at [[Peru]]'s request. The Rome Court of Appeal ordered his release, and he was not extradited.<ref name="CorrierePeru2021">{{cite news |title=Il manager dei locali sui Navigli e la squadra dei 40 sicari armati di machete |url=https://milano.corriere.it/notizie/cronaca/21_aprile_15/alejandro-mateo-merono-manager-locali-navigli-squadra-40-sicari-armati-machete-mandato-cattura-internazionale-peru-a6024aa0-9d4b-11eb-85f1-679fe940a2d0.shtml |work=Corriere della Sera |date=15 April 2021 |language=it}}</ref> Also in 2021, ILA lawyers represented a Belgian resident whose application to serve a sentence under supervision in [[Belgium]] was granted by the [[Brescia]] Court of Surveillance.<ref name="CorriereBelgium2021">{{cite news |last=Rodella |first=Mara |title=Straniero affidato ai servizi sociali nel Paese di residenza |url=https://ristretti.org/straniero-affidato-ai-servizi-sociali-nel-paese-di-residenza |work=Corriere della Sera |date=19 December 2021 |via=Ristretti Orizzonti |language=it}}</ref>
+
+In 2022, ILA entered into an agreement with biotechnology company Human Brain Wave (HBW) concerning the protection of its [[intellectual property]].<ref name="Forbes2022">{{cite magazine |last=Prallini |first=Edoardo |title=A difesa della ricerca medica: Hbw e lo studio Ila insieme contro gli attacchi al patrimonio intellettuale |url=https://forbes.it/2022/02/14/hbw-e-studio-ila-insieme-contro-gli-attacchi-al-patrimonio-intellettuale/ |magazine=Forbes Italia |date=14 February 2022 |language=it}}</ref> The firm later represented HBW in an investigation into alleged infringement of the company's patents.<ref name="Corriere2025" /> 
+
+In 2023, it represented a mother in a dispute involving her daughter, who remained in Milan after a visit with her father instead of returning to Belgium as planned.<ref name="CorriereFamily2023">{{cite news |last=Galli |first=Andrea |title=Milano, il padre italiano rapisce la figlia di 12 anni che viveva in Belgio con la madre: «Resterà qui con me» |url=https://milano.corriere.it/notizie/cronaca/23_settembre_03/milano-il-padre-italiano-rapisce-la-figlia-di-12-anni-che-viveva-in-belgio-con-la-madre-restera-qui-con-me-f895e1ee-a347-4037-9834-9cd72ddbexlk.shtml |work=Corriere della Sera |date=3 September 2023 |language=it}}</ref>
+
+In 2024, lawyers at the firm represented a Mexican chemist arrested in Milan on a [[United States]] extradition request concerning alleged trafficking in counterfeit goods.<ref name="CorriereMexico2024">{{cite news |last=Galli |first=Andrea |title=Chimico messicano 77enne arrestato in un hotel del centro di Milano: gli Usa lo accusano di cospirazione internazionale |url=https://milano.corriere.it/notizie/cronaca/24_giugno_13/chimico-messicano-77enne-arrestato-in-un-hotel-del-centro-di-milano-gli-usa-lo-accusano-di-cospirazione-internazionale-00d26485-7903-4897-b874-20ad72871xlk.shtml |work=Corriere della Sera |date=13 June 2024 |language=it}}</ref>
+
+In 2026, it represented a man whose surrender to [[Greece]] under a European arrest warrant was refused by the Milan Court of Appeal because of concerns about prison conditions and his health.<ref name="IlGiorno2026">{{cite news |last=Gianni |first=Andrea |title=Rapine in Grecia, arrestato e liberato. La Corte respinge l’estradizione: "Rischio violazione dei diritti umani" |url=https://www.ilgiorno.it/milano/cronaca/rapine-in-grecia-arrestato-e-c393e0ca |work=Il Giorno |date=23 June 2026 |language=it}}</ref>
+
+==References==
+{{Reflist}}
+
+==External links==
+* [https://www.internationallawyersassociates.com/ Official website]
+
+[[:Category:Law firms of Italy]]

@@ -1,0 +1,72 @@
+{{AfC submission|d|nn|u=CLII2022|ns=118|decliner=Endrabcwizart|declinets=20261207121352|ts=20261207120356}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>not used</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:CLII2022|CLII2022]] ([[User talk:CLII2022|talk]]) 12:03, 7 December 2026 (UTC)}}
+
+----
+{{Short description|Professor of Genomics and Global Health at the London School of Hygiene and Tropical Medicine}}
+{{Draft topics|biography|stem}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''Taane G. Clark''' 
+
+'''BCom (Auckland), MSc (Auckland), D.Phil (Oxon)'''
+
+'''Taane G. Clark''' is a New Zealand-British Professor of Genomics and Global Health at the London School of Hygiene & Tropical Medicine (LSHTM) [1]. He is internationally recognised for his contributions to the field of infectious disease ‘omics, with a particular focus on tuberculosis, malaria, and antimicrobial resistance (AMR). His work integrates high-throughput sequencing, statistical genetics, computational biology and informatics tools to inform surveillance, diagnostics, and clinical decision-making in global health contexts.
+
+'''Early Life and Education'''
+
+Clark was born in [[Porirua|Porirua, New Zealand]]. He completed undergraduate degrees in commerce and statistics, followed by training in epidemiology at the University of Auckland. He later moved to the University of Oxford, initially working with [[Doug Altman|Prof. Douglas Altman]] on prognostic modelling in cancer, before undertaking a D.Phil in statistical and population genomics with [[Robert Griffiths (mathematician)|Professors Robert Griffiths]] and [[Maria De Iorio]], funded by a National Health Service UK Research Training Fellowship [2]. After completing his doctorate, Clark pursued postdoctoral research at Imperial College London, the Centre for Human Genetics in Oxford and subsequently at the Wellcome Sanger Institute in Cambridgeshire, where he specialised in applying genomic approaches to the study of infectious diseases.
+
+'''Applied ‘omics research on infectious diseases''' 
+
+Clark is a Professor at the LSHTM, UK, where he leads research on the genomics of infectious diseases. His tuberculosis research has extensively applied whole-genome sequencing to characterise strain types, drug-resistance mechanisms, transmission dynamics, and the evolution of ''Mycobacterium tuberculosis'', as well as to explore host-pathogen interactions [3-6], ultimately leading to the development of informatics tools that support clinical decision-making [7]. In malaria, his research has advanced understanding of the genomic basis of host susceptibility, ''Plasmodium'' gametocyte production, geographical clustering, and antimalarial drug resistance. This work has contributed to the development of molecular, bioinformatics, and AI-driven tools that support malaria surveillance, control, and elimination efforts [8–11], including informing UKHSA investigations of cryptic malaria cases in the UK [12]. His research on AMR is identifying genetic markers of resistance in bacterial pathogens across One Health settings, informing treatment guidelines and surveillance strategies. To underpin these efforts, Clark has led or contributed to major international consortia and capacity-strengthening programmes in more than 15 countries, particularly across sub-Saharan Africa, South and Southeast Asia, and Latin America. He has authored over 400 peer-reviewed publications and has an H-index exceeding 100 [13].
+
+'''Mentorship and Capacity strengthening in ‘omics'''
+
+Clark is known for his commitment to mentoring early-career researchers, many of whom now hold senior positions in academia and public health institutions. He has co-organised more than 35 international workshops focused on 'omics data generation and analysis, and played a key role in strengthening genomic surveillance infrastructure in high-burden countries. This work has been recognised with more than five Honorary or Visiting Professor positions, multiple short-listings for Newton Fund awards for international collaboration, and research prizes, including the Royal Society of Tropical Medicine and Hygiene (RSTMH) Chalmers Medal in 2024 [14-16].
+
+'''References'''
+
+[1] <nowiki>https://www.lshtm.ac.uk/aboutus/people/clark.taane</nowiki>
+
+[2] <nowiki>https://solo.bodleian.ox.ac.uk/discovery/fulldisplay?docid=alma990161231740107026&context=L&vid=44OXF_INST:SOLO&lang=en&search_scope=MyInst_and_CI&adaptor=Local%20Search%20Engine&tab=Everything&query=any,contains,taane%20clark&offset=0</nowiki>
+
+[3] <nowiki>https://pubmed.ncbi.nlm.nih.gov/33317631/</nowiki>
+
+[4] <nowiki>https://pubmed.ncbi.nlm.nih.gov/29358649/</nowiki>
+
+[5] <nowiki>https://pubmed.ncbi.nlm.nih.gov/32234123/</nowiki>
+
+[6] <nowiki>https://pubmed.ncbi.nlm.nih.gov/36725857/</nowiki> 
+
+[7] <nowiki>https://pubmed.ncbi.nlm.nih.gov/31234910/</nowiki>
+
+[8] <nowiki>https://pubmed.ncbi.nlm.nih.gov/39738010/</nowiki>
+
+[9] <nowiki>https://pubmed.ncbi.nlm.nih.gov/39738025/</nowiki>
+
+[10] <nowiki>https://pubmed.ncbi.nlm.nih.gov/37950308/</nowiki>
+
+[11] <nowiki>https://pubmed.ncbi.nlm.nih.gov/42115185/</nowiki>
+
+[12] <nowiki>https://pubmed.ncbi.nlm.nih.gov/41989089/</nowiki>
+
+[13] <nowiki>https://scholar.google.co.uk/citations?user=H0ZQKBsAAAAJ&hl=en</nowiki>
+
+[14] <nowiki>https://www.gov.uk/government/news/two-uk-thai-projects-win-prestigious-newton-prize-awards-at-event-in-bangkok</nowiki>
+
+[15] <nowiki>https://topten.ph/2020/01/26/breaking-filipino-scientists-set-win-share-uks-newton-prize-award/</nowiki>
+
+[16] <nowiki>https://www.rstmh.org/medals-awards/chalmers-medal</nowiki>
+
+'''Other data:'''
+
+Born in 1971
+
+Orcid: <nowiki>https://orcid.org/0000-0001-8985-9265</nowiki>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist|liststyle=[1] https://www.lshtm.ac.uk/aboutus/people/clark.taane  [2] https://solo.bodleian.ox.ac.uk/discovery/fulldisplay?docid=alma990161231740107026&context=L&vid=44OXF_INST:SOLO&lang=en&search_scope=MyInst_and_CI&adaptor=Local%20Search%20Engine&tab=Everything&query=any,contains,taane%20clark&offset=0  [3] https://pubmed.ncbi.nlm.nih.gov/33317631/  [4] https://pubmed.ncbi.nlm.nih.gov/29358649/  [5] https://pubmed.ncbi.nlm.nih.gov/32234123/  [6] https://pubmed.ncbi.nlm.nih.gov/36725857/  [7] https://pubmed.ncbi.nlm.nih.gov/31234910/  [8] https://pubmed.ncbi.nlm.nih.gov/39738010/  [9] https://pubmed.ncbi.nlm.nih.gov/39738025/  [10] https://pubmed.ncbi.nlm.nih.gov/37950308/  [11] https://pubmed.ncbi.nlm.nih.gov/42115185/  [12] https://pubmed.ncbi.nlm.nih.gov/41989089/  [13] https://scholar.google.co.uk/citations?user=H0ZQKBsAAAAJ&hl=en  [14] https://www.gov.uk/government/news/two-uk-thai-projects-win-prestigious-newton-prize-awards-at-event-in-bangkok  [15] https://topten.ph/2020/01/26/breaking-filipino-scientists-set-win-share-uks-newton-prize-award/  [16] https://www.rstmh.org/medals-awards/chalmers-medal}}

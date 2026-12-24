@@ -1,0 +1,185 @@
+{{AfC submission|d|lang|u=Starinss|ns=118|decliner=Theroadislong|declinets=20261220160049|ts=20261220160021}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://chatgpt.com/uc/6b27f91b-ef78-83ea-b7ea-edbedb1c9ae5</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Starinss|Starinss]] ([[User talk:Starinss|talk]]) 16:00, 20 December 2026 (UTC)}}
+
+----
+{{Short description|Digital streaming standarts}}
+{{Draft topics|stem}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+Digitālie straumēšanas standarti
+
+Digitālie straumēšanas standarti ir tehnisko noteikumu un specifikāciju kopums, kas nosaka, kā digitālo audio, video un citu multivides saturu sagatavo, pārraida, saņem un atskaņo, izmantojot datortīklus, tostarp internetu. Tie nodrošina dažādu ierīču, programmatūras un satura izplatīšanas sistēmu savietojamību.
+
+Straumēšanas tehnoloģijas ļauj lietotājam piekļūt audio un video saturam tā pārraides laikā vai saņemt to pa daļām, negaidot visa datnes satura lejupielādi. Šādu tehnoloģiju izmanto televīzijas pārraidēs internetā, mūzikas un filmu pakalpojumos, tiešraidēs, videokonferencēs un citās digitālās saziņas sistēmās.
+
+Vēsture un attīstība
+
+Digitālo straumēšanas tehnoloģiju attīstība ir cieši saistīta ar interneta infrastruktūras, datu saspiešanas metožu un multivides atskaņošanas ierīču pilnveidošanos.
+
+Sākotnēji audio un video pārraide internetā bija ierobežota nepietiekama datu pārraides ātruma un skaitļošanas jaudas dēļ. Attīstoties platjoslas internetam, kļuva iespējams pārraidīt arvien augstākas kvalitātes audio un video saturu.
+
+Būtisks pavērsiens bija tādu tehnoloģiju izveide, kas ļāva sadalīt multivides saturu nelielās daļās un pārraidīt tās secīgi. Tas samazināja nepieciešamību lejupielādēt visu datni pirms atskaņošanas sākuma.
+
+Vēlāk tika izstrādātas pielāgojamas datu pārraides metodes, kas ļauj mainīt pārraidītā satura kvalitāti atbilstoši interneta savienojuma iespējām. Tādējādi kļuva iespējams nodrošināt stabilāku atskaņošanu arī mainīgos tīkla apstākļos.
+
+Galvenie straumēšanas standarti
+
+HTTP Live Streaming (HLS)
+
+HTTP Live Streaming (HLS) ir uzņēmuma Apple izstrādāta multivides pārraides tehnoloģija. Tā paredzēta audio un video satura pārraidei, izmantojot HTTP protokolu un parasto tīmekļa serveru infrastruktūru.
+
+HLS sadala multivides saturu nelielos segmentos un izmanto atskaņošanas sarakstu, kurā norādīta informācija par pieejamajiem segmentiem. Atskaņošanas ierīce secīgi saņem šīs satura daļas un atskaņo tās.
+
+Standarts atbalsta pielāgojamu pārraides kvalitāti. Ja interneta savienojuma ātrums samazinās, atskaņošanas ierīce var izvēlēties zemākas kvalitātes satura versiju. Ja savienojuma apstākļi uzlabojas, iespējams atgriezties pie augstākas kvalitātes.
+
+HLS izmanto tiešraidēm un iepriekš ierakstīta satura izplatīšanai. Tas ir plaši ieviests dažādās ierīcēs un digitālo mediju pakalpojumos.
+
+MPEG-DASH
+
+MPEG-DASH (Dynamic Adaptive Streaming over HTTP) ir starptautiski standartizēta pielāgojama multivides pārraides tehnoloģija. Tā noteikta standartā ISO/IEC 23009.
+
+Tāpat kā HLS, MPEG-DASH sadala audio un video saturu segmentos, kurus atskaņošanas ierīce saņem, izmantojot HTTP protokolu.
+
+Standarts nosaka, kā aprakstīt multivides saturu un tā segmentus, kā arī to, kā atskaņošanas ierīce var izvēlēties piemērotāko satura kvalitāti atbilstoši pieejamajiem tīkla resursiem.
+
+MPEG-DASH atbalsta gan tiešraides, gan iepriekš ierakstīta satura pārraidi. Tā būtiska iezīme ir neatkarība no viena konkrēta multivides saspiešanas formāta, jo to iespējams izmantot ar dažādiem satura formātiem.
+
+Common Media Application Format (CMAF)
+
+Common Media Application Format (CMAF) ir standartizēts multivides satura glabāšanas un sagatavošanas formāts, kas paredzēts segmentēta satura izplatīšanai.
+
+Tas noteikts standartā ISO/IEC 23000-19. CMAF izveides mērķis ir atvieglot viena un tā paša multivides satura izmantošanu dažādās pārraides sistēmās.
+
+CMAF var izmantot kopā ar HLS un MPEG-DASH. Tas ļauj samazināt nepieciešamību sagatavot un glabāt atsevišķas satura versijas katrai pārraides tehnoloģijai.
+
+CMAF pats par sevi nav pārraides protokols. Tas nosaka multivides datu organizēšanas un iepakošanas principus.
+
+Straumēšanas tehnoloģiju darbības principi
+
+Digitālā multivides pārraide parasti ietver vairākus savstarpēji saistītus procesus.
+
+Satura kodēšana. Sākotnējo audio un video materiālu pārveido digitālā formā, izmantojot atbilstošus kodēšanas un saspiešanas paņēmienus.
+
+Satura sadalīšana segmentos. Multivides materiālu sadala mazākās daļās, kuras iespējams pārraidīt un apstrādāt atsevišķi.
+
+Satura aprakstīšana. Izveido informāciju par pieejamajiem segmentiem, to secību, ilgumu un kvalitātes variantiem.
+
+Datu pārraide. Multivides segmentus nosūta lietotāja ierīcei, parasti izmantojot interneta protokolus.
+
+Satura atskaņošana. Lietotāja ierīce saņemtās daļas apvieno secīgā audio vai video atskaņojumā.
+
+Daudzās sistēmās tiek izmantota iepriekšēja datu uzkrāšana ierīces atmiņā. Tas palīdz kompensēt īslaicīgas interneta savienojuma ātruma svārstības.
+
+Pielāgojama datu pārraides kvalitāte
+
+Viena no būtiskākajām mūsdienu straumēšanas tehnoloģiju īpašībām ir pielāgojama pārraides kvalitāte (Adaptive Bitrate Streaming).
+
+Šīs metodes pamatā ir vairāku viena un tā paša satura versiju sagatavošana ar atšķirīgu datu pārraides ātrumu un attēla izšķirtspēju.
+
+Atskaņošanas ierīce novērtē tīkla apstākļus un izvēlas piemērotāko satura versiju. Ja pieejamais datu pārraides ātrums samazinās, iespējams izvēlēties mazākas izšķirtspējas versiju, savukārt labākos apstākļos — augstākas kvalitātes versiju.
+
+Šāda pieeja palīdz samazināt atskaņošanas pārtraukumus, tomēr negarantē nepārtrauktu darbību visos tīkla apstākļos.
+
+Saistītie tehniskie standarti un tehnoloģijas
+
+Straumēšanas sistēmas izmanto vairākus tehnoloģiju veidus, kuriem ir atšķirīgi uzdevumi.
+
+Datu saspiešanas standarti
+
+Datu saspiešanas standarti nosaka, kā samazināt audio un video datu apjomu, saglabājot pieņemamu kvalitāti.
+
+Būtiskākie video kodēšanas standarti un formāti ir:
+
+H.264/AVC — plaši izmantots video saspiešanas standarts.
+
+H.265/HEVC — jaunāks video saspiešanas standarts, kas nodrošina efektīvāku datu saspiešanu noteiktos lietojuma apstākļos.
+
+H.266/VVC — video kodēšanas standarts, kas izstrādāts, lai uzlabotu saspiešanas efektivitāti.
+
+Audio saspiešanā izmanto tādus standartus kā AAC un MPEG Audio Layer III (MP3).
+
+Jāņem vērā, ka šie standarti nosaka datu kodēšanu, nevis pašu satura pārraides kārtību.
+
+Interneta pārraides protokoli
+
+HTTP un HTTPS ir protokoli, kurus plaši izmanto multivides satura pārraidei internetā. Tie nodrošina datu apmaiņu starp serveriem un lietotāju ierīcēm.
+
+HLS un MPEG-DASH izmanto šo protokolu sniegtās iespējas, lai piegādātu multivides saturu pa segmentiem.
+
+Satura aizsardzības tehnoloģijas
+
+Daļa digitālās straumēšanas pakalpojumu izmanto satura šifrēšanu un piekļuves tiesību pārvaldību. Šīs tehnoloģijas ierobežo neatļautu piekļuvi aizsargātam saturam un nosaka tā izmantošanas nosacījumus.
+
+Tīmekļa vidē ar šifrēta satura atskaņošanas tehnoloģijām saistīta W3C izstrādātā Encrypted Media Extensions (EME) specifikācija. Tā nodrošina saskarni starp tīmekļa pārlūkprogrammu un satura aizsardzības sistēmām, bet pati nenosaka konkrētu aizsardzības sistēmu.
+
+Tiešraides un iepriekš ierakstīta satura pārraide
+
+Digitālās straumēšanas tehnoloģijas izmanto diviem galvenajiem satura izplatīšanas veidiem.
+
+Tiešraides pārraide nodrošina satura piegādi tā veidošanas laikā. To izmanto televīzijas raidījumiem, sporta sacensībām, koncertiem, konferencēm un citiem notikumiem.
+
+Iepriekš ierakstīta satura pārraide pēc pieprasījuma ļauj lietotājam izvēlēties un atskaņot jau sagatavotu materiālu sev piemērotā laikā. Šādu pieeju izmanto filmu, televīzijas raidījumu un mūzikas izplatīšanas pakalpojumi.
+
+Abos gadījumos var izmantot HLS un MPEG-DASH, taču atšķiras satura sagatavošanas, piegādes un atskaņošanas organizēšana.
+
+Standartu nozīme un ierobežojumi
+
+Digitālie straumēšanas standarti veicina dažādu ražotāju ierīču un programmatūras savietojamību. Tie palīdz nodrošināt vienotu pieeju multivides datu sagatavošanai, pārraidei un atskaņošanai.
+
+To izmantošana sniedz vairākas priekšrocības:
+
+iespēju pārraidīt multivides saturu dažādās ierīcēs;
+
+pielāgošanos mainīgam interneta savienojuma ātrumam;
+
+efektīvāku datu glabāšanu un pārraidi;
+
+iespēju nodrošināt gan tiešraides, gan satura atskaņošanu pēc pieprasījuma;
+
+dažādu satura izplatīšanas sistēmu savietojamību.
+
+Vienlaikus straumēšanas kvalitāti ietekmē interneta savienojuma stabilitāte, serveru noslodze, izmantotie kodēšanas paņēmieni, ierīces tehniskās iespējas un izvēlētā pārraides tehnoloģija.
+
+Nākotnes attīstība
+
+Digitālo straumēšanas tehnoloģiju attīstība ir saistīta ar augstākas izšķirtspējas video, efektīvākas datu saspiešanas, mazākas pārraides aizkaves un labākas dažādu ierīču savietojamības nodrošināšanu.
+
+Īpaša uzmanība tiek pievērsta zemas aizkaves pārraidei, kas ir nozīmīga tiešraidēm, sporta notikumiem un interaktīviem pakalpojumiem. Šajā jomā tiek pilnveidotas HLS un MPEG-DASH tehnoloģijas.
+
+Svarīga attīstības joma ir arī CMAF izmantošana, jo tā palīdz vienkāršot multivides satura sagatavošanu un izplatīšanu vairākās straumēšanas sistēmās.
+
+Skatīt arī
+
+Digitālā televīzija
+
+Datu saspiešana
+
+Multivides formāti
+
+Interneta protokoli
+
+Video kodēšana
+
+Digitālo tiesību pārvaldība (DRM)
+
+Atsauces un ārējās saites
+
+ISO/IEC 23009-1 — Dynamic Adaptive Streaming over HTTP (MPEG-DASH). Starptautiskā standartizācijas organizācija (ISO).
+
+ISO/IEC 23000-19 — Common Media Application Format (CMAF).
+
+Apple Developer — HTTP Live Streaming dokumentācija.
+
+RFC 8216 — HTTP Live Streaming specifikācija.
+
+World Wide Web Consortium (W3C) — Encrypted Media Extensions.
+
+RFC 9317 — Operational Considerations for Streaming Media.
+
+Tēzaurs.lv — latviešu valodas skaidrojošā un sinonīmu vārdnīca.
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

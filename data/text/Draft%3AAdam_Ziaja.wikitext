@@ -1,0 +1,102 @@
+{{Short description|Polish computer security researcher}}
+{{Draft topics|internet-culture|software|technology}}
+{{AfC topic|blp}}
+{{AfC submission|||ts=20261004111903|u=Bezpieczny Bezpiecznik|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>This draft is a translation and adaptation of the existing Polish Wikipedia article (see the attribution in the edit summary). I used AI chatbot Google Gemini Pro to translate the text and convert the citations to English Wikipedia templates. I reviewed the final text before submitting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Bezpieczny Bezpiecznik|Bezpieczny Bezpiecznik]] ([[User talk:Bezpieczny Bezpiecznik|talk]]) 11:19, 4 October 2026 (UTC)}}
+{{AfC submission|t||ts=20261004111507|u=Bezpieczny Bezpiecznik|ns=118|demo=}}
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Use dmy dates|date=October 2026}}
+{{Infobox person
+| name         = Adam Ziaja
+| occupation   = Cybersecurity specialist
+| known_for    = Investigation of BadWPAD attacks in the .pl domain
+| website      = {{URL|https://adamziaja.com/}}
+}}
+'''Adam Ziaja''' is a Polish [[computer security|cybersecurity]] specialist and the author of the monograph ''Praktyczna analiza powłamaniowa'' (''Practical Post-Intrusion Analysis''), published by [[Wydawnictwo Naukowe PWN]] in 2017.<ref name="ZA1" />
+
+He is known for his 2019 investigation into the years-long exploitation of the BadWPAD vulnerability in the Polish [[country code top-level domain]] (.pl). His findings, reported by [[CERT Polska]], CERT Orange Polska and the Polish security news site Zaufana Trzecia Strona, led to the takeover of the ''wpad.*.pl'' domains by [[NASK]].<ref name="CTPL" /><ref name="COR" /><ref name="Z3S1" /> He co-authored training handbooks for [[CSIRT]] teams published by the [[European Union Agency for Cybersecurity]] (ENISA),<ref name="EN1" /><ref name="EN2" /><ref name="EN3" /> is a court-appointed expert in information technology at the Regional Court in Warsaw<ref name="LB" /> and heads the Polish cybersecurity company RED TEAM.<ref name="RT" />
+
+== Career ==
+Ziaja specialises in [[penetration test]]ing, [[red team]]ing, [[digital forensics]] and [[incident response]].<ref name="LB" /><ref name="RT" /> In 2013–2014 he worked at ComCERT SA, where he co-authored three ENISA training handbooks for CERT/CSIRT teams.<ref name="EN1" /><ref name="EN2" /><ref name="EN3" /> As a member of the ComCERT team, he took part in the ENISA Cyber Europe 2014 exercise, in which the team achieved the highest score in Europe.<ref name="CU" /> He later worked as a penetration tester at the [[Royal Bank of Scotland]] and as a senior cybersecurity consultant in the red team of [[Deloitte]].<ref name="AZ" /><ref name="TAPT16" /> He is president of the management board of RED TEAM.<ref name="RT" /> On the list of court experts of the Regional Court in Warsaw he is listed with specialisations including digital forensics, post-intrusion analysis and penetration testing.<ref name="LB" />
+
+== Research and vulnerability disclosures ==
+=== BadWPAD ===
+{{See also|Web Proxy Auto-Discovery Protocol}}
+In 2019 he published the results of a series of investigations into the exploitation of the BadWPAD vulnerability in the Polish country code top-level domain. He found that since 2007 a private company had held ''wpad.*.pl'' domains serving configuration files that routed requests to popular affiliate programmes through a [[proxy server]] replacing the referrer identifier. He reconstructed the contents of these files from successive years using the [[Internet Archive]].<ref name="Z3S1" /><ref name="COR" /><ref name="WPD1" /><ref name="WPD2" /> The same infrastructure also covered ''wpad'' domains in other top-level domains, including the Czech, Italian and Taiwanese ones.<ref name="SZU" /><ref name="WPD1" /> CERT teams responsible for the other affected top-level domains were also contacted and took action, and some of the remaining domains were taken over by [[Cloudflare]].<ref name="ACM" /> After the case was made public, the owner handed the domains over to NASK, and CERT Polska redirected them to a [[DNS sinkhole|sinkhole]], stating that they had been taken over with the help of RED TEAM.<ref name="CTPL" /><ref name="CPLT" /> The case was the subject of a separate chapter in CERT Polska's 2019 annual report.<ref name="RRCPL" /> The research was also discussed by CERT Orange Polska<ref name="COR" /> and the [[SANS Institute]]'s Internet Storm Center.<ref name="SNS" />
+
+A survey of research on the security of the WPAD protocol, published in 2023 in ''[[ACM Computing Surveys]]'', presents the investigation as a continuation of Maxim Goncharov's research presented at the [[Black Hat Briefings|Black Hat]] conference in 2016 and cites the results published by Ziaja. The authors of the survey used statistics from the NASK sinkhole and acknowledged Ziaja.<ref name="ACM" />
+
+=== Black Kingdom ransomware ===
+In June 2020 RED TEAM published Ziaja's analysis of attacks by the Black Kingdom [[ransomware]], whose operators gained initial access through the CVE-2019-11510 vulnerability in Pulse Secure VPN software.<ref name="BLK" /> The findings were reported by [[BleepingComputer]], which quoted Ziaja, and by SecurityWeek.<ref name="BLC" /><ref name="SW" />
+
+=== DNS over HTTPS ===
+In 2019 he published an analysis of threat detection based on [[Domain Name System|DNS]] traffic, describing how the [[DNS over HTTPS]] (DoH) protocol makes it possible to bypass security controls and detection mechanisms, for example by combining DoH with [[domain fronting]] so that DNS queries sent to Google's DoH servers look like ordinary traffic to google.com.<ref name="DOH" /> The analysis was discussed in [[Splunk]]'s monthly security reading list by the company's security strategist Ryan Kovar, who described it as a good technical introduction for defenders to how attackers can use DoH to bypass virtually all security controls in use.<ref name="SPL9" />
+
+=== Software vulnerabilities ===
+He has reported vulnerabilities that were assigned [[Common Vulnerabilities and Exposures|CVE]] identifiers, including in the [[OTRS]] help desk software (CVE-2014-1695, CVE-2014-2554) and the [[MyBB]] forum software (CVE-2015-2149).<ref name="CVA" /><ref name="CVA2" /><ref name="CVB" /><ref name="CVC" /><ref name="CVC2" />
+
+== Publications ==
+His monograph ''Praktyczna analiza powłamaniowa'', subtitled ''Aplikacja webowa w środowisku Linux'' (''A Web Application in a Linux Environment''), covers digital forensics and incident response in [[Linux]] systems and was published in 2017 in PWN's Cybersecurity series.<ref name="ZA1" /><ref name="BN" /> Its academic reviewer was Jerzy Kosiński, a professor at the Police Academy in Szczytno.<ref name="ZA3" /><ref name="KOS" /> The book was reviewed by the security website NF.sec<ref name="RK1" /> and has been cited in academic literature, including a 2022 article on network traffic analysis in the journal ''Zeszyty Naukowe Pro Publico Bono''.<ref name="ZNPPB" />
+
+=== Selected works ===
+* {{cite book |author=Adam Ziaja |title=Praktyczna analiza powłamaniowa. Aplikacja webowa w środowisku Linux |publisher=Wydawnictwo Naukowe PWN |location=Warsaw |year=2017 |isbn=978-83-01-19347-8 |language=pl}}
+* ''Digital forensics – handbook, document for teachers'' (co-author). ENISA, 2013.<ref name="EN1" />
+* ''Identifying and handling cybercrime traces – handbook, document for teachers'' (co-author). ENISA, 2013.<ref name="EN2" />
+* ''Common Framework for Artifact Analysis Activities – handbook, document for teachers'' (co-author). ENISA, 2014.<ref name="EN3" />
+* "Bezpieczeństwo aplikacji webowych" (''Web application security''). In: ''Przestępczość teleinformatyczna 2014''. Szczytno: Police Academy in Szczytno, 2015, pp. 119–131.<ref name="PT" />
+* ''Bezpieczeństwo IT w kancelarii. Poradnik'' (''IT Security in a Law Firm: A Guide'', co-author). ISSA Polska.<ref name="BK" />
+* "Niebezpieczny Livebox" (''Dangerous Livebox''). ''Xploit'', no. 3 (2008), pp. 57–59.<ref name="XPL" />
+
+== References ==
+{{Reflist|refs=
+<ref name="ZA1">{{cite book |author=Adam Ziaja |title=Praktyczna analiza powłamaniowa. Aplikacja webowa w środowisku Linux |publisher=Wydawnictwo Naukowe PWN |location=Warsaw |year=2017 |isbn=9788301193478 |oclc=1000021213 |url=https://ksiegarnia.pwn.pl/Praktyczna-analiza-powlamaniowa,715723827,p.html |access-date=2026-08-24 |language=pl}}</ref>
+<ref name="BN">{{cite web |url=https://bn.org.pl/download/document/1503487138.pdf |title=Przewodnik Bibliograficzny, R. 73 (85), nr 32 (13–19 sierpnia 2017) |publisher=Biblioteka Narodowa |year=2017 |access-date=2026-08-28 |language=pl}}</ref>
+<ref name="ZA3">{{cite web |url=https://ksiegarnia.pwn.pl/Praktyczna-analiza-powlamaniowa,715723827,p.html |title=Praktyczna analiza powłamaniowa – recenzja wydawnicza (fragment) |publisher=Wydawnictwo Naukowe PWN |access-date=2026-08-24 |language=pl}} Full text of the review, published by the book's author: {{cite web |url=https://adamziaja.com/book/review/wyzsza_szkola_policji_w_szczytnie-dr_hab_inz_jerzy_kosinski.pdf |title=Recenzja: Praktyczna analiza powłamaniowa. Aplikacja webowa w środowisku Linux |author=Jerzy Kosiński |publisher=Adam Ziaja |access-date=2026-08-24 |language=pl}}</ref>
+<ref name="KOS">{{cite web |url=https://osintshadows.pl/prelegenci/dr-hab-jerzy-kosinski/ |title=dr hab. Jerzy Kosiński |publisher=OSINT Shadows Conference (Evention) |date=2025-11-26 |access-date=2026-10-01 |language=pl}}</ref>
+<ref name="RK1">{{cite web |url=https://nfsec.pl/security/5825 |title=Recenzja: Praktyczna analiza powłamaniowa. Aplikacja webowa w środowisku Linux |website=NF.sec |access-date=2026-08-24 |language=pl}}</ref>
+<ref name="ZNPPB">{{cite journal |author=Grzegorz Pilarski |title=Wybrane aspekty cyberbezpieczeństwa w organizacji w zakresie analizy ruchu sieciowego |journal=Zeszyty Naukowe Pro Publico Bono |volume=1 |issue=1 |year=2022 |pages=119–130 |doi=10.5604/01.3001.0016.1964 |url=https://zn-ppb.pl/article/161964/pl |access-date=2026-09-09 |language=pl}}</ref>
+<ref name="LB">{{cite web |url=https://bip.warszawa.so.gov.pl/artykul/237/84/biegli-sadowi |title=Biegli sądowi |website=Biuletyn Informacji Publicznej Sądu Okręgowego w Warszawie |access-date=2026-09-25 |language=pl}}, including {{cite web |url=https://bip.warszawa.so.gov.pl/attachments/download/22882 |title=Lista biegłych sądowych Sądu Okręgowego w Warszawie, stan na 4 września 2026 r. |publisher=Regional Court in Warsaw |date=2026-09-04 |access-date=2026-09-25 |language=pl}}</ref>
+<ref name="RT">{{cite web |url=https://redteam.pl/pl/zespol.html |title=Zespół – Adam Ziaja, Prezes Zarządu |publisher=RED TEAM |access-date=2026-08-24 |language=pl}} The company is registered in the Polish National Court Register under number [https://rejestr.io/krs/718490/red-team KRS 0000718490] (previously RED TEAM Sp. z o.o. Sp.k., KRS 0000720860).</ref>
+<ref name="AZ">{{cite web |url=https://adamziaja.com/ |title=Adam Ziaja – Cybersecurity Expert |publisher=Adam Ziaja |access-date=2026-10-03}}</ref>
+<ref name="TAPT16">{{cite web |url=https://www.slideshare.net/adamziaja/bezprzewodowe-niebezpieczenstwo |title=Bezprzewodowe (nie)bezpieczeństwo (TAPT 2016) |author1=Adam Ziaja |author2=Maciej Grela |website=SlideShare |year=2016 |access-date=2026-10-03 |language=pl}}</ref>
+<ref name="EN1">{{cite web |url=https://web.archive.org/web/20220917082936/https://www.enisa.europa.eu/topics/trainings-for-cybersecurity-specialists/online-training-material/documents/digital-forensics-handbook/ |title=Digital forensics – handbook, document for teachers |publisher=ENISA |year=2013 |via=Wayback Machine |access-date=2026-08-24}}</ref>
+<ref name="EN2">{{cite web |url=https://web.archive.org/web/20220717071042/https://www.enisa.europa.eu/topics/trainings-for-cybersecurity-specialists/online-training-material/documents/identifying-and-handling-cybercrime-traces-handbook |title=Identifying and handling cybercrime traces – handbook, document for teachers |publisher=ENISA |year=2013 |via=Wayback Machine |access-date=2026-08-24}}</ref>
+<ref name="EN3">{{cite web |url=https://web.archive.org/web/20220717083148/https://www.enisa.europa.eu/topics/trainings-for-cybersecurity-specialists/online-training-material/documents/common-framework-for-artifact-analysis-activities-handbook |title=Common Framework for Artifact Analysis Activities – handbook, document for teachers |publisher=ENISA |year=2014 |via=Wayback Machine |access-date=2026-08-24}}</ref>
+<ref name="CU">{{cite web |url=https://web.archive.org/web/20161109082039/http://rcb.gov.pl/cyber-europe-2014/ |title=Cyber Europe 2014 |publisher=Rządowe Centrum Bezpieczeństwa |via=Wayback Machine |access-date=2026-08-24 |language=pl}}</ref>
+<ref name="CVA">{{cite web |url=https://nvd.nist.gov/vuln/detail/CVE-2014-1695 |title=CVE-2014-1695 |publisher=NIST National Vulnerability Database |access-date=2026-08-24}}</ref>
+<ref name="CVA2">{{cite web |url=https://web.archive.org/web/20180619140049/https://community.otrs.com/security-advisory-2014-03-xss-issue/ |title=Security Advisory 2014-03 – XSS Issue |publisher=OTRS |via=Wayback Machine |access-date=2026-08-24}}</ref>
+<ref name="CVB">{{cite web |url=https://web.archive.org/web/20200229061304/https://www.securityfocus.com/bid/66567/info |title=OTRS Help Desk CVE-2014-2554 Clickjacking Vulnerability |publisher=SecurityFocus |via=Wayback Machine |access-date=2026-08-24}}</ref>
+<ref name="CVC">{{cite web |url=https://nvd.nist.gov/vuln/detail/CVE-2015-2149 |title=CVE-2015-2149 |publisher=NIST National Vulnerability Database |access-date=2026-08-24}}</ref>
+<ref name="CVC2">{{cite web |url=https://blog.mybb.com/2015/02/15/mybb-1-8-4-released-feature-update-security-maintenance-release/ |title=MyBB 1.8.4 Released – Feature Update, Security & Maintenance Release |publisher=MyBB |date=2015-02-15 |access-date=2026-10-01}}</ref>
+<ref name="WPD1">{{cite web |url=https://blog.redteam.pl/2019/05/badwpad-dns-suffix-wpad-wpadblocking-com.html |title=BadWPAD, DNS suffix and wpad.pl / wpadblocking.com case |author=Adam Ziaja |publisher=RED TEAM |date=2019-05-02 |access-date=2026-08-28}}</ref>
+<ref name="WPD2">{{cite web |url=https://blog.redteam.pl/2019/05/badwpad-and-wpad-pl-wpadblocking-com.html |title=BadWPAD and wpad.pl / wpadblocking.com case (part 2) |publisher=RED TEAM |date=May 2019 |access-date=2026-08-24}}</ref>
+<ref name="Z3S1">{{cite web |url=https://zaufanatrzeciastrona.pl/post/jak-pewien-polak-mogl-latami-przejmowac-ruch-milionow-komputerow/ |title=Jak pewien Polak mógł latami przejmować ruch milionów komputerów |author=Anna Wasilewska-Śpioch |website=Zaufana Trzecia Strona |date=2019-07-23 |access-date=2026-08-24 |language=pl}}</ref>
+<ref name="CTPL">{{cite web |url=https://cert.pl/posts/2019/06/przejecie-domen-pl-zwiazanych-z-atakiem-badwpad/ |title=Przejęcie domen.pl związanych z atakiem BadWPAD |author=Paweł Srokosz |publisher=CERT Polska |date=2019-06-14 |access-date=2026-08-24 |language=pl}}</ref>
+<ref name="RRCPL">{{cite report |url=https://cert.pl/uploads/docs/Raport_CP_2019.pdf |title=Krajobraz bezpieczeństwa polskiego internetu. Raport roczny 2019 z działalności CERT Polska |publisher=CERT Polska |year=2020 |pages=58–63 |access-date=2026-10-01 |language=pl}}</ref>
+<ref name="CPLT">{{cite web |url=https://x.com/CERT_Polska/status/1139528319337205760 |title=Z pomocą @redteampl przejęliśmy domeny w strefie.pl mogące zostać wykorzystane w podatności #BadWPAD |publisher=CERT Polska |website=X |date=2019-06-14 |access-date=2026-08-24 |language=pl}}</ref>
+<ref name="COR">{{cite web |url=https://cert.orange.pl/aktualnosci/jak-wpadnac-w-pulapke/ |title=Jak WPADnąć w pułapkę |author=Piotr Zarzycki |publisher=CERT Orange Polska |access-date=2026-10-01 |language=pl}}</ref>
+<ref name="SNS">{{cite web |url=https://isc.sans.edu/podcastdetail/6484 |title=SANS Stormcast, 6 May 2019: Malicious WPAD Domains |publisher=SANS Internet Storm Center |date=2019-05-06 |access-date=2026-08-24}}</ref>
+<ref name="SZU">{{cite web |url=https://security.szurek.pl/badwpad/ |title=BadWPAD |author=Kacper Szurek |website=security.szurek.pl |access-date=2026-08-28 |language=pl}}</ref>
+<ref name="ACM">{{cite journal |author1=Elyssa Boulila |author2=Marc Dacier |title=WPAD: Waiting Patiently for an Announced Disaster |journal=ACM Computing Surveys |volume=55 |issue=10 |date=2023-02-02 |doi=10.1145/3565361 |url=https://www.eurecom.edu/publication/7066/download/sec-publi-7066.pdf |access-date=2026-10-04}}</ref>
+<ref name="XPL">{{cite magazine |author=Adam Ziaja |title=Niebezpieczny Livebox |magazine=Xploit |issue=3 |year=2008 |pages=57–59 |issn=1898-6218 |language=pl}} Scans of the article: [https://adamziaja.com/publications/2008_niebezpieczny_livebox_01-adam_ziaja.jpg scan 1], [https://adamziaja.com/publications/2008_niebezpieczny_livebox_02-adam_ziaja.jpg scan 2]. Description of the magazine: {{cite web |url=https://katalogi.bn.org.pl/discovery/fulldisplay/alma991040376059705066/48OMNIS_NLOP:48OMNIS_NLOP |title=Xploit : poznaj swojego wroga : bezpieczeństwo IT. Warszawa : Linux New Media Polska, 2008, nr 1–3 |publisher=Katalog Biblioteki Narodowej |access-date=2026-10-03 |language=pl}}</ref>
+<ref name="BLK">{{cite web |url=https://blog.redteam.pl/2020/06/black-kingdom-ransomware.html |title=Black Kingdom ransomware (TTPs & IOC) |author=Adam Ziaja |publisher=RED TEAM |date=2020-06-12 |access-date=2026-10-01}}</ref>
+<ref name="BLC">{{cite web |url=https://www.bleepingcomputer.com/news/security/black-kingdom-ransomware-hacks-networks-with-pulse-vpn-flaws/ |title=Black Kingdom ransomware hacks networks with Pulse VPN flaws |author=Ionut Ilascu |website=BleepingComputer |date=2020-06-13 |access-date=2026-08-24}}</ref>
+<ref name="SW">{{cite web |url=https://www.securityweek.com/black-kingdom-ransomware-operators-target-pulse-secure-vpns/ |title='Black Kingdom' Ransomware Operators Target Pulse Secure VPNs |author=Ionut Arghire |website=SecurityWeek |date=2020-06-16 |access-date=2026-10-01}}</ref>
+<ref name="DOH">{{cite web |url=https://blog.redteam.pl/2019/04/dns-based-threat-hunting-and-doh.html |title=DNS based threat hunting and DoH (DNS over HTTPS) |author=Adam Ziaja |publisher=RED TEAM |date=April 2019 |access-date=2026-08-24}}</ref>
+<ref name="SPL9">{{cite web |url=https://web.archive.org/web/20201112034815/https://www.splunk.com/en_us/blog/security/staff-picks-for-splunk-security-reading-april-2019.html |title=Staff Picks for Splunk Security Reading April 2019 |author=Ryan Kovar |publisher=Splunk |date=2019-05-01 |via=Wayback Machine |access-date=2026-08-24}} Author's position: {{cite web |url=https://web.archive.org/web/20191019024544/https://www.splunk.com/blog/author/rkovar.html |title=Ryan Kovar – Staff Security Strategist |publisher=Splunk |via=Wayback Machine |access-date=2026-08-24}}</ref>
+<ref name="PT">{{cite web |url=https://katalogi.bn.org.pl/discovery/fulldisplay/alma991045495479705066/48OMNIS_NLOP:48OMNIS_NLOP |title=Bezpieczeństwo aplikacji webowych / Adam Ziaja. W: Przestępczość teleinformatyczna 2014, s. 119–131 |publisher=Katalog Biblioteki Narodowej |access-date=2026-10-01 |language=pl}}</ref>
+<ref name="BK">{{cite web |url=https://web.archive.org/web/20180623221951/https://issa.org.pl/242-bezpieczenstwo-it-w-kancelarii-poradnik/file |title=Bezpieczeństwo IT w kancelarii. Poradnik |publisher=ISSA Polska |via=Wayback Machine |access-date=2026-10-01 |language=pl}} Download page: {{cite web |url=https://web.archive.org/web/20170911063822/https://issa.org.pl/do-pobrania/bezpieczenstwo-it-w-kancelarii |title=Bezpieczeństwo IT w kancelarii |publisher=ISSA Polska |via=Wayback Machine |access-date=2026-10-01 |language=pl}}</ref>
+}}
+
+== External links ==
+* {{URL|https://adamziaja.com|Adam Ziaja's website}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Ziaja, Adam}}
+{{Draft categories|
+[[Category:Living people]]
+[[Category:Computer security specialists]]
+[[Category:Polish computer scientists]]
+[[Category:21st-century Polish businesspeople]]
+}}

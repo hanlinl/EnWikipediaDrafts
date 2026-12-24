@@ -1,0 +1,78 @@
+{{AfC submission|d|creative|u=Darsh vadiya|ns=118|decliner=Kisseran|declinets=20261017123439|ts=20261017121703}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Draft created via [[Wikipedia:Artist biography article template]]}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://share.google/aimode/MXg3wfIIRHhiP3XWw</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Darsh vadiya|Darsh vadiya]] ([[User talk:Darsh vadiya|talk]]) 12:17, 17 October 2026 (UTC)}}
+
+----
+
+{{Draft topics|asia}}
+{{AfC topic|other}}
+
+{{AfC comment|1=Draft created via [[Wikipedia:Artist biography article template]]}}
+{{Infobox artist
+| honorific_prefix = 
+| name             = <!-- include middle initial, if not specified in birth_name -->
+| honorific_suffix = 
+| image            = <!-- just the pagename, without the File:/Image: prefix or [[brackets]] -->
+| image_size       = 
+| alt              = 
+| caption          = 
+| native_name      = 
+| native_name_lang = 
+| birth_name       = <!--only use if different from name-->
+| birth_date       = <!-- {{Birth date and age|YYYY|MM|DD}} for living artists, {{Birth date|YYYY|MM|DD}} for dead -->
+| birth_place      = 
+| death_date       = <!-- {{Death date and age|YYYY|MM|DD|YYYY|MM|DD}} --> 
+| death_place      =
+| resting_place    = 
+| resting_place_coordinates = <!-- {{Coord|LAT|LONG|type:landmark|display=inline}} -->
+| nationality      = 
+| education        = 
+| alma_mater       = 
+| known_for        = 
+| notable_works    = 
+| style            = 
+| movement         = 
+| spouse           = 
+| awards           = <!-- {{awd|award|year|title|role|name}} (optional) -->
+| elected          = 
+| patrons          = 
+| memorials        = 
+| website          = <!-- {{URL|Example.com}} -->
+| module           =
+}}
+
+'''Paresh vadiya''' (1971–present)  is an popular Gujarati bhajan aradhak and devotional singer known for traditional and classical-style Gujarati music, known for santavni and panbai bhajans.<ref>[https://youtube.com/@pareshvadiyaofficial9491?si=4tvdZDSHfc0_OTsg Official you tube channel]]</ref>
+
+== Biography ==
+Paresh vadiya was born on 1971 in mahuva (gujrat)<ref>[citation to reliable source, print or e, goes here]</ref>
+
+== Career ==
+Released devotional albums like Ram Nam Aadhar (2000) with musician Appu, featuring well-known tracks such as "Aavo Mare Dwar" and "Ram Nagari". 
+
+Shared stage with the narayan swami and kandas bapu(legend of santvani and bhajan) in his early years<ref>Official insta [https://www.instagram.com/pareshvadiyaofficial?srtk=MWo5Nm9iNnoyMG5vNw== Instagram]</ref>
+
+== Works ==
+* brings old gujrati bhajan to public via dayra and santavni stage.
+* Worked with prominent music directors like Appu and Shailesh Thaker on various traditional bhajans
+*
+
+== References ==
+{{Reflist}}  <!--- This makes all the footnotes list here --->
+
+== Further reading ==
+* Important book to know about
+* Important e-book to know about
+* Important article to know about
+
+== External links ==
+<!-- Use the format: * [http://www.example.com/ example.com] -->
+* Useful website link and name
+* Useful website link and name
+
+<!--- Add categories as needed: [[:Category:Women artists]] [[:Category:1900 births]] [[:Category:2015 deaths]] [[:Category:People from the United States (city, town, country ...)]] --->
+
+<!--- Add stub tags as needed:{{US-artist-stub}}
+
+{{US-painter-stub}}--->

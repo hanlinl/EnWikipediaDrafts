@@ -1,0 +1,74 @@
+{{Short description|Italian-Croatian finswimmer and coach}}
+{{Draft topics|biography|sports|southern-europe}}
+{{AfC topic|blp}}
+{{AfC submission|||ts=20261103183050|u=LevadaR|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The draft was written with the help of Claude (Anthropic), an AI assistant, at my request. It compiled the text from the sources cited (official CMAS and IWGA result bulletins, the AMOVA encyclopedia, a University of Zagreb thesis, FIPSAS Bologna). I checked every statement against those sources and against my own records. No chat transcript link is available.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:LevadaR|LevadaR]] ([[User talk:LevadaR|talk]]) 18:30, 3 November 2026 (UTC)}}
+{{Draft article}}
+{{Infobox sportsperson
+| name          = Rubes Levada
+| birth_date    = {{birth date and age|1978|10|3|df=y}}
+| birth_place   = [[Bologna]], Italy
+| nationality   = Italian, Croatian
+| sport         = [[Finswimming]]
+| event         = Surface finswimming
+| club          = UISP Bologna (now Record Team Bologna); Geronimo Zagreb; Finswimming Team Komet
+| coach         =
+}}
+
+'''Rubes Levada''' (born 3 October 1978) is an Italian-Croatian [[finswimming|finswimmer]] and finswimming coach. As a member of the Italian national team he won relay medals at the [[1997 World Games]], at the 1997 and 1999 European Championships and at the 1998 World Championships in [[Cali]], where Italy won the men's team classification. He later moved to [[Zagreb]], Croatia, where he coaches finswimmers.<ref name="amova" /><ref name="kif2018" />
+
+== Career as an athlete ==
+Levada began finswimming in Bologna in 1992.<ref name="amova" /> At junior level he won a silver medal in the 4 × 100 m surface relay at the 1994 European Junior Championships in [[Balatonfűzfő]], Hungary,<ref name="amova" /><ref name="cmas1994" /> and at the 1995 Junior World Championships in [[Bratislava]] he reached the finals of the 50 m surface (7th) and 100 m surface (8th) and swam in the Italian 4 × 200 m relay that placed fifth.<ref name="cmas1995" />
+
+He joined the senior national team in 1997. That year he won silver in the 4 × 200 m relay at the European Championships in [[Montpellier]]<ref name="amova" /><ref name="cmas1997ec" /> and two bronze medals at the [[1997 World Games]] in [[Lahti]], in the 4 × 100 m relay (2:42.41) and the 4 × 200 m relay (6:12.1), with Luca Guarnaschelli, Andrea Mangherini and Luca Tonelli.<ref name="iwga" /><ref name="cmas1997wg" />
+
+At the 1998 World Championships in Cali, Colombia, Italy won the men's team classification with 358 points, ahead of Russia (356) and China (354). Levada won silver in the 4 × 200 m relay (6:00.98) with Cristian Perez, Luca Tonelli and Francesco Turcato, and placed seventh in the 400 m surface (3:20.22).<ref name="cmas1998" /><ref name="amova" /> For the team world title he received the Italian Gold Medal for Athletic Valour (''Medaglia d'oro al valore atletico'').<ref name="amova" />
+
+At the 1999 European Championships in [[Athens]] he won another silver in the 4 × 200 m relay and placed sixth in the 400 m and seventh in the 200 m surface.<ref name="cmas1999" /><ref name="fipsasbo" /> He ended his international career in 2001.<ref name="amova" />
+
+As a masters athlete, competing for Finswimming Team Komet of Zagreb, he won the 100 m surface at the 2015 CMAS Masters World Cup in [[Ravenna]],<ref name="cmas2015" /> the 50 m apnoea at the first CMAS European Masters Championships in [[Lignano Sabbiadoro]] in 2020,<ref name="cmas2020" /> and the 50 m bi-fins in the 40+ category at the 2021 European Masters Championships, also in Lignano.<ref name="cmas2021" />
+
+== Coaching ==
+After his competitive career Levada coached the youth team of Record Team Bologna.<ref name="amova" /> After moving from Bologna to Zagreb, a decision he discussed in interviews on Croatian radio,<ref name="sljeme2009">{{cite AV media |people=Rubes Levada (interviewee) |title=Interview on finswimming |medium=Radio broadcast |publisher=Radio Sljeme |location=Zagreb |date=2009 |language=hr}}</ref><ref name="hkr2010">{{cite AV media |people=Rubes Levada (interviewee) |title=Interview on finswimming |medium=Radio broadcast |publisher=Hrvatski katolički radio |location=Zagreb |date=23 May 2010 |language=hr}}</ref> he coached a group of swimmers who, according to a 2018 thesis at the Faculty of Kinesiology of the [[University of Zagreb]], made up most of the Croatian finswimming national team; among them was Kristijan Tomić, whose silver medal at the 2016 World Championships in [[Volos]] was the first Croatian medal at a finswimming world championship.<ref name="kif2018" />
+
+== Major results ==
+{| class="wikitable"
+! Year !! Competition !! Venue !! Event !! Result
+|-
+| 1994 || European Junior Championships || Balatonfűzfő || 4 × 100 m relay || 2nd
+|-
+| rowspan="2" | 1997 || European Championships || Montpellier || 4 × 200 m relay || 2nd
+|-
+| World Games || Lahti || 4 × 100 m and 4 × 200 m relays || 3rd, 3rd
+|-
+| rowspan="2" | 1998 || rowspan="2" | World Championships || rowspan="2" | Cali || Men's team classification || 1st
+|-
+| 4 × 200 m relay || 2nd
+|-
+| 1999 || European Championships || Athens || 4 × 200 m relay || 2nd
+|}
+
+== References ==
+{{reflist|refs=
+<ref name="amova">{{cite book |title=Enciclopedia delle Medaglie e Collari d'Oro al Valore Atletico dal 1896 ad oggi |publisher=Associazione Medaglie d'Oro al Valore Atletico; Riccardo Viola Editore |year=2024 |page=2109 |chapter=Levada Rubes |language=it |url=https://riccardoviolaeditore.aflip.in/amova.html#page/2109}}</ref>
+<ref name="kif2018">{{cite thesis |last=Sremec |first=Marko |title=Analiza trenda razvoja rezultata finalista u plivanju perajama na svjetskim, europskim i hrvatskim natjecanjima |type=Master's thesis |publisher=University of Zagreb, Faculty of Kinesiology |year=2018 |pages=3–7 |language=hr |url=https://urn.nsk.hr/urn:nbn:hr:117:894888}}</ref>
+<ref name="iwga">{{cite web |title=Result history of The World Games: 1997 Lahti, Finswimming |url=https://www.theworldgames.org/results#edition=9&sport=30&discipline=172&category=&country=0 |publisher=International World Games Association |access-date=3 November 2026}}</ref>
+<ref name="cmas1994">{{cite web |title=1994, 5th Juniors European Championship, Balatonfűzfő – results |url=https://www.cmas.org/document/1994,-5th-juniors-european-championship/download.html |publisher=CMAS |access-date=3 November 2026}}</ref>
+<ref name="cmas1995">{{cite web |title=1995, 3rd Juniors World Championship, Bratislava – results |url=https://www.cmas.org/document/1995,-3rd-juniors-world-championship/download.html |publisher=CMAS |access-date=3 November 2026}}</ref>
+<ref name="cmas1997ec">{{cite web |title=1997, 17th European Championship, Montpellier – results |url=https://www.cmas.org/document/1997,-17th-europeanan-championship/download.html |publisher=CMAS |access-date=3 November 2026}}</ref>
+<ref name="cmas1997wg">{{cite web |title=1997, 5th World Games, Lahti – results |url=https://www.cmas.org/document/1997,-5th-world-games/download.html |publisher=CMAS |access-date=3 November 2026}}</ref>
+<ref name="cmas1998">{{cite web |title=1998, 9th World Championship, Cali – results |url=https://www.cmas.org/document/1998,-9th-world-championship/download.html |publisher=CMAS |access-date=3 November 2026}}</ref>
+<ref name="cmas1999">{{cite web |title=1999, 18th European Championship, Athens – results |url=https://www.cmas.org/document/1999,-18th-european-championship/download.html |publisher=CMAS |access-date=3 November 2026}}</ref>
+<ref name="cmas2015">{{cite web |title=2015, 2nd Masters World Cup, Ravenna – results |url=https://www.cmas.org/document/2015,-2nd-masters-world-cup/download.html |publisher=CMAS |access-date=3 November 2026}}</ref>
+<ref name="cmas2020">{{cite web |title=2020, 1st Masters European Championship, Lignano Sabbiadoro – results |url=https://www.cmas.org/document/2020,-1st-masters-european-championship/download.html |publisher=CMAS |access-date=3 November 2026}}</ref>
+<ref name="cmas2021">{{cite web |title=2021, 2nd Masters European Championship, Lignano Sabbiadoro – results |url=https://www.cmas.org/document/2021,-2nd-masters-european-championship/download.html |publisher=CMAS |access-date=3 November 2026}}</ref>
+<ref name="fipsasbo">{{cite web |title=Storia della Record Team |url=https://fipsasbologna.it/index.php/origini-del-nuoto-pinnato |publisher=FIPSAS Bologna |date=2 July 2013 |language=it |access-date=3 November 2026}}</ref>
+}}
+
+{{DEFAULTSORT:Levada, Rubes}}
+[[:Category:1978 births]]
+[[:Category:Living people]]
+[[:Category:Sportspeople from Bologna]]
+[[:Category:World Games bronze medalists]]
+[[:Category:Competitors at the 1997 World Games]]
+[[:Category:Finswimmers]]

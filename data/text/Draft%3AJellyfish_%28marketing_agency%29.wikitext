@@ -1,0 +1,43 @@
+{{AfC submission|d|corp|u=Omahgeddon|ns=118|decliner=Sulfurboy|declinets=20261205093600|ts=20261204215957}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>AI was only used in researching sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Omahgeddon|Omahgeddon]] ([[User talk:Omahgeddon|talk]]) 21:59, 4 December 2026 (UTC)}}
+
+----
+{{Short description|British digital marketing agency}}
+{{Draft topics|media|business-and-economics}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = Jellyfish
+| type = [[Subsidiary]]
+| industry = [[Digital marketing]]
+| founded = {{start date and age|2005}} in [[Reigate]], England
+| founder = Rob Pierre
+| parent = The Brandtech Group
+| website = {{URL|https://www.jellyfish.com}}
+}}
+
+[[Digital marketing]] agency '''Jellyfish''' was founded in [[Reigate]], Surrey, in 2005.<ref name="drum2021" /> It became part of The Brandtech Group in 2023.<ref name="digiday2023" />
+
+== Overview ==
+Initially a Reigate-based agency, Jellyfish provided search advertising for publishers.<ref name="drum2021" /> Later on it began to act as a reseller for Google's marketing tech and provided clients with [[programmatic advertising]] too.<ref name="adexchanger2020" /> In 2019, ''[[Digiday]]'' labeled Jellyfish a Google specialist.<ref name="digiday2019" />
+
+Jellyfish achieved sales of £53.7 million and had a profit of £8.5 million in the year ending March 2019. There were around 780 staff within the agency. During this year, a majority shareholding was acquired by the French group [[Fimalac]].<ref name="digiday2019" /> In 2023, The Brandtech Group became the 100% owner.<ref name="digiday2023" />
+
+By early 2020, Jellyfish had established offices in 13 different countries and stated that it planned to continue with its acquisition strategy.<ref name="adexchanger2020" /> Staff numbers rose by roughly 200% between 2019 and 2021. According to co-founder Rob Pierre, speaking to ''[[The Drum (magazine)|The Drum]]'', this was down to Jellyfish's horizontal, non-hierarchical structure.<ref name="drum2021" />
+
+== Business ==
+Unlike other agencies which have autonomous regional branches, Jellyfish operates as a single global brand. There is one global profit and loss account for the company.<ref name="adexchanger2020" /><ref name="digiday2022" /> Frequently, Jellyfish will secure a major client within one geographical area and then roll out this business globally. Examples include [[Samsung]], [[Nike, Inc.|Nike]] and [[Nestlé]].<ref name="digiday2022" />
+
+== References ==
+{{Reflist|refs=
+<ref name="drum2021">{{cite news |last=Anderson |first=Sam |title=Dismantling the job factory: scaling a business with Jellyfish CEO Rob Pierre |url=https://www.thedrum.com/news/2021/10/04/dismantling-the-job-factory-scaling-business-with-jellyfish-ceo-rob-pierre |work=[[The Drum (magazine)|The Drum]] |date=October 4, 2021}}</ref>
+<ref name="adexchanger2020">{{cite news |last=Weissbrot |first=Alison |title=Can Indie Agency Jellyfish Expand Into A Global Network? |url=https://www.adexchanger.com/agencies/can-indie-agency-jellyfish-expand-into-a-global-network/ |work=AdExchanger |date=February 5, 2020}}</ref>
+<ref name="digiday2019">{{cite news |last=O'Reilly |first=Lara |title=The Rundown: The holding company is dead, long live the holding company |url=https://digiday.com/marketing/rundown-holding-company-dead-long-live-holding-company/ |work=[[Digiday]] |date=November 7, 2019}}</ref>
+<ref name="digiday2023">{{cite news |last=Bürgi |first=Michael |title=Brandtech Group finally closes its acquisition of Jellyfish as French investor Fimalac comes along for the ride |url=https://digiday.com/media-buying/brandtech-group-finally-closes-its-acquisition-of-jellyfish-as-french-investor-fimalac-comes-along-for-the-ride/ |work=[[Digiday]] |date=June 1, 2023}}</ref>
+<ref name="digiday2022">{{cite news |last=Bürgi |first=Michael |title='The monetization of attention': How this agency holding company expands regional wins to global work |url=https://digiday.com/media/the-monetization-of-attention-how-this-agency-holding-company-expands-regional-wins-to-global-work/ |work=[[Digiday]] |date=April 14, 2022}}</ref>
+}}
+
+[[:Category:Digital marketing companies of the United Kingdom]]
+[[:Category:Marketing companies established in 2005]]
+[[:Category:Companies based in Surrey]]

@@ -1,0 +1,59 @@
+{{Short description|Canadian Nuclear Heritage Museum in Deep River, Ontario, Canada}}
+{{Draft topics|north-america|stem}}
+{{AfC topic|org}}
+{{AfC submission|||ts=20261029031800|u=Sourena|ns=118}}
+{{AfC submission|d|ai|u=Sourena|ns=118|decliner=SK2242|declinets=20261029021316|ts=20261029021126}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used ChatGPT to clean up previously submitted (manually generated) article and format new references.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Sourena|Sourena]] ([[User talk:Sourena|talk]]) 02:11, 29 October 2026 (UTC)}}
+
+----
+
+
+
+{{Infobox museum
+| name          = Canadian Nuclear Heritage Museum
+| logo          = Spcnh-logo.png
+| logo_upright  = 0.5
+| image         = Canadian_nuclear_heritage_museum.jpg
+| caption       = The Canadian Nuclear Heritage Museum in Deep River
+| coordinates   = {{Coord|46.1007|N|77.4915|W|display=inline,title}}
+| established   = 2021
+| location      = 51 Poplar Street, [[Deep River, Ontario]], Canada
+| owner         = Society for the Preservation of Canada's Nuclear Heritage
+| website       = {{URL|https://www.nuclearheritage.com/}}
+}}
+
+The '''Canadian Nuclear Heritage Museum''' is a museum in [[Deep River, Ontario]], Canada, that collects and displays artifacts and archival material relating to the history of Canadian nuclear science and technology. It is operated by the Society for the Preservation of Canada's Nuclear Heritage.
+
+== History ==
+
+Attempts to preserve Canada's nuclear heritage predate the establishment of the museum.<ref>{{cite web |last=Brown |first=Morgan |title=One artifact at a time – preserving Canada's nuclear heritage |url=https://inis.iaea.org/search/search.aspx?orig_q=RN:52027475 |publisher=Canadian Nuclear Society |date=2019 |access-date=28 October 2026}}</ref> As a first formal effort, the Society for the Preservation of Canada's Nuclear Heritage was incorporated as a charitable organization in 2017 with the goal of collecting and preserving artifacts and archival material documenting Canada's nuclear history.<ref>{{cite web |title=Society for the Preservation of Canada's Nuclear Heritage Inc. |url=https://apps.cra-arc.gc.ca/ebci/hacc/srch/pub/dsplyRprtngPrd?q.srchNmFltr=nuclear+heritage&q.stts=0007&selectedCharityBn=733739924RR0001&dsrdPg=1 |website=Canada Revenue Agency |access-date=28 October 2026}}</ref> Plans for a nuclear museum in Deep River were reported in 2020, and the museum began welcoming visitors in 2021.<ref>{{cite news |title=First nuclear museum in Canada could be built in Deep River |url=https://www.pembroketoday.ca/2020/02/20/museum-of-nuclear-technology-proposed-in-deep-river/ |work=Pembroke Today |date=20 February 2020}}</ref><ref>{{cite web |title=Preserving Canada's nuclear heritage |url=https://unene.ca/2021/03/preserving-canadas-nuclear-heritage/ |website=University Network of Excellence in Nuclear Engineering |date=15 March 2021}}</ref>
+
+== Collections and activities ==
+
+The museum collects, preserves, catalogues and displays material relating to Canada's nuclear science and technology history. Its collection includes reactor models, radiation detectors, scientific instruments, technical equipment, books, photographs, reports and other archival material.<ref name="OttawaCitizen">{{cite news |title=Canada's nuclear heritage museum rescued 700 artifacts. But can it save their stories? |url=https://ottawacitizen.com/feature/canadian-nuclear-heritage-museum-deep-river |work=Ottawa Citizen |access-date=28 October 2026}}</ref><ref name="museum">{{cite web |title=Museum |url=https://nuclearheritage.com/museum/ |website=Society for the Preservation of Canada's Nuclear Heritage |access-date=28 October 2026}}</ref>
+
+The museum's subject matter includes the history of [[Chalk River Laboratories]], the development of [[CANDU]] reactors, and the broader history of nuclear research and applications in Canada. The collection also includes recorded interviews with several pioneers of the Canadian nuclear sector.<ref name="museum"/>
+
+The society conducts educational and public-history activities, including tours for students and the public, and makes selected collection records and historical resources available online.<ref name="museum"/>
+
+The society's historical expertise and collections have featured in media coverage of events relating to Canada's nuclear history, such as the [[NRX#Accident|NRX nuclear accident]] and the country's involvement in the [[Manhattan Project]].<ref>{{cite news |last=Austen |first=Ian |title=Jimmy Carter and Canada’s Worst Nuclear Reactor Accident |url=https://www.nytimes.com/2025/01/04/world/canada/jimmy-carter-nuclear-canada-chalk-river.html |work=The New York Times |date=4 January 2025}}</ref><ref>{{cite news |title=The Forgotten Nuclear Accidents at Chalk River |url=https://thewalrus.ca/nuclear-accidents/ |work=The Walrus |date=13 July 2022}}</ref><ref>{{cite news |title=Oppenheimer and Canada's role in the atomic bomb |url=https://www.cbc.ca/news/canada/oppenheimer-canada-atomic-bomb-1.6917039 |work=CBC News |date=2023}}</ref>
+
+== Awards ==
+
+In 2025, the society and museum received the [[Canadian Nuclear Society|Canadian Nuclear Society's]] Education and Communication Award, recognizing work in improving public understanding of nuclear science and technology through the preservation and promotion of historical documents, artifacts and knowledge, as well as educational tours for students.<ref name="CNSaward">{{cite web |title=Honours and Awards 2025: Education and Communication Award |url=https://www.cns-snc.ca/wp-content/uploads/2026/01/HA-2025-updated.pdf |publisher=Canadian Nuclear Society |date=2026 |access-date=28 October 2026}}</ref>
+
+== See also ==
+
+* [[Nuclear power in Canada]]
+* [[Atomic Energy of Canada Limited]]
+* [[Chalk River Laboratories]]
+* [[Montreal Laboratory]]
+
+== References ==
+
+{{Reflist}}
+
+== External links ==
+
+* {{Official website|https://www.nuclearheritage.com/}}

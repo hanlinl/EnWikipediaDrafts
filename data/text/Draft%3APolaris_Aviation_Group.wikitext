@@ -1,0 +1,57 @@
+{{AfC submission|d|corp|u=Danxy 9|ns=118|decliner=DoubleGrazing|declinets=20261028070710|ts=20261027210921}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://share.gemini.google/gvE3NqIO31Ew</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Danxy 9|Danxy 9]] ([[User talk:Danxy 9|talk]]) 21:09, 27 October 2026 (UTC)}}
+
+----
+
+{{Short description|Moldovan airline based in Chișinău}}
+{{Draft topics|europe|transportation|engineering}}
+{{AfC topic|org}}
+
+{{Use dmy dates|date=October 2026}}
+{{Infobox airline
+| airline = Polaris Aviation Group
+| image = 
+| image_size = 250
+| caption = 
+| IATA = 
+| ICAO = PAP
+
+| callsign = MOLDSTAR
+| founded = {{start date and age|2025|12|30}}
+| commenced_operations = {{start date and age|2026|11|05}}
+| headquarters = [[Chișinău]], [[Moldova]]
+| fleet_size = 1
+| destinations = 3
+| website = airpolaris.com
+}}
+
+'''Polaris Aviation Group''' is a Moldovan charter and scheduled airline headquartered in [[Chișinău]], [[Moldova]].<ref name="logos">{{cite news |title=The Moldovan airline Polaris has acquired its first aircraft |url=https://logos-pres.md/en/news/the-moldovan-airline-polaris-has-acquired-its-first-aircraft/ |work=Logos Press |date=25 August 2026 |access-date=27 October 2026}}</ref>
+
+== History ==
+In 2026, Polaris Aviation Group received its air operator certificate (AOC) in the Republic of Moldova and acquired its first aircraft to commence passenger operations.<ref name="stiri">{{cite news |title=Polaris Aviation Group a obținut certificatul și se pregătește de lansarea zborurilor |url=https://stiri.md/article/economic/polaris-aviation-group-a-obtinut-certificatul-si-se-pregateste-de-lansarea-zborurilor |work=Stiri.md |date=October 2026 |access-date=27 October 2026}}</ref>
+
+== Destinations ==
+Polaris Aviation Group plans to operate flights to the following destinations:
+* '''[[France]]'''
+** [[Paris]] – [[Paris Charles de Gaulle Airport|Paris–Charles de Gaulle]]
+* '''[[Germany]]'''
+** [[Berlin]] – [[Berlin Brandenburg Airport]]
+* '''[[Turkey]]'''
+** [[Istanbul]] – [[Istanbul Airport]]
+
+== Fleet ==
+As of October 2026, the Polaris Aviation Group fleet consists of the following aircraft:<ref name="logos" />
+
+{| class="wikitable sortable"
+|-
+! Aircraft
+! In service
+! Orders
+! Registration
+! Notes
+|-
+| [[Airbus A321]] || 1 || 0 || ER-PAG ||
+|-
+! Total || 1 || 0 || ||
+|}

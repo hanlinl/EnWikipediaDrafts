@@ -1,0 +1,75 @@
+{{Short description|German CAPTCHA service provider}}
+{{Draft topics|media|western-europe|technology}}
+{{AfC topic|org}}
+{{AfC submission|||ts=20261104195722|u=Robertoalencar|ns=118}}
+{{AfC submission|d|corp|u=Robertoalencar|ns=118|decliner=Sulfurboy|declinets=20261019155259|ts=20261019122250}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used DeepL and Google Translate to read articles in German, as well as read the Wikipedia pages in languages other than English. I also used Claude for help with markup syntax (e.g. how to format references, create the information box, and how to correctly link to Wikipedia pages in other languages).</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Robertoalencar|Robertoalencar]] ([[User talk:Robertoalencar|talk]]) 12:22, 19 October 2026 (UTC)}}
+
+{{AfC comment|1=Since the decline, a substantial feature in ''Stern'' (Dietrich, 14 September 2023, issue 38, pp. 37–40) has been added, covering the company's founding, technology, and the 2023 award in depth. An updated source assessment table is on the talk page. [[User:Robertoalencar|Robertoalencar]] ([[User talk:Robertoalencar|talk]]) 19:50, 4 November 2026 (UTC)}}
+
+----
+
+
+
+{{Infobox company
+| name             = Friendly Captcha GmbH
+| type             = Private ([[Gesellschaft mit beschränkter Haftung|GmbH]])
+| industry         = [[Computer security]]
+| founded          = {{start date and age|2020}}<ref name="gruenderszene" />
+| founders         = {{plainlist|
+* Benedict Padberg
+* Guido Zuidhof
+}}
+| hq_location_city = [[Wörthsee (municipality)|Wörthsee]], [[Bavaria]]
+| hq_location_country = Germany
+| products         = Friendly Captcha ([[CAPTCHA]] service)
+| website          = {{URL|https://friendlycaptcha.com}}
+}}
+
+'''Friendly Captcha''' is a German [[computer security]] company based in [[Wörthsee (municipality)|Wörthsee]], Bavaria, and the name of its [[CAPTCHA]] service. Founded in 2020 by Benedict Padberg and Guido Zuidhof, the company offers a service that, instead of asking visitors to solve image or text puzzles, has the visitor's browser complete a [[proof of work]] calculation in the background.<ref name="gruenderszene" /><ref name="t3n" /> Government accessibility guidance in Germany and Luxembourg has cited it as an example of proof-of-work CAPTCHAs.<ref name="bfit" /><ref name="lu-access" /> The company won the start-up category of the {{ill|Deutscher Gründerpreis|de}} in 2023.<ref name="t3n" /><ref name="stern" />
+
+== History ==
+Friendly Captcha was founded at the end of 2020 by Benedict Padberg and Guido Zuidhof.<ref name="gruenderszene" /> Padberg, who had been building websites for clients, was looking for an alternative to Google's [[reCAPTCHA]], whose data protection he considered inadequate, when he came across a prototype that Zuidhof, a Dutch developer then living in London, had published online.<ref name="sz" /><ref name="stern" /> Because of [[COVID-19 pandemic|COVID-19]] contact restrictions, the two first met in person on the day they signed the company's founding documents.<ref name="stern" /> According to a 2024 profile in the magazine of the Munich and Upper Bavaria chamber of commerce, the founders financed the company from their own funds and from revenue rather than outside investment.<ref name="ihk" />
+
+
+== Technology ==
+When a user loads a page that embeds the Friendly Captcha [[Web widget|widget]], the widget presents the user's browser with a [[Client Puzzle Protocol|cryptographic puzzle]]. Solving it takes the browser a few seconds and usually requires no action from the user, while making automated mass submissions slower and more costly.<ref name="gruenderszene" /> The difficulty of the puzzle escalates when requests appear more likely to come from a [[Internet bot|bot]].<ref name="t3n" /> The underlying principle, [[proof of work]], had been in use for decades before the company adopted it for [[CAPTCHA]]s.<ref name="gruenderszene" /> According to ''[[Stern (magazine)|Stern]]'', the service also evaluates dozens of risk signals, such as mouse movements and the location from which a request is made, to estimate the risk of an attack.<ref name="stern" />
+
+== Reception ==
+A guide published by the {{ill|BFIT-Bund|de|Deutsche Rentenversicherung Knappschaft-Bahn-See#Überwachungsstelle des Bundes für Barrierefreiheit (BFIT-Bund)|lt=BFIT-Bund}}, the German federal body that monitors the accessibility of public-sector IT, lists proof-of-work methods among accessible alternatives to conventional CAPTCHAs, naming Friendly Captcha as an example. According to the guide, because the calculation runs in the background, such CAPTCHAs help users who are disadvantaged by incomprehensible, visual or audio tasks.<ref name="bfit" /> A 2025 article on the Luxembourg government's accessibility portal likewise named Friendly Captcha as an example of proof-of-work CAPTCHAs, a family it said generally performs well on both accessibility and privacy and requires little or no user interaction.<ref name="lu-access" /> In a September 2025 survey of 821 Luxembourg public-sector websites, the same portal found Friendly Captcha on two sites, compared with reCAPTCHA on 98.<ref name="lu-access" />
+
+A 2024 article in ''[[Communications of the ACM]]'', written by the developers of the competing mCaptcha system, included Friendly Captcha in a table comparing CAPTCHA services. The table noted that Friendly Captcha works over the [[Tor (network)|Tor]] network and is accessible to [[screen reader]] users, but that it is not open source and its validation mechanism is undocumented. It listed [[application-specific integrated circuit]]s and very large [[botnet]]s as possible ways to bypass it.<ref name="cacm" />
+
+== Awards ==
+In September 2023, Friendly Captcha won the start-up category of the Deutscher Gründerpreis, a German award for founders, at a ceremony held at the [[ZDF]] capital studio in Berlin. The other finalists in the category were Edurino and Klim.<ref name="t3n" /><ref name="gruenderszene" /><ref name="stern" />
+
+== References ==
+{{reflist|refs=
+<ref name="gruenderszene">{{cite news |last=Räth |first=Georg |date=13 September 2023 |title=Captcha-Konkurrent aus Bayern: Ein Startup tritt gegen Google an |trans-title=Captcha competitor from Bavaria: A startup takes on Google |url=https://www.businessinsider.de/gruenderszene/technologie/catcha-konkurrent-aus-bayern-ein-startup-tritt-gegen-google-an/ |work=Gründerszene |publisher=[[Business Insider|Business Insider Deutschland]] |language=de |access-date=19 October 2026}}</ref>
+
+<ref name="t3n">{{cite news |last=Weck |first=Andreas |date=13 September 2023 |title=Deutscher Gründerpreis 2023: Das Startup und die Aufsteiger des Jahres |trans-title=German Founders' Prize 2023: The startup and the rising stars of the year |url=https://t3n.de/news/?p=1575865 |work=[[:de:T3n|t3n]] |language=de |access-date=19 October 2026}}</ref>
+
+<ref name="ihk">{{cite magazine |last=Armbruster |first=Martin |date=May 2024 |title=Mann mit Vision |trans-title=Man with a vision |url=https://magazin.ihk-muenchen.de/artikel/friendly-captcha-benedict-padberg-digitalisierung-mann-mit-vision |magazine=IHK-Magazin |publisher=IHK für München und Oberbayern |issue=05–06/2024 |language=de |access-date=19 October 2026}}</ref>
+
+<ref name="cacm">{{cite journal |last1=Manivannan |first1=Aravinth |last2=Sethuraman |first2=Sibi Chakkaravarthy |last3=Sudhakaran |first3=Devi Priya Vimala |date=October 2024 |title=mCaptcha: Replacing Captchas with Rate Limiters to Improve Security and Accessibility |journal=[[Communications of the ACM]] |volume=67 |issue=10 |pages=70–80 |doi=10.1145/3660628 |doi-access=free}}</ref>
+
+<ref name="bfit">{{cite web |title=I'm not a robot: CAPTCHAs und digitale Barrierefreiheit |trans-title=I'm not a robot: CAPTCHAs and digital accessibility |url=https://handreichungen.bfit-bund.de/bfit-leitfaeden/1.0/pdf/capchas_und_digitale_barrierefreiheit.pdf |format=PDF |website=BFIT-Bund Leitfäden |publisher=[[:de:Deutsche Rentenversicherung Knappschaft-Bahn-See#Überwachungsstelle des Bundes für Barrierefreiheit (BFIT-Bund)|Überwachungsstelle des Bundes für Barrierefreiheit von Informationstechnik (BFIT-Bund)]] |page=7 |language=de |quote=Proof-of-Work-Verfahren (z. B. Friendly CAPTCHA) |trans-quote=Proof-of-work methods (e.g. Friendly CAPTCHA) |access-date=19 October 2026}}</ref>
+
+<ref name="lu-access">{{cite web |date=22 September 2025 |title=CAPTCHA, when security takes precedence over accessibility |url=https://accessibilite.public.lu/en/news/2025-09-22-captchas |website=accessibilite.public.lu |publisher=Service information et presse, Government of Luxembourg |quote=A new family of CAPTCHAs is based on the proof-of-work approach (e.g., Friendly Captcha, Cap, mCaptcha, etc.) and generally yields good results in terms of both accessibility and privacy. |access-date=19 October 2026}}</ref>
+
+<ref name="sz">{{cite news |last=Pohl |first=Tim |date=3 July 2023 |title=Kampfansage an die Datenkrake Google |trans-title=Declaration of war on the data octopus Google |url=https://www.sueddeutsche.de/muenchen/starnberg/woerthsee-internet-google-deutscher-gruenderpreis-friendly-captcha-1.5993796 |work=[[Süddeutsche Zeitung]] |language=de |access-date=26 October 2026}}</ref>
+
+<ref name="stern">{{cite magazine |last=Dietrich |first=Angelika |date=14 September 2023 |title=Die Macher |trans-title=The makers |magazine=[[Stern (magazine)|Stern]] |issue=38 |pages=37–40 |language=de |quote=Bei Benedict Padberg und Guido Zuidhof war es andersrum: Am Tag des Notartermins begegneten sie sich zum ersten Mal, sie besiegelten den Vertrag und gingen danach ein Bier trinken. |trans-quote=With Benedict Padberg and Guido Zuidhof it was the other way round: they met for the first time on the day of the notary appointment, sealed the contract and then went for a beer.}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://friendlycaptcha.com}}
+
+{{Draft categories|
+[[Category:Computer security companies]]
+[[Category:Software companies of Germany]]
+[[Category:Software companies established in 2020]]
+[[Category:Companies based in Bavaria]]
+}}
+{{Drafts moved from mainspace|date=October 2026}}

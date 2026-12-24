@@ -1,0 +1,30 @@
+{{AfC submission|d|reason|No new references added. Please do not resubmit until you have sourcing to clearly demonstrate a pass of [[WP:NCORP]].|u=Yangqiaohe|ns=118|decliner=Sulfurboy|declinets=20261224092658|ts=20261224022438}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Yangqiaohe|ns=118|decliner=Sulfurboy|declinets=20261223105547|small=yes|ts=20261223062041}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>ChatGPT assisted in reviewing cited sources and drafting a sentence about LicOS product scope based on Yunnan Daily. No additional substantial independent coverage of the product was found in the searches conducted.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Yangqiaohe|Yangqiaohe]] ([[User talk:Yangqiaohe|talk]]) 02:24, 24 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Yangqiaohe|Yangqiaohe]] ([[User talk:Yangqiaohe|talk]]) 06:17, 23 December 2026 (UTC)}}
+
+----
+{{Short description|Industrial control brand}}
+{{Draft topics|business-and-economics|stem}}
+{{AfC topic|product}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox company
+| name = Unionscience Technology Group Co., Ltd.
+| native_name = 联诚科技集团股份有限公司
+| founded = 2000
+| industry = Industrial control and industrial internet
+| products = Industrial controllers and industrial cloud software
+| website = {{URL|https://www.licosplc.com}}
+}}
+
+'''LicOS''' is a name used by '''Unionscience Technology Group Co., Ltd.''' （{{zh|s=联诚科技|p=Liánchéng Kējì}}） for its industrial controller series and industrial operating system.<ref name="about">{{cite web |title=About Us |url=https://www.licosplc.com/about-us/ |publisher=Unionscience Technology Group |access-date=2026-12-23}}</ref> The Chinese company operates in industrial control and the industrial internet. It was founded in 2000 by a technical team from Kunming University of Science and Technology.<ref name="spring">{{cite news |title=联诚科技低成本低门槛助政企数字化转型 |url=https://baijiahao.baidu.com/s?id=1754747073879478545 |work=掌上春城 |date=2023-01-12 |language=zh}}</ref>
+
+== Background ==
+The company's businesses include industrial controllers and industrial cloud software. In 2023, Yunnan Daily described the company's LicOS architecture as the basis for the LicOS PLC series, industrial cloud software, and industry-specific solutions.<ref>{{cite news |title=民营企业数字化转型加快推进 |url=https://www.yndaily.com/html/2023/yaowenyunnan_1003/124632.html |work=云南日报 |date=2023-10-03 |language=zh}}</ref> It began developing its first generation of industrial controllers in 2011. Xinhua reported that the controllers had applications in public and rail transport, electronics, metallurgy, water services and new energy.<ref>{{cite news |title=链见云南｜国产工控系统“云涌滇”：从产线到实战的发展之路 |url=http://www.yn.xinhuanet.com/20261008/4cd5d94606764a30b65a4811874270c4/c.html |work=新华网 |date=2026-10-08 |language=zh}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

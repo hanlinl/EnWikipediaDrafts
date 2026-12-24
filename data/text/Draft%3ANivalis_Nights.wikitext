@@ -1,0 +1,27 @@
+{{AfC submission|d|nn|u=Melbel|ns=118|decliner=DoubleGrazing|declinets=20261030091305|ts=20261030084417}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Grammarly to check punctuation</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Melbel|Melanie]] ([[User talk:Melbel|talk]]) 08:44, 30 October 2026 (UTC)}}
+
+----
+
+{{Short description|The cyberpunk video game Nivalis Nights that was recently released}}
+{{Draft topics|internet-culture|video-games}}
+{{AfC topic|product}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''''Nivalis Nights''''' is a 2026 cyberpunk adventure game developed by ION LANDS and published by [[505 Games]]. It was released for [[Microsoft Windows]] on 29 September 2026.<ref>{{cite web |url=https://store.steampowered.com/app/1488490/Nivalis_Nights/ |title=Nivalis Nights |website=[[Steam (service)|Steam]] |publisher=[[Valve Corporation|Valve]] |access-date=30 October 2026}}</ref> Set in the city of Nivalis from ION LANDS' ''[[Cloudpunk]]'', the game combines business management with role-playing and adventure elements.
+{{Infobox video game
+| title = Nivalis Nights
+| developer = ION LANDS
+| publisher = 505 Games
+| engine = [[Unity (game engine)|Unity]]
+| platforms = {{ubl|[[Microsoft Windows]]}}
+| released = {{ubl|29 September 2026|}}
+| genre = [[Adventure game|Adventure]]
+| modes = [[Single-player]]
+}}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

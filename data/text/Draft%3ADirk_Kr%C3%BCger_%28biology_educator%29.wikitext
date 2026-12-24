@@ -1,0 +1,55 @@
+{{Short description|German biology education researcher}}
+{{Draft topics|biography|literature|western-europe|stem}}
+{{AfC topic|blp}}
+{{AfC submission|||ts=20261011094208|u=0komma6395781575|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) as a research and drafting assistant. Claude searched for publicly available sources (university pages, course catalogues, publisher and journal pages, DFG GEPRIS, German National Library authority data), drafted the German Wikipedia article (de:Dirk Krüger (Biologiedidaktiker)) and then adapted it to English Wikipedia conventions. I reviewed the text, checked every reference against its source, and made corrections. All factual statements are based on the cited sources; nothing was added from personal knowledge without a source. My conflict of interest (personal connection to a co-author of the subject; not paid) is declared on the draft's talk page and my user page.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:0komma6395781575|0komma6395781575]] ([[User talk:0komma6395781575|talk]]) 09:42, 11 October 2026 (UTC)}}
+{{Use dmy dates|date=October 2026}}
+{{For|the German economist|Dirk Krüger}}
+{{Infobox academic
+| name             = Dirk Krüger
+| birth_date       = {{birth year and age|1960}}
+| discipline       = [[Science education]]
+| sub_discipline   = Biology education
+| education        = [[University of Hanover]] (doctorate, 1996)
+| institutions     = [[Free University of Berlin]]
+| known_for        = Competence model of modelling competence
+}}
+'''Dirk Krüger''' (born 1960)<ref name="gnd">{{cite web |url=https://d-nb.info/gnd/140587209 |title=Krüger, Dirk |website=Gemeinsame Normdatei |publisher=German National Library |language=de |access-date=11 October 2026}}</ref> is a German biology education researcher who was professor of biology education at the [[Free University of Berlin]] from 2004 to 2026. He is known for a competence model of modelling competence, developed with [[Annette Upmeier zu Belzen]] in 2010, which has been used and evaluated in later biology education research in Germany and the Netherlands.<ref name="uzb2010">{{cite journal |last1=Upmeier zu Belzen |first1=Annette |last2=Krüger |first2=Dirk |year=2010 |title=Modellkompetenz im Biologieunterricht |trans-title=Modelling competence in biology education |journal=Zeitschrift für Didaktik der Naturwissenschaften |volume=16 |pages=41–57 |language=de}}</ref><ref name="jansen2019">{{cite web |url=https://research-portal.uu.nl/en/publications/assessing-students-understanding-of-models-of-biological-processe/ |title=Assessing students' understanding of models of biological processes: a revised framework |website=International Journal of Science Education |publisher=Utrecht University |date=19 March 2019 |access-date=11 October 2026}}</ref>
+
+== Career ==
+Krüger studied biology and mathematics, passed the state examination for teachers in 1986 and completed his teacher traineeship in 1992; he taught at school until 1997. In 1996 he obtained a doctorate in biology at the Institute of Applied Genetics of the [[University of Hanover]], where he then worked as a research assistant until 2003.<ref name="springer2019">{{cite web |url=https://link.springer.com/book/10.1007/978-3-030-30255-9 |title=Towards a Competence-Based View on Models and Modeling in Science Education |website=SpringerLink |publisher=Springer |date=2019 |at=About the editors |access-date=12 October 2026}}</ref>
+
+On 1 May 2003 he became junior professor of biology education at the Department of Biology, Chemistry, Pharmacy of the Free University of Berlin, and on 22 March 2004 he was appointed professor in the same field, a position he held until 2026.<ref name="fu-cv">{{cite web |url=https://www.bcp.fu-berlin.de/biologie/arbeitsgruppen/didaktik/mitarbeitende/ehemalige-Mitarbeitende/krueger/index.html |title=Prof. Dr. Dirk Krüger |website=Didaktik der Biologie – ehemalige Mitarbeitende |publisher=Freie Universität Berlin |language=de |access-date=11 October 2026}}</ref><ref name="vv-2526">{{cite web |url=https://www.fu-berlin.de/vv/en/lv/972267 |title=23301e Seminar: GS Einführung in die Biologiedidaktik Kurs E |website=Course catalogue, winter semester 2025/26 |publisher=Freie Universität Berlin |access-date=11 October 2026}}</ref> He taught his last courses in the winter semester 2025/26.<ref name="vv-2526" />
+
+== Research ==
+Krüger's research concerns scientific inquiry in biology education, in particular the understanding of models and modelling. The competence model he published with Upmeier zu Belzen in 2010 distinguishes five aspects – nature of models, multiple models, purpose of models, testing models and changing models – each at three levels of understanding.<ref name="uzb2010" /><ref name="gruenkorn2014">{{cite journal |last1=Grünkorn |first1=Juliane |last2=Upmeier zu Belzen |first2=Annette |last3=Krüger |first3=Dirk |year=2014 |title=Assessing students' understandings of biological models and their use in science to evaluate a theoretical framework |journal=International Journal of Science Education |volume=36 |issue=10}}</ref> The model was operationalised and empirically tested in a project funded by the [[Federal Ministry of Education and Research (Germany)|Federal Ministry of Education and Research]] at the [[Humboldt University of Berlin]].<ref name="hu-project">{{cite web |url=https://www.hu-berlin.de/en/forschungsinformationssystem/projekt-details/modellkompetenz-im-kontext-biologieunterricht-empirische-ueberpruefung-eines-kompetenzmodells-mit-geschlossenen-aufgaben |title=Model Competence in Biology Education – Evaluating a Theoretical Model of Model Competence |publisher=Humboldt-Universität zu Berlin |access-date=11 October 2026}}</ref> In 2019 a research group at [[Utrecht University]] evaluated the framework derived from it for models of biological processes.<ref name="jansen2019" />
+
+His further research topics include the understanding of the [[nature of science]]. Within the Collaborative Research Centre 958 of the [[Deutsche Forschungsgemeinschaft|German Research Foundation]] he led, together with Petra Skiebe-Corrette, a subproject that used research from the centre as an occasion for reflecting on the nature of science.<ref name="gepris">{{cite web |url=https://gepris.dfg.de/gepris/institution/23860 |title=Arbeitsgruppe Didaktik der Biologie, Freie Universität Berlin |website=GEPRIS |publisher=Deutsche Forschungsgemeinschaft |access-date=11 October 2026}}</ref>
+
+== Service to the profession ==
+Krüger was part of the scientific leadership of the annual spring school for doctoral researchers of the biology education section (FDdB) of the German Association for Biology, Biosciences and Biomedicine (VBIO).<ref name="zdb2024">{{cite journal |title=Editorial |journal=Zeitschrift für Didaktik der Biologie – Biologie Lehren und Lernen |volume=28 |year=2024 |doi=10.11576/zdb-7245 |language=de}}</ref> He edited its book series ''Erkenntnisweg Biologiedidaktik'' at the Free University of Berlin until 2020; since 2024 the series has appeared as a special issue of the ''Zeitschrift für Didaktik der Biologie''.<ref name="zdb2024" /> He had been co-editor of the series since 2003.<ref name="friedrich">{{cite web |url=https://www.friedrich-verlag.de/klett-kallmeyer-fachbuecher/autoren/dirk-krueger/ |title=Dirk Krüger |publisher=Friedrich Verlag |language=de |access-date=11 October 2026}}</ref> With Ilka Parchmann and Horst Schecker he edited Springer handbooks on theories and methods in science education research.<ref name="friedrich" /> The ninth conference of the European Researchers in Didactics of Biology (ERIDOB) took place in Berlin in 2012; Krüger co-edited its proceedings with Margareta Ekborg.<ref name="eridob2012">{{cite web |url=https://www.bcp.fu-berlin.de/biologie/arbeitsgruppen/didaktik/eridob_2012/eridob_proceeding/Content-2012.pdf |title=Research in Biological Education: IXth Conference of European Researchers in Didactics of Biology (ERIDOB) |publisher=Freie Universität Berlin |format=PDF |access-date=11 October 2026}}</ref>
+
+== Selected works ==
+* {{cite journal |last1=Upmeier zu Belzen |first1=Annette |last2=Krüger |first2=Dirk |year=2010 |title=Modellkompetenz im Biologieunterricht |journal=Zeitschrift für Didaktik der Naturwissenschaften |volume=16 |pages=41–57 |language=de}}
+* {{cite journal |last1=Grünkorn |first1=Juliane |last2=Upmeier zu Belzen |first2=Annette |last3=Krüger |first3=Dirk |year=2014 |title=Assessing students' understandings of biological models and their use in science to evaluate a theoretical framework |journal=International Journal of Science Education |volume=36 |issue=10}}
+* {{cite book |editor1-last=Krüger |editor1-first=Dirk |editor2-last=Vogt |editor2-first=Helmut |title=Theorien in der biologiedidaktischen Forschung |publisher=Springer |location=Berlin |year=2007 |language=de}}
+* {{cite book |editor1-last=Krüger |editor1-first=Dirk |editor2-last=Parchmann |editor2-first=Ilka |editor3-last=Schecker |editor3-first=Horst |title=Methoden in der naturwissenschaftsdidaktischen Forschung |publisher=Springer |location=Berlin |year=2014 |language=de}}
+* {{cite book |editor1-last=Krüger |editor1-first=Dirk |editor2-last=Parchmann |editor2-first=Ilka |editor3-last=Schecker |editor3-first=Horst |title=Theorien in der naturwissenschaftsdidaktischen Forschung |publisher=Springer |location=Berlin |year=2018 |language=de}}
+* {{cite book |editor1-last=Upmeier zu Belzen |editor1-first=Annette |editor2-last=Krüger |editor2-first=Dirk |editor3-last=van Driel |editor3-first=Jan |title=Towards a Competence-Based View on Models and Modeling in Science Education |publisher=Springer |location=Cham |year=2019 |isbn=978-3-030-30255-9}}
+* {{cite book |editor1-last=Reinisch |editor1-first=Bianca |editor2-last=Krüger |editor2-first=Dirk |editor3-last=Mahler |editor3-first=Daniela |title=Biologiedidaktische Nature of Science-Forschung: Zukunftsweisende Praxis |publisher=Springer Spektrum |location=Berlin |year=2024 |isbn=978-3-662-68408-5 |language=de}}
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [https://www.bcp.fu-berlin.de/biologie/arbeitsgruppen/didaktik/mitarbeitende/ehemalige-Mitarbeitende/krueger/index.html Dirk Krüger] at the Free University of Berlin (in German)
+
+{{Authority control}}
+
+{{DEFAULTSORT:Kruger, Dirk}}
+[[:Category:1960 births]]
+[[:Category:Living people]]
+[[:Category:German educational theorists]]
+[[:Category:Academic staff of the Free University of Berlin]]
+[[:Category:University of Hanover alumni]]
+[[:Category:German schoolteachers]]

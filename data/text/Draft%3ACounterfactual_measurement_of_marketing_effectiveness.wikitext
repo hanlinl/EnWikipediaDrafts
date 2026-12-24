@@ -1,0 +1,67 @@
+{{AfC submission|d|ai|u=Causalguy|ns=118|decliner=S0091|declinets=20261018185916|ts=20261018183953}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=See [[WP:Your first article]].  [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 18:59, 18 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to help draft the text and to find the sources. English is not my native language</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Causalguy|Causalguy]] ([[User talk:Causalguy|talk]]) 18:39, 18 October 2026 (UTC)}}
+
+----
+
+{{Short description|Estimating marketing's causal effect}}
+{{Draft topics|business-and-economics|stem}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+'''Counterfactual measurement of marketing effectiveness''' is the estimation of the causal effect of a marketing activity by comparing an observed outcome with a counterfactual, meaning the outcome that would have occurred without the activity. It is also called incrementality measurement, because the quantity estimated is the incremental outcome attributable to the marketing.<ref name="gordon2019" /><ref name="gordon2023" /> The methods include randomised controlled experiments in which a treatment group is exposed to the marketing and a control group is withheld from it, holdout tests, and geographic experiments in which regions are assigned to treatment or control.
+
+Counterfactual measurement is distinguished from methods that infer effect from observed associations between marketing exposure and outcomes, such as [[Attribution (marketing)|attribution]] models and [[marketing mix modeling]], which typically use observational data.
+
+== Concept ==
+The central quantity in counterfactual measurement is ''incremental'' outcome: the sales, conversions or other results that occurred because of the marketing and would not have occurred otherwise. Outcomes that follow marketing exposure but would have happened anyway are not incremental. A customer who was already planning to purchase and later clicked an advertisement is an example.
+Randomisation of exposure is intended to make the treatment and control groups comparable on all characteristics except exposure, so that a difference in outcomes can be attributed to the marketing.<ref name="gordon2019" />
+
+== Methods ==
+; Randomised controlled experiments
+: Users, households or other units are randomly assigned to a group that can be shown the marketing and a group that cannot, and outcomes are compared between the groups.<ref name="gordon2019" />
+; Geographic experiments
+: Regions rather than individuals are assigned to treatment or control, for example by withholding advertising in selected regions.<ref name="blake2015" />
+; Calibration of other models
+: Results from experiments can be used to check or adjust estimates from observational models.
+
+== Empirical comparisons with observational methods ==
+Several field studies have compared experimental estimates of advertising effect with estimates from observational methods applied to the same campaigns.
+
+In a large-scale field experiment at [[eBay]], Blake, Nosko and Tadelis found that returns from paid search advertising were a fraction of the returns suggested by conventional non-experimental estimates. For eBay, a large and well-known brand, advertising on brand keywords had no measurable short-term benefit.<ref name="blake2015" />
+
+Gordon, Zettelmeyer, Bhargava and Chapsky compared experimental results from 15 [[Facebook]] advertising campaigns with the results of observational methods. They reported that the observational methods often did not reproduce the experimental result, that they generally overstated advertising effectiveness, and that in some cases they understated it.<ref name="gordon2019" />
+
+In a 2023 study of 663 Facebook experiments, Gordon, Moakler and Zettelmeyer reported median absolute differences between observational and experimental estimates of lift of 115 percent for upper-funnel outcomes, 107 percent for mid-funnel outcomes and 62 percent for lower-funnel outcomes. The authors concluded that the tested observational methods could not reliably recover the causal effect in their setting.<ref name="gordon2023" />
+
+A 2026 working paper by the same group, covering 2,226 Meta advertising experiments, reported that a model calibrated on experimental results predicted incremental conversions per dollar with an out-of-sample R-squared of 0.88, compared with 0.19 for seven-day last-click attribution.<ref name="gordon2026" /> The paper had not been peer reviewed at the time of retrieval.
+
+The scope of these findings is specific to the studied platforms, methods and, in the eBay case, a single brand.
+
+== Use in marketing decisions ==
+Hanssens and colleagues state that return on marketing investment is interpreted and used in varied ways, which causes ambiguity and suboptimal marketing decisions.<ref name="hanssens2015" /> Incrementality estimates provide one way of defining the return attributable to marketing spend, because they compare spend with outcomes that would not have occurred without it.
+
+== See also ==
+* [[Attribution (marketing)]]
+* [[Marketing mix modeling]]
+* [[Marketing effectiveness]]
+* [[Return on marketing investment]]
+* [[Randomized controlled trial]]
+* [[A/B testing]]
+* [[Causal inference]]
+* [[Uplift modelling]]
+
+== References ==
+{{Reflist|refs=
+<ref name="blake2015">{{cite journal |last1=Blake |first1=Thomas |last2=Nosko |first2=Chris |last3=Tadelis |first3=Steven |title=Consumer Heterogeneity and Paid Search Effectiveness: A Large-Scale Field Experiment |journal=Econometrica |year=2015 |volume=83 |issue=1 |pages=155–174}}</ref>
+<ref name="gordon2019">{{cite journal |last1=Gordon |first1=Brett R. |last2=Zettelmeyer |first2=Florian |last3=Bhargava |first3=Neha |last4=Chapsky |first4=Dan |title=A Comparison of Approaches to Advertising Measurement: Evidence from Big Field Experiments at Facebook |journal=Marketing Science |year=2019 |volume=38 |issue=2}}</ref>
+<ref name="gordon2023">{{cite journal |last1=Gordon |first1=Brett R. |last2=Moakler |first2=Robert |last3=Zettelmeyer |first3=Florian |title=Close Enough? A Large-Scale Exploration of Non-Experimental Approaches to Advertising Measurement |journal=Marketing Science |year=2023 |volume=42 |issue=4 |pages=768–793}}</ref>
+<ref name="gordon2026">{{cite journal |last1=Gordon |first1=Brett R. |last2=Moakler |first2=Robert |last3=Zettelmeyer |first3=Florian |title=Predictive Incrementality by Experimentation (PIE) for Ad Measurement |journal=NBER Working Paper |year=2026 |issue=35044 |url=https://www.nber.org/papers/w35044}}</ref>
+<ref name="hanssens2015">{{cite journal |last1=Hanssens |first1=Dominique M. |last2=Farris |first2=Paul W. |last3=Lenskold |first3=James D. |last4=Reibstein |first4=David J. |title=Marketing return on investment: Seeking clarity for concept and measurement |journal=Applied Marketing Analytics |year=2015 |volume=1 |issue=3 |pages=267–282}}</ref>
+}}
+
+[[:Category:Marketing analytics]]
+[[:Category:Advertising]]
+[[:Category:Causal inference]]

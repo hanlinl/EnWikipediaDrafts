@@ -1,0 +1,46 @@
+{{AfC submission|d|ai|u=MatthewOnBoard|ns=118|decliner=Sulfurboy|declinets=20261210100639|ts=20261209112249}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Please see [[WP:NOLLM]]. We do not allow AI to generate draft content, even infoboxes. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 10:06, 10 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I wrote the initial draft and used ChatGPT for wording suggestions, help finding possible references, and help formatting the ship infobox.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:MatthewOnBoard|MatthewOnBoard]] ([[User talk:MatthewOnBoard|talk]]) 11:22, 9 December 2026 (UTC)}}
+
+----
+{{Short description|Hotel Barge in Scotland}}
+{{Draft topics|transportation}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox ship
+| section1 = {{Infobox ship/career
+ | name = ''Spirit of Scotland'' (originally ''Serenité'')
+ | builder = Kötter Werft, [[Haren, Germany|Haren]], Germany.<ref name="Koetter">{{cite web |title=Unsere Werft |url=https://koetter-werft.com/Werft/ |website=Kötter Werft |language=de |at=Zur Geschichte}}</ref>
+ | completed = 2001 (delivered)<ref name="Koetter" />
+ | operator = [[European Waterways]]<ref name="ScotlandDebut">{{cite web |last=Long |first=Felicity |title=European Waterways set to launch second luxury barge in Scotland |url=https://www.travelweekly.com/Europe-Travel/European-Waterways-set-to-launch-second-luxury-barge-in-Scotland |website=Travel Weekly |date=7 February 2017}}</ref>
+ | in_service = 2017 in Scotland<ref name="ScotlandDebut" />
+ | route = [[Caledonian Canal]], Scotland<ref name="ScotlandDebut" />
+ }}
+| section2 = {{Infobox ship/characteristics
+ | type = Inland passenger vessel ([[hotel barge]])
+ | length = 38.4 m (126 ft)<ref name="ScotlandSpecs">{{cite web |title=Spirit of Scotland – Fact Sheet |url=https://images.abercrombiekent.com.au/documents/Spirit-of-Scotland-Fact-Sheet-2020.pdf#page=1 |publisher=European Waterways |via=Abercrombie & Kent |format=PDF |page=1}}</ref>
+ | beam = 5.2 m (17 ft)<ref name="ScotlandSpecs" />
+ | capacity = 12 passengers<ref name="ScotlandSpecs" />
+ | crew = 6<ref name="ScotlandSpecs" />
+ }}
+}}
+
+'''''Spirit of Scotland''''' is a hotel barge operated by [[European Waterways]] on the [[Caledonian Canal]] in Scotland. Built in Germany as ''Serenité'' and delivered in 2001, the vessel operated on continental European waterways before entering service in Scotland in 2017 <ref>{{Cite web |title=KÖTTER WERFT Haren - Werft |url=http://59282594.swh.strato-hosting.eu/Werft/ |access-date=2026-12-09 |website=59282594.swh.strato-hosting.eu |language=de}}</ref><ref name="ScotlandHistory">{{cite web |title=Spirit of Scotland: A Luxury Barge Cruise through the Heart of the Highlands |url=https://www.europeanwaterways.com/blog/hotel-barge-spirit-of-scotland/ |website=European Waterways}}</ref><ref name="European_Waterways-1">{{Cite web |title=Spirit of Scotland |url=https://www.europeanwaterways.com/fleet/spirit-of-scotland/ |access-date=2026-12-09 |website=European Waterways |language=en-GB}}</ref>
+
+== History ==
+Kötter Werft in Haren delivered ''Serenité'', its first river cruise vessel, in 2001.<ref>{{Cite web |last=Sparkes |first=Maryanne |date=2025-04-01 |title=Spirit of Scotland: A Luxury Barge Cruise through the Heart of the Highlands |url=https://www.europeanwaterways.com/blog/hotel-barge-spirit-of-scotland/ |access-date=2026-12-09 |website=European Waterways |language=en-GB}}</ref> Under German ownership, the vessel cruised inland waterways in Germany, France and eastern Europe. European Waterways marketed the cruises during this period <ref name="ScotlandHistory" />. In 2011, ''Serenité'' won the river-cruise category of the ''Kreuzfahrt Guide'' awards.<ref>{{cite web |last=Grohmann |first=Christian |title=„Serenité“ zum Flussschiff des Jahres gekürt |url=https://www.bonapart.de/nachrichten/beitrag/serenit-zum-flussschiff-des-jahres-gekuert.html |website=Bonapart |date=21 November 2011 |language=de}}</ref>
+
+European Waterways later purchased the vessel and renamed it ''Spirit of Scotland''. It travelled to Rotterdam and was then towed across the North Sea to Inverness. After a refit, it began cruising the Caledonian Canal in 2017, joining ''Scottish Highlander'' as the company's second vessel on the route.<ref name="ScotlandHistory" /><ref>{{Cite web |last=Powell |first=David |date=2026-11-12 |title=Spirit of Scotland Review: A Luxury Hotel Barge Cruise Through the Highlands |url=https://thetravelmagazine.net/spirit-of-scotland-review-luxury-hotel-barge-cruise-highland/ |access-date=2026-12-09 |website=The Travel Magazine |language=en-GB}}</ref>
+
+== Passenger service ==
+''Spirit of Scotland'' cruises between Muirtown, near [[Inverness]], and [[Banavie]], near [[Fort William, Highland|Fort William]], on a route that includes [[Loch Ness]].<ref>{{cite web |last=Powell |first=David |title=Spirit of Scotland Review: A Luxury Hotel Barge Cruise Through the Highlands |url=https://thetravelmagazine.net/spirit-of-scotland-review-luxury-hotel-barge-cruise-highland/ |website=The Travel Magazine |date=12 November 2026}}</ref> The vessel accommodates 12 passengers in six en-suite cabins and has a crew of six.<ref name="European_Waterways-1" />
+
+== References ==
+{{Reflist}}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

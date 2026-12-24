@@ -1,0 +1,23 @@
+{{AfC submission|d|event|u=Crodattilo|ns=118|decliner=Jishara|declinets=20261126230428|ts=20261126224942}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used Gemini exclusively to find synonyms for words and to choose a good organizational structure to display the content.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Crodattilo|Crodattilo]] ([[User talk:Crodattilo|talk]]) 22:49, 26 November 2026 (UTC)}}
+
+----
+
+{{Short description|Experiment on cell specialization and role of DNA}}
+{{Draft topics|medicine-and-health}}
+{{AfC topic|stem}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+Biologists at [[Tufts University|Tufts University's School of Arts and Sciences]]<ref name="now.tufts.edu2011-1">{{Cite web |date=2011-12-08 |title=Researchers Discover That Changes in Bioelectric Signals Trigger Formation of New Organs {{!}} Tufts Now |url=https://now.tufts.edu/2011/12/08/researchers-discover-changes-bioelectric-signals-trigger-formation-new-organs |access-date=2026-11-26 |website=now.tufts.edu |language=en}}</ref> created tadpoles "where everything was in the wrong place [...] like Mr. Potato Head.” - [[Michael Levin (biologist)|Levin]] said -<ref>{{Cite web |date=2021-03-31 |title=Cells Form Into ‘Xenobots’ nn Their Own |url=https://www.quantamagazine.org/cells-form-into-xenobots-on-their-own-20210331/ |access-date=2026-11-26 |website=Quanta Magazine |language=en}}</ref> by manipulating [[Developmental bioelectricity|bioelectrical]] communication between cells, and then observed them getting at their exact place during the [[metamorphosis]] to frog. Seeing this they doubted what was believed until then: that the cells follow orders and [[DNA]] manages the development. Their hypothesis, instead, is that [[Gene|genes]] don’t dictate the collective behavior of cells, which instead have the ability to communicate and arrange relatively to their environment.
+
+They later also altered new tadpoles, allowing them to develop extra functional eyes on their back and tail. The eyes were complete of their nerve joining into the spinal cord.
+
+This experiment got [[biomedicine]] a step closer to limb and organ regeneration as, in January 2022, they also managed to make adult frogs regrow severed legs.<ref name="now.tufts.edu2022-1">{{Cite web |date=2022-01-26 |title=Scientists Regrow Frog’s Lost Leg {{!}} Tufts Now |url=https://now.tufts.edu/2022/01/26/scientists-regrow-frogs-lost-leg |access-date=2026-11-26 |website=now.tufts.edu |language=en}}</ref> Frogs do not naturally have the ability to regenerate tissue, forming only cartilage as they heal. The scientists applied, only for the first 24 hours, a "five-drug cocktail" intended to block [[scarring]] and promote muscle and nerve growth. Over the following 18 months the treated frogs regenerated a nearly complete limb.
+
+[[Michael Levin (biologist)|Michael Levin]] said: “We’ll be testing how this treatment could apply to mammals next”.
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

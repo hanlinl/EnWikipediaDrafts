@@ -1,0 +1,72 @@
+<!-- Do not remove this line! -->
+{{AfC submission|d|nn|u=MarginWalker26|ns=118|decliner=Sulfurboy|declinets=20261129213831|ts=20261129213423}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=I don't perform back to back reviews, but as a note, you may want to remove this from submitted status, as we don't allow LLM usage such as you disclosed. See [[WP:NOLLM]] [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 21:39, 7 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiI used Gemini to convert bullet points into prose. Prompt:
+
+Give me an updated draft for this wikipedia page (url to earlier draft) and then I manually added citations, fixed up language in a couple of places.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:MarginWalker26|MarginWalker26]] ([[User talk:MarginWalker26|talk]]) 21:15, 7 December 2026 (UTC)}}
+
+----
+{{Short description|Architectural approach combining relational and graph database techniques}}
+{{AI-generated|date=December 2026}}
+{{Draft topics|computing}}
+{{AfC topic|stem}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''Graph-relational databases''' (also referred to as '''relational-core graph databases''' or '''graph-relational systems''') are database architectures that combine relational data models, columnar or ACID storage engines, and relational query processing with property graph modeling, pattern matching, and graph traversal capabilities. Rather than relying exclusively on native [[NoSQL]] graph storage and [[index-free adjacency]], these systems build graph querying and traversal mechanisms atop or alongside relational or columnar foundations.
+
+== Background ==
+Early [[Graph database|graph databases]] emerged largely within the [[NoSQL]] movement, emphasizing schema flexibility and index-free adjacency—where adjacent nodes are linked directly via disk pointers —to accelerate multi-hop traversals compared to traditional row-oriented relational joins. Over time, relational and analytical database systems adopted [[ACID]] transactions, [[Column-oriented DBMS|columnar storage]], [[vectorized execution]], and standardized graph query features such as [[SQL/PGQ]] (introduced in [[SQL:2023]]). This trajectory is often compared conceptually to the rise of [[NewSQL]], where relational consistency and SQL tooling were paired with scale-out or high-throughput architectures.<ref>{{Cite web |last=Sasaki |first=Bryce Merkl |date=2023-05-08 |title=Native vs. non-native graph database |url=https://neo4j.com/blog/cypher-and-gql/native-vs-non-native-graph-technology/ |access-date=2026-12-07 |website=Neo4j Graph Intelligence Platform |language=en}}</ref>
+
+== Architectural classes ==
+Database systems and query engines in this space are commonly grouped into three architectural approaches based on how tightly graph structures and execution are integrated with underlying storage:
+{| class="wikitable"
+|+Architectural comparison of graph-relational approaches
+!Class
+!Storage & Stack
+!Graph Representation
+!Representative Examples
+|-
+|'''Graph Queries over Relational Engines (PGQ)'''
+|Retains existing SQL/relational engine without modifying core storage
+|Logical views/mappings over tables; optional in-memory or ephemeral [[Compressed sparse row|CSR]] structures during query execution
+|DuckPGQ, Oracle Database (23ai+), Google Spanner Graph
+|-
+|'''Databases with a Graph Relational Core'''
+|Columnar, vectorized relational/graph core with specialized relationship tables and ACID guarantees
+|Persistent on-disk CSR or adjacency/join structures alongside typed node and edge tables
+|GRainDB, Kùzu / LadybugDB
+|-
+|'''Layered Graph Compute Engines'''
+|Decoupled distributed compute over external storage or [[Data lakehouse|lakehouses]]
+|On-the-fly graph views or pushdown queries over existing tables/files without separate full ingestion
+|Virtual/layered graph connectors over lakehouses or SQL engines
+|}
+
+=== 1. Graph Queries over Relational Engines (PGQ) ===
+Systems in this category preserve an existing relational database engine and SQL stack without altering its underlying physical table storage. Instead, they provide a graph mapping or syntactic layer—frequently aligned with [[SQL/PGQ]]—that defines vertices and edges over existing relational tables and translates pattern-matching or path queries into relational operators or specialized query functions.<ref name="vldb2023-duckpgq">{{cite journal |last1=ten Wolde |first1=Daniël |last2=Szárnyas |first2=Gábor |last3=Boncz |first3=Peter |year=2023 |title=DuckPGQ: Bringing SQL/PGQ to DuckDB |url=https://www.vldb.org/pvldb/vol16/p4034-wolde.pdf |journal=Proceedings of the VLDB Endowment |volume=16 |issue=12 |pages=4034–4037 |doi=10.14778/3611540.3611614}}</ref>
+
+For example, [[DuckPGQ]] brings [[SQL/PGQ]] property graph definitions (`CREATE PROPERTY GRAPH`), pattern matching (`GRAPH_TABLE`), and path queries to [[DuckDB]] using its extensibility mechanisms, constructing [[Compressed sparse row|Compressed Sparse Row (CSR)]] structures and vectorized user-defined functions or operators during query execution to support parallel traversals and path-finding over existing relational tables without replacing the underlying relational storage model.<ref name="vldb2023-duckpgq" /> Relational systems supporting SQL/PGQ or property graph querying also include Oracle Database and Google Spanner Graph.
+
+=== 2. Databases with a Graph Relational Core ===
+Databases with a graph relational core integrate graph-oriented storage and join optimizations directly into a columnar, vectorized database architecture. Academic work such as '''GRainDB''' (presented at [[CIDR]] in 2022) explored extending a columnar relational engine with hybrid graph-relational modeling, record-ID/pointer-oriented join mechanisms, and graph query support.<ref>{{Cite web |title=GRainDB: A Relational-core Graph-Relational DBMS |url=https://www.cidrdb.org/cidr2022/papers/p57-jin.pdf |access-date=2026-12-07 |website=vldb.org}}</ref>
+
+Subsequent systems in this lineage—including [[Kùzu (database)|Kùzu]] and its successor [[LadybugDB]]—have combined columnar storage and vectorized (and factorized) execution with strongly typed property graph schemas (often using a [[Cypher (query language)|Cypher]]-style query dialect), specialized node and relationship tables, persistent CSR-based adjacency/join representations on disk, and join algorithms tailored for multi-hop traversals. Research in relational and graph query execution also investigates combining factorized and vectorized evaluation to reduce intermediate tuple blowup during complex analytical and graph-style joins,<ref name="sigmod2026-factorized">{{cite journal |last1=Yasser |first1=S. |last2=Dorbani |first2=Anas |last3=Mhedhbi |first3=Amine |year=2026 |title=Factorized and Vectorized Execution: Optimizing Analytical and Semantic Queries over Relations |url=https://dl.acm.org/doi/pdf/10.1145/3802055 |journal=Proceedings of the ACM on Management of Data |volume=4 |issue=3 |pages=Article 178 |doi=10.1145/3802055}}</ref> as well as integrating native vector indexes within graph database systems for combined graph traversal and similarity/semantic retrieval.<ref name="vldb2025-navix">{{cite journal |last1=Sehgal |first1=Gaurav |last2=Salihoğlu |first2=Semih |year=2025 |title=NaviX: A Native Vector Index Design for Graph DBMSs With Robust... |url=https://www.vldb.org/pvldb/vol18/p4438-sehgal.pdf |journal=Proceedings of the VLDB Endowment |volume=18 |issue=11 |pages=4438–4450 |doi=10.14778/3749646.3749704 |arxiv=2506.23397 }}</ref>
+
+=== 3. Layered Graph Compute Engines ===
+Layered graph compute engines decouple graph query evaluation from storage, operating over distributed tables or [[data lakehouse]] formats without requiring data to be duplicated into a standalone graph store. Depending on the system, they may push filtering or join predicates down into SQL or lakehouse query engines while executing graph traversals or specialized join/path routines in a separate compute layer.<ref>{{Cite web |title=Graph intelligence on your existing data, go live in days |url=https://neo4j.com/product/virtual-graph/ |access-date=2026-12-07 |website=Neo4j Graph Intelligence Platform |language=en}}</ref>
+
+== Storage and transaction trade-offs ==
+A central engineering consideration in graph-relational systems is balancing fast graph traversals against transactional updates and storage layout. Columnar and CSR-oriented layouts favor sequential scans, cache locality, and batch/vectorized execution for analytical and multi-hop queries, whereas frequent point mutations introduce trade-offs between in-place updates and append/copy-on-write patterns followed by background compaction and index/offset maintenance. Supporting [[ACID]] transactions allows these systems to manage concurrent reads and writes using established relational concurrency and recovery techniques.<ref>{{Cite web |title=KÙZU Graph Database Management System |url=https://vldb.org/cidrdb/2023/kuzu-graph-database-management-system.html |access-date=2026-12-07 |website=vldb.org}}</ref>
+
+== See also ==
+
+* [[Graph database]]
+* [[Column-oriented DBMS]]
+* [[NewSQL]]
+
+== References ==
+{{Reflist}}<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

@@ -1,0 +1,83 @@
+{{AfC submission|d|corp|u=NarekFrunz|ns=118|decliner=Charsaddian|declinets=20261202211547|ts=20261002162159}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help organize the draft, improve neutral wording, and format citations. I reviewed and edited the text and checked the cited sources before submission.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:NarekFrunz|NarekFrunz]] ([[User talk:NarekFrunz|talk]]) 16:21, 2 October 2026 (UTC)}}
+
+----
+{{Short description|Armenian information technology company}}
+{{Draft topics|west-asia|business-and-economics}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = SMMHub LLC
+| native_name = «ՍՄՄՀԱԲ» ՍՊԸ
+| native_name_lang = hy
+| logo =
+| type = Limited liability company
+| industry = Information technology
+| founded = {{Start date and age|2022|11|23}}
+| founder = Lida&nbsp;Nalbandyan{{citation needed}}
+| hq_location_city = [[Yerevan]]
+| hq_location_country = Armenia
+| key_people = Lida&nbsp;Nalbandyan (Founder and Executive Director)
+| website = {{URL|https://www.smmhub.am/}}
+}}
+
+'''SMMHub LLC''' ({{langx|HY|'''«ՍՄՄՀԱԲ» ՍՊԸ'''}}) is an Armenian information technology company based in [[Yerevan]]. The company was registered in Armenia in 2022 and operates in the field of information technology, including IT solutions, software licensing, infrastructure services and technical support.<ref name="Staff">{{cite web
+ |title=SMMHUB LLC
+ |url=https://staff.am/company/smmhub-llc
+ |website=Staff.am
+ |access-date=2 October 2026
+}}</ref>
+
+== History ==
+SMMHub LLC was registered in Armenia on 23 November 2022.<ref name="Registry">{{cite web
+ |title=«ՍՄՄՀԱԲ» ՍՊԸ — SMMHUB LLC
+ |url=https://old.e-register.am/en/companies/1428275/declaration/f21e7e89-eaee-4a47-a094-65a737624dd4
+ |website=Electronic Register of the Republic of Armenia
+ |access-date=2 October 2026
+}}</ref>
+
+The Armenian Electronic Register identifies Lida Nalbandyan as the company's direct beneficial owner from the date of registration.<ref name="Registry" /> Armenian business information service Spyur identifies Nalbandyan as the founder and executive director of SMMHub.<ref name="Spyur">{{cite web
+ |title=SMMHUB Limited Liability Company
+ |url=https://www.spyur.am/en/companies/smmhub/57480/
+ |website=Spyur
+ |access-date=2 October 2026
+}}</ref>
+
+== Activities ==
+Staff.am lists SMMHub in the information technology sector and describes its activities as including IT solutions, software licensing, infrastructure services and technical support.<ref name="Staff" />
+
+In October 2025, Armenian news outlet MediaHub published a report about SMMHub's participation in DigiTec 2025, an information technology exhibition held in Armenia.<ref name="MediaHubDigitec">{{cite web
+ |title=Աշխարհի խոշորագույն ընկերությունների հետ գործակցող SMMHub-ը Digitec2025-ում է
+ |url=https://mediahub.am/post/qkbpwdsvpibhtk8j
+ |website=MediaHub
+ |date=11 October 2025
+ |access-date=2 October 2026
+ |language=hy
+}}</ref>
+
+In April 2026, Analytic.am published an interview with Nalbandyan concerning SMMHub and the Armenian enterprise information technology market. The interview covered the company's development in the IT sector, technology implementation, competition, procurement processes and changes in the Armenian technology market.<ref name="AnalyticInterview">{{cite web
+ |title=Բիզնեսն այսօր ընտրում է գործընկեր, ոչ թե պարզապես լուծում: Լիդա Նալբանդյան
+ |url=https://www.analytic.am/post/smmhubllc-1
+ |website=Analytic.am
+ |date=13 April 2026
+ |access-date=2 October 2026
+ |language=hy
+}}</ref>
+
+== Industry engagement ==
+On 18 September 2026, representatives of SMMHub met with representatives of [[Juniper Networks]] at the company's office in Amsterdam. Discussions concerned current and prospective technology projects in Armenia, Juniper Networks technologies and the development of local technical expertise.<ref name="AnalyticJuniper">{{cite web
+ |title=From Amsterdam to Armenia: SMM Hub and Juniper Networks discussed the next phase of developing technology and local expert capacity
+ |url=https://www.analytic.am/en/post/from-amsterdam-to-armenia-smm-hub-and-juniper-networks-discussed-the-next-phase-of-developing-techn
+ |website=Analytic.am
+ |date=19 September 2026
+ |access-date=2 October 2026
+}}</ref>
+
+SMMHub was represented by founder and CEO Lida Nalbandyan and B2B director Ara Sargsyan. Juniper Networks was represented by Ivan Iashagashvili, Senior Director for Central and Eastern Europe and the CIS; Iryna Voblaia, Territory Account Manager; and Dmitry Zavelskiy, Technical Engineer.<ref name="AnalyticJuniper" />
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://www.smmhub.am/}}

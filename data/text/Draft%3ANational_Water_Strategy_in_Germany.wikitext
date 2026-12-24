@@ -1,0 +1,74 @@
+{{AfC submission|d|ai|u=Mareckok|ns=118|decliner=Sulfurboy|declinets=20261209234024|ts=20261209184642}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow the usage of AI to generate draft content. Please see [[WP:NOLLM]] . This draft will need to be fully re-written, not merely re-phrased, using your own words and citing sources that you check before it should be submitted again. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 23:40, 9 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used grammarly to better how the english sounds as it is my second language.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Mareckok|Mareckok]] ([[User talk:Mareckok|talk]]) 18:46, 9 December 2026 (UTC)}}
+
+----
+{{Short description|Enviromental water strategy proposed by the german goverment to be sustainable till 2050.}}
+{{Draft topics|politics-and-government|technology}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+The '''National Water Strategy''' (''Nationale Wasserstrategie'') is the [[Germany|German]] federal government's long-term framework for [[Water resources|water resource management]], drinking water supply, wastewater disposal, and [[aquatic ecosystem]] protection. It was adopted by the Federal Cabinet on 15 March 2023<ref name="Umweltbundesamt2023-1">{{Cite web |date=2023-03-27 |title=National Water Strategy |url=https://www.umweltbundesamt.de/en/topics/water/water-resource-management/nationale-wasserstrategie |access-date=2026-12-09 |website=Umweltbundesamt |language=en}}</ref> and sets a vision extending to 2050<ref name="Ministry-1">{{Cite web |last=Ministry |first=Federal Environment |title=National Water Strategy |url=https://www.bundesumweltministerium.de/WS7016-1 |access-date=2026-12-09 |website=Federal Ministry for the Environment, Climate Action, Nature Conservation and Nuclear Safety |language=en}}</ref>, with an action programme of 78 measures to be implemented step by step until 2030.<ref name="Ministry-1" /> The strategy is coordinated by the Federal Ministry for the Environment, Nature Conservation, Nuclear Safety and Consumer Protection (BMUV) and represents [[Germany]]'s first comprehensive national water strategy.<ref>{{Cite web |title=Implementation of the German National Water Strategy (NWS) {{!}} Department of Economic and Social Affairs |url=https://sdgs.un.org/partnerships/implementation-german-national-water-strategy-nws |access-date=2026-12-09 |website=sdgs.un.org}}</ref>
+
+== Background ==
+Germany's water management is shaped by its [[Federation|federal structure]]. The federal government sets the legal framework, primarily through the Federal Water Act (''Wasserhaushaltsgesetz''), while the [[States of Germany|federal states]] (''Länder'') and municipalities are largely responsible for implementation, water supply, and wastewater disposal. River basin associations coordinate management across state boundaries.<ref>{{Cite web |last=Ministry |first=Federal Environment |title=Water Framework Directive (WFD) |url=https://www.bundesumweltministerium.de/WS7592-1 |access-date=2026-12-09 |website=Federal Ministry for the Environment, Climate Action, Nature Conservation and Nuclear Safety |language=en}}</ref>
+
+A central external driver is the [[Waste framework directive|EU Water Framework Directive]] (WFD), which requires member states to achieve good ecological and chemical status for surface waters and good chemical and quantitative status for groundwater by 2027. The directive was transposed into German law through the Federal Water Act and related ordinances.<ref>{{Cite web |title=Germany {{!}} Department of Economic and Social Affairs |url=https://sdgs.un.org/basic-page/germany-34125 |access-date=2026-12-09 |website=sdgs.un.org}}</ref>
+
+Germany's water bodies remain far from these targets. Almost all of the country's roughly 9,800 surface water bodies and more than a third of its 1,200 groundwater bodies had not achieved good ecological status under the WFD<ref name="Umweltbundesamt2023-1" />, according to official reporting. More recent assessments suggest that only about eight per cent of German watercourses meet the required good or very good ecological status. The main pressures include agricultural nutrient and pesticide pollution, physical modification of rivers, barriers to fish migration, urban sprawl, and soil sealing.<ref>{{Cite web |title=Germany {{!}} Department of Economic and Social Affairs |url=https://sdgs.un.org/basic-page/germany-34125 |access-date=2026-12-09 |website=sdgs.un.org}}</ref>
+
+[[Climate change]] has added urgency. [[Drought|Droughts]], [[Heat wave|heat waves]], declining river levels, and conflicting water demands have exposed the limits of existing infrastructure and governance.<ref>{{Cite web |date=2023-03-13 |title=Govt strategy aims to adapt water supply to changing climate {{!}} Clean Energy Wire |url=https://www.cleanenergywire.org/news/govt-strategy-aims-adapt-water-supply-changing-climate |access-date=2026-12-09 |website=www.cleanenergywire.org |language=en}}</ref>The strategy was developed through an extensive National Water Dialogue involving the federal states, municipalities, associations, [[Non-governmental organization|NGOs]], scientists, and the public.<ref>{{Cite web |last=Ministry |first=Federal Environment |title=Background information on the National Water Strategy |url=https://www.bundesumweltministerium.de/WS5871-1 |access-date=2026-12-09 |website=Federal Ministry for the Environment, Climate Action, Nature Conservation and Nuclear Safety |language=en}}</ref>
+
+== Legal and Institutional Framework ==
+The National Water Strategy does not replace existing water [[law]]. Instead, it provides a cross-sectoral policy framework that brings together water-related measures from agriculture, nature conservation, transport, urban development, industry, and administration. It is based on the precautionary principle and the polluter-pays principle.<ref name="www.fao.org-1">{{Cite web |title=National Water Strategy. {{!}} FAO Legal Database (FAOLEX) |url=https://www.fao.org/faolex/en/documents/LEX-FAOC217943/national-water-strategy-deu-2023 |access-date=2026-12-09 |website=www.fao.org |language=en}}</ref>
+
+Implementation is coordinated through an Interministerial Working Group on the National Water Strategy (''Interministerielle Arbeitsgruppe Nationale Wasserstrategie'', IMA), which includes the federal states. The IMA is tasked with monitoring implementation and will publish a monitoring report every six years. From the full programme, the federal government and the states identified 38 priority actions to be pushed forward first. A status report and a stakeholder conference, the ''Wasserdialog'', were planned for 2027.<ref>{{Cite web |date=2026-05-06 |title=Nationale Wasserstrategie |url=https://www.umweltbundesamt.de/themen/wasser/wasser-bewirtschaften/nationale-wasserstrategie |access-date=2026-12-09 |website=Umweltbundesamt |language=de}}</ref>
+
+== The Ten Strategic Themes ==
+The strategy is organised around ten strategic issues, each describing current challenges, a vision for 2050, and the measures needed to get there.
+
+* '''Protect and restore a near-natural water regime.''' The aim is to prevent water scarcity and conflicts between users by safeguarding natural water balances and restoring aquatic ecosystems.umweltbundesamt
+* '''Make land use compatible with water and climate.''' Rural and urban land use should be adapted to reduce runoff, preserve infiltration, and limit pressures on water bodies.umweltbundesamt
+* '''Develop sustainable water body management.''' Germany aims to achieve and preserve good ecological and chemical status in rivers, lakes, and groundwater.umweltbundesamt
+* '''Mitigate pollutant risks.''' The strategy addresses nutrients, pesticides, pharmaceuticals, and other contaminants entering water bodies.umweltbundesamt
+* '''Adapt water infrastructure to climate change.''' Supply and sanitation systems must cope with droughts, heavy rainfall, and floods while maintaining reliable service.umweltbundesamt
+* '''Link water, energy, and material cycles.''' Wastewater and water infrastructure should be integrated into circular economy and climate-neutrality goals.umweltbundesamt
+* '''Strengthen administration, data, law, and financing.''' The strategy calls for more efficient authorities, better data flows, improved legal frameworks, and secure funding.umweltbundesamt
+* '''Protect marine areas.''' The North Sea and Baltic Sea should be better shielded from land-based pollutants.umweltbundesamt
+* '''Raise awareness of water as a resource.''' Public and institutional awareness is treated as a precondition for sustainable use.umweltbundesamt
+* '''Protect global water resources.''' Germany intends to contribute to international water protection and cooperation.<ref>{{Cite web |date=2023-03-27 |title=National Water Strategy |url=https://www.umweltbundesamt.de/en/topics/water/water-resource-management/nationale-wasserstrategie |access-date=2026-12-09 |website=Umweltbundesamt |language=en}}</ref>
+
+== Programme of Measures ==
+The action programme contains 78 specific measures to be implemented by 2030. These rely on a mixture of funding programmes, legal adjustments, knowledge-building, research, and dialogue with stakeholders. The strategy explicitly links German water policy to the UN Sustainable Development Goals, especially SDG 6 on clean water and sanitation.<ref name="Umweltbundesamt2023-1" />
+
+One early output is a national guideline for dealing with water scarcity, developed with the federal states and stakeholders to create a uniform framework for prioritising water use during droughts. In late 2026, the states agreed on guidelines intended to prevent disputes over water during dry periods, as part of the strategy's implementation.<ref name="Umweltbundesamt2023-1" />
+
+The strategy also promotes research and development to support implementation. Scientists have called for a long-term water research programme to accompany the strategy and provide evidence for its step-by-step rollout.<ref>{{Cite web |title=Supporting the National Water Strategy through scientific research |url=https://tu-dresden.de/bu/der-bereich/news/nationale-wasserstrategie-umsetzung-durch-wissenschaftliche-forschung-unterstuetzen?set_language=en |access-date=2026-12-09 |website=TU Dresden |language=en}}</ref>
+
+== Vision for 2050 ==
+The strategy's long-term vision includes several core commitments:<ref name="www.fao.org-1" />
+
+* High-quality, affordable drinking water is available at all times and in all regions of Germany.
+* Surface waters and groundwater are clean.
+* The natural water regime is resilient and has been largely restored.
+* Wastewater disposal follows the polluter-pays principle.
+* Water infrastructure and water use are adapted to the impacts of climate change.
+
+The strategy frames water supply and wastewater disposal as public services that must remain reliable, affordable, and efficient for all members of society.<ref name="www.fao.org-1" />
+
+== Financing and Implementation Challenges ==
+[[Funding|Financing]] is one of the most contested aspects of the strategy. Municipal associations have warned that implementation will require significant investment and that costs must be distributed fairly across society. Analysts and stakeholders have criticised the strategy for lacking sufficiently concrete detail on financing, timing, and the feasibility of individual measures.dodspoliticalintelligence<ref name="Intelligence2023-1">{{Cite web |last=Intelligence |first=Dods Political |date=2023-12-28 |title=Guide to Germany’s first National Water Strategy |url=https://www.dodspoliticalintelligence.com/resources/guide-to-germanys-first-national-water-strategy/ |access-date=2026-12-09 |website=Dods Political Intelligence |language=en-GB}}</ref>
+
+Administrative capacity is another constraint. The strategy itself acknowledges that water authorities in several states and municipalities are working at the limits of their capacity, face staff shortages, and lack the technical and financial resources to fulfil all legally prescribed tasks. Environmental organisations have also argued that the strategy must address Germany's global water footprint, not only domestic water protection.<ref name="Intelligence2023-1" />
+
+=== Water abstraction charge (''Wassercent'') ===
+''Wassercent'', formerly ''Wasserpfennig'') is a levy on the withdrawal of groundwater and, in some states, surface water. It is set by the federal states rather than by the federal government, and its design differs from state to state (BUND 2025 ). Most states levy such charges under their water laws. The strategy's financing relies on several sources and policy areas, and the charge is one existing state-level instrument in that landscape. Rates vary widely. Berlin has the highest at 31 cents per cubic metre as seen on graph bellow.<ref>{{Citation |title=Wasserentnahmeentgelt |date=2026-11-30 |work=Wikipedia |url=https://de.wikipedia.org/w/index.php?title=Wasserentnahmeentgelt&oldid=272623974 |access-date=2026-12-09 |language=de}}</ref>
+
+[[File:Wasserzent in diffrent German federal states.png|767x767px]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. --><references />
+{{reflist}}

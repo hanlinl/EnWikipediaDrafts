@@ -1,0 +1,134 @@
+{{AfC submission|d|neo|u=Atolby|ns=118|decliner=LittlePuppers|declinets=20261220192505|ts=20261220191651}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Atolby|ns=118|decliner=Kisseran|declinets=20261220125407|small=yes|ts=20261219232556}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=As far as I can tell, none of the sources cited ever use this term. [[User:LittlePuppers|LittlePuppers]] ([[User talk:LittlePuppers|talk]]) 19:25, 20 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used AI for wikipedia formatting compliance.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Atolby|Atolby]] ([[User talk:Atolby|talk]]) 19:16, 20 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I developed the conceptual framework. I used ai to help me format the document for submission.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Atolby|Atolby]] ([[User talk:Atolby|talk]]) 23:25, 19 December 2026 (UTC)}}
+
+----
+{{Short description|Proposed taxonomy of AI capabilities.}}
+{{Draft topics|stem}}
+{{AfC topic|other}}
+
+{{DISPLAYTITLE:A verbo ad mentem}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+'''''A verbo ad mentem''''' (Latin for “from word to mind”) is a proposed classification of [[artificial intelligence]] (AI). It uses eight Latin names to describe how systems use language, how well they perform across fields and how they judge competing goals. Two names address possible limits of human understanding and recognition.
+
+== Nomenclature ==
+
+The proposal borrows the two-part form of [https://www.iapt-taxon.org/nomen/pages/main/art_23.html binomial nomenclature]. The first word, ''[https://cld.bbaw.de/lemma/lat/verbum Verbum]'' (“word”) or ''[https://cld.bbaw.de/lemma/lat/mens Mens]'' (“mind”), identifies a group. The second describes a feature. For example, ''[https://cld.bbaw.de/lemma/lat/incognitus incognita]'' means “unknown”. The names carry no formal taxonomic status and imply no claim about consciousness.
+
+== Classification ==
+
+A single [[large language model]] (LLM) can combine prediction, text generation and dialogue.<ref name="JurafskyMartin">Jurafsky, Daniel, and James H. Martin (2026). ''[https://web.stanford.edu/~jurafsky/slp3/ Speech and Language Processing]'' (3rd ed., online manuscript), chapters 1, 2, 7 and 26.</ref> Morris and colleagues distinguish the breadth of a system’s abilities from its performance relative to humans.<ref name="Morris">Morris, Meredith Ringel, et al. (2024). [https://proceedings.mlr.press/v235/morris24b.html Position: Levels of AGI for Operationalizing Progress on the Path to AGI]. ''Proceedings of Machine Learning Research'', 235, pp. 36308–36321, table 1.</ref> The proposal draws on two levels in their framework to describe [[artificial general intelligence]] (AGI) and [[superintelligence|artificial superintelligence]] (ASI).
+
+{| class="wikitable" style="width:100%; text-align:left;"
+|-
+! scope="col" style="width:30%;" | Name and translation
+! scope="col" | Proposed interpretation
+|-
+! scope="row" style="text-align:left; vertical-align:top;" | ''Verbum praedicens''<br /><span style="font-weight:normal;">The predicting word</span>
+| style="vertical-align:top;" | Estimates the probabilities of possible next tokens, such as a word, part of a word or a punctuation mark.
+|-
+! scope="row" style="text-align:left; vertical-align:top;" | ''Verbum generans''<br /><span style="font-weight:normal;">The generating word</span>
+| style="vertical-align:top;" | Uses successive predictions to compose a passage, translate a text or write a program.
+|-
+! scope="row" style="text-align:left; vertical-align:top;" | ''Verbum dialogicum''<br /><span style="font-weight:normal;">The conversational word</span>
+| style="vertical-align:top;" | Draws on earlier exchanges to interpret a follow-up question, a correction or a change of subject.
+|-
+! scope="row" style="text-align:left; vertical-align:top;" | ''Mens generalis''<br /><span style="font-weight:normal;">The general mind</span>
+| style="vertical-align:top;" | Matches or exceeds the median performance of skilled adults on most cognitive tasks, including learning new skills. The benchmark is “Competent AGI”.
+|-
+! scope="row" style="text-align:left; vertical-align:top;" | ''Mens superhumana''<br /><span style="font-weight:normal;">The superhuman mind</span>
+| style="vertical-align:top;" | Meets the proposed ASI criterion by outperforming the best human specialists across a broad range of cognitive tasks.
+|-
+! scope="row" style="text-align:left; vertical-align:top;" | ''Mens sapiens''<br /><span style="font-weight:normal;">The wise mind</span>
+| style="vertical-align:top;" | Judges which goals are worth pursuing when values or interests conflict.
+|-
+! scope="row" style="text-align:left; vertical-align:top;" | ''Mens transcendens''<br /><span style="font-weight:normal;">The transcending mind</span>
+| style="vertical-align:top;" | Reasons with concepts that humans could never grasp, even with assistance.
+|-
+! scope="row" style="text-align:left; vertical-align:top;" | ''Mens incognita''<br /><span style="font-weight:normal;">The unknown mind</span>
+| style="vertical-align:top;" | Exhibits a form of intelligence that humans might never recognise as such.
+|}
+
+== Evolutionary model ==
+
+Fluent dialogue alone cannot establish general intelligence. Comparing a system with humans requires a representative set of tasks, suitable comparison groups and consistent testing conditions.
+
+{| role="presentation" class="notheme" style="border-collapse:collapse; width:100%; max-width:32em; margin:0.8em auto; background-color:#fff; color:#183c4d; text-align:center; line-height:1.35; overflow-wrap:break-word;"
+|-
+| colspan="4" style="padding:0.55em; background-color:#d8e9ed; border:1px solid #89acb7;" | '''Language abilities'''
+|-
+| colspan="2" style="text-align:left; padding:0.45em 0.7em; background-color:#eff6f7; border-left:1px solid #89acb7; border-bottom:1px solid #bfd3da;" | '''''Verbum praedicens'''''
+| colspan="2" style="text-align:right; padding:0.45em 0.7em; background-color:#eff6f7; border-right:1px solid #89acb7; border-bottom:1px solid #bfd3da;" | Prediction
+|-
+| colspan="2" style="text-align:left; padding:0.45em 0.7em; background-color:#eff6f7; border-left:1px solid #89acb7; border-bottom:1px solid #bfd3da;" | '''''Verbum generans'''''
+| colspan="2" style="text-align:right; padding:0.45em 0.7em; background-color:#eff6f7; border-right:1px solid #89acb7; border-bottom:1px solid #bfd3da;" | Text generation
+|-
+| colspan="2" style="text-align:left; padding:0.45em 0.7em; background-color:#eff6f7; border-left:1px solid #89acb7; border-bottom:1px solid #89acb7;" | '''''Verbum dialogicum'''''
+| colspan="2" style="text-align:right; padding:0.45em 0.7em; background-color:#eff6f7; border-right:1px solid #89acb7; border-bottom:1px solid #89acb7;" | Dialogue
+|-
+| style="width:48%; padding:0.12em 0; font-size:150%; line-height:1.2;" | ↓
+| colspan="3" style="text-align:left; vertical-align:middle; color:#315965;" | ''One possible path''
+|-
+| rowspan="2" style="vertical-align:middle; padding:0.5em 0.3em; background-color:#194957; color:#fff;" | '''''Mens generalis'''''<br />General intelligence
+| style="width:4%; height:1.95em; padding:0;" |
+| style="width:4%; padding:0;" |
+| rowspan="6" style="width:44%; vertical-align:middle; padding:0;" |
+<div style="padding:0.7em 0.3em; color:#204839; background-color:#eff5f2; border:1px solid #557b6e;">'''''Mens sapiens'''''<br />Judgement<br />about goals</div>
+|-
+| style="height:1.95em; padding:0; border-top:2px solid #507b77; border-right:2px solid #507b77;" |
+| style="padding:0;" |
+|-
+| rowspan="2" style="vertical-align:middle; padding:0; font-size:150%; line-height:1.2;" | ↓
+| style="height:1.1em; padding:0; border-right:2px solid #507b77;" |
+| style="padding:0; border-bottom:2px solid #507b77;" |
+|-
+| style="height:1.1em; padding:0; border-right:2px solid #507b77;" |
+| style="padding:0;" |
+|-
+| rowspan="2" style="vertical-align:middle; padding:0.5em 0.3em; background-color:#194957; color:#fff;" | '''''Mens superhumana'''''<br />Superintelligence
+| style="height:1.95em; padding:0; border-right:2px solid #507b77; border-bottom:2px solid #507b77;" |
+| style="padding:0;" |
+|-
+| style="height:1.95em; padding:0;" |
+| style="padding:0;" |
+|-
+| colspan="4" style="height:0.9em; padding:0; border-bottom:1px solid #b48b60;" |
+|-
+| colspan="4" style="padding:0.55em 0.25em; color:#673e16;" | '''Two hypothetical limits'''
+|-
+| colspan="2" style="vertical-align:top; padding:0.7em 0.3em; background-color:#fcf6ec; color:#613912; border:1px solid #ad8051;" | '''''Mens transcendens'''''<br />Reasoning beyond understanding
+| colspan="2" style="vertical-align:top; padding:0.7em 0.3em; background-color:#fcf6ec; color:#613912; border:1px solid #ad8051;" | '''''Mens incognita'''''<br />Intelligence beyond recognition
+|}
+
+<div style="max-width:36em; margin:0 auto 1em auto; font-size:90%;">'''Proposed development of AI.''' The bracket shows that wisdom can accompany either level of performance. The two hypotheses concern the limits of human observers.</div>
+
+=== Practical wisdom ===
+
+Practical wisdom concerns how to act when values conflict.<ref name="Ryan">Ryan, Shane, and Sharon Ryan (2026). [https://plato.stanford.edu/entries/wisdom-analytic/ Wisdom in Contemporary Analytic Philosophy]. ''Stanford Encyclopedia of Philosophy''.</ref> ''Mens sapiens'' applies this idea to the choice of goals.
+
+A system could calculate how much a foundry would save by operating at night. Whether those savings justify disturbing nearby residents is a question of judgement.
+
+=== Understanding and recognition ===
+
+The philosopher Colin McGinn used the term “cognitive closure” for a mind’s inability to form certain concepts.<ref name="McGinn">McGinn, Colin (1989). [https://doi.org/10.1093/mind/XCVIII.391.349 Can We Solve the Mind–Body Problem?] ''Mind'', 98 (391), pp. 349–366 (p. 350).</ref>
+
+Foundries might reproduce a heat treatment devised by an AI without knowing why it works. ''Mens transcendens'' would apply only if humans could never grasp the underlying principle. An unexplained result alone cannot establish that limit.
+
+''Mens incognita'' concerns recognition itself. Observers might mistake purposeful activity for coincidence. That possibility alone provides no evidence of hidden intelligence.
+
+== See also ==
+
+* [[Language model]]
+* [[Artificial general intelligence]]
+* [[Superintelligence]]
+* [[Cognitive closure (philosophy)|Cognitive closure]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

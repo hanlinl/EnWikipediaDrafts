@@ -1,0 +1,38 @@
+{{AfC submission|d|corp|u=Cryptomic|ns=118|decliner=ChrysGalley|declinets=20261119092443|ts=20261119091115}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=See [[WP:NCORP]], and you can't just source to a press release. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 09:24, 19 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Google Translate to translate Spanish press release. After I edited the text and added citations, I used AI to do the proofreading.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Cryptomic|Cryptomic]] ([[User talk:Cryptomic|talk]]) 09:11, 19 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Cryptomic|Cryptomic]] ([[User talk:Cryptomic|talk]]) 09:00, 19 November 2026 (UTC)}}
+
+----
+
+{{Short description|Digital investment platform}}
+{{Draft topics|internet-culture|software|business-and-economics|computing|technology}}
+{{AfC topic|org}}
+
+Oria is a digital investment platform focused on US dollar -denominated investment products linked to real-world assets (RWAs). It provides access through its website, Oria.xyz, and a decentralised application for digital-wallet users at app.oria.finance. Its public announcements describe a focus on consumer-credit assets and investment opportunities in Latin America and beyond.<ref>{{Cite web |last=oria.xyz |date=2026-09-10 |title=Oria Outlines Product Strategy Centered on Oria.xyz and Expands Its Institutional and Wallet Ecosystem |url=https://www.accessnewswire.com/newsroom/en/blockchain-and-cryptocurrency/oria-outlines-product-strategy-centered-on-oria.xyz-and-expands-its-i-1218548 |access-date=2026-11-19 |website=ACCESS Newswire |language=en}}</ref>
+
+== History ==
+In August 2026, Oria announced that it was introducing its stablecoin-based wealth-management platform to users in Latin America. The announcement also outlined plans to conduct user research in the region, with feedback intended to inform the platform's development and user experience.<ref>{{Cite web |last=oria.xyz |date=2026-08-10 |title=Oria lleva la gestión patrimonial con stablecoins a LATAM |url=https://www.accessnewswire.com/newsroom/en/blockchain-and-cryptocurrency/oria-brings-its-stablecoin-wealth-management-experience-to-latin-amer-1204464 |access-date=2026-11-19 |website=ACCESS Newswire |language=en}}</ref>
+
+In September 2026, Oria announced a product strategy centred on Oria.xyz, alongside the development of its wallet-based application and relationships with financial-infrastructure providers and digital-asset platforms.<ref>{{Cite web |last=oria.xyz |date=2026-09-10 |title=Oria Outlines Product Strategy Centered on Oria.xyz and Expands Its Institutional and Wallet Ecosystem |url=https://www.accessnewswire.com/newsroom/en/blockchain-and-cryptocurrency/oria-outlines-product-strategy-centered-on-oria.xyz-and-expands-its-i-1218548 |access-date=2026-11-19 |website=ACCESS Newswire |language=en}}</ref>
+
+== Services ==
+According to its September 2026 product announcement, Oria.xyz enables users to open and verify an account, subsribe to investment products and monitor their holdings. The investment products described in the announcement include exposure to consumer-credit assets in Mexico.<ref>{{Cite web |last=oria.xyz |date=2026-09-10 |title=Oria Outlines Product Strategy Centered on Oria.xyz and Expands Its Institutional and Wallet Ecosystem |url=https://www.accessnewswire.com/newsroom/en/blockchain-and-cryptocurrency/oria-outlines-product-strategy-centered-on-oria.xyz-and-expands-its-i-1218548 |access-date=2026-11-19 |website=ACCESS Newswire |language=en}}</ref>
+
+Oria also provides a separate wallet-based interface through app.oria.finance. This application allows users to access investment opportunities through a digital wallet, complementing the account-based website.<ref>{{Cite web |last=oria.xyz |date=2026-09-10 |title=Oria Outlines Product Strategy Centered on Oria.xyz and Expands Its Institutional and Wallet Ecosystem |url=https://www.accessnewswire.com/newsroom/en/blockchain-and-cryptocurrency/oria-outlines-product-strategy-centered-on-oria.xyz-and-expands-its-i-1218548 |access-date=2026-11-19 |website=ACCESS Newswire |language=en}}</ref>
+
+== Integrations and partnerships ==
+In its September 2026 product announcement, Oria stated that its decentralised application had been integrated into Bitget Wallet.<ref>{{Cite web |last=oria.xyz |date=2026-09-10 |title=Oria Outlines Product Strategy Centered on Oria.xyz and Expands Its Institutional and Wallet Ecosystem |url=https://www.accessnewswire.com/newsroom/en/blockchain-and-cryptocurrency/oria-outlines-product-strategy-centered-on-oria.xyz-and-expands-its-i-1218548 |access-date=2026-11-19 |website=ACCESS Newswire |language=en}}</ref> It described the integration as supporting application dicovery and wallet connectivity.
+
+On 18 September 2026, Oria and EX.IO Group announced a strategic partnership to explore the tokenisation of consumer-finance assets in emerging markets. The planned cooperation covered the issuance, offering, distribution and custody of related RWA products. The announcement also reported that Oria had completed institutional onboarding and an initial subscription to a tokenised product through EX.IO.<ref>{{Cite web |last=oria.xyz |date=2026-09-18 |title=EX.IO Group and Oria Announce Strategic Partnership to Explore Consumer-Finance Opportunities in Emerging Markets |url=https://www.accessnewswire.com/newsroom/en/blockchain-and-cryptocurrency/ex.io-group-and-oria-announce-strategic-partnership-to-explore-consum-1223558 |access-date=2026-11-19 |website=ACCESS Newswire |language=en}}</ref>
+
+== External links ==
+
+* [https://app.oria.finance/ Oria DApp]<br />
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

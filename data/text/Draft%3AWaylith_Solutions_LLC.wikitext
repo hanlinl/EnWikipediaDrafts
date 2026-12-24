@@ -1,0 +1,62 @@
+{{AfC submission|d|corp|u=Shinjeiku|ns=118|decliner=S0091|declinets=20261028204639|ts=20261028203806}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>No AI was used to write this article.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Shinjeiku|Shinjeiku]] ([[User talk:Shinjeiku|talk]]) 20:38, 28 October 2026 (UTC)}}
+
+----
+
+{{Short description|Software Company}}
+{{Draft topics|software|business-and-economics|computing|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox company
+| name = Waylith Solutions LLC
+| logo = Waylith Solutions LLC logo.jpg
+| logo_size = 100px
+| logo_alt = Waylith Solutions logo
+| type = Privately held company
+| industry = Software development
+| founded = 2026
+| founder = Jacob Jennette
+| key_people = Jacob Jennette (CEO)
+| products = Boson<br />Custom software for companies
+| services = Software development
+| num_employees = 5–10{{citation needed|date=October 2026}}
+| num_employees_year = 2026
+| website = {{URL|https://waylith.com}}
+}}
+
+'''Waylith Solutions LLC''' is a privately held [[software development]] company founded in 2026. Its products include Boson, a finance-tracking application, and custom software for companies.<ref name="company-profile">{{cite web |title=Waylith Solutions |url=https://www.linkedin.com/company/waylith-solutions |website=LinkedIn |access-date=2026-10-28}}</ref><ref name="about">{{cite web |title=About Waylith Solutions |url=https://waylith.com/about?lang=en |website=Waylith |access-date=2026-10-28}}</ref>
+
+== Leadership ==
+[[File:Jacob Jennette portrait.png|thumb|left|160px|Jacob Jennette, founder and CEO]]
+Jacob Jennette is Waylith's founder and chief executive officer. Based in Tokyo, he leads development of Boson and works on custom software and the modernization of existing business systems.<ref name="jennette">{{cite web |title=Jacob Jennette |url=https://www.linkedin.com/in/jacob-jennette/ |website=LinkedIn |access-date=2026-10-28}}</ref>
+
+{{clear|left}}
+
+== Services ==
+Waylith designs and develops custom software for companies, including web, desktop, and mobile applications. Its services cover workflow automation, internal tools, business dashboards, and customer portals. The company also connects existing systems and replaces older software components.<ref name="company-profile" />
+
+Its internal business applications can support approvals, scheduling, records management, reporting, and service delivery. Desktop and mobile projects can include device access and offline operation. Integration work addresses the records, business rules, and permissions that need to be retained when systems change.<ref name="custom-software">{{cite web |title=Custom Software Development Company |url=https://waylith.com/custom-software-development |website=Waylith |access-date=2026-10-28}}</ref>
+
+Projects begin with a review of the client's operations and technical requirements. The development process can include product planning, interface design, prototyping, engineering, testing, deployment, and operating documentation. Waylith also offers ongoing software support.<ref name="custom-software" /><ref name="company-profile" />
+
+== Products ==
+=== Boson ===
+Boson records sales and expenses and includes tools for inventory, client records, invoices, and reporting. It has separate trackers for personal finances and cryptocurrency activity associated with public blockchain addresses. The company describes Boson as alpha software. Users can work offline, with changes synchronized when an internet connection becomes available.<ref name="about" />
+
+Boson Finance Tracker became available on Apple's App Store in July 2026.<ref>{{cite web |title=Boson Finance Tracker for iPhone - Stats, Reviews & Downloads |url=https://www.appbrain.com/appstore/boson-finance-tracker/ios-6791307949 |website=AppBrain |access-date=2026-10-28}}</ref>
+
+=== Custom software for companies ===
+Waylith develops commissioned applications around a client's operating requirements. These can take the form of a standalone application, an internal business system, a customer portal, or an integration with existing software.<ref name="custom-software" />
+
+== Company size ==
+As of October 2026, Waylith reported a workforce of between five and ten employees.{{citation needed|date=October 2026}}
+<!-- The 5–10 employee figure was supplied by the company founder for this draft. Add a published source before submission. The company's LinkedIn page currently lists the broader 2–10 employee range. -->
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://waylith.com}}

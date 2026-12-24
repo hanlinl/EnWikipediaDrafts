@@ -1,0 +1,36 @@
+{{AfC submission|d|dup|Mysoftheaven|u=Editor BD 26|ns=118|decliner=Dan arndt|declinets=20261119093956|ts=20261119093718}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Editor BD 26|Editor BD 26]] ([[User talk:Editor BD 26|talk]]) 09:35, 19 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used an AI assistant to help structure the draft and check for neutral encyclopedic tone. All facts and citations were manually verified from reliable independent news sources (Prothom Alo, The Daily Observer, CUET News 24) and edited to ensure compliance with Wikipedia guidelines.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Editor BD 26|Editor BD 26]] ([[User talk:Editor BD 26|talk]]) 06:59, 19 November 2026 (UTC)}}
+
+----
+
+{{Short description|Bangladeshi software company}}
+{{Draft topics|south-asia}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = Mysoftheaven (BD) Ltd.
+| type = Private
+| industry = [[Software]], [[Information technology|IT services]]
+| key_people = Md. Mofakhkharul Islam (Managing Director)
+| website = {{URL|https://mysoftheaven.com/}}
+| location = Dhaka, Bangladesh
+}}
+
+'''Mysoftheaven (BD) Ltd.''' is a private software and information technology firm headquartered in Dhaka, Bangladesh.<ref name="observer">{{cite news |date=20 July 2026 |title=BANGLADESH'S ICT INDUSTRY HOLDS BRIGHT POTENTIAL |url=https://observerbd.com/news/584077 |newspaper=The Daily Observer}}</ref> According to an interview with ''The Daily Observer'', the company's reported operations include e-governance initiatives, enterprise resource planning (ERP) systems, retail automation software, and custom enterprise applications.<ref name="observer" />
+
+== Digital platforms and public-sector projects ==
+News coverage in ''Prothom Alo'' has noted the firm's involvement in public-sector digital initiatives related to land administration in Bangladesh, including the online land development tax portal (''ldtax.gov.bd'') associated with the Ministry of Land and the ''Dolil Calculator'' web tool (''dolil.gov.bd'') associated with the Department of Registration.<ref>{{cite news |date=5 January 2022 |title=ভোগান্তি-দুর্নীতি কমছে অনলাইনে ভূমি করে |url=https://www.prothomalo.com/bangladesh/%E0%A6%AD%E0%A7%8B%E0%A6%97%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A6%BF-%E0%A6%95%E0%A6%AE%E0%A6%9B%E0%A7%87-%E0%A6%85%E0%A6%A8%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A7%87-%E0%A6%AD%E0%A7%82%E0%A6%AE%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A7%87 |newspaper=Prothom Alo}}</ref><ref>{{cite news |date=3 April 2023 |title=জমি নিবন্ধন খরচের হিসাব জানা যাবে এক ক্লিকে |url=https://www.prothomalo.com/bangladesh/di6ka8e3zh |newspaper=Prothom Alo}}</ref>
+
+In August 2022, ''Prothom Alo English'' quoted the company's managing director, Mofakhkharul Islam, in a report examining the Digital Business Identification (DBID) system introduced to curb e-commerce fraud in Bangladesh.<ref>{{cite news |date=20 August 2022 |title=DBID to prevent e-commerce fraud |url=https://en.prothomalo.com/business/local/c94kole9sr |newspaper=Prothom Alo}}</ref> Separate reporting by ''Prothom Alo English'' has also briefly mentioned Mysoft Heaven Limited in connection with a tender related to "Sadai".<ref>{{cite news |title=Sadai |url=https://en.prothomalo.com/bangladesh/kb8o45a9vo |access-date=19 November 2026 |newspaper=Prothom Alo}}</ref> A market research report by Mordor Intelligence on Bangladesh's ICT sector also briefly noted the firm in connection with a July 2026 BTRC update and maintenance activity.<ref>{{cite web |title=Bangladesh ICT Market Analysis |url=https://www.mordorintelligence.com/industry-reports/bangladesh-ict-market |access-date=19 November 2026 |website=Mordor Intelligence}}</ref>
+
+== Industry associations ==
+The company is listed as a member of trade bodies in Bangladesh's information technology and outsourcing sector, including the Bangladesh Association of Software and Information Services (BASIS) and the Bangladesh Association of Contact Center and Outsourcing (BACCO).<ref>{{cite web |title=Mysoftheaven (BD) Ltd. |url=https://basis.org.bd/company-profile/12-02-166 |access-date=19 November 2026 |website=Bangladesh Association of Software and Information Services}}</ref><ref>{{cite web |title=Mysoftheaven (BD) Ltd. |url=https://www.bacco.org.bd/members-details/13205 |access-date=19 November 2026 |website=Bangladesh Association of Contact Center and Outsourcing}}</ref>
+
+== Academic and industry workshops ==
+In July 2026, representatives from the company took part alongside the Department of Computer Science and Engineering at Chittagong University of Engineering and Technology (CUET) in a workshop focusing on software quality, artificial intelligence, and IT entrepreneurship, serving as resource persons during the program.<ref>{{cite news |date=26 July 2026 |title=চুয়েটে অনুষ্ঠিত হলো সফটওয়্যার ইঞ্জিনিয়ারিং বিষয়ক দিনব্যাপী কর্মশালা |url=https://www.cuetnews24.com/cuet-software-engineering-workshop-entrepreneurship/ |newspaper=CUET News 24}}</ref><ref>{{cite news |date=25 July 2026 |title=এআইকে সহায়ক হিসেবে গণ্য করে গুণগত আইটি সেবা নিশ্চিত করতে হবে: চুয়েট ভিসি |url=https://www.dainikshiksha.com/bn/news/ai-should-be-considered-as-an-aid-to-ensure-quality-it-services-cuet-vc-379218 |newspaper=Dainik Shiksha}}</ref>
+
+== References ==
+{{Reflist}}

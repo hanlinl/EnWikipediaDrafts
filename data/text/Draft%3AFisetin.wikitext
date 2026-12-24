@@ -1,0 +1,39 @@
+{{AfC submission|d|v|u=Piframe|ns=118|decliner=Bobby Cohn|declinets=20261106021328|reason2=nn|ts=20261106020359}} <!-- Do not remove this line! -->
+{{AfC submission|d|essay|u=Piframe|ns=2|decliner=HitroMilanese|declinets=20261026081733|small=yes|ts=20261026072607}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=I've done some editing here to make it more of an encyclopedic article instead of an essay or advertisement. But there are extensive claims that go without citations, and nothing here to demonstrate [[wp:notability|notability]] in the Wikipedia sense of the work, which is required for an article. See the [[WP:GNG|general notability guidelines]]. Hope that helps. [[User:Bobby Cohn|Bobby Cohn]]&nbsp;🍁 ([[User talk:Bobby Cohn|talk]]) 02:13, 6 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>i wrote this draft myself. i simply used meta ai to check for if my tone was neutral.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Piframe|Piframe]] ([[User talk:Piframe|talk]]) 02:03, 6 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>i wrote this by myself</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Piframe|Piframe]] ([[User talk:Piframe|talk]]) 07:26, 26 October 2026 (UTC)}}
+
+----
+
+{{Short description|Natural flavinoid}}
+{{AfC topic|stem}}
+
+{{Draft topics|chemistry|medicine-and-health}}
+
+'''Fisetin''' is a [[flavonoid]] that has been investigated for its potential [[senolytic]] properties.
+
+== Background ==
+Fisetin is a naturally occurring flavonoid found in fruits and vegetables, including strawberries, apples, and onions. It has been studied in laboratory and clinical research for its potential [[senolytic]] properties, defined as the ability to promote the clearance of senescent cells.
+
+[[Senescence|Cellular senescence]] is a state in which cells stop dividing but remain metabolically active. Senescent cells accumulate with age and do not undergo [[apoptosis]].
+
+Senescent cells secrete a range of inflammatory molecules, a profile known as the [[senescence-associated secretory phenotype]] (SASP). Research has linked SASP to metabolic dysfunction, neuroinflammation, and tissue fibrosis.<ref>{{cite journal |last1=Li |first1=Xia |last2=Li |first2=Chentao |last3=Zhang |first3=Wanying |last4=Wang |first4=Yanan |last5=Qian |first5=Pengxu |last6=Huang |first6=He |year=2023 |title=Inflammation and aging: signaling pathways and intervention therapies |journal=Signal Transduction and Targeted Therapy |volume=8 |issue=1 |article-number=239 |doi=10.1038/s41392-023-01502-8 |doi-access=free |pmid=37291105 |pmc=10248351 }}</ref>
+
+The accumulation of senescent cells has been associated in the literature with chronic low-grade inflammation, sometimes described as [[inflammaging]].
+
+== Biological properties ==
+Fisetin has been studied as a senolytic agent, defined as a compound that may promote the clearance of senescent cells through apoptosis.
+
+The [[National Cancer Institute]] lists fisetin in clinical trials investigating its effects on senescence and physical function.<ref>{{cite web |title=Clinical Trials Using Fisetin |url=https://www.cancer.gov/research/participate/clinical-trials/intervention/fisetin |access-date=5 November 2026 |publisher=National Cancer Institute}}</ref>
+
+Human and animal studies have investigated fisetin in the context of age-related conditions, including [[osteoarthritis]] and inflammation. The results and clinical significance of these studies remain under investigation, and fisetin is not an approved treatment for aging-related diseases.
+
+== Research status ==
+Fisetin continues to be investigated in clinical trials related to cellular senescence and aging. Further research is required to establish its efficacy and safety in humans.
+
+== References ==
+<references />

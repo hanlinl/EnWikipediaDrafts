@@ -1,0 +1,63 @@
+{{AfC submission|d|book|u=Jaydenbusiness|ns=118|decliner=Helpful Raccoon|declinets=20261109055400|ts=20261109023144}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Do not use AI to write Wikipedia articles. Delete any part of your draft that was created with the help of ChatGPT, and rewrite in your own words before resubmitting. [[User:SK2242|SK2242]] ([[User talk:SK2242|talk]]) 08:07, 9 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>ChatGPT helped draft and format the article</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Jaydenbusiness|Jaydenbusiness]] ([[User talk:Jaydenbusiness|talk]]) 02:31, 9 November 2026 (UTC)}}
+
+----
+
+{{Short description|Forthcoming book by Miloud Hassene}}
+{{Draft topics|literature|books|stem}}
+{{AfC topic|media}}
+
+<!-- Suggested Wikipedia page title: Draft:The Black Dragon: Leadership, Foresight and Power to Win in an Age of Permanent Disruption -->
+<!-- NOTABILITY RESEARCH NOTE — 8 November 2026
+Searches using the full title, author name, ISBN 9781918215533, review and interview terms, and targeted searches of The Bookseller and Publishers Weekly did not locate substantial independent coverage of the book itself or independently documented notable anticipation. This does not establish that no such coverage exists.
+
+The publisher announcement and retail listings support publication details, but do not establish independent recognition. Retail sources located include:
+https://www.readings.com.au/product/9781918215533/the-black-dragon--miloud-hassene--2027--9781918215533
+https://www.brownsbfs.co.uk/Product/Hassene-Miloud/The-Black-Dragon/9781918215533
+https://www.worldofbooks.com/en-au/products/black-dragon-book-miloud-hassene-9781918215533
+
+Independent conference reporting concerns Hassene's related ideas rather than substantial coverage of the book:
+https://reinasia.com/soft-prices-hide-asias-black-dragon-risks-parima-singapore/
+https://www.commercialriskonline.com/parima-members-urged-to-tame-the-black-dragon/
+The Commercial Risk article is paywalled; its accessible excerpt does not establish book-focused coverage. Articles authored by Hassene are not independent evaluations of his book.
+
+Substantial independent book-focused coverage is still needed to support a standalone article. This research note is for editors and is not part of the rendered article.
+-->
+{{Draft article}}
+{{Italic title}}
+{{Infobox book
+| name = The Black Dragon: Leadership, Foresight and Power to Win in an Age of Permanent Disruption
+| author = Miloud Hassene
+| image =
+| caption = The Black Dragon: Leadership, Foresight and Power to Win in an Age of Permanent Disruption
+| language = English
+| subject = Leadership; strategic foresight; risk management
+| publisher = LID Publishing
+| pub_date = 2027 (announced)
+| isbn = 9781918215533
+}}
+
+'''''The Black Dragon: Leadership, Foresight and Power to Win in an Age of Permanent Disruption''''' is a forthcoming nonfiction book by Miloud Hassene, announced by LID Publishing for spring 2027. It examines leadership and organizational responses to overlapping disruptions.<ref name="lid">{{cite web |title=LID to Publish Game Changing Leadership Book for the Age of Permanent Disruption by Miloud Hassene |url=https://lidpublishing.com/2026/05/28/lid-to-publish-game-changing-leadership-book-for-the-age-of-permanent-disruption-by-miloud-hassen/ |website=LID Publishing |date=28 May 2026 |access-date=8 November 2026}}</ref>
+
+== Overview ==
+According to the publisher, the book argues that geopolitical fragmentation, technological change, regulatory pressures, social strain and supply-chain instability interact to create recurring disruption. It addresses how leaders can recognize these patterns and use strategic foresight to inform organizational decisions.<ref name="lid" />
+
+== Background and related concepts ==
+Hassene discussed the "black dragon" concept at the Pan-Asia Risk and Insurance Management Association's Singapore conference in October 2026. Reporting on the conference, ''(Re)in Asia'' described his use of the term for the convergence of geopolitical, technological, economic and ecological forces. Hassene contrasted it with rare, unforeseen "black swan" events.<ref name="reinasia">{{cite news |last=Ng |first=Ellis |title=Soft prices hide Asia's ‘black dragon’ risks: PARIMA Singapore |url=https://reinasia.com/soft-prices-hide-asias-black-dragon-risks-parima-singapore/ |work=(Re)in Asia |date=19 October 2026 |access-date=8 November 2026}}</ref>
+
+=== Geopolitical Sonar ===
+In the same discussion, Hassene advocated a boardroom approach called "geopolitical sonar". He described four stages: detecting relevant signals, interpreting patterns and assessing organizational exposure, deciding on responses, and acting before disruption occurs. He argued that risk managers should examine signals together and test scenarios involving converging risks when advising boards.<ref name="reinasia" />
+
+=== Adaptive resilience ===
+Hassene used the term "adaptive resilience" when discussing Samsung's response to threatened industrial action. In his conference account, the example illustrated how labour pressures, demand for artificial-intelligence chips and the risk of interrupted production could interact.<ref name="reinasia" />
+
+<!-- Conference reporting supports the background to the concept. It is not a review of the book and does not establish that every conference framework appears in the forthcoming text. -->
+
+== Publication ==
+LID Publishing announced its acquisition of the book on 28 May 2026, with publication planned for spring 2027.<ref name="lid" /> A prepublication paperback listing gives the ISBN as 9781918215533 and the extent as 256 pages.<ref name="imusic">{{cite web |title=The Black Dragon: Leadership, foresight and power to win in an age of permanent disruption |url=https://imusic.ca/books/9781918215533/miloud-hassene-2027-the-black-dragon-leadership-foresight-and-power-to-win-in-an-age-of-permanent-disruption-paperback-book |website=iMusic |access-date=8 November 2026}}</ref>
+
+== References ==
+{{reflist}}

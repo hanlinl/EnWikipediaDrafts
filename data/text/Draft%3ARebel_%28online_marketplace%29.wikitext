@@ -1,0 +1,70 @@
+{{AfC submission|d|ai|u=JSatREBEL|ns=118|decliner=Athanelar|declinets=20261116134735|ts=20261014011919}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to help find sources, check them, and format the wikitext. I reviewed the content for accuracy, and every claim is cited to the listed independent sources. I am a disclosed paid editor (see my user page)</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:JSatREBEL|JSatREBEL]] ([[User talk:JSatREBEL|talk]]) 01:19, 14 October 2026 (UTC)}}
+
+----
+
+{{Short description|American returns recommerce company}}
+{{Draft topics|business-and-economics}}
+{{AfC topic|org}}
+
+{{Distinguish|Rebel (company)}}
+{{Infobox company
+| name = Rebel
+| former_name = Rebelstork
+| type = [[Privately held company|Private]]
+| industry = [[Retail]]
+| founded = {{start date and age|2019}} in [[Toronto]], Ontario, Canada
+| founder = Emily Hosie
+| hq_location = [[Kannapolis, North Carolina]], U.S.<ref name="PR2025" />
+| key_people = Emily Hosie ([[Chief executive officer|CEO]])
+| area_served = United States
+| website = {{URL|fromrebel.com}}
+}}
+'''Rebel''' (stylized as '''REBEL'''; formerly '''Rebelstork''') is a [[recommerce]] company that resells returned, open-box and overstock consumer goods through an online marketplace. Founded in [[Toronto]] in 2019 as a resale marketplace for baby gear, the company rebranded in 2025 and expanded into home goods.<ref name="BK2020" /><ref name="MR2025" /> It is headquartered in [[Kannapolis, North Carolina]], where it also operates its processing warehouse.<ref name="PR2025" /><ref name="SP2025" />
+
+== History ==
+Rebelstork was founded in 2019 by Emily Hosie, who had previously worked in merchandising at [[TJX Companies]] and [[Saks Fifth Avenue]].<ref name="BK2020" /><ref name="RB2022" /> The company initially operated as a marketplace for overstock, open-box and used baby gear. It collected items from sellers, inspected and graded them at its Toronto facility, and priced them using an algorithm based on make, model, condition and market demand.<ref name="BK2020" /> It raised a CA$2 million seed round in 2020<ref name="BK2020" /> and a CA$5 million round in 2021 led by Haywood Securities.<ref name="BK2021" />
+
+The company launched in the United States in 2022, beginning with a pickup service in [[New York City]].<ref name="RB2022" /><ref name="MR2022" />
+
+In September 2024, Rebelstork raised US$18 million in a round led by [[Maveron]], with participation from Serena Ventures, Marcy Venture Partners and Golden Ventures. ''[[Fortune (magazine)|Fortune]]'' reported that the company then operated four warehouses in North America.<ref name="Fortune2024" />
+
+In early 2025, Rebelstork rebranded as Rebel and expanded beyond baby gear into home categories including kitchenware, furniture, bedding and décor.<ref name="MR2025" /><ref name="SP2025" /> That year it also expanded its operations in Kannapolis, where it had first leased space in late 2024, to occupy a full building at Lakeshore Corporate Park.<ref name="SP2025" /><ref name="IT2025" /> In November 2025, Rebel raised US$25 million in a round led by MarcyPen Capital Partners.<ref name="FC2025" />
+
+== Business model ==
+Rebel sources returned and excess inventory from retailers and brands and resells it online at discounted prices; the company has said items sell for up to 50 percent off retail.<ref name="Fortune2024" /><ref name="MR2025" /><ref name="SP2025" /> ''Fortune'' reported that the company shares a percentage of revenue with partner retailers and brands, which have included [[Target Corporation|Target]] and [[BabyBjörn]].<ref name="Fortune2024" /> In its 2025 sustainability report, Target stated that Rebel had resold 63 percent of Target's previously unsellable open-box baby gear by the end of 2024, about 15 months into the partnership, and had donated or recycled the remainder.<ref name="Target2025" /> Items are inspected and labeled by condition: "overstock" for returned items that were never opened, "open-box" for items that were opened but never used, and "quality used".<ref name="Fortune2024" />
+
+The company's baby catalog has included cribs, high chairs and strollers,<ref name="MR2022" /> with brands such as Uppababy, Diono and [[Britax]].<ref name="MR2025" /> Home categories added in 2025 include kitchenware, décor, bathroom and storage products from brands such as Caraway, [[OXO (kitchen utensils brand)|Oxo]] and [[Breville]].<ref name="MR2025" /> ''[[Fast Company]]'' reported in 2025 that the company used artificial intelligence to assess item condition and set prices, and that it processed more than 70,000 products per week.<ref name="FC2025" />
+
+== Recognition ==
+Rebel has been a certified [[B Corporation (certification)|B Corporation]] since 2021.<ref name="BLab" /><ref name="RTP2022" /> In 2026, ''Fast Company'' ranked the company seventh on its list of the most innovative companies in retail, citing its diversion of returned goods from landfills.<ref name="FC2026" />
+
+== See also ==
+* [[Reverse logistics]]
+* [[Circular economy]]
+
+== References ==
+{{reflist|refs=
+<ref name="BK2020">{{cite news |last=Kirkwood |first=Isabelle |title=Baby goods marketplace Rebelstork raises $2 million seed round |url=https://betakit.com/baby-goods-marketplace-rebelstork-raises-2-million-seed-round/ |work=BetaKit |date=September 18, 2020 |access-date=September 30, 2026}}</ref>
+<ref name="BK2021">{{cite news |last=Scott |first=Josh |title=Rebelstork raises $5 million Series A round to bring baby gear resale platform to new markets |url=https://betakit.com/rebelstork-raises-5-million-series-a-round-to-bring-baby-gear-resale-platform-to-new-markets/ |work=BetaKit |date=June 24, 2021 |access-date=September 30, 2026}}</ref>
+<ref name="RB2022">{{cite news |title=Rebelstork brings its baby-gear resale platform to the US |url=https://www.retailbrew.com/stories/2022/05/06/rebelstork-brings-its-baby-gear-resale-platform-to-the-us |work=Retail Brew |date=May 6, 2022 |access-date=September 30, 2026}}</ref>
+<ref name="RTP2022">{{cite news |last=Wassel |first=Bryan |title=How Rebelstork Laid the Blueprint for Responsible Resale in a New Space: Baby Gear |url=https://www.retailtouchpoints.com/features/how-rebelstork-laid-the-blueprint-for-responsible-resale-in-a-new-space-baby-gear/105604/ |work=Retail TouchPoints |date=May 2, 2022 |access-date=September 30, 2026}}</ref>
+<ref name="MR2022">{{cite news |last=Barkho |first=Gabriela |title=How Rebelstork is building a resale site for baby gear |url=https://www.modernretail.co/retailers/how-rebelstork-is-building-a-resale-site-for-baby-gear/ |work=Modern Retail |date=May 25, 2022 |access-date=September 30, 2026}}</ref>
+<ref name="Fortune2024">{{cite news |last=Del Rey |first=Jason |title=Online shopping startup Rebelstork raises $18 million from Maveron, Serena Williams to tackle online returns crisis |url=https://fortune.com/2024/09/19/rebelstork-startup-raises-18-million-funding-maveron-serena-williams-online-returns-crisis/ |work=Fortune |date=September 19, 2024 |access-date=September 30, 2026}}</ref>
+<ref name="MR2025">{{cite news |last=Daniels |first=Melissa |title=Rebelstork rebrands to Rebel as it expands into home and seeks a larger share of the resale pie |url=https://www.modernretail.co/operations/rebelstork-rebrands-to-rebel-as-it-expands-into-home-and-seeks-a-larger-share-of-the-resale-pie/ |work=Modern Retail |date=March 12, 2025 |access-date=September 30, 2026}}</ref>
+<ref name="IT2025">{{cite news |title=REBEL rebrands, expands in Kannapolis' Lakeshore Corporate Park |url=https://independenttribune.com/news/local/article_7e0c3b70-24b0-41be-b1b4-73aed11207e6.html |work=Independent Tribune |date=April 4, 2025 |access-date=September 30, 2026}}</ref>
+<ref name="SP2025">{{cite news |title=Rebrand fuels growth: REBEL scales up Kannapolis, RoCo operations |url=https://www.salisburypost.com/2025/04/06/rebrand-fuels-growth-rebel-scales-up-kannapolis-roco-operations/ |work=Salisbury Post |date=April 6, 2025 |access-date=September 30, 2026}}</ref>
+<ref name="FC2025">{{cite news |last=Gagne |first=Yasmin |title=Rebel closes $25M series B to fuel recommerce platform growth |url=https://www.fastcompany.com/91439235/rebel-recommerce-returned-products-for-sale |work=Fast Company |date=November 12, 2025 |access-date=September 30, 2026}}</ref>
+<ref name="BLab">{{cite web |title=REBEL |url=https://www.bcorporation.net/en-us/find-a-b-corp/company/rebel/ |website=B Corporation |publisher=B Lab |access-date=September 30, 2026}}</ref>
+<ref name="PR2025">{{cite press release |title=REBEL Announces $25 Million Series B Led by MarcyPen Capital Partners to Transform the $1 Trillion Returns Market |url=https://www.prnewswire.com/news-releases/rebel-announces-25-million-series-b-led-by-marcypen-capital-partners-to-transform-the-1-trillion-returns-market-302613293.html |publisher=REBEL |via=PR Newswire |location=Kannapolis, N.C. |date=November 12, 2025 |access-date=September 30, 2026}}</ref>
+<ref name="Target2025">{{cite report |title=2025 Sustainability and Governance Report |url=https://corporate.target.com/getmedia/391e0902-54da-4a88-9325-4fa0098c2665/2025-Sustainability-and-Governance-Report.pdf |publisher=[[Target Corporation]] |date=October 2025 |page=25 |access-date=September 30, 2026}}</ref>
+<ref name="FC2026">{{cite news |title=The most innovative companies in retail for 2026 |url=https://www.fastcompany.com/91492972/retail-most-innovative-companies-2026 |work=Fast Company |date=March 24, 2026 |access-date=September 30, 2026}}</ref>
+}}
+
+{{DEFAULTSORT:Rebel (online marketplace)}}
+[[:Category:Online retailers of the United States]]
+[[:Category:Online retailers of Canada]]
+[[:Category:Retail companies established in 2019]]
+[[:Category:Companies based in North Carolina]]
+[[:Category:B Lab-certified corporations]]

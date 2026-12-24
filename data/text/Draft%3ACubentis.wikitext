@@ -1,0 +1,81 @@
+{{AfC submission|d|ns|u=Tksen2002|ns=118|decliner=Balabush|declinets=20261111153923|ts=20261111153904}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://gemini.google.com/u/3/app/e1d5336e033daf05</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Tksen2002|Tksen2002]] ([[User talk:Tksen2002|talk]]) 15:39, 11 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Tksen2002|Tksen2002]] ([[User talk:Tksen2002|talk]]) 15:23, 11 November 2026 (UTC)}}
+
+----
+
+{{Short description|International corporate performance advisory, executive development self learning platform}}
+{{Draft topics|computing|technology}}
+{{AfC topic|product}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+{{Infobox company
+| name             = Cubentis
+| logo             = Cubentis_Emblem.svg
+| motto            = "Innovation • Growth • Excellence"
+| type             = Division / Brand
+| industry         = Corporate Performance Advisory<br />Executive Development<br />Management Consulting
+| founder          = [[Sen Kuriakose]]
+| area_served      = Worldwide
+| key_people       = Sen Kuriakose (Lead Corporate Architect & Lead Advisor)
+| parent           = R Cubo Innovation LTD
+| location_country = United Kingdom
+| location_city    = London, England
+| services         = Executive performance advisory<br />Corporate team training<br />Online educational modules<br />Consultant software licensing
+| website          = {{URL|cubentis.co.uk}}
+}}
+
+'''Cubentis''' is an international corporate advisory, executive development, and business software platform operated by parent entity '''[[R Cubo Innovation LTD]]''', a private limited company registered in England and Wales, United Kingdom[cite: 1, 4, 6]. Founded and led by Lead Corporate Architect Sen Kuriakose, the organisation provides leadership training frameworks, corporate resilience modules, and digital consulting tools for corporate management, executive teams, and independent business advisors globally.
+
+The platform delivers services through three primary structures: structured corporate executive programs, single-day corporate team workshops, and direct-to-consumer digital learning modules.
+
+== Operations and Business Model ==
+
+Cubentis operates both as a direct service provider to enterprise clients and as a business-to-business (B2B) software and intellectual property licensor. 
+
+=== Enterprise Delivery ===
+The organisation delivers corporate advisory and training services to management teams and boards[cite: 1, 4, 6]. Client engagements utilise proprietary diagnostic instruments to evaluate executive stress metrics, operational pipeline management, and decision-making structures under high-stress conditions.
+
+=== Consultant Licensing ===
+The company offers a white-label software-as-a-service (SaaS) licensing framework for independent management consultants, trainers, and executive coaches. 
+* ''' Software Infrastructure:''' Licensees are provided access to hosted client management portals, CRM pipeline configurations, diagnostic lead-generation software, and standardised course materials.
+* ''' Revenue Structure:''' Client billing is processed via integrated payment rails (such as Stripe Connect), with platform terms defining fixed percentage revenue allocations between the host organisation and licensed consultants upon deal completion.
+
+== Curriculum and Service Lines ==
+
+Cubentis divides its operational offerings into three distinct categories:
+
+=== 1. Executive Resilience Framework ===
+A sequential five-level training curriculum designed for senior management and C-Suite executives:
+* '''Level 1 (Resilience Fundamentals & Stress Neurobiology):''' Covers the neurological aspects of stress responses and decision-making frameworks.
+* '''Level 2 (Data-Driven Leadership & CRM Integration):''' Focuses on key performance indicator (KPI) tracking and operational pipeline management.
+* '''Level 3 (Decision-Making Under Pressure):''' Examines evaluation protocols designed to isolate operational variables during high-stakes strategic changes.
+* '''Level 4 (Sustainable Performance Protocols):''' Addresses biological capacity management, workload scheduling, and executive energy audits.
+* '''Level 5 (Strategic Integration & Blueprinting):''' Details long-term organizational governance frameworks and multi-year resilience roadmaps.
+
+=== 2. Standalone Corporate Team Workshops ===
+The company offers eight single-day operational workshops designed for cross-functional management and enterprise teams, covering sales enablement, team dynamics, customer service, communication, change management, coaching, conflict resolution, and manager onboarding.
+
+=== 3. Everyday Life Suite ===
+A consumer-facing digital learning platform consisting of self-paced educational modules[cite: 2, 16]. The curriculum adapts organisational performance management concepts into individual modules addressing stress reduction, work-life management, personal boundary setting, and energy recovery.
+
+== Infrastructure and Compliance ==
+
+Cubentis relies on single-page web architecture for client interaction, diagnostic processing, and procurement estimation.
+* ''' Data Privacy & Security:''' Operating under UK General Data Protection Regulation (UK GDPR) frameworks, the platform employs SSL/TLS encryption and client-side digital rights management (DRM) mechanisms to safeguard proprietary course content and client diagnostic data.
+* ''' Taxation and Billing:''' Global transactions utilise automated compliance modules configured to manage cross-border Value Added Tax (VAT) requirements, including the EU B2B Reverse Charge mechanism.
+
+== See also ==
+* [[Executive coaching]]
+* [[Management consulting]]
+* [[Stress management]]
+* [[Software as a service]]
+
+== References ==
+<references />

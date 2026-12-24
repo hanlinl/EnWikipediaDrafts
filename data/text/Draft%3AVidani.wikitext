@@ -1,0 +1,149 @@
+{{AfC submission|d|ai|u=Shunyacore|ns=118|decliner=EaglesFan37|declinets=20261024185623|ts=20261024182145}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used the Google's Gemini AI to deeply research demographic, geographic, and historical information about Vidani village in Maharashtra. The AI compiled the research, generated the initial prose, and formatted the draft into standard Wikitext, including the infobox and citation templates. I then manually reviewed the text, transferred it to the Wikipedia editor, and finalized the formatting for submission.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Shunyacore|Shunyacore]] ([[User talk:Shunyacore|talk]]) 18:21, 24 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Shunyacore|Shunyacore]] ([[User talk:Shunyacore|talk]]) 18:18, 24 October 2026 (UTC)}}
+
+----
+
+{{Short description|Village in Satara, Maharashtra}}
+{{Draft topics|south-asia}}
+{{AfC topic|geo}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox settlement
+| name = Vidani
+| native_name = विडणी
+| native_name_lang = mr
+| pushpin_map = India Maharashtra
+| map_caption = Location within Maharashtra
+| coordinates = {{coord|17.9954|N|74.4994|E|display=inline,title}}
+| subdivision_type = Country
+| subdivision_name = India
+| subdivision_type1 = State
+| subdivision_name1 = Maharashtra
+| subdivision_type2 = Division
+| subdivision_name2 = Pune
+| subdivision_type3 = District
+| subdivision_name3 = Satara
+| subdivision_type4 = Taluka
+| subdivision_name4 = Phaltan
+| area_total_km2 = 21.87
+| elevation_m = 550
+| population_total = 10439
+| population_as_of = 2011
+| population_density_km2 = auto
+| postal_code_type = PIN
+| postal_code = 415523
+| area_code_type = Telephone code
+| area_code = +91 2166
+| registration_plate = MH-11
+}}
+
+'''Vidani''' (Marathi: विडणी) is a prominent and heavily populated village located in the [[Phaltan]] taluka of [[Satara district]] in the Indian state of [[Maharashtra]]. Situated in the agrarian heartland of the [[Deccan Plateau]], the village is renowned for its intensive [[sugarcane]] cultivation, its historical ties to the Maratha Empire, and the ancient Uttareshwar Temple. It also serves as a critical rural hub for agricultural research, acting as an implementation site for institutions like the [[Nimbkar Agricultural Research Institute]] (NARI).<ref name="census2011">{{cite web |title=Census of India 2011: Data from the 2011 Census, including cities, villages and towns |url=https://censusindia.gov.in/ |website=Census of India |publisher=Government of India, Ministry of Home Affairs |access-date=24 October 2026}}</ref>
+
+== History ==
+
+The history of Vidani is deeply intertwined with the broader history of the Phaltan region, which was a prominent Maratha princely state ruled by the Nimbalkar dynasty prior to Indian independence. Historical records from the Satara District Gazetteer suggest that Vidani, alongside neighboring agrarian settlements, served as an important revenue-generating village for the Phaltan state due to its proximity to the fertile Nira River basin.<ref name="gazetteer">{{cite book |title=Satara District Gazetteer |publisher=Gazetteers Department, Government of Maharashtra |year=1999 |chapter=History of Phaltan State}}</ref>
+
+The village's most significant historical monument is the Uttareshwar Temple, believed to date back several centuries. Local lore and architectural evidence suggest the temple faced vandalism in the 17th century by the Bijapur general [[Afzal Khan (general)|Afzal Khan]] during his military campaign against [[Shivaji Maharaj]].<ref name="gazetteer"/>
+
+== Geography and Climate ==
+
+Vidani is geographically positioned at {{coord|17.9954|N|74.4994|E}}, sitting at an average elevation of 550 meters (1,800 feet) above sea level. It is located 72 kilometers northeast of the [[Satara]] district headquarters, 11 kilometers east of Phaltan city, and approximately 242 kilometers southeast of the state capital, [[Mumbai]].
+
+The village spans a total geographical area of 2,186.6 hectares (21.87 sq km). Rather than a single densely packed core, the settlement is distributed among a primary center and several decentralized hamlets (locally referred to as ''wadis'' or ''vastis''), including Mazeri, and Pawarwadi.<ref name="census2011"/>
+
+=== Climate ===
+
+Vidani experiences a hot semi-arid climate. The region falls squarely within the rain-shadow zone of the [[Western Ghats]], making it relatively dry for most of the year. 
+
+* '''Summer (March to May):''' Extremely hot and dry, with daytime temperatures frequently exceeding 38°C (100°F). 
+
+* '''Monsoon (June to October):''' Characterized by erratic and generally low rainfall, averaging between 400 mm to 500 mm annually. Due to the scant rainfall, the village relies entirely on canal irrigation.<ref>{{cite web |title=Climate and Rainfall Data for Satara District |url=https://imdpune.gov.in/ |website=India Meteorological Department, Pune |access-date=24 October 2026}}</ref>
+
+* '''Winter (November to February):''' Mild and pleasant, with nighttime temperatures dropping to around 12°C to 15°C.
+
+== Demographics ==
+
+As per the 2011 [[Census of India]], Vidani has a total population of 10,439 individuals, spread across 2,080 households. It is one of the most heavily populated rural centers in the Phaltan subdivision.
+
+* '''Gender:''' The population consists of 5,398 males and 5,041 females, yielding a sex ratio of 934 females for every 1,000 males, which is roughly on par with the regional average.<ref name="census2011"/>
+
+* '''Children:''' The population of children aged 0-6 years is 1,124, making up 10.77% of the total population. The child sex ratio stands at 855.
+
+* '''Literacy:''' The overall literacy rate in Vidani is an impressive 80.44%, which is higher than the national average. Male literacy is 86.08%, while female literacy is 74.43%.
+
+* '''Social Stratification:''' Scheduled Castes (SC) constitute 13.84% of the population, while Scheduled Tribes (ST) account for 0.34%.
+
+== Economy and Agriculture ==
+
+The economy of Vidani is heavily reliant on agriculture and allied agro-industries.
+
+=== Cash Crops and Irrigation ===
+
+[[Sugarcane]] (''Saccharum officinarum'') is the dominant cash crop. Despite being in a drought-prone region, sugarcane cultivation thrives here due to a robust network of artificial irrigation supplied by the Neera Right Bank Canal, which draws water from the Veer Dam.<ref>{{cite report |title=Irrigation and Water Management in the Nira Basin |publisher=Water Resources Department, Maharashtra |date=2023}}</ref> The harvested sugarcane primarily supplies the cooperative and private sugar mills in the taluka, notably the Shriram Sahakari Sakhar Karkhana and New Phaltan Sugar Works.
+
+Other secondary crops include [[sorghum]] (jowar), [[pearl millet]] (bajra), onions, maize, and wheat.
+
+=== Dairy and Allied Sectors ===
+
+Dairy farming is a critical supplementary source of income. Almost every farming household maintains livestock, and the village features several milk collection centers that supply major state cooperatives like Govind Milk and Milk Products, headquartered in Phaltan.
+
+Vidani also serves as an important field-testing ground for the [[Nimbkar Agricultural Research Institute]] (NARI). NARI's interventions in the village include the introduction of high-yield sweet sorghum varieties and the distribution of the "Nari Suvarna" sheep breed, which has significantly improved the economic resilience of marginal farmers.
+
+== Civic Administration and Utilities ==
+
+Vidani is governed by a [[Gram panchayat]] (village council) under the [[Panchayati raj (India)|Panchayati Raj]] system. The village is divided into multiple wards, each electing a Gram Panchayat member. The Sarpanch serves as the head of the village administration.
+
+* '''E-Governance:''' Vidani has digitized many of its administrative functions. Residents can access land records (7/12 extracts), pay property taxes, and obtain domicile certificates through the state's online Maha-e-Seva Kendras.
+
+* '''Healthcare:''' The village is served by a Primary Health Centre (PHC) and several private dispensaries. Severe medical cases are referred to the sub-district hospital in Phaltan.
+
+* '''Water Supply:''' The village is currently being upgraded under the central government's [[Jal Jeevan Mission]], ensuring piped drinking water connections to every household.<ref>{{cite web |title=Jal Jeevan Mission Dashboard - Satara District |url=https://ejalshakti.gov.in/jjmreport/ |website=Ministry of Jal Shakti |access-date=24 October 2026}}</ref>
+
+== Education ==
+
+Educational facilities in Vidani are well-developed for a rural setting. The primary education sector is managed by the Satara [[Zilla Parishad]], which runs multiple Marathi-medium primary schools distributed across the main village and its ''wadis''.
+
+For secondary and higher secondary education, the Uttareshwar High School serves local students, eliminating the need to travel to Phaltan city for basic schooling. For higher education (undergraduate and technical degrees), students primarily commute to Phaltan or Baramati.
+
+== Culture and Society ==
+
+=== Uttareshwar Temple ===
+
+The cultural epicenter of the village is the ancient Uttareshwar Temple, dedicated to Lord [[Shiva]]. The temple features elements of traditional ''Hemadpanti'' dry-stone masonry. It is considered a ''Jagrut Devasthan'' (an awakened, active shrine) by the locals. The temple complex undergoes a massive transformation during the annual [[Maha Shivaratri]] festival, drawing devotees from across the district.
+
+=== Warkari Tradition ===
+
+Vidani is deeply embedded in the [[Warkari]] tradition of Maharashtra. The village sits close to the ''Palkhi Marg'', the designated route for the annual procession of Sant [[Dnyaneshwar]]'s palanquin traveling from [[Alandi]] to [[Pandharpur]]. During the monsoon months, the villagers of Vidani mobilize collectively to offer ''Annadaan'' (free food), medical aid, and shelter to the thousands of traveling pilgrims (''warkaris'').<ref>{{cite news |title=Warkaris receive warm welcome in Phaltan villages |newspaper=The Times of India |date=July 2024}}</ref>
+
+Other major festivals celebrated with fervor include [[Ganesh Chaturthi]], [[Diwali]], and the local village ''Yatra'' (fair) held in honor of the village deity, featuring traditional wrestling matches (Kusti) and folk performances.
+
+== Transport ==
+
+Vidani is well-connected to nearby urban centers via road networks. 
+
+* '''Road:''' State transport ([[MSRTC]]) buses regularly ply between Phaltan and Vidani. The expansion of [[National Highway 160 (India)|National Highway 160]] nearby has improved overall connectivity to major cities like [[Pune]] (110 km) and [[Solapur]] (175 km).
+
+* '''Rail:''' The nearest railway station is the Phaltan Railway Station (Station Code: PLLD), which operates on the local Lonand-Phaltan line. The nearest major railway junction with nationwide connectivity is Pune Junction.
+
+* '''Air:''' The closest domestic and international airport is [[Pune Airport]] (PNQ), located approximately 115 kilometers away.
+
+== See Also ==
+
+* [[Phaltan]]
+
+* [[Satara district]]
+
+* [[Nimbkar Agricultural Research Institute]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+
+[[:Category:Villages in Satara district]]
+
+[[:Category:Phaltan]]
+
+[[:Category:Sugarcane in India]]

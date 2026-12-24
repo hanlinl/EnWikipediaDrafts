@@ -1,0 +1,44 @@
+{{AI-generated|date=November 2026}}
+{{AfC submission|d|nn|u=MofizKhan|ns=118|decliner=Sulfurboy|declinets=20261125210135|ts=20261126024904}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>An AI assistant helped to enter the provided wikitext in the browser and complete the submission steps.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:MofizKhan|MofizKhan]] ([[User talk:MofizKhan|talk]]) 20:54, 25 November 2026 (UTC)}}
+
+----
+
+{{Short description|Android personal finance app}}
+{{Draft topics|internet-culture|software|video-games|business-and-economics|technology}}
+{{AfC topic|product}}
+
+{{Infobox software
+| name = BeHisabi: Expense Tracker
+| logo = BeHisabi app icon 02.svg
+| logo size = 120
+| developer = Neon Bhoot
+| released = {{Start date and age|2026|9|23}}
+| latest release version = 1.0.7
+| operating system = [[Android (operating system)|Android]]
+| platform = Android
+| genre = [[Personal finance]]
+| license = Proprietary
+| website = {{URL|https://takbirhimu.me/behisabi}}
+}}
+
+'''BeHisabi: Expense Tracker''' is an Android personal finance application developed by Neon Bhoot, a solo software studio founded by Takbir A. Himu. It was released on Google Play on 23 September 2026.<ref name="play">{{cite web |title=BeHisabi: Expense Tracker |url=https://play.google.com/store/apps/details?id=com.neonbhoot.behisabi |website=Google Play |publisher=Neon Bhoot |access-date=26 November 2026}}</ref> The app records daily income and expenses and tracks balances across cash, bank, card and mobile money wallets.<ref name="official">{{cite web |title=BeHisabi: Expense Tracker |url=https://takbirhimu.me/behisabi |website=Takbir A. Himu |access-date=26 November 2026}}</ref>
+
+== Features ==
+BeHisabi stores the daily ledger on the phone and supports daily tracking without an internet connection. Cloud backup is optional. A sentence based entry feature uses Gemini to parse a short expense note into amount, category, wallet and description; that feature requires internet access.<ref name="official" />
+
+The app includes separate wallets, shop due tracking, loan tracking with partial payments, DPS installment tracking, savings goals, monthly budgets and category budgets. It can export statements to PDF and Excel, and it includes a biometric lock for the ledger on the phone.<ref name="official" />
+
+== Listings ==
+BeHisabi has listings on LaunchBuff, NxGn Tools and Nicheloom.<ref>{{cite web |title=BeHisabi |url=https://launchbuff.com/products/behisabi-w7kz8o |website=LaunchBuff |access-date=26 November 2026}}</ref><ref>{{cite web |title=BeHisabi |url=https://www.nxgntools.com/tools/behisabi |website=NxGn Tools |access-date=26 November 2026}}</ref><ref>{{cite web |title=BeHisabi |url=https://www.nicheloom.com/launches/53005/ |website=Nicheloom |access-date=26 November 2026}}</ref>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://takbirhimu.me/behisabi}}
+* [https://play.google.com/store/apps/details?id=com.neonbhoot.behisabi BeHisabi on Google Play]
+
+[[:Category:Android software]]
+[[:Category:Personal finance software]]

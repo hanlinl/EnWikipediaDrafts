@@ -1,0 +1,43 @@
+{{AfC submission|d|ai|u=Ruzgarid|ns=118|decliner=Gurkubondinn|declinets=20261014115613|ts=20261013033446}} <!-- Do not remove this line! -->
+{{AfC submission|d|nn|u=Ruzgarid|ns=118|decliner=Sulfurboy|declinets=20261013023313|ts=20261012222120}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used gemini for the texts.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Ruzgarid|Ruzgarid]] ([[User talk:Ruzgarid|talk]]) 22:21, 12 October 2026 (UTC)}}
+
+{{Infobox military conflict
+| conflict          = Battle of Samarra (978)
+| partof            = Buyid–Hamdanid Wars
+| date              = Spring 978 AD
+| place             = Near [[Samarra]], [[Iraq]]
+| result            = Decisive Buyid victory
+* Buyids capture Mosul and conquer the Jazira region.
+* Abu Taghlib was defeated and fled the battlefield.
+* Izz al-Dawla captured and executed
+| combatant1        = [[Buyid dynasty|Buyid Empire]]
+| combatant2        = [[Hamdanid dynasty|Hamdanids of Mosul]]<br>Rebel forces of Izz al-Dawla
+| commander1        = [[Adud al-Dawla]]
+| commander2        = [[Abu Taghlib]]<br>[[Izz al-Dawla]]{{executed}}
+| strength1         = Unknown
+| strength2         = Unknown
+| casualties1       = Unknown
+| casualties2       = Heavy
+| location          = 
+}}
+
+The '''Battle of Samarra''' was a major military engagement fought in the spring of 978 AD near [[Samarra]], Iraq, between the forces of the [[Buyid dynasty]], led by [[Adud al-Dawla]], and a coalition formed by the [[Hamdanid dynasty|Hamdanids of Mosul]] under [[Abu Taghlib]] and the deposed Buyid ruler [[Izz al-Dawla]].<ref name="Bosworth269">Bosworth, C. E. (1975). "Iran under the Būyids". In Frye, R. N. (ed.). ''The Cambridge History of Iran, Volume 4: From the Arab Invasion to the Saljuqs''. Cambridge: Cambridge University Press. p. 269. ISBN 0-521-20093-8.</ref><ref name="Kennedy2004">Kennedy, Hugh (2004). ''The Prophet and the Age of the Caliphates: The Islamic Near East from the 6th to the 11th Century'' (Second ed.). Harlow: Longman. pp. 221–223. ISBN 978-0-582-40525-7.</ref> The battle resulted in a decisive victory for Adud al-Dawla, leading to the capture and execution of Izz al-Dawla, the flight of Abu Taghlib, and the ultimate Buyid annexation of Northern Mesopotamia (the [[Jazira]]).<ref name="Bosworth269"/><ref name="Eclipse">Amedroz, Henry F.; Margoliouth, David S., eds. (1921). ''The Eclipse of the Abbasid Caliphate. Original Chronicles of the Fourth Islamic Century''. Vol. V. Oxford: Basil Blackwell. pp. 412–415.</ref>
+
+== Background ==
+In November 977, [[Izz al-Dawla]] was ousted from Baghdad by his ambitious cousin, the Buyid ruler [[Adud al-Dawla]].<ref name="Kennedy2004"/> Seeking to regain his throne and halt Buyid territorial expansion into upper Mesopotamia, Izz al-Dawla allied himself with [[Abu Taghlib]], the Hamdanid ruler of Mosul.<ref name="Bosworth269"/> Adud al-Dawla subsequently launched a full-scale military campaign against the allied forces in early 978 to secure his hegemony over Iraq and Syria.<ref name="Kennedy2004"/><ref name="Eclipse"/>
+
+== Battle ==
+In the spring of 978, the armies met in a pitched battle near the historic city of [[Samarra]].<ref name="Bosworth269"/> Adud al-Dawla scored an overwhelming tactical victory over the combined Hamdanid and rebel armies.<ref name="Kennedy2004"/> During the collapse of the allied lines, Izz al-Dawla was captured on the battlefield and subsequently executed on the orders of Adud al-Dawla.<ref name="Bosworth269"/><ref name="Eclipse"/> Defeated and stripped of his primary fighting force, Abu Taghlib fled the field toward northern strongholds.<ref name="Bosworth269"/>
+
+== Aftermath ==
+Following his decisive triumph at Samarra, Adud al-Dawla marched north and captured [[Mosul]] in June 978, effectively dismantling Hamdanid power in the region and incorporating the entire [[Jazira]] into the Buyid realm.<ref name="Bosworth269"/><ref name="Kennedy2004"/> Abu Taghlib retreated through Nisibis and Mayyafariqin toward Syria, where he was eventually drawn into local political conflict and executed in Ramla in August 979.<ref name="Bosworth269"/><ref name="Eclipse"/> The victory marked the peak of Buyid political and military unification under Adud al-Dawla.<ref name="Kennedy2004"/>
+
+== References ==
+{{reflist}}
+
+== Sources ==
+* {{cite book |last=Bosworth |first=C. E. |editor-last=Frye |editor-first=R. N. |title=The Cambridge History of Iran, Volume 4: From the Arab Invasion to the Saljuqs |year=1975 |publisher=Cambridge University Press |location=Cambridge |isbn=0-521-20093-8 |pages=269}}
+* {{cite book |last=Kennedy |first=Hugh |title=The Prophet and the Age of the Caliphates: The Islamic Near East from the 6th to the 11th Century |edition=2nd |year=2004 |publisher=Longman |location=Harlow |isbn=978-0-582-40525-7}}
+* {{cite book |editor-last=Amedroz |editor-first=Henry F. |editor2-last=Margoliouth |editor2-first=D. S. |title=The Eclipse of the Abbasid Caliphate. Original Chronicles of the Fourth Islamic Century |volume=V |year=1921 |publisher=Basil Blackwell |location=Oxford}}

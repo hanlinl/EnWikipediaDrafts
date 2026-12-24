@@ -1,0 +1,134 @@
+{{AfC submission|d|ai|u=FERNANDORODRIGUEZSIERRA|ns=118|decliner=Sulfurboy|declinets=20261014143340|ts=20261014142627}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://chatgpt.com/c/6acf8bf0-1fe0-83e9-8f4c-b4b152712d88</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:FERNANDORODRIGUEZSIERRA|FERNANDORODRIGUEZSIERRA]] ([[User talk:FERNANDORODRIGUEZSIERRA|talk]]) 14:26, 14 October 2026 (UTC)}}
+
+----
+
+{{Short description|The number 1003}}
+{{Draft topics|mathematics}}
+{{AfC topic|stem}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+'''1003''' is a natural number following 1002 and preceding 1004. It is an odd composite number and a semiprime.'''1003''' is also a natural number following 1002 and preceding 1004. It is an odd composite number, a semiprime, a deficient number, and a happy number.
+
+== Mathematics ==
+The prime factorization of 1003 is
+
+[
+
+1003 = 17 \times 59.
+
+]
+
+Both 17 and 59 are prime numbers. In particular, 59 is the 17th prime number, making 1003 the product of the prime number 17 and the 17th prime.<ref>{{Cite web |title=ChatGPT |url=https://chatgpt.com/ |access-date=2026-10-14 |website=ChatGPT |language=en-US}}</ref>
+
+The positive divisors of 1003 are 1, 17, 59, and 1003. Their sum is 1080.
+
+Other properties include:
+
+* '''Parity:''' Odd
+* '''Number of digits:''' 4
+* '''Sum of digits:''' 4
+* '''Binary representation:''' 1111101011
+* '''Octal representation:''' 1753
+* '''Hexadecimal representation:''' 3EB
+* '''Roman numeral:''' MIII
+* '''Euler's totient function:''' (\varphi(1003)=928)
+
+== Computer science ==
+The integer 1003 can be represented in several numeral systems used in computing. In binary (base 2), it is represented as 1111101011, while its hexadecimal (base 16) representation is 3EB.
+
+These representations express the same integer using different bases. Binary notation uses the digits 0 and 1, whereas hexadecimal notation uses sixteen symbols, conventionally 0–9 and A–F. Hexadecimal is commonly used in computing because each hexadecimal digit corresponds to four binary digits.
+
+== Physics and measurement ==
+The number 1003 can be used as a numerical value in physical measurements. Its physical meaning depends on the unit and the quantity being measured. For example, 1003 metres represents a length, while 1003 seconds represents a duration.<ref>{{Cite web |title=ChatGPT |url=https://chatgpt.com/ |access-date=2026-10-14 |website=ChatGPT |language=en-US}}</ref>
+
+In scientific calculations, numerical values are interpreted together with their units. The number alone does not identify a particular physical quantity or imply a special physical property.
+
+=== Properties in number theory ===
+The number 1003 is a square-free integer because no square of a prime number divides it. Its prime factorization contains two distinct primes, 17 and 59, each appearing once.
+
+It is also a semiprime whose two prime factors are both congruent to 5 modulo 6:
+
+[
+
+17\equiv59\equiv5\pmod6.
+
+]
+
+Consequently, their product satisfies
+
+[
+
+1003\equiv1\pmod6.
+
+]
+
+The number 1003 appears in the On-Line Encyclopedia of Integer Sequences (OEIS) as a member of a sequence of semiprimes whose prime factors are both of the form (6n-1). <nowiki><Cite refs={["turn922249search9"]}/></nowiki>
+
+=== Decimal representation and divisibility ===
+In decimal notation, 1003 has four digits. Its digit sum is 4, so it is not divisible by 3 or 9. Its final digit is 3, so it is not divisible by 2 or 5.
+
+Its scientific notation is
+
+[
+
+1.003\times10^3.
+
+]
+
+The number immediately before it is 1002, and the number immediately after it is 1004.
+
+=== Happy number ===
+1003 is a happy number in base ten. A happy number is a positive integer that eventually reaches 1 when repeatedly replaced by the sum of the squares of its decimal digits.
+
+For 1003, the sequence begins
+
+[
+
+1003\rightarrow10\rightarrow1.
+
+]
+
+Therefore, 1003 is a happy number.
+
+== Numeral systems ==
+The number 1003 can be represented in several numeral systems:
+{| class="wikitable"
+!Numeral system
+!Representation
+|-
+|Binary (base 2)
+|1111101011
+|-
+|Ternary (base 3)
+|1101011
+|-
+|Quaternary (base 4)
+|33223
+|-
+|Quinary (base 5)
+|13003
+|-
+|Octal (base 8)
+|1753
+|-
+|Duodecimal (base 12)
+|6B7
+|-
+|Hexadecimal (base 16)
+|3EB
+|-
+|Roman numerals
+|MIII
+|}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+
+== References to develop ==
+
+* [[1000 (number)|1000 (number) — English Wikipedia]] — identifies the special prime-number property of 1003.  Wikipedia
+* Number Empire: 1003 — provides a range of mathematical calculations and representations.  Number Empire
+* Math.tools: 1003 — lists its numeral-system representations and other properties.  Math Tools

@@ -1,0 +1,101 @@
+{{AfC submission|d|ai|u=0komma6395781575|ns=118|decliner=Jishara|declinets=20261205050017|ts=20261010130905}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Thank you for the disclosure, we appreciate it. Unfortunately, we don't allow anything that's written by AI. Please rewrite in your own words. [[User:Jishara|Jishara (please ping upon response)]] ([[User talk:Jishara|talk]]) 05:00, 5 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiI used Claude (Anthropic) to help prepare this draft. The chat transcript is
+not shared here; a description of how it was used follows.
+
+The model was asked to research the subject's academic profile from publicly
+available sources (university pages, the HU Berlin research information
+system, VBIO/FDdB announcements, publisher pages, Google Scholar) and to draft
+the article wikitext, including the citation templates, infobox, categories
+and the English adaptation of an existing German Wikipedia article on the
+same subject.
+
+I checked every factual statement and every cited source myself, corrected
+details the model had wrong or could not verify (for example the year of the
+state examination), and supplied two of the reference URLs. Statements the
+model could not source — a possible habilitation, the end date of her
+assistantship in Münster — were left out rather than guessed. Citation
+metrics were deliberately not included.
+
+I have a personal connection to the subject and have disclosed this with
+{{Connected contributor}} on the talk page.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:0komma6395781575|0komma6395781575]] ([[User talk:0komma6395781575|talk]]) 13:09, 10 October 2026 (UTC)}}
+
+----
+{{Short description|German biology education researcher}}
+{{Draft topics|women|western-europe|stem}}
+{{AfC topic|blp}}
+
+{{Use dmy dates|date=October 2026}}
+{{Infobox academic
+| name              = Annette Upmeier zu Belzen
+| image             = Annette Upmeier zu Belzen.jpg
+| caption           = Upmeier zu Belzen in 2020
+| birth_date        = 1966
+| birth_place       = [[Bielefeld]], West Germany
+| education         = [[University of Münster]]
+| thesis_title      = Der Zusammenhang zwischen Biologieunterricht und biologieorientiertem Interesse in einer 6. Klasse eines Gymnasiums
+| thesis_year       = 1997
+| discipline        = [[Science education]]
+| sub_discipline    = Biology education
+| institutions      = [[Humboldt University of Berlin]]
+| main_interests    = Modeling competence, scientific inquiry
+}}
+ 
+'''Annette Upmeier zu Belzen''' (born 1966) is a German biology education researcher. She has been professor of biology education and teaching and learning research at the [[Humboldt University of Berlin]] since 2005. She served for six years as editor-in-chief of the ''Zeitschrift für Didaktik der Naturwissenschaften''.<ref name="VBIO2022">{{cite web |url=https://www.vbio.de/aktuelles/details/wieder-in-praesenz-erfolgreiche-tagung-der-fachsektion-didaktik-der-biologie-im-vbio |title=»Herausforderung Zukunft«: Erfolgreiche Tagung der Fachsektion Didaktik der Biologie im VBIO |publisher=Verband Biologie, Biowissenschaften und Biomedizin in Deutschland |language=de |date=26 September 2023 |access-date=10 October 2026}}</ref> Her research concerns the modeling and assessment of competences in scientific inquiry, in particular modeling competence. In 2025 she received the honorary prize of the biology education section of the German Life Sciences Association (VBIO).<ref name="FDdB2025" />
+ 
+== Education and career ==
+ 
+Upmeier zu Belzen was born in [[Bielefeld]] in 1966. She trained as an industrial clerk and spent a year abroad in France and Spain before beginning teacher training for primary education with a focus on science and social studies.<ref name="PeterLang">{{cite web |url=https://www.peterlang.com/document/1085565 |title=Der Zusammenhang zwischen Biologieunterricht und biologieorientiertem Interesse in einer 6. Klasse eines Gymnasiums |publisher=Peter Lang |language=de |access-date=10 October 2026}}</ref> She studied biology, education and psychology at the [[University of Münster]], passing the state examination in 1992. She remained at Münster as a research assistant and received her doctorate (Dr. paed.) from the university's institute of biology education in 1997.<ref name="CV">{{cite web |url=https://www.biologie.hu-berlin.de/de/gruppenseiten/fachdidaktik/mitarbeiter-innen/dokumente-fotos/cv-short-auzb-2.pdf |title=CV short AUzB |publisher=Humboldt University of Berlin |format=PDF |language=en |access-date=10 October 2026}}</ref> In 2005 she completed a Master of Arts in school management at the [[University of Kaiserslautern]].<ref name="CV" /> In the same year she was appointed professor of biology education and teaching and learning research at the Humboldt University of Berlin, where she heads the biology education group at the Institute of Biology.<ref name="CV" /><ref name="IfB" />
+
+== Research ==
+ 
+In 2010 she and [[Dirk Krüger (biology educator)|Dirk Krüger]] published a model of modeling competence. It distinguishes between models used as a medium and models used as a method.<ref name="ZfDN2010">{{cite journal |last1=Upmeier zu Belzen |first1=Annette |last2=Krüger |first2=Dirk |title=Modellkompetenz im Biologieunterricht |journal=Zeitschrift für Didaktik der Naturwissenschaften |volume=16 |year=2010 |pages=41–57 |language=de}}</ref> In 2019 she co-edited, with Krüger and [[Jan van Driel]], the volume ''Towards a Competence-Based View on Models and Modeling in Science Education''.<ref name="Springer2019">{{cite book |editor1-last=Upmeier zu Belzen |editor1-first=Annette |editor2-last=Krüger |editor2-first=Dirk |editor3-last=van Driel |editor3-first=Jan |title=Towards a Competence-Based View on Models and Modeling in Science Education |series=Models and Modeling in Science Education |volume=12 |publisher=Springer |location=Cham |year=2019 |isbn=978-3-030-30254-2 |doi=10.1007/978-3-030-30255-9}}</ref> In 2021 the two authors extended the model to account for the role of [[abductive reasoning]] in modeling.<ref name="ZfDN2021">{{cite journal |last1=Krüger |first1=Dirk |last2=Upmeier zu Belzen |first2=Annette |title=Kompetenzmodell der Modellierkompetenz – Die Rolle abduktiven Schließens beim Modellieren |journal=Zeitschrift für Didaktik der Naturwissenschaften |volume=27 |issue=1 |year=2021 |pages=127–137 |language=de |doi=10.1007/s40573-021-00129-y}}</ref>
+ 
+Her methods include test development and psychometric validation. She has used eye tracking to study how learners read representations in biology, and intervention studies to test teaching approaches.<ref name="Wiho">{{cite web |url=https://www.wihoforschung.de/wihoforschung/shareddocs/personen/de/projektleiter/prof-dr-annette-upmeier-zu-belzen-040.html |title=Prof. Dr. Annette Upmeier zu Belzen |work=wihoforschung.de |language=de |access-date=10 October 2026}}</ref> She led the research project ''Entwicklung von Modellkompetenz im Biologieunterricht'' ("Development of modeling competence in biology teaching"), funded by the [[Federal Ministry of Education and Research (Germany)|Federal Ministry of Education and Research]], and from 2023 to 2025 the project ''Digitalisierungsbezogene und digital gestützte Professionalisierung von MIN-Lehrkräften'' on the professional development of science teachers.<ref name="FIS">{{cite web |url=https://fis.hu-berlin.de/converis/portal/detail/Person/400062117?lang=de_DE |title=Prof. Dr. Annette Upmeier zu Belzen – Projekte |work=Research information system of the Humboldt University of Berlin |language=de |access-date=10 October 2026}}</ref> She also led subprojects of the collaborative research programs Ko-WADiS (2011–2015) and ValiDiS (2016–2019) on student teachers' understanding of scientific methods in biology, chemistry and physics.<ref name="FIS" />
+ 
+She has also worked on science communication and citizen science in schools, and on argumentation about socio-scientific issues.<ref name="IfB">{{cite web |url=https://www.biologie.hu-berlin.de/de/focal-points-ifb/biology-education |title=Biology Education |publisher=Humboldt University of Berlin, Institute of Biology |access-date=10 October 2026}}</ref> Before her appointment in Berlin she worked on students' interest in and attitudes towards science teaching.<ref name="CV" />
+
+== Professional activities ==
+ 
+Upmeier zu Belzen was editor-in-chief of the ''Zeitschrift für Didaktik der Naturwissenschaften'' for six years and serves on its editorial board.<ref name="VBIO2022" />
+
+At the Humboldt University she was a member of the founding board of the Professional School of Education and a founding member of the Humboldt-ProMINT-Kolleg, acting as its co-speaker from 2013 to 2017. She also led the interdisciplinary doctoral program ProMINTion on measurement processes and data handling, funded under the German [[German Universities Excellence Initiative|Excellence Initiative]].<ref name="FDdB2025">{{cite web |url=https://www.vbio.de/aktuelles/details/vbio/ehrenpreis-2025-der-fachsektion-didaktik-der-biologie-fddb-im-vbio-fuer-prof-dr-annette-upmeier-zu-belzen |title=Ehrenpreis 2025 der Fachsektion Didaktik der Biologie (FDdB) im VBIO für Prof. Dr. Annette Upmeier zu Belzen |publisher=Verband Biologie, Biowissenschaften und Biomedizin in Deutschland |language=de |date=2 October 2025 |access-date=10 October 2026}}</ref> From 2014 to 2018 she directed the Interdisciplinary Centre for Educational Research at the Humboldt University.<ref name="CV" />
+ 
+With Dirk Krüger she directed the spring school of the VBIO's biology education section (FDdB) for five years. She mentored postdoctoral researchers preparing grant applications to the [[German Research Foundation]] in the early-career academy run jointly by the [[Leibniz Institute for Science and Mathematics Education at Kiel University|Leibniz Institute for Science and Mathematics Education]] and the FDdB.<ref name="FDdB2025" /> For the {{ill|Institute for Educational Quality Improvement|de|Institut zur Qualitätsentwicklung im Bildungswesen}} she worked as a subject expert for biology on the evaluation of the national educational standards in science for lower secondary education (2009–2011) and on the standards for the general higher education entrance qualification (2017–2021).<ref name="CV" />
+
+For the [[OECD]] she contributed, as a member of the peripheral Science Expert Group, to the science framework of [[Programme for International Student Assessment|PISA]] 2025.<ref name="OECD2026">{{cite book |author=OECD |title=PISA 2025 Assessment and Analytical Framework |series=PISA |publisher=OECD Publishing |location=Paris |date=May 2026 |page=213 |doi=10.1787/86c36975-en |url=https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/05/pisa-2025-assessment-and-analytical-framework_3abce6d6/86c36975-en.pdf |format=PDF}}</ref>
+
+She is a member of the biology education section of the VBIO, the Arbeitsgruppe für Empirische Pädagogische Forschung (AEPF), the European Science Education Research Association (ESERA) and the [[National Association for Research in Science Teaching|NARST]].<ref name="CV" /><ref name="Wiho" />
+
+== Awards ==
+
+In 2025 she received the honorary prize of the VBIO's biology education section (FDdB). The jury cited her work on the model of modeling competence and on how modeling processes can be measured and taught. It also cited her support for early-career researchers.<ref name="FDdB2025" /><ref name="HU2025">{{cite web |url=https://www.hu-berlin.de/universitaet/aktuelles/details/ehrenpreis-fur-prof-dr-annette-upmeier-zu-belzen |title=Ehrenpreis für Prof. Dr. Annette Upmeier zu Belzen |publisher=Humboldt University of Berlin |language=de |access-date=10 October 2026}}</ref>
+
+== Selected publications ==
+ 
+* {{cite journal |last1=Upmeier zu Belzen |first1=Annette |last2=Krüger |first2=Dirk |title=Modellkompetenz im Biologieunterricht |journal=Zeitschrift für Didaktik der Naturwissenschaften |volume=16 |year=2010 |pages=41–57 |language=de}}
+* {{cite journal |last1=Krell |first1=Moritz |last2=Upmeier zu Belzen |first2=Annette |last3=Krüger |first3=Dirk |title=Students' Levels of Understanding Models and Modelling in Biology: Global or Aspect-Dependent? |journal=Research in Science Education |volume=44 |issue=1 |year=2014 |pages=109–132 |doi=10.1007/s11165-013-9365-y}}
+* {{cite book |editor1-last=Upmeier zu Belzen |editor1-first=Annette |editor2-last=Krüger |editor2-first=Dirk |editor3-last=van Driel |editor3-first=Jan |title=Towards a Competence-Based View on Models and Modeling in Science Education |series=Models and Modeling in Science Education |volume=12 |publisher=Springer |location=Cham |year=2019 |isbn=978-3-030-30254-2 |doi=10.1007/978-3-030-30255-9}}
+* {{cite journal |last1=Krüger |first1=Dirk |last2=Upmeier zu Belzen |first2=Annette |title=Kompetenzmodell der Modellierkompetenz – Die Rolle abduktiven Schließens beim Modellieren |journal=Zeitschrift für Didaktik der Naturwissenschaften |volume=27 |issue=1 |year=2021 |pages=127–137 |language=de |doi=10.1007/s40573-021-00129-y}}
+* {{cite book |last=Upmeier zu Belzen |first=Annette |title=Der Zusammenhang zwischen Biologieunterricht und biologieorientiertem Interesse in einer 6. Klasse eines Gymnasiums: Unterrichtsbeobachtung, Schüler- und Lehrerbefragung |publisher=Peter Lang |location=Frankfurt am Main |year=1998 |isbn=978-3-631-32497-4 |language=de}}
+
+== References ==
+ 
+{{Reflist}}
+ 
+== External links ==
+ 
+* [https://www.biologie.hu-berlin.de/de/gruppenseiten/fachdidaktik Biology education group] at the Humboldt University of Berlin
+* [https://www.biologie.hu-berlin.de/de/gruppenseiten/fachdidaktik/mitarbeiter-innen/auzb.html Annette Upmeier zu Belzen] at the Humboldt University of Berlin
+ 
+{{Authority control}}
+ 
+{{DEFAULTSORT:Upmeier zu Belzen, Annette}}
+[[:Category:1966 births]]
+[[:Category:Living people]]
+[[:Category:People from Bielefeld]]
+[[:Category:University of Münster alumni]]
+[[:Category:Academic staff of the Humboldt University of Berlin]]
+[[:Category:German women academics]]

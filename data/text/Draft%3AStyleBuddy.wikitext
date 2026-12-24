@@ -1,0 +1,45 @@
+{{AfC submission|d|nn|u=Sanjayp2023|ns=118|decliner=DoubleGrazing|declinets=20261013153457|ts=20261013151808}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help locate and evaluate sources, understand Wikipedia's conflict-of-interest and sourcing requirements, and prepare neutral draft wikitext. I reviewed the draft and its citations before submission.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Sanjayp2023|Sanjayp2023]] ([[User talk:Sanjayp2023|talk]]) 15:18, 13 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Sanjayp2023|Sanjayp2023]] ([[User talk:Sanjayp2023|talk]]) 15:05, 13 October 2026 (UTC)}}
+
+----
+
+{{Short description|Indian fashion technology platform}}
+{{Draft topics|internet-culture|business-and-economics|stem}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''StyleBuddy''' is an Indian fashion technology platform that provides personal styling services and artificial intelligence tools for fashion discovery and electronic commerce. Its services include consultations with human stylists, outfit recommendations, virtual try-on tools and conversational shopping software for fashion retailers.<ref name="IFAB">{{cite web |title=StyleBuddy’s Innovative Platform: Strengthening Brand Connections, Driving Sales |url=https://infashionbusiness.com/home/news_details/5025/11 |website=InFashionBusiness |access-date=13 October 2026}}</ref><ref name="Stellagent">{{cite web |last=Suzuki |first=Akihiro |title=StyleBuddy Pitches an Agentic Storefront for Fashion Brands: Three Pillars of AI Styling and Try-On, Checked Against Public Data |url=https://stellagent.ai/insights/stylebuddy-agentic-storefront-fashion |website=Stellagent |date=15 September 2026 |access-date=13 October 2026}}</ref>
+
+==History==
+StyleBuddy initially operated as a personal-styling platform, connecting customers with stylists for services including wardrobe consultations, personal shopping and advice for particular occasions.<ref name="IFAB" /> It subsequently expanded into technology-assisted styling and fashion-commerce services.<ref name="DFU">{{cite web |title=StyleBuddy expands AI commerce infrastructure for global fashion retailers |url=https://dfupublications.com/index.php/categories/fashions/fashion/stylebuddy-expands-ai-commerce-infrastructure-for-global-fashion-retailers |website=DFU Publications |date=2026 |access-date=13 October 2026}}</ref>
+
+In 2026, the company promoted an expanded business-to-business platform comprising a product-discovery marketplace, an artificial-intelligence shopping assistant for retailers' websites, and virtual try-on software.<ref name="Stellagent" /><ref name="DFU" /> Stellagent, in an analysis of the offering, reported that the virtual try-on application had been listed on the Shopify App Store since December 2025. The publication also noted that several adoption and performance figures publicised by the company had not been independently verified.<ref name="Stellagent" />
+
+==Products and services==
+StyleBuddy offers virtual and in-person personal-styling consultations, wardrobe reviews and shopping assistance. The platform combines advice from human stylists with automated recommendations based on information supplied by users.<ref name="IFAB" />
+
+For fashion retailers, StyleBuddy markets virtual try-on software and a conversational shopping system that recommends products from a retailer's catalogue. The virtual try-on feature allows a shopper to upload a photograph and generate a visualisation of selected clothing.<ref name="Stellagent" /><ref name="DFU" /> Its consumer application also provides outfit suggestions and access to fashion products.<ref>{{cite web |title=StyleBuddy - Fashion & Style |url=https://play.google.com/store/apps/details?id=com.stylenow.app |website=Google Play |publisher=Google |access-date=13 October 2026}}</ref>
+
+==Coverage and analysis==
+InFashionBusiness published an interview about StyleBuddy's development from personal styling into a hybrid service combining human advice and automated recommendations.<ref name="IFAB" /> In 2026, fashion-industry publication DFU Publications covered the company's expansion into fashion-commerce infrastructure.<ref name="DFU" />
+
+Stellagent later examined the company's products and public claims against information from its product pages, app listings and third-party industry sources. Its analysis distinguished StyleBuddy's on-site shopping assistant from similarly named external shopping-agent systems and identified a lack of independent verification for some company-reported metrics.<ref name="Stellagent" />
+
+==See also==
+* [[Virtual dressing room]]
+* [[Recommender system]]
+
+==References==
+{{Reflist}}
+
+<!--
+COI/AfC drafting note:
+The draft was prepared for submission through Articles for Creation because a contributor has disclosed a founder relationship with StyleBuddy. It should not be moved directly into article space by a connected contributor.
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

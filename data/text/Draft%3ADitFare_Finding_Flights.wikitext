@@ -1,0 +1,59 @@
+{{AfC submission|d|n|u=Dariwal|ns=118|decliner=Anachronist|declinets=20261123192258|reason2=e|reject=yes|ts=20261123185339}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Dariwal|ns=118|decliner=Spiderone|declinets=20261123185234|small=yes|ts=20261123184113}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Resubmission without addressing the concerns of the prior reviewer suggests that the topic is not notable, and its only purpose is for publicity, which is contrary to the purpose of Wikipedia. ~[[User:Anachronist|Anachronist]] (who / me) <small>([[User talk:Anachronist|talk]])</small> 19:22, 23 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://gemini.google.com/app/04be39bc0a42276a</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Dariwal|Dariwal]] ([[User talk:Dariwal|talk]]) 18:53, 23 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://gemini.google.com/app/04be39bc0a42276a</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Dariwal|Dariwal]] ([[User talk:Dariwal|talk]]) 18:41, 23 November 2026 (UTC)}}
+
+----
+
+{{Short description|Travel fare aggregator and metasearch engine}}
+{{Draft topics|business-and-economics|transportation|technology}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name             = DitFare
+| logo             = 
+| type             = Private
+| industry         = [[Travel technology]]
+| founded          = {{Start date|2026}}
+| headquarters     = [[Pakistan]]
+| area_served      = Worldwide (140+ countries)
+| key_people       = 
+| services         = [[Metasearch engine]], [[Travel website]] (Flight and hotel price comparison)
+| parent           = 
+| website          = {{URL|https://ditfare.com}}
+}}
+
+'''DitFare''' is an online travel [[metasearch engine]] and [[fare aggregator]] that enables users to search and compare prices for commercial airline tickets and hotel accommodations across global carriers and online travel agencies.<ref name="DitFareHome">{{cite web |title=DitFare – Compare Cheap Flights & Airline Tickets |url=https://ditfare.com/ |website=DitFare |access-date=23 November 2026}}</ref>
+
+== Overview ==
+DitFare operates as a travel price comparison platform rather than a direct ticket vendor or traditional [[online travel agency]] (OTA).<ref name="DitFareAbout">{{cite web |title=About Us – DitFare |url=https://ditfare.com/about-us/ |website=DitFare |access-date=23 November 2026}}</ref> The platform indexes airfares from more than 700 commercial airlines—including both full-service carriers and [[low-cost carrier]]s—as well as over 100,000 hotel properties across more than 140 countries.<ref name="DitFareHome" /><ref name="DitFareAbout" />
+
+When a user selects a flight or accommodation option, DitFare redirects them directly to the respective airline, hotel, or accredited travel partner's website to complete the reservation.<ref name="DitFareAbout" />
+
+== Business model ==
+DitFare does not charge booking fees or add service markups to the fares displayed on its platform.<ref name="DitFareAbout" /> Instead, it generates revenue through [[affiliate marketing]] and referral partnerships, receiving a commission from partner airlines, hotels, or travel agencies when a user completes a booking after being referred from the site.<ref name="DitFareAbout" />
+
+== Features ==
+* '''Flight and hotel metasearch:''' Aggregates real-time pricing data from commercial airline feeds, [[global distribution system]]s (GDS), and partner reservation networks.<ref name="DitFareAbout" />
+* '''Flexible date radar:''' Provides fare calendars to help travelers identify lower-priced departure dates across monthly schedules.<ref name="DitFareHome" />
+* '''Fare transparency filters:''' Allows users to compare fare tiers (such as Basic Economy versus Standard Economy) alongside baggage allowances and seat selection terms.<ref name="DitFareHome" />
+
+== See also ==
+* [[Skyscanner]]
+* [[Google Flights]]
+* [[Kayak (company)|Kayak]]
+* [[Momondo]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://ditfare.com/}}
+
+[[:Category:Travel websites]]
+[[:Category:Metasearch engines]]
+[[:Category:Travel technology]]

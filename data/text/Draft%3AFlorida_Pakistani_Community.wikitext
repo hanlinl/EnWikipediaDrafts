@@ -1,0 +1,53 @@
+{{AfC submission|d|ai|u=FierceSnowLeopard|ns=118|decliner=ChrysGalley|declinets=20261124062831|reason2=corp|ts=20261124035222}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=This is clearly AI assisted and that is not allowed under [[WP:NOLLM]]. In addition see [[WP:CLUB]] - there are specific requirements for organisations in terms of demonstrating notability, and just being a locally focused group makes it unlikely to qualify. In addition the sourcing, with two exceptions, is primary. The two exceptions are not covering the requirements of [[WP:CLUB]] so this is not meeting the guideline as things stand. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 06:28, 24 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>created with help of Google Gemini</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:FierceSnowLeopard|FierceSnowLeopard]] ([[User talk:FierceSnowLeopard|talk]]) 03:52, 24 November 2026 (UTC)}}
+
+----
+
+{{Short description|501(c)(3) Pakistani American cultural and community nonprofit organization in Florida}}
+{{Draft topics|north-america}}
+{{AfC topic|org}}
+
+{{Infobox organization
+| name                     = Florida Pakistani Community Inc.
+| formation                = 2025
+| abbreviation             = FPC
+| type                     = [[501(c)(3)]] [[nonprofit organization]]
+| registration_id          = EIN 33-4951887
+| headquarters             = [[Lithia, Florida|Lithia]], [[Florida]], U.S.
+| region_served            = [[Florida]]
+| key_people               = Rani Baloch (President)<br />Ann Javed (Vice President)
+| website                  = {{URL|https://floridapakistanicommunity.org/}}
+| purpose                  = Cultural preservation, education, youth engagement, and community service
+}}
+'''Florida Pakistani Community Inc.''' ('''FPC''') is a [[501(c)(3)]] [[nonprofit organization]] based in [[Lithia, Florida]], serving [[Pakistani Americans]] across the state of [[Florida]].<ref name="candid">{{cite web |title=Florida Pakistani Community Inc. (EIN 33-4951887) |url=https://www.candid.org/ |access-date=November 23, 2026 |website=Candid / GuideStar}}</ref><ref name="fpc-about">{{cite web |title=About Us |url=https://floridapakistanicommunity.org/about.html |access-date=November 23, 2026 |website=Florida Pakistani Community}}</ref> The organization organizes cultural heritage festivals, educational outreach sessions, youth initiatives, and charitable community programs.<ref name="fox13-lokvirsa">{{cite news |date=November 23, 2025 |title=Florida Pakistani Community celebrates Lok Virsa on USF campus |url=https://www.fox13news.com/news/florida-pakistani-community-celebrates-lok-virsa-usf-campus |access-date=November 23, 2026 |work=[[WTVT|FOX 13 Tampa Bay]]}}</ref>
+
+== History and overview ==
+Florida Pakistani Community Inc. was incorporated as a Florida nonprofit public charity in Lithia, Hillsborough County, Florida.<ref name="fpc-about" /><ref name="candid" /> Its stated focus areas include Pakistani cultural heritage, community engagement, youth mentorship, civic service, and partnerships with local student and community organizations across Florida.<ref name="fpc-about" /><!-- ADD INDEPENDENT NEWS/PRESS CITATIONS HERE ONCE AVAILABLE (Wikipedia WP:NORG typically requires 3+ independent, reliable secondary news sources before submitting Draft for AfC review) -->
+
+== Programs and cultural events ==
+
+=== Lok Virsa ===
+On November 22, 2025, FPC hosted its inaugural ''Lok Virsa'' cultural festival on the [[University of South Florida]] (USF) Tampa campus.<ref name="fox13-lokvirsa" /><ref name="fpc-events">{{cite web |title=Events |url=https://floridapakistanicommunity.org/events.html |access-date=November 23, 2026 |website=Florida Pakistani Community}}</ref> As reported by [[WTVT|FOX 13 Tampa Bay]], the festival featured Pakistani food, music, arts, and live cultural performances, and organizers highlighted cultural exchange and community solidarity following an earlier bias incident involving Muslim students on campus.<ref name="fox13-lokvirsa" />
+
+=== Community, youth, and charitable initiatives ===
+In addition to ''Lok Virsa'', FPC organizes seasonal and educational programs across Florida, including:<ref name="fpc-events" />
+
+* '''Basant Mela''': A spring kite-flying and family cultural gathering.<ref name="fpc-events" />
+* '''Student and youth outreach''': College guidance Q&A sessions and collaborations with university Pakistani Students Associations (PSAs), including student events with PSA chapters in Florida.<ref name="fpc-events" />
+* '''Charitable outreach and community gatherings''': Fundraising events supporting relief organizations (such as a July 2026 benefit event for Pakistan Children Relief) as well as community picnics.<ref name="fpc-events" />
+* '''Pakistani Business Directory''': A free, community-maintained statewide directory of Pakistani-owned businesses and services across Florida.<ref name="fpc-directory">{{cite web |title=Pakistani Business Directory |url=https://floridapakistanicommunity.org/businesses.html |access-date=November 23, 2026 |website=Florida Pakistani Community}}</ref><!-- ADD ADDITIONAL INDEPENDENT MEDIA COVERAGE OF EVENTS, PUBLIC STATEMENTS, OR CIVIC RECOGNITIONS HERE -->
+
+== Governance ==
+FPC is governed by an unpaid volunteer Board of Directors supported by community members, volunteers, and sponsors.<ref name="fpc-about" /> Leadership listed for the 2025–2027 board term includes President Rani Baloch and Vice President Ann Javed.<ref name="fpc-team">{{cite web |title=Meet Our Team |url=https://floridapakistanicommunity.org/team.html |access-date=November 23, 2026 |website=Florida Pakistani Community}}</ref>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+
+* {{Official website|https://floridapakistanicommunity.org/}}<!-- Categories disabled while in Draft space per WP:DRAFTNOCAT; remove leading colons upon publication -->
+
+[[:Category:Pakistani-American organizations]] [[:Category:Non-profit organizations based in Florida]] [[:Category:Cultural organizations based in Florida]] [[:Category:Organizations established in 2025]]

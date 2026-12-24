@@ -1,0 +1,67 @@
+{{AfC submission|d|adv|u=MilkshakeSherv|ns=118|decliner=MidnightMayhem|declinets=20261208055039|ts=20261030004437}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used AI tools to help research and find archived sources</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:MilkshakeSherv|MilkshakeSherv]] ([[User talk:MilkshakeSherv|talk]]) 00:44, 30 October 2026 (UTC)}}
+
+----
+{{Short description|Website builder app for iOS and Android}}
+{{Draft topics|internet-culture|software|technology}}
+{{AfC topic|other}}
+
+{{Use dmy dates|date=October 2026}}
+{{Use Australian English|date=October 2026}}
+{{Infobox software
+| name = Milkshake
+| author = [[Cyan Ta'eed]]<ref name="bandt" />
+| developer = Envato (2019–2022); Codelbee Pty Ltd (since 8 November 2022)<ref name="newchapter" />
+| released = {{start date and age|2019|07|30|df=yes}}
+| operating system = [[iOS]],<ref name="appstore" /> [[Android (operating system)|Android]]<ref name="googleplay" />
+| genre = [[Website builder]]
+| license = [[Proprietary software|Proprietary]]
+| website = {{URL|https://milkshake.app}}
+}}
+
+'''Milkshake''' is a [[website builder]] app for [[iOS]] and [[Android (operating system)|Android]] that lets people make and publish a website from a phone. It was launched in 2019 by [[Cyan Ta'eed]] and Collis Ta'eed, the co-founders of the Australian company Envato.<ref name="bandt" /><ref name="campaignbrief" /> Since November 2022 it has been owned and run by Codelbee, a company formed by members of the original Milkshake team.<ref name="newchapter" />
+
+== History ==
+Cyan Ta'eed said she came up with the idea while working with Instagram influencers through her chocolate company, Hey Tiger. She saw them as entrepreneurs who were "being underestimated".<ref name="smartcompany" /> She said she wanted to help people, mainly women, build personal brands and businesses from their Instagram audience by making the most of the single link allowed in an Instagram bio.<ref name="bandt" />
+
+Milkshake was announced on 9 April 2019, alongside "School of Instagram", a series of lessons from Instagram creators for people on the app's waiting list.<ref name="australian" /><ref name="bandt" /> The iOS app entered early access in June 2019, when ''Creative Bloq'' described it as "a lightweight mobile website builder".<ref name="creativebloq" />
+
+After five weeks of early access, the iOS app launched globally on 30 July 2019, with an initial focus on Australian users. It was featured in the US App Store's "Apps We Love Right Now" list.<ref name="campaignbrief" /> The Android version followed on 19 November 2019.<ref name="androidpolice" />
+
+In 2020 Milkshake was named an Honoree in the General Apps – Productivity category of the [[Webby Award]]s.<ref name="webby" />
+
+On 8 November 2022 Envato said that, after a strategic review, the app was no longer core to its business and that it had passed Milkshake to a small team of long-time Milkshake staff, who would run it as an independent company. Envato said the app had been downloaded close to four million times by then.<ref name="newchapter" />
+
+== Features ==
+A Milkshake site is made of "Cards", pages that visitors swipe between rather than follow as linked pages, so the site feels native inside Instagram's in-app browser.<ref name="androidpolice" /><ref name="campaignbrief" /> Users pick a Card, add content, choose a design ("Look"), and publish with one tap. Sites are hosted on the msha.ke domain.<ref name="androidpolice" />
+
+Milkshake is free to use, with paid subscription tiers that add features such as a contact form, a longer analytics history and a custom domain. Users on every plan, including the free one, can sell digital files through [[Stripe, Inc.|Stripe]].<ref name="pricing" />
+
+== Reception ==
+Reviewing the Android launch in 2019, ''Android Police'' described a Milkshake site as "the website equivalent of a vertical video", and noted it lacked plugins and image galleries at the time.<ref name="androidpolice" /> In a 2021 guide, ''[[Tom's Guide]]'' wrote that "for Instagram-first businesses, website builders don't come much better than Milkshake", while noting that it lacked the features of full website builders: users could not edit code and were limited to the app's fonts, layouts and functions.<ref name="tomsguide" /> In a 2022 roundup of [[Linktree]] alternatives, ''[[Wired (magazine)|Wired]]'' recommended Milkshake for making a simple landing page on a phone, saying it offered enough customisation to make a page unique without the choices feeling overwhelming.<ref name="wired" />
+
+== See also ==
+* [[Linktree]]
+
+== References ==
+{{reflist|refs=
+<ref name="bandt">{{cite web |title=Envato Co-Founder Creates New 'Instawebsite' App For Instagram Influencers |url=https://www.bandt.com.au/envato-co-founder-creates-new-instawebsite-app-instagram-influencers/ |url-status=live |archive-url=https://web.archive.org/web/20191115110755/https://www.bandt.com.au/envato-co-founder-creates-new-instawebsite-app-instagram-influencers/ |archive-date=15 November 2019 |website=B&T |date=10 April 2019 |access-date=27 October 2026}}</ref>
+<ref name="campaignbrief">{{cite web |title=Envato founders launch free Milkshake app for Instagrammers to make instant websites |url=https://campaignbrief.com/envato-founders-launch-free-milkshake-app-for-instagrammers-to-make-instant-websites/ |url-status=live |archive-url=https://web.archive.org/web/20190730041528/https://campaignbrief.com/envato-founders-launch-free-milkshake-app-for-instagrammers-to-make-instant-websites/ |archive-date=30 July 2019 |website=Campaign Brief |date=30 July 2019 |access-date=27 October 2026}}</ref>
+<ref name="creativebloq">{{cite web |last=McCauley |first=Jim |title=Milkshake brings all the Instagram boys to your yard |url=https://www.creativebloq.com/news/instagram-milkshake |url-status=live |archive-url=https://web.archive.org/web/20190611194224/https://www.creativebloq.com/news/instagram-milkshake |archive-date=11 June 2019 |website=Creative Bloq |date=12 June 2019 |access-date=27 October 2026}}</ref>
+<ref name="webby">{{cite web |title=Milkshake — Website Builder |url=https://winners.webbyawards.com/2020/apps-and-software/general-mobile-ott-apps/work-productivity/128172/milkshake--website-builder |website=The Webby Awards |year=2020 |access-date=28 October 2026}}</ref>
+<ref name="australian">{{cite news |title=Milkshake being served up to women in business |url=https://www.theaustralian.com.au/business/technology/milkshake-served-up-to-women/news-story/ab1ceb12aa097abf59838bf837e08010 |work=[[The Australian]] |date=9 April 2019 |url-access=subscription |access-date=28 October 2026}}</ref>
+<ref name="smartcompany">{{cite news |last=Palmer-Derrien |first=Stephanie |title=Envato's Cyan Ta'eed launches new venture Milkshake |url=https://www.smartcompany.com.au/startupsmart/envato-cyan-taeed-milkshake/ |url-status=live |archive-url=https://web.archive.org/web/20250125164321/https://www.smartcompany.com.au/startupsmart/envato-cyan-taeed-milkshake/ |archive-date=25 January 2025 |work=SmartCompany |date=10 April 2019 |access-date=28 October 2026}}</ref>
+<ref name="wired">{{cite magazine |last=Rogers |first=Reece |title=7 Linktree Alternatives for Your 'Link in Bio' |url=https://www.wired.com/story/link-in-bio-linktree-alternatives/ |url-status=live |archive-url=https://web.archive.org/web/20220406121011/https://www.wired.com/story/link-in-bio-linktree-alternatives/ |archive-date=6 April 2022 |magazine=[[Wired (magazine)|Wired]] |date=6 April 2022 |access-date=28 October 2026}}</ref>
+<ref name="newchapter">{{cite web |last=Scott |first=David |title=A New Chapter For Milkshake |url=https://www.envato.com/blog/a-new-chapter-for-milkshake/ |publisher=Envato |date=8 November 2022 |url-status=dead |archive-url=https://web.archive.org/web/20230930171340/https://www.envato.com/blog/a-new-chapter-for-milkshake/ |archive-date=30 September 2023 |access-date=29 October 2026}}</ref>
+<ref name="pricing">{{cite web |title=Pricing: Free, Lite, Pro and Pro+ Plans |url=https://milkshake.app/pricing/ |publisher=Codelbee |access-date=29 October 2026}}</ref>
+<ref name="appstore">{{cite web |title=Milkshake — Website Builder |url=https://apps.apple.com/app/id1452719910 |website=[[App Store (Apple)|App Store]] |publisher=Codelbee |access-date=29 October 2026}}</ref>
+<ref name="googleplay">{{cite web |title=Milkshake — Website Builder |url=https://play.google.com/store/apps/details?id=milkshake.website.builder |website=[[Google Play]] |publisher=Codelbee |access-date=29 October 2026}}</ref>
+<ref name="tomsguide">{{cite web |last=Trailor |first=Nikki |title=Milkshake website builder: How to use this new service |url=https://www.tomsguide.com/how-to/milkshake-website-builder-how-to-use-this-new-service |url-status=live |archive-url=https://web.archive.org/web/20210626235509/https://www.tomsguide.com/how-to/milkshake-website-builder-how-to-use-this-new-service |archive-date=26 June 2021 |website=Tom's Guide |date=25 June 2021 |access-date=28 October 2026}}</ref>
+<ref name="androidpolice">{{cite web |last=Koegel |first=Mark |title=Envato releases Milkshake, an app to make vertical websites |url=https://www.androidpolice.com/2019/11/19/envato-releases-milkshake-an-app-to-make-vertical-websites/ |url-status=live |archive-url=https://web.archive.org/web/20191120012111/https://www.androidpolice.com/2019/11/19/envato-releases-milkshake-an-app-to-make-vertical-websites/ |archive-date=20 November 2019 |website=Android Police |date=19 November 2019 |access-date=27 October 2026}}</ref>
+}}
+
+[[:Category:Web development software]]
+[[:Category:IOS software]]
+[[:Category:Android (operating system) software]]
+[[:Category:2019 software]]

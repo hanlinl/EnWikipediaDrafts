@@ -1,0 +1,83 @@
+{{AfC submission|d|ai|u=Rainbow428|ns=118|decliner=Sulfurboy|declinets=20261028011817|ts=20261028005304}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used google Gemini. I asked for the "background of the song bang bang joe cuba".</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Rainbow428|Rainbow428]] ([[User talk:Rainbow428|talk]]) 00:53, 28 October 2026 (UTC)}}
+
+----
+
+{{Draft topics|music}}
+{{AfC topic|media}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox song
+| name          = Bang! Bang!
+| cover         = 
+| alt           = 
+| type          = single
+
+| artist        = [[Joe Cuba|Joe Cuba Sextet]]
+| album         = Wanted Dead or Alive
+| released      = 1966
+
+| recorded      = 1966
+| studio        = 
+| genre         = [[Boogaloo]]
+| length        = 4:07
+| B-side        = "Push Push Push"
+
+| label         = [[Tico Records|Tico]]
+| writer        = {{hlist|[[Joe Cuba]]|[[Jimmy Sabater]]}}
+| producer      = Pancho Cristal
+| prev_title    = 
+| prev_year     = 
+| next_title    = [[El Pito (I'll Never Go Back to Georgia)]]
+| next_year     = 1966
+}}
+'''Bang! Bang!''' is a song by [[Joe Cuba|Joe Cuba Sextet]] released in 1966 for their studio album ''Wanted Dead or Alive''. Written by bandleader Joe Cuba and vocalist [[Jimmy Sabater]], the song is widely considered the first major crossover hit of the [[Boogaloo|Latin boogaloo]] genre, blending traditional Afro-Cuban rhythms with American [[Rhythm and blues|R&B]] elements. The single became a commercial breakthrough, crossing over into mainstream American radio and peaking at number 63 on the ''Billboard'' Hot 100 chart.
+
+== Background and composition ==
+In 1966, during a live performance at the Palm Gardens Ballroom in New York City, the Joe Cuba Sextet struggled to connect with a predominantly African-American audience while playing traditional [[mambo (music)|mambos]] and [[cha-cha-cha (music)|cha-cha-chas]]. During an intermission, vocalist and ''timbalero'' [[Jimmy Sabater]] suggested shifting toward a heavier R&B backbeat to bridge the cultural gap.<ref name="BoogalooHistory">{{cite book |last=Flores |first=Juan |title=From Bomba to Hip-Hop: Puerto Rican Culture and Latino Identity |publisher=Columbia University Press |year=2000 |pages=75–78 |isbn=978-0231110778}}</ref>
+
+Sabater instructed pianist Nick Jiménez to loop a basic rhythmic figure (''[[tumbao]]''), prompting an immediate positive reaction from the crowd, who began dancing. The band began shouting spontaneous English catchphrases and Spanish slang over the heavy groove. The audience joined in via [[call and response (music)|call-and-response]], chanting back the nonsense phrase "Beep beep... hah... beep beep!"<ref name="BoogalooHistory"/> 
+
+The song's lyrics explicitly highlight its multicultural Nuyorican roots, contrasting African-American [[soul food]] staples with traditional Puerto Rican cuisine in the lines:
+<blockquote>''"Cornbread, hog maw, and chitterlings"''<br>''"Cuchifrito and lechón"''</blockquote>
+
+To capture the electric energy of the live breakthrough for the studio recording on [[Tico Records]], an overhead boom-operated microphone was utilized to cultivate a organic "live" sound.<ref name="FaniaHistory">{{cite web |title=Joe Cuba – El Alcalde Del Barrio |url=https://fania.com/record/joe-cuba-el-alcalde-del-barrio/ |website=[[Fania Records]] |date=February 15, 2009 |access-date=October 27, 2026}}</ref> Over the explicit objections of producer Pancho Cristal, the band integrated eight-year-olds Hector Rivera Jr. (son of composer Hector Rivera) and Nicky Jiménez Jr. (son of pianist Nick Jiménez) into the backing studio chorus to inject a distinctive, rowdy street-party atmosphere into the final track.<ref name="FaniaHistory"/>
+
+==Chart performance==
+{| class="wikitable sortable" style="text-align:center;"
+|-
+! Chart (1966) !! Peak<br />position
+|-
+
+|align="left"| US ''[[Billboard]]'' [[Billboard Hot 100|Hot 100]]<ref>{{cite web |title=HOT 100 |url=https://books.google.com/books?id=8ygEAAAAMBAJ&lpg=PA26&dq=bang%20bang%20joe%20cuba%20hot%20100&pg=PA26#v=onepage&q=bang%20bang%20joe%20cuba%20hot%20100&f=false |website=Google Books |publisher=Billboard |access-date=26 October 2026}}</ref> || 63
+|-
+| scope="row" style="text-align:left;" | US ''Billboard'' [[Hot R&B Singles]]<ref>{{cite web |title=TOP SELLING R&B SINGLES |url=https://www.worldradiohistory.com/Archive-All-Music/Billboard/60s/1966/Billboard%201966-11-26.pdf |website=World Radio History |publisher=Billboard |access-date=28 October 2026}}</ref> || 21
+|}
+
+== Soundtracks ==
+* ''[[Sleepers (film)|Sleepers]]'' (1996 film)
+* ''[[The Departed]]'' (2006 film)
+* ''[[El Cartel (TV series)|El Cartel]]'' (2008 telvision series)
+* ''[[The Bang Bang Club (film)|The Bang Bang Club]]'' (2010 film)
+* ''[[The Wolf of Wall Street (2013 film)|The Wolf of Wall Street]]'' (2013 film)<ref name="WhatSong">{{cite web |title=Joe Cuba - List of Songs heard in Movies & TV Shows |url=https://what-song.com/song/2637/bang-bang |website=What-Song |access-date=October 27, 2026}}</ref>
+* ''[[Chef (film)|Chef]]'' (2014 film)<ref name="WhatSong"/>
+
+== Personnel ==
+* [[Joe Cuba]] – congas, leader
+* [[Jimmy Sabater]] – timbales, vocals
+* [[Cheo Feliciano]] – vocals
+* Willie Torres – vocals
+* Nick Jiménez – piano
+* Tommy Bererrillo – vibraphone
+* Clarence "Tootsie" Bean – drums
+* Hugo Diaz – bass
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Discogs master|302776|Bang! Bang!}}
+
+[[:Category:1966 singles]]
+[[:Category:Boogaloo songs]]

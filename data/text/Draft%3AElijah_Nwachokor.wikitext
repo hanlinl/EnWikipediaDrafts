@@ -1,0 +1,186 @@
+{{AfC submission|d|bio|u=ChineduNwachokor|ns=118|decliner=Cheese240|declinets=20261122191955|reason2=ai|ts=20261122175743}} <!-- Do not remove this line! -->
+{{AfC submission|d|bio|u=ChineduNwachokor|ns=118|decliner=Jishara|declinets=20261121160312|reason2=ai|small=yes|ts=20261121160218}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=No change whatsoever. [[User:Cheese240|<span style="color:#706C00; font-family: Cinzel, serif; letter-spacing:0.05em;">Cheese240</span>]] ([[User talk:Cheese240#top|talk]])    19:19, 22 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: {{Hidden begin}}nowikiUser: elijah nwachokor
+Assistant: Elijah Nwachokor is a Nigerian pharmacist, public health advocate, media host, and author. He is best known for promoting preventive healthcare, holistic nutrition, and biological age awareness across Nigeria. Key Work and Initiatives: Author of Age Backwards: A Practical Guide to Living Younger and Overcoming Chronic Diseases (launched in Lagos in November 2026); founder of the Age Backwards Wellness Initiative (ABWI) collaborating with NAFDAC; host of Better Health, Better Life on Voice of the People 90.3 FM and the Better Health Podcast.
+
+User: how do I put his profile on wikipedia because I have the requirements I think
+Assistant: Explained Wikipedia's notability guidelines for people (WP:BIO), need for 3 to 5 independent secondary sources, Conflict of Interest (WP:COI) disclosure rules, and the Articles for Creation (AfC) draft submission process.
+
+User: he is vanguard as in his book launch
+Assistant: Explained how Wikipedia evaluates Vanguard coverage as a reliable source and the importance of multiple independent sources beyond a single event.
+
+User: his book launch is also on Daily trust
+Assistant: Explained how Daily Trust and Vanguard verify basic facts of the November 2026 Lagos event and noted the single-event (WP:1E) guideline.
+
+User: so what do I do
+Assistant: Outlined the step-by-step action plan: gathering diverse sources, creating an account, making warm-up edits, disclosing COI, and submitting via the Article Wizard.
+
+User: I mean what is the process like how do I start with wikipedia I already have all the requirements
+Assistant: Provided click-by-click technical steps for the Article Wizard, Visual Editor, automatic citations, and AfC submission.
+
+User: Elijah Nwachokor is my father
+Assistant: Explained mandatory Conflict of Interest (WP:COI) disclosure on the User Page and Draft Talk Page, plus the rule to rely strictly on published sources.
+
+User: what username can I use
+Assistant: Explained Wikipedia's Username Policy (WP:U) and recommended a personal username rather than the subject's name or organization.
+
+User: do I necesarilly have to add that elijah nwachokor is my father and also do I also add a picture for the profile i am creating for him
+Assistant: Confirmed COI disclosure is mandatory (noting a general "close family member" phrasing option) and explained how to upload a self-taken photo to Wikimedia Commons under a free license.
+
+User: will it be online that he is my father?
+Assistant: Clarified that COI disclosures appear on the User Page and behind-the-scenes Talk page, not inside the main encyclopedia article.
+
+User: ok I understand so now put all the steps again i am done signing in to wikipedia
+Assistant: Provided the 6-step checklist from User Page disclosure and Wikimedia Commons photo upload to Draft creation and submission.
+
+User: after clicking my username i still do not see create or edit
+Assistant: Guided on switching to Desktop view and clicking "Start the User page."
+
+User: what is the best liscence to publish on?
+Assistant: Recommended Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0) on Wikimedia Commons.
+
+User: one line explanation and also should I leave the title the name of the picture?
+Assistant: Advised naming the file Elijah Nwachokor and provided the one-line description: "Nigerian pharmacist, media host, and author Elijah Nwachokor in 2026."
+
+User: should i use the tile as just Elijah Nwachokor
+Assistant: Confirmed Elijah Nwachokor is clean and standard.
+
+User: what work was it created or first published
+Assistant: Explained that the date field refers to when the photograph itself was taken.
+
+User: additional information?
+Assistant: Advised leaving Additional information blank or adding a brief factual note about the photo location.
+
+User: put if I want to put additional information is it all right cause I want to
+Assistant: Provided factual examples such as "Photographed in Lagos, Nigeria."
+
+User: what about categories
+Assistant: Suggested existing Wikimedia Commons categories: Pharmacists from Nigeria, Nigerian writers, People from Lagos.
+
+User: what do you mean Pharmacists is it not Pharmacist?
+Assistant: Explained that Wikimedia Commons uses plural category names as shared folders.
+
+User: what else can I put in the category
+Assistant: Listed Nigerian writers, Nigerian radio presenters, and People from Lagos.
+
+User: is it not host radio just search information of elijah nwachokor so I can just add
+Assistant: Provided verified Commons categories and a neutral starter wikitext draft grounded in public news reports.
+
+User: what about location Latitude Longitude and Heading do you recommend I do this it is optional by the way
+Assistant: Recommended leaving GPS coordinates blank for a personal portrait.
+
+User: [Shared Wikimedia Commons file summary for File:Elijah Nwachokor.jpg]
+Assistant: Confirmed the photo upload was properly licensed and provided the Infobox person wikitext template.
+
+User: should I publish now
+Assistant: Provided the pre-submission checklist for citations and COI disclosures.
+
+User: it shows publish files
+Assistant: Clarified that "Publish files" completes the Wikimedia Commons upload before moving to English Wikipedia.
+
+User: or upload more files
+Assistant: Advised skipping additional uploads and opening the Wikipedia Article Wizard.
+
+User: yes i have done all this what next?
+Assistant: Walked through pasting the wikitext, adding inline citations, and posting the Talk page disclosure.
+
+User: it says this {{AFC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Cheese240|<span style="color:#706C00; font-family: Cinzel, serif; letter-spacing:0.05em;">Cheese240</span>]] ([[User talk:Cheese240#top|talk]])    19:19, 22 November 2026 (UTC)}}
+
+---- and {{AfC submission|t||ts=20261122191955|u=Cheese240|ns=118|demo=}} should I remove these?
+Assistant: Advised keeping {{AFC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Cheese240|<span style="color:#706C00; font-family: Cinzel, serif; letter-spacing:0.05em;">Cheese240</span>]] ([[User talk:Cheese240#top|talk]])    19:19, 22 November 2026 (UTC)}}
+
+---- at the top and removing the duplicate draftnew template.
+
+User: how do I insert those stuff
+Assistant: Explained switching to Visual editing and using Cite -> Automatic.
+
+User: pls send the direct links of both the vanguard and daily trust that lead to the book launch page
+Assistant: Provided the direct Daily Trust and The Nation URLs.
+
+User: so one then create then the other one then create right?
+Assistant: Confirmed inserting each citation one by one via Cite -> Automatic -> Generate -> Insert.
+
+User: I also couldnt find the direct Vanguard URL so what do we do how do I get it
+Assistant: Provided the direct Vanguard News URL covering the November 2026 book launch.
+
+User: [Shared Vanguard article text and URL] i think this is it
+Assistant: Verified the Vanguard URL and outlined final steps to publish and disclose on the Talk page.
+
+User: is that enough or do we still need more
+Assistant: Advised submitting with the three national newspaper sources (Vanguard, Daily Trust, The Nation) while keeping an eye out for additional non-event coverage.
+
+User: where is the third one let me check my clipboard to show you the one I posted
+Assistant: Listed all three newspaper URLs for comparison.
+
+User: [Shared Vanguard and Daily Trust URLs] These are the two I posted so what is the third one
+Assistant: Identified The Nation URL as the third source.
+
+User: send the full link
+Assistant: Provided the full URL for The Nation article.
+
+User: -- Draft creation using the [[WP:Article wizard]] -- should I leave this or is in that box i should type the disclosure note?
+Assistant: Clarified that it is the edit summary box and should be left as-is, while the COI disclosure goes on the Talk tab.
+
+User: this is what it says Caution: An automated filter has identified this edit as creating a possible autobiography...
+Assistant: Explained the automated surname filter warning and instructed clicking Publish page again to save.
+
+User: for the references it only shows the daily trust what about the rest
+Assistant: Provided the exact <nowiki>{{cite news}}</nowiki> wikitext markup for Vanguard and The Nation.
+
+User: is it wp refs?
+Assistant: Clarified keeping <nowiki>{{reflist}}</nowiki> under == References == and placing <nowiki><ref>...</ref></nowiki> inline after the sentence.
+
+User: dw what is the disclosure note again
+Assistant: Repeated the exact disclosure text: "I am disclosing a conflict of interest: I am a close family member of Elijah Nwachokor."
+
+User: on the elijah nwachokor draft should i click on start a new discussion?
+Assistant: Confirmed clicking Start a new discussion on the Draft talk page to post the COI disclosure.
+
+User: is it visual or source
+Assistant: Confirmed either editor works identically for plain-text Talk page disclosures.
+
+User: should I submit the draft for review
+Assistant: Confirmed all steps were complete and advised clicking Submit your draft for review.
+
+User: what is the most appriopriate category
+Assistant: Recommended selecting Biography (and Living people / Health and medicine).
+
+User: short description
+Assistant: Provided the short description: "Nigerian pharmacist and author".
+
+User: what about wikiprojects classification tags
+Assistant: Recommended WikiProject Nigeria and WikiProject Biography.
+
+User: what about this If you used an AI chatbot to help create this draft, please share the chat transcript...
+Assistant: Advised transparently disclosing AI assistance in the submission form.</nowiki>{{hidden end}} <!--Comment automatically added by the Submission Wizard--> [[User:ChineduNwachokor|ChineduNwachokor]] ([[User talk:ChineduNwachokor|talk]]) 17:57, 22 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI assistant to help organize publicly available facts from Daily Trust, Vanguard, and The Nation into neutral Wikipedia formatting and citation markup, and I personally verified all links and details against the original news sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:ChineduNwachokor|ChineduNwachokor]] ([[User talk:ChineduNwachokor|talk]]) 16:02, 21 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:ChineduNwachokor|ChineduNwachokor]] ([[User talk:ChineduNwachokor|talk]]) 15:51, 21 November 2026 (UTC)}}
+
+----
+
+{{Short description|Nigerian pharmacist, media host, and author}}
+{{Draft topics|stem}}
+{{AfC topic|blp}}
+
+{{Autobiography|date=November 2026}}
+
+{{Infobox person
+| name               = Elijah Nwachokor
+| image              = Elijah Nwachokor.jpg
+| caption            = Elijah Nwachokor in 2026
+| occupation         = Pharmacist, media host, author
+| known_for          = ''Age Backwards'', Age Backwards Wellness Initiative
+| nationality        = Nigerian
+}}
+<!-- Important, do not remove anything above this line before article has been created. -->
+'''Elijah Nwachokor''' is a Nigerian pharmacist, public health researcher, media host, and author<ref>{{Cite web |title=NAFDAC, group seek stronger push for preventive healthcare |url=https://dailytrust.com/nafdac-group-seek-stronger-push-for-preventive-healthcare/ |access-date=2026-11-21 |website=Daily Trust |language=en-GB}}</ref>
+
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

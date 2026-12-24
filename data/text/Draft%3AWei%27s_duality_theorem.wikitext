@@ -1,0 +1,440 @@
+{{AfC submission|d|ai|u=Changsu Wang|ns=118|decliner=Kisseran|declinets=20261207192911|ts=20261207073438}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://chatgpt.com/share/6b166171-86b0-83ec-8d53-73972b53d412</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Changsu Wang|Changsu Wang]] ([[User talk:Changsu Wang|talk]]) 07:34, 7 December 2026 (UTC)}}
+
+----
+{{Short description|Duality theorem for generalized Hamming weights of linear codes}}
+{{Draft topics|computing|mathematics}}
+{{AfC topic|stem}}
+
+'''Wei's duality theorem''' is a fundamental result in [[coding theory]] that describes the relationship between the generalized [[Hamming weight|Hamming weights]] of a [[linear code]] and those of its [[dual code]]. Introduced by Victor K. Wei in 1991, the theorem states that the generalized Hamming weights of a linear code and the suitably transformed generalized Hamming weights of its dual form a [[Partition of a set|partition]] of the integers from 1 to the length of the code.
+
+== History ==
+
+In 1991, Wei introduced generalized Hamming weights, extending the usual minimum [[Hamming distance]] to subcodes of arbitrary dimension, and established several fundamental properties of these weights, including the duality theorem<ref name="Wei">{{cite journal
+ |last=Wei
+ |first=Victor K.
+ |title=Generalized Hamming Weights for Linear Codes
+ |journal=IEEE Transactions on Information Theory
+ |volume=37
+ |issue=5
+ |pages=1412–1418
+ |year=1991
+ |doi=10.1109/18.133259
+}}</ref>. His motivation was to analyze the security of linear codes in the wiretap [[Communication channel|channel]] of type II.
+
+Earlier, Helleseth, Kløve, and Mykkeltveit studied the weight distributions of irreducible [[Cyclic code|cyclic codes]] in 1977, where parameters analogous to generalized Hamming weights had already appeared<ref name="Helleseth">{{cite journal
+ |last1=Helleseth
+ |first1=Tor
+ |last2=Kløve
+ |first2=Torleiv
+ |last3=Mykkeltveit
+ |first3=Johannes
+ |title=The Weight Distribution of Irreducible Cyclic Codes with Block Lengths n1((q^l−1)/N)
+ |journal=Discrete Mathematics
+ |volume=18
+ |issue=2
+ |pages=179–211
+ |year=1977
+ |doi=10.1016/0012-365X(77)90078-4
+}}</ref>. However, their work concerned only irreducible cyclic codes, whereas Wei systematically developed generalized Hamming weights as invariants of arbitrary linear codes.
+
+== Generalized Hamming weights ==
+
+Let <math>C</math> be a linear code of length <math>n</math> and dimension <math>k</math> over a [[finite field]] <math>\mathbb F_q</math>. For a subcode <math>D\leq C</math>, its '''[[support (mathematics)|support]]''' is defined by
+<math display="block">
+\operatorname{supp}(D)
+=\{i\in\{1,\ldots,n\}:
+\exists\,\boldsymbol{x}\in D,\ x_i\neq 0\}.
+</math>
+
+For <math>1\leq r\leq k</math>, the '''<math>r</math>th generalized Hamming weight''' of <math>C</math> is defined as
+<math display="block">
+d_r(C)=
+\min_{D\leq C\atop\dim D=r}
+|\operatorname{supp}(D)|.
+</math>
+
+When <math>r=1</math>, <math>d_1(C)</math> is the usual minimum Hamming distance. The sequence
+<math display="block">
+d_1(C),d_2(C),\ldots,d_k(C)
+</math>
+is called the '''weight hierarchy''' of <math>C</math>.<ref name="Wei"/>
+
+The generalized Hamming weights are strictly increasing:
+<math display="block">
+1\leq d_1(C)<d_2(C)<\cdots<d_k(C)\leq n.
+</math>
+
+This strict monotonicity follows directly from the definition. Indeed, let <math>D</math> be an <math>r</math>-dimensional subcode satisfying <math>|\operatorname{supp}(D)|=d_r(C)</math>. Choose <math>i\in\operatorname{supp}(D)</math>. The coordinate map
+<math display="inline">D\to\mathbb F_q,\ \boldsymbol{x}\mapsto x_i</math>
+is a nonzero [[linear map]]. Hence its [[Kernel (linear algebra)|kernel]]
+<math display="inline">D'=\{\boldsymbol{x}\in D:x_i=0\}</math>
+has dimension <math>r-1</math>, and
+<math display="block">
+|\operatorname{supp}(D')|\leq d_r(C)-1.
+</math>
+F<nowiki/>or <math>r\geq 2</math>, the definition therefore gives <math>d_{r-1}(C)<d_r(C)</math>.<ref name="Wei"/>
+
+== Statement of the theorem ==
+
+Let <math>C</math> be an <math>[n,k]</math> linear code and let <math>C^\perp</math> denote its dual code. Wei's duality theorem states that<ref name="Wei"/>
+<math display="block">
+\{d_r(C):1\leq r\leq k\}
+\sqcup
+\{n+1-d_s(C^\perp):1\leq s\leq n-k\}
+=\{1,2,\ldots,n\}.
+</math>
+Here, <math>\sqcup</math> denotes the [[disjoint union]].
+
+In other words, the generalized Hamming weights of the original code, together with the values obtained by applying the transformation <math>d\mapsto n+1-d</math> to the generalized Hamming weights of its dual, form a partition of <math>\{1,2,\ldots,n\}</math>. Consequently, the generalized Hamming weights of a linear code uniquely determine those of its dual.
+
+== Proof ==
+
+The following proof uses the '''dimension/length profile''' of a linear code, a concept systematically developed by Forney.<ref name="Forney">{{cite journal
+ |last=Forney
+ |first=G. David Jr.
+ |title=Dimension/Length Profiles and Trellis Complexity of Linear Block Codes
+ |journal=IEEE Transactions on Information Theory
+ |volume=40
+ |issue=6
+ |pages=1741–1752
+ |year=1994
+ |doi=10.1109/18.340452
+}}</ref> The only essential tool is the dimension formula for sums and intersections of subspaces in [[linear algebra]].
+
+For a coordinate set <math>S\subseteq\{1,\ldots,n\}</math>, define
+<math display="block">
+V_S=\{\boldsymbol{x}\in\mathbb F_q^n:
+\operatorname{supp}(\boldsymbol{x})\subseteq S\}.
+</math>
+For <math>0\leq i\leq n</math>, define
+<math display="block">
+\kappa_i(C)=
+\max_{S\subseteq\{1,\ldots,n\}\atop|S|=i}
+\dim(C\cap V_S).
+</math>
+The sequence <math>(\kappa_0(C),\kappa_1(C),\ldots,\kappa_n(C))</math> is the dimension/length profile of <math>C</math>, and <math>\kappa_i(C)</math> is its <math>i</math>th entry.
+
+By the definition of generalized Hamming weights and their strict monotonicity,
+<math display="block">
+\kappa_i(C)
+=
+|\{r:1\leq r\leq k,\ d_r(C)\leq i\}|.
+</math>
+Consequently,
+<math display="block">
+\kappa_i(C)-\kappa_{i-1}(C)
+=
+\begin{cases}
+1,&i\in\{d_1(C),\ldots,d_k(C)\},\\
+0,&\text{otherwise}.
+\end{cases}
+</math>
+
+We next establish a relationship between <math>\kappa_i(C)</math> and <math>\kappa_{n-i}(C^\perp)</math>. Notice that
+<math display="inline">V_S^\perp=V_{S^c}</math>,
+where <math>S^c=\{1,\ldots,n\}\setminus S</math>. By the dimension formula for subspaces,
+<math display="block">
+\begin{aligned}
+\dim(C\cap V_S)
+&=\dim C+\dim V_S-\dim(C+V_S)\\
+&=k+|S|-\bigl(n-\dim((C+V_S)^\perp)\bigr)\\
+&=k+|S|-n+\dim(C^\perp\cap V_{S^c}).
+\end{aligned}
+</math>
+Taking the maximum over all sets <math>S</math> satisfying <math>|S|=i</math> gives
+<math display="block">
+\kappa_i(C)=k+i-n+\kappa_{n-i}(C^\perp).
+</math>
+
+Applying this identity to <math>i</math> and <math>i-1</math>, and subtracting, yields
+<math display="block">
+\kappa_i(C)-\kappa_{i-1}(C)
+=1-\bigl(\kappa_{n+1-i}(C^\perp)
+-\kappa_{n-i}(C^\perp)\bigr).
+</math>
+
+Combining this with the preceding characterization of generalized Hamming weights, for every <math>1\leq i\leq n</math> we obtain
+<math display="block">
+i\in\{d_r(C):1\leq r\leq k\}
+</math>
+if and only if
+<math display="block">
+n+1-i\notin
+\{d_s(C^\perp):1\leq s\leq n-k\}.
+</math>
+Equivalently,
+<math display="block">
+i\in\{d_r(C):1\leq r\leq k\}
+</math>
+if and only if
+<math display="block">
+i\notin
+\{n+1-d_s(C^\perp):1\leq s\leq n-k\}.
+</math>
+This proves Wei's duality theorem. <math>\square</math>
+
+== Examples and consequences ==
+
+=== Hamming codes ===
+
+Consider the binary <math>[15,11,3]</math> [[Hamming code]] <math>C</math>. Its dual code <math>C^\perp</math> is the binary <math>[15,4,8]</math> [[simplex code]]. Their weight hierarchies are
+<math display="block">
+\begin{aligned}
+\{d_r(C):1\leq r\leq11\}
+&=\{3,5,6,7,9,10,11,12,13,14,15\},\\
+\{d_s(C^\perp):1\leq s\leq4\}
+&=\{8,12,14,15\}.
+\end{aligned}
+</math>
+
+Applying the transformation <math>d\mapsto16-d</math> to the generalized Hamming weights of the dual code gives
+<math display="block">
+\{16-d_s(C^\perp):1\leq s\leq4\}
+=\{1,2,4,8\}.
+</math>
+Clearly,
+<math display="block">
+\{3,5,6,7,9,10,11,12,13,14,15\}
+\sqcup\{1,2,4,8\}
+=\{1,2,\ldots,15\}.
+</math>
+This provides a concrete example of Wei's duality theorem.<ref name="Wei"/>
+
+=== MDS codes ===
+
+For an <math>[n,k]</math> [[MDS code]], the generalized Hamming weights attain the generalized [[Singleton bound]]:
+<math display="block">
+d_r(C)=n-k+r,\qquad 1\leq r\leq k.
+</math>
+Consequently,
+<math display="block">
+\{d_r(C):1\leq r\leq k\}
+=\{n-k+1,\ldots,n\}.
+</math>
+
+By Wei's duality theorem,
+<math display="block">
+\{d_s(C^\perp):1\leq s\leq n-k\}
+=\{k+1,\ldots,n\}.
+</math>
+Thus the dual code also attains the generalized Singleton bound and is therefore an MDS code. This gives a proof of the duality of MDS codes.
+
+== Generalizations ==
+
+Wei's duality theorem has been generalized to various combinatorial structures and [[Metric space|metric spaces]]. Such extensions are commonly called '''Wei-type duality theorems'''. Some representative results are described below.
+
+=== Matroids and demimatroids ===
+
+Let <math>M=(E,\rho)</math> be a finite [[matroid]], where <math>E</math> is the ground set and <math>\rho</math> is its rank function. Define the '''nullity''' of a subset <math>X\subseteq E</math> by
+<math display="block">
+\eta(X)=|X|-\rho(X).
+</math>
+For <math>1\leq r\leq |E|-\rho(E)</math>, the <math>r</math>th generalized weight of <math>M</math> is defined as
+<math display="block">
+d_r(M)=\min\{|X|:X\subseteq E,\ \eta(X)=r\}.
+</math>
+
+Let <math>M^*=(E,\rho^*)</math> be the dual matroid of <math>M</math>, where
+<math display="block">
+\rho^*(X)=|X|+\rho(E\setminus X)-\rho(E).
+</math>
+Then
+<math display="block">
+\{d_r(M):1\leq r\leq |E|-\rho(E)\}
+\sqcup
+\{|E|+1-d_s(M^*):1\leq s\leq\rho(E)\}
+=\{1,\ldots,|E|\}.
+</math>
+
+For a linear code, one can construct a corresponding column matroid from its [[parity-check matrix]]. The nullity of this matroid is directly related to the generalized Hamming weights of the code, while matroid duality corresponds to duality of linear codes. Thus, Wei's duality theorem can be understood from the perspective of matroid duality.<ref name="Matroid"/>
+
+This result can be further generalized to '''demimatroids'''. A demimatroid differs from a matroid in that its rank function is not required to satisfy submodularity. Instead, it only needs to satisfy <math>\rho(\varnothing)=0</math> and
+<math display="block">
+\rho(X)\leq\rho(X\cup\{e\})\leq\rho(X)+1,
+</math>
+where <math>e\notin X</math>. The nullity of a demimatroid can likewise be used to define generalized weights, and the corresponding Wei-type duality theorem still holds.<ref name="Matroid"/><ref name="Demimatroid"/> This shows that Wei's duality theorem does not depend on all the properties of matroid rank functions.
+
+=== Poset codes ===
+
+Let <math>P</math> be a [[partially ordered set]] on the coordinate set <math>\{1,\ldots,n\}</math>. For any subset <math>S\subseteq P</math>, let <math>\langle S\rangle_P</math> denote the smallest [[order ideal]] containing <math>S</math>.
+
+For a [[poset code]] <math>C</math>, the <math>r</math>th generalized poset weight is defined as
+<math display="block">
+d_r^P(C)=
+\min_{D\leq C\atop\dim D=r}
+|\langle\operatorname{supp}(D)\rangle_P|.
+</math>
+Let <math>P^{\mathrm{op}}</math> denote the poset with the opposite order relation to that of <math>P</math>. Moura and Firer proved the following Wei-type duality theorem for poset codes:<ref name="Poset"/>
+<math display="block">
+\{d_r^P(C):1\leq r\leq k\}
+\sqcup
+\{n+1-d_s^{P^{\mathrm{op}}}(C^\perp):
+1\leq s\leq n-k\}
+=\{1,\ldots,n\}.
+</math>
+In other words, when considering the dual code, the partial order on the coordinates must also be reversed. Barg and Purkayastha independently obtained a corresponding result for poset codes.<ref name="Barg"/>
+
+When <math>P</math> is an [[antichain]], the order ideal generated by any subset is the subset itself. Hence, generalized poset weights reduce to generalized Hamming weights, and the above theorem recovers Wei's original duality theorem.
+
+=== Rank-metric codes ===
+
+Wei's duality theorem also has a counterpart for [[Rank error-correcting code|rank-metric codes]]. Consider Gabidulin–Roth-type rank-metric codes over the extension field <math>\mathbb F_{q^m}</math>.
+
+For a subspace <math>V\leq\mathbb F_{q^m}^n</math>, define
+<math display="block">
+V^{[q]}=
+\{(v_1^q,\ldots,v_n^q):
+(v_1,\ldots,v_n)\in V\}.
+</math>
+Let
+<math display="block">
+\Gamma=
+\{V\leq\mathbb F_{q^m}^n:V^{[q]}=V\}.
+</math>
+For an <math>[n,k]</math> rank-metric code <math>C</math>, its <math>r</math>th generalized rank weight is defined as
+<math display="block">
+M_r(C)=
+\min_{V\in\Gamma\atop
+\dim_{\mathbb F_{q^m}}(C\cap V)\geq r}
+\dim_{\mathbb F_{q^m}}V,
+\qquad 1\leq r\leq k.
+</math>
+The subspaces in <math>\Gamma</math> can be viewed as extensions of scalars of subspaces of <math>\mathbb F_q^n</math> to <math>\mathbb F_{q^m}</math>.
+
+For such rank-metric codes and their duals, one has
+<math display="block">
+\{M_r(C):1\leq r\leq k\}
+\sqcup
+\{n+1-M_s(C^\perp):1\leq s\leq n-k\}
+=\{1,\ldots,n\}.
+</math>
+This result was first proved by Ducoat. Britz, Mammoliti, and Shiromoto later established a generalization and a new proof within a broader combinatorial framework.<ref name="Rank"/> Similar Wei-type duality theorems also hold for Delsarte rank-metric codes.<ref name="Ravagnani"/>
+
+=== Other generalizations ===
+
+Wei-type duality theorems have also been extended to other coding models, including [[sum-rank metric]] codes.<ref name="SumRank"/> Furthermore, Xu, Kan, and Han revisited Wei's duality theorem and its generalizations from the perspective of [[Galois connection]]s.<ref name="Galois"/> They showed that generalized Hamming weights and dimension/length profiles are related by a Galois connection, and established a general Wei-type duality theorem on this basis, thereby unifying and extending several existing results.
+
+== See also ==
+
+* [[Linear code]]
+* [[Dual code]]
+* [[Hamming distance]]
+* [[Matroid]]
+* [[Poset code]]
+* [[Rank error-correcting code|Rank-metric code]]
+
+== References ==
+
+<references>
+<ref name="Matroid">{{cite journal
+ |last1=Britz
+ |first1=Thomas
+ |last2=Johnsen
+ |first2=Trygve
+ |last3=Mayhew
+ |first3=Dillon
+ |last4=Shiromoto
+ |first4=Keisuke
+ |title=Wei-Type Duality Theorems for Matroids
+ |journal=Designs, Codes and Cryptography
+ |volume=62
+ |issue=3
+ |pages=331–341
+ |year=2012
+ |doi=10.1007/s10623-011-9524-y
+}}</ref>
+<ref name="Demimatroid">{{cite journal
+ |last1=Martínez-Bernal
+ |first1=José
+ |last2=Valencia-Bucio
+ |first2=Miguel A.
+ |last3=Villarreal
+ |first3=Rafael H.
+ |title=Hamming Polynomial of a Demimatroid
+ |journal=São Paulo Journal of Mathematical Sciences
+ |volume=17
+ |pages=268–299
+ |year=2023
+ |doi=10.1007/s40863-022-00339-3
+}}</ref>
+<ref name="Poset">{{cite journal
+ |last1=de Oliveira Moura
+ |first1=Allan
+ |last2=Firer
+ |first2=Marcelo
+ |title=Duality for Poset Codes
+ |journal=IEEE Transactions on Information Theory
+ |volume=56
+ |issue=7
+ |pages=3180–3186
+ |year=2010
+ |doi=10.1109/TIT.2010.2048464
+}}</ref>
+<ref name="Barg">{{cite conference
+ |last1=Barg
+ |first1=Alexander
+ |last2=Purkayastha
+ |first2=Punarbasu
+ |title=Near MDS poset codes and distributions
+ |book-title=2010 IEEE International Symposium on Information Theory
+ |pages=1310–1314
+ |year=2010
+ |publisher=IEEE
+ |location=Austin, TX, USA
+ |doi=10.1109/ISIT.2010.5513736
+}}</ref>
+<ref name="Rank">{{cite journal
+ |last1=Britz
+ |first1=Thomas
+ |last2=Mammoliti
+ |first2=Adam
+ |last3=Shiromoto
+ |first3=Keisuke
+ |title=Wei-Type Duality Theorems for Rank Metric Codes
+ |journal=Designs, Codes and Cryptography
+ |volume=88
+ |pages=1503–1519
+ |year=2020
+ |doi=10.1007/s10623-019-00688-9
+}}</ref>
+<ref name="Ravagnani">{{cite journal
+ |last=Ravagnani
+ |first=Alberto
+ |title=Generalized weights: An anticode approach
+ |journal=Journal of Pure and Applied Algebra
+ |volume=220
+ |issue=5
+ |pages=1946–1962
+ |year=2016
+ |doi=10.1016/j.jpaa.2015.10.009
+}}</ref>
+<ref name="SumRank">{{cite journal
+ |last=Martínez-Peñas
+ |first=Umberto
+ |title=Theory of Supports for Linear Codes Endowed with the Sum-Rank Metric
+ |journal=Designs, Codes and Cryptography
+ |volume=87
+ |pages=2295–2320
+ |year=2019
+ |doi=10.1007/s10623-019-00619-8
+}}</ref>
+<ref name="Galois">{{cite journal
+ |last1=Xu
+ |first1=Yang
+ |last2=Kan
+ |first2=Haibin
+ |last3=Han
+ |first3=Guangyue
+ |title=A Galois Connection Approach to Wei-Type Duality Theorems
+ |journal=IEEE Transactions on Information Theory
+ |volume=68
+ |issue=8
+ |pages=5133–5144
+ |year=2022
+ |doi=10.1109/TIT.2022.3167848
+}}</ref>
+</references>
+
+[[:Category:Coding theory]]

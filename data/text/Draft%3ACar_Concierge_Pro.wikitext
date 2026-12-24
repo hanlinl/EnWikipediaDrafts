@@ -1,0 +1,57 @@
+{{AfC submission|d|ai|u=Neel at CarConciergePro|ns=118|decliner=Kisseran|declinets=20261116151923|ts=20261116110908}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>This draft was prepared with help from Claude (Anthropic), an AI assistant, which drafted the text and formatted the citations. I reviewed the content and checked the facts against the cited sources before submitting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Neel at CarConciergePro|Neel at CarConciergePro]] ([[User talk:Neel at CarConciergePro|talk]]) 11:09, 16 November 2026 (UTC)}}
+
+----
+
+{{Short description|American automotive concierge company}}
+{{Draft topics|business-and-economics|stem}}
+{{AfC topic|org}}
+
+{{Draft article}}
+{{Infobox company
+| name = Car Concierge Pro
+| logo = Car Concierge Pro logo.png
+| type = [[Privately held company|Private]]
+| industry = [[Automotive industry|Automotive]] services
+| founded = {{Start date and age|2020}}<ref name="boldjourney" />
+| founder = Neel Mehta
+| hq_location_city = [[Scottsdale, Arizona]]
+| hq_location_country = United States
+| area_served = United States, Canada, United Arab Emirates
+| key_people = Neel Mehta (founder, CEO)
+| services = Vehicle purchase, lease, sale and trade-in negotiation; insurance review
+| website = {{URL|carconciergepro.com}}
+}}
+'''Car Concierge Pro''' (CCP) is an American automotive concierge company based in [[Scottsdale, Arizona]]. It acts as a fee-based buyer's agent, negotiating the purchase, lease, sale or trade-in of vehicles on behalf of consumers and businesses.<ref name="prnewswire2023" /><ref name="einpresswire2023" /> The company states that it is paid only by its clients and does not accept commissions from dealerships.<ref name="einpresswire2023" /><ref name="conciergepresswire2026" />
+
+== History ==
+Car Concierge Pro was started by Neel Mehta, then a doctoral student in [[biomedical informatics]] at [[Arizona State University]]. According to Mehta, the business grew out of his own experience buying a [[Nissan Rogue]], after which friends and acquaintances asked him to negotiate their car purchases.<ref name="voyage2020" /><ref name="canvasrebel" /> The [[Better Business Bureau]] lists the business as having started operating in October 2018;<ref name="bbb" /> Mehta has said that it was formally established in 2020.<ref name="boldjourney" /> He has credited Arizona State University's Edson Student Entrepreneurship Program and SCORE with early mentorship.<ref name="boldjourney" /> Mehta has appeared as a guest on podcasts including ''Wired for Youth'' in 2020 and ''Mind Over Matter'' in 2021.<ref name="wiredforyouth2020" /><ref name="mindovermatter2021" />
+
+In April 2023, the company announced a vehicle procurement service for corporate clients.<ref name="prnewswire2023" /> In May 2023, it reported that it had served more than 300 clients and negotiated more than US$1 million in savings since launch.<ref name="einpresswire2023" /> Later that year it announced services aimed at high-net-worth buyers.<ref name="prweb2023" />
+
+In September 2024, the company introduced an auto-insurance monitoring service branded AiM.<ref name="accessnewswire2024" />
+
+As of 2026, the company reported having served more than 1,200 clients in the United States, Canada and the United Arab Emirates.<ref name="conciergepresswire2026" /> In November 2026, it stated that it had negotiated a combined US$6.78 million off vehicle sticker prices for its clients.<ref name="prweb2026" />
+
+== Services ==
+The company's core service is negotiating the purchase or lease of new and used vehicles for a flat fee, including obtaining quotes from multiple dealerships and reviewing the out-the-door price, fees and contract terms. It also offers vehicle sale and trade-in negotiation, a corporate service for fleet and executive purchases, and coordination of pre-purchase inspections, vehicle shipping and extended warranties.<ref name="prnewswire2023" /><ref name="conciergepresswire2026" /> Other offerings include a per-transaction negotiation service, a luxury-watch sourcing service and the AiM insurance review service.<ref name="conciergepresswire2026" />
+
+== References ==
+{{reflist|refs=
+<ref name="bbb">{{cite web |title=Car Concierge Pro – BBB Business Profile |url=https://www.bbb.org/us/az/scottsdale/profile/concierge-service/car-concierge-pro-1126-1000118326 |publisher=[[Better Business Bureau]] |access-date=12 November 2026}}</ref>
+<ref name="boldjourney">{{cite web |title=Meet Neel Mehta |url=https://boldjourney.com/meet-neel-mehta/ |website=Bold Journey |date=October 2023 |access-date=12 November 2026}}</ref>
+<ref name="voyage2020">{{cite web |title=Meet Neel Mehta of Car Concierge Pro in Scottsdale |url=https://voyagephoenix.com/interview/meet-neel-mehta-car-concierge-pro-scottsdale/ |website=Voyage Phoenix |date=July 2020 |access-date=12 November 2026}}</ref>
+<ref name="canvasrebel">{{cite web |title=Meet Neel Mehta |url=https://canvasrebel.com/meet-neel-mehta/ |website=CanvasRebel |date=January 2026 |access-date=12 November 2026}}</ref>
+<ref name="wiredforyouth2020">{{cite podcast |title=Turning Car Negotiation Skills Into a Business with Neel Mehta |url=https://wiredforyouth.com/interviews/turning-car-negotiation-skills-into-a-business-with-neel-mehta/ |website=Wired for Youth |date=September 2020 |access-date=16 November 2026}}</ref>
+<ref name="prweb2026">{{cite press release |title=$6.78 Million Negotiated Off Sticker: Car Concierge Pro Thanks 1,200 Clients |url=https://www.prweb.com/releases/6-78-million-negotiated-off-sticker-car-concierge-pro-thanks-1200-clients-302930782.html |publisher=Car Concierge Pro via [[PRWeb]] |date=November 2026 |access-date=16 November 2026}}</ref>
+<ref name="mindovermatter2021">{{cite podcast |title=The Magic of Manifesting with Neel Mehta |url=https://podtail.com/podcast/mind-over-matter-podcast/the-magic-in-manifesting |website=Mind Over Matter Podcast |via=Podtail |year=2021 |access-date=16 November 2026}}</ref>
+<ref name="prnewswire2023">{{cite press release |title=Car Concierge Pro Launches Comprehensive Corporate Car Buying Service – No More Stressful Negotiations! |url=https://www.prnewswire.com/news-releases/car-concierge-pro-launches-comprehensive-corporate-car-buying-service---no-more-stressful-negotiations-301793875.html |publisher=Car Concierge Pro via [[PR Newswire]] |date=April 2023 |access-date=12 November 2026}}</ref>
+<ref name="einpresswire2023">{{cite press release |title=Car Concierge Pro Surpasses $1M in Client Savings with Personalized Car-Buying & Car-Selling Experiences Across the USA |url=https://www.einpresswire.com/article/631961753/car-concierge-pro-surpasses-1m-in-client-savings-with-personalized-car-buying-car-selling-experiences-across-the-usa |publisher=Car Concierge Pro via EIN Presswire |date=5 May 2023 |access-date=12 November 2026}}</ref>
+<ref name="prweb2023">{{cite press release |title=Car Concierge Pro Redefines Luxury Automotive Experience with Unmatched Personalized Services to High-Net-Worth Individuals and Families |url=https://www.prweb.com/releases/car-concierge-pro-redefines-luxury-automotive-experience-with-unmatched-personalized-services-to-high-net-worth-individuals-and-families-301905071.html |publisher=Car Concierge Pro via [[PRWeb]] |date=22 August 2023 |access-date=12 November 2026}}</ref>
+<ref name="accessnewswire2024">{{cite press release |title=Car Concierge Pro 'Auto Insurance Monitoring (AIM)' Solution Reduces Car Insurance Costs |url=https://www.accessnewswire.com/newsroom/en/automotive/car-concierge-pro-auto-insurance-monitoring-aim-solution-reduces-car-insurance-costs-919749 |publisher=Car Concierge Pro via Access Newswire |date=September 2024 |access-date=12 November 2026}}</ref>
+<ref name="conciergepresswire2026">{{cite press release |title=Car Concierge Pro Unveils Comprehensive Suite of Automotive Concierge Services, Redefining How Americans Buy, Lease, Sell, and Protect Their Vehicles |url=https://conciergepresswire.com/car-concierge-services-launch/ |publisher=Car Concierge Pro via Concierge Press Wire |date=2 May 2026 |access-date=12 November 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://carconciergepro.com}}

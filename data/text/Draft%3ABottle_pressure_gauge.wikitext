@@ -1,0 +1,106 @@
+{{Short description|measuring instrument for bottles and cans of carbonated beverages}}
+{{AfC topic|product}}
+{{AfC submission|||ts=20261125180016|u=Velotopist|ns=118}}
+{{AfC submission|d|nn|u=Velotopist|ns=118|decliner=ChrysGalley|declinets=20261125091025|ts=20261124171650}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=This will need at least one more source specifically on gauges that demonstrates notability. Here we have a random collection of sources that do a reasonable job on the verification side, even if some sources are from commercial organisations hawking their wares, but all articles must demonstrate notability of the subject. If we accept the Gallica article as just about being one such source, and that is open to challenge, we still need multiple such sources. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 09:10, 25 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Deepl for translation help of some parts of the text.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Velotopist|Velotopist]] ([[User talk:Velotopist|talk]]) 17:16, 24 November 2026 (UTC)}}
+
+----
+
+{{Draft topics|stem}}
+
+
+[[File:Flaschenmanometer fuer diverse Flaschentypen.jpg|thumb|upright|alt=four models of bottle pressure gauges for various bottle types|'''Bottle pressure gauges''' for various bottle types]]
+'''Bottle pressure gauges''', also known as '''bottle manometers''' or '''aphrometers''', are [[measuring instrument]]s used in the production and [[bottling line|bottling]] of carbonated beverages to monitor the internal pressure in beverage [[bottle]]s or [[drink can|cans]].
+
+Originally developed to professionalise the production of [[sparkling wine]], bottle pressure gauges are now routinely used for – mostly [[randomness|random]] – monitoring and quality control during secondary [[Fermentation in food processing|fermentation]]/bottle fermentation, as well as during the bottling of [[beer]], [[cider]] and fermented beverages such as [[kombucha]] or [[water kefir]], as well as in the bottling of [[Soft drink#Carbonated drinks|carbonated soft drinks]] and [[mineral water]]. Their applications range from industrial and small-scale production to domestic and hobby use.
+
+== History and Etymology ==
+The French natural scientist and chemist Edme-Jules Maumené (1818–1898)<ref name="Revista CENIC" /> and Louis Brunet Jaunay (1816–1887)<ref name="Jaunay" />, one of the managing directors of the [[Champagne#Producers|Champagne house]] ''Jules Mumm & Cie.'', jointly developed the bottle manometer in the 1850s.<ref name="Maumené Indications vins 543" /> They named it the ‘aphromètre’, a term derived from the [[Ancient Greek]] words ἀφρός (aphrós), meaning ‘foam, spray’, and μέτρον (métron), meaning ‘measure’.<ref name="Maumené Indications vins 549" /> In the [[Romance languages]] and in [[viticulture|wine-growing regions]], language-specific adaptations of ‘aphromètre’ are now the predominant terms for these measuring instruments, whilst in other parts of the world, descriptive [[Compound (linguistics)|compound terms]] derived from words in the respective local language are more common.
+
+[[File:Maumene-1858 Indications theoriques et pratiques sur le travail des vins-Fig71.jpg|thumb|upright|The original aphrometer<ref name="Maumené Indications vins 543" />]]
+Maumené published the operating principle and construction method in 1858 as part of his book ''Indications théoriques et pratiques sur le travail des vins'', which is now regarded as the first standard scientific and technical work on modern sparkling wine production. The aphrometer devised by Maumené and Jaunay essentially consisted of a sturdy hollow needle with an external [[corkscrew]] thread for piercing the cork stopper and a [[Pressure measurement#Bourdon gauge|Bourdon tube manometer]].<ref name="Maumené Indications vins 543" />
+
+Within a few years, the aphrometer had spread beyond the Champagne region, and by 1884 it had become a common analytical instrument in the wine-growing regions of France, Germany, and America.<ref name="Maumené Notice travaux scientifiques" /> For around a hundred years, the design and method of accessing the measuring medium – the headspace of beverage bottles – remained largely unchanged. However, as a result of technological advances in [[metallurgy]], the corkscrew-style hollow needles typical of Maumené’s design were replaced by smooth stainless-steel needles and combined with lever and clamp systems that made it easier to pierce the corks and ensured that the bottle manometer was securely fixed to the neck of the bottle.
+
+In the second half of the 20th century, the production of sparkling wine began to modernise, with industrial fermentation control and standardised bottle necks becoming the norm. As temporary bottle closures for bottle fermentation, the mushroom-shaped corks with [[muselet]]s previously used were replaced in the 1970s by [[crown cork]]s with pressed cork gaskets, and in the 1990s by crown caps with synthetic gaskets.<ref name="Terre de Vins" /> Manufacturers of bottle pressure gauges adapted to these changes by developing models that pierce crown caps with a robust, short hollow needle, with the puncture point surrounded by an annular rubber seal.<ref name="LIGAPAL" />
+
+Also as part of the modernisation of sparkling wine production, the first needle-less bottle pressure gauges came onto the market; these are fitted directly onto the bare neck of the bottle to form a seal. They are placed on the uncapped bottle after filling, usually remain on the bottle throughout the entire bottle fermentation process, and are therefore also referred to as permanent bottle pressure gauges.
+
+There is no documented evidence of when bottle pressure gauges were first used for beverages other than sparkling wine. However, archived forum posts indicate that DIY instructions for bottle pressure gauges began to appear in the [[homebrewing]] community from 2002 onwards.<ref name="hobbybrauer.de Urban" /><ref name="Hetkamp" /> Following these suggestions, in 2010 a home brewer, working in his mechanical engineering workshop, optimised the permanent bottle pressure gauges – which had previously been intended for professional [[oenology|oenological]] use and were consequently expensive – so that they became affordable for home brewers too.<ref name="hobbybrauer.de 8453" />
+
+In the early 2010s, [[Tunable diode laser absorption spectroscopy|TDLAS]] technology became available for completely non-destructive measurements of the internal pressure of sealed bottles. The method is based on the property of certain gas-phase molecules to absorb light only at specific wavelengths, and enables highly selective and precise measurement of gas presence, partial pressure and total pressure in the headspace of transparent or at least partially transparent bottles.<ref name="Antares Vision Group" /> TDLAS laser aphrometers are available as mobile handheld or laboratory devices and as fully automated in-line inspection systems – including for 100 per cent inspections – but, due to their high purchase costs, have so far been largely restricted to applications involving very high-value test objects<ref name="Figaro Vin" /> or high-volume, highly technical filling lines.<ref name="FSM" />
+
+In current analytical methods used in brewing and winemaking, the mechanical bottle manometer continues to be cited as the standard analytical instrument for measuring carbon dioxide content.<ref name="MEBAK" /><ref name="OIV" />
+
+== Designs ==
+Today, the following designs of bottle manometers are particularly common:<ref name="LIGAPAL" /><ref name="Schliessmann" />
+
+*Hollow-needle models (mechanical measuring principle)
+**for natural, pressed or micro-agglomerate corks
+**for plastic corks
+**for crown caps
+**for beverage cans
+**universal models (can be adapted to different closures by changing the needle)
+Needle-free models (permanent models, mechanical measuring principle)
+**for [[flip-top]] bottles
+**for beer bottles and other bottles with crown caps
+**for sparkling wine and champagne bottles
+**Universal models based on the expansion stopper principle
+**Screw-cap models
+*TDLAS laser models (optical measuring principle)
+
+Models based on the mechanical measuring principle are generally fitted today with analogue pressure gauges (mostly based on the Bourdon tube principle), and in some cases also with mechanical-electrical or electronic pressure sensors and digital displays.
+
+The Permanent models can also be used in domestic and hobby settings, for example to prevent explosions of over-carbonated bottles (so-called ‘bottle bombs’ or ‘kitchen bombs’) when home-brewing or during the secondary fermentation of water kefir.
+
+Bottle pressure gauges are generally not ‘use-and-forget’ instruments and must be used and maintained in accordance with the manufacturer’s instructions (e.g.<ref name="MattMill" />). They can be damaged or destroyed by, amongst other things, excess pressure, mechanical shocks, being dropped, contamination and a lack of maintenance, and may display incorrect readings. Beverages containing sediment should be kept away from the opening of the fine measuring channel in the bottle adapter, particularly with permanent models, to prevent blockages and resulting measurement errors.
+
+== Weblinks ==
+{{Commonscat|Aphrometer|Bottle pressure gauges|audio=0|video=0}}
+
+== References ==
+<references>
+<ref name="Antares Vision Group">
+{{cite web |url=https://antaresvisiongroup.com/beverage/tdlas-the-laser-spectroscopy-thats-redefining-quality-control-in-the-beverage-industry/ |title=TDLAS: The Laser Spectroscopy That's Redefining Quality Control in the Beverage Industry |publisher=Antares Vision Group |date=2025-06-03 |accessdate=2026-11-07}}</ref>
+<ref name="Figaro Vin">
+{{cite web |author=Bernard Burtschy |url=https://avis-vin.lefigaro.fr/magazine-vin/o112902-un-laser-pour-evaluer-les-vieux-champagnes |title=Un laser pour évaluer les vieux champagnes |publisher=Le Figaro Vin |date=2022-11-22 |language=fr |accessdate=2026-11-07}}</ref>
+<ref name="FSM">
+{{cite web |url=https://www.food-safety.com/articles/9197-new-smart-inline-pressure-measurement-system-for-beverage-inspection-in-clear-bottles |title=New Smart Inline Pressure Measurement System for Beverage Inspection in Clear Bottles |publisher=Food Safety Magazine |date=2024-01-23 |accessdate=2026-11-07}}</ref>
+<ref name="Hetkamp">
+{{cite web |url=https://www.bierbrauerei.net/bierbrauerei-net_bp_flamano.pdf |title=Flaschenmanometer für Bügelflaschen |publisher=Dirk Hetkamp |date=2007-02-01 |work=bierbrauerei.net/Brauhaus Hefezopfe |language=de |accessdate=2026-11-07}}</ref>
+<ref name="hobbybrauer.de 8453">
+{{cite web |url=https://archiv.hobbybrauer.de/modules/name/eBoard/file/viewthread/thread/8453.html |title=Flaschenmanometer |publisher=Michael Plum |work=hobbybrauer.de |language=de |accessdate=2026-10-23}}</ref>
+<ref name="hobbybrauer.de Urban">
+{{cite web |url=https://archiv.hobbybrauer.de/modules/name/eBoard/file/viewthread/thread/31.html |title=Flaschendruckanzeige f.d. Nachgärung |publisher=Michael Plum |work=hobbybrauer.de |date=2002-11-06 |language=de |accessdate=2026-11-07}}</ref>
+<ref name="Jaunay">
+{{cite web |url=https://jaunay.com/family/jaunay3a.html |title=Louis Brunet Jaunay 1816–1887 |editor=Graham Jaunay |work=The Jaunay Journal |accessdate=2026-11-18}}</ref><ref name="LIGAPAL">
+{{cite web |url=https://www.ligapal.com/en/oenologie |title=Œnology |publisher=LIGAPAL |accessdate=2026-11-06}}</ref>
+<ref name="MattMill">
+{{cite web |author=Matthias Hoßfeld |url=https://www.mattmill.de/wp-content/uploads/2015/03/MattMill-Fliptop-manometer-Doku_EN.pdf |title=Flip-Top Manometer MMBM |publisher=MattMill Maschinenbau |date=2014-04-25 |accessdate=2026-11-23}}</ref>
+<ref name="Maumené Indications vins 543">
+{{ cite web | author=Edme-Jules Maumené | title=Indications théoriques et pratiques sur le travail des vins : et en particulier sur celui des vins mousseux | publisher=V. Masson | date=1858 | url=https://gallica.bnf.fr/ark:/12148/bpt6k918635/f548.item | pages=543 | language=fr |accessdate=2026-11-23}}</ref>
+<ref name="Maumené Indications vins 549">
+{{ cite web | author=Edme-Jules Maumené | title=Indications théoriques et pratiques sur le travail des vins : et en particulier sur celui des vins mousseux | publisher=V. Masson | date=1858 | url=https://gallica.bnf.fr/ark:/12148/bpt6k918635/f554.item | pages=549 | language=fr |accessdate=2026-11-23}}</ref>
+<ref name="Maumené Notice travaux scientifiques">
+{{cite web | author=Edme-Jules Maumené | title=Notice sur les travaux scientifiques | publisher=Gauthier-Villars | year=1884 | url=https://archive.org/details/BIUSante_110133x027x02/page/n19/mode/2up | pages=21 | language=fr | accessdate=2026-11-25}}</ref>
+<ref name="MEBAK">
+{{cite web | title=Method B-420.26.009. Carbon Dioxide, Stadler and Zeller – Manometric Method. Rev. 2020-10 | publisher=Mitteleuropäische Brautechnische Analysenkommission (MEBAK®) e.V., Freising, BY, Germany | work=MEBAK online | url= https://www.mebak.org/en/methode/b-420-26-009/carbon-dioxide-stadler-and-zeller-manometric-method/3230 |year=2020 | accessdate=2026-11-25}}</ref>
+<ref name="OIV">
+{{cite web | title=Method OIV-MA-AS314-02: Overpressure measurement of sparkling wines | publisher=International Organisation of Vine and Wine (OIV) |work=Compendium of International Methods of Analysis | year=2003 | url=https://www.oiv.int/public/medias/2524/oiv-ma-as314-02.pdf | accessdate=2026-11-25}}</ref>
+<ref name="Revista CENIC">
+{{cite journal | author=Jaime Wisniak | title=Revision Bibliografica Edme-Jules Maumené | journal=Revista CENIC Ciencias Químicas | volume=54 | pages=52–66 | publisher=Scientific Information System Redalyc | date=2023 | url=https://www.redalyc.org/journal/1816/181676104008/html/ | accessdate=2026-11-23}}</ref>
+<ref name="Schliessmann">
+{{cite web |url=https://www.c-schliessmann.de/media/co2-pressure_gauge_02_2019.pdf |title=CO₂ pressure gauge / aphrometer |publisher=C. Schliessmann Kellerei-Chemie |date=2019-02-01 |accessdate=2026-11-06}}</ref>
+<ref name="Terre de Vins">
+{{cite web |author=Yves Tesson |url=https://www.terredevins.com/actualites/dans-les-secrets-dune-oenotheque |title=Dans les secrets d'une œnothèque |publisher=Terre de Vins |date=2023-12-29 |language=fr |accessdate=2026-11-07}}
+</ref>
+</references>
+
+[[:Category:Pressure gauges]]
+[[:Category:Winemaking]]
+[[:Category:Brewing]]
+[[:Category:Carbonated drinks]]
+[[:Category:Fermented drinks]]

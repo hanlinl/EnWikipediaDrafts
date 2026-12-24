@@ -1,0 +1,1711 @@
+{{Short description|Tornadoes in the state of Rio Grande do Sul, Brazil.}}
+{{Draft topics|south-america|stem}}
+{{AfC topic|other}}
+{{AfC submission|||ts=20261218174057|u=Ado LM|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Google Translate, but I did read the entire article with all the tables, and everything seens accurate. The fault of citations were already in the original article, and I don't know any ways to find information on those. I only used LLM (ChatGPT) because there was way too many sources with ''wayb'' on the predefinitions (which is used in the Portuguese Wiki, but not on the English Wiki) and I didn't want to look up each link individually (archive-url). Not a single word was changed by ChatGPT, only the replacements of the links. View the notes.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Ado LM|Ado LM]] ([[User talk:Ado LM|talk]]) 17:40, 18 December 2026 (UTC)}}
+{{AfC submission|d|ai|u=Ado LM|ns=118|decliner=Wikipedian12512|declinets=20261217211144|ts=20261217180303}} <!-- Do not remove this line! -->
+{{AfC submission|d|reason|Please properly attribute which wiki article this was translated from, per prong 5 of [[WP:LLMTRANSLATE]]|u=Ado LM|ns=118|decliner=Sulfurboy|declinets=20261217010728|small=yes|ts=20261217000108}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=As per user talk, submitter personally translated the prose, using LLMs for only template parameters.  Cheers, <sub>[[Wikipedia:Wiki Workers United solidarity|In solidarity]]</sub> [[User:Wikipedian12512|Wikipedian12512]] ([[User talk:Wikipedian12512|Talking is fine]] &#124; [[Special:contributions/Wikipedian12512|contribs]]) 12:25, 18 December 2026 (UTC)}}
+
+{{AfC comment|1=Can you verify that you know both languages fluently enough to ensure it is accurate?  Cheers, <sub>[[Wikipedia:Wiki Workers United solidarity|In solidarity]]</sub> [[User:Wikipedian12512|Wikipedian12512]] ([[User talk:Wikipedian12512|Talking is fine]] &#124; [[Special:contributions/Wikipedian12512|contribs]]) 21:11, 17 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Google Translate to translate from Portuguese (PT-BR) to English. ChatGPT was used to change (I did it manually) the WAYB (waybackmachine) codes that are used on the Portuguese wiki to an archived url used in the English wiki.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Ado LM|Ado LM]] ([[User talk:Ado LM|talk]]) 18:03, 17 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Google Translate to translate from Portuguese (PTBR) to English. ChatGPT was used to change (I did it manually) the WAYB (waybackmachine) codes that are used on the Portuguese wiki to an archived url used in the English wiki.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Ado LM|Ado LM]] ([[User talk:Ado LM|talk]]) 00:01, 17 December 2026 (UTC)}}
+
+----
+
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox
+| title            = Tornadoes in Rio Grande do Sul
+| image            = [[File:Temporal na Maior Praia do Mundo.JPG|250px|alt=Dark storm cloud over the coast of Praia do Cassino]]
+| caption          = Storm over [[Praia do Cassino]], in [[Rio Grande (Rio Grande do Sul)|Rio Grande]], in January 2015.
+| label1           = Area
+| data1            = [[Rio Grande do Sul]], [[Brazil]]
+| label2           = Phenomena
+| data2            = [[Tornado]]es and [[Waterspout|Waterspout]]s
+| label3           = Organization
+| data3            = Historical records by date and location
+| label4           = Intensity
+| data4            = [[Fujita scale|Fujita]] and [[Enhanced Fujita scale|Enhanced Fujita]]
+}}
+
+Article translated from: [[:pt:Lista_de_tornados_no_Rio_Grande_do_Sul|Lista de tornados no Rio Grande do Sul (PR-BR)]]
+
+This list of tornadoes in Rio Grande do Sul compiles records of [[Tornado|tornadoes]] and [[Waterspout|waterspouts]] in the Brazilian state of [[Rio Grande do Sul]], providing information on the location, damage, and intensity of events that have occurred in urban areas, open fields, and over bodies of water.<ref>{{Cite journal |last1=Writzl |first1=Luana |last2=Wollmann |first2=Cássio Arthur |last3=Iensse |first3=Amanda Comassetto |last4=Silva |first4=Aline Nunes da |date=2020-09-03 |title=Gênese e probabilidade ocorrência de tornados no Rio Grande do Sul, Brasil |url=https://periodicos.ufsm.br/cienciaenatura/article/view/e19%27 |journal=Ciência e Natura |language=pt |volume=42 |pages=e18 |doi=10.5902/2179460X40840 |issn=2179-460X}}</ref>
+
+The northern part of Rio Grande do Sul is one of the areas with the highest concentration of recorded tornadoes in [[South Region, Brazil|Southern Brazil]]. Events occurring in rural areas, at night, or without witnesses may have gone undocumented, which makes it difficult to compare different time periods or calculate the true frequency of the phenomenon.<ref>{{Cite journal |last1=Lopes |first1=Murilo Machado |last2=Nascimento |first2=Ernani de Lima |date=2025-04-30 |title=Climatology of tornado occurrences in southern Brazil |url=https://periodicos.ufsm.br/cienciaenatura/article/view/84051 |journal=Ciência e Natura |language=en |volume=47 |issue=esp. 3 |article-number=e84051 |doi=10.5902/2179460X84051 |issn=2179-460X}}</ref>
+
+Damage surveys, photographs, and meteorological analyses make it possible to confirm some of these events, though identifying historical accounts as tornadoes can still be uncertain. Intensity is estimated based on the observed damage, with careful consideration given to the characteristics of the affected structures and vegetation.<ref name="Confirmação_de_tornados_–_PREVOTS2023-1">{{Cite web |date=2023-11-29 |title=Confirmação de tornados – PREVOTS |url=https://prevots.org/2023/11/confirmacao-de-tornados/ |access-date=2026-12-15 |language=pt-BR}}</ref><ref name="US_Department_of_Commerce-1">{{Cite web |last=US Department of Commerce |first=NOAA |title=The Enhanced Fujita Scale (EF Scale) |url=https://www.weather.gov/oun/efscale |access-date=2026-12-15 |website=www.weather.gov |publisher=NOAA's National Weather Service |language=EN-US}}</ref>
+
+== List criteria and conventions ==
+
+=== Identification and documentation ===
+The text compiles incidents that took place within the territory of Rio Grande do Sul, including its coastal or inland waters. Waterspouts are classified as such when the atmospheric circulation makes contact with the surface. A funnel-shaped cloud, without evidence of such contact, is not sufficient to confirm a tornado.<ref name="Confirmação_de_tornados_–_PREVOTS2023-1" />
+
+Confirmation may combine images and eyewitness accounts with radar data and damage assessments, as tornadoes and downbursts can destroy trees and structures, leaving distinct patterns on the ground. When an assessment yields only a hypothesis, the event is classified as probable, possible, or unconfirmed.<ref name="Confirmação_de_tornados_–_PREVOTS2023-1" />
+
+A single event can span multiple municipalities, and a storm may produce a family of tornadoes; therefore, each row corresponds to a record, not necessarily a distinct tornado. Entries for sequential or simultaneous tornadoes are kept separate when they were recorded as such. The damage clusters from June 2018, for instance, do not represent just three tornadoes, as a subsequent reconstruction identified ten separate paths across the state.<ref>{{Cite journal |last=Murilo Machado Lopes, Maurício Ilha de Oliveira, Vitor Goede, Vanessa Ferreira, Ernani de Lima Nascimento |year=2025 |title=Damage Survey and Multisensor Analysis of a Cold Season Tornado Outbreak in Southern Brazil |url=https://journals.ametsoc.org/view/journals/apme/64/7/JAMC-D-24-0146.1.xml |access-date=2026-11-11 |journal=Journal of Applied Meteorology and Climatology |volume=64 |issue=7 |pages=831–855 |language=en |doi=10.1175/JAMC-D-24-0146.1 |bibcode=2025JApMC..64..831L }}</ref>
+
+A question mark or "N/I" signifies information not established in the cited documentation. The symbol "≥" denotes a minimum, while "~" or "approximately" indicates an estimate. A notation indicating a lack of a source applies to data in a given row that remains unverified, even if other information in that same row is already documented. The absence of reports regarding victims does not, in itself, equate to a confirmed count of zero.
+
+=== Intensity classification ===
+The [[Fujita scale]] (denoted by F) and the [[Enhanced Fujita scale]] (denoted by EF) estimate intensity based on damage, using different wind speed ranges. "FU" indicates an undetermined intensity. This list retains the scale used in the cited assessment, with a note whenever a classification is preliminary or when no specific supporting evidence could be found.<ref name="US_Department_of_Commerce-1" />
+
+The speeds on the scales are estimates, not direct measurements of the wind within each tornado. A gust recorded by a nearby station cannot be used as the tornado's wind speed, as the equipment may have been located outside the area actually struck.<ref name="US_Department_of_Commerce-1" />
+
+=== Fujita Scale ===
+{{Main|Fujita scale}}
+{| class="wikitable" style="width:100%;max-width:38em;font-size:90%;"
+|+ Speed ​​ranges and approximate equivalents in km/h<ref name="US_Department_of_Commerce-1" />
+! scope="col" | Rating
+! scope="col" | km/h
+! scope="col" | mph
+|-
+! scope="row" style="background-color:#b7e4e8;color:#202122;" | F0
+| 64–116
+| 40–72
+|-
+! scope="row" style="background-color:#a6d9a8;color:#202122;" | F1
+| 117–180
+| 73–112
+|-
+! scope="row" style="background-color:#ffe082;color:#202122;" | F2
+| 182–253
+| 113–157
+|-
+! scope="row" style="background-color:#ffba75;color:#202122;" | F3
+| 254–332
+| 158–206
+|-
+! scope="row" style="background-color:#ed8c8c;color:#202122;" | F4
+| 333–418
+| 207–260
+|-
+! scope="row" style="background-color:#d6a1de;color:#202122;" | F5
+| 418–512
+| 260–318
+|}
+
+=== Enhanced Fujita Scale ===
+{{Main|Enhanced Fujita scale}}
+{| class="wikitable" style="width:100%;max-width:38em;font-size:90%;"
+|+ Speed ​​ranges and approximate equivalents in km/h<ref name="US_Department_of_Commerce-1" />
+! scope="col" | Rating
+! scope="col" | km/h
+! scope="col" | mph
+|-
+! scope="row" style="background-color:#b7e4e8;color:#202122;" | EF0
+| 105–137
+| 65–85
+|-
+! scope="row" style="background-color:#a6d9a8;color:#202122;" | EF1
+| 138–177
+| 86–110
+|-
+! scope="row" style="background-color:#ffe082;color:#202122;" | EF2
+| 179–217
+| 111–135
+|-
+! scope="row" style="background-color:#ffba75;color:#202122;" | EF3
+| 219–266
+| 136–165
+|-
+! scope="row" style="background-color:#ed8c8c;color:#202122;" | EF4
+| 267–322
+| 166–200
+|-
+! scope="row" style="background-color:#d6a1de;color:#202122;" | EF5
+| More than 322
+| More than 200
+|}
+
+== Map of records ==
+The points represent municipal seats, with coordinates taken from the [[Brazilian Institute of Geography and Statistics]] (IBGE) database of localities. They serve as reference points for locating the records, rather than indicating the exact formation positions or paths of the tornadoes. Selecting a point allows you to view the dates and access the corresponding entries in the list. Records that span neighboring municipalities may appear under more than one point.<ref>{{Cite web |title=Index of /organizacao_do_territorio/estrutura_territorial/localidades/Localidades_do_Brasil/2022 |url=https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/localidades/Localidades_do_Brasil/2022/ |access-date=2026-12-16 |website=geoftp.ibge.gov.br}}</ref>
+
+<mapframe latitude="-30.20" longitude="-53.20" zoom="6" width="full" height="520" align="center" text="Records of tornadoes in Rio Grande do Sul. Zoom in on the map and select the points to view the dates.">
+[{"type":"ExternalData","service":"geoshape","ids":"Q40030","properties":{"fill":"#e7eef6","fill-opacity":0.06,"stroke":"#526780","stroke-width":2}},{"type":"FeatureCollection","features":[{"type":"Feature","geometry":{"type":"Point","coordinates":[-54.165000915527344,-31.868099212646484]},"properties":{"title":"Aceguá","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-062|07/09/2009]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.03459930419922,-28.17639923095703]},"properties":{"title":"Água Santa","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-118|12/06/2018]] · F3","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-53.03450012207031,-27.251800537109375]},"properties":{"title":"Alpestre","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-101|19/11/2015]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.077301025390625,-29.998199462890625]},"properties":{"title":"Alvorada","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-011|15/12/1975]] · F3<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-012|?/02/1976]] · F3","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.28300094604492,-28.85770034790039]},"properties":{"title":"Antônio Prado","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-006|13/08/1959]] · F4<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-027|11/12/2003]]<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-030|25/05/2004]] · F3","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.49440002441406,-30.905799865722656]},"properties":{"title":"Arambaré","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-072|14/12/2011]] · F0<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-073|14/12/2011]] · F0<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-128|31/01/2020]] · F0","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.415199279785156,-27.40999984741211]},"properties":{"title":"Barra do Rio Azul","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-158|04/11/2026]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-54.11199951171875,-27.66860008239746]},"properties":{"title":"Boa Vista do Buricá","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-050|14/11/2007]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-50.43619918823242,-28.66950035095215]},"properties":{"title":"Bom Jesus","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-022|20/07/2001]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-54.91019821166992,-28.730300903320312]},"properties":{"title":"Bossoroca","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-147|08/05/2025]]<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-148|08/05/2025]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.59189987182617,-29.557600021362305]},"properties":{"title":"Brochier","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-109|08/06/2017]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-54.82659912109375,-29.8843994140625]},"properties":{"title":"Cacequi","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-088|16/03/2014]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.81290054321289,-30.85140037536621]},"properties":{"title":"Camaquã","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-132|12/02/2021]]<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-152|29/01/2026]] · F0","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.207801818847656,-28.587200164794922]},"properties":{"title":"Camargo","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-129|25/02/2020]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-50.14550018310547,-29.048099517822266]},"properties":{"title":"Cambará do Sul","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-136|12/10/2021]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-53.80550003051758,-27.67569923400879]},"properties":{"title":"Campo Novo","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-140|12/07/2023]] · F3","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-50.811100006103516,-29.362499237060547]},"properties":{"title":"Canela","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-070|22/07/2010]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.67729949951172,-31.397600173950195]},"properties":{"title":"Canguçu","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-081|03/05/2013]] · F2<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-106|09/03/2017]] · F0<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-154|15/02/2026]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.18000030517578,-29.92180061340332]},"properties":{"title":"Canoas","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-008|14/10/1959]]<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-102|18/12/2015]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.395198822021484,-28.128000259399414]},"properties":{"title":"Capão Bonito do Sul","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-113|08/06/2017]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-50.0181999206543,-29.75790023803711]},"properties":{"title":"Capão da Canoa","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-046|20/12/2006]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.49980163574219,-31.76420021057129]},"properties":{"title":"Capão do Leão","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-096|20/09/2014]] · F0","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-50.51300048828125,-30.14590072631836]},"properties":{"title":"Capivari do Sul","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-071|14/12/2011]] · F0<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-105|25/01/2017]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.500701904296875,-29.2992000579834]},"properties":{"title":"Carlos Barbosa","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-045|18/12/2006]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.17679977416992,-29.173099517822266]},"properties":{"title":"Caxias do Sul","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-110|08/06/2017]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.62799835205078,-29.958799362182617]},"properties":{"title":"Charqueadas","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-069|20/12/2009]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.03229904174805,-27.953800201416016]},"properties":{"title":"Charrua","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-112|08/06/2017]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-53.941200256347656,-27.922800064086914]},"properties":{"title":"Chiapetta","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-116|11/06/2018]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-50.20719909667969,-30.18400001525879]},"properties":{"title":"Cidreira","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-097|21/09/2014]] · F0","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.87620162963867,-28.34309959411621]},"properties":{"title":"Ciríaco","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-118|12/06/2018]] · F3","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.992698669433594,-28.52720069885254]},"properties":{"title":"Colorado","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-114|08/06/2017]] · F0","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-53.70800018310547,-27.71809959411621]},"properties":{"title":"Coronel Bicaco","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-140|12/07/2023]] · F3","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.30009841918945,-28.12660026550293]},"properties":{"title":"Coxilha","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-106|09/03/2017]] · F0<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-118|12/06/2018]] · F3","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-54.102500915527344,-27.497900009155273]},"properties":{"title":"Crissiumal","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-035|20/06/2005]]<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-139|12/07/2023]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-53.60580062866211,-28.645099639892578]},"properties":{"title":"Cruz Alta","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-023|03/10/2002]] · F3","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-54.36349868774414,-27.508899688720703]},"properties":{"title":"Doutor Maurício Cardoso","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-138|12/07/2023]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.52119827270508,-30.541500091552734]},"properties":{"title":"Encruzilhada do Sul","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-078|17/01/2013]]<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-154|15/02/2026]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.91320037841797,-27.71030044555664]},"properties":{"title":"Engenho Velho","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-032|17/05/2005]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.302799224853516,-27.852100372314453]},"properties":{"title":"Erebango","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-040|01/01/2006]] · F1<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-092|12/04/2014]] · F2<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-108|07/06/2017]] · F0","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.27429962158203,-27.635299682617188]},"properties":{"title":"Erechim","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-074|31/12/2011]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.56990051269531,-27.38960075378418]},"properties":{"title":"Erval Grande","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-149|09/05/2025]] · F2<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-158|04/11/2026]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.844600677490234,-28.726299285888672]},"properties":{"title":"Espumoso","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-064|14/10/2009]] · F2<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-111|08/06/2017]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.348201751708984,-29.223899841308594]},"properties":{"title":"Farroupilha","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-123|31/10/2018]] · F1<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-151|23/12/2025]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.18370056152344,-29.035200119018555]},"properties":{"title":"Flores da Cunha","description":"[[LList of tornadoes in Rio Grande do Sul#registro-RS-122|31/10/2018]] · F1<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-150|08/12/2025]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.0968017578125,-29.38479995727539]},"properties":{"title":"Forquetinha","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-089|08/04/2014]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.76279830932617,-29.905799865722656]},"properties":{"title":"General Câmara","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-020|20/07/2001]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.035099029541016,-28.43160057067871]},"properties":{"title":"Gentil","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-146|11/05/2024]] · F0","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.222599029541016,-27.891399383544922]},"properties":{"title":"Getúlio Vargas","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-040|01/01/2006]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-54.34920120239258,-28.030000686645508]},"properties":{"title":"Giruá","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-155|28/07/2026]] · F3","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-50.87099838256836,-29.378799438476562]},"properties":{"title":"Gramado","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-070|22/07/2010]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.32929992675781,-30.11400032043457]},"properties":{"title":"Guaíba","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-013|?/?/1978]] · F3<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-124|24/02/2019]] · F0","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.41680145263672,-29.552200317382812]},"properties":{"title":"Harmonia","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-109|08/06/2017]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-54.30849838256836,-27.627500534057617]},"properties":{"title":"Horizontina","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-138|12/07/2023]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-53.96849822998047,-27.564899444580078]},"properties":{"title":"Humaitá","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-140|12/07/2023]] · F3","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-53.12689971923828,-29.4242000579834]},"properties":{"title":"Ibarama","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-093|03/07/2014]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.638301849365234,-28.373300552368164]},"properties":{"title":"Ibiraiaras","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-137|13/12/2021]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-50.13370132446289,-29.97260093688965]},"properties":{"title":"Imbé","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-003|12/08/1959]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-56.55720138549805,-29.121599197387695]},"properties":{"title":"Itaqui","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-015|28/10/1997]] · F3","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.4552001953125,-27.382099151611328]},"properties":{"title":"Itatiba do Sul","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-158|04/11/2026]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.160701751708984,-29.592599868774414]},"properties":{"title":"Ivoti","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-038|14/10/2005]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-53.68320083618164,-29.228700637817383]},"properties":{"title":"Júlio de Castilhos","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-098|04/02/2015]]<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-160|19/02/2024]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.96329879760742,-29.46660041809082]},"properties":{"title":"Lajeado","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-009|01/09/1967]] · F3","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-50.2052001953125,-29.677799224853516]},"properties":{"title":"Maquiné","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-051|05/01/2008]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.55690002441406,-29.549100875854492]},"properties":{"title":"Maratá","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-109|08/06/2017]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.095001220703125,-29.327800750732422]},"properties":{"title":"Marques de Souza","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-089|08/04/2014]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.127899169921875,-29.524799346923828]},"properties":{"title":"Mato Leitão","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-055|11/09/2008]] · F1/F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-50.91630172729492,-31.107500076293945]},"properties":{"title":"Mostardas","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-042|24/02/2006]]<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-134|14/02/2021]] · F0<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-135|14/02/2021]] · F0","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.184600830078125,-28.315799713134766]},"properties":{"title":"Muitos Capões","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-036|29/08/2005]] · F4","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-54.1068000793457,-27.608699798583984]},"properties":{"title":"Nova Candelária","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-140|12/07/2023]] · F3","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.304500579833984,-29.030099868774414]},"properties":{"title":"Nova Pádua","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-150|08/12/2025]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.11289978027344,-29.375900268554688]},"properties":{"title":"Nova Petrópolis","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-083|24/02/2014]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-54.500301361083984,-27.578100204467773]},"properties":{"title":"Novo Machado","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-138|12/07/2023]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-50.27299880981445,-29.88909912109375]},"properties":{"title":"Osório","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-017|13/02/1999]] · F1/F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-50.509700775146484,-30.26059913635254]},"properties":{"title":"Palmares do Sul","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-028|11/01/2004]] · F3<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-057|08/11/2008]]<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-130|13/11/2020]] · F0<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-152|29/01/2026]] · F0","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-53.313201904296875,-27.901599884033203]},"properties":{"title":"Palmeira das Missões","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-141|12/07/2023]]<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-161|07/11/2026]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.371299743652344,-30.189899444580078]},"properties":{"title":"Pantano Grande","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-078|17/01/2013]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.39690017700195,-29.638999938964844]},"properties":{"title":"Pareci Novo","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-053|10/09/2008]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.395599365234375,-28.25160026550293]},"properties":{"title":"Passo Fundo","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-031|19/12/2004]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-53.58539962768555,-31.732500076293945]},"properties":{"title":"Pedras Altas","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-157|21/09/2026]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.8218994140625,-31.861600875854492]},"properties":{"title":"Pedro Osório","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-096|20/09/2014]] · F0<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-156|06/08/2026]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.34239959716797,-31.719600677490234]},"properties":{"title":"Pelotas","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-153|12/02/2026]] · F0","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.67879867553711,-28.058799743652344]},"properties":{"title":"Pontão","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-064|14/10/2009]] · F2<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-117|12/06/2018]] · F3","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.228599548339844,-30.028200149536133]},"properties":{"title":"Porto Alegre","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-007|15/08/1959]]<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-008|14/10/1959]]<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-018|11/10/2000]] · F3<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-029|11/01/2004]]<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-041|24/02/2006]]<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-044|02/03/2006]]<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-084|24/02/2014]] · F0<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-085|24/02/2014]] · F0<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-086|24/02/2014]] · F0<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-087|24/02/2014]] · F0","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-53.6416015625,-27.662399291992188]},"properties":{"title":"Redentora","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-080|04/04/2013]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-53.37049865722656,-29.815099716186523]},"properties":{"title":"Restinga Sêca","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-095|30/08/2014]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.097801208496094,-32.030799865722656]},"properties":{"title":"Rio Grande","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-059|27/03/2009]] · F0<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-104|03/01/2017]]<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-125|05/03/2019]]<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-127|14/05/2019]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.807098388671875,-27.780399322509766]},"properties":{"title":"Ronda Alta","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-047|20/10/2007]] · F2<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-117|12/06/2018]] · F3","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.907901763916016,-27.831300735473633]},"properties":{"title":"Rondinha","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-117|12/06/2018]] · F3","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-54.91590118408203,-30.259199142456055]},"properties":{"title":"Rosário do Sul","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-094|04/07/2014]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-55.53239822387695,-30.889400482177734]},"properties":{"title":"Sant'Ana do Livramento","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-142|25/12/2023]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-53.25170135498047,-28.373899459838867]},"properties":{"title":"Santa Bárbara do Sul","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-034|20/05/2005]]<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-077|28/07/2012]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.4286003112793,-29.713699340820312]},"properties":{"title":"Santa Cruz do Sul","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-010|05/12/1975]] · F0","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-54.081199645996094,-30.33489990234375]},"properties":{"title":"Santa Margarida do Sul","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-075|20/01/2012]] · F0","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-53.8036003112793,-29.685199737548828]},"properties":{"title":"Santa Maria","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-025|08/07/2003]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-50.99380111694336,-29.499500274658203]},"properties":{"title":"Santa Maria do Herval","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-016|?/07/1998]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-53.36949920654297,-33.521400451660156]},"properties":{"title":"Santa Vitória do Palmar","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-058|25/12/2008]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.69169998168945,-28.39929962158203]},"properties":{"title":"Santo Antônio do Planalto","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-039|16/12/2005]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-53.7775993347168,-27.85059928894043]},"properties":{"title":"Santo Augusto","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-159|07/11/2026]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-54.66780090332031,-27.8218994140625]},"properties":{"title":"Santo Cristo","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-067|30/11/2009]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-56.005401611328125,-28.661100387573242]},"properties":{"title":"São Borja","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-099|10/11/2015]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-50.58140182495117,-29.447200775146484]},"properties":{"title":"São Francisco de Paula","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-024|08/07/2003]] · F3<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-026|12/11/2003]]<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-033|20/05/2005]] · F2<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-107|12/03/2017]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-54.31919860839844,-30.339099884033203]},"properties":{"title":"São Gabriel","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-056|06/11/2008]] · F0/F1<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-088|16/03/2014]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.82740020751953,-27.82029914855957]},"properties":{"title":"São João da Urtiga","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-061|01/08/2009]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.03889846801758,-32.00699996948242]},"properties":{"title":"São José do Norte","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-059|27/03/2009]] · F0<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-131|10/02/2021]] · F0<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-152|29/01/2026]] · F0","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.48419952392578,-29.537700653076172]},"properties":{"title":"São José do Sul","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-109|08/06/2017]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.06589889526367,-28.97010040283203]},"properties":{"title":"São Marcos","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-122|31/10/2018]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-53.854400634765625,-29.535200119018555]},"properties":{"title":"São Martinho da Serra","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-144|27/04/2024]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-54.550498962402344,-28.547100067138672]},"properties":{"title":"São Miguel das Missões","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-103|24/04/2016]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-53.24610137939453,-27.773799896240234]},"properties":{"title":"São Pedro das Missões","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-119|24/08/2018]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-53.56769943237305,-30.167699813842773]},"properties":{"title":"São Sepé","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-143|21/03/2024]] · EF2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.921600341796875,-27.943500518798828]},"properties":{"title":"Sarandi","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-117|12/06/2018]] · F3","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-53.401798248291016,-27.482900619506836]},"properties":{"title":"Seberi","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-005|12/08/1959]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-53.946800231933594,-27.632299423217773]},"properties":{"title":"Sede Nova","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-140|12/07/2023]] · F3","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-54.54249954223633,-28.027999877929688]},"properties":{"title":"Senador Salgado Filho","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-155|28/07/2026]] · F3","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.25680160522461,-27.983600616455078]},"properties":{"title":"Sertão","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-117|12/06/2018]] · F3","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-54.4630012512207,-28.13249969482422]},"properties":{"title":"Sete de Setembro","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-155|28/07/2026]] · F3","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.510501861572266,-28.830400466918945]},"properties":{"title":"Soledade","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-090|12/04/2014]] · F1<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-111|08/06/2017]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.71670150756836,-29.685300827026367]},"properties":{"title":"Tabaí","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-054|10/09/2008]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.01100158691406,-28.067100524902344]},"properties":{"title":"Tapejara","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-091|12/04/2014]] · F2<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-112|08/06/2017]] · F2<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-118|12/06/2018]] · F3","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.394901275634766,-30.672000885009766]},"properties":{"title":"Tapes","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-079|17/02/2013]] · F0","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.09080123901367,-31.289400100708008]},"properties":{"title":"Tavares","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-133|14/02/2021]] · F0","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-49.72560119628906,-29.339799880981445]},"properties":{"title":"Torres","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-121|24/10/2018]] · F0","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-50.131500244140625,-29.986000061035156]},"properties":{"title":"Tramandaí","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-003|12/08/1959]] · F2","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-54.23500061035156,-27.77829933166504]},"properties":{"title":"Três de Maio","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-048|28/10/2007]] · F2<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-049|01/11/2007]] · F2<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-066|24/11/2009]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.719398498535156,-29.945499420166016]},"properties":{"title":"Triunfo","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-052|05/09/2008]] · F1","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.53730010986328,-27.923799514770508]},"properties":{"title":"Tupanci do Sul","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-063|22/09/2009]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-53.83649826049805,-29.08489990234375]},"properties":{"title":"Tupanciretã","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-145|27/04/2024]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-54.47890090942383,-27.759899139404297]},"properties":{"title":"Tuparendi","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-100|10/11/2015]] · F0","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-50.93790054321289,-28.502300262451172]},"properties":{"title":"Vacaria","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-021|20/07/2001]]<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-065|13/11/2009]]<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-120|21/10/2018]] · F0","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.19200134277344,-29.60569953918457]},"properties":{"title":"Venâncio Aires","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-068|02/12/2009]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.549198150634766,-28.938800811767578]},"properties":{"title":"Veranópolis","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-006|13/08/1959]] · F4<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-115|08/06/2017]]","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-51.02579879760742,-30.082199096679688]},"properties":{"title":"Viamão","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-014|09/01/1995]]<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-018|11/10/2000]] · F3<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-019|20/07/2001]]<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-084|24/02/2014]] · F0<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-085|24/02/2014]] · F0<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-086|24/02/2014]] · F0<br>[[List of tornadoes in Rio Grande do Sul#registro-RS-087|24/02/2014]] · F0","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.14289855957031,-28.10890007019043]},"properties":{"title":"Vila Lângaro","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-118|12/06/2018]] · F3","marker-color":"#2166ac","marker-size":"small"}},{"type":"Feature","geometry":{"type":"Point","coordinates":[-52.152000427246094,-28.534099578857422]},"properties":{"title":"Vila Maria","description":"[[List of tornadoes in Rio Grande do Sul#registro-RS-002|15/06/1942]]","marker-color":"#2166ac","marker-size":"small"}}]}]
+</mapframe>
+
+The map brings together 134 reference points for 153 records. No coordinates were assigned to [[#registro-RS-001|Tronqueira, 04/13/1821]], [[#registro-RS-037|Coxilha Cerca Velha, 09/10/2005]], [[#registro-RS-043|São Simão, 02/24/2006]], [[#registro-RS-060|Lagoa dos Patos, 03/28/2009]], [[#registro-RS-076|Guaíba, 02/24/2012]], or [[#registro-RS-082|Taim, 02/02/2014]], as the available location information is ambiguous or insufficient.
+
+<div class="mw-collapsible">
+'''Locations and dates represented on the map'''
+<div class="mw-collapsible-content">
+* [[Aceguá]]: [[#registro-RS-062|07/09/2009]].
+* [[Água Santa (Rio Grande do Sul)|Água Santa]]: [[#registro-RS-118|12/06/2018]].
+* [[Alpestre]]: [[#registro-RS-101|19/11/2015]].
+* [[Alvorada (Rio Grande do Sul)|Alvorada]]: [[#registro-RS-011|15/12/1975]], [[#registro-RS-012|?/02/1976]].
+* [[Antônio Prado]]: [[#registro-RS-006|13/08/1959]], [[#registro-RS-027|11/12/2003]], [[#registro-RS-030|25/05/2004]].
+* [[Arambaré]]: [[#registro-RS-072|14/12/2011]], [[#registro-RS-073|14/12/2011]], [[#registro-RS-128|31/01/2020]].
+* [[Barra do Rio Azul]]: [[#registro-RS-158|04/11/2026]].
+* [[Boa Vista do Buricá]]: [[#registro-RS-050|14/11/2007]].
+* [[Bom Jesus, Rio Grande do Sul|Bom Jesus]]: [[#registro-RS-022|20/07/2001]].
+* [[Bossoroca]]: [[#registro-RS-147|08/05/2025]], [[#registro-RS-148|08/05/2025]].
+* [[Brochier]]: [[#registro-RS-109|08/06/2017]].
+* [[Cacequi]]: [[#registro-RS-088|16/03/2014]].
+* [[Camaquã]]: [[#registro-RS-132|12/02/2021]], [[#registro-RS-152|29/01/2026]].
+* [[Camargo, Rio Grande do Sul|Camargo]]: [[#registro-RS-129|25/02/2020]].
+* [[Cambará do Sul]]: [[#registro-RS-136|12/10/2021]].
+* [[Campo Novo]]: [[#registro-RS-140|12/07/2023]].
+* [[Canela, Rio Grande do Sul|Canela]]: [[#registro-RS-070|22/07/2010]].
+* [[Canguçu]]: [[#registro-RS-081|03/05/2013]], [[#registro-RS-106|09/03/2017]], [[#registro-RS-154|15/02/2026]].
+* [[Canoas]]: [[#registro-RS-008|14/10/1959]], [[#registro-RS-102|18/12/2015]].
+* [[Capão Bonito do Sul]]: [[#registro-RS-113|08/06/2017]].
+* [[Capão da Canoa]]: [[#registro-RS-046|20/12/2006]].
+* [[Capão do Leão]]: [[#registro-RS-096|20/09/2014]].
+* [[Capivari do Sul]]: [[#registro-RS-071|14/12/2011]], [[#registro-RS-105|25/01/2017]].
+* [[Carlos Barbosa]]: [[#registro-RS-045|18/12/2006]].
+* [[Caxias do Sul]]: [[#registro-RS-110|08/06/2017]].
+* [[Charqueadas]]: [[#registro-RS-069|20/12/2009]].
+* [[Charrua, Rio Grande do Sul|Charrua]]: [[#registro-RS-112|08/06/2017]].
+* [[Chiapetta]]: [[#registro-RS-116|11/06/2018]].
+* [[Cidreira]]: [[#registro-RS-097|21/09/2014]].
+* [[Ciríaco]]: [[#registro-RS-118|12/06/2018]].
+* [[Colorado, Rio Grande do Sul|Colorado]]: [[#registro-RS-114|08/06/2017]].
+* [[Coronel Bicaco]]: [[#registro-RS-140|12/07/2023]].
+* [[Coxilha]]: [[#registro-RS-106|09/03/2017]], [[#registro-RS-118|12/06/2018]].
+* [[Crissiumal]]: [[#registro-RS-035|20/06/2005]], [[#registro-RS-139|12/07/2023]].
+* [[Cruz Alta, Rio Grande do Sul|Cruz Alta]]: [[#registro-RS-023|03/10/2002]].
+* [[Doutor Maurício Cardoso]]: [[#registro-RS-138|12/07/2023]].
+* [[Encruzilhada do Sul]]: [[#registro-RS-078|17/01/2013]], [[#registro-RS-154|15/02/2026]].
+* [[Engenho Velho]]: [[#registro-RS-032|17/05/2005]].
+* [[Erebango]]: [[#registro-RS-040|01/01/2006]], [[#registro-RS-092|12/04/2014]], [[#registro-RS-108|07/06/2017]].
+* [[Erechim]]: [[#registro-RS-074|31/12/2011]].
+* [[Erval Grande]]: [[#registro-RS-149|09/05/2025]], [[#registro-RS-158|04/11/2026]].
+* [[Espumoso]]: [[#registro-RS-064|14/10/2009]], [[#registro-RS-111|08/06/2017]].
+* [[Farroupilha]]: [[#registro-RS-123|31/10/2018]], [[#registro-RS-151|23/12/2025]].
+* [[Flores da Cunha]]: [[#registro-RS-122|31/10/2018]], [[#registro-RS-150|08/12/2025]].
+* [[Forquetinha]]: [[#registro-RS-089|08/04/2014]].
+* [[General Câmara]]: [[#registro-RS-020|20/07/2001]].
+* [[Gentil, Rio Grande do Sul|Gentil]]: [[#registro-RS-146|11/05/2024]].
+* [[Getúlio Vargas, Rio Grande do Sul|Getúlio Vargas]]: [[#registro-RS-040|01/01/2006]].
+* [[Giruá]]: [[#registro-RS-155|28/07/2026]].
+* [[Gramado]]: [[#registro-RS-070|22/07/2010]].
+* [[Guaíba]]: [[#registro-RS-013|?/?/1978]], [[#registro-RS-124|24/02/2019]].
+* [[Harmonia, Rio Grande do Sul|Harmonia]]: [[#registro-RS-109|08/06/2017]].
+* [[Horizontina]]: [[#registro-RS-138|12/07/2023]].
+* [[Humaitá, Rio Grande do Sul|Humaitá]]: [[#registro-RS-140|12/07/2023]].
+* [[Ibarama]]: [[#registro-RS-093|03/07/2014]].
+* [[Ibiraiaras]]: [[#registro-RS-137|13/12/2021]].
+* [[Imbé]]: [[#registro-RS-003|12/08/1959]].
+* [[Itaqui]]: [[#registro-RS-015|28/10/1997]].
+* [[Itatiba do Sul]]: [[#registro-RS-158|04/11/2026]].
+* [[Ivoti]]: [[#registro-RS-038|14/10/2005]].
+* [[Júlio de Castilhos, Rio Grande do Sul|Júlio de Castilhos]]: [[#registro-RS-098|04/02/2015]], [[#registro-RS-160|19/02/2024]].
+* [[Lajeado, Rio Grande do Sul|Lajeado]]: [[#registro-RS-009|01/09/1967]].
+* [[Maquiné]]: [[#registro-RS-051|05/01/2008]].
+* [[Maratá]]: [[#registro-RS-109|08/06/2017]].
+* [[Marques de Souza]]: [[#registro-RS-089|08/04/2014]].
+* [[Mato Leitão]]: [[#registro-RS-055|11/09/2008]].
+* [[Mostardas]]: [[#registro-RS-042|24/02/2006]], [[#registro-RS-134|14/02/2021]], [[#registro-RS-135|14/02/2021]].
+* [[Muitos Capões]]: [[#registro-RS-036|29/08/2005]].
+* [[Nova Candelária]]: [[#registro-RS-140|12/07/2023]].
+* [[Nova Pádua]]: [[#registro-RS-150|08/12/2025]].
+* [[Nova Petrópolis]]: [[#registro-RS-083|24/02/2014]].
+* [[Novo Machado]]: [[#registro-RS-138|12/07/2023]].
+* [[Osório, Rio Grande do Sul|Osório]]: [[#registro-RS-017|13/02/1999]].
+* [[Palmares do Sul]]: [[#registro-RS-028|11/01/2004]], [[#registro-RS-057|08/11/2008]], [[#registro-RS-130|13/11/2020]], [[#registro-RS-152|29/01/2026]].
+* [[Palmeira das Missões]]: [[#registro-RS-141|12/07/2023]], [[#registro-RS-161|07/11/2026]].
+* [[Pantano Grande]]: [[#registro-RS-078|17/01/2013]].
+* [[Pareci Novo]]: [[#registro-RS-053|10/09/2008]].
+* [[Passo Fundo]]: [[#registro-RS-031|19/12/2004]].
+* [[Pedras Altas]]: [[#registro-RS-157|21/09/2026]].
+* [[Pedro Osório]]: [[#registro-RS-096|20/09/2014]], [[#registro-RS-156|06/08/2026]].
+* [[Pelotas]]: [[#registro-RS-153|12/02/2026]].
+* [[Pontão]]: [[#registro-RS-064|14/10/2009]], [[#registro-RS-117|12/06/2018]].
+* [[Porto Alegre]]: [[#registro-RS-007|15/08/1959]], [[#registro-RS-008|14/10/1959]], [[#registro-RS-018|11/10/2000]], [[#registro-RS-029|11/01/2004]], [[#registro-RS-041|24/02/2006]], [[#registro-RS-044|02/03/2006]], [[#registro-RS-084|24/02/2014]], [[#registro-RS-085|24/02/2014]], [[#registro-RS-086|24/02/2014]], [[#registro-RS-087|24/02/2014]].
+* [[Redentora]]: [[#registro-RS-080|04/04/2013]].
+* [[Restinga Seca|Restinga Sêca]]: [[#registro-RS-095|30/08/2014]].
+* [[Rio Grande (Rio Grande do Sul)|Rio Grande]]: [[#registro-RS-059|27/03/2009]], [[#registro-RS-104|03/01/2017]], [[#registro-RS-125|05/03/2019]], [[#registro-RS-127|14/05/2019]].
+* [[Ronda Alta]]: [[#registro-RS-047|20/10/2007]], [[#registro-RS-117|12/06/2018]].
+* [[Rondinha]]: [[#registro-RS-117|12/06/2018]].
+* [[Rosário do Sul]]: [[#registro-RS-094|04/07/2014]].
+* [[Santana do Livramento|Sant'Ana do Livramento]]: [[#registro-RS-142|25/12/2023]].
+* [[Santa Bárbara do Sul]]: [[#registro-RS-034|20/05/2005]], [[#registro-RS-077|28/07/2012]].
+* [[Santa Cruz do Sul]]: [[#registro-RS-010|05/12/1975]].
+* [[Santa Margarida do Sul]]: [[#registro-RS-075|20/01/2012]].
+* [[Santa Maria (Rio Grande do Sul)|Santa Maria]]: [[#registro-RS-025|08/07/2003]].
+* [[Santa Maria do Herval]]: [[#registro-RS-016|?/07/1998]].
+* [[Santa Vitória do Palmar]]: [[#registro-RS-058|25/12/2008]].
+* [[Santo Antônio do Planalto]]: [[#registro-RS-039|16/12/2005]].
+* [[Santo Augusto]]: [[#registro-RS-159|07/11/2026]].
+* [[Santo Cristo]]: [[#registro-RS-067|30/11/2009]].
+* [[São Borja]]: [[#registro-RS-099|10/11/2015]].
+* [[São Francisco de Paula, Rio Grande do Sul|São Francisco de Paula]]: [[#registro-RS-024|08/07/2003]], [[#registro-RS-026|12/11/2003]], [[#registro-RS-033|20/05/2005]], [[#registro-RS-107|12/03/2017]].
+* [[São Gabriel, Rio Grande do Sul|São Gabriel]]: [[#registro-RS-056|06/11/2008]], [[#registro-RS-088|16/03/2014]].
+* [[São João da Urtiga]]: [[#registro-RS-061|01/08/2009]].
+* [[São José do Norte]]: [[#registro-RS-059|27/03/2009]], [[#registro-RS-131|10/02/2021]], [[#registro-RS-152|29/01/2026]].
+* [[São José do Sul]]: [[#registro-RS-109|08/06/2017]].
+* [[São Marcos]]: [[#registro-RS-122|31/10/2018]].
+* [[São Martinho da Serra]]: [[#registro-RS-144|27/04/2024]].
+* [[São Miguel das Missões]]: [[#registro-RS-103|24/04/2016]].
+* [[São Pedro das Missões]]: [[#registro-RS-119|24/08/2018]].
+* [[São Sepé]]: [[#registro-RS-143|21/03/2024]].
+* [[Sarandi, Rio Grande do Sul|Sarandi]]: [[#registro-RS-117|12/06/2018]].
+* [[Seberi]]: [[#registro-RS-005|12/08/1959]].
+* [[Sede Nova]]: [[#registro-RS-140|12/07/2023]].
+* [[Senador Salgado Filho]]: [[#registro-RS-155|28/07/2026]].
+* [[Sertão, Rio Grande do Sul|Sertão]]: [[#registro-RS-117|12/06/2018]].
+* [[Sete de Setembro]]: [[#registro-RS-155|28/07/2026]].
+* [[Soledade]]: [[#registro-RS-090|12/04/2014]], [[#registro-RS-111|08/06/2017]].
+* [[Tabaí]]: [[#registro-RS-054|10/09/2008]].
+* [[Tapejara, Rio Grande do Sul|Tapejara]]: [[#registro-RS-091|12/04/2014]], [[#registro-RS-112|08/06/2017]], [[#registro-RS-118|12/06/2018]].
+* [[Tapes, Rio Grande do Sul|Tapes]]: [[#registro-RS-079|17/02/2013]].
+* [[Tavares, Rio Grande do Sul|Tavares]]: [[#registro-RS-133|14/02/2021]].
+* [[Torres (Rio Grande do Sul)|Torres]]: [[#registro-RS-121|24/10/2018]].
+* [[Tramandaí]]: [[#registro-RS-003|12/08/1959]].
+* [[Três de Maio]]: [[#registro-RS-048|28/10/2007]], [[#registro-RS-049|01/11/2007]], [[#registro-RS-066|24/11/2009]].
+* [[Triunfo (Rio Grande do Sul)|Triunfo]]: [[#registro-RS-052|05/09/2008]].
+* [[Tupanci do Sul]]: [[#registro-RS-063|22/09/2009]].
+* [[Tupanciretã]]: [[#registro-RS-145|27/04/2024]].
+* [[Tuparendi]]: [[#registro-RS-100|10/11/2015]].
+* [[Vacaria]]: [[#registro-RS-021|20/07/2001]], [[#registro-RS-065|13/11/2009]], [[#registro-RS-120|21/10/2018]].
+* [[Venâncio Aires]]: [[#registro-RS-068|02/12/2009]].
+* [[Veranópolis]]: [[#registro-RS-006|13/08/1959]], [[#registro-RS-115|08/06/2017]].
+* [[Viamão]]: [[#registro-RS-014|09/01/1995]], [[#registro-RS-018|11/10/2000]], [[#registro-RS-019|20/07/2001]], [[#registro-RS-084|24/02/2014]], [[#registro-RS-085|24/02/2014]], [[#registro-RS-086|24/02/2014]], [[#registro-RS-087|24/02/2014]].
+* [[Vila Lângaro]]: [[#registro-RS-118|12/06/2018]].
+* [[Vila Maria]]: [[#registro-RS-002|15/06/1942]].
+</div>
+</div>
+
+The figures below summarize the records included in the list up to November 2026. A single entry may encompass more than one tornado, and the distribution by decade depends on the available documentation. Casualty counts are partial and reflect the approximations found in the individual records.
+
+{| class="wikitable" id="summary-by-decade" style="width:100%;max-width:52em;table-layout:fixed;font-size:90%;text-align:center;"
+|+ Summary of records by decade
+! scope="col" | Period
+! scope="col" | Records
+! scope="col" | Reported deaths
+! scope="col" | Injuries identified
+|-
+! scope="row" | 1820–1829
+| 1
+| N/I
+| ≥2
+|-
+! scope="row" | 1940–1949
+| 1
+| 6
+| 26
+|-
+! scope="row" | 1950–1959
+| 5
+| 3 + about 12
+| >150 + approximately 10
+|-
+! scope="row" | 1960–1969
+| 1
+| 6
+| 60
+|-
+! scope="row" | 1970–1979
+| 4
+| N/I
+| N/I
+|-
+! scope="row" | 1990–1999
+| 4
+| N/I
+| 39
+|-
+! scope="row" | 2000–2009
+| 52
+| ≥12
+| ≥158
+|-
+! scope="row" | 2010–2019
+| 57
+| 6
+| ≥95 + about 76
+|-
+! scope="row" | 2020–2026
+| 34
+| N/I
+| 6 + approximately 1
+|- class="sortbottom"
+! scope="row" | Partial sum
+! 159
+! ≥33 + about 12
+! >536 + approximately 87
+|}
+
+"N/I" indicates that it was not possible to determine a total. "≥" means "at least," and ">" means "more than." Approximate figures are kept separate from the rest so as not to present estimates as exact numbers. Fields with no information were not counted as zero. Any pending verification of individual records also applies to this summary. Decades with no entries in the list do not appear in the table.
+
+== Records ==
+The tables follow a chronological order and can be reordered using the column headers. The columns for deaths and injuries refer to the specific incident described; they should not be totaled without first checking for potential overlaps between locations.
+
+=== Until 1999 ===
+<div style="overflow-x:auto;max-width:100%;">
+{| class="wikitable sortable" style="width:100%;min-width:52em;table-layout:fixed;font-size:90%;white-space:normal;"
+|+ Records from 1821 to 1999
+! scope="col" style="width:10%;" | Date
+! scope="col" style="width:18%;" | Location
+! scope="col" style="width:8%;" | Rating
+! scope="col" style="width:6%;" | Deaths
+! scope="col" style="width:6%;" | Injuries
+! scope="col" style="width:44%;" | Description
+! scope="col" style="width:8%;" | Sources
+|- id="registro-RS-001"
+! scope="row" data-sort-value="18210413" | 13/04/1821
+| Tronqueira
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | ≥2
+| Historical account of a severe storm that caused partial destruction of homes and downed trees. Auguste de Saint-Hilaire referred to the phenomenon as a "hurricane" and sustained an injury to his thigh. José Mariano was also injured.{{citation needed|date=November 2026}}
+|<ref name="costa2019">{{cite thesis |author=Flávio Teixeira da Costa Junior |title=The Naturalist and the Traveler: Brazil in the Writings of Auguste de Saint-Hilaire |type=Master's thesis |institution=Federal University of Viçosa |year=2019 |pages=115–116|url=https://locus.ufv.br/bitstreams/5897abb4-6dc9-40c7-9b27-a422d339d943/download |language=pt |access-date=2026-11-11}}</ref>
+|- id="registro-RS-002"
+! scope="row" data-sort-value="19420615" | 15/06/1942
+| [[Vila Maria]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 6
+| style="text-align:center;" | 26
+| A severe storm, reported as a cyclone, resulted in six deaths and 26 injuries in Vila Maria—at the time part of Guaporé. Its tornadic nature and the exact date of the event remain uncertain.{{citation needed|date=November 2026}}
+|<ref name="vila1942">{{cite news |url=https://hemeroteca.ciasc.sc.gov.br/jornais/correiodosul/1942/CRS19420546.pdf |archive-url=https://web.archive.org/web/20250414071620/https://hemeroteca.ciasc.sc.gov.br/jornais/correiodosul/1942/CRS19420546.pdf |archive-date=2025-04-14 |title=Terrible effects of the cyclone that struck several municipalities in Rio Grande do Sul |newspaper=Correio do Sul |date=1942-06-28 |language=pt |access-date=2026-11-11}}</ref>
+|- id="registro-RS-003"
+! scope="row" data-sort-value="19590812" | 1959-08-12
+| [[Imbé]]-[[Tramandaí]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F2
+| style="text-align:center;" | 0
+| style="text-align:center;" | ±10
+| A large utility pole was uprooted and thrown. Multiple instances of partial or total roof removal were reported. Small trees were uprooted. A gas station had its roof disintegrated, and the structure partially collapsed. A banana tree had its crown split and twisted.{{citation needed|date=November 2026}}
+|<ref name="herdada-d2d92ff8a7">{{cite web |url=https://docs.google.com/document/d/1CD5WuS1enC-soh9GL7ZK9m2B1yQTHjZrgl87jl05_Nw/edit?usp=drivesdk&usp=embed_facebook |archive-url=https://web.archive.org/web/20260609070434/https://docs.google.com/document/d/1CD5WuS1enC-soh9GL7ZK9m2B1yQTHjZrgl87jl05_Nw/edit?usp=drivesdk&usp=embed_facebook |archive-date=2026-06-09 |title=surto-1959 |access-date=2026-06-07 |work=Google Docs |language=pt-BR}}</ref>
+|- id="registro-RS-005"
+! scope="row" data-sort-value="19590812" | 12/08/1959
+| [[Seberi]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F2
+| style="text-align:center;" | 3
+| style="text-align:center;" | +50
+| Considered by newspapers to be one of the most intense of the outbreak, it caused 3 casualties. A study analyzed it and classified it as F2+ due to the complete destruction of a house.{{citation needed|date=November 2026}}
+| <ref name="herdada-d2d92ff8a7" />
+|- id="registro-RS-006"
+! scope="row" data-sort-value="19590813" | 13/08/1959
+| [[Veranópolis]], [[Antônio Prado]]
+| style="text-align:center;background-color:#ed8c8c;color:#202122;" | F4
+| style="text-align:center;" | ~12
+| style="text-align:center;" | >100
+| Deaths and destruction on rural properties in Veranópolis. Many people in the rural area were thrown dozens of meters away. Vehicles were hurled more than 30 meters, and many homes were completely destroyed. The reported width exceeded 2.2 km, with multiple vortices.{{citation needed|date=November 2026}}
+|<ref name="herdada-b07504cc4e">{{cite web |last=Machado |first=Unírio |url=https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra%3Bjsessionid%3D776E1CCFDDD3E5B6960393B2ED0A3AC5.proposicoesWeb1%3Fcodteor%3D1206783%26filename%3DAvulso%2B-PL%2B710/1959 |archive-url=https://web.archive.org/web/20260422100729/https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra%3Bjsessionid%3D776E1CCFDDD3E5B6960393B2ED0A3AC5.proposicoesWeb1%3Fcodteor%3D1206783%26filename%3DAvulso%2B-PL%2B710/1959 |archive-date=2026-04-22 |title=Bill No. 710/1959 |date=1959 |access-date=2023-08-19 |work=camara.leg.br |publisher=Chamber of Deputies}}</ref><ref name="herdada-2d13e544ba">{{cite web |url=https://drive.google.com/file/d/1o2nLJqQIlPZCqUh9WBB8YvkRmE3KjUJg/view?usp=embed_facebook |archive-url=https://web.archive.org/web/20261125190858/https://drive.google.com/file/d/1o2nLJqQIlPZCqUh9WBB8YvkRmE3KjUJg/view?usp=embed_facebook |archive-date=2026-11-25 |title=Tornados 1959..pdf |access-date=2026-03-01 |work=Google Docs}}</ref><ref name="herdada-d2d92ff8a7" /><ref name="estafeta1959">{{cite news |url=https://www.oestafeta.com.br/geral/ha-65-anos-veranopolis-era-devastada-por-furacao-veja-o-depoimento-de-um-sobrevivente/ |title=65 Years Ago ...years ago, Veranópolis was devastated by a hurricane; see the account of a survivor |newspaper=O Estafeta |date=2024-08-19 |language=pt |access-date=2026-11-11}}</ref>
+|- id="registro-RS-007"
+! scope="row" data-sort-value="19590815" | 15/08/1959
+| [[Porto Alegre]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | ?
+| A windstorm reported as a "typhoon" as it passed through the municipality. The event was part of the 1959 outbreak. It caused only the removal of roof tiles and minor damage. A study referred to it as a windstorm with the possibility of being a tornado.{{citation needed|date=November 2026}}
+| <ref name="herdada-d2d92ff8a7" />
+|- id="registro-RS-008"
+! scope="row" data-sort-value="19591014" | 14/10/1959
+| [[Porto Alegre|Porto Alegre-Canoas]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | ?
+| style="text-align:center;" | ?
+| A study mentioned that another tornado occurred two months after the 1959 outbreak, striking Porto Alegre for the second time that same year. It primarily hit an aeroclub, resulting in the complete destruction of a hangar and four aircraft. One house was completely destroyed; according to a newspaper from the digital archive, approximately 150 houses were destroyed. Gasoline drums were dragged for 300 meters, and trees were uprooted. According to newspaper reports, the tornado caused damage across an area reaching up to 1 km in width.{{citation needed|date=November 2026}}
+|<ref name="herdada-d2d92ff8a7" /><ref name="herdada-3ab87f8f36">{{cite web|last=FBN|first=FBN|url=https://memoria.bn.gov.br/hdb/periodico.aspx|title=Correio Paulista. LANÇOU O PDC CHAPA COMPLETA: JANIO FERRARI|date=October 17, 1959|work=Hemeroteca Digital (Digital Newspaper Archive)}}</ref>
+|- id="registro-RS-009"
+! scope="row" data-sort-value="19670901" | 01/09/1967
+| [[Lajeado, Rio Grande do Sul|Lajeado]]
+| style="text-align:center;background-color:#ffba75;color:#202122;" | F3
+| style="text-align:center;" | 6
+| style="text-align:center;" | 60
+| Immense devastation in the center of the municipality. Some cars were destroyed; large trees were knocked down.{{citation needed|date=November 2026}}
+|<ref name="lajeado1967">{{cite news |url=https://grupoahora.net.br/conteudos/2023/09/01/o-tufao-de-1967/ |archive-url=https://web.archive.org/web/20250810031004/https://grupoahora.net.br/conteudos/2023/09/01/o-tufao-de-1967/ |archive-date=2025-08-10 |title=O tufão de 1967 |newspaper=A Hora |date=2023-09-01 |language=pt |access-date=2026-11-11}}</ref>
+|- id="registro-RS-010"
+! scope="row" data-sort-value="19751205" | 05/12/1975
+| Rio Pardinho
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| No description of damage in the indicated documentation.
+|<ref name="bertoni2013">{{cite thesis |type=Master's dissertation |author=Bruno Gomez Leguizamon Bertoni |title=Case studies of tornadoes, land use and occupation, topography, and meteorological analysis of these atmospheric events in southern and southeastern Brazil |institution=University of São Paulo |year=2013 |pages=47–48 |doi=10.11606/D.90.2013.tde-02052013-160126 |url=https://teses.usp.br/teses/disponiveis/90/90131/tde-02052013-160126/publico/DISSERTACAO_BRUNO_BERTONI.pdf |archive-url=https://web.archive.org/web/20261016051018/https://teses.usp.br/teses/disponiveis/90/90131/tde-02052013-160126/publico/DISSERTACAO_BRUNO_BERTONI.pdf |archive-date=2026-10-16 |language=pt |access-date=2026-11-11}}</ref>
+|- id="registro-RS-011"
+! scope="row" data-sort-value="19751215" | 15/12/1975
+| [[Alvorada (Rio Grande do Sul)|Alvorada]]
+| style="text-align:center;background-color:#ffba75;color:#202122;" | F3
+| style="text-align:center;" | ?
+| style="text-align:center;" | ?
+| Immense destruction reported.{{citation needed|date=November 2026}}
+| N/A
+|- id="registro-RS-012"
+! scope="row" data-sort-value="19760200" | ?/02/1976
+| [[Alvorada (Rio Grande do Sul)|Alvorada]]
+| style="text-align:center;background-color:#ffba75;color:#202122;" | F3
+| style="text-align:center;" | ?
+| style="text-align:center;" | ?
+| Destruction of a bus company terminal and extensive damage to several homes. It affected the same location struck by the 1975 tornado, within a span of just one month.{{citation needed|date=November 2026}}
+| <ref name="bertoni2013" />
+|- id="registro-RS-013"
+! scope="row" data-sort-value="19780000" | ?/?/1978
+| [[Guaíba]]
+| style="text-align:center;background-color:#ffba75;color:#202122;" | F3
+| style="text-align:center;" | ?
+| style="text-align:center;" | ?
+| Destruction of homes and industrial buildings; utility poles and trees knocked down.{{citation needed|date=November 2026}}
+| <ref name="bertoni2013" />
+|- id="registro-RS-014"
+! scope="row" data-sort-value="19950109" | 09/01/1995
+| [[Viamão]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| No description of damage in the indicated documentation.
+| <ref name="bertoni2013" />
+|- id="registro-RS-015"
+! scope="row" data-sort-value="19971028" | 28/10/1997
+| [[Itaqui]]
+| style="text-align:center;background-color:#ffba75;color:#202122;" | F3
+| style="text-align:center;" | ?
+| style="text-align:center;" | 27
+| ≥200 homes completely destroyed. Roofs torn off more than 3,000 homes. Thousands of utility poles, trees, and many walls destroyed. The municipality was left without communication.{{citation needed|date=November 2026}}
+|<ref name="itaqui1997">{{cite news |url=https://www1.folha.uol.com.br/fsp/1997/10/29/cotidiano/1.html |archive-url=https://web.archive.org/web/20250810030936/https://www1.folha.uol.com.br/fsp/1997/10/29/cotidiano/1.html |archive-date=2025-08-10 |title=Storm leaves city in the South isolated |newspaper=Folha de S.Paulo |date=1997-10-29 |author=Carlos Alberto de Souza |language=pt |access-date=2026-11-11}}</ref>
+|- id="registro-RS-016"
+! scope="row" data-sort-value="19980700" | ?/07/1998
+| [[Santa Maria do Herval]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Downed trees and power lines.{{citation needed|date=November 2026}}
+| N/A
+|- id="registro-RS-017"
+! scope="row" data-sort-value="19990213" | 13/02/1999
+| [[Osório, Rio Grande do Sul|Osório]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | F1/F2
+| style="text-align:center;" | 0
+| style="text-align:center;" | 12
+| Many properties completely destroyed; trees uprooted and twisted. Trees were uprooted, bent, or completely shattered. A gas station was completely destroyed, its structure violently twisted. Two large brick industrial sheds had at least two of their exterior and interior walls collapse. Ground scouring was reported, potentially raising the rating from F1 to F2.{{citation needed|date=November 2026}}
+| <ref name="bertoni2013" />
+|}
+</div>
+
+=== 2000–2009 ===
+<div style="overflow-x:auto;max-width:100%;">
+{| class="wikitable sortable" style="width:100%;min-width:52em;table-layout:fixed;font-size:90%;white-space:normal;"
+|+ Records from 2000-2009
+! scope="col" style="width:10%;" | Date
+! scope="col" style="width:18%;" | Location
+! scope="col" style="width:8%;" | Rating
+! scope="col" style="width:6%;" | Deaths
+! scope="col" style="width:6%;" | Injuries
+! scope="col" style="width:44%;" | Description
+! scope="col" style="width:8%;" | Sources
+|- id="registro-RS-018"
+! scope="row" data-sort-value="20001011" | 11/10/2000
+| Águas Claras ([[Viamão]]), [[Porto Alegre]]
+| style="text-align:center;background-color:#ffba75;color:#202122;" | F3
+| style="text-align:center;" | 1
+| style="text-align:center;" | ?
+| Partially devastated community, with 100 homes destroyed. hundreds of trees cut down and uprooted. It passed through the southern tip of Porto Alegre, capsizing several planes. Plausible other tornadoes (without confirmation) may have occurred on the same night, in at least 5 other municipalities in RS.
+|<ref name="aguasclaras2000">{{cite web |access-date=2026-11-11 |date=2013-05-21 |language=pt |publisher=MetSul Meteorologia |title=Can a tornado like those from the United States hit the state? |url=https://metsul.com/pode-um-tornado-como-dos-estados-unidos-atingir-o-estado/ |archive-url=https://web.archive.org/web/20261024194142/https://metsul.com/pode-um-tornado-como-dos-estados-unidos-atingir-o-estado/ |archive-date=2026-10-24}}<!-- auto-translated from Portuguese by Module:CS1 translator --></ref>
+|- id="registro-RS-019"
+! scope="row" data-sort-value="20010720" | 20/07/2001
+| [[Viamão]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Very localized damage.{{citation needed|date=November 2026}}
+|<ref name="oliveira2020">{{cite report |author=Roseli de Oliveira |title=Diagnosis of the occurrence of meteorological phenomena causing damage and losses to infrastructure in the state of Santa Catarina |date=January 2020 |pages=17–18 |url=https://www.adaptationcommunity.net/wp-content/uploads/2023/01/P2-3.pdf |language=pt |access-date=2026-11-11 |archive-url=https://web.archive.org/web/20250326075207/https://www.adaptationcommunity.net/wp-content/uploads/2023/01/P2-3.pdf |archive-date=2025-03-26|publisher=GIZ and Ministry of the Environment}}</ref>
+|- id="registro-RS-020"
+! scope="row" data-sort-value="20010720" | 20/07/2001
+| [[General Câmara]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| It destroyed some homes and toppled trees and light posts. It occurred during the night.{{citation needed|date=November 2026}}
+| N/I
+|- id="registro-RS-021"
+! scope="row" data-sort-value="20010720" | 20/07/2001
+| [[Vacaria]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | ?
+| style="text-align:center;" | ?
+| Damage information is unknown.{{citation needed|date=November 2026}}
+| <ref name="bertoni2013" /><ref name="oliveira2020" />
+|- id="registro-RS-022"
+! scope="row" data-sort-value="20010720" | 20/07/2001
+| [[Bom Jesus, Rio Grande do Sul|Bom Jesus]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 1
+| style="text-align:center;" | 26
+| Storm with falling trees and damage to houses. A residence was swept away, causing one death. The identification of the phenomenon as a tornado has not been established in contemporary news.{{citation needed|date=November 2026}}
+|<ref name="herdada-195a49cbab">{{cite web |access-date=2025-04-08 |date=2001-07-21 |first=CARLOS ALBERTO |last=DE SOUZA |title=Temporal kills at least three in RS |url=https://www1.folha.uol.com.br/fsp/cotidian/ff2107200122.htm |archive-url=https://web.archive.org/web/20251210185954/https://www1.folha.uol.com.br/fsp/cotidian/ff2107200122.htm |archive-date=2025-12-10 |work=Folha de S.Paulo}}<!-- auto-translated from Portuguese by Module:CS1 translator --><ref name="herdada-c287ef1457">{{cite web |access-date=2025-12-12 |language=pt-BR |title=Diario de Cuiabá |url=https://www.diariodecuiaba.com.br/ |archive-url=https://web.archive.org/web/20260718225236/https://www.diariodecuiaba.com.br/ |archive-date=2026-07-18 }}<!-- auto-translated from Portuguese by Module:CS1 translator --></ref>
+|- id="registro-RS-023"
+! scope="row" data-sort-value="20021003" | 03/10/2002
+| [[Cruz Alta, Rio Grande do Sul|Cruz Alta]]
+| style="text-align:center;background-color:#ffba75;color:#202122;" | F3
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Gale with roofless houses and hundreds of homeless people. Contemporary news does not confirm the occurrence of a tornado nor the F3 classification.{{citation needed|data=November 2026}}
+|<ref name="herdada-855ba1dee0">{{cite web |access-date=2025-04-08 |date=2002-10-04 |title=Vendaval leaves hundreds homeless in RS |url=https://www1.folha.uol.com.br/fsp/cotidian/ff0410200211.htm |archive-url=https://web.archive.org/web/20251206200332/https://www1.folha.uol.com.br/fsp/cotidian/ff0410200211.htm |archive-date=2025-12-06 |work=Folha de S.Paulo}}<!-- auto-translated from Portuguese by Module:CS1 translator --></ref>
+|- id="registro-RS-024"
+! scope="row" data-sort-value="20030708" | 08/07/2003
+| [[São Francisco de Paula, Rio Grande do Sul|São Francisco de Paula]]
+| style="text-align:center;background-color:#ffba75;color:#202122;" | F3
+| style="text-align:center;" | 1
+| style="text-align:center;" | 50
+| Many homes completely destroyed, with some wiped off the map. Many trees stripped of their bark and uprooted. Many utility poles destroyed.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-025"
+! scope="row" data-sort-value="20030708" | 08/07/2003
+| [[Santa Maria (Rio Grande do Sul)|Santa Maria]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| No description of damage in the cited documentation.{{citation needed|date=November 2026}}
+| <ref name="bertoni2013" /><ref name="oliveira2020" />
+|- id="registro-RS-026"
+! scope="row" data-sort-value="20031112" | 12/11/2003
+| Eletra, [[São Francisco de Paula, Rio Grande do Sul|São Francisco de Paula]]
+| style="text-align:center;background-color:#eaecf3;color:#202122;" | F3
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| No description of damage provided in the cited documentation.{{citation needed|date=November 2026}}
+| <ref name="bertoni2013" /><ref name="oliveira2020" />
+|- id="registro-RS-027"
+! scope="row" data-sort-value="20031211" | 11/12/2003
+| [[Antônio Prado]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | ≥5
+| style="text-align:center;" | ≥40
+| A severe storm caused the collapse of the Irmão Irineu school. Initial reports indicated the deaths of at least four children at the school and one adult struck by a pine tree, in addition to 40 children injured. The event appears in tornado inventories, though the reports do not distinguish between a tornado and a downburst.
+|<ref name="antonioprado2003">{{cite news |access-date=2026-11-11 |author=Léo Gerchmann |date=2003-12-11 |journal=Folha de S.Paulo |language=pt |title=Rain causes collapse at school in RS; children die |url=https://www1.folha.uol.com.br/folha/cotidiano/ult95u87065.shtml |archive-url=https://web.archive.org/web/20031214053035/https://www1.folha.uol.com.br/folha/cotidiano/ult95u87065.shtml |archive-date=2003-12-14}}<!-- auto-translated from Portuguese by Module:CS1 translator --></ref>
+|- id="registro-RS-028"
+! scope="row" data-sort-value="20040111" | 11/01/2004
+| [[Palmares do Sul]]
+| style="text-align:center;background-color:#ffba75;color:#202122;" | F3
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Several residences damaged; utility poles and trees knocked down.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-029"
+! scope="row" data-sort-value="20040111" | 11/01/2004
+| [[Porto Alegre]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| No description of damage in the cited documentation.{{citation needed|date=November 2026}}
+| <ref name="bertoni2013" /><ref name="oliveira2020" />
+|- id="registro-RS-030"
+! scope="row" data-sort-value="20040525" | 25/05/2004
+| [[Antônio Prado]]
+| style="text-align:center;background-color:#ffba75;color:#202122;" | F3
+| style="text-align:center;" | 4
+| style="text-align:center;" | 25
+| Severe damage in the municipality.{{citation needed|date=November 2026}}
+| N/A
+|- id="registro-RS-031"
+! scope="row" data-sort-value="20041219" | 19/12/2004
+| [[Passo Fundo]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Residences damaged and trees broken.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-032"
+! scope="row" data-sort-value="20050517" | 17/05/2005
+| [[Engenho Velho]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Several residences damaged. Trees knocked down.{{citation needed|date=November 2026}}
+| <ref name="bertoni2013" /><ref name="oliveira2020" />
+|- id="registro-RS-033"
+! scope="row" data-sort-value="20050520" | 20/05/2005
+| [[São Francisco de Paula, Rio Grande do Sul|São Francisco de Paula]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F2
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Intense destruction.{{citation needed|date=November 2026}}
+| <ref name="bertoni2013" /><ref name="oliveira2020" />
+|- id="registro-RS-034"
+! scope="row" data-sort-value="20050520" | 20/05/2005
+| [[Santa Bárbara do Sul]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Several homes damaged and trees knocked down.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-035"
+! scope="row" data-sort-value="20050620" | 20/06/2005
+| [[Crissiumal]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Accompanied by heavy hail. Occurred at 4:15 AM.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-036"
+! scope="row" data-sort-value="20050829" | 29/08/2005
+| [[Muitos Capões]]
+| style="text-align:center;background-color:#ed8c8c;color:#202122;" | F4
+| style="text-align:center;" | 0
+| style="text-align:center;" | 16
+| Destruction of 18 homes and three public buildings, with another 83 houses damaged and 16 people injured. Trees were snapped, and masonry structures lost walls or were destroyed. A technical assessment published by PREVOTS in 2025 reclassified the tornado as an F4 after examining photographs of the damage. See [[2005 Muitos Capões tornado]].
+|<ref name="herdada-921564ce89">{{cite web |access-date=2026-01-30 |date=2013-05-21 |title=Could a tornado like those in the United States hit the state? |url=https://metsul.com/pode-um-tornado-como-dos-estados-unidos-atingir-o-estado/ |archive-url=https://web.archive.org/web/20260418113220/https://metsul.com/pode-um-tornado-como-dos-estados-unidos-atingir-o-estado/ |archive-date=2026-04-18 |work=MetSul}}<!-- auto-translated from Portuguese by Module:CS1 translator -->{{cite web |access-date=2026-11-11 |author=Murilo Machado Lopes, Vitor Goede, Rafael José Claros Santana, Maurício Ilha de Oliveira |date=2025 |language=pt |publisher=PREVOTS |title=Analysis and reclassification of the tornado that occurred in the city of Muitos Capões/RS on August 29, 2005 |url=https://prevots.org/wp-content/uploads/2025/12/Tornado_Muitos_Capoes_RS.pdf |archive-url=https://web.archive.org/web/20260713120545/https://prevots.org/wp-content/uploads/2025/12/Tornado_Muitos_Capoes_RS.pdf |archive-date=2026-07-13}}<!-- auto-translated from Portuguese by Module:CS1 translator -->{{cite web |access-date=2026-11-11 |author=Kelli Silva de Lara, Álvaro Vasconcellos de Ávila, William Ferreira Coelho, Roseli Gueths Gomes |date=2015 |language=pt |publisher=Federal University of Pelotas |title=Study on the tornado in Muitos Capões/RS |url=https://anais-siiepe.ufpel.edu.br/2015/CE_02917.pdf |archive-url=https://web.archive.org/web/20260514061653/https://anais-siiepe.ufpel.edu.br/2015/CE_02917.pdf |archive-date=2026-05-14}}<!-- auto-translated from Portuguese by Module:CS1 translator --></ref>
+|- id="registro-RS-037"
+! scope="row" data-sort-value="20050910" | 10/09/2005
+| Coxilha Cerca Velha
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| No description of damage in the cited documentation.{{citation needed|date=November 2026}}
+| <ref name="bertoni2013" /><ref name="oliveira2020" />
+|- id="registro-RS-038"
+! scope="row" data-sort-value="20051014" | 14/10/2005
+| [[Ivoti]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Several utility poles and trees knocked down.{{citation needed|date=November 2026}}
+| <ref name="bertoni2013" /><ref name="oliveira2020" />
+|- id="registro-RS-039"
+! scope="row" data-sort-value="20051216" | 16/12/2005
+| [[Santo Antônio do Planalto]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Short-lived, brief tornado. Trees split apart, walls knocked down, and some homes partially destroyed.{{citation needed|date=November 2026}}
+| N/A
+|- id="registro-RS-040"
+! scope="row" data-sort-value="20060101" | 01/01/2006
+| [[Erebango]], [[Getúlio Vargas, Rio Grande do Sul|Getúlio Vargas]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| 36 properties, including residences and public buildings, had their roofs completely torn off. Approximately 100 hectares of crops—soybeans, corn, melons, watermelons, grapevines, and tomatoes—were damaged.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-041"
+! scope="row" data-sort-value="20060224" | 24/02/2006
+| [[Porto Alegre]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| A tornado outbreak event resulting from the activity of a large convective system.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-042"
+! scope="row" data-sort-value="20060224" | 24/02/2006
+| [[Mostardas]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Tornado outbreak event caused by a large convective system.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-043"
+! scope="row" data-sort-value="20060224" | 24/02/2006
+| São Simão
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Tornado outbreak event caused by a large convective system.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-044"
+! scope="row" data-sort-value="20060302" | 02/03/2006
+| [[Porto Alegre]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| No description of damage in the cited documentation.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-045"
+! scope="row" data-sort-value="20061218" | 18/12/2006
+| [[Carlos Barbosa]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| No description of the damage in the cited documentation.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-046"
+! scope="row" data-sort-value="20061220" | 20/12/2006
+| [[Capão da Canoa]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| No description of damage in the indicated documentation.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-047"
+! scope="row" data-sort-value="20071020" | 20/10/2007
+| [[Ronda Alta]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F2
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Several residences damaged. Utility poles and trees knocked down.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-048"
+! scope="row" data-sort-value="20071028" | 28/10/2007
+| [[Três de Maio]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F2
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Classified as F2, but there is no information regarding damage.{{citation needed|date=November 2026}}
+| <ref name="bertoni2013" /><ref name="oliveira2020" />
+|- id="registro-RS-049"
+! scope="row" data-sort-value="20071101" | 01/11/2007
+| [[Três de Maio]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F2
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Trees and utility poles knocked down. More than 1,200 homes were damaged. The municipal cemetery was severely destroyed.{{citation needed|date=November 2026}}
+| <ref name="bertoni2013" /><ref name="oliveira2020" />
+|- id="registro-RS-050"
+! scope="row" data-sort-value="20071114" | 14/11/2007
+| [[Boa Vista do Buricá]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Many trees knocked down. Extensive damage to homes. Destruction of an evangelical church shed.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-051"
+! scope="row" data-sort-value="20080105" | 05/01/2008
+| [[Maquiné]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Touched the ground for a few seconds.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-052"
+! scope="row" data-sort-value="20080905" | 05/09/2008
+| Coxilha Velha, [[Triunfo (Rio Grande do Sul)|Triunfo]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Significant damage reported.{{citation needed|date=November 2026}}
+| <ref name="bertoni2013" />
+|- id="registro-RS-053"
+! scope="row" data-sort-value="20080910" | 10/09/2008
+| [[Pareci Novo]] (Hortêncio neighborhood)
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Dozens of homes had their roofs torn off. Very localized damage.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-054"
+! scope="row" data-sort-value="20080910" | 10/09/2008
+| [[Tabaí]] (BR-386 Highway)
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 1
+| Several cars were overturned on the BR-386 highway. Trees were knocked down.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-055"
+! scope="row" data-sort-value="20080911" | 11/09/2008
+| [[Mato Leitão]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | F1/F2
+| style="text-align:center;" | ?
+| style="text-align:center;" | ?
+| Severe destruction in the settlement.{{citation needed|date=November 2026}}
+| <ref name="bertoni2013" /><ref name="oliveira2020" />
+|- id="registro-RS-056"
+! scope="row" data-sort-value="20081106" | 06/11/2008
+| [[São Gabriel, Rio Grande do Sul|São Gabriel]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | F0/F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Observed in a rural area.{{citation needed|date=November 2026}}
+| <ref name="bertoni2013" /><ref name="oliveira2020" />
+|- id="registro-RS-057"
+! scope="row" data-sort-value="20081108" | 08/11/2008
+| Quintão
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| No description of damage in the cited documentation.{{citation needed|date=November 2026}}
+| <ref name="bertoni2013" /><ref name="oliveira2020" />
+|- id="registro-RS-058"
+! scope="row" data-sort-value="20081225" | 25/12/2008
+| [[Santa Vitória do Palmar]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| No description of damage in the cited documentation.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-059"
+! scope="row" data-sort-value="20090327" | 27/03/2009
+| [[Rio Grande (Rio Grande do Sul)|Rio Grande]], [[São José do Norte]]
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Large waterspout. Lasted about 20 minutes. ''Waterspout''{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-060"
+! scope="row" data-sort-value="20090328" | 03/28/2009
+| [[Lagoa dos Patos]]
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Observed and recorded by cameras. ''Waterspout''{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-061"
+! scope="row" data-sort-value="20090801" | 08/01/2009
+| [[São João da Urtiga]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| 15 utility poles knocked down in a sequence along the same road. ≥15 utility poles knocked down at several other locations within the municipality. Around 20 houses and factories had their roofs partially torn off. The municipality was left without electricity. Damages totaled R$ 3.5 million.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-062"
+! scope="row" data-sort-value="20090907" | 07/09/2009
+| [[Aceguá]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Water tower thrown kilometers away from its original location.{{citation needed|date=November 2026}}
+| N/A
+|- id="registro-RS-063"
+! scope="row" data-sort-value="20090922" | 22/09/2009
+| [[Tupanci do Sul]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Event confirmed through damage analysis.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-064"
+! scope="row" data-sort-value="20091014" | 14/10/2009
+| [[Pontão]], [[Espumoso]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F2
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Path of destruction 300–400 meters wide.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-065"
+! scope="row" data-sort-value="20091113" | 13/11/2009
+| [[Vacaria]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Large supercell tornado observed in a rural area.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-066"
+! scope="row" data-sort-value="20091124" | 24/11/2009
+| [[Três de Maio]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Event confirmed through damage analysis.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-067"
+! scope="row" data-sort-value="20091130" | 30/11/2009
+| [[Santo Cristo]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Roof of a church completely destroyed. Several utility poles broken and uprooted. Gas station destroyed.{{citation needed|date=November 2026}}
+|<ref name="herdada-10d3727050">{{cite web |access-date=2009-09-13 |title=Jornal Hoje - See the main news from Brazil and the world on the news program's website, presented by Evaristo Costa and Sandra Annenberg - NEWS - Rio Grande do Sul hit by another tornado |url=https://g1.globo.com/jornalhoje/0,,MUL1397593-16022,00-RIO+GRANDE+DO+SUL+E+ATINGIDO+POR+MAIS+UM+TORNADO.html |archive-url=https://web.archive.org/web/20241128000333/https://g1.globo.com/jornalhoje/0,,MUL1397593-16022,00-RIO+GRANDE+DO+SUL+E+ATINGIDO+POR+MAIS+UM+TORNADO.html |archive-date=2024-11-28 |work=g1.globo.com}}<!-- auto-translated from Portuguese by Module:CS1 translator --></ref><ref name="oliveira2020" />
+|- id="registro-RS-068"
+! scope="row" data-sort-value="20091202" | 02/12/2009
+| [[Venâncio Aires]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Multiple reports of a tornado in the municipality.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-069"
+! scope="row" data-sort-value="20091220" | 20/12/2009
+| [[Charqueadas]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| No description of the damage is provided in the cited documentation.{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|}
+</div>
+
+=== 2010–2019 ===
+<div style="overflow-x:auto;max-width:100%;">
+{| class="wikitable sortable" style="width:100%;min-width:52em;table-layout:fixed;font-size:90%;white-space:normal;"
+|+ Records from 2010–2019
+! scope="col" style="width:10%;" | Date
+! scope="col" style="width:18%;" | Location
+! scope="col" style="width:8%;" | Rating
+! scope="col" style="width:6%;" | Deaths
+! scope="col" style="width:6%;" | Injuries
+! scope="col" style="width:44%;" | Description
+! scope="col" style="width:8%;" | Sources
+|- id="registro-RS-070"
+! scope="row" data-sort-value="20100722" | 22/07/2010
+| [[Gramado]], [[Canela, Rio Grande do Sul|Canela]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F2
+| style="text-align:center;" | 0
+| style="text-align:center;" | 12
+| More than 480 homes damaged and over 80 destroyed. 200 people displaced. Dozens of utility poles violently torn out. Hundreds of trees uprooted.{{citation needed|date=November 2026}}
+|<ref name="herdada-029cc00453">{{cite web|url=https://oglobo.globo.com/politica/para-meteorologista-gramado-canela-foram-atingidas-por-tornado-2976246|title=According to a meteorologist, Gramado and Canela were struck by a tornado|date=2010-07-22|access-date=2025-04-08|work=O Globo|language=pt-BR|archive-url=https://web.archive.org/web/20260204133356/https://oglobo.globo.com/politica/para-meteorologista-gramado-canela-foram-atingidas-por-tornado-2976246|archive-date=2026-02-04}}</ref><ref name="herdada-2740ae4e54">{{cite web|last=|url=https://www.correiobraziliense.com.br/app/noticia/brasil/2010/07/22/interna-brasil,203924/vento-forte-na-serra-foi-provocado-por-um-tornado-diz-meteorologista.shtml|title=Strong winds in the Serra region were caused by a tornado, says meteorologist|date=2010-07-22|access-date=2025-04-08|work=Acervo|language=pt-BR|archive-url=https://web.archive.org/web/20260201041236/https://www.correiobraziliense.com.br/app/noticia/brasil/2010/07/22/interna-brasil,203924/vento-forte-na-serra-foi-provocado-por-um-tornado-diz-meteorologista.shtml|archive-date=2026-02-01}}</ref>
+|- id="registro-RS-071"
+! scope="row" data-sort-value="20111214" | 14/12/2011
+| [[Capivari do Sul]]
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Occurred in an agricultural area.{{citation needed|date=November 2026}}
+|<ref name="herdada-8b13075307">{{cite web|url=https://gauchazh.clicrbs.com.br/geral/noticia/2011/12/tornado-e-trombas-d-agua-sao-registrados-no-estado-3596196.html|title=Tornado and waterspouts recorded in the state|date=2011-12-14|access-date=2025-04-08|work=GZH|language=pt|archive-url=https://web.archive.org/web/20260217123525/https://gauchazh.clicrbs.com.br/geral/noticia/2011/12/tornado-e-trombas-d-agua-sao-registrados-no-estado-3596196.html|archive-date=2026-02-17}}</ref><ref name="herdada-781a27d615">{{cite web|url=https://g1.globo.com/bom-dia-brasil/noticia/2011/12/vendaval-surpreende-populacao-de-capivari-do-sul-no-litoral-gaucho.html|title=Windstorm surprises the population of Capivari do Sul, on the coast of Rio Grande do Sul|date=2011-12-15|access-date=2025-04-08|work=Bom Dia Brasil|language=pt-BR|archive-url=https://web.archive.org/web/20260204121339/https://g1.globo.com/bom-dia-brasil/noticia/2011/12/vendaval-surpreende-populacao-de-capivari-do-sul-no-litoral-gaucho.html|archive-date=2026-02-04}}</ref>
+|- id="registro-RS-072"
+! scope="row" data-sort-value="20111214" | 14/12/2011
+| [[Arambaré]] (Lagoa dos Patos)
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Two consecutive waterspouts. ''Waterspout''{{citation needed|date=November 2026}}
+| <ref name="herdada-8b13075307" /><ref name="oliveira2020" />
+|- id="registro-RS-073"
+! scope="row" data-sort-value="20111214" | 14/12/2011
+| [[Arambaré]] (Lagoa dos Patos)
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Two consecutive waterspouts. ''Waterspout''{{citation needed|date=November 2026}}
+| <ref name="herdada-8b13075307" /><ref name="oliveira2020" />
+|- id="registro-RS-074"
+! scope="row" data-sort-value="20111231" | 31/12/2011
+| [[Erechim]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Intense destruction in rural communities.{{citation needed|date=November 2026}}
+|<ref name="herdada-b821827e2e">{{cite web|last=Luiz|first=Marcio|url=https://g1.globo.com/rs/rio-grande-do-sul/noticia/2012/01/video-mostra-acao-de-tornado-que-causou-estragos-em-erechim-rs.html|title=Video shows tornado activity that caused damage in Erechim, RS|date=January 2, 2012|access-date=September 13, 2023|work=G1|archive-url=https://web.archive.org/web/20260128184412/https://g1.globo.com/rs/rio-grande-do-sul/noticia/2012/01/video-mostra-acao-de-tornado-que-causou-estragos-em-erechim-rs.html|archive-date=2026-01-28}}</ref>
+|- id="registro-RS-075"
+! scope="row" data-sort-value="20120120" | 01/20/2012
+| [[Santa Margarida do Sul]] (Serrinha)
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Trees with broken trunks and homes with roofs torn off.{{citation needed|date=November 2026}}
+|<ref name="herdada-81c2734bd7">{{cite web|url=http://vortexbrasil.blogspot.com/2012/01/200112-tornado-em-santa-margarida-do.html|title=Vortex Brasil: 20/01/12 - Tornado in Santa Margarida do Sul - RS|last=Murilo|publisher=|access-date=September 13, 2023|archive-url=https://web.archive.org/web/20260201204012/http://vortexbrasil.blogspot.com/2012/01/200112-tornado-em-santa-margarida-do.html|archive-date=2026-02-01}}</ref>
+|- id="registro-RS-076"
+! scope="row" data-sort-value="20120224" | 24/02/2012
+| [[Guaíba]]
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Observed over Lake Guaíba. ''Waterspout''{{citation needed|date=November 2026}}
+| <ref name="oliveira2020" />
+|- id="registro-RS-077"
+! scope="row" data-sort-value="20120728" | 28/07/2012
+| [[Santa Bárbara do Sul]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F2
+| style="text-align:center;" | 0
+| style="text-align:center;" | 10
+| Ten people were injured. The initial assessment reported ten houses destroyed and approximately 200 damaged. The wind caused damage to about 40% of the urban area. The estimated loss mentioned in the record is R$ 7.1 million.
+|<ref name="herdada-3d5bf5cbf0">{{cite web|last=Correio do|first=Povo|url=https://www.correiodopovo.com.br/not%C3%ADcias/geral/tornado-arrasa-40-de-santa-b%C3%A1rbara-do-sul-1.97562|title=Tornado devastates 40% of Santa Bárbara do Sul|date=2012-07-30|access-date=2025-04-08|work=Correio do Povo|language=pt-BR|archive-url=https://web.archive.org/web/20260219044041/https://www.correiodopovo.com.br/not%C3%ADcias/geral/tornado-arrasa-40-de-santa-b%C3%A1rbara-do-sul-1.97562|archive-date=2026-02-19}}</ref>
+|- id="registro-RS-078"
+! scope="row" data-sort-value="20130117" | 17/01/2013
+| [[Encruzilhada do Sul]], [[Pantano Grande|Pântano Grande]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Observed in a rural area.{{citation needed|date=November 2026}}
+|<ref name="herdada-f0b71c999e">{{cite web|url=https://metsul.com/tornado-e-registrado-entre-encruzilhada-do-sul-e-pantano-grande/|title=Tornado recorded between Encruzilhada do Sul and Pantano Grande|date=2013-02-06|access-date=2025-04-08|work=MetSul Meteorologia|language=pt-BR|archive-url=https://web.archive.org/web/20260223193154/https://metsul.com/tornado-e-registrado-entre-encruzilhada-do-sul-e-pantano-grande/|archive-date=2026-02-23}}</ref>
+|- id="registro-RS-079"
+! scope="row" data-sort-value="20130217" | 17/02/2013
+| [[Tapes, Rio Grande do Sul|Tapes]] (Lagoa dos Patos)
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Observed and captured in images. Cataloged by [[MetSul Meteorologia]]. "Waterspout"{{citation needed|date=November 2026}}
+|<ref name="herdada-e705438444">{{cite web|url=https://metsul.com/tromba-dagua-na-lagoa-dos-patos/|title=Waterspout on the Lagoa dos Patos|date=February 11, 2021|work=MetSul Meteorologia|access-date=September 13, 2023|archive-url=https://web.archive.org/web/20260303135113/https://metsul.com/tromba-dagua-na-lagoa-dos-patos/|archive-date=2026-03-03}}</ref>
+|- id="registro-RS-080"
+! scope="row" data-sort-value="20130404" | 04/04/2013
+| [[Redentora]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F2
+| style="text-align:center;" | 0
+| style="text-align:center;" | ≥15
+| Probable tornado in the Estiva community, within the Guarita Indigenous Territory. At least 45 houses lost their roofs, and 15 were destroyed. There were at least 15 injuries, two of which involved compound fractures.
+|<ref name="herdada-733ca4723e">{{cite web|url=https://metsul.com/tornado-e-a-provavel-causa-da-destruicao-da-reserva-em-redentora/|title=Tornado is the probable cause of the destruction of the reserve in Redentora|date=April 6, 2013|work=MetSul Meteorologia|access-date=September 13, 2023|archive-url=https://web.archive.org/web/20260518191948/https://metsul.com/tornado-e-a-provavel-causa-da-destruicao-da-reserva-em-redentora/|archive-date=2026-05-18}}</ref>
+|- id="registro-RS-081"
+! scope="row" data-sort-value="20130503" | 05/03/2013
+| [[Canguçu]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F2
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Severe damage to vegetation. Classified as F2 by MetSul Meteorologia.
+|<ref name="herdada-3813c79813">{{cite web|url=https://metsul.com/tornado-provoca-destruicao-no-interior-de-cangucu/|title=Tornado causes destruction in the interior of Canguçu|date=May 6, 2013|work=MetSul Meteorologia|access-date=September 13, 2023|archive-url=https://web.archive.org/web/20260522162749/https://metsul.com/tornado-provoca-destruicao-no-interior-de-cangucu/|archive-date=2026-05-22}}</ref>
+|- id="registro-RS-082"
+! scope="row" data-sort-value="20140202" | 02/02/2014
+| [[Taim]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F2
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Many homes destroyed. A rice silo was completely destroyed. It occurred during the night.{{citation needed|date=November 2026}}
+|<ref name="herdada-53ae115c58">{{cite web|url=https://metsul.com/tornado-no-taim-e-nuvem-funil-em-sao-lourenco-do-sul/|title=Tornado in Taim and funnel cloud in São Lourenço do Sul|date=February 4, 2014|work=MetSul Meteorologia|access-date=September 13, 2023|archive-url=https://web.archive.org/web/20260510202758/https://metsul.com/tornado-no-taim-e-nuvem-funil-em-sao-lourenco-do-sul/|archive-date=2026-05-10}}</ref>
+|- id="registro-RS-083"
+! scope="row" data-sort-value="20140224" | 24/02/2014
+| [[Nova Petrópolis]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Observed in an uninhabited area. It was likely a scud cloud, not a tornado.{{citation needed|date=November 2026}}
+|<ref name="herdada-fbd0285e42">{{cite web|url=https://metsul.com/leitor-da-metsul-registra-formacao-de-tornado-em-nova-petropolis/|title=MetSul reader records formation of a tornado in Nova Petrópolis|date=February 25, 2014|work=MetSul Meteorologia|access-date=September 13, 2023|archive-url=https://web.archive.org/web/20260128124842/https://metsul.com/leitor-da-metsul-registra-formacao-de-tornado-em-nova-petropolis/|archive-date=2026-01-28}}</ref>
+|- id="registro-RS-084"
+! scope="row" data-sort-value="20140224" | 24/02/2014
+| [[Guaíba (water body)|Lake Guaíba]], between [[Porto Alegre]] and [[Viamão]]
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| A family of 4 waterspouts. "Waterspout"{{citation needed|date=November 2026}}
+|<ref name="herdada-4bd2930f7c">{{cite web|url=https://gauchazh.clicrbs.com.br/geral/noticia/2014/02/tromba-d-agua-foi-registrada-no-guaiba-4431318.html|title=Waterspout recorded on Lake Guaíba|date=2014-02-27|access-date=2025-04-08|work=GZH|language=pt|archive-url=https://web.archive.org/web/20260306140127/https://gauchazh.clicrbs.com.br/geral/noticia/2014/02/tromba-d-agua-foi-registrada-no-guaiba-4431318.html|archive-date=2026-03-06}}</ref><ref name="herdada-33f2aba548">{{cite web|url=https://metsul.com/trombas-tornados-sobre-as-aguas-do-guaiba-no-sul-da-capital/|title=Waterspouts (tornadoes) over the waters of Lake Guaíba in the south of the capital|date=2014-02-26|access-date=2025-04-08|work=MetSul Meteorologia|language=pt-BR|archive-url=https://web.archive.org/web/20251214111343/https://metsul.com/trombas-tornados-sobre-as-aguas-do-guaiba-no-sul-da-capital/|archive-date=2025-12-14}}</ref>
+|- id="registro-RS-085"
+! scope="row" data-sort-value="20140224" | 2014-02-24
+| [[Guaíba (water body)|Lake Guaíba]], between [[Porto Alegre]] and [[Viamão]]
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Family of 4 waterspouts. ''Waterspout''{{citation needed|date=November 2026}}
+| <ref name="herdada-4bd2930f7c" /><ref name="herdada-33f2aba548" /><ref name="oliveira2020" />
+|- id="registro-RS-086"
+! scope="row" data-sort-value="20140224" | 02/24/2014
+| [[Guaíba (water body)|Lake Guaíba]], between [[Porto Alegre]] and [[Viamão]]
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Family of 4 waterspouts. ''Waterspout''{{citation needed|date=November 2026}}
+| <ref name="herdada-4bd2930f7c" /><ref name="herdada-33f2aba548" /><ref name="oliveira2020" />
+|- id="registro-RS-087"
+! scope="row" data-sort-value="20140224" | 02/24/2014
+| [[Guaíba (water body)|Lake Guaíba]], between [[Porto Alegre]] and [[Viamão]]
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Family of 4 waterspouts. ''Waterspout''{{citation needed|date=November 2026}}
+| <ref name="herdada-4bd2930f7c" /><ref name="herdada-33f2aba548" /><ref name="oliveira2020" />
+|- id="registro-RS-088"
+! scope="row" data-sort-value="20140316" | 03/16/2014
+| [[São Gabriel, Rio Grande do Sul|São Gabriel]], [[Cacequi]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| 1 residence completely destroyed in Cacequi. Trees with trunks severed.
+|<ref name="herdada-96cc5fbddd">{{cite web|url=https://metsul.com/tornado-faz-estragos-entre-cacequi-e-sao-gabriel/|title=Tornado causes damage between Cacequi and São Gabriel|date=March 19, 2014|work=MetSul Meteorologia|access-date=September 13, 2023|archive-url=https://web.archive.org/web/20260521164640/https://metsul.com/tornado-faz-estragos-entre-cacequi-e-sao-gabriel/|archive-date=2026-05-21}}</ref>
+|- id="registro-RS-089"
+! scope="row" data-sort-value="20140408" | 04/08/2014
+| [[Marques de Souza]] and [[Forquetinha]], in the Vale do Taquari
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Probable tornado near the BR-386 highway, on the municipal boundary. Tree trunks were snapped, while satellite dishes and water tanks were thrown onto the highway.{{citation needed|date=November 2026}}
+|<ref name="herdada-8c78a2eb7d">{{cite web|url=https://metsul.com/provavel-tornado-provocou-danos-no-interior-do-vale-do-taquari/|title=Probable tornado caused damage in the interior of the Taquari Valley|date=April 8, 2014|work=MetSul Meteorologia|access-date=September 13, 2023|archive-url=https://web.archive.org/web/20260412161851/https://metsul.com/provavel-tornado-provocou-danos-no-interior-do-vale-do-taquari/|archive-date=2026-04-12}}</ref>
+|- id="registro-RS-090"
+! scope="row" data-sort-value="20140412" | 12/04/2014
+| [[Soledade]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| 1 residence completely destroyed.
+|<ref name="herdada-b612e84614">{{cite web|url=https://metsul.com/tornados-provocam-destruicao-e-morte-no-norte-do-estado/|title=Tornados provocam destruição e morte no Norte do Estado|date=April 13, 2014|work=MetSul Meteorologia|access-date=September 13, 2023|archive-url=https://web.archive.org/web/20260311083028/https://metsul.com/tornados-provocam-destruicao-e-morte-no-norte-do-estado/|archive-date=2026-03-11}}</ref>
+|- id="registro-RS-091"
+! scope="row" data-sort-value="20140412" | 12/04/2014
+| [[Tapejara, Rio Grande do Sul|Tapejara]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F1/F2
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Several residences completely destroyed. Vegetation destroyed. Vehicles overturned. The damage path in the urban area was approximately 1.5 km long and 250 to 300 m wide. MetSul's initial assessment estimated damage in the F1 to F2 range.{{citation needed|date=November 2026}}
+|<ref name="herdada-49d86c1fd3">{{cite web|url=https://g1.globo.com/rs/rio-grande-do-sul/noticia/2014/04/temporal-destroi-ginasio-derruba-postes-e-deixa-desabrigados-no-rs.html|title=Storm destroys gymnasium, knocks down utility poles, and leaves people homeless in RS|date=2014-04-12|access-date=2025-04-08|work=G1|language=pt-BR|archive-url=https://web.archive.org/web/20260213210939/https://g1.globo.com/rs/rio-grande-do-sul/noticia/2014/04/temporal-destroi-ginasio-derruba-postes-e-deixa-desabrigados-no-rs.html|archive-date=2026-02-13}}</ref>
+|- id="registro-RS-092"
+! scope="row" data-sort-value="20140412" | 04/12/2014
+| [[Erebango]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F1/F2
+| style="text-align:center;" | 1
+| style="text-align:center;" | 8
+| Approximately 200 homes damaged, with some completely destroyed. One person died and eight were injured. MetSul's initial assessment estimated damage in the F1 to F2 range.
+|<ref name="herdada-3a074954e4">{{cite web|url=https://cnm.org.br/comunicacao/noticias/poder-p%C3%BAblico-federal-reconhece-situa%C3%A7%C3%A3o-de-emerg%C3%AAncia-causada-por-estiagem-tornado-e-enxurradas|title=Federal government recognizes state of emergency caused by drought, tornado, and flash floods|access-date=2025-04-08|work=National Confederation of Municipalities|language=pt-BR|archive-url=https://web.archive.org/web/20260304180022/https://cnm.org.br/comunicacao/noticias/poder-p%C3%BAblico-federal-reconhece-situa%C3%A7%C3%A3o-de-emerg%C3%AAncia-causada-por-estiagem-tornado-e-enxurradas|archive-date=2026-03-04}}</ref>
+|- id="registro-RS-093"
+! scope="row" data-sort-value="20140703" | 03/07/2014
+| [[Ibarama]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Roofs torn off shops, sheds, and residences. More than 110 utility poles knocked down. Trees uprooted. Accompanied by an intense hailstorm.
+|<ref name="herdada-d42337bfae">{{cite web|url=https://metsul.com/analise-da-metsul-indica-que-tornado-atingiu-cidade-de-ibarama/|title=MetSul analysis indicates that a tornado struck the town of Ibarama|date=July 5, 2014|work=MetSul Meteorologia|access-date=September 13, 2023|archive-url=https://web.archive.org/web/20260310104703/https://metsul.com/analise-da-metsul-indica-que-tornado-atingiu-cidade-de-ibarama/|archive-date=2026-03-10}}</ref>
+|- id="registro-RS-094"
+! scope="row" data-sort-value="20140704" | 04/07/2014
+| [[Rosário do Sul]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Damage similar to the tornado in Ibarama (RS).{{citation needed|date=November 2026}}
+|<ref name="herdada-0b350786aa">{{cite web|url=https://g1.globo.com/rs/rio-grande-do-sul/noticia/2014/07/municipios-do-rs-podem-ter-sido-atingidos-por-tornado-diz-especialista.html|title=Municipalities in RS may have been struck by a tornado, says expert|date=2014-07-07|access-date=2025-04-08|work=Rio Grande do Sul|language=pt-BR|archive-url=https://web.archive.org/web/20250810030956/https://g1.globo.com/rs/rio-grande-do-sul/noticia/2014/07/municipios-do-rs-podem-ter-sido-atingidos-por-tornado-diz-especialista.html|archive-date=2025-08-10}}</ref>
+|- id="registro-RS-095"
+! scope="row" data-sort-value="20140830" | 30/08/2014
+| [[Restinga Seca]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F2
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| A severe storm in a rural area affected 40 houses in Restinga Sêca, some of which were completely destroyed. An assessment released on September 1st had not yet definitively identified the phenomenon, suggesting it could have been a high wind event (gale) or a downburst, with a tornado being a less likely hypothesis.{{citation needed|date=November 2026}}
+|<ref name="herdada-4dff72e0d1">{{cite web|url=https://www.dgabc.com.br/Noticia/829956/meteorologia-tenta-definir-fenomeno-ocorrido-no-rs|title=Meteorology experts attempt to define phenomenon that occurred in RS - Diário do Grande ABC - News and information from Grande ABC: gale, Rio Grande do Sul|work=Jornal Diário do Grande ABC|date=1 September 2014 |access-date=September 13, 2023|archive-url=https://web.archive.org/web/20260301035615/https://www.dgabc.com.br/Noticia/829956/meteorologia-tenta-definir-fenomeno-ocorrido-no-rs|archive-date=2026-03-01}}</ref>
+|- id="registro-RS-096"
+! scope="row" data-sort-value="20140920" | 09/20/2014
+| [[Pedro Osório]], [[Capão do Leão]]
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Observed by a journalist in an uninhabited area.{{citation needed|date=November 2026}}
+|<ref name="herdada-a5b4318c8b">{{cite web|url=https://metsul.com/tornado-e-uma-morte-por-raio-no-sul-do-estado-no-feriado-farroupilha/|title=Tornado and a lightning-related death in the south of the state on the Farroupilha holiday|date=September 21, 2014|work=MetSul Meteorologia|access-date=September 13, 2023|archive-url=https://web.archive.org/web/20260223201706/https://metsul.com/tornado-e-uma-morte-por-raio-no-sul-do-estado-no-feriado-farroupilha/|archive-date=2026-02-23}}</ref>
+|- id="registro-RS-097"
+! scope="row" data-sort-value="20140921" | 09/21/2014
+| [[Cidreira]]
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| ''Waterspout''{{citation needed|date=November 2026}}
+|<ref name="herdada-ab796a4cf4">{{cite web|url=https://metsul.com/tromba-dagua-e-filmada-na-costa-de-cidreira/|title=Waterspout filmed off the coast of Cidreira|date=September 22, 2014|work=MetSul Meteorologia|access-date=September 13, 2023|archive-url=https://web.archive.org/web/20251214110427/https://metsul.com/tromba-dagua-e-filmada-na-costa-de-cidreira/|archive-date=2025-12-14}}</ref>
+|- id="registro-RS-098"
+! scope="row" data-sort-value="20150204" | 04/02/2015
+| [[Júlio de Castilhos, Rio Grande do Sul|Júlio de Castilhos]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Supercell tornado observed in a rural area.{{citation needed|date=November 2026}}
+| N/A
+|- id="registro-RS-099"
+! scope="row" data-sort-value="20151110" | 10/11/2015
+| [[São Borja]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Utility poles knocked down and approximately 50 houses unroofed. Storage structure destroyed. Local news attributed the confirmation to Somar Meteorologia.{{citation needed|date=November 2026}}
+|<ref name="herdada-86dd21a3a3">{{cite web|url=https://liberdadetrespalmeiras.blogspot.com/2015/11/tornado-causa-destruicao-em-sao-borjars.html|title=RÁDIO COMUNITÁRIA LIBERDADE FM: Tornado causes destruction in São Borja/RS|first=Rádio Comunitária|last=Liberdade|access-date=September 13, 2023|archive-url=https://web.archive.org/web/20260128130637/https://liberdadetrespalmeiras.blogspot.com/2015/11/tornado-causa-destruicao-em-sao-borjars.html|archive-date=2026-01-28}}</ref><ref name="jc2015">{{cite news |url=https://www.jornaldocomercio.com/_conteudo/2015/11/geral/466189-ventos-fortes-causam-estrago-no-interior-do-rs.html |title=Strong winds cause damage in the interior of RS |newspaper=Jornal do Comércio |date=2015-11-11 |access-date=2025-04-08}}</ref>
+|- id="registro-RS-100"
+! scope="row" data-sort-value="20151110" | 10/11/2015
+| [[Tuparendi]]
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Crops destroyed and houses unroofed. The tornado traveled approximately 2 km through a rural area, damaging two houses and a portion of the crops.{{citation needed|date=November 2026}}
+|<ref name="herdada-52a57e5c53">{{cite web|url=http://www.jornalnh.com.br/_conteudo/2015/11/noticias/rio_grande_do_sul/239052-defesa-civil-estadual-mantem-alerta-de-chuvas-intensas-na-quarta-feira.html|title=State Civil Defense maintains alert for heavy rainfall on Wednesday - Rio Grande do Sul|work=Jornal NH|access-date=September 13, 2023|archive-url=https://web.archive.org/web/20230129140503/http://www.jornalnh.com.br/_conteudo/2015/11/noticias/rio_grande_do_sul/239052-defesa-civil-estadual-mantem-alerta-de-chuvas-intensas-na-quarta-feira.html|archive-date=2023-01-29}}</ref>
+|- id="registro-RS-101"
+! scope="row" data-sort-value="20151119" | 19/11/2015
+| [[Alpestre]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F2
+| style="text-align:center;" | 0
+| style="text-align:center;" | 2
+| 15 houses destroyed. Several of them completely devastated. Trees knocked down. Devastation across a 100-meter-wide path.{{citation needed|date=November 2026}}
+| N/A
+|- id="registro-RS-102"
+! scope="row" data-sort-value="20151218" | 12/18/2015
+| [[Canoas]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Confirmed by MetSul Meteorologia.{{citation needed|date=November 2026}}
+|<ref name="herdada-e8046963ad">{{cite web|url=https://www.jornalnh.com.br/2015/12/noticias/regiao/253850-metsul-diz-que-tornado-pode-ter-atingido-o-bairro-sao-luiz-em-canoas.html|title=MetSul says a tornado may have struck the São Luiz neighborhood in Canoas|first=Jornal|last=NH|date=December 18, 2015|work=Jornal NH|access-date=September 13, 2023|archive-url=https://web.archive.org/web/20230928204811/https://www.jornalnh.com.br/2015/12/noticias/regiao/253850-metsul-diz-que-tornado-pode-ter-atingido-o-bairro-sao-luiz-em-canoas.html|archive-date=2023-09-28}}</ref>
+|- id="registro-RS-103"
+! scope="row" data-sort-value="20162404" | 24/04/2016
+| [[São Miguel das Missões]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F2
+| style="text-align:center;" | 0
+| style="text-align:center;" | 8
+| Multi-vortex tornado. Observed visually and recorded on video. Main article: [[2016 São Miguel das Missões tornado]]{{citation needed|date=November 2026}}
+|<ref name="miguel2016">{{cite web |url=https://www.metropoles.com/brasil/tornado-em-sao-miguel-das-missoes-rs-fere-oito-pessoas |title=Tornado in São Miguel das Missões (RS) injures eight people |publisher=Metrópoles |date=2016-04-25 |language=pt |access-date=2026-11-11}}</ref>
+|- id="registro-RS-104"
+! scope="row" data-sort-value="20170103" | 03/01/2017
+| [[Rio Grande (Rio Grande do Sul)|Rio Grande]] (Praia do Cassino)
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Sand-filled whirlwind at Praia do Cassino during the passage of a storm; no injuries or structural damage reported. Its classification as a tornado remains unconfirmed. ''Gustnado''{{citation needed|date=November 2026}}
+|<ref name="herdada-a1830a4b87">{{cite web|url=https://g1.globo.com/rs/rio-grande-do-sul/noticia/2017/01/ventania-levanta-areia-na-praia-do-cassino-e-assusta-banhistas.html|title=Windstorm lifts sand at Cassino Beach and frightens beachgoers|date=2017-01-03|access-date=2025-04-08|work=G1|archive-url=https://web.archive.org/web/20260215180000/https://g1.globo.com/rs/rio-grande-do-sul/noticia/2017/01/ventania-levanta-areia-na-praia-do-cassino-e-assusta-banhistas.html|archive-date=2026-02-15}}</ref>
+|- id="registro-RS-105"
+! scope="row" data-sort-value="20170125" | 01/25/2017
+| [[Capivari do Sul]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 1
+| 1 residence completely destroyed. Occurred in a rural area. Confirmed by Civil Defense.{{citation needed|date=November 2026}}
+|<ref name="herdada-3349236702">{{cite web|url=https://www.defesacivil.rs.gov.br/capivari-do-sul-tem-situacao-de-emergencia-homologada-e-reconhecida|title=Capivari do Sul has its state of emergency recognized|access-date=2025-04-08|work=Civil Defense of Rio Grande do Sul|date=16 February 2017 |archive-url=https://web.archive.org/web/20260220150000/https://www.defesacivil.rs.gov.br/capivari-do-sul-tem-situacao-de-emergencia-homologada-e-reconhecida|archive-date=2026-02-20}}</ref>
+|- id="registro-RS-106"
+! scope="row" data-sort-value="20170309" | 09/03/2017
+| [[Canguçu]] ([[Coxilha]] dos Piegas)
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Trees uprooted, walls destroyed, and sheds unroofed. Confirmed by the Civil Defense.{{citation needed|date=November 2026}}
+| N/A
+|- id="registro-RS-107"
+! scope="row" data-sort-value="20170312" | 12/03/2017
+| [[São Francisco de Paula, Rio Grande do Sul|São Francisco de Paula]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F2
+| style="text-align:center;" | 1
+| style="text-align:center;" | ~70
+| Approximately 70 people injured and one death. Initial reports indicated that over 400 homes were affected, with 40 destroyed. A survey used in a study by UFPel counted 285 damaged residences—65 of which were destroyed—with losses exceeding R$ 23 million. A preliminary assessment by Inmet suggested a probable F1 tornado.
+|<ref name="herdada-69556a1b94">{{cite web|url=https://portal.inmet.gov.br/uploads/notastecnicas/Nota_meteorologica_Sao_Francisco_de_Paula-RS.pdf|title=Meteorological note: São Francisco de Paula, RS|publisher=INMET|date=2017-03-13|access-date=2025-04-08}}</ref><ref name="g1sfp2017">{{cite web |url=https://g1.globo.com/rs/rio-grande-do-sul/noticia/2017/03/estragos-em-sao-francisco-de-paula-sao-compativeis-com-tornado-diz-inmet.html |title=Damage in São Francisco de Paula is consistent with a tornado, says INMET |work=G1 |date=2017-03-13 |access-date=2025-04-08}}</ref><ref name="lara2017">{{cite conference |author=Kelli Silva de Lara, Leonardo Calvetti, André Becker Nunes |title=Characterization of atmospheric conditions associated with the severe weather event in São Francisco de Paula, RS, on March 12, 2017 |year=2017}}</ref><ref>{{Cite web|url=https://previsaomasters.com/nowcasting|title=Previsão Master · Nowcasting|access-date=2026-11-12|website=previsaomasters.com|archive-url=https://web.archive.org/web/20261105053721/https://previsaomasters.com/nowcasting|archive-date=2026-11-05}}</ref>
+|- id="registro-RS-108"
+! scope="row" data-sort-value="20170607" | 07/06/2017
+| [[Erebango]]
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | ~6
+| Several homes completely unroofed. Part of the tornado outbreak of June 7–8, 2017, examined via remote sensing. The path identified through satellite imagery had an approximate length of 10.7 km.{{citation needed|date=November 2026}}
+|<ref name="herdada-8614d113c1">{{cite journal|url=https://periodicos.ufsm.br/cienciaenatura/article/view/55309|title=Use of satellite remote sensing to identify destruction paths caused by tornadoes during a severe weather event in Rio Grande do Sul|first1=Murilo Machado|last1=Lopes|first2=Ernani de Lima|last2=Nascimento|date=2020-09-25|journal=Ciência e Natura|volume=42|pages=e8|access-date=2023-09-13|doi=10.5902/2179460X55309|archive-url=https://web.archive.org/web/20251213235847/https://periodicos.ufsm.br/cienciaenatura/article/view/55309|archive-date=2025-12-13}}</ref><ref name="lopes2020">{{cite journal |url=https://periodicos.ufsm.br/cienciaenatura/article/view/55309 |title=Use of satellite remote sensing to identify destruction paths caused by tornadoes during a severe weather event in Rio Grande do Sul |author=Murilo Machado Lopes, Ernani de Lima Nascimento |journal=Ciência e Natura |year=2020 |doi=10.5902/2179460X55309 |volume=42|language=pt |access-date=2026-11-11|archive-url=https://web.archive.org/web/20260721150230/https://periodicos.ufsm.br/cienciaenatura/article/view/55309|archive-date=2026-07-21}}</ref>
+|- id="registro-RS-109"
+! scope="row" data-sort-value="20170608" | 08/06/2017
+| [[Maratá]], [[São José do Sul]], [[Harmonia, Rio Grande do Sul|Harmonia]], [[Brochier]]
+| style="text-align:center;background-color:#ed8c8c;color:#202122;" | F4
+| style="text-align:center;" | 0
+| style="text-align:center;" | 8
+| 14 properties destroyed and another 77 damaged. Part of the tornado outbreak of June 7–8, 2017, analyzed via remote sensing. A masonry house, built with thick bricks, was almost completely destroyed. The indicated rating is F2. The path, identified through satellite imagery, had an approximate length of 18.8 km.{{citation needed|date=November 2026}}
+| <ref name="herdada-8614d113c1" /><ref name="lopes2020" />
+|- id="registro-RS-110"
+! scope="row" data-sort-value="20170608" | 08/06/2017
+| [[Caxias do Sul|Caxias do Sul (Vila Oliva)]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F3
+| style="text-align:center;" | 2
+| style="text-align:center;" | 18
+| Approximately 450 residences damaged. Left 115 people homeless. It is part of the tornado outbreak of June 7–8, 2017, which was examined via remote sensing. It is classified as an F2 tornado. The path, identified through satellite imagery, spanned approximately 6.4 km.{{citation needed|date=November 2026}}
+| <ref name="herdada-8614d113c1" /><ref name="lopes2020" />
+|- id="registro-RS-111"
+! scope="row" data-sort-value="20170608" | 08/06/2017
+| [[Espumoso]], [[Soledade]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 13
+| A shed and a residence were completely destroyed in a rural area. Several other residences were damaged and/or destroyed. This event is part of the tornado outbreak of June 7–8, 2017, which was analyzed via remote sensing. The path, identified through satellite imagery, spanned approximately 10.0 km.{{citation needed|date=November 2026}}
+| <ref name="herdada-8614d113c1" /><ref name="lopes2020" />
+|- id="registro-RS-112"
+! scope="row" data-sort-value="20170608" | 08/06/2017
+| [[Charrua, Rio Grande do Sul|Charrua]], [[Tapejara, Rio Grande do Sul|Tapejara]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F2
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Communities devastated. This event is part of the tornado outbreak of June 7–8, 2017, which was analyzed via remote sensing. The path identified via satellite imagery had an approximate length of 9.4 km.{{citation needed|date=November 2026}}
+| <ref name="herdada-8614d113c1" /><ref name="lopes2020" />
+|- id="registro-RS-113"
+! scope="row" data-sort-value="20170608" | 08/06/2017
+| [[Capão Bonito do Sul]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Several utility poles and trees knocked down. Multiple homes suffered severe roof damage. Part of the tornado outbreak of June 7–8, 2017, analyzed via remote sensing. The path identified via satellite imagery had an approximate length of 8.6 km.{{citation needed|date=November 2026}}
+| <ref name="herdada-8614d113c1" /><ref name="lopes2020" />
+|- id="registro-RS-114"
+! scope="row" data-sort-value="20170608" | 08/06/2017
+| [[Colorado, Rio Grande do Sul|Colorado]]
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| The path identified via satellite imagery had an approximate length of 7.3 km. Houses with destroyed roofs and damaged sheds. Trees with broken trunks. Part of the tornado outbreak of June 7–8, 2017, examined via remote sensing.{{citation needed|date=November 2026}}
+| <ref name="herdada-8614d113c1" /><ref name="lopes2020" />
+|- id="registro-RS-115"
+! scope="row" data-sort-value="20170608" | 08/06/2017
+| [[Veranópolis]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| The damage path identified via satellite imagery spanned approximately 2.0 km. ≥500 homes were damaged. Accompanied by intense hail. In the remote sensing analysis of the June 7–8, 2017, outbreak, the tornadic origin of this path remained inconclusive, as the damage could also have been caused by hail.{{citation needed|date=November 2026}}
+| <ref name="herdada-8614d113c1" /><ref name="lopes2020" />
+|- id="registro-RS-116"
+! scope="row" data-sort-value="20180611" | 11/06/2018
+| [[Chiapetta|Chiapetta (Nova Conquista)]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Part of the tornado outbreak of June 11–12, 2018. * Supercell tornado. It occurred in an uninhabited rural area and was captured on video.
+|<ref name="herdada-ef2d6664d9">{{cite web|url=https://g1.globo.com/pr/campos-gerais-sul/noticia/2025/11/08/tornado-que-atingiu-parana-e-classificado-como-ef3-simepar.ghtml|title=Tornado that struck PR is classified as an EF3, confirms Simepar|date=2025-11-08|access-date=2025-11-08|work=G1|language=pt-BR|archive-url=https://web.archive.org/web/20260201160945/https://g1.globo.com/pr/campos-gerais-sul/noticia/2025/11/08/tornado-que-atingiu-parana-e-classificado-como-ef3-simepar.ghtml|archive-date=2026-02-01}}</ref>
+|- id="registro-RS-117"
+! scope="row" data-sort-value="20180612" | 06/12/2018
+| [[Sarandi, Rio Grande do Sul|Sarandi]], [[Pontão]], [[Ronda Alta]], [[Sertão, Rio Grande do Sul|Sertão]], [[Rondinha]]
+| style="text-align:center;background-color:#ffba75;color:#202122;" | F3
+| style="text-align:center;" | 0
+| style="text-align:center;" | ?
+| Part of the outbreak of June 11–12, 2018. * A severe tornado, produced by the same supercell as the other severe event in Ciríaco/Coxilha/Vila Lângaro/Água Santa/Tapejara, which occurred a few hours later. The damage was quite similar to that of the subsequent tornado, though this one was less intense.{{citation needed|date=November 2026}}
+|<ref name="herdada-e0f4718e81">{{cite journal|url=https://periodicos2.uesb.br/index.php/geo/article/view/5079|title=Tornado passages in the rural areas of the municipalities of Água Santa and Coxilha-RS|first1=Yan Castro|last1=Lisboa|first2=Gleiciane Fernanda de Carvalho|last2=Blanc|first3=Márcia da Silva|last3=Jorge|date=2019-07-26|journal=Geopauta|volume=3|issue=1|pages=61–74|access-date=2023-09-13|via=periodicos2.uesb.br|doi=10.22481/rg.v3i1.5079|archive-url=https://web.archive.org/web/20260304050159/https://periodicos2.uesb.br/index.php/geo/article/view/5079|archive-date=2026-03-04}}</ref><ref name="herdada-c198d925e1">{{cite web|url=http://prevots.org/2023/06/revisitando-os-tornados-de-11-12-jun-2018/|title=Revisitando os tornados de 11-12 jun 2018 – PREVOTS|date=2023-06-11|access-date=2023-09-13|archive-url=https://web.archive.org/web/20260210185714/http://prevots.org/2023/06/revisitando-os-tornados-de-11-12-jun-2018/|archive-date=2026-02-10}}</ref>
+|- id="registro-RS-118"
+! scope="row" data-sort-value="20180612" | 06/12/2018
+| [[Ciríaco]], [[Coxilha]], [[Vila Lângaro]], [[Água Santa (Rio Grande do Sul)|Água Santa]], [[Tapejara, Rio Grande do Sul|Tapejara]]
+| style="text-align:center;background-color:#ffba75;color:#202122;" | F3
+| style="text-align:center;" | 2
+| style="text-align:center;" | ?
+| Part of the tornado outbreak of June 11–12, 2018. Houses were destroyed, trees were snapped, and trucks were overturned or displaced. MetSul initially estimated an F4 rating, but a reconstruction of the paths and a field survey published in 2025 determined a maximum intensity of F3. Radar analysis indicated the potential for greater intensity, though an F4 rating could not be confirmed based on ground-level damage. The destruction in this area involved more than one tornado path.
+|<ref name="herdada-e0f4718e81" /><ref name="herdada-ada963d9f1">{{cite web|url=https://metsul.com/violento-tornado-entre-coxilha-e-tapejara/|title=Violent tornado between Coxilha and Tapejara|date=12 June 2018 |archive-url=https://web.archive.org/web/20251212033443/https://metsul.com/violento-tornado-entre-coxilha-e-tapejara/|archive-date=2025-12-12}}</ref>
+|- id="registro-RS-119"
+! scope="row" data-sort-value="20180824" | 08/24/2018
+| [[São Pedro das Missões]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Possible tornado with damage to a rural property. The meteorological assessment released after the storm did not establish an intensity rating.{{citation needed|date=November 2026}}
+|<ref name="saopedro2018">{{cite web |url=https://metsul.com/temporais-trouxeram-danos-no-sul-do-pais/ |title=Storms caused damage in the south of the country |publisher=MetSul Meteorologia |date=2018-08-25 |language=pt |access-date=2026-11-11|archive-url=https://web.archive.org/web/20260518131854/https://metsul.com/temporais-trouxeram-danos-no-sul-do-pais/|archive-date=2026-05-18}}</ref>
+|- id="registro-RS-120"
+! scope="row" data-sort-value="20181021" | 21/10/2018
+| [[Vacaria]]
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Destruction of roofs on several residences; damage to some other buildings.{{citation needed|date=November 2026}}
+| N/A
+|- id="registro-RS-121"
+! scope="row" data-sort-value="20181024" | 24/10/2018
+| [[Torres (Rio Grande do Sul)|Torres]]
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Observed and recorded on camera. ''Waterspout''{{citation needed|date=November 2026}}
+| N/A
+|- id="registro-RS-122"
+! scope="row" data-sort-value="20181031" | 31/10/2018
+| [[Flores da Cunha]], [[São Marcos]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Vegetation destroyed and severed in the municipality's rural area.{{citation needed|date=November 2026}}
+|<ref name="herdada-381bc12d69">{{cite web|url=https://metsul.com/rio-grande-do-sul-teve-chuva-intensa-granizo-vendavais-e-ate-tornado/|archive-url=https://web.archive.org/web/20260412203120/https://metsul.com/rio-grande-do-sul-teve-chuva-intensa-granizo-vendavais-e-ate-tornado/|archive-date=2026-04-12|title=Rio Grande do Sul experienced everything from heavy rain to a tornado|date=2018-11-01|work=MetSul Meteorologia|access-date=2023-09-13}}</ref>
+|- id="registro-RS-123"
+! scope="row" data-sort-value="20181031" | 10/31/2018
+| [[Farroupilha]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Several trees and utility poles knocked down; some homes damaged. Confirmed as a tornado by Conexão GeoClima.{{citation needed|date=November 2026}}
+|<ref name="herdada-11b8c204d1">{{cite web|url=https://www.opresente.com.br/geral/tornado-pode-ter-atingido-o-rio-grande-do-sul-na-madrugada-de-hoje/|archive-url=https://web.archive.org/web/20260312091337/https://www.opresente.com.br/geral/tornado-pode-ter-atingido-o-rio-grande-do-sul-na-madrugada-de-hoje/|archive-date=2026-03-12|title=Tornado may have struck Rio Grande do Sul early this morning|work=O Presente |date=2018-10-31|access-date=2023-09-13}}</ref>
+|- id="registro-RS-124"
+! scope="row" data-sort-value="20190224" | 02/24/2019
+| [[Guaíba]]
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Observed and recorded on cameras. ''Waterspout''{{citation needed|date=November 2026}}
+| N/A
+|- id="registro-RS-125"
+! scope="row" data-sort-value="20190305" | 03/05/2019
+| [[Rio Grande (Rio Grande do Sul)|Rio Grande]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Tornado observed in a rural area. No damage reported.{{citation needed|date=November 2026}}
+|<ref name="herdada-f0c80b948b">{{cite web|url=https://g1.globo.com/rs/rio-grande-do-sul/noticia/2019/03/06/moradores-de-rio-grande-filmam-tornado-nunca-tinha-visto-foi-um-susto-veja-o-video.ghtml|archive-url=https://web.archive.org/web/20260207193039/https://g1.globo.com/rs/rio-grande-do-sul/noticia/2019/03/06/moradores-de-rio-grande-filmam-tornado-nunca-tinha-visto-foi-um-susto-veja-o-video.ghtml|archive-date=2026-02-07|title=Residents of Rio Grande film a tornado: 'I had never seen one before, it was quite a shock'; watch the video|date=2019-03-06|access-date=2023-09-13|work=G1}}</ref>
+|- id="registro-RS-127"
+! scope="row" data-sort-value="20190514" | 05/14/2019
+| [[Rio Grande (Rio Grande do Sul)|Rio Grande]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Large tornado observed. Non-supercell tornado (landspout).{{citation needed|date=November 2026}}
+| N/A
+|}
+</div>
+
+=== 2020–2026 ===
+<div style="overflow-x:auto;max-width:100%;">
+{| class="wikitable sortable" style="width:100%;min-width:52em;table-layout:fixed;font-size:90%;white-space:normal;"
+|+ Records from 2020–2026
+! scope="col" style="width:10%;" | Date
+! scope="col" style="width:18%;" | Location
+! scope="col" style="width:8%;" | Rating
+! scope="col" style="width:6%;" | Deaths
+! scope="col" style="width:6%;" | Injuries
+! scope="col" style="width:44%;" | Description
+! scope="col" style="width:8%;" | Sources
+|- id="registro-RS-128"
+! scope="row" data-sort-value="20200131" | 31/01/2020
+| [[Arambaré]] (Lagoa dos Patos)
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Event documented in photographs. ''Waterspout''{{citation needed|date=November 2026}}
+| <ref name="herdada-e705438444" />
+|- id="registro-RS-129"
+! scope="row" data-sort-value="20200225" | 25/02/2020
+| [[Camargo, Rio Grande do Sul|Camargo]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | ~1
+| Commercial sheds and the roofs of hundreds of homes destroyed. Damage to the municipal government headquarters. Preliminary analysis by MetSul indicated a probable F1 tornado.{{citation needed|date=November 2026}}
+|<ref name="herdada-e1028ac71f">{{cite web|url=https://metsul.com/tornado-e-a-provavel-causa-da-destruicao-na-cidade-de-camargo/|archive-url=https://web.archive.org/web/20260201043429/https://metsul.com/tornado-e-a-provavel-causa-da-destruicao-na-cidade-de-camargo/|archive-date=2026-02-01|title=Tornado is the probable cause of the destruction in the town of Camargo|date=2020-02-26|access-date=2023-09-13|work=MetSul Meteorologia}}</ref>
+|- id="registro-RS-130"
+! scope="row" data-sort-value="20201113" | 13/11/2020
+| [[Palmares do Sul]]
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Event documented in photographs. Classified as both a landspout and a waterspout, as the phenomenon also affected the land surface. ''Waterspout''{{citation needed|date=November 2026}}
+| <ref name="herdada-e705438444" />
+|- id="registro-RS-131"
+! scope="row" data-sort-value="20210210" | 10/02/2021
+| [[São José do Norte|São José do Norte (Lagoa dos Patos)]]
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Observed in a rural area. ''Waterspout''{{citation needed|date=November 2026}}
+| <ref name="herdada-e705438444" />
+|- id="registro-RS-132"
+! scope="row" data-sort-value="20210212" | 12/02/2021
+| [[Camaquã|Camaquã (Banhado do Colégio)]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Observed in a rural area.{{citation needed|date=November 2026}}
+|<ref name="herdada-bab7c0de41">{{cite web|url=https://metsul.com/grande-nuvem-funil-em-camaqua/|archive-url=https://web.archive.org/web/20260313174618/https://metsul.com/grande-nuvem-funil-em-camaqua/|archive-date=2026-03-13|title=Tornado in Camaquã|date=2021-02-12|work=MetSul Meteorologia|access-date=2023-09-13}}</ref>
+|- id="registro-RS-133"
+! scope="row" data-sort-value="20210214" | 14/02/2021
+| [[Tavares, Rio Grande do Sul|Tavares]] (Lagoa dos Patos)
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Observed in a rural area. "Waterspout"{{citation needed|date=November 2026}}
+|<ref name="herdada-4075fcf60a">{{cite web|url=https://metsul.com/novo-video-mostra-tornado-na-lagoa-dos-patos/|archive-url=https://web.archive.org/web/20260510202509/https://metsul.com/novo-video-mostra-tornado-na-lagoa-dos-patos/|archive-date=2026-05-10|title=New video shows tornado in Lagoa dos Patos|date=2021-02-15|work=MetSul Meteorologia|access-date=2023-09-13}}</ref>
+|- id="registro-RS-134"
+! scope="row" data-sort-value="20210214" | 02/14/2021
+| [[Mostardas]]
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Two simultaneous tornadoes.{{citation needed|date=November 2026}}
+|<ref name="herdada-c576a87932">{{cite web|url=https://metsul.com/multiplos-tornados-no-leste-gaucho/|archive-url=https://web.archive.org/web/20260305163453/https://metsul.com/multiplos-tornados-no-leste-gaucho/|archive-date=2026-03-05|title=Multiple tornadoes in eastern Rio Grande do Sul|date=2021-02-15|work=MetSul Meteorologia|access-date=2023-09-13}}</ref>
+|- id="registro-RS-135"
+! scope="row" data-sort-value="20210214" | 14/02/2021
+| [[Mostardas]]
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Two simultaneous tornadoes.{{citation needed|date=November 2026}}
+| <ref name="herdada-c576a87932" />
+|- id="registro-RS-136"
+! scope="row" data-sort-value="20211012" | 12/10/2021
+| [[Cambará do Sul]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Destruction of a house and fallen trees during a severe storm. The dwelling was reportedly displaced by the wind. An analysis by Climatempo, cited in the news report, did not confirm a tornado, pointing instead to gusts associated with the storm.{{citation needed|date=November 2026}}
+|<ref name="herdada-5765ea9a73">{{cite web|url=https://www.oestemania.net/noticia/8771/redemoinho-destroi-casa-em-cambara-do-sul|archive-url=https://web.archive.org/web/20241203172723/https://www.oestemania.net/noticia/8771/redemoinho-destroi-casa-em-cambara-do-sul|archive-date=2024-12-03|title=Whirlwind destroys house in Cambará do Sul|first=Oeste Mania|last=Portal|work=Oeste Mania Portal|access-date=2023-09-13}}</ref><ref name="herdada-c5c9610dbf">{{cite web|url=https://gauchazh.clicrbs.com.br/pioneiro/geral/noticia/2021/10/casa-fica-destruida-apos-ser-atingida-por-redemoinho-em-cambara-do-sul-ckupnfvcq004f019m63br7wbv.html|archive-url=https://web.archive.org/web/20251213190732/https://gauchazh.clicrbs.com.br/pioneiro/geral/noticia/2021/10/casa-fica-destruida-apos-ser-atingida-por-redemoinho-em-cambara-do-sul-ckupnfvcq004f019m63br7wbv.html|archive-date=2025-12-13|title=House destroyed after being struck by a whirlwind in Cambará do Sul - Pioneiro|date=2021-10-13|work=GZH|access-date=2023-09-13}}</ref>
+|- id="registro-RS-137"
+! scope="row" data-sort-value="20211213" | 13/12/2021
+| [[Ibiraiaras]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Possible tornado in a pine plantation, with trees snapped along a defined path. The report also mentions a downburst as a potential cause for the damage. There were no injuries.{{citation needed|date=November 2026}}
+|<ref name="herdada-324a08b594">{{cite web|url=https://metsul.com/tornado-pode-ter-atingido-municipio-do-norte-gaucho/|archive-url=https://web.archive.org/web/20260218173906/https://metsul.com/tornado-pode-ter-atingido-municipio-do-norte-gaucho/|archive-date=2026-02-18|title=Tornado may have struck a municipality in the north of Rio Grande do Sul|date=2021-12-13|work=MetSul Meteorologia|access-date=2023-09-13}}</ref>
+|- id="registro-RS-138"
+! scope="row" data-sort-value="20230712" | 07/12/2023
+| [[Novo Machado]], [[Doutor Maurício Cardoso]], [[Horizontina]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F2
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| A wide (wedge) tornado, produced by a quasi-linear convective system. Likely the first tornado in the family of tornadoes that occurred on July 12, 2023, in the northwest of Rio Grande do Sul. It is part of a family of tornadoes that struck the northwest of the state during the passage of a quasi-linear convective system, which was accompanied by downbursts.{{citation needed|date=November 2026}}
+|<ref name="herdada-41d321198c">{{Cite web|url=http://prevots.org/2023/07/tornados-e-tempo-severo-nos-dias-11-e-12-de-julho-de-2023/|title=Tornadoes and severe weather on July 11 and 12, 2023 – PREVOTS|date=2023-07-26|access-date=2025-04-08|language=pt-BR|archive-url=https://web.archive.org/web/20260410224818/http://prevots.org/2023/07/tornados-e-tempo-severo-nos-dias-11-e-12-de-julho-de-2023/|archive-date=2026-04-10}}</ref>
+|- id="registro-RS-139"
+! scope="row" data-sort-value="20230712" | 07/12/2023
+| [[Crissiumal]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Tornado produced by a quasi-linear convective system. It is part of a family of tornadoes that occurred in the northwest of the state during the passage of a quasi-linear convective system, accompanied by downbursts. The shortest-lived tornado in the family.{{citation needed|date=November 2026}}
+| <ref name="herdada-41d321198c" />
+|- id="registro-RS-140"
+! scope="row" data-sort-value="20230712" | 07/12/2023
+| [[Nova Candelária]], [[Humaitá, Rio Grande do Sul|Humaitá]], [[Sede Nova]], [[Campo Novo]], [[Coronel Bicaco]]
+| style="text-align:center;background-color:#ffba75;color:#202122;" | F3
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| A very wide (wedge) tornado, produced by a quasi-linear convective system. Intense devastation occurred in rural areas across all these municipalities. The locality most severely affected was Sede Nova, which sustained damage rated F3 or higher. This tornado was part of a family of tornadoes that struck the northwestern part of the state during the passage of a quasi-linear convective system, accompanied by downbursts. Brick structures hit by the tornado were reduced to fragments.{{citation needed|date=November 2026}}
+|<ref name="herdada-41d321198c" /><ref name="herdada-a8b7d200d5">{{Cite web|url=https://tornadoarchive.com/explorer/2.3/#interval=2023-07-12T12:00Z;2023-07-13T12:00Z&map=-53.8929;-27.6193;8.34&env_src=null&env_type=null&domain=South%20America&filters=partition%7CPartitionFilter%7Cf_scale%7C(E)F3|archive-url=https://web.archive.org/web/20251007021928/https://tornadoarchive.com/explorer/2.3/#interval=2023-07-12T12:00Z;2023-07-13T12:00Z&map=-53.8929;-27.6193;8.34&env_src=null&env_type=null&domain=South%20America&filters=partition%7CPartitionFilter%7Cf_scale%7C(E)F3|archive-date=2025-10-07|title=Tornado Archive Data Explorer - Tornado Archive|access-date=2025-04-08|website=tornadoarchive.com}}</ref>
+|- id="registro-RS-141"
+! scope="row" data-sort-value="20230712" | 12/07/2023
+| [[Palmeira das Missões]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Tornado produced by a supercell embedded within a quasi-linear convective system. It was part of a family of tornadoes in the northwest of the state that occurred during the passage of a quasi-linear convective system, accompanied by downbursts. Likely the final tornado of the family that affected the northwest of Rio Grande do Sul (RS).{{citation needed|date=November 2026}}
+| <ref name="herdada-41d321198c" />
+|- id="registro-RS-142"
+! scope="row" data-sort-value="20231225" | 25/12/2023
+| [[Santana do Livramento]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| A wide supercellular tornado, filmed in the municipality's rural area.{{citation needed|date=November 2026}}
+|<ref name="herdada-1c26e4be8d">{{Cite web|url=https://metsul.com/2023-12-25-tornado-livramento-ciclone-el-nino/|archive-url=https://web.archive.org/web/20260117160343/https://metsul.com/2023-12-25-tornado-livramento-ciclone-el-nino/|archive-date=2026-01-17|title=El Niño Christmas brings a tornado to the Rio Grande do Sul border|date=2023-12-25|access-date=2025-04-08|work=MetSul Meteorologia|language=pt-BR}}</ref>
+|- id="registro-RS-160"
+! scope="row" data-sort-value="20240219" | 02/19/2024
+| [[Júlio de Castilhos, Rio Grande do Sul|Júlio de Castilhos]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | N/A
+| style="text-align:center;" | N/A
+| Short-lived tornado confirmed by the Civil Defense following reports from local residents. No damage was found in the surveyed areas.
+|<ref name="julio2024">{{cite web |url=https://g1.globo.com/rs/rio-grande-do-sul/noticia/2024/02/21/fotos-tornado-atinge-julio-de-castilhos-no-rs-nao-houve-estragos-diz-defesa-civil.ghtml |archive-url=https://web.archive.org/web/20261102170424/https://g1.globo.com/rs/rio-grande-do-sul/noticia/2024/02/21/fotos-tornado-atinge-julio-de-castilhos-no-rs-nao-houve-estragos-diz-defesa-civil.ghtml|archive-date=2026-11-02|title=Photos: tornado hits Júlio de Castilhos, in RS; no damage occurred, says Civil Defense |date=2024-02-21|language=pt |access-date=2026-11-11|publisher=G1}}</ref>
+|- id="registro-RS-143"
+! scope="row" data-sort-value="20240321" | 21/03/2024
+| [[São Sepé]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | EF2
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| 1 residence in the municipality's rural area was completely destroyed and shifted from its foundation.{{citation needed|date=November 2026}}
+|<ref name="herdada-eb927759d0">{{Cite web|url=https://www.painelglobal.com.br/noticias.php?t=Confirmado_que_um_tornado_EF2_atingiu_o_municipio_gaucho_de_Sao_Sepe&id=20240327-112514|archive-url=https://web.archive.org/web/20260220031830/https://www.painelglobal.com.br/noticias.php?t=Confirmado_que_um_tornado_EF2_atingiu_o_municipio_gaucho_de_Sao_Sepe&id=20240327-112514|archive-date=2026-02-20|title=Confirmed that an EF2 tornado struck the municipality of São Sepé, in Rio Grande do Sul|access-date=2025-04-08|work=www.painelglobal.com.br}}</ref>
+|- id="registro-RS-144"
+! scope="row" data-sort-value="20240427" | 27/04/2024
+| [[São Martinho da Serra]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Tornado in a rural area north of the city, around 5:00 PM local time. It tore the roof off a shed and caused other damage to a property; no injuries were reported. The path was 3.1 km long.{{citation needed|date=November 2026}}
+|<ref name="nascimento2026">{{cite journal |author=Ernani de Lima Nascimento, Nathalie Tissot Boiaski, Simone Erotildes Teleginski Ferraz |display-authors=et al |title=From Anomalous SST Gradients in the Indian Ocean to Floods and Tornadoes in Southern Brazil: The Multiscale Nature of a Historical Precipitation Event |journal=Bulletin of the American Meteorological Society |volume=107|issue=3 |pages=E485–E500|year=2026 |doi=10.1175/BAMS-D-24-0149.1 |bibcode=2026BAMS..107E.485N |url=https://journals.ametsoc.org/view/journals/bams/107/3/BAMS-D-24-0149.1.xml |language=en |access-date=2026-11-11}}</ref><ref name="sms2024">{{cite web |url=https://metsul.com/tornado-causa-estragos-no-interior-gaucho-entenda-o-que-ocorreu/ |archive-url=https://web.archive.org/web/20260722230131/https://metsul.com/tornado-causa-estragos-no-interior-gaucho-entenda-o-que-ocorreu/|archive-date=2026-07-22|title=Tornado hits the interior of Rio Grande do Sul; understand what happened |date=2024-04-28|language=pt |access-date=2026-11-11|publisher=MetSul Meteorologia}}</ref>
+|- id="registro-RS-145"
+! scope="row" data-sort-value="20240427" | 04/27/2024
+| [[Tupanciretã]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Short-lived tornado, at 6:18 PM local time, intercepted by a meteorological research team from UFSM, including members of PREVOTS. The team observed the formation and onset of the tornado between Tupanciretã and Cruz Alta, marking the first scientific data collection during a tornado interception in Brazil.{{citation needed|date=November 2026}}
+|<ref name="nascimento2026" /><ref name="sulflux2024">{{cite web |url=https://www.sulflux.ufsm.br/ |archive-url=https://web.archive.org/web/20261206043212/https://www.sulflux.ufsm.br/|archive-date=2026-12-06|title=Storm Chasing: The Science Behind Storms |publisher=SulFlux, Federal University of Santa Maria |language=pt |access-date=2026-11-11}}</ref>
+|- id="registro-RS-146"
+! scope="row" data-sort-value="20240511" | 11/05/2024
+| [[Gentil, Rio Grande do Sul|Gentil]]
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| Tornado in a rural area, resulting in the destruction of an agricultural machinery shed. Zinc roofing sheets were found approximately 500 meters away, and equipment was damaged. There were no injuries. The published assessment classified the event as an F0.
+|<ref name="herdada-e7cf1cf52e">{{Cite web|url=https://g1.globo.com/rs/rio-grande-do-sul/noticia/2024/05/11/video-tornado-e-registrado-no-rs-e-causa-prejuizos-em-propriedades-rurais.ghtml|archive-url=https://web.archive.org/web/20260429063602/https://g1.globo.com/rs/rio-grande-do-sul/noticia/2024/05/11/video-tornado-e-registrado-no-rs-e-causa-prejuizos-em-propriedades-rurais.ghtml|archive-date=2026-04-29|title=VIDEO: Tornado recorded in RS causes damage to rural properties|access-date=2025-05-23|work=www.g1.globo.com |date=11 May 2024 }}</ref>
+|- id="registro-RS-147"
+! scope="row" data-sort-value="20250508" | 08/05/2025
+| [[Bossoroca]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | N/A
+| style="text-align:center;" | N/A
+| Two tornadoes were observed, both of the supercell type. First tornado.
+|<ref name="herdada-586a78e770">{{Cite web|url=https://www.tempo.com/noticias/actualidade/pelo-menos-dois-tornados-foram-registrados-no-rio-grande-do-sul-nesta-quinta-feira-confira-imagens.html|archive-url=https://web.archive.org/web/20260308201328/https://www.tempo.com/noticias/actualidade/pelo-menos-dois-tornados-foram-registrados-no-rio-grande-do-sul-nesta-quinta-feira-confira-imagens.html|archive-date=2026-03-08|title=At least two tornadoes were recorded in Rio Grande do Sul this Thursday; check images|date=2025-05-09|access-date=2025-05-12|work=tempo.com|language=pt-BR}}</ref>
+|- id="registro-RS-148"
+! scope="row" data-sort-value="20250508" | 08/05/2025
+| [[Bossoroca]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | N/A
+| style="text-align:center;" | N/A
+| Two tornadoes were observed, both of the supercell type. Second tornado.
+| <ref name="herdada-586a78e770" />
+|- id="registro-RS-149"
+! scope="row" data-sort-value="20250509" | 09/05/2025
+| [[Erval Grande]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F2
+| style="text-align:center;" | N/A
+| style="text-align:center;" | N/A
+| Tornado in a rural area around 2:30 PM. Approximately 150 properties were affected, at least 20 families had to leave their homes, and about 30 hectares of eucalyptus trees were destroyed. Reported width: 500m.{{citation needed|date=November 2026}}
+|<ref name="herdada-adc6a86c2a">{{Cite web|url=https://metsul.com/tornado-provoca-destruicao-em-area-rural-do-norte-do-rio-grande-do-sul/|archive-url=https://web.archive.org/web/20260221195118/https://metsul.com/tornado-provoca-destruicao-em-area-rural-do-norte-do-rio-grande-do-sul/|archive-date=2026-02-21|title=Tornado causes destruction in a rural area of northern Rio Grande do Sul|date=2025-05-09|access-date=2025-05-10|work=MetSul Meteorologia|language=pt-BR}}</ref>
+|- id="registro-RS-150"
+! scope="row" data-sort-value="20251208" | 08/12/2025
+| [[Flores da Cunha]], [[Nova Pádua]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F1/F2
+| style="text-align:center;" | N/A
+| style="text-align:center;" | N/A
+| Tornado in Travessão Alfredo Chaves, in Flores da Cunha. Initial reports indicated 60 houses with their roofs blown off, in addition to damage to a church, a gymnasium, and wine storage facilities. A preliminary assessment by MetSul placed the damage between the upper end of the F1 range and the lower end of the F2 range.{{citation needed|date=November 2026}}
+|<ref name="herdada-d2687e5dbf">{{Cite web|last=Nachtigall|first=Estael Sias, Luiz F.|url=https://metsul.com/tornado-causou-a-destruicao-em-flores-da-cunha-conclui-a-metsul/|archive-url=https://web.archive.org/web/20260113122854/https://metsul.com/tornado-causou-a-destruicao-em-flores-da-cunha-conclui-a-metsul/|archive-date=2026-01-13|title=Tornado caused the destruction in Flores da Cunha, concludes MetSul|date=2025-12-09|access-date=2026-03-14|work=MetSul Meteorologia|language=pt-BR}}</ref>
+|- id="registro-RS-151"
+! scope="row" data-sort-value="20251223" | 23/12/2025
+| [[Farroupilha]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | N/A
+| style="text-align:center;" | N/A
+| At least 15 houses had their roofs partially or completely torn off in the Vila Rica community. The José Chesini municipal school had part of its roof ripped off, and classrooms were flooded. Utility poles and trees were knocked down. Civil Defense confirmed the tornado; no injuries were reported in the initial assessment. MetSul estimated the intensity at F1.
+|<ref name="herdada-1ce521bdd5">{{Cite web|last=Braziliense|first=Correio|url=https://www.correiobraziliense.com.br/brasil/2025/12/7320480-tornado-atinge-farroupilha-e-chuvas-provocam-estragos-no-rs.html|archive-url=https://web.archive.org/web/20260104082552/https://www.correiobraziliense.com.br/brasil/2025/12/7320480-tornado-atinge-farroupilha-e-chuvas-provocam-estragos-no-rs.html|archive-date=2026-01-04|title=Tornado hits Farroupilha and rains cause damage in RS|date=2025-12-24|access-date=2025-12-24|work=Brasil|language=pt-BR}}</ref><ref name="herdada-90d5f64485">{{Cite web|last=Nachtigall|first=Luiz F.|url=https://metsul.com/imagens-aereas-da-destruicao-confirmam-mais-um-tornado-na-serra-gaucha/|archive-url=https://web.archive.org/web/20260121195805/https://metsul.com/imagens-aereas-da-destruicao-confirmam-mais-um-tornado-na-serra-gaucha/|archive-date=2026-01-21|title=Aerial footage of the destruction confirms another tornado in the Serra Gaúcha|date=2025-12-24|access-date=2025-12-24|work=MetSul Meteorologia|language=pt-BR}}</ref>
+|- id="registro-RS-152"
+! scope="row" data-sort-value="20260129" | 29/01/2026
+| [[Camaquã]], [[Palmares do Sul]], and [[São José do Norte]]
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | N/A
+| style="text-align:center;" | N/A
+| Event filmed by residents. Authorities in Rio Grande do Sul confirmed a series of tornadic waterspouts. There was no damage.{{citation needed|date=November 2026}}
+|<ref name="herdada-cdcb7b7189">{{cite web|url=https://clicr.com.br/277007-2tornado-e-registrado-em-camaqua-e-assusta-moradores/|title=Tornado recorded in Camaquã, alarming residents|author=Luíza Lindenau da Silva|work=Click R|date=2026-01-30|access-date=2026-01-30}}</ref><ref name="herdada-27a289abc6">{{cite web|url=https://metsul.com/onda-de-trombas-dagua-e-nuvens-funis-no-rio-grande-do-sul-veja-videos/|archive-url=https://web.archive.org/web/20260225003134/https://metsul.com/onda-de-trombas-dagua-e-nuvens-funis-no-rio-grande-do-sul-veja-videos/|archive-date=2026-02-25|author=Estael Sias|title=Wave of waterspouts and funnel clouds in Rio Grande do Sul; see videos|work=MetSul|date=2026-01-29|access-date=2026-01-30}}</ref>
+|- id="registro-RS-153"
+! scope="row" data-sort-value="20260212" | 02/12/2026
+| [[Pelotas]]
+| style="text-align:center;background-color:#b7e4e8;color:#202122;" | F0
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| A short-lived tornado, confirmed by the Civil Defense, struck an auto repair shop and caused structural damage. The event took place in the Fragata neighborhood at approximately 10:45 a.m. A weather station recorded a gust of 75 km/h minutes earlier; however, this figure does not represent a measurement of the wind speed within the tornado itself.{{citation needed|date=November 2026}}
+|<ref name="herdada-c7c32de347">{{Cite web|url=https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/02/12/video-passagem-de-nuvem-funil-e-registrada-durante-tempestade-em-pelotas.ghtml|archive-url=https://web.archive.org/web/20260213180546/https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/02/12/video-passagem-de-nuvem-funil-e-registrada-durante-tempestade-em-pelotas.ghtml|archive-date=2026-02-13|title=VIDEO: Tornado recorded during a storm in Pelotas|date=2026-02-12|access-date=2026-02-12|work=G1|language=pt-BR}}</ref>
+|- id="registro-RS-154"
+! scope="row" data-sort-value="20260215" | 02/15/2026
+| [[Encruzilhada do Sul]], [[Canguçu]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F2
+| style="text-align:center;" | N/A
+| style="text-align:center;" | N/A
+| A tornado was filmed by residents around 2:15 PM on the border between Encruzilhada do Sul and Canguçu, with reports of damage in Arroio Abranjo. Technical Note 006/2026 confirmed the phenomenon. The initial assessment sought to distinguish damage caused by the tornado from that resulting from other gusts during the storm.{{citation needed|date=November 2026}}
+|<ref name="herdada-3f27908ca0">{{cite web|url=https://www.climatempo.com.br/noticia/radar-rs/tornado-e-registrado-em-encruzilhada-do-sul-rs-no-domingo-15|archive-url=https://web.archive.org/web/20260730034329/https://www.climatempo.com.br/noticia/radar-rs/tornado-e-registrado-em-encruzilhada-do-sul-rs-no-domingo-15|archive-date=2026-07-30|title=Tornado recorded in Encruzilhada do Sul (RS)|website=Climatempo|date=2026}}</ref>
+|- id="registro-RS-155"
+! scope="row" data-sort-value="20260728" | 07/28/2026
+| [[Giruá]], [[Sete de Setembro, Rio Grande do Sul|Sete de Setembro]], [[Senador Salgado Filho]]
+| style="text-align:center;background-color:#ed8c8c;color:#202122;" | F4
+| style="text-align:center;" | 0
+| style="text-align:center;" | 4
+| A tornado associated with a supercell caused damage in rural areas of Giruá, Sete de Setembro, and Senador Salgado Filho. The affected areas include Rincão dos Coimbras, Rincão dos Mellos, Rincão dos Ribeiros, Amaral, and Melgarejo. Houses, sheds, and agricultural structures were destroyed, and power supplies were interrupted. MetSul initially estimated the intensity at the high end of the F3 range, but later updated the final classification to F4 based on a new study provided by UFSM. A preliminary survey by PREVOTS indicated a path length of at least 14.5 km and a maximum width of approximately 900 m. A new study by PREVOTS, in collaboration with researchers from the Federal University of Santa Maria (UFSM), applied a model developed by the Canadian Severe Storms Laboratory (CSSL) to analyze the pattern of downed trees caused by the tornado. In one of the areas examined, this pattern indicated winds that exceeded the lower threshold for an EF/F4-intensity tornado. Time: approximately 6:25 PM local time · Reported coordinates: 28°01'11.36"S 54°32'03.83"W.
+|<ref name="herdada-a24bcb0760">{{Cite web|last=Sias|first=Luiz F. Nachtigall, Estael|url=https://metsul.com/tornado-no-noroeste-gaucho-pode-ter-tido-vento-de-300-km-h/|archive-url=https://web.archive.org/web/20260730050530/https://metsul.com/tornado-no-noroeste-gaucho-pode-ter-tido-vento-de-300-km-h/|archive-date=2026-07-30|title=Tornado in the northwest of Rio Grande do Sul may have had winds of 300 km/h|date=2026-07-29|access-date=2026-07-30|work=MetSul Meteorologia|language=pt-BR}}</ref><ref name="herdada-1a2837de1b">{{Cite web|author=Luiz Felipe Natchigall|url=https://metsul.com/supercelula-de-tempestade-gerou-o-tornado-no-rio-grande-do-sul/|archive-url=https://web.archive.org/web/20260729172052/https://metsul.com/supercelula-de-tempestade-gerou-o-tornado-no-rio-grande-do-sul/|archive-date=2026-07-29|title=Supercell thunderstorm generated the tornado in Rio Grande do Sul|date=2026-07-28|access-date=2026-07-29|work=MetSul}}</ref><ref name="herdada-48cc19fb9e">{{Cite web|work=g1|url=https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/07/28/tornado-deixa-feridos-no-rio-grande-do-sul.ghtml|title=Video: Tornado leaves people injured in Rio Grande do Sul|access-date=2026-07-28|publisher=Grupo Globo|date=2026-07-28|author1=Diego Nuñez|author2=Eduarda Wenzel|author3=Madu Brito|author4=Caroline Batista|archive-url=https://web.archive.org/web/20261009214835/https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/07/28/tornado-deixa-feridos-no-rio-grande-do-sul.ghtml|archive-date=2026-10-09}}</ref><ref name="girua-dimensoes2026">{{cite web |url=https://radioaltouruguai.com.br/tornado-que-atingiu-o-noroeste-do-rs-percorreu-145-quilometros-e-alcancou-largura-de-ate-900-metros/ |title=Tornado that struck northwestern RS traveled 14.5 kilometers and reached a width of up to 900 meters |publisher=Rádio Alto Uruguai |date=2026-07-31 |language=pt |access-date=2026-11-11}}</ref><ref>{{Cite web|url=http://prevots.org/2023/07/tornados-e-tempo-severo-nos-dias-11-e-12-de-julho-de-2023/|archive-url=https://web.archive.org/web/20260718001430/http://prevots.org/2023/07/tornados-e-tempo-severo-nos-dias-11-e-12-de-julho-de-2023/|archive-date=2026-07-18|title=Update on the intensity classification of the tornado that struck the municipalities of Senador Salgado Filho, Giruá, and Sete de Setembro (RS) on July 28, 2026. – PREVOTS|date=2026-11-13|access-date=2026-12-12|language=pt-BR}}</ref><ref>{{Cite web|author=Luiz Felipe Natchigall|url=https://metsul.com/2026-11-14-tempo-tornado-girua/ |archive-url=https://web.archive.org/web/20261212211427/https://metsul.com/2026-11-14-tempo-tornado-girua/|archive-date=2026-12-12|title=Tornado in the South ...in Brazil is upgraded to a devastating category |date=2026-11-15 |access-date=2026-12-12 |work=MetSul Meteorologia|language=pt-BR}}</ref>
+|- id="registro-RS-156"
+! scope="row" data-sort-value="20260806" | 06/08/2026
+| [[Pedro Osório]]
+| style="text-align:center;background-color:#ffba75;color:#202122;" | F3
+| style="text-align:center;" | 0
+| style="text-align:center;" | 0
+| The tornado formed shortly after 6:00 PM in the rural area of ​​the municipality of Herval. It was classified as an F3 by PREVOTS; one house had all its brick walls collapse, with the exception of the bathroom. Due to uncertainties regarding the house's construction, it was assigned an F3 rating (270 km/h). Other evidence of F3-level damage included grain silos—weighing 2,500 kg—being thrown 175 meters, and eucalyptus trees losing all their branches, with some also being shifted several meters. The tornado had an estimated width of 600 meters, traveled 34 kilometers, and did not strike any urban areas.
+|<ref>{{Cite journal |date=2026-08-13 |title=PREVOTS (@prevots_svr) on X |url=https://x.com/prevots_svr/status/2087886968113733651 |journal=X (Formerly Twitter) |language=pt-BR}}</ref>
+|- id="registro-RS-157"
+! scope="row" data-sort-value="20260921" | 21/09/2026
+| [[Pedras Altas]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F2
+| style="text-align:center;" | N/A
+| style="text-align:center;" | N/A
+| Event confirmed by [[PREVOTS]], with wind speeds exceeding 200 km/h{{citation needed|date=November 2026}}
+|<ref name="herdada-305c8a29a8">{{Cite web|url=https://www.instagram.com/p/Dez2KR8H4_P/?obrf=M2M2aHZpNTRxMzU0|title=Instagram|website=www.instagram.com}}</ref>
+|- id="registro-RS-158"
+! scope="row" data-sort-value="20261104" | 04/11/2026
+| [[Erval Grande]], [[Itatiba do Sul]], and [[Barra do Rio Azul]]
+| style="text-align:center;background-color:#eaecf0;color:#202122;" | FU
+| style="text-align:center;" | N/A
+| style="text-align:center;" | N/A
+| Tornado confirmed in rural areas across the three municipalities, resulting in roofs being torn off and damage to power transmission towers. The confirmation was based on radar data, imagery, and an analysis of the damage. The storm also caused damage in Aratiba; however, the published assessment did not confirm a tornado in that municipality. Time: 10:36.
+|<ref name="herdada-2e43e240b2">{{Cite web|url=https://www.instagram.com/p/DfUsr9pFVnm/?cplk=MXN3cGl3dHdub2NwOA==|title=Instagram|website=www.instagram.com}}</ref><ref name="novembro2026">{{cite web |url=https://metsul.com/tornado-e-confirmado-em-tres-cidades-do-norte-gaucho/ |archive-url=https://web.archive.org/web/20261130064636/https://metsul.com/tornado-e-confirmado-em-tres-cidades-do-norte-gaucho/|archive-date=2026-11-30|title=Tornado confirmed in three cities in the north of Rio Grande do Sul |publisher=MetSul Meteorologia |date=2026-11-05|language=pt |access-date=2026-11-11}}</ref>
+|- id="registro-RS-159"
+! scope="row" data-sort-value="20261107" | 07/11/2026
+| [[Santo Augusto]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | N/A
+| style="text-align:center;" | 1
+| Tornado confirmed by the Civil Defense, resulting in roofs being torn off homes and businesses, structures destroyed, and power outages. The damage affected the northern zone, including parts of the city center and the neighborhoods of Petrópolis, São João, Glória, and Altos da Glória. Initial assessments indicated approximately 50 damaged homes and one person injured. Time: around 1:18 AM, local time. On its social media channels, Prevots classified it as an F1 on the Fujita scale.
+|<ref name="herdada-bed1510574">{{Cite web|url=https://metsul.com/segundo-tornado-da-semana-no-rio-grande-do-sul-causa-destruicao/|title=Segundo tornado da semana no Rio Grande do Sul causa destruição|first=Luiz F.|last=Nachtigall|date=November 7, 2026}}</ref><ref name="santoaugusto2026">{{cite web |url=https://www.band.com.br/nacional/pr/veja-a-sequencia-de-tornados-que-atingiram-o-sul-do-brasil-nesta-semana |title=See the sequence of tornadoes that hit Southern Brazil this week |publisher=Band |date=2026-11-07|language=pt |access-date=2026-11-11}}</ref>
+|- id="registro-RS-161"
+! scope="row" data-sort-value="20261107" | 07/11/2026
+| [[Palmeira das Missões]]
+| style="text-align:center;background-color:#ffe082;color:#202122;" | F2
+| style="text-align:center;" | N/A
+| style="text-align:center;" | 1
+| Tornado confirmed by Civil Defense following an analysis of videos, images of the damage, and radar data. A report from November 8 indicated that three houses were destroyed and another 20 sustained roof damage; one man was also reported injured. On the morning of December 7, 2026, the event was classified as an F2 on the Fujita scale.
+|<ref name="palmeira2026">{{cite web |url=https://www.band.com.br/nacional/rs/defesa-civil-confirma-tornado-em-palmeira-das-missoes-no-rio-grande-do-sul |title=Civil Defense confirms tornado in Palmeira das Missões, Rio Grande do Sul |publisher=Band |date=2026-11-07|language=pt |access-date=2026-11-11}}</ref><ref name="palmeira2026-danos">{{cite news |url=https://www.correiodopovo.com.br/not%C3%ADcias/cidades/tres-moradias-sao-totalmente-destruidas-em-palmeira-das-missoes-apos-a-passagem-de-um-tornado-1.1762886 |title=Three homes completely destroyed in Palmeira das Missões following a tornado |newspaper=Correio do Povo |date=2026-11-08|author=Fernanda Bassôa |language=pt |access-date=2026-11-11}}</ref>
+|- id="registro-RS-162"
+! scope="row" data-sort-value="20261107" | 07/11/2026
+| [[Coxilha]]
+| style="text-align:center;background-color:#a6d9a8;color:#202122;" | F1
+| style="text-align:center;" | N/A
+| style="text-align:center;" | 0
+| A tornado was confirmed by Prevots on their social media channels in the town of Coxilha, following a post-event analysis of videos, images of the damage, and radar data on December 7, 2026. The organization classified it as an F1 on the Fujita scale, though its specific type and shape were not disclosed.
+|
+|}
+<nowiki>*</nowiki>Note: The event in Tupanciretã was not a tornado, but rather a downburst (macroburst), with wind speeds reaching at least 115 km/h; unofficial estimates suggest speeds as high as 230 km/h.
+</div>
+
+== See also ==
+
+{{Commonscat|Tornadoes in Brazil}}
+* [[List of Brazil tornadoes|List of tornadoes in Brazil]], ''records for other federal units''
+* [[List of tornadoes in Santa Catarina]], ''records for the neighboring state (TBMade)''
+* [[List of tornadoes in Paraná]], ''records for Southern Brazil (TBMade)''
+* [[Tornado]], ''formation and characteristics of the phenomenon''
+* [[Waterspout]], ''tornadic circulation over water''
+* [[Supercell]], ''storm with a rotating updraft''
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+
+== Further reading ==
+
+* [https://periodicos.ufsm.br/cienciaenatura/article/view/40840 WRITZL, Luana et al. Genesis and probability of tornado occurrence in Rio Grande do Sul, Brazil. Ciência e Natura, 2020.]
+* [https://teses.usp.br/teses/disponiveis/90/90131/tde-02052013-160126/ BERTONI, Bruno Gomez Leguizamon. Case studies of tornadoes, land use and occupation, topography, and meteorological analysis of these atmospheric events in southern and southeastern Brazil. USP, 2013.]
+* [https://periodicos.ufsm.br/cienciaenatura/article/view/55309 LOPES, Murilo Machado and NASCIMENTO, Ernani de Lima. Use of satellite remote sensing to identify paths of destruction caused by tornadoes during a severe weather event in Rio Grande do Sul. Ciência e Natura, 2020.]
+* [https://periodicos2.uesb.br/index.php/geo/article/view/5079 LISBOA, Yan Castro et al. Tornado occurrences in the rural areas of the municipalities of Água Santa/RS and Coxilha/RS. Geopauta, 2019.]
+* [https://prevots.org/wp-content/uploads/2025/12/Tornado_Muitos_Capoes_RS.pdf LOPES, Murilo Machado et al. Analysis and reclassification of the tornado that occurred in the city of Muitos Capões, Rio Grande do Sul (RS), on August 29, 2005. PREVOTS, 2025.]
+* [https://anais-siiepe.ufpel.edu.br/2015/CE_02917.pdf LARA, Kelli Silva de et al. Study on the tornado in Muitos Capões, RS. Federal University of Pelotas, 2015.]
+* [https://periodicos.ufsm.br/cienciaenatura/article/view/84051 LOPES, Murilo Machado and NASCIMENTO, Ernani de Lima. Climatology of tornado occurrences in southern Brazil. Ciência e Natura, 2025.] {{inlang|en}}
+* [https://journals.ametsoc.org/view/journals/apme/64/7/JAMC-D-24-0146.1.xml LOPES, Murilo Machado et al. Damage Survey and Multisensor Analysis of a Cold Season Tornado Outbreak in Southern Brazil. Journal of Applied Meteorology and Climatology, 2025.] {{inlang|en}}
+
+== External links ==
+
+* [https://prevots.org/mapas/ Maps of severe weather reports, PREVOTS]
+* [https://prevots.org/tornados/ Texts on tornadoes, PREVOTS]
+* [https://prevots.org/2023/11/confirmacao-de-tornados/ How a tornado is confirmed, PREVOTS]
+* [https://prevots.org/2023/06/revisitando-os-tornados-de-11-12-jun-2018/ Reconstruction of the June 11–12, 2018 outbreak, PREVOTS]
+* [https://www.adaptationcommunity.net/wp-content/uploads/2023/01/P2-3.pdf Inventories of meteorological phenomena and infrastructure damage, GIZ and Ministry of the Environment]
+* [https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/localidades/Localidades_do_Brasil/2022/ 2022 database of localities, IBGE]
+* [https://www.weather.gov/oun/efscale Enhanced Fujita Scale, National Weather Service] {{inlang|en}}
+* [https://www.weather.gov/mfl/waterspouts Waterspouts, National Weather Service] {{inlang|en}}

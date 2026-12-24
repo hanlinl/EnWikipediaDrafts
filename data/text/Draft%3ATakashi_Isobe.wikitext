@@ -1,0 +1,123 @@
+{{Short description|Japanese physicist and engineer}}
+{{orphan|date=December 2026}}
+'''Takashi Isobe''' (Japanese: 磯部 孝, January 6, 1914 – October 7, 2001) was a Japanese [[physicist]] and [[engineer]] specializing in [[instrumentation engineering]] and [[control engineering]]. He was a professor and later professor emeritus at the [[University of Tokyo]]. 
+
+Isobe's research included underwater ballistics, [[flow measurement]], automatic control and correlation analysis using random signals. He served as president of [[:ja:計測自動制御学会|The Society of Instrument and Control Engineers]] (SICE) twice and was also a member of the writing group [[:ja:ロゲルギスト|Logergist]] who published magazines and book series about physics.<ref name="UTokyo2001">{{cite web |date=November 14, 2001 |title=磯部孝名誉教授 |trans-title=Professor Emeritus Takashi Isobe |url=https://www.u-tokyo.ac.jp/content/400004694.pdf |access-date=September 28, 2026 |work=学内広報 |publisher=University of Tokyo |language=ja}}</ref>
+
+== Early life and education ==
+Takashi Isobe was born on January 6, 1914, in Ueno Sakuragi-cho, [[Tokyo]], as the eldest of six children. He spent his childhood in [[Ikebukuro]] and attended the elementary school attached to Toyoshima Normal School. He then attended Tokyo Prefectural Sixth Middle School (now [[:ja:東京都立新宿高等学校|Tokyo Metropolitan Shinjuku High School]]).<ref name="Ishii3-5">Yasushi Ishii, "磯部孝先生の計測工学の歩み" [The development of Takashi Isobe's career in measurement engineering], in ''磯部孝先生と計測工学'', Isobe Takashi Sensei o Shinobu Kai, 2002, pp. 3–5. {{in lang|ja}}</ref>
+
+In March 1930, after completing his fourth year of middle school, he entered the [[:ja:浦和高等学校_(旧制)|former Urawa Higher School]]. In 1933 he enrolled in the Department of Physics, Faculty of Science, at [[University of Tokyo|Tokyo Imperial University]]. During his study, Isobe suffered from severe pneumonia and deferred his studies for one year, graduating from the Department of Physics in March 1937.<ref name="Ishii3-5" />
+
+After graduation, Isobe joined the Imperial Japanese Army Technical Headquarters as a civilian employee, initially working on ballistic calculations. In June 1942, he was dispatched to the graduate school of the First Faculty of Engineering at [[University of Tokyo|Tokyo Imperial University]] as a graduate student, where he studied underwater ballistics under [[:ja:真島正市|Masaichi Majima]].<ref name="Ishii3-5" /><ref name="UTokyo2001" />He completed the prescribed period of graduate study in March 1944.
+
+== Academic career ==
+In 1945, Isobe became a lecturer in the First Faculty of Engineering at [[University of Tokyo|Tokyo Imperial University]] and received the degree of Doctor of Engineering in May of that year. Following the establishment of the Department of Measurement Engineering, he became an associate professor in 1946 and a professor in 1948.<ref name="UTokyo2001" />
+
+From September 1959, he was invited as a visiting professor at [[Cornell University]] in the United States of America for around 1 year.<ref name="Ishii10-11">Ishii, "磯部孝先生の計測工学の歩み", 2002, pp. 10–11. {{in lang|ja}}</ref>
+
+Isobe retired from the [[University of Tokyo]] in March 1974 and was honoured as a professor emeritus. In April of that year, he became a professor in the Department of Photographic Engineering at [[Chiba University]], where he worked on education and research in image measurement engineering. He retired from [[Chiba University]] in March 1979.<ref name="Ishii15">Ishii, "磯部孝先生の計測工学の歩み", 2002, p. 15. {{in lang|ja}}</ref>
+
+In 1979 he joined Chubu Institute of Technology as a professor. The institution was renamed [[Chubu University]] in 1984, and Isobe continued teaching and conducting research there for around 10 years.<ref name="Ishii15-19">Ishii, "磯部孝先生の計測工学の歩み", 2002, pp. 15–19. {{in lang|ja}}</ref>
+
+He died on October 7, 2001, at the age of 87.<ref name="UTokyo2001" />
+
+== Research ==
+
+=== Underwater ballistics ===
+While working at the Army Technical Headquarters, Isobe initially conducted ballistic calculations. Beginning in 1942, he pursued experimental studies of underwater ballistics at [[University of Tokyo|Tokyo Imperial University]]. His work examined phenomena including the ricochet of projectiles on the water surface and the motion of projectiles after entering water.<ref name="Ishii3-5" />
+
+[[University of Tokyo|The University of Tokyo]] later recognised his work, pioneering a new field of research around the details of this ricochet effect and the projectile motion underwater.<ref name="UTokyo2001" />
+
+His research findings were later collated into the book "''Suichū dandō no kenkyū"'' (水中弾道の研究, ''Studies in Underwater Ballistics''), published by the [[University of Tokyo Press]] in 1975.<ref>{{cite web |title=水中弾道の研究 |trans-title=Studies in Underwater Ballistics |url=https://www01.hanmoto.com/bd/isbn/9784130660327 |access-date=September 28, 2026 |publisher=Hanmoto.com |language=ja}}</ref>
+
+The [[Chiba University]] Library described the book as a study of high-speed projectiles entering water, covering a specialized problem in [[fluid dynamics]].<ref>{{cite web |title=千葉大学附属図書館報 |trans-title=Chiba University Library Bulletin |url=https://opac.ll.chiba-u.jp/da/curator/900122673/tosyokannohon_11-20.pdf |access-date=September 28, 2026 |publisher=Chiba University Library |language=ja}}</ref>
+
+=== Measurement engineering and flow measurement ===
+After World War II, Isobe shifted his research toward systematization of measurement engineering. Together with [[:ja:真島正市|Masaichi Majima]], he co-authored the two-volume "''Keisokuhō gairon"'' (計測法概論, ''Introduction to Measurement Methods''), published in 1950 and 1951.<ref>{{cite book |title=計測法概論 |date=1950 |url=https://ci.nii.ac.jp/ncid/BN0327445X |access-date=September 28, 2026 |publisher=CiNii Books |language=ja}}</ref>
+
+He later expanded his research of measurement engineering, automatic control, and flow measurement into industrial applications, publishing a paper on problems in measurement and control technology in factories in 1956.<ref>{{cite journal |last=Isobe |first=Takashi |year=1956 |title=工場における計測及び制御技術の諸問題 |trans-title=Problems in measurement and control technology in factories |journal=Japan TAPPI Journal |language=ja |volume=10 |issue=7 |pages=324–327 |doi=10.2524/jtappij.10.324}}</ref>
+
+In 1953, Isobe proposed a method for measuring pulsating gas flow and reported a newly developed prototype flow meter. In 1958, Isobe along with Hiroo Hattori, Takao Nomura, and Tositaka Hayasi reported practical tests of a pulsating gas flow meter developed from this design as a commercial instrument under various experimental conditions.<ref>{{cite journal |last1=Hattori |first1=Hiroo |last2=Isobe |first2=Takashi |last3=Nomura |first3=Takao |last4=Hayasi |first4=Tositaka |year=1958 |title=Practical Tests of Pulsating Gas Flow Meter |journal=Journal of the Instrument Technology, Japan |volume=8 |issue=6 |pages=342–349 |doi=10.11499/sicejl1951.8.342}}</ref>
+
+During his stay at [[Cornell University]], Isobe presented his work on pulsating flow measurement at a meeting of the Instrument Society of America (ISA, now the [[International Society of Automation]]). ISA presented Isobe an award for his work the following year.<ref name="Ishii10-11" />
+
+=== Correlation methods and control ===
+During the 1960s, Isobe studied correlation analysis that used random signals to determine the characteristics of control systems and other systems. The University of Tokyo later credited him with establishing correlation techniques that contributed substantially to the subsequent development of measurement and control engineering.<ref name="UTokyo2001" />
+
+In 1968, he authored "''Sōkan kansū oyobi supekutoru: sono sokutei to ōyō"'' (相関函数およびスペクトル―その測定と応用, ''Correlation Functions and Spectra: Measurement and Applications''), which summarized his work in this field.<ref>{{cite web |title=相関函数およびスペクトル : その測定と応用 |url=https://ndlsearch.ndl.go.jp/books/R100000039-I2516065 |access-date=September 28, 2026 |publisher=National Diet Library |language=ja}}</ref>
+
+He also worked in control engineering and published an article on adaptive control in 1963.<ref>{{cite journal |last=Isobe |first=Takashi |year=1963 |title=適応制御 |trans-title=Adaptive control |journal=Journal of the Japan Society of Mechanical Engineers |language=ja |volume=66 |issue=528 |pages=110–116 |doi=10.1299/jsmemag.66.528_110}}</ref>
+
+That same year, Isobe supervised the Japanese translation of E. Mishkin and L. Braun Jr.'s "''Adaptive Control Systems"'', published by Corona Publishing as ''Tekiō seigyo-kei'' (適応制御系).<ref>{{cite web |title=適応制御系 |url=https://ndlsearch.ndl.go.jp/books/R100000002-I000001049295 |access-date=September 28, 2026 |publisher=National Diet Library |language=ja}}</ref>
+
+=== Industrial measurement ===
+Isobe was also involved in the dissemination of measurement and automatic-control techniques in industry, particularly in the Japanese iron and steel industry.<ref name=":1">{{cite book |title=鉄鋼業における計測と制御 |trans-title=Measurement and Control in the Iron and Steel Industry |date=1969 |url=https://ci.nii.ac.jp/ncid/BB17696272 |access-date=September 28, 2026 |publisher=CiNii Books |language=ja}}</ref>
+
+In 1969, he gave a lecture titled "Recent Measurement and Control in the Iron and Steel Industry" at the sixth Nishiyama Memorial Technical Lecture of the [[:ja:日本鉄鋼協会|Iron and Steel Institute of Japan]]. The lecture discussed measurement and computer control in processes including blast furnaces, sintering, converters, and rolling.<ref name=":1" />
+
+He continued to publish a paper on the subject; in 1984 titled "Progress of Measurement and Control in Iron and Steel Industry".<ref>{{cite journal |last=Isobe |first=Takashi |year=1984 |title=Progress of Measurement and Control in Iron and Steel Industry |journal=Tetsu-to-Hagane |volume=70 |issue=9 |pages=1311–1312 |doi=10.2355/tetsutohagane1955.70.9_1311}}</ref>
+
+=== Spinning tops ===
+In his later years, Isobe studied the dynamics of spinning tops and friction. He studied the mechanism of the [[tippe top]], and how it gradually rises onto its stem. He looked into the phenomena analyzing its friction with the contact surface.<ref name="Ishii15-19" />
+
+An essay titled "Koma wa naze okiagaru" (コマはなぜ起き上がる, "Why Does a Spinning Top Rise?") was included in the third volume of "''Shin Butsuri no sanpomichi"'' (新 物理の散歩道, ''New Walks Through Physics'').<ref>{{cite web |title=新 物理の散歩道 第3集 |url=https://www.chikumashobo.co.jp/product/9784480092335/ |access-date=September 28, 2026 |publisher=Chikuma Shobō |language=ja}}</ref>
+
+In 1981, Isobe and his wife spent several months at [[Newcastle University]] in United Kingdom at the invitation of Professor Leonard Maunder. According to a later biographical account, he considered submitting the results of his analysis of the [[tippe top]] to ''[[Nature (journal)|Nature]]'', following Maunder's suggestion.<ref>Ishii, "磯部孝先生の計測工学の歩み", 2002, p. 18. {{in lang|ja}}</ref>
+
+== Professional activities ==
+Isobe served as president of the [[:ja:計測自動制御学会|Society of Instrument and Control Engineers]] in 1964 and again in 1975.<ref>{{cite web |title=歴代会長、副会長 |trans-title=Past Presidents and Vice-Presidents |url=https://www.sice.jp/about/board/president.html |access-date=September 28, 2026 |publisher=Society of Instrument and Control Engineers |language=ja}}</ref>
+
+He was elected an honorary member of the society in 1978.<ref>{{cite web |title=名誉会員 |trans-title=Honorary Members |url=https://www.sice.jp/about/board/honorary.html |access-date=September 28, 2026 |publisher=Society of Instrument and Control Engineers |language=ja}}</ref>
+
+In 1971, Isobe became chair of the Research Committee on Measurement Standards established by the society, which conducted research on precision physical measurement and measurement standards. The committee's work was published in 1975 as ''Butsuri Sokutei to Hyōjun'' (物理測定と標準, "Physical Measurement and Standards").<ref>Ishii, "磯部孝先生の計測工学の歩み", 2002, pp. 13–15. {{in lang|ja}}</ref>
+
+In 1996, he received the SICE Achievement Award.<ref>{{cite web |title=功績賞受賞者 |trans-title=Achievement Award Recipients |url=https://www.sice.jp/act/awards/achievement_award.html |access-date=September 28, 2026 |publisher=Society of Instrument and Control Engineers |language=ja}}</ref>
+
+== Logergist ==
+Isobe was one of the seven Japanese physicists in the group known as the Logergists, together with Hidetoshi Takahashi, Isao Imai, Koreo Kinoshita, Akiya Okawa, Masao Kondo, and Sōshin Chikazumi.<ref name=":2">{{cite web |title=ロゲルギスト |url=https://www.chikumashobo.co.jp/author/3072/ |access-date=September 28, 2026 |publisher=Chikuma Shobō |language=ja}}</ref>
+
+Beginning in 1959, the Logergists contributed monthly science essays to the magazine ''Shizen'', examining everyday phenomena from the viewpoint of physics. Many of the essays were later collected in the ''Butsuri no sanpomichi'' (物理の散歩道, "Walks Through Physics") series.<ref name=":2" />
+
+The [[University of Tokyo]]'s obituary for Isobe also noted his activities with the Logergists and the ''Butsuri no sanpomichi'' series.<ref name="UTokyo2001" />
+
+== Awards and honors ==
+
+* 1944 – Noda Prize<ref name="Chronology">''磯部孝先生と計測工学'', Isobe Takashi Sensei o Shinobu Kai, 2002, pp. 20–22. {{in lang|ja}}</ref>
+* 1945 – Hattori Hokokai Award<ref name="Chronology" />
+* 1960 – Award from the Instrument Society of America<ref name="Chronology" />
+* 1981 – [[Medal with Blue Ribbon]]
+* 1987 – [[Order of the Sacred Treasure]], Second Class
+* 1996 – Society of Instrument and Control Engineers Achievement Award<ref>{{cite web |title=功績賞受賞者 |url=https://www.sice.jp/act/awards/achievement_award.html |access-date=September 28, 2026 |publisher=Society of Instrument and Control Engineers |language=ja}}</ref>
+
+== Selected books ==
+
+* Majima, Masaichi; Isobe, Takashi. (1950--1951) ''Keisokuhō gairon'' (計測法概論) [''Introduction to Measurement Methods] (in Japanese)'', 2 vols., Corona Publishing.
+* Mishkin, Eli.; Braun, Ludwig, Jr. (1963) ''Adaptive Control Systems.'' (Supervising Translation by Isobe, Takashi.) ''Tekiō seigyo-kei'' (適応制御系), Corona Publishing, (1961).
+* Majima, Masaichi.; Isobe, Takashi. (1967) ''Keisokuhō tsūron kōgi'' (計測法通論講義), University of Tokyo Press.
+* Isobe, Takashi. (1968) ''Sōkan kansū oyobi supekutoru: sono sokutei to ōyō'' (相関函数およびスペクトル―その測定と応用) [Correlation Functions and Spectra: Measurement and Applications] (in Japanese), University of Tokyo Press.
+* Majima, Masaichi.; Isobe, Takashi. (1974) ''Keisokuhō tsūron'' (計測法通論), University of Tokyo Press.
+* Isobe, Takashi. (1975) ''Suichū dandō no kenkyū'' (水中弾道の研究), University of Tokyo Press.
+
+== Selected papers ==
+
+* Isobe, Takashi (1956). "工場における計測及び制御技術の諸問題" [Problems in measurement and control technology in factories]. ''Japan TAPPI Journal''. '''10''' (7): 324–327. {{doi|10.2524/jtappij.10.324}}.
+* Hattori, Hiroo; Isobe, Takashi; Nomura, Takao; Hayasi, Tositaka (1958). "Practical Tests of Pulsating Gas Flow Meter". ''Journal of the Instrument Technology, Japan''. '''8''' (6): 342–349. {{doi|10.11499/sicejl1951.8.342}}.
+* Isobe, Takashi (1963). "適応制御" [Adaptive control]. ''Journal of the Japan Society of Mechanical Engineers''. '''66''' (528): 110–116. {{doi|10.1299/jsmemag.66.528_110}}.
+* Isobe, Takashi (1984). "Progress of Measurement and Control in Iron and Steel Industry". ''Tetsu-to-Hagane''. '''70''' (9): 1311–1312. {{doi|10.2355/tetsutohagane1955.70.9_1311}}.
+
+== References ==
+{{reflist}}
+{{authority control}}
+{{DEFAULTSORT:Isobe, Takashi}}
+[[Category:1914 births]]
+[[Category:2001 deaths]]
+[[Category:20th-century Japanese physicists]]
+[[Category:20th-century Japanese engineers]]
+[[Category:Control theorists]]
+[[Category:Academic staff of the University of Tokyo]]
+[[Category:Academic staff of Chiba University]]
+[[Category:University of Tokyo alumni]]
+[[Category:Scientists from Tokyo]]
+[[Category:Recipients of the Medal with Blue Ribbon]]
+[[Category:Recipients of the Order of the Sacred Treasure, 2nd class]]

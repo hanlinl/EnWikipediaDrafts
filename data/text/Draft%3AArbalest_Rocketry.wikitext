@@ -1,0 +1,137 @@
+{{Multiple issues|
+{{AI-generated|date=October 2026}}
+{{Undisclosed paid|date=October 2026}}
+}}
+{{AfC submission|d|corp|u=Chiang1248|ns=118|decliner=Sulfurboy|declinets=20261014141548|reason2=ai|ts=20261013215541}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>AI tools like Grammarly were used for grammar checks. Chat GPT was used for image formatting and table creation and formatting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Chiang1248|Chiang1248]] ([[User talk:Chiang1248|talk]]) 21:55, 13 October 2026 (UTC)}}
+
+----
+
+{{Draft article|nomove=yes}}
+
+<!-- Note: The following pages were redirects to [[Arbalest_Rocketry]] before draftification:
+*[[Draft:Arbalest rocketry]]
+-->
+{{Short description|Arbalest Rocketry Design Team}}
+{{Draft topics|transportation|space|technology}}
+{{AfC topic|stem}}
+
+{{Infobox organization
+| name                     = Arbalest Rocketry
+| image                    = [[File:Arbalest Rocketry Logo.png|thumb|Arbalest Rocketry Logo]]
+| type                     = Student rocketry team
+| location                 = Toronto, Ontario, Canada
+| parent_organization      = York University
+| website                  = https://arbalestrocketry.ca
+}}
+
+'''Arbalest Rocketry''' is a student rocketry team affiliated with the [[Lassonde School of Engineering]] at [[York University]] in [[Toronto]], [[Ontario]], [[Canada]]. The team designs, builds and launches high-powered [[Rocket|rockets]] and participates in the [[Launch Canada]] student rocketry competition.<ref name="YFile2025">{{cite web
+ |last=Huls
+ |first=Alex
+ |title=Student rocketry team overcomes setbacks and soars to success
+ |url=https://www.yorku.ca/yfile/2025/10/01/york-rocketry-team-overcomes-setbacks-and-soars-to-success/
+ |website=YFile
+ |date=1 October 2025
+}}</ref><ref name="SpaceQ2023">{{cite web
+ |last=Howell
+ |first=Elizabeth
+ |title=MLS, Space Community Celebrates Debut Student Rocket Launch at Spaceport Nova Scotia
+ |url=https://spaceq.ca/mls-space-community-celebrates-sebut-student-rocket-launch-at-spaceport-nova-scotia/
+ |website=SpaceQ
+ |date=6 July 2023
+}}</ref>
+
+== History ==
+
+Arbalest Rocketry is a student led design team that develops high-powered rockets and scientific [[Payload|payloads]]. In July 2023, it launched Goose 3, a two-stage rocket, from [[Maritime Launch Services]], Spaceport Nova Scotia in Canso, Nova Scotia, reaching approximately 44,000 feet (13,400 m).<ref name="SpaceQ2023" /><ref name="VCL1">{{cite web
+ |title=VisionCosmos Saudi Arabia, Maritime Launch Services, Precious Payload, and Al NajmX Join Forces for Groundbreaking International Space Mission
+ |url=https://www.maritimelaunch.com/news/visioncosmos-saudi-arabia-maritime-launch-services-precious-payload-and-al-najmx-join-forces
+ |website=Maritime Launch Services
+ |date=7 July 2023
+}}</ref> Goose 3 carried the VCL-1 ChipSat, a compact payload developed by [[VisionCosmos]] [[Saudi Arabia]]. The launch was arranged through Precious Payload's Launch as part of a collaboration involving Maritime Launch Services and Al NajmX.<ref name="VCL1" />
+
+In August 2025, Goose 4 reached approximately 13,000 feet (3,962 m) at the [[Launch Canada]] competition in [[Timmins]], Ontario, Canada. The rocket carried a biological payload involving a survivability and [[Bioluminescence|bioluminescent]]-response study of the marine dinoflagellate ''[[Pyrocystis fusiformis]]''.<ref name="YFile2025" /><ref name="Excalibur2026">{{cite web
+ |last=Qudrat
+ |first=Umael
+ |title=The Petrie Dish: Slide 4 — Seyed Masoumi Lari
+ |url=https://www.excal.on.ca/health/2026/09/30/the-petrie-dish-slide-4-seyed-masoumi-lari/
+ |website=Excalibur
+ |date=30 September 2026
+}}</ref><ref name="LC2025">{{cite web
+ |title=LC 2025 Highlights
+ |url=https://www.launchcanada.org/lc-2025-highlights
+ |website=Launch Canada
+}}</ref>
+[[File:Red Robin Rocket Flight.jpg|thumb|300x300px|Red Robin rocket launch at Launch Canada 2026.]]
+In August 2026, the team's Red Robin rocket reached 20,000 feet (6,096 m) at the Launch Canada Challenge, earning second place in its launch category and the Payload Challenge.<ref name="YFile2026">{{cite web
+ |author=Ashley Goodfellow Craig
+ |title=York students' rocket soars to record result at national aerospace competition
+ |url=https://www.yorku.ca/yfile/2026/08/28/york-students-rocket-soars-to-record-result-at-national-aerospace-competition/
+ |website=YFile
+ |date=28 August 2026
+}}</ref><ref name="LC2026">{{cite web
+ |title=LC 2026 Highlights
+ |url=https://www.launchcanada.org/lc-2026-highlights
+ |website=Launch Canada
+}}</ref> Its biological payload used ''[[Pyrocystis fusiformis]]'' to investigate light-induced cellular movement and how movement was influenced by the changing gravitational forces experienced during launch. The project involved collaboration with researchers at York University's Mermut Integrated [[Biophotonics]] Applied Research (MiBAR) group.<ref name="Excalibur2026" /><ref name="YFile2026" />
+
+== Rockets and launches ==
+
+{| class="wikitable sortable"
+|+ Arbalest Rocketry rockets and launches
+! Rocket
+! Image
+! Date
+! Event and location
+! Reported altitude
+! Payload
+! Flight description and outcome
+|-
+| '''Goose 3'''
+| [[File:Goose 3 Rocket.png|center|frameless|Goose 3 rocket 3D rendition.]]
+| 6 July 2023
+| Spaceport Nova Scotia, Canso, Nova Scotia
+| Approximately 44,000 ft (13,400 m)
+| VCL-1 ChipSat
+| The two-stage rocket launched successfully and both stages ignited. The VCL-1 ChipSat, developed by VisionCosmos Saudi Arabia, was carried as part of the inaugural launch from Spaceport Nova Scotia. The launch opportunity was brokered through Launch Canada, and the payload was arranged through Precious Payload's Launch. The rocket was not recovered.<ref name="SpaceQ2023" /><ref name="VCL1" /><ref name="BeyondBlue2023">{{cite web
+ |title=Spaceport Nova Scotia's First Launch
+ |url=https://beyondblue.ca/2023/07/spaceport-nova-scotias-first-launch/
+ |website=Beyond Blue Aerospace
+ |date=9 July 2023
+}}</ref>
+|-
+| '''Goose 4'''
+| [[File:Goose 4 Rocket.jpg|center|frameless|Goose 4 rocket on the launch rail, just prior to launch at Launch Canada 2025.]]
+| 21 August 2025
+| Launch Canada competition, Timmins, Ontario
+| Approximately 13,000 ft (3,962 m)
+| Survivability and bioluminescent-response study of ''Pyrocystis fusiformis''
+| Goose 4 completed its flight successfully. Only the first stage of the duel-stage rocket was fired. The rocket  The team placed fifth in the Advanced category and third in the Payload Challenge.<ref name="YFile2025" /><ref name="LC2025" /><ref name="Excalibur2026" />
+|-
+| '''Red Robin'''
+| [[File:Red Robin Rocket.jpg|frameless]]
+| 19 August 2026
+| Launch Canada Challenge, Timmins, Ontario
+| 20,000 ft (6,096 m)
+| Light-induced cellular-movement study using ''Pyrocystis fusiformis''
+| The Red Robin rocket was launched under the supervision of [[Chris Hadfield]] and reached approximately 3 m (10 ft) with a speed of Mach 1.3. The team placed second in its launch category and second in the Payload Challenge.<ref name="YFile2026" /><ref name="LC2026" /><ref name="Excalibur2026" />
+|}
+
+== Competition results ==
+
+At Launch Canada 2025, Arbalest Rocketry placed fifth in the Advanced Launch category and third in the Payload Challenge with Goose 4.<ref name="YFile2025" /><ref name="LC2025" />
+
+At the 2026 Launch Canada Challenge, the team placed second in the Restricted Launch category and second in the Payload Challenge with Red Robin.<ref name="YFile2026" /><ref name="LC2026" />
+
+== References ==
+
+{{reflist}}
+
+== External links ==
+
+* [https://arbalestrocketry.ca/ Official website]
+* [https://www.launchcanada.org/ Launch Canada]
+
+<!-- Categories -->
+{{Drafts moved from mainspace|date=October 2026}}

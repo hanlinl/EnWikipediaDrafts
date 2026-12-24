@@ -1,0 +1,72 @@
+{{AfC submission|d|ai|u=Andreyny8|ns=118|decliner=Helpful Raccoon|declinets=20261008023621|reason2=nn|ts=20261007230824}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Andreyny8|ns=118|decliner=S0091|declinets=20261007194527|small=yes|ts=20261007181937}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Sourced to routine coverage of product announcements. You are also not allowed to use Claude to draft article text, even if you rewrite it (it needed to be ''deleted'' rather than reworded). [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 02:36, 8 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The first version of this draft was generated with an AI chatbot and was declined. I then rewrote the article text in my own words. After that I used Claude only to put my text into wiki formatting (citation templates, infobox, capitalisation of names), not to write new content. I then corrected factual errors and removed unsourced claims myself.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Andreyny8|Andreyny8]] ([[User talk:Andreyny8|talk]]) 23:08, 7 October 2026 (UTC)}}
+
+----
+
+{{Short description|Add-on manager for flight simulators}}
+{{Draft topics|internet-culture|software|computing|technology}}
+{{AfC topic|product}}
+
+{{Infobox software
+| name = AVX Sorter
+| logo = AVX-Simulations-icon black.svg
+| logo size = 120px
+| logo caption = Logo of AVX Simulations
+| developer = AVX Simulations
+| released = {{Start date and age|2026|07}}
+| latest release version = 1.3.0
+| latest release date = {{Start date and age|2026|09|26}}<ref name="github130" />
+| operating system = [[Windows 10]], [[Windows 11]] (64-bit)
+| platform = ''[[Microsoft Flight Simulator (2020 video game)|Microsoft Flight Simulator 2020]]'', ''[[Microsoft Flight Simulator 2024]]'', ''[[X-Plane (simulator)|X-Plane]]'' 11 and 12
+| language count = 14
+| genre = [[Utility software]]
+| license = [[Proprietary software|Proprietary]]
+| website = {{URL|https://avxsimulations.com/}}
+}}
+'''AVX Sorter''' is an add-on manager developed by AVX Simulations, primarily designed to work with several flight simulator platforms, including ''[[Microsoft Flight Simulator (2020 video game)|Microsoft Flight Simulator 2020]]'', ''[[Microsoft Flight Simulator 2024]]'', ''[[X-Plane (simulator)|X-Plane]] 11'' and ''X-Plane 12''.<ref name="msfsaddons-sorter" /><ref name="flightnews24" /> The add-on manager allows users to create profiles, switch between multiple sets of add-ons and enable or disable groups of add-ons.<ref name="msfsaddons-sorter" /> The utility is currently compatible with [[Windows 10]] and [[Windows 11]].<ref name="simmarket" /><ref name="justflight" /> AVX Sorter was AVX Simulations' first product; the developer has since released another utility called AVX Tune, a tool for testing flight simulator settings.<ref name="msfsaddons-tune" /><ref name="fselite-tune" />
+
+== History ==
+AVX Simulations began as a project of two flight simulation hobbyists who were looking for a way to manage their large collection of add-ons.<ref name="msfsaddons-tune" /> They created AVX Sorter to help them locate the cause of crashes when using their simulators. The developers released AVX Sorter in July 2026.<ref name="simflight-launch" /> At its initial release, AVX Sorter supported both the Microsoft Store edition and the Steam edition of ''Microsoft Flight Simulator 2020'' and ''Microsoft Flight Simulator 2024''.<ref name="simflight-launch" /><ref name="simmarket" />
+
+The developers have continued to enhance AVX Sorter. By August 2026, it supported both ''Microsoft Flight Simulator'' versions as well as ''X-Plane 11'' and ''12''.<ref name="flightnews24" /><ref name="simflight-xplane" /> Version 1.3.0 was released on 26 September 2026.<ref name="github130" />
+
+AVX Sorter may be purchased directly from the developer's website or through several third-party resellers: simMarket, [[Just Flight]] and the X-Plane.org Store.<ref name="msfsaddons-sorter" /><ref name="simmarket" /><ref name="justflight" /><ref name="xplanestore" />
+
+== Features ==
+AVX Sorter is an application intended to help users manage their collection of add-ons. Its main functions include:<ref name="msfsaddons-sorter" />
+
+* a "crash hunt" feature that sequentially disables add-ons to determine which one caused a [[Crash (computing)|crash to desktop]]<ref name="msfsaddons-sorter" /><ref name="flightnews24" />
+* "Sim Guardian", an automated conflict-checking feature for installed add-ons<ref name="msfsaddons-sorter" /><ref name="flightnews24" />
+* an automated backup centre that creates backups and logs each time an add-on package is updated or removed<ref name="msfsaddons-sorter" />
+* multiple profiles allowing users to swap between different combinations of enabled add-ons<ref name="msfsaddons-sorter" />
+* a livery manager, which lets users view and manage aircraft liveries<ref name="msfsaddons-sorter" />
+* an airport map<ref name="msfsaddons-sorter" />
+* for ''X-Plane'' specifically, a diagnostic tool that identifies potential problems with the simulator's configuration, and automatic repair of damaged <code>scenery_packs.ini</code> files<ref name="flightnews24" /><ref name="simflight-xplane" />
+
+MSFS Addons reported that disabled add-ons are not deleted but are instead placed in a managed folder, where they can be reviewed later for possible reinstatement.<ref name="msfsaddons-sorter" /> The user interface is available in 14 languages.<ref name="simflight-xplane" /><ref name="justflight" />
+
+== AVX Tune ==
+AVX Tune is the second product developed by AVX Simulations, released at the end of September 2026.<ref name="fselite-tune" /> It automatically records [[Frame rate|frame rate]] data with Intel PresentMon before and after a single settings adjustment. If the frame rate improves, AVX Tune recommends keeping the changed setting; if it gets worse, it suggests reverting to the previous settings. If there is no apparent difference in performance, AVX Tune reports the result as inconclusive.<ref name="msfsaddons-tune" /><ref name="fselite-tune" /> AVX Tune also takes snapshots of the simulator's settings and control bindings, and monitors for updates to the simulator itself.<ref name="msfsaddons-tune" /> The developers have stated that the tool does not access the simulator's memory while running.<ref name="msfsaddons-tune" /> AVX Tune only makes adjustments in ''Microsoft Flight Simulator'', and provides recommendations for ''X-Plane''.<ref name="avx-home" />
+
+== Reception ==
+Writing for MSFS Addons, Vasco Ferreira noted that many free utilities have historically been available for add-on management in ''Microsoft Flight Simulator''. He evaluated how much value AVX Sorter offers for its cost (€12.99) compared with these free options, and identified the crash-hunt feature as its main distinguishing feature.<ref name="msfsaddons-sorter" /> In a later article, he compared the method used by AVX Tune with another utility, AutoFPS, for measuring the effects of settings changes on performance.<ref name="msfsaddons-tune" /> Following AVX Sorter's ''X-Plane'' update, Flightnews24 published a review of its capabilities.<ref name="flightnews24" />
+
+== References ==
+{{Reflist|refs=<ref name="msfsaddons-sorter">{{cite web |last=Ferreira |first=Vasco |date=19 August 2026 |title=This MSFS add-on manager hunts for the mod that keeps crashing your sim |url=https://msfsaddons.com/2026/08/19/this-msfs-add-on-manager-hunts-for-the-mod-that-keeps-crashing-your-sim/ |website=MSFS Addons |access-date=7 October 2026}}</ref>
+<ref name="msfsaddons-tune">{{cite web |last=Ferreira |first=Vasco |date=3 October 2026 |title=New MSFS tool tells you if a settings change helped, hurt, or did nothing at all |url=https://msfsaddons.com/2026/10/03/new-msfs-tool-tells-you-if-a-settings-change-helped-hurt-or-did-nothing-at-all/ |website=MSFS Addons |access-date=7 October 2026}}</ref>
+<ref name="fselite-tune">{{cite web |author=Daan |date=29 September 2026 |title=AVX Simulations Releases AVX Tune |url=https://fselite.net/content/avx-simulations-releases-avx-tune/ |website=FSElite |access-date=7 October 2026}}</ref>
+<ref name="flightnews24">{{cite web |author=MH |date=18 August 2026 |title=AVX Sorter: Add-on-Verwaltung und Fehlersuche |trans-title=AVX Sorter: Add-on management and troubleshooting |url=https://flightnews24.de/2026/08/18/avx-sorter-add-on-verwaltung-und-fehlersuche/ |website=Flightnews24 |language=de |access-date=7 October 2026}}</ref>
+<ref name="simflight-launch">{{cite web |author=Sebastien |date=14 July 2026 |title=AVX Sorter Add-on Manager Streamlined for MSFS 2020 & 2024 |url=https://www.simflight.com/2026/07/14/avx-sorter-add-on-manager-msfs/ |website=simFlight |access-date=7 October 2026}}</ref>
+<ref name="simflight-xplane">{{cite web |last=Blaufuks |first=Miguel |date=18 August 2026 |title=AVX Sorter: Popular Add-on Manager Expands Support to X-Plane 11 and 12 |url=https://www.simflight.com/2026/08/18/avx-sorter-popular-add-on-manager-expands-support-to-x-plane-11-and-12/ |website=simFlight |access-date=7 October 2026}}</ref>
+<ref name="simmarket">{{cite web |title=AVX Sorter: MSFS & X-Plane Addon Manager |url=https://secure.simmarket.com/avxsimulations-avx-sorter_msfs-add-on-manager.phtml |website=simMarket |access-date=7 October 2026}}</ref>
+<ref name="justflight">{{cite web |title=AVX Sorter |url=https://www.justflight.com/product/avx-sorter |website=Just Flight |access-date=7 October 2026}}</ref>
+<ref name="xplanestore">{{cite web |title=AVX Sorter: X-Plane & MSFS Add-on Manager |url=https://store.x-plane.org/AVX-Sorter-%E2%80%94-X-Plane-MSFS-Add-on-Manager_p_2247.html |website=X-Plane.org Store |access-date=7 October 2026}}</ref>
+<ref name="github130">{{cite web |date=26 September 2026 |title=Release AVX Sorter 1.3.0 |url=https://github.com/avxsim/avx-sorter-releases/releases/tag/v1.3.0 |website=GitHub |publisher=AVX Simulations |access-date=7 October 2026}}</ref>
+<ref name="avx-home">{{cite web |title=AVX Simulations |url=https://avxsimulations.com/ |publisher=AVX Simulations |access-date=7 October 2026}}</ref>}}
+
+== External links ==
+* {{Official website|https://avxsimulations.com/}}

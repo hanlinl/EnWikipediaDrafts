@@ -1,0 +1,26 @@
+{{AfC submission|d|corp|u=MaeFeng666|ns=118|decliner=Helpful Raccoon|declinets=20261013233847|ts=20261013093619}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Source 2 is likely based on company announcements and source 3 is a press release, so neither are independent coverage of the company. Also. LLMs are bad at interpreting Wikipedia guidelines. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 23:38, 13 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI chatbot (Claude) to help evaluate which sources are independent, format citation templates, and review my draft for neutrality and consistency with the cited sources. I wrote the article text myself.  https://claude.ai/share/acbcc0a6-18d7-439a-baf3-d7b291b055b4</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:MaeFeng666|MaeFeng666]] ([[User talk:MaeFeng666|talk]]) 09:36, 13 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:MaeFeng666|MaeFeng666]] ([[User talk:MaeFeng666|talk]]) 09:29, 13 October 2026 (UTC)}}
+
+----
+
+{{Short description|Chinese single-cell technology company}}
+{{Draft topics|stem}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+'''SeekGene''', legally Beijing SeekGene BioSciences Co., Ltd., is a [[Beijing]]-based [[biotechnology]] company that develops technologies for [[single-cell sequencing]] and [[multiomics]].<ref name="seekgene-about">{{cite web |title=About SeekGene |website=SeekGene |url=https://www.seekgene.com/about.html |access-date=2026-10-13}}</ref>
+
+The company's principal platform is the '''SeekOne''' digital droplet system, an automated [[microfluidics|microfluidic]] instrument used to partition, capture and label individual cells.<ref name="gw-expansion">{{cite news |last=Zhang |first=Huanjia |title=China's SeekGene Eyes Overseas Expansion With High-Throughput Single-Cell Multiomics Offerings |work=GenomeWeb |date=2026-04-03 |url=https://www.genomeweb.com/sequencing/chinas-seekgene-eyes-overseas-expansion-high-throughput-single-cell-multiomics-offerings |url-access=subscription |access-date=2026-10-13}}</ref> A company spokesperson told ''GenomeWeb'' that the platform was developed in-house over a period of roughly seven years.<ref name="gw-expansion" />
+
+In January 2026 the company introduced a single-cell DNA methylation and RNA multi-omics assay, which measures 5-methylcytosine and 5-hydroxymethylcytosine alongside RNA expression from the same cell.<ref name="gw-expansion" /><ref name="tn-methyl">{{cite web |title=Multi-Omics Tool Unites Epigenetics and RNA |website=Technology Networks |date=2026-04-03 |url=https://www.technologynetworks.com/genomics/product-news/multi-omics-tool-unites-epigenetics-and-rna-411370 |access-date=2026-10-13}}</ref> The company has also released a single-cell ATAC-seq and RNA kit.<ref name="gw-expansion" /> The methylation and RNA assay is for research use only.<ref name="tn-methyl" />
+
+SeekGene has said that it is expanding internationally, prioritising Europe before entering North America.<ref name="gw-expansion" /> ''GenomeWeb'' identified [[10x Genomics]], [[Illumina (company)|Illumina]], Parse Biosciences and [[Becton, Dickinson and Company]] among the companies competing with SeekGene in this market.<ref name="gw-expansion" />
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

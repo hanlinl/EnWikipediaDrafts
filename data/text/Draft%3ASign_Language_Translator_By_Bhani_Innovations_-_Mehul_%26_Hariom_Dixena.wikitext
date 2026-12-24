@@ -1,0 +1,62 @@
+{{AfC submission|d|adv|u=DedicatedDemostartes|ns=118|decliner=Qcne|declinets=20261123165038|reason2=nn|ts=20261123164638}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used an AI assistant to structure and format the draft based on information from bhani.vercel.app.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:DedicatedDemostartes|DedicatedDemostartes]] ([[User talk:DedicatedDemostartes|talk]]) 16:46, 23 November 2026 (UTC)}}
+
+----
+
+{{Short description|Sign Language Translator by Young Innovators}}
+{{Draft topics|{{Draft topics|technology|india}}
+}}
+{{AfC topic|stem}}
+
+= <!-- Important, do not remove anything above this line before article has been created. -->Sign Language Translator - Bhani Innovatives By Mehul Dixena And Hariom =
+Sign Language Translator is an assistive technology project that uses both hardware and software. It was created by Bhani Innovatives, the technology and accessibility division of the Bhani ecosystem, which was founded by Mehul and Hariom Dixena. Sign Language Translator aims to help people who cannot speak to talk with people who do not know sign language. Sign Language Translator works on its own. Turns hand gestures and finger movements into text on a screen and also turns them into spoken words right away.
+
+== What Bhani Innovatives Is All About ==
+Bhani Innovatives works side by side with Bhani Studios, which makes games and software and Bhani Agency, which does video editing and storytelling. Bhani Innovatives is about creating tools that help people who have trouble speaking or moving. I feel that Bhani Innovatives truly cares about people with motor impairments. In addition to the Sign Language Translator, the team is building Airlink and Airtype. Airlink is an eye‑tracking system that lets motor‑impaired users move a cursor and type on a keyboard without using their hands. When the eye‑tracking is not working, Airlink automatically switches back to a keyboard.
+
+== How the Sign Language Translator Evolved ==
+The first version started in 2025 as a camera-based software prototype using OpenCV and Googles MediaPipe to track hand joints, which they called " bones." Each finger was treated like a binary switch—0 when folded, 1 when open. That meant five-finger combinations could be turned into letters.
+
+• First Word Tested: The system successfully spelled out "HEY" using finger patterns. H was 01000, E was 01100. Y was 01110.
+
+• Why They Scrapped It: After five months of testing and honest debugging, the camera model just wasn’t practical for life. The overall accuracy stayed below 60%. The system couldn’t string together full sentences.
+
+• A–Z letters: 70%
+
+• Single-gesture common sentences: 70% accurate
+
+• Words needing hand orientation: only 20% accurate
+
+• Curved-motion gestures: 0% accurate
+
+Instead of trying to fix a flawed camera setup, they decided to document what went wrong. They took apart Prototype 001. Started over—this time with hardware.
+
+== The Smart Glove Rebuild (Prototype 002) ==
+To make the translator truly portable, with no phone app, no laptop and no need for extra camera lighting, Prototype 002 put everything onto one glove you just wear.
+
+• The brain (ESP32): They picked an ESP32 of an Arduino Uno. It is quicker, simpler to set up. Has Wi-Fi and Bluetooth built in. Also, as they said, they just did not like the Arduino Uno.
+
+• Sensing finger bends (5 sensors): Every finger has its own flex sensor, which took the place of the five potentiometers they wired up early on the breadboard. When a finger bends, the sensors resistance changes. It sends clean finger-position readings to the board.
+
+• Tracking hand tilt and motion (MPU6050): An MPU6050 six-axis accelerometer and gyroscope keeps track of how the hand tilts, turns and moves in space. This fixes the orientation problem that held Prototype 001 back.
+
+• Instant screen and voice output: An ILI9341 display shows the translated words away and a speaker on the glove says them out loud. An SD card module and USB power round it out.
+
+== Where It Stands Now ==
+Before soldering or wiring parts, the team simulated and verified the entire circuit in Wokwi. Now, the team is writing the recognition logic and training the gesture model on larger datasets, aiming to build a wired, self-contained device that lets a person with a vocal impairment speak directly, so no one has to guess what they mean.
+
+=== Looking Ahead: What’s Next for Bhani Innovatives ===
+Than treating the Sign Language Translator as a one-off science-fair project, Mehul and Hariom are building it like a real product meant to solve everyday communication gaps:
+
+• Smarter Gesture Recognition & Sentence Building: They are moving beyond individual letters like H-E-Y and static signs. Their focus is now on growing their training datasets. They want the ESP32 + MPU6050 + 5-flex-sensor glove to recognize motions, changing hand positions and full natural sentences in real time. This means the system must understand how hands move, not just where they are.
+
+• From Breadboard Prototype to a Clean Wearable: Once the gesture recognition and dataset training are stable, the next step is to make the device smaller and more practical. They plan to replace the breadboard wiring, the ILI9341 screen and the speaker module with a design. The final version should be wearable, comfortable and work on its own—no laptop, no app, no internet connection needed.
+
+• Expanding the Accessibility Suite (Airlink & Airtype): Alongside the glove, Bhani Innovatives is also improving Airlink. They want to make eye-tracking smoother and more accurate. They are also refining Airtype, the on-screen keyboard that lets users type by looking at the screen. These tools are meant to help motor-impaired people navigate computers without effort.
+
+• Keeping Innovation Human-Centered: This is what guides their work. Bhani Innovatives does not chase technology. They build low-cost tools. Their goal is simple: give someone a way to express themselves.. Make sure they are truly understood. No barriers. No extra steps. Just communication, made possible.
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

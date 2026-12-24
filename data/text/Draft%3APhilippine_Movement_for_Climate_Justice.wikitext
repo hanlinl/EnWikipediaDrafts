@@ -1,0 +1,65 @@
+{{Short description|Philippine climate change organization}}
+{{Draft topics|southeast-asia|society}}
+{{AfC topic|other}}
+{{AfC submission|||ts=20261213162431|u=Void1267|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>AI was used for: double checking relevant mentions of the organization from uploaded PDFs, detect mistakes in grammar and format</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Void1267|Void1267]] ([[User talk:Void1267|talk]]) 16:24, 13 December 2026 (UTC)}}
+{{COI|date=December 2026}}
+{{Infobox organization
+| name = Philippine Movement for Climate Justice
+| founded = 2009<ref name="cebu-human-rights-incident" />
+| region_served = Philippines
+| purpose = [[Climate change]]
+| website = {{URL|https://www.climatejustice.ph }}
+}}
+
+The '''Philippine Movement for Climate Justice''' (PMCJ) is a coalition of organizations and grassroots movements that advocates for climate justice, fossil-fuel phaseout, renewable energy, community resilience and climate reparations. It has been noted as a prominent organization involved in climate justice.<ref name="pmcj-cardozo-2022" /><!-- pp. 3 -->
+Its stated aim was to coordinate campaigns and collective action around climate justice.<ref name="pedersen" /> <!-- pp. 15 --> 
+
+==History==
+It formed as a result of the 13th Conference of the Parties to the UN Framework Convention on Climate Change, held in Bali, Indonesia in 2007. <ref name="cebu-human-rights-incident" /> Its website mentioned that it was initially a coalition of 40 organizations initially called Climex, which was renamed to the Philippine Movement of Climate Justice in 2010.<ref name="pmcj-about" />
+
+PMCJ held a protest at the Department of Energy against the promotion of coal as an energy source in 2013.<!-- pp. 25 --> <ref name="pmcj-silva" />
+PMCJ, along with Piglas Pilipinas, and Greenpeace, were listed as organizations calling for a shift from coal to renewable energy.<!-- pp. 32 --><ref name="pmcj-silva" />
+
+<!-- Manila Standard mentioned that PMCJ participated in the COP28 December 2023 mobilizations.<ref name="cop28-action" /> -->
+On Earth Day 2025, PMCJ joined Pedal for People and Planet, Kilos Klima, the Alliance of Unified People's Organization in Lupang Arenda (APOLA), and other groups in a bicycle rally and demonstration in Marikina City. The groups called for a phaseout of fossil fuels and the declaration of climate emergency. Then, they protested outside the headquarters of [[Meralco]] in [[Pasig City]] against a power rate increase which was organized by the Power for People Coalition (P4P).<ref name="earthday2025" />
+
+<!-- 
+On April 30, 2026, PMCJ, National Anti-Poverty Commission (NAPC), Caritas Philippines Inc., Fair Trade Alliance, Homenet Multipurpose Cooperative Inc., and Pambansang Kalipunan ng mga Manggagawang Impormal sa Pilipinas (PATAMABA), constituting the CSO Network on Green Growth and Green Jobs for Informal Sectors (CSO Network), signed a memorandum of understanding. The Memorandum of Understanding aims to establish a framework for the network to promote the implementation of Republic Act No. 10771 or the Philippine Green Jobs Act of 2016.<ref name="pmcj-cso" /> -->
+On June 18, 2025, the United Nations Special Rapporteur on human rights defenders expressed concern over allegations of surveillance involving members of the Cebu chapter of PMCJ. The reported incidents includes the photographing of members by three unidentified individuals on March 24, 2024, an attempted forced entry into the PMCJ office on February 27, 2025, and incidents of red-tagging and arrest during a protest against a coal-fired power plant in Naga City.<ref name="cebu-human-rights-incident" />
+
+==Positions==
+PMCJ and others advocated for the recognition of climate debt, meaning that countries with greater historical emissions should bear greater responsibility for climate change.<ref name="pedersen" />
+
+It had been noted that PMCJ has been campaigning against the construction of coal-fired power plants and gas power plants. PMCJ also campaigned against the mining, storage and burning of coal and gas. <ref name="pmcj-cardozo-2022" /> <!-- pp. 3 -->
+==References==
+{{reflist|refs=
+<!-- organization-aligned source, for basic facts only -->
+<ref name="pmcj-about">{{cite web |title=PMCJ |url=https://www.climatejustice.ph/about |publisher=PMCJ}}</ref> 
+
+<ref name="cebu-human-rights-incident">{{cite web |title=Philippines: surveillance and harassment of human rights defenders working to combat climate change in Cebu province (joint communication) |url=https://srdefenders.org/philippines-surveillance-and-harassment-of-human-rights-defenders-working-to-combat-climate-change-in-cebu-province-joint-communication/ |publisher=Protecting Defenders |date=2025-06-18 |access-date=2026-12-13}}</ref>
+
+<ref name=pmcj-cardozo-2022>{{cite thesis |author=Bradley Cardozo |title=Coal Is NOT the Answer. Renewable Energy for the People NOW!: The Struggle for Climate Justice in the Philippines |type=Doctoral dissertation |publisher=University of California, Los Angeles |date=2022 |url=https://escholarship.org/uc/item/0g53h97r}}</ref>
+
+<ref name="pmcj-silva">{{cite web |url=https://www.academia.edu/download/60817209/COAL_production_in_the_Phi-Development_Issues_and_Challenges20191006-45361-15sggwb.pdf|author=Margarita R. Silva|title=Coal Production in the Philippines: Development, Issues and Challenges |publisher=Yuchengco Center, De La Salle University|access-date=2026-12-13}}</ref>
+
+<ref name="pedersen">{{cite thesis|author=Jennifer Luna Pedersen|title=Who Owes Whom? How the Movement for Climate Justice in the Philippines Frames Climate Debt, and the Potential of Climate Debt to Reframe the Wider Debt Discourse|type=Thesis|publisher=Lund University|date=2015|url=https://lup.lub.lu.se/student-papers/record/5472619|access-date=2026-12-13
+}}</ref>
+
+<!-- COI -->
+<!-- <ref name="cop28-action">{{cite news |last=Nacpil |first=Lidy |title=Action for climate justice |url=https://manilastandard.net/?p=314397243 |work=Manila Standard |date=2023-12-09|access-date=2026-12-13}}</ref> -->
+
+<!-- <ref name="pmcj-position-paper-2025">{{cite report |author=Philippine Movement for Climate Justice |date=3 February 2025 |title=PMCJ Position on Energy Transition Mechanism and Japan-Funded Fossil Fuel Projects in the Philippines |url=https://foejapan.org/wpcms/wp-content/uploads/2025/02/20250207_5e.pdf |pages=1–4}}</ref> -->
+
+<ref name="earthday2025">{{cite news |author=Philippine Movement for Climate Justice |title=EarthDay2025: Climate justice group calls for national climate emergency declaration, to stop power rate hike |url=https://hronlineph.com/2025/04/22/press-release-earthday2025-climate-justice-group-calls-for-national-climate-emergency-declaration-to-stop-power-rate-hike-pmcj/ |work=Human Rights Online Philippines |date=2025-04-22|access-date=2026-12-13}}</ref>
+<!-- 
+<ref name="pmcj-cso">{{cite web |title=PMCJ joins network for green jobs, green growth promotion, signs MOU with NAPC, other orgs |url=https://www.climatejustice.ph/post/pmcj-joins-network-for-green-jobs-green-growth-promotion-signs-mou-with-napc-other-orgs |publisher=Philippine Movement for Climate Justice |date=2026-04-29|access-date=2026-12-13}}</ref> -->
+<!-- 
+<ref name="pmcj-rosa-stiftung">{{cite web |title=Future of Climate Justice in the Philippines |url=https://www.rosalux.de/en/news/id/46515/the-future-of-climate-justice-in-the-philippines|publisher=Rosa Luxembourg Stiftung|access-date=2026-12-13}}</ref> -->
+
+<!-- press releases and statements -->
+<!-- https://hronlineph.com/?s=PMCJ -->
+}}
+
+==External links==
+* [https://www.climatejustice.ph/about PMCJ website]

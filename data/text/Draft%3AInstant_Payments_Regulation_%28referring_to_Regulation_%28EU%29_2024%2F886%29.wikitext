@@ -1,0 +1,95 @@
+{{AfC submission|d|nn|u=Technoxander47|ns=118|decliner=Sulfurboy|declinets=20261217073334|reason2=v|ts=20261217062153}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Majorly for topic research and finding for sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Technoxander47|Technoxander47]] ([[User talk:Technoxander47|talk]]) 06:21, 17 December 2026 (UTC)}}
+
+----
+{{Short description|European Union Financial Regulation}}
+{{Draft topics|europe|business-and-economics|politics-and-government}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+Instant Payments Regulation
+
+Instant Payments [https://eur-lex.europa.eu/eli/reg/2024/886/oj/eng Regulation (EU) 2024/886] (commonly referred to as the Instant Payments Regulation - IPR) regulates instant euro credit transfers within the Single Euro Payments Area (SEPA). It amends several existing regulations including the SEPA Regulation (Regulation (EU) No 260/2012), Cross Border Payments Regulation (Regulation (EU) 2021/1230), Settlement Finality Directive (98/26/EC) and the updated Payment Services Directive (PSD2).
+
+Providers of ‘normal’ (non-instant) euro credit payment services are required to provide instant (within 10 seconds) euro credit payments, available 24 hours a day, every day of the year, at fees no greater than those for normal payments.
+
+Background
+
+Prior to [https://eur-lex.europa.eu/eli/reg/2024/886/oj/eng Regulation (EU) 2024/886], instant euro payments could be made using a voluntary scheme operated by the European Payments Council called [https://www.europeanpaymentscouncil.eu/what-we-do/sepa-instant-credit-transfer SEPA Instant Credit Transfer] (SCT Inst) (launched in November 2017). Again, not all banks participated in this scheme and many added extra costs for instant payments, limiting uptake of instant payments both by consumers and businesses. As at end-2023 around 15% of all euro credit payments made in the EU were instant payments, but provision of and cost of instant payments differed between EU member states.
+
+In October 2022 the European Commission suggested introducing new laws to ensure that instant euro payments became both widely and cheaply available. This was to boost cash flow for both businesses and consumers and lessen dependence on overseas card schemes for making purchases.
+
+Key requirements
+
+Instant payments (ten seconds)
+
+Payment service providers (PSPs) who provide normal euro credit payments must provide customers with the facility to make instant euro credit payments 24 hours a day, 365 days a year (including weekends and bank holidays). Upon receipt of a customer’s payment instruction, the recipient payment service provider must then make payments available in a payee’s account within ten seconds and notify the originating PSP that payments have been made.
+
+Same price
+
+Payment service providers cannot charge more for instant euro payments than they do for normal euro payments. Where banks provide normal euro payments free of charge, instant euro payments must also be free.
+
+Verification of payee (VoP)
+
+To help prevent both sending payments to the wrong person and authorised push payment fraud, [https://eur-lex.europa.eu/eli/reg/2024/886/oj Regulation (EU) 2024/886] requires PSPs to provide a facility for customers to verify a recipient’s details prior to initiating an instant payment. When customers enter a recipient’s name and IBAN (International Bank Account Number), the originating PSP checks with the recipient’s PSP to see if these details agree:
+
+* Match – Names and IBAN agree.
+* Close match – Names almost agree (for instance where there is a small typographical difference) – the PSP shows the originating customer the real name of the account owner.
+* No match – Names do not agree. A customer is notified (before confirming a payment) that names do not match.
+
+Customers may still choose to make payments despite being notified of a mismatch. For corporate customers, there is the option to avoid using VoP when processing sets of payments (payment files).
+
+Customer defined payment limits
+
+Providers must enable customers to define (and change at any time – again using the same facilities used for making payments) a limit (per payment and/or daily) on the maximum value (in euros) that can be sent using instant credit payments.
+
+Anti-money laundering checks
+
+Previously, in-house real time checks of each payment against EU anti-money laundering lists often resulted in incorrect hits – and led to unacceptable delays for instant payments (which need to be processed within 10 seconds). [https://eur-lex.europa.eu/eli/reg/2024/886/oj Regulation (EU) 2024/886] therefore requires PSPs to perform checks of all their customers against EU lists of financial entities subject to specific restrictions at least once per day (and immediately after any new or revised EU restrictions come into effect). PSPs are not allowed to carry out real time checks of individual payments against EU anti-money laundering lists when making instant euro payments.
+
+Non-bank access to payment systems
+
+Amendments to both the Settlement Finality Directive and PSD2 allow payment institutions (PIs) and electronic money institutions (EMIs) to seek to directly join specific payment systems (such as TARGET Instant Payment Settlement (TIPS) – part of the Eurosystem) rather than only accessing such systems via banks (as middlemen) – provided appropriate risk management and control procedures are in place.
+
+Timeline
+
+Depending on whether a provider is based in a euro area country and the type of licence held, Regulation (EU) 2024/886 comes into effect at different times.
+{| class="wikitable"
+|+
+!Requirement
+!Euro Area Credit Institutions
+!Non-Euro Area EU Credit Institutions
+!Payment & E-Money Institutions
+|-
+|Receive instant euro payments
+|9 January 2025
+|9 January 2027 
+|9 April 2027
+|-
+|Same price as normal payments
+|9 January 2025
+|9 January 2027
+|9 January 2025 (for euro area)/ 9 January 2027 (for non-euro)
+|-
+|Daily anti-money laundering checks
+|9 January 2025
+|9 January 2025
+|9 January 2025
+|-
+|Make instant euro payments
+|9 October 2025
+|9 July 2027
+|9 April 2027 (for euro area) / 9 July 2027 (for non-euro)
+|-
+|Verification of payee (VoP)
+|9 October 2025
+|9 July 2027
+|9 October 2025 (for euro area)/ 9 July 2027 (for non-euro)
+|}
+Credit institutions in non-euro countries in the EU have until 9 June 2028 to enable customers to make instant euro payments (from their locally currency-denominated accounts) outside normal banking hours.
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

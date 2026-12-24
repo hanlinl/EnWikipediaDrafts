@@ -1,0 +1,65 @@
+{{Short description|Polish computer security researcher}}
+{{Draft topics|internet-culture|software|computing|technology}}
+{{AfC topic|blp}}
+{{AfC submission|||ts=20261004112108|u=Bezpieczny Bezpiecznik|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>This draft is a translation and adaptation of the existing Polish Wikipedia article (see the attribution in the edit summary). I used AI chatbot Google Gemini Pro to translate the text and convert the citations to English Wikipedia templates. I reviewed the final text before submitting.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Bezpieczny Bezpiecznik|Bezpieczny Bezpiecznik]] ([[User talk:Bezpieczny Bezpiecznik|talk]]) 11:21, 4 October 2026 (UTC)}}
+{{AfC submission|t||ts=20261004112009|u=Bezpieczny Bezpiecznik|ns=118|demo=}}
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Use dmy dates|date=October 2026}}
+{{Infobox person
+| name         = Mateusz Jurczyk
+| other_names  = j00ru
+| occupation   = Computer security researcher
+| employer     = [[Google]] ([[Project Zero]])
+| known_for    = Dragon Sector, Bochspwn
+| website      = {{URL|https://j00ru.vexillium.org/}}
+}}
+'''Mateusz Jurczyk''', known as '''j00ru''', is a Polish [[computer security]] specialist, a vulnerability researcher in Google's [[Project Zero]] team and a co-founder of Dragon Sector, a team competing in [[Capture the flag (cybersecurity)|capture the flag]] (CTF) competitions.<ref name="about">{{cite web |url=https://j00ru.vexillium.org/about/ |title=About me |website=j00ru//vx tech blog |access-date=2026-09-29}}</ref><ref name="antyweb">{{cite web |url=https://antyweb.pl/wywiad-z-hakerem |title=Kim jest haker, kto może zostać dobrym hakerem i w jakim wieku? |author=Grzegorz Marczak |website=AntyWeb |date=2016-04-13 |access-date=2026-09-25 |language=pl}}</ref> He has received four [[Pwnie Awards]],<ref name="about" /><ref name="darkreading" /> and his findings include a zero-click vulnerability in [[Samsung]] smartphones that could be exploited through [[Multimedia Messaging Service|MMS]] messages.<ref name="theregister" /><ref name="phonearena">{{cite web |url=https://www.phonearena.com/news/Samsung-patches-critical-exploit-smartphones-had-since-2014_id124431 |title=Samsung patches a critical exploit its smartphones had since 2014 |website=PhoneArena |access-date=2026-10-04}}</ref>
+
+== Career ==
+His work focuses on software security, including [[reverse engineering]] and vulnerability research, among others in operating system kernels. From 2009 to 2011 he worked as a security researcher and malware analyst at Hispasec Sistemas, and from 2011 to 2014 as an information security engineer at [[Google]]. He then joined the company's Project Zero team.<ref name="about" />
+
+In February 2013, together with [[Gynvael Coldwind]] and Adam Iwaniuk, he founded Dragon Sector.<ref name="antyweb" /> From 2013 to 2019 the team remained in the top four of the annual CTFtime ranking,<ref name="about" /> and it ranked first in 2014, 2018 and 2019.<ref name="ctftime">{{cite web |url=https://ctftime.org/team/3329/ |title=CTFtime.org / Dragon Sector |website=CTFtime |access-date=2026-09-25}}</ref> The team also organised its own CTF competitions, including at the CONFidence conference in [[Kraków]] in 2015–2017 and at the Security PWNing Conference in [[Warsaw]] in 2018–2019.<ref name="about" />
+
+== Research ==
+He has reported security bugs in, among others, operating system kernel drivers, document readers, word processors, web browsers, virtual machines and antivirus software.<ref name="about" />
+
+From 2012, together with Gynvael Coldwind, he ran the [[fuzzing]] of the [[FFmpeg]] project at Google. By January 2014, 1,120 fixes for bugs they had found, some of them security-related, had been merged into FFmpeg, and 413 into its fork [[Libav]].<ref name="ffmpeg">{{cite web |author1=Mateusz Jurczyk |author2=Gynvael Coldwind |title=FFmpeg and a thousand fixes |url=https://security.googleblog.com/2014/01/ffmpeg-and-thousand-fixes.html |website=Google Online Security Blog |date=2014-01-10 |access-date=2026-09-29}}</ref>
+
+In 2013, together with Coldwind, he published the paper ''Identifying and Exploiting Windows Kernel Race Conditions via Memory Access Patterns''. It described a method of detecting double fetch bugs (a type of [[race condition]]) in [[Kernel (operating system)|operating system kernels]] using CPU-level instrumentation. For this work both received a [[Pwnie Awards|Pwnie Award]] in the "Most Innovative Research" category.<ref name="pwnies">{{cite web |url=https://pwnies.com/identifying-and-exploiting-windows-kernel-race-conditions-via-memory-access-patterns/ |title=Identifying and Exploiting Windows Kernel Race Conditions via Memory Access Patterns |website=The Pwnie Awards |access-date=2026-09-25}}</ref><ref name="scmagazine">{{cite web |url=https://www.scmagazineuk.com/pwnie-awards-gongs-barnaby-jack-edward-snowden-dual-core/article/1482067 |title=Pwnie awards see gongs for Barnaby Jack, Edward Snowden and Dual Core |author=Dan Raywood |website=SC Magazine UK |date=2013-08-02 |archive-url=https://web.archive.org/web/20191122213408/https://www.scmagazineuk.com/pwnie-awards-gongs-barnaby-jack-edward-snowden-dual-core/article/1482067 |archive-date=2019-11-22 |access-date=2026-09-25}}</ref> He used the [[Bochs]] emulator in the Bochspwn and Bochspwn Reloaded tools and in an infrastructure for fuzzing font handling in the Windows kernel.<ref name="pzregistry">{{cite web |author=Mateusz Jurczyk |title=The Windows Registry Adventure #1: Introduction and research results |url=https://projectzero.google/2024/04/the-windows-registry-adventure-1.html |website=Project Zero |date=2024-04-18 |access-date=2026-09-29}}</ref>
+
+In 2015 he described a bug in the handling of the BLEND instruction in font rendering code shared by [[Adobe Acrobat|Adobe Reader]] and the 32-bit Windows kernel. It made it possible to take control of Adobe Reader through a font embedded in a PDF file and then, through the same bug in the kernel, to obtain SYSTEM privileges.<ref name="darkreading">{{cite web |author=Rutrell Yasin |title='Will it Blend?' Earns Pwnie For Best Client Bug; OPM for Most Epic Fail |url=https://www.darkreading.com/vulnerabilities-threats/-will-it-blend-earns-pwnie-for-best-client-bug-opm-for-most-epic-fail |website=Dark Reading |date=2015-08-06 |access-date=2026-09-29}}</ref>
+
+In 2020 he discovered a series of bugs in the handling of the Qmage image format by the Skia graphics library on Samsung smartphones. They allowed an attacker to take control of a phone with a crafted MMS message, without any user interaction. He reported the bugs to Samsung in February 2020, and Samsung released fixes in May 2020.<ref name="theregister">{{cite web |author=Shaun Nichols |title=One malicious MMS is all it takes to pwn a Samsung smartphone: Bug squashed amid Android patch batch |url=https://www.theregister.com/security/2020/05/09/one-malicious-mms-is-all-it-takes-to-pwn-a-samsung-smartphone-bug-squashed-amid-android-patch-batch/923980 |website=The Register |date=2020-05-08 |access-date=2026-09-29}}</ref><ref name="phonearena" />
+
+In 2022–2023 he audited the [[Windows Registry]]. He filed 39 reports, which [[Microsoft]] fixed as 44 vulnerabilities with CVE identifiers. Together with lower-severity issues reported in late 2023 and early 2024, the research resulted in a total of 50 CVE identifiers.<ref name="pzregistry" />
+
+== Awards and recognition ==
+He has received the Pwnie Award four times: in 2012 in the "Best Privilege Escalation Bug" category, in 2013 in the "Most Innovative Research" category (together with Gynvael Coldwind), and in 2015 and 2020 in the "Best Client-Side Bug" category.<ref name="about" /><ref name="darkreading" /> He was also nominated in other years, including in 2011 in the "Best Privilege Escalation Bug" category for a bug in the Windows CSRSS subsystem.<ref>{{cite web |author=Lucian Constantin |title=Pwnie Award Nominations Announced |url=https://news.softpedia.com/news/Pwnie-Award-Nominations-Announced-213585.shtml |website=Softpedia |date=2011-07-26 |access-date=2026-09-29}}</ref> He was included in the Microsoft Security Response Center's annual list of the top 100 security researchers reporting to Microsoft, ranking eighth in 2018.<ref name="msrc2018">{{cite web |url=https://www.microsoft.com/en-us/msrc/blog/2018/08/microsofts-top-100-security-researchers-black-hat-2018-edition |title=Microsoft's Top 100 Security Researchers – Black Hat 2018 Edition |publisher=Microsoft Security Response Center |date=8 August 2018 |access-date=2026-10-04}}</ref> According to his website, he was on the list every year from 2015 to 2019 and ranked first in 2017.<ref name="about" />
+
+== Publications ==
+He was a consultant and technical editor of Gynvael Coldwind's book ''Zrozumieć programowanie'' (2015)<ref>Gynvael Coldwind: ''Zrozumieć programowanie''. Warsaw: Wydawnictwo Naukowe PWN, 2015, imprint page. {{ISBN|978-83-01-18460-5}}. {{in lang|pl}}</ref> and wrote its foreword.<ref>{{cite web |url=https://gynvael.coldwind.pl/?id=566 |title=Książka napisana; spis treści, podcasty |author=Gynvael Coldwind |website=gynvael.coldwind//vx.log |access-date=2026-10-03 |language=pl}}</ref> Together with Coldwind he edited the book ''Praktyczna inżynieria wsteczna'' (2016), in which he also wrote the chapter "W pogoni za flagą – eksploitacja na systemach Windows i Linux".<ref>Mateusz Jurczyk, Gynvael Coldwind (eds.): ''Praktyczna inżynieria wsteczna. Metody, techniki i narzędzia''. Warsaw: Wydawnictwo Naukowe PWN, 2016, title page and table of contents. {{ISBN|978-83-01-18951-8}}. {{in lang|pl}}</ref><ref>{{cite web |url=https://j00ru.vexillium.org/praktyczna-inzynieria-wsteczna-metody-techniki-i-narzedzia/ |title=Praktyczna Inżynieria Wsteczna: Metody, techniki i narzędzia |website=j00ru//vx tech blog |access-date=2026-10-03 |language=pl}}</ref>
+
+He has published articles in industry magazines, including ''Programista'', where he wrote the series "Jak napisać własny debugger w systemie Windows" ("How to write your own debugger on Windows", 2014),<ref>{{cite web |url=https://programistamag.pl/jak-napisac-wlasny-debugger-w-systemie-windows-czesc-2/ |title=Jak napisać własny debugger w systemie Windows – część 2 |website=Programista |access-date=2026-10-03 |language=pl}}</ref> and the international ''HITB Magazine''. His articles in the latter on the use of Windows kernel objects in vulnerability exploitation were cited, among others, by Tarjei Mandt in a paper presented at Black Hat DC 2011.<ref>{{cite conference |author=Tarjei Mandt |title=Kernel Pool Exploitation on Windows 7 |url=https://media.blackhat.com/bh-dc-11/Mandt/BlackHat_DC_2011_Mandt_kernelpool-wp.pdf |conference=Black Hat DC |year=2011 |access-date=2026-10-03}}</ref> He publishes on the Project Zero blog and on his own blog, and has spoken at conferences including [[Black Hat Briefings|Black Hat]], REcon and Infiltrate.<ref name="about" />
+
+=== Selected publications ===
+* {{cite book |editor1=Mateusz Jurczyk |editor2=Gynvael Coldwind |title=Praktyczna inżynieria wsteczna. Metody, techniki i narzędzia |location=Warsaw |publisher=Wydawnictwo Naukowe PWN |year=2016 |isbn=978-83-01-18951-8 |language=pl}}
+* {{citation |last1=Jurczyk |first1=Mateusz |last2=Coldwind |first2=Gynvael |title=Identifying and Exploiting Windows Kernel Race Conditions via Memory Access Patterns |publisher=Google |year=2013}}
+* {{cite web |author1=Mateusz Jurczyk |author2=Gynvael Coldwind |title=FFmpeg and a thousand fixes |url=https://security.googleblog.com/2014/01/ffmpeg-and-thousand-fixes.html |website=Google Online Security Blog |date=2014-01-10 |access-date=2026-09-29}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{URL|https://j00ru.vexillium.org/|Mateusz Jurczyk's blog}}
+
+{{Authority control}}
+
+{{DEFAULTSORT:Jurczyk, Mateusz}}
+{{Draft categories|
+[[Category:Living people]]
+[[Category:Polish computer programmers]]
+[[Category:Polish computer scientists]]
+[[Category:Computer security specialists]]
+[[Category:Google employees]]
+}}

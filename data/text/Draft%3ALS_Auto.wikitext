@@ -1,0 +1,192 @@
+{{Multiple issues|
+{{COI|date=December 2026}}
+{{AI-generated|date=December 2026}}
+}}
+{{AfC submission|d|ai|u=Frederik Scheidgen|ns=118|decliner=Sulfurboy|declinets=20261210094909|ts=20261210091437}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow AI usage such as you disclosed and is present in this draft. Please see [[WP:NOLLM]] . This draft will need to be fully re-written, not merely re-phrased, using your own words and citing sources that you check before it should be submitted again. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 09:49, 10 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>ChatGPT was used to review sources, check certification details, revise parts of the draft and prepare Wikipedia markup. The chat transcripts contain confidential business communications. Please advise whether a redacted transcript can be provided for review.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Frederik Scheidgen|Frederik Scheidgen]] ([[User talk:Frederik Scheidgen|talk]]) 09:14, 10 December 2026 (UTC)}}
+
+----
+{{Short description|Chinese electric vehicle brand}}
+{{Draft topics|asia|business-and-economics|transportation|engineering}}
+{{AfC topic|product}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox
+| above = LS Auto
+| caption = LS Auto LEV 01
+| label1 = Type
+| data1 = Electric vehicle brand
+| label2 = Industry
+| data2 = Automotive
+| label3 = Introduced
+| data3 = 2024
+| label4 = Developer
+| data4 = Shanghai Launch Automotive Technology (Launch Design)
+| label5 = Brand owner (international)
+| data5 = Zhejiang LaunchEV Automotive Trading Co., Ltd.<ref name="s21" />
+| label6 = Models
+| data6 = LEV 01; LEV 05, LEV 07, MEV01
+| label7 = Certification
+| data7 = EU WVTA (WINGs, 2026); UAE ECAS (LS Auto, 2026)<ref name="s19" /><ref name="s20" />
+| label8 = Markets
+| data8 = Nepal, United Arab Emirates; China through JMEV
+| label9 = Website
+| data9 = {{URL|https://lsauto.top}}
+}}
+
+'''LS Auto''' is an electric vehicle brand created by the Chinese automotive engineering company Shanghai Launch Automotive Technology (Launch Design) for international markets.<ref name="s1" /><ref name="s2" /> Its range is built on four Launch Design platforms: the LEV 01 compact SUV, the LEV 05 compact electric SUV, the LEV 07 city car and the multi-energy MEV01.<ref name="s3" /> The LEV 01, the first model on sale, is type-approved for the European Union and the United Arab Emirates. It is sold under the LS Auto name in Nepal and the United Arab Emirates, and under the JMEV brand in China.<ref name="s23" />
+
+== Background ==
+
+LS Auto draws on Launch Design, founded in Shanghai in 2000 and one of China's first independent automotive engineering firms.<ref name="s4" /> The company offers turnkey vehicle development, from styling and engineering to prototype building and validation, and reports more than 2,300 employees and over 400 production models.<ref name="s4" /> It was the first independent automotive design company in China to be recognised as a National Industrial Design Center, and its shares trade on the National Equities Exchange and Quotations under code 832954.<ref name="s6" /><ref name="s7" />
+
+Launch Design's programmes for other carmakers include interior engineering for the Tesla Model 3; complete-vehicle engineering for the Avatr 07, Avatr 12 and Haval H6; body and interior engineering for the BYD Seal 06 DM-i, XPeng Mona M03 and ninth-generation Toyota Camry; and upper-body engineering for the XPeng P7 and smart #1.<ref name="s5" /> With LS Auto, the company sells vehicles under its own brand rather than only developing them for others.<ref name="s1" /><ref name="s2" />
+
+== Models ==
+
+The LS Auto line-up is based on four Launch Design platforms, each available in left- and right-hand drive.<ref name="s3" /> The LEV 01 row shows the production model; the other rows are platform values.<ref name="s18" />
+
+{| class="wikitable"
+! Model !! Type !! Length × width × height (mm) !! Wheelbase (mm) !! Powertrain !! Max power (kW) !! NEDC range (km)
+|-
+| LEV 01 || Compact crossover SUV || 4,640 × 1,870 × 1,655 || 2,760 || BEV || 150 || 517
+|-
+| LEV 05 || Compact SUV || 4,200 × 1,770 × 1,610 || 2,650 || BEV || 45 / 70 || 350 / 450
+|-
+| LEV 07 || City car || 3,090 × 1,496 × 1,625 || 2,065 || BEV || 20 || 120 / 180
+|-
+| MEV01 || Multi-energy platform || 4,100 × 1,850 × 1,700 || 2,500–2,700 || BEV, REEV, ICE || 75 || 300 / 400 / 600
+|}
+
+=== LEV 01 ===
+
+{{Main|LS Auto LEV 01}}
+
+The LEV 01 is a five-seat compact crossover SUV and the brand's first production model, introduced in Nepal in November 2024.<ref name="s9" /><ref name="s10" /><ref name="s17" /> It has a 63.8 kWh lithium iron phosphate (LFP) battery and a 150 kW (204 PS) front motor, giving an NEDC range of 517 km.<ref name="s18" />
+
+Depending on trim, equipment includes a 12.8-inch central touchscreen, a 9.2-inch digital driver display, nine speakers, ambient lighting, a panoramic sunroof, a power tailgate, wireless phone charging, a 360-degree camera and Level 2 driver assistance.<ref name="s9" /><ref name="s17" /><ref name="s18" /> In the UAE the vehicle carries a five-year or 150,000 km warranty, and the battery an eight-year or 150,000 km warranty.<ref name="s17" /> An all-wheel-drive, dual-motor version, the LEV X, was announced in 2025.<ref name="s2" />
+
+LEV 01 specifications<ref name="s18" /><ref name="s22" />
+
+{| class="wikitable"
+! Specification !! Value
+|-
+| Battery || 63.8 kWh LFP, liquid-cooled
+|-
+| NEDC range || 517 km
+|-
+| Motor || Front, permanent-magnet synchronous; 150 kW (204 PS), 320 N·m
+|-
+| Transmission and drive || Single-speed; front-wheel drive
+|-
+| Top speed || 160 km/h
+|-
+| 0–100 km/h || 7.7 s
+|-
+| Braking, 100–0 km/h || 38 m or less
+|-
+| DC fast charging || 55 kW; to 80% in about 36 min
+|-
+| AC charging || 8.5 h
+|-
+| Length × width × height || 4,640 × 1,870 × 1,655 mm
+|-
+| Wheelbase || 2,760 mm
+|-
+| Track, front / rear || 1,585 / 1,595 mm
+|-
+| Ground clearance || 160 mm
+|-
+| Turning circle || 11.5 m
+|-
+| Boot || 450 L; 1,600 L with rear seats folded
+|-
+| Kerb weight || 1,880 kg
+|-
+| Gross vehicle weight || 2,255 kg
+|-
+| Drag coefficient || 0.268
+|-
+| Suspension || MacPherson strut front; multi-link rear
+|-
+| Brakes || Ventilated discs front, discs rear; electric parking brake
+|-
+| Tyres || 235/50 R19
+|}
+
+=== LEV 05 ===
+
+The LEV 05 is a compact electric SUV on a dedicated compact platform, with 45 kW or 70 kW motors and NEDC ranges of 350 or 450 km.<ref name="s3" /> It was announced for the Nepalese market in 2025.<ref name="s2" />
+
+=== LEV 07 ===
+
+The LEV 07 is a 3.09 m electric city car with a 20 kW motor and NEDC ranges of 120 or 180 km.<ref name="s3" />
+
+=== MEV01 ===
+
+The MEV01 is a modular multi-energy platform for battery-electric, range-extender and combustion-engined versions, with a 75 kW motor and NEDC ranges of 300, 400 or 600 km.<ref name="s3" />
+
+== Certification ==
+
+On 19 May 2026, the LEV01 (vehicle type LS8B20) received European Union Whole Vehicle Type Approval (WVTA) under Regulation (EU) 2018/858. Approval No. e13*2018/858*01017*00 was issued by Luxembourg's Société Nationale de Certification et d'Homologation (SNCH). The European type-approval documentation identifies WINGs as the marque, LEV01 as the commercial name and Jiangxi Jiangling Group Electric Vehicle Co., Ltd. as the manufacturer.<ref name="s19" />
+
+In the United Arab Emirates, the LS Auto LEV01 (LS8B20) was registered under the Emirates Conformity Assessment Scheme (ECAS) on 29 January 2026. Certificate No. 26-01-181135/E26-01-187773 was issued to D S P New Motor Vehicles Trading LLC and is valid until 28 January 2027.<ref name="s20" />
+
+== Markets ==
+
+=== Nepal ===
+
+LS Auto entered Nepal in November 2024 through Nexon Venture, part of the Weber Group, which presented the LEV 01 ahead of its official launch.<ref name="s9" /><ref name="s10" /><ref name="s11" /> The model was launched in March 2025 in Standard (SE) and Comfort (CE) trims.<ref name="s1" />
+
+=== United Arab Emirates ===
+
+In the United Arab Emirates, LS Auto vehicles are distributed by DSP Motor (D S P New Motor Vehicles Trading LLC), a Dubai-based automotive distribution company with a showroom in the Al Quoz industrial area.<ref name="s5" /><ref name="s12" /> The LEV 01 is offered there in SE and CE trims, with prices starting at AED 125,000.<ref name="s8" />
+
+=== Partner brands and other markets ===
+
+Launch Design also offers its platforms to other companies to sell under their own brands, either rebadged or with restyled or new bodywork, with optional KD kit supply and local assembly.<ref name="s3" /> The LEV 01 is sold as the Yichi 05S (eWind) by Jiangling Motors Electric Vehicle (JMEV) in China.<ref name="s23" /> JMEV quotes a CLTC range of up to 610 km for the Yichi 05S.<ref name="s13" /><ref name="s14" />
+
+== Production ==
+
+LS Auto vehicles are built by partner manufacturers, including JMEV. Launch Design also holds 40% of Jiangxi Longsheng Automobile Co., Ltd. in Jingdezhen, a joint venture with Jingdezhen Hesheng Industrial Investment Development founded in 2022, which supplies body assemblies and KD kits for LEV 01 exports.<ref name="s7" /><ref name="s15" /><ref name="s16" />
+
+Outside China, the brand is held by Launch Design's wholly owned trading subsidiary, Zhejiang LaunchEV Automotive Trading Co., Ltd.<ref name="s15" /><ref name="s16" /><ref name="s21" />
+
+== References ==
+
+{{Reflist|refs=
+<ref name="s1">"Nexon Venture unveils LEV 1 in Nepali market". Aarthik News. [https://english.aarthiknews.com/news/detail/18003/ Source]</ref>
+<ref name="s2">Tamang, Tenzing Dolma (24 June 2025). "LS Auto unveils three new EV models, enters Nepal market with LEV 01 SUV". Makalu Khabar. [https://english.makalukhabar.com/ls-auto-unveils-three-new-ev-models-enters-nepal-market-with-lev-01-suv/ Source]</ref>
+<ref name="s3">"Platform-Based ODM". Shanghai Launch Automotive Technology. Retrieved 29 October 2026. [https://www.launch-autodesign.com/solutions/platform-based-odm/ Source]</ref>
+<ref name="s4">"Company profile". Shanghai Launch Automotive Technology. Retrieved 28 October 2026. [https://www.launch-autodesign.com/company-profile/ Source]</ref>
+<ref name="s5">"DSP Motor is the exclusive dealership for LS Auto in the UAE". LS Auto UAE. Retrieved 28 October 2026. [https://www.lsautouae.com/about Source]</ref>
+<ref name="s6">"About LAUNCH". Shanghai Launch Automotive Technology. Retrieved 29 October 2026. [https://www.launch-autodesign.com/about/ Source]</ref>
+<ref name="s7">Zeng Jianhui (10 October 2022). "龙创设计（832954）：拟共同投资设立江西龙盛汽车有限公司" [Launch Design plans joint investment to establish Jiangxi Longsheng Automobile]. National Business Daily (in Chinese). [https://www.nbd.com.cn/articles/2022-10-10/2493831.html Source]</ref>
+<ref name="s8">"2025 LS Auto LEV01". DriveArabia. Retrieved 28 October 2026. [https://www.drivearabia.com/carprices/uae/ls-auto/ls-auto-lev01/2025/ Source]</ref>
+<ref name="s9">"LS Auto Unveils LEV 01 Electric Crossover SUV in Nepal, Priced from Rs 59.45 Lakh". Nepal Drives. 13 November 2024. [https://www.nepaldrives.com/ls-auto-unveils-lev-01-electric-crossover-suv-in-nepal-priced-from-rs-5945-lakh/ Source]</ref>
+<ref name="s10">"New Electric Vehicle Brand “LS Auto” Enters Nepal, Features and Pricing Revealed". Corporate Khabar. 14 November 2024. [https://english.corporatekhabar.com/new-electric-vehicle-brand-ls-auto-enters-nepal-features-and-pricing-revealed/ Source]</ref>
+<ref name="s11">"LS Auto Nepal". Facebook. Retrieved 28 October 2026. [https://www.facebook.com/lsautonepal Source]</ref>
+<ref name="s12">"DSP Motor | Automotive Distribution & Mobility UAE & GCC". DSP Motor. Retrieved 28 October 2026. [https://www.dsp-motor.com/ Source]</ref>
+<ref name="s13">"预售10.38万起 羿驰05S正式下线并开启预售" [Yichi 05S rolls off the line and opens presales from ¥103,800]. Autohome (in Chinese). 23 September 2025. [https://www.autohome.com.cn/news/202509/1309229.html Source]</ref>
+<ref name="s14">"Ewind". Jiangxi Jiangling Group Electric Vehicle Co., Ltd. Retrieved 29 October 2026. [https://en.jmev.com/detail/ewind/ Source]</ref>
+<ref name="s15">景德镇合盛产业投资发展有限公司公司债券中期报告（2026年） [Jingdezhen Hesheng Industrial Investment Development Co., Ltd. corporate bond interim report 2026] (PDF) (in Chinese). Shanghai Stock Exchange. August 2026. [https://static.sse.com.cn/disclosure/bond/announcement/corporate/c/new/2026-08-29/271211_20260829_KPCR.pdf Source]</ref>
+<ref name="s16">龙创设计：2026年半年度报告 [Launch Design: 2026 semi-annual report] (PDF) (in Chinese). Shanghai Launch Automotive Technology Co., Ltd. 27 August 2026. [https://pdf.dfcfw.com/pdf/H2_AN202608271828543574_1.pdf Source]</ref>
+<ref name="s17">"LS Auto UAE | LEV01 Electric SUV". LS Auto UAE. Retrieved 29 October 2026. [https://www.lsautouae.com/ Source]</ref>
+<ref name="s18">"LS Auto UAE LEV01 All-Electric SUV Brochure" (PDF) (in English and Arabic). LS Auto UAE. Retrieved 29 October 2026. [https://www.lsautouae.com/s/LS-Auto-UAE-LEV01-All-Electric-SUV-Brochure-EN-AR.pdf Source]</ref>
+<ref name="s19">Société Nationale de Certification et d'Homologation (SNCH). EU Whole Vehicle Type Approval, No. e13*2018/858*01017*00, LS8B20, LEV01, 19 May 2026.</ref>
+<ref name="s20">LS Auto LEV01 – ECAS Certificate of Conformity. Ministry of Industry and Advanced Technology. 29 January 2026 (PDF). [https://www.lsautouae.com/s/ls-auto-lev01-ecas-certificate-2026pdf.pdf Source]</ref>
+<ref name="s21">DSP Motor. “DSP Motor named exclusive distributor of LS AUTO in the UAE”. 10 November 2026. Press release via EV World. https://www.evworld.ae/zh/exhibitors-2026/ls-auto</ref>
+<ref name="s22">DSP Motor. “LS AUTO LEV01: the all-electric SUV built for UAE roads, from AED 109,900 at EV World 2026”. 10 November 2026. Press release via EV World. https://www.evworld.ae/zh/exhibitors-2026/ls-auto</ref>
+<ref name="s23">Dokoupil, Michal (30 July 2025). “EV nejsou vhodné do hor? V Nepálu mají jiný názor, spalováky už téměř nekupují”. Auto.cz (in Czech). https://www.auto.cz/ev-nejsou-vhodne-do-hor-v-nepalu-maji-jiny-nazor-spalovaky-uz-temer-nekupuji-157664</ref>
+}}
+
+== External links ==
+
+* [http://www.lsauto.top/ Official website (Chinese, English)]
+* [https://www.lsautouae.com/ LS Auto UAE (UAE)]
+* [https://www.dsp-motor.com/ DSP Motor (UAE distributor)]
+* [https://www.facebook.com/lsautonepal LS Auto Nepal (Nepal)]

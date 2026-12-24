@@ -1,0 +1,19 @@
+{{AfC submission|d|nn|u=Banevstefan|ns=118|decliner=Kisseran|declinets=20261018225642|reason2=ns|ts=20261018225159}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiThe original definition was taken from GoE publication <https://philpapers.org/rec/BUYGGI> and reformulated to be more comprehensible, the original text: "Remark 4.1 (Cogitopic Principle). At the level of UP, every finitely describable structure remains available, including arbitrary structures and noise. The fact of experience registration imposes nonoptional conditions on any representation of that registration: its registered distinctions and supplied continuations must be preserved. A description that collapses those distinctions remains available, but cannot represent that same registration. This is an analogue of the Anthropic Principle directed at the registering Observer itself—the Cogitopic Principle. Its conditioning is structural: no choosing agent or external filtering process is required. The registration factorization Prop.4.1
+expresses the necessary compatibility conditions; the finite resource realization Thm.7.1 constructs
+their realization within the operational admissibility architecture. Implementation freedom preserves the addressed identity, registered distinctions and supplied continuations exactly; in the finite realization, alternative injective presentations are isomorphic on the encoded record."</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Banevstefan|Banevstefan]] ([[User talk:Banevstefan|talk]]) 22:51, 18 October 2026 (UTC)}}
+
+----
+
+{{Short description|Cogitopic Principle}}
+{{Draft topics|stem}}
+{{AfC topic|stem}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+The '''“Cogitopic Principle”''' is a formal logical constraint expressing the necessary structural conditions for faithfully representing a cogito-capable Observer. Its starting premise is the assertion that '''“at least one experience occurs”'''. Experience is treated as a primitive predicate on Observer states: it holds for at least one state, but not for every state, and no further defining criterion is required for this formulation. With no assumed “prohibitor,” all finitely describable structures -including descriptions of noise- remain available without privileged status. A description represents a given cogito-registration only where its registered distinctions and specified continuation relations are in place. A description lacking that structure remains available but is cogito-incapable with respect to that registration. The principle is an analogue of the ''“Anthropic Principle”'' directed at the registering Observer. Its conditioning consists entirely in structural compatibility: no agent chooses descriptions, and no external process filters or removes them. Its formal content concerns the presence or absence of the structure identifying a registration, without requiring a philosophical interpretation of consciousness, an ontology of the Observer or an account of its physical constitution.
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

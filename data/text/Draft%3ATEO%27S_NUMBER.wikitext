@@ -1,0 +1,44 @@
+{{AfC submission|d|n|u=Teo' number|ns=118|decliner=Kisseran|declinets=20261108132331|reason2=j|reject=yes|ts=20261108132057}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I asked it to clean it up to make it more clear and to correct my grammar</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Teo&#39; number|Teo&#39; number]] ([[User talk:Teo&#39; number|talk]]) 13:20, 8 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Teo&#39; number|Teo&#39; number]] ([[User talk:Teo&#39; number|talk]]) 13:01, 8 November 2026 (UTC)}}
+
+----
+
+{{Short description|A number i made by using Rayo's number,Knuth's up-arrow and tetration }}
+{{Draft topics|computing}}
+{{AfC topic|stem}}
+
+<!-- Teo's Number
+Teo's Number (symbol: (T)) is a proposed extremely large finite integer constructed using ideas from large-number mathematics, including the TREE function, Knuth's up-arrow notation, and Rayo's number.
+The number was conceived by Teo in November 2026 as an attempt to construct an extraordinarily large number by repeatedly combining mathematical operations.
+Background
+Teo's Number was inspired by several famous large numbers and mathematical constructions, including:
+Graham's number
+TREE(3)
+Rayo's number
+Knuth's up-arrow notation
+Tetration and higher hyperoperations
+These mathematical concepts allow numbers to be described using compact notation even when their decimal expansions are far too large to write down.
+Mathematical construction
+The proposed construction uses Rayo's number as an initial input.
+It combines the TREE function with Knuth's up-arrow notation. The intention is to use the resulting number as an input for further operations, including repeated exponentiation and tetration.
+The exact recursive definition of Teo's Number remains to be formalized.
+Properties
+Teo's Number is intended to represent a finite integer rather than infinity.
+Its proposed construction illustrates how mathematical functions can be repeatedly applied to generate extremely large numbers.
+Like other finite integers, it would have a definite value even if its decimal expansion could never practically be written out.
+History
+The concept was developed in a conversation in November 2026. The name Teo's Number was chosen by its creator.
+See also
+Graham's number
+TREE function
+Rayo's number
+Knuth's up-arrow notation
+Large numbers
+Hyperoperation -->
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}This number is not currently a recognized number and for not to be used to teach

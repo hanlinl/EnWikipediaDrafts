@@ -1,0 +1,41 @@
+{{AfC submission|d|corp|u=Lilypad4|ns=118|decliner=S0091|declinets=20260930212746|reason2=ai|ts=20260930193253}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In addition to the above, the Washington Post article, which is the only source that comes close to meeting the above guideline, is weak because it relies mostly on what those involved say.  [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 21:27, 30 September 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used Claude (Anthropic) to research sources and draft an initial version of the article. The text went through several rounds of edits and revisions by the submitting editor before publication, and all facts were independently verified against the cited sources. No transcript available.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Lilypad4|Lilypad4]] ([[User talk:Lilypad4|talk]]) 19:32, 30 September 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Lilypad4|Lilypad4]] ([[User talk:Lilypad4|talk]]) 19:08, 30 September 2026 (UTC)}}
+
+----
+
+{{Short description|Contractor CRM and sales software company}}
+{{Draft topics|internet-culture|software|north-america|business-and-economics|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+'''Leap''' is an American software company based in [[Columbia, Maryland]], that provides customer relationship management (CRM) and in-home sales software for home improvement contractors, including roofing and remodeling businesses.<ref name="forbes" /> The company was founded in 2016 by Patrick Fingles, Tom Bury, and Steve Stencil.<ref name="wapo" />
+
+== History ==
+Leap originated as an internal sales tool, initially called EstiMate, built by Steve Stencil, a sales representative at [[Nu Look Home Design]], a home improvement contracting company co-founded by Patrick Fingles and Tom Bury in 2003.<ref name="wapo" /> The tool was adopted company-wide at Nu Look before being established as a standalone company in July 2016.<ref name="wapo" /> By October 2017, Leap had 1,000 users and reached $1 million in revenue a few months later.<ref name="wapo" />
+
+Leap received a majority growth investment in December 2021 from [[Nexa Equity]], a San Francisco-based private equity firm, in the company's first outside funding round.<ref name="technically2021" /><ref name="wapo" /> All three co-founders retained ownership stakes and control of the business. At the time of the investment, Leap served more than 700 home contracting businesses.<ref name="technically2021" />
+
+In March 2022, Leap acquired JobProgress, a customer relationship management and workflow software company based in Middlesex, New Jersey, which expanded the combined platform to serve more than 2,400 home contracting businesses in North America.<ref name="njbiz" /><ref name="roofingcontractor" />
+
+== Products ==
+Leap's platform consists of two primary products: Leap CRM, which manages job scheduling, workflow, and production for contracting businesses, and Leap SalesPro, an in-home sales tool used by sales representatives to build estimates and capture signed contracts during customer visits.<ref name="forbes" /><ref name="leapsite" />
+
+== Recognition ==
+Forbes Advisor ranked Leap among its recommended construction management software products, citing the platform's combination of financial management, lead generation, and customer relationship management tools.<ref name="forbes" />
+
+== References ==
+{{reflist|refs=<ref name="wapo">{{cite news |last=|title=Value added: Leap |work=The Washington Post |url=https://www.washingtonpost.com/business/economy/value-added-leap/2021/04/15/925e68ac-98d3-11eb-b28d-bfa7bb5cb2a5_story.html |date=2021-04-15 |access-date=2026-08-26}}</ref>
+<ref name="forbes">{{cite web |title=Leap Review: Features, Pros & Cons |work=Forbes Advisor |url=https://www.forbes.com/advisor/business/software/leap-review/ |access-date=2026-08-26}}</ref>
+<ref name="technically2021">{{cite web |title=Why Columbia-based Leap sought a majority investment from Nexa Equity |work=Technical.ly |url=https://technical.ly/startups/leap-majority-investment/ |date=2021-12-20 |access-date=2026-08-26}}</ref>
+<ref name="njbiz">{{cite web |title=Home contractor software company acquires JobProgress |work=NJBIZ |url=https://njbiz.com/home-contractor-software-company-acquires-jobprogress/ |date=2022-03-10 |access-date=2026-08-26}}</ref>
+<ref name="roofingcontractor">{{cite web |title=Leap Acquires JobProgress, Expanding Platform Offering to Meet Customer Needs |work=Roofing Contractor |url=https://www.roofingcontractor.com/articles/96777-leap-acquires-jobprogress-expanding-platform-offering-to-meet-customer-needs |date=2022-03-10 |access-date=2026-08-26}}</ref>
+<ref name="leapsite">{{cite web |title=Leap CRM and Leap SalesPro |work=Leap |url=https://leaptodigital.com/ |access-date=2026-08-26}}</ref>}}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

@@ -1,0 +1,108 @@
+{{AfC submission|d|ai|u=Patrius Kerr|ns=118|decliner=Axolitl|declinets=20261202233933|ts=20261010013948}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used an AI assistant to help format the structural layout and check grammar for the draft text.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Patrius Kerr|Patrius Kerr]] ([[User talk:Patrius Kerr|talk]]) 01:39, 10 October 2026 (UTC)}}
+
+----
+{{Short description|Instructional Design Theorist}}
+{{Draft topics|stem}}
+{{AfC topic|bdp}}
+
+{{Infobox person
+| name               = Walter Dick
+| image              = Walter Dick (Educational Theorist).png
+| caption            = Dr. Walter Dick, Professor Emeritus at Florida State University
+| occupation         = Educational Psychologist, Professor, Author
+| employer           = Florida State University
+| known_for          = The Dick and Carey Systems Approach Model, Systematic Instructional Design
+| alma_mater         = Princeton University (BA), Penn State University (PhD)
+}}
+'''Walter Dick''' is an American educational psychologist, researcher, and Professor Emeritus of Instructional Systems at [[Florida State University]]. He is widely recognized as a foundational figure in the development of modern [[Instructional Systems Design]] (ISD). In collaboration with co-author Lou Carey, Dick fundamentally transformed educational and corporate training methodologies through the development of the '''''Dick and Carey Systems Approach Model''''' <ref>{{Cite web |last=Industry |first=eLearning |last2=Pappas |first2=Christopher |date=2024-02-28 |title=An In-Depth Analysis Of The Dick And Carey Model |url=https://elearningindustry.com/an-in-depth-analysis-of-the-dick-and-carey-model |access-date=2026-10-09 |website=eLearning Industry |language=en-US}}</ref>. Introduced in 1978 via their influential textbook, ''The '''Systematic Design of Instruction'''''<nowiki/>''',''' this model redirected instructional planning from compartmentalized lesson design toward a comprehensive, evidence-based framework. His theoretical contributions have achieved extensive implementation across international educational institutions, military training programs, governmental agencies, and organizational development initiatives.
+
+== Personal Life and Biography ==
+[[File:Walter Dick (Educational Theorist).png|thumb|Historical Portrait of Dr. Walter Dick, FSU Professor Engineering a Systems Approach]]
+Walter Dick demonstrated a foundational passion for understanding how human behavior intersects with organized processes.<ref>Dick, W., Carey, L., & Carey, J. O. (2021). ''The systematic design of instruction'' (9th ed.). Pearson.</ref> Following his undergraduate studies, he committed himself to scholarly investigation and the advancement of teaching methodologies in higher education. His career was predominantly based in Florida, where he fostered close collaborations with graduate students and guided numerous researchers who subsequently assumed leadership positions in instructional technology departments nationwide.<ref>Driscoll, M. P., & Dick, W. (1999). New research paradigms in instructional technology: An inquiry. ''Educational Technology Research and Development'', 47(2), 7–18. https://doi.org</ref> Even in retirement, Dick continues to serve as a sought-after consultant and maintains his standing as a respected pioneer within the international instructional systems community.<ref>Dick, W. (1996). The Dick and Carey model: Will it survive the decade? ''Educational Technology Research and Development'', 44(3), 55–63. https://doi.org</ref>
+
+== Education and Academic Career ==
+Walter Dick demonstrated a foundational passion for understanding how [[human behavior]] intersects with organized processes.<ref>Dick, W., Carey, L., & Carey, J. O. (2021). ''The systematic design of instruction'' (9th ed.). Pearson.</ref> Following his undergraduate studies, he committed himself to scholarly investigation and the advancement of teaching methodologies in [[higher education]]. His career was predominantly based in [[Florida]], where he fostered close collaborations with graduate students and guided numerous researchers who subsequently assumed leadership positions in [[Educational technology|instructional technology]] departments nationwide.<ref>Driscoll, M. P., & Dick, W. (1999). New research paradigms in instructional technology: An inquiry. ''Educational Technology Research and Development'', 47(2), 7–18. https://doi.org</ref> Even in retirement, Dick continues to serve as a sought-after consultant and maintains his standing as a respected pioneer within the international [[instructional systems]] community.<ref>Dick, W. (1996). The Dick and Carey model: Will it survive the decade? ''Educational Technology Research and Development'', 44(3), 55–63. https://doi.org</ref>
+
+Walter Dick initiated his academic career by completing his bachelor's degree at [[Princeton University]]. To deepen his knowledge of the empirical foundations of human learning processes, he pursued doctoral studies at [[Pennsylvania State University|Penn State University]], where he obtained his Doctor of Philosophy (PhD) in [[Educational Psychology]].<ref>Dick, W., Carey, L., & Carey, J. O. (2021). ''The systematic design of instruction'' (9th ed.). Pearson.</ref>
+
+Upon completing his doctorate, Dick joined the faculty at [[Florida State University]] (FSU), where he established himself as a distinguished Professor of Instructional Systems.<ref>Driscoll, M. P., & Dick, W. (1999). New research paradigms in instructional technology: An inquiry. ''Educational Technology Research and Development'', 47(2), 7–18. https://doi.org</ref> FSU was recognized as a leading institution for [[behavioral science]] research and military instructional development during this period, providing Dick with opportunities to collaborate with prominent scholars including [[Robert M. Gagné|Robert Gagné]].<ref>Dick, W., & Morgan, R. M. (1977). Planning and management of instructional development projects. ''Educational Technology'', 17(10), 49–54.</ref> Drawing inspiration from Gagné's influential 1965 publication, ''The Conditions of Learning'', Dick synthesized [[Behaviorism|behavioral psychology]] with [[Systems theory|general systems theory]] to develop an innovative framework for [[instructional design]]. It was during his time at FSU that Dick encountered Lou Carey, an exceptional graduate student who would become his enduring research partner and co-author throughout his career.<ref>Dick, W. (1996). The Dick and Carey model: Will it survive the decade? ''Educational Technology Research and Development'', 44(3), 55–63. https://doi.org</ref>
+
+== Research and Core Frameworks ==
+Walter Dick's research fundamentally emphasizes that [[instructional design]] should be understood as a comprehensive, integrated system rather than a collection of isolated components.<ref>Dick, W., Carey, L., & Carey, J. O. (2021). ''The systematic design of instruction'' (9th ed.). Pearson.</ref> This scholarly work emerged from his practical involvement with Skinnerian programmed instruction methodologies and stimulus-response theoretical frameworks throughout the mid-to-late twentieth century.<ref>Driscoll, M. P., & Dick, W. (1999). New research paradigms in instructional technology: An inquiry. ''Educational Technology Research and Development'', 47(2), 7–18. https://doi.org</ref>
+
+=== The Systems Approach Model (The Dick and Carey Model) ===
+Dick's primary research contribution conceptualizes the instructor, learners, materials, delivery systems, and performance settings as interdependent elements that function collaboratively to produce quantifiable learning outcomes.<ref>Dick, W. (1996). The Dick and Carey model: Will it survive the decade? ''Educational Technology Research and Development'', 44(3), 55–63. https://doi.org</ref> Rather than depending on instructor-centered judgment, Dick's research established a systematic, 10-phase reductionist methodology:
+
+* '''Identify Instructional Goals:''' The system begins by executing a thorough front-end needs assessment to determine exactly what the learner is expected to be able to do at the conclusion of the instruction, isolating real performance gaps from superficial organizational desires.<ref>Dick, W., Carey, L., & Carey, J. O. (2021). ''The systematic design of instruction'' (9th ed.). Pearson.</ref> This phase establishes the clear benchmark against which all subsequent steps are aligned.
+* '''Conduct Instructional Analysis:''' This step requires the identification of specific sub-skills, procedural operations, and prerequisite cognitive tasks necessary for a learner to successfully achieve the overarching instructional goals. Complex processes are broken down into discrete, learnable component steps.
+* '''Analyze Learners and Contexts:''' Designers perform an empirical review of the target audience's entry behaviors, prior knowledge, motivation levels, and specific socio-demographics, while simultaneously analyzing the physical context where the learning will take place and where the skills will ultimately be deployed in the real world.
+* '''Write Performance Objectives:''' Translating the instructional analysis into highly specific, unambiguous behavioral objectives. Each objective must detail the precise behavior to be demonstrated, the exact conditions under which the behavior will be executed, and the strict criteria for successful mastery.<ref>Dick, W., Carey, L., & Carey, J. O. (2021). ''The systematic design of instruction'' (9th ed.). Pearson.</ref>
+* '''Develop Assessment Instruments:''' Creating criterion-referenced tests, rubrics, and performance evaluations directly mapped to the written objectives, ensuring that student success is evaluated objectively against a pre-established standard rather than a comparative bell curve.
+* '''Develop Instructional Strategy:''' Designing a comprehensive blueprint for the instructional delivery, which outlines pre-instructional activities to motivate students, targeted content presentations, active student participation opportunities, and specific feedback.
+* '''Develop and Select Instructional Materials:''' The actual engineering, printing, or digital curation of the instructional modules, which may include text modules, multimedia assets, interactive software, or instructor guides, completely guided by the established strategy.
+* '''Design and Conduct Formative Evaluation:''' One of Dick's most critical research contributions; this phase requires running empirical pilot tests of the newly created instruction using small sample groups (one-to-one trials, small group evaluations, and field trials) to collect descriptive qualitative and quantitative data regarding where the instruction fails or confuses students.<ref>Dick, W. (1996). The Dick and Carey model: Will it survive the decade? ''Educational Technology Research and Development'', 44(3), 55–63. https://doi.org</ref>
+* '''Revise Instruction:''' Using empirical data collected during the formative evaluation loops to isolate structural flaws in the materials, clarify ambiguous objectives, realign misaligned assessments, and continuously refine the entire system based on actual user testing data.
+* '''Design and Conduct Summative Evaluation:''' The final overarching assessment, typically conducted by an independent external evaluator, designed to measure absolute long-term efficacy, cost-effectiveness, and real-world value of the instructional system after it has been fully implemented across an organization.<ref>Dick, W., & Morgan, R. M. (1977). Planning and management of instructional development projects. ''Educational Technology'', 17(10), 49–54.</ref>
+
+Dick's investigation demonstrated that conceptualizing these procedures as an iterative, cyclical framework rather than a fixed sequential protocol enabled instructional designers to systematically address discontinuities between pedagogical design and practical application of acquired knowledge, thereby producing instruction that possessed both empirical validity and substantial scalability.
+
+==== Systems Model Layout ====
+Below is the structural framework of the Systems Approach Model:<pre style="overflow: auto; background-color: #f8f9fa; border: 1px solid #a2a9b1; padding: 10px;">
+[1. Identify Instructional Goals] 
+               │
+               ▼
+[2. Conduct Instructional Analysis] ───> [3. Analyze Learners and Contexts]
+               │                                       │
+               └───────────────────┬───────────────────┘
+                                   ▼
+                     [4. Write Performance Objectives]
+                                   │
+                                   ▼
+                    [5. Develop Assessment Instruments]
+                                   │
+                                   ▼
+                     [6. Develop Instructional Strategy]
+                                   │
+                                   ▼
+                 [7. Develop & Select Instructional Materials]
+                                   │
+                                   ▼
+               [8. Design & Conduct Formative Evaluation] <──┐
+                                   │                         │
+                                   ▼                         │ (Iterative
+                         [9. Revise Instruction] ────────────┘  Feedback Loop)
+                                   │
+                                   ▼
+                [10. Design & Conduct Summative Evaluation]
+</pre>'''Figure 1:''' ''The Dick and Carey Systems Approach Model (Systems Approach Architecture).'' A linear flowchart detailing the ten iterative stages of Instructional Systems Design as established by Walter Dick and Lou Carey. The process progresses downward from goal identification through to continuous development and evaluation. A critical feedback looping arrow stems horizontally out from Box 9 (Revise Instruction) back up into Box 8 (Formative Evaluation), signaling that systemic data continuously updates prior instructional materials before a final, external Box 10 (Summative Evaluation) measures absolute project efficacy.
+
+=== Critical Reception and Theoretical Debates ===
+Throughout the latter portion of the 1980s and the 1990s, the ascendancy of constructivism engendered considerable scholarly discourse within the field of educational psychology. Scholars advocating constructivist perspectives challenged the Dick and Carey model, citing its prescriptive, sequential structure and its dependence on behavioral psychological principles. Proponents of its critique contended that reductionist frameworks conceptualize learners as inert consumers of predetermined instructional content, thereby neglecting the multifaceted nature of authentic, ambiguous problem-solving context.
+
+Dick substantiated the systems approach by emphasizing its inherent adaptability and incorporation of empirical validation mechanisms. He underscored that the formative assessment and instructional modification phases preclude the model from becoming static or inflexible. He maintained that systems-based methodologies demonstrate robust scalability across organizational, military, and technology-mediated distance learning contexts wherein standardized measurement protocols and consistent human performance outcomes constitute essential requirements. As contemporary instructional design incorporated agile methodologies and iterative prototyping approaches, Dick's ten-step framework retained its status as a seminal theoretical foundation. It persists in functioning as the principal reference standard against which modern, cyclical design approaches are evaluated and compared.
+
+== Major Publications ==
+Throughout his distinguished academic tenure, Walter Dick produced seminal works that have become essential references in instructional design curricula at universities worldwide. His most significant contributions encompass:
+
+* '''''The Systematic Design of Instruction (with''''' ''Lou Carey and James O. Carey)''
+
+First published in 1978, this seminal textbook is considered to be a definitive cornerstone of the Instructional Systems Design discipline. Now in its '''9th edition (2021)''', the text tracks the evolution of the field from its behavioral origins to contemporary digital learning transfer and workplace performance analytics.
+
+* '''''The Planning and Management of Instructional Development Projects''''' '''(with''' Robert Morgan)
+
+This highly practical and influential text explicitly bridged the gap between K-12 public school curriculum development paradigms and the more rigid, systematic instructional design methodologies typically reserved for military and corporate training environments, demonstrating that systematic design could dramatically improve classroom learning outcomes.
+
+* '''''Formative Evaluation in Instructional Design (Research papers spanning 1970-1990)'''''
+
+Dick published a series of highly cited empirical research studies validating the scientific necessity of formative evaluation, proving statistically that iterative revisions based on learner performance data consistently yielded superior retention and transfer compared to non-revised instructional sequences.
+
+== Historical Legacy and Impact on Educational Technology ==
+The institutional professionalization of instructional design remains fundamentally connected to Walter Dick's scholarly contributions. During the period preceding the systematic adoption of systems-based methodologies, the field of instructional design operated without standardized structural frameworks, frequently resulting in instructional materials susceptible to regional pedagogical preferences and organizational inconsistency. Dick's scholarly investigations established a standardized framework for educational practitioners, enabling geographically dispersed instructional teams to engage in coordinated development of comprehensive educational initiatives across distributed settings.<ref>Dick, W., Carey, L., & Carey, J. O. (2021). ''The systematic design of instruction'' (9th ed.). Pearson.</ref> His analytical design methodology functioned as the foundational framework for educational technology systems, initial internet-enabled [[Distance education|distance learning]] environments, and structured military training protocols throughout the latter twentieth and early twenty-first centuries.
+
+Through the implementation of rigorous correspondence among learning outcomes, assessment instruments, and systematic evaluation procedures, Dick established empirical credibility within the learning technology domain.<ref>Driscoll, M. P., & Dick, W. (1999). New research paradigms in instructional technology: An inquiry. ''Educational Technology Research and Development'', 47(2), 7–18. https://doi.org</ref> Contemporary instructional systems professionals continue to recognize his successive textbook editions as a definitive reference point, confirming that his systematic methodologies remain central to modern organizational [[microlearning]] initiatives, personalized digital learning systems, and standardized training infrastructure assessment frameworks across global contexts.<ref>Dick, W. (1996). The Dick and Carey model: Will it survive the decade? ''Educational Technology Research and Development'', 44(3), 55–63. https://doi.org</ref>
+
+== References ==
+{{Reflist}}
+<references />

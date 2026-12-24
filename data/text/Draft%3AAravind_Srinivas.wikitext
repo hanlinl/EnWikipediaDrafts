@@ -1,0 +1,48 @@
+{{Short description|Indian AI researcher and entrepreneur}}
+{{Draft topics|biography|computing|technology}}
+{{AfC topic|blp}}
+{{AfC submission|||ts=20261120074252|u=Toometa|ns=118}}
+{{AfC submission|d|ai|u=Toometa|ns=118|decliner=Sulfurboy|declinets=20261105015244|ts=20261104203249}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=I've substantially shortened the draft and rewritten the prose wherever reasonably possible ([[Special:Diff/1385009964/1386453441|diff]]), following the discussions at [[Wikipedia:AI_noticeboard/Toometa#Aravind_Srinivas]]. I've also gone through the text three times to check it against the sources and relevant policies. I believe I've made every reasonable effort to address the concerns raised, so I'm resubmitting it for review. [[User:Toometa|Toometa]] ([[User talk:Toometa|talk]]) 07:42, 20 November 2026 (UTC)}}
+
+{{AfC comment|1=This will require [[WP:TNT]] not a partial re-write. [[User:Theroadislong|Theroadislong]] ([[User talk:Theroadislong|talk]]) 13:34, 18 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT as an assistant to get a second opinion throughout the article creation process, including basic copyediting. I personally selected and read all sources in full. I wrote all the prose myself. I manually checked every statement against the original sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Toometa|Toometa]] ([[User talk:Toometa|talk]]) 20:32, 4 November 2026 (UTC)}}
+
+{{AfC comment|1=To make the review easier, here are the three sources I consider most relevant to establishing the subject's notability: [https://www.theinformation.com/articles/legal-threats-google-competition-loom-over-perplexitys-newbie-ceo The Information], [https://www.lepoint.fr/sciences-nature/aravind-srinivas-l-homme-qui-defie-google-18-04-2024-2558022_1924.php Le Point] (French), and [https://www.wired.com/story/founder-perplexity-ai-sundar-pichai-competing-to-reinvent-search Wired]. I can provide copies of the paywalled articles if needed. [[User:Toometa|Toometa]] ([[User talk:Toometa|talk]]) 20:27, 4 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Toometa|Toometa]] ([[User talk:Toometa|talk]]) 20:22, 4 November 2026 (UTC)}}
+
+----
+
+{{AI-generated|date=November 2026|reason=[[Wikipedia:AI noticeboard/Toometa]]}}
+
+
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox person
+| name        = Aravind Srinivas
+| birth_place = [[Chennai]], India
+| education   = [[Indian Institute of Technology Madras]] (bachelor's and master's degrees in electrical engineering)<br />
+[[University of California, Berkeley]] (PhD in computer science)
+| occupation  = AI researcher, entrepreneur
+| known_for   = Co-founding [[Perplexity AI]]
+| title       = CEO of Perplexity AI
+}}
+'''Aravind Srinivas''' is an AI researcher and entrepreneur who co-founded [[Perplexity AI]] in 2022 and serves as its CEO.
+
+== Early life and education ==
+Aravind Srinivas was born in [[Chennai]], India,<ref name="McLaughlin1">{{Cite web |last=McLaughlin |first=Kevin |date=2024-10-25 |title=Legal Threats, Google Competition Loom Over Perplexity’s ‘Newbie CEO’ |url=https://www.theinformation.com/articles/legal-threats-google-competition-loom-over-perplexitys-newbie-ceo |url-access=subscription |access-date=2026-10-23 |website=[[The Information]] |language=en}}</ref> where he grew up.<ref name="Goode1">{{Cite news |last=Goode |first=Lauren |date=2024-03-21 |title=Perplexity's Founder Was Inspired by Sundar Pichai. Now They’re Competing to Reinvent Search |url=https://www.wired.com/story/founder-perplexity-ai-sundar-pichai-competing-to-reinvent-search/ |access-date=2026-10-23 |work=Wired |language=en-US |issn=1059-1028}}</ref> He attended the [[Indian Institute of Technology Madras]], where he studied electrical engineering after failing to gain admission to the computer science programme.<ref name="Grallet1">{{Cite news |last=Grallet |first=Guillaume |date=2024-04-18 |title=Aravind Srinivas, l'homme qui défie Google |url=https://www.lepoint.fr/sciences-nature/aravind-srinivas-l-homme-qui-defie-google-18-04-2024-2558022_1924.php |access-date=2026-10-23 |work=[[Le Point|Le Point.fr]] |language=fr}}</ref><ref name="Arbonés1">{{Cite web |last=Arbonés |first=Álvaro |date=2026-10-07 |title=Perplexity quiere ganar la batalla de la IA y su CEO, Aravind Srinivas, tiene claro cómo hacerlo |url=https://www.lavanguardia.com/neo/sociedad-neo/20261007/11648692/perplexity-quiere-ganar-batalla-ia-ceo-aravind-srinivas-claro-como-hacerlo.html |access-date=2026-10-23 |website=[[La Vanguardia]] |language=es}}</ref> During his studies, he taught himself programming and developed an interest in machine learning.<ref name="Grallet1" /><ref name="Goulard1">{{Cite news |last=Goulard |first=Hortense |date=2024-06-14 |title=IA : qui est Aravind Srinivas, l'ambitieux fondateur de Perplexity ? |url=https://www.lesechos.fr/start-up/portraits/ia-qui-est-aravind-srinivas-lambitieux-fondateur-de-perplexity-2101443 |url-access=subscription |access-date=2026-10-23 |work=[[Les Echos (France)|Les Echos]] |language=fr}}</ref> He graduated in 2017 with bachelor's and master's degrees in electrical engineering.<ref name="Arbonés1" />
+
+In 2017, Srinivas decided to pursue a PhD in computer science at the [[University of California, Berkeley]].<ref name="Arbonés1" /> His doctoral research focused on machine learning.<ref name="Arbonés1" /> He completed his doctorate in 2021.<ref name="Arbonés1" />
+
+== Career ==
+During his doctoral studies, Srinivas completed internships at OpenAI in 2018<ref name="McLaughlin1" /><ref name="Arbonés1" /> and at DeepMind in [[London]] in 2019.<ref name="Grallet1" /><ref name="Arbonés1" /> In 2020, he was a research intern at Google's headquarters in [[Mountain View, California]], where he worked on machine learning for computer vision.<ref name="McLaughlin1" /><ref name="Goode1" /> After completing his PhD, he returned to OpenAI in 2021 as a research scientist.<ref name="McLaughlin1" /><ref name="Arbonés1" />
+
+In 2022, Srinivas co-founded [[Perplexity AI]] with Denis Yarats, Johnny Ho, and Andy Konwinski.<ref name="Goode1" /><ref name="Goulard1" /> He has served as the company's CEO.<ref name="Goode1" /><ref name="Arbonés1" /><ref name="Goulard1" />
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

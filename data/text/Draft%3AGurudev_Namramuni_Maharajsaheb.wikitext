@@ -1,0 +1,196 @@
+{{AfC submission|d|e|u=Manishchandra001|ns=118|decliner=Athanelar|declinets=20261123153003|reject=yes|ts=20261123132130}} <!-- Do not remove this line! -->
+{{AfC submission|d|reason|Even if notability is established, we need the LLM translation to be reviewed first before this can be moved to mainspace. Please do not submit this again until that is done or it's likely this draft will be rejected for tendentious resubmission.|u=Manishchandra001|ns=118|decliner=Sulfurboy|declinets=20261119052216|small=yes|ts=20261119033903}} <!-- Do not remove this line! -->
+{{AfC submission|d|bio|u=Manishchandra001|ns=118|decliner=Theroadislong|declinets=20261118205356|small=yes|ts=20261118204915}} <!-- Do not remove this line! -->
+{{AfC submission|d|bio|u=~2026-60981-72|ns=118|decliner=Silvers Rayleigh|declinets=20261118191317|small=yes|ts=20261118182230}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Indeed, especially considering the first comments literally contain communication intended for the user. [[User:Athanelar|Athanelar]] ([[User talk:Athanelar|talk]]) 15:30, 23 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used google translate to translate from English Wikipedia.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Manishchandra001|Manishchandra001]] ([[User talk:Manishchandra001|talk]]) 13:21, 23 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiOpenAI ChatGPT was used to help translate selected passages from the existing Hindi Wikipedia article into English, research and assess supporting references, format citations and an infobox, and troubleshoot the draft's formatting and AfC templates.
+
+Source article:
+https://hi.wikipedia.org/w/index.php?title=नम्रमुनि_महाराज_साहेब&oldid=6649895
+
+The draft remains tagged as an LLM-assisted translation. Bilingual human review has not been documented in this drafting process, and the authorship method of the original Hindi article has not been verified.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Manishchandra001|Manishchandra001]] ([[User talk:Manishchandra001|talk]]) 03:39, 19 November 2026 (UTC)}}
+
+{{AfC comment|1=The Times of India is not a reliable source. [[User:Theroadislong|Theroadislong]] ([[User talk:Theroadislong|talk]]) 20:53, 18 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiOpenAI ChatGPT was used to help translate selected passages from the existing Hindi Wikipedia article into English, research and assess supporting references, format citations and an infobox, and troubleshoot the draft's formatting and AfC templates.
+
+Source article:
+https://hi.wikipedia.org/w/index.php?title=नम्रमुनि_महाराज_साहेब&oldid=6649895
+
+The draft remains tagged as an LLM-assisted translation. Bilingual human review has not been documented in this drafting process, and the authorship method of the original Hindi article has not been verified.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Manishchandra001|Manishchandra001]] ([[User talk:Manishchandra001|talk]]) 20:49, 18 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiOpenAI ChatGPT was used to translate selected passages from the existing Hindi Wikipedia article into English, research supporting references, and format the draft and citations in wikitext. It also suggested replacement references and further reading.
+
+Source article:
+https://hi.wikipedia.org/wiki/नम्रमुनि_महाराज_साहेब
+
+The draft is tagged as an LLM-assisted translation. Bilingual human review has not been documented in this drafting process, and the authorship method of the original Hindi article has not been verified.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-60981-72|~2026-60981-72]] ([[User talk:~2026-60981-72|talk]]) 18:22, 18 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[Special:Contributions/~2026-60981-72|~2026-60981-72]] ([[User talk:~2026-60981-72|talk]]) 18:16, 18 November 2026 (UTC)}}
+
+----
+
+{{Short description|Indian Jain spiritual teacher}}
+{{Draft topics|south-asia}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{LLM-assisted translation|lang=hi|date=November 2026}}
+
+<!-- Selected translation of the Hindi Wikipedia article
+[[:hi:नम्रमुनि महाराज साहेब]], revision 6649895:
+https://hi.wikipedia.org/w/index.php?title=नम्रमुनि_महाराज_साहेब&oldid=6649895
+See the source article's history for attribution.
+Preserve the existing AfC notices, reviewer comments and disclosures above this text.
+-->
+
+{{Use dmy dates|date=November 2026}}
+{{Use Indian English|date=November 2026}}
+
+{{Infobox person
+| name          = Namramuni Maharajsaheb
+| image         = Gurudev Namramuni Maharajsaheb.jpg
+| caption       = Namramuni Maharajsaheb
+| birth_name    = Mahavir Bhayani
+| birth_date    = {{Birth date|df=yes|1970|9|26}}<ref name="FPJ2026"/>
+| birth_place   = [[Nagpur]], [[Maharashtra]], India<ref name="Shah2015">{{cite journal
+ |last=Shah
+ |first=Komal
+ |title=Oral Tradition of Jainism Discourse in the Wake of Digital and Social Media: A Communication Study of Jain Mendicants and Lay Persons
+ |journal=Religion and Social Communication
+ |year=2015
+ |volume=13
+ |issue=2
+ |at=p. 173, note 8
+ |url=https://asianresearchcenter.org/document/download/756/religion-and-social-communication-13-no-2-2015-1735619412.pdf
+ |access-date=19 November 2026
+}}</ref>
+| occupation    = Jain spiritual teacher
+| organisation  = Parasdham (founder)<ref name="FPJ2024"/>
+| website       = {{URL|https://parasdham.org/}}
+}}
+
+'''Namramuni Maharajsaheb''' is an Indian [[Jainism|Jain]] spiritual teacher.<ref name="TOI2009">{{cite news
+ |last=Sengupta
+ |first=Ratnottama
+ |title=Think only how to lessen woes, says Jain Muni
+ |url=https://timesofindia.indiatimes.com/city/kolkata/think-only-how-to-lessen-woes-says-jain-muni/articleshow/5087854.cms
+ |work=The Times of India
+ |date=5 October 2009
+ |access-date=19 November 2026
+}}</ref><ref name="TOI2013">{{cite news
+ |title=Serve humans to set things right: Namra Muni
+ |url=https://timesofindia.indiatimes.com/city/kolkata/serve-humans-to-set-things-right-namra-muni/articleshow/18246718.cms
+ |work=The Times of India
+ |agency=TNN
+ |date=30 January 2013
+ |access-date=19 November 2026
+}}</ref> He is the founder of Parasdham, a socio-religious organisation in India involved in religious and humanitarian activities.<ref name="FPJ2024">{{cite news
+ |author=FPJ News Service
+ |title=Mumbai: Jain Social Organisation Launches Initiative To Feed Thousands Of People Daily In Ghatkopar
+ |url=https://www.freepressjournal.in/mumbai/mumbai-jain-social-organisation-launches-initiative-to-feed-thousands-of-people-daily-in-ghatkopar
+ |work=The Free Press Journal
+ |date=17 June 2024
+ |access-date=19 November 2026
+}}</ref> Parasdham's spiritual activities also extend beyond India.<ref name="Zhang2024">{{cite journal
+ |last=Zhang
+ |first=Yifan
+ |title=Navigating Religious Hybridity: Dimensions of Jain Identity and Practice in Singapore's Pluralistic Society
+ |journal=Religions
+ |date=12 December 2024
+ |volume=15
+ |issue=12
+ |at=Article 1522, sections 3.1 and 3.3
+ |doi=10.3390/rel15121522
+ |doi-access=free
+ |url=https://www.mdpi.com/2077-1444/15/12/1522
+}}</ref>
+
+== Early life ==
+
+Namramuni was born as Mahavir Bhayani on 26 September 1970 in [[Nagpur]], [[Maharashtra]].<ref name="FPJ2026">{{cite news
+ |last=Dole
+ |first=Rutunjay
+ |title=Anant Ambani Seeks Blessings Of Param Namramuni Gurudev At Ghatkopar's Parasdham {{!}} WATCH
+ |url=https://www.freepressjournal.in/lifestyle/after-maha-cm-devendra-fadnavis-anant-ambani-seeks-blessings-of-param-namramuni-gurudev-at-ghatkopars-parasdham-watch
+ |work=The Free Press Journal
+ |date=8 August 2026
+ |access-date=19 November 2026
+}}</ref><ref name="JAINAProfile">{{cite web
+ |title=Shri Namramuniji
+ |url=https://cdn.ymaws.com/www.jaina.org/resource/resmgr/051817_ETemplate/LatestNamramuni.pdf
+ |publisher=JAINA
+ |format=PDF
+ |page=1
+ |access-date=19 November 2026
+}}</ref>
+
+== Religious practice ==
+
+Namramuni is associated with the practice of the Uvasaggahar Stotra.<ref name="ParasdhamProfile">{{cite web
+ |title=Introduction to Param Namramuni Gurudev
+ |url=https://parasdham.org/param-gurudev/
+ |website=Parasdham
+ |access-date=19 November 2026
+}}</ref><ref name="FPJApril2024">{{cite news
+ |author=FPJ News Service
+ |title=Mumbai: Jain Sadhvi Speaks On Sadhana, Karma And Bhakti At Gathering Led By Spiritual Leader Namramuni Maharaj Saheb In BKC
+ |url=https://www.freepressjournal.in/mumbai/mumbai-jain-sadhvi-speaks-on-sadhana-karma-and-bhakti-at-gathering-led-by-spiritual-leader-namramuni-maharaj-saheb-in-bkc
+ |work=The Free Press Journal
+ |date=7 April 2024
+ |access-date=19 November 2026
+}}</ref>
+
+== Humanitarian activities ==
+
+Arham Yuva Seva Group is a humanitarian youth organisation inspired by Namramuni.<ref name="TOI2015">{{cite news
+ |last=Jaisinghani
+ |first=Bella
+ |title=NGO collects 1.51 lakh kg of old newspapers in a single day
+ |url=https://timesofindia.indiatimes.com/city/mumbai/ngo-collects-1-51-lakh-kg-of-old-newspapers-in-a-single-day/articleshow/46483598.cms
+ |work=The Times of India
+ |date=7 March 2015
+ |access-date=19 November 2026
+}}</ref> The group raises funds by collecting used newspapers from households. It uses the proceeds to support education, medical assistance, food distribution, animal welfare and other community services.<ref name="FPJ2024"/>
+
+According to the group, its Arham Aahar programme provides meals every week.<ref name="ArhamAahar">{{cite web
+ |title=Arham Aahar
+ |url=https://arham.org/initiatives/arham-aahar
+ |website=Arham Yuva Seva Group
+ |access-date=19 November 2026
+}}</ref> Its Roti on Wheels project distributes freshly prepared rotis to people in slum areas.<ref name="ANIRoti2020">{{cite news
+ |title=Roti on Wheels- Rajkot's innovative way to feed hot meals to the hungry
+ |url=https://www.devdiscourse.com/article/lifestyle/867157-roti-on-wheels--rajkots-innovative-way-to-feed-hot-meals-to-the-hungry
+ |work=Devdiscourse
+ |agency=ANI
+ |date=8 February 2020
+ |access-date=19 November 2026
+}}</ref>
+
+Namramuni and the group have supported an animal ambulance operated by Samast Mahajan.<ref name="Sakal2022">{{cite news
+ |title=प्राण्यांसाठी अत्याधुनिक अॅम्ब्युलन्स सेवा
+ |trans-title=Modern ambulance service for animals
+ |url=https://www.esakal.com/mumbai/todays-latest-marathi-news-76777
+ |work=Sakal
+ |language=Marathi
+ |date=28 March 2022
+ |access-date=19 November 2026
+}}</ref> The group also describes Arham Dialysis Sahay as a programme providing financial assistance for dialysis treatment.<ref name="Dialysis2026">{{cite news
+ |title=AlfAccurate Advisors and AYSG Launch 'Arham Dialysis Sahay' to Support 108 Kidney Patients
+ |url=https://theindianpractitioner.com/alfaccurate-advisors-and-aysg-launch-arham-dialysis-sahay-to-support-108-kidney-patients/
+ |work=The Indian Practitioner
+ |type=Report based on a press release
+ |date=20 February 2026
+ |access-date=19 November 2026
+}}</ref>
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [https://parasdham.org/ Official website]

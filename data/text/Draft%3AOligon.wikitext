@@ -1,0 +1,12 @@
+{{AfC submission|d|v|u=Dimitrios Anagnostis|ns=118|decliner=A.Classical-Futurist|declinets=20261208182501|reason2=nn|ts=20261208172910}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used Google Translate in order to help translate some words from my native tounge.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Dimitrios Anagnostis|Dimitrios Anagnostis]] ([[User talk:Dimitrios Anagnostis|talk]]) 17:29, 8 December 2026 (UTC)}}
+
+----
+{{Short description|Byzantine neume}}
+{{Draft topics|music}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+The oligon is a quantity [[neume]] in ecclesiastical [[Byzantine music|Byzantine Music]], which indicates an ascent of one scale step above the preceding tone, for example from NI to Pa or from Vou to Ga. Unlike Western five-staff notation, the oligon does not have a fixed pitch, rather it is relative and modal. For example if the current pitch is Ni, an oligon would move it up to Pa; if the current pitch is Ga, an oligon would move it up to Di.<ref>{{Cite book |last=Karas |first=Simon |title=Βυζαντινή Μουσική: Θεωρία και Πράξη |publisher=Σύλλογος προς Διάδοσιν της Εθνικής Μουσικής |year=1982 |location=Athens |pages=223 |language=El |trans-title=Byzantine Music: Theory and Practice}}</ref>

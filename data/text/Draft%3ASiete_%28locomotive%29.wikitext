@@ -1,0 +1,127 @@
+{{AfC submission|d|n|u=LocomotiveEditor306|ns=118|decliner=Taking Out The Trash|declinets=20261206014449|reject=yes|ts=20261206000209}} <!-- Do not remove this line! -->
+{{AfC submission|d|nn|u=LocomotiveEditor306|ns=118|decliner=Snowycats|declinets=20261205224150|small=yes|ts=20261201120416}} <!-- Do not remove this line! -->
+{{AfC submission|d|nn|u=LocomotiveEditor306|ns=118|decliner=SunDawn|declinets=20261121134213|small=yes|ts=20261120221733}} <!-- Do not remove this line! -->
+{{AfC submission|d|nn|u=LocomotiveEditor306|ns=118|decliner=Helpful Raccoon|declinets=20261121084114|small=yes|ts=20261120221733}} <!-- Do not remove this line! -->
+{{AfC submission|d|nn|u=LocomotiveEditor306|ns=118|decliner=Sulfurboy|declinets=20261120213601|small=yes|ts=20261120213139}} <!-- Do not remove this line! -->
+{{AfC submission|d|v|u=LocomotiveEditor306|ns=118|decliner=DoubleGrazing|declinets=20261120143239|reason2=nn|small=yes|ts=20261120131215}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiI used}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: I added refrences and i couldn't find any more <!--Comment automatically added by the Submission Wizard--> [[User:LocomotiveEditor306|LocomotiveEditor306]] ([[User talk:LocomotiveEditor306|talk]]) 00:02, 6 December 2026 (UTC)}}
+
+{{AfC comment|1=You have not addressed the [[WP:N|notability]] issue at all with your recent revisions. You need multiple reliable sources with in-depth discussion of Siete. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 08:41, 21 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>ref{{cite web
+|title=Fabrica train crash
+|url=https://en.wikipedia.org/wiki/Fabrica_train_crash
+|website=Wikipedia
+}}</ref>
+ref{{cite web
+}}</ref>
+ref{{cite web
+|title=0-6-6-0
+|url=https://locomotive.fandom.com/wiki/0-6-6-0
+|website=Locomotive Wiki
+}}</ref></nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:LocomotiveEditor306|LocomotiveEditor306]] ([[User talk:LocomotiveEditor306|talk]]) 21:31, 20 November 2026 (UTC)}}
+
+{{AfC comment|1=You cannot cite Wikipedia as a source on Wikipedia. Fandom is not considered a reliable source. And the only other source is not enough to establish notability per [[WP:GNG]]. [[User:DoubleGrazing|DoubleGrazing]] ([[User talk:DoubleGrazing|talk]]) 14:32, 20 November 2026 (UTC)}}
+
+----
+{{Short description|Preserved Filipino Mallet steam locomotive}}
+{{Draft topics|transportation}}
+{{AfC topic|other}}
+
+<ref name="auto">{{Cite web|url=https://www.experiencenegros.com/siete-the-legendary-iron-dinosaur-of-negros/|title=Siete: The Legendary Iron Dinosaur of Negros|first=Glady|last=Reyes|date=March 9, 2011}}</ref><ref name="auto1">{{Cite web|url=https://www.internationalsteam.co.uk/trains/negros06.htm|title=Sugar Railways on Negros, February 2007|website=www.internationalsteam.co.uk}}</ref>
+
+<ref name="auto3"/> <!--Comment automatically added by the Submission Wizard--> [[User:LocomotiveEditor306|LocomotiveEditor306]] ([[User talk:LocomotiveEditor306|talk]]) 12:04, 1 December 2026 (UTC)}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+Insular Lumber Company's '''Siete''' is an {{whyte|0-6-6-0}} [[Mallet locomotive|Mallet compound]] steam locomotive built in 1925 by [[Baldwin Locomotive Works]]<ref name="auto2">{{Cite web |first=Steve |last=Llanso |title=Insular Lumber Company Articulated Locomotives in [the] Philippines |url=https://www.steamlocomotive.com/locobase.php?country=Philippines&wheel=Articulated&railroad=ilc |website=steamlocomotive.com}}</ref><ref name="auto3">{{cite journal
+ |last=Todd
+ |first=Geoff
+ |title=The Magic Islands (Negros)
+ |journal=The Narrow Gauge
+ |issue=58
+ |date=August 1971
+ |pages=24–28
+|url=https://www.ngrs.org/downloads/TNG.1-100/tng58-aug-1971.pdf}}</ref>
+
+{{Infobox locomotive
+| name = Insular Lumber 7 ''Siete''
+| power_type = Steam
+| title_background = 000000
+| title_color = FFFFFF
+| image = SagayCityPublicPlaza.jpg
+| caption = No. 7 ''Siete'' located at the plaza of Sagay
+| builder = [[Baldwin Locomotive Works]]
+| serial_number = 58239 
+| build_date = 1925
+| whyte_type = {{whyte|0-6-6-0}}
+| uic_class = (C)C'h2g
+| gauge = 3 ft 6 in (1,067mm) [[Cape gauge]]
+| leading_diameter = 
+| driver_diameter = {{convert|44|in|mm|0|abbr=on}}
+| boiler_pressure = {{convert|280|psi|MPa|2|abbr=on}}
+| valve_gear = [[Walschaerts valve gear|Walschearts]]
+| trailing_diameter = 
+| loco_weight = {{convert|132000|lb|kg t|abbr=on}}
+| tender_weight= {{convert|54000|lb|kg t|abbr=on}}
+| total_weight = {{convert|186000|lb|kg t|abbr=on}}
+| factor_of_adhesion = 4.51
+| cylinders = Four
+| cylinder_size = {{ubl| HP cylinder: {{convert|15 × 24|in|mm|abbr=on}} LP cylinder: {{convert|23 × 24|in|mm|abbr=on}}
+}}
+| tractive_effort = {{convert|29276|lbf|kN|1|abbr=on}}
+| operator = Insular Lumber Company
+| fleet_numbers = ILCO 7
+| nicknames = {{ubl|''Siete'', ''The Devil Mallet'' {{small|by ILCO crew}}
+}}
+| retired = 1976 {{small|(reportedly abandoned after ILCO closed)}}
+| restored = 1998 {{small|(cosmetic restoration)}}
+| current_owner = Sagay Public Plaza
+| disposition = On static display
+}}
+
+
+
+
+<br >
+
+==History==
+In 1925, the [[Baldwin Locomotive Works]] built a {{whyte|0-6-6-0}} named '''Siete''' for logging work on 3 ft 6 in [[Cape gauge]] rails, fitted with Walschearts valve gear, a cabbage spark arrestor, a wood-burning firebox, {{convert|44|in|mm|0|abbr=on}} in drivers,. Shipped to the [[Pacific Ocean|Pacific]] to the Philippines, it was operated on a logging line called "Insular Lumber Company" in Barangay Fabrica in Sagay City, it was given the name ''Siete'' (Spanish for seven) and numbered 7, ''Siete'' has the highest recorded boiler pressure for a small logging locomotive at 280 psi. It is recorded pulling 32 cars. While being an exceptional performer, ''Siete'' became infamous along the railwaymen calling it 'dangerous'. Despite being built to negotiate tight bends and weird trackage, ''Siete'' was always breaking down or derailing yearly. Combined with the lumber company not thinking about safety, caused a lot of injuries and even worse, death. As workers resented the locomotive, it's ability to move heavy loads at higher speeds than the [[Shay locomotive|Shays]] meant it was used often, it wasn't just minor bumps and jumping the track that broke ''Siete's'' reputation as an assassin<ref name="auto2"/>
+
+<br />
+
+==History of ILCO==
+The Insular Lumber Company (reporting mark '''ILCO''' or '''ILC''' {{small|(for short)}}) is an American-owned lumber company established in 1904, it established it's Fabrica Plant. It mainly operated [[Shay locomotive|Shays]] from the [[Lima Locomotive Works]] when it was first established. It became the largest hardwood lumber company in the world
+
+==Closure of the Insular Lumber Fabrica Branch==
+In around 1976, Insular Lumber Company began running out of usable timber. Since ILCO was the largest hardwood sawmill in the world and with the forests cut up, every wood was gone from the sawmills, ILCO figured that closing will be a bad idea. In 1976 Insular Lumber Company closed their Fabrica area and moved somewhere, and got rid of ''Siete'', the other [[Shay locomotive|Shay]] geared locomotives and its rolling stock {{small|(''Siete'' was reported abandoned with the Shay locomotives and other rolling stock)}}. ''Siete'' was apparently went to work on a sugar mill with other logging locomotives but never used. With ''Siete'' no longer in use, talks began scrapping the locomotive, until it was bought by Edgar and Sonia Sarrosa for preservation, it was cosmetically restored and displayed at Sagay Public Plaza<ref>{{cite web
+ |title=Insular Lumber Company
+ |url=https://www.gwrarchive.org/site/sitel2pg/Philippines/lumber/insular.php
+ |website=World Railways Photograph Catalogue
+ |publisher=The Restoration & Archiving Trust
+ |access-date=21 November 2026
+}}</ref>
+
+<br >
+
+==Accidents==
+''Siete'' was going down a grade one night on a rainy day when the earth gave away, causing ''Siete'' to be swept downhill to a ravine below with the freight cars, because the locomotive is important, the company wasted no time retrieving it, removing the pieces, and dragging them up the hill where they were assembled together
+
+In September 2 1954 ''Siete'' was involved in the [[Fabrica train crash]], the fatal rail accident in the Philippines. At 4:13 in the afternoon ''Siete'' was taking a heavy lumber train down a grade with workers riding on the cars when 16 broke and ran away, the engine, train and workers all sped down the line, and derailed on a wooden trestle, smashing the trestle, 5 of the wagons fell 100 feet below on the ravine while 11 cars derailed, the chains holding the logs snapped, causing the workers to be thrown off the train, 82 people died that day<ref>{{cite news
+ |title=Newspaper coverage of September 3, 1954
+ |work=Seymour Daily Tribune
+ |date=3 September 1954
+ |url=https://newspaperarchive.com/seymour-daily-tribune-sep-03-1954-p-1/
+ |via=NewspaperArchive
+}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+
+== External links ==
+
+* {{Fandom content|sitename=locomotive|article=0-6-6-0|official sitename=Locomotive Wiki}}

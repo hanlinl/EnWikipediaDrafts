@@ -1,0 +1,62 @@
+{{AI-generated|reason=[[Special:Diff/1389903540]]|date=December 2026}}
+{{AfC submission|d|ai|u=Lakshayisboujee|ns=118|decliner=Kisseran|declinets=20261206105213|ts=20261206100217}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic), an AI assistant, to write the draft. I asked for a neutral, non-promotional article that used only facts from the company's own website (studiokalex.com) and three facts I gave it: the founding year (2025), the legal form (sole proprietorship) and the registered name (studiokalex). Claude wrote the wikitext and the citations. It left out pricing, marketing claims and concept projects. I checked every fact against its cited source before submitting. I am the founder of studiokalex and have declared my conflict of interest.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Lakshayisboujee|Lakshayisboujee]] ([[User talk:Lakshayisboujee|talk]]) 10:02, 6 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Lakshayisboujee|Lakshayisboujee]] ([[User talk:Lakshayisboujee|talk]]) 09:56, 6 December 2026 (UTC)}}
+
+----
+{{Short description|Indian web design studio}}
+{{Draft topics|internet-culture|software|business-and-economics|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox company
+| name             = Studiokalex
+| logo             =
+| former_name      = Kalex Studio
+| type             = [[Sole proprietorship]]
+| industry         = [[Web design]]
+| founded          = 2025
+| founders         = Lakshay Gupta<br />Keshav Gupta
+| hq_location      = [[Mehrauli]], [[New Delhi]]
+| hq_location_country = India
+| key_people       = Lakshay Gupta (creative director)<br />Keshav Gupta (lead developer)
+| services         = Web design and development, 3D modelling, motion graphics, brand identity
+| website          = {{URL|https://studiokalex.com}}
+}}
+
+'''Studiokalex''' (stylised as '''studiokalex''', formerly '''Kalex Studio''') is a design studio based in [[Mehrauli]], [[New Delhi]], India. Founded in 2025, it designs and develops websites, including websites with interactive [[3D computer graphics|3D]] content, and also produces 3D product renders, [[motion graphics]] and [[brand identity]] work.<ref name="llms" />
+
+== History ==
+The studio was founded in 2025 by Lakshay Gupta and Keshav Gupta. Lakshay Gupta is its creative director and Keshav Gupta leads development.<ref name="team" />
+
+The studio traded as Kalex Studio, with its website at kalex.studio, until October 2026. That month it changed its name to studiokalex and moved its website to the studiokalex.com domain. The old domain redirects to the new one.<ref name="llms" />
+
+== Services ==
+The studio builds websites with [[Next.js]] and [[React (software)|React]], and uses [[Sanity (software)|Sanity]] as a content management system.<ref name="webdesign" /> Its 3D websites use [[Three.js]] and [[WebGL]] for real-time 3D scenes and the [[GreenSock|GSAP]] animation library for scroll-driven animation. The 3D models for these sites are made in [[Blender (software)|Blender]].<ref name="3d" /> It also builds online stores on [[Shopify]].<ref name="shopify" />
+
+Outside web development, the studio makes [[Rendering (computer graphics)|CGI]] product renders and 3D models for use on the web and in [[augmented reality]],<ref name="modelling" /> motion graphics such as product films and logo animations made in [[Adobe After Effects]] and Blender,<ref name="motion" /> and brand identity work including logos, typography and brand guidelines.<ref name="brand" />
+
+The studio also sells website templates on the [[Framer (software)|Framer]] Marketplace.<ref name="framer" />
+
+== Work ==
+The studio's client projects include a website for Amty Elevate, a maker of glass home lifts in the Delhi region, built around a 3D model of a lift that moves as the visitor scrolls.<ref name="amty" /> For Designer Stock House, a multi-designer bridal and fashion store in Mehrauli, it designed the brand identity and built a Shopify store.<ref name="dsh" /> It has also built websites for Kinsart, an artist representation and art advisory firm in New York,<ref name="kinsart" /> and for SentinelX, a cybersecurity company.<ref name="sentinelx" />
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist|refs=
+<ref name="llms">{{cite web |title=studiokalex |url=https://studiokalex.com/llms.txt |website=studiokalex.com |access-date=6 December 2026}}</ref>
+<ref name="team">{{cite web |title=Team |url=https://studiokalex.com/team |website=studiokalex.com |access-date=6 December 2026}}</ref>
+<ref name="webdesign">{{cite web |title=Web Design and Development |url=https://studiokalex.com/services/web-design |website=studiokalex.com |access-date=6 December 2026}}</ref>
+<ref name="3d">{{cite web |title=3D Website Design and WebGL Development |url=https://studiokalex.com/services/3d-websites |website=studiokalex.com |access-date=6 December 2026}}</ref>
+<ref name="shopify">{{cite web |title=Shopify and Headless E-commerce Development |url=https://studiokalex.com/services/shopify-ecommerce |website=studiokalex.com |access-date=6 December 2026}}</ref>
+<ref name="modelling">{{cite web |title=3D Modelling and Product Rendering |url=https://studiokalex.com/services/3d-modelling |website=studiokalex.com |access-date=6 December 2026}}</ref>
+<ref name="motion">{{cite web |title=Motion Graphics and Motion Design |url=https://studiokalex.com/services/motion-graphics |website=studiokalex.com |access-date=6 December 2026}}</ref>
+<ref name="brand">{{cite web |title=Brand Identity Design |url=https://studiokalex.com/services/brand-identity |website=studiokalex.com |access-date=6 December 2026}}</ref>
+<ref name="framer">{{cite web |title=studiokalex |url=https://www.framer.com/@studiokalex/ |website=Framer |access-date=6 December 2026}}</ref>
+<ref name="amty">{{cite web |title=Amty Elevate |url=https://studiokalex.com/works/amty-elevate |website=studiokalex.com |access-date=6 December 2026}}</ref>
+<ref name="dsh">{{cite web |title=Designer Stock House |url=https://studiokalex.com/works/designer-stock-house |website=studiokalex.com |access-date=6 December 2026}}</ref>
+<ref name="kinsart">{{cite web |title=Kinsart |url=https://studiokalex.com/works/kinsart |website=studiokalex.com |access-date=6 December 2026}}</ref>
+<ref name="sentinelx">{{cite web |title=SentinelX |url=https://studiokalex.com/works/sentinelx |website=studiokalex.com |access-date=6 December 2026}}</ref>
+}}

@@ -1,0 +1,63 @@
+{{AfC submission|d|ai|u=JGILStar|ns=118|decliner=Kisseran|declinets=20261022174850|reason2=bio|ts=20261022165612}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I have disclosed I am paid to write this. I have written this with a neutral tone and used independent and credible citations.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:JGILStar|JGILStar]] ([[User talk:JGILStar|talk]]) 16:56, 22 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:JGILStar|JGILStar]] ([[User talk:JGILStar|talk]]) 16:53, 22 October 2026 (UTC)}}
+
+----
+
+{{Short description|Robert Bobel is an American entrepreneur.}}
+{{Draft topics|media|technology}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''Robert Bobel''' is an American technology executive and entrepreneur who is the co-founder and chief executive officer of Cayosoft, a software company that develops products for managing and recovering Microsoft identity infrastructure.<ref name="GhoseAug2024">{{cite news
+ |last=Ghose
+ |first=Carrie
+ |title=Cybersecurity entrepreneur: Columbus attack can happen anywhere (and does)
+ |work=Columbus Business First
+ |date=August 28, 2024
+ |url=https://www.bizjournals.com/columbus/news/2024/08/28/columbus-ransomware-expert-comment.html
+ |access-date=October 22, 2026
+}}</ref>
+
+==Career==
+
+Bobel previously worked at [[Quest Software]]. He and fellow Cayosoft co-founder Andrei Polevoi were among former employees of Aelita Software who remained with Quest after it acquired Aelita in 2004. Both left Quest in 2012.<ref name="GhoseMar2024">{{cite news
+ |last=Ghose
+ |first=Carrie
+ |title=As ransomware made headlines in 2023, sales tripled for Westerville data recovery firm
+ |work=Columbus Inno
+ |publisher=American City Business Journals
+ |date=March 11, 2024
+ |url=https://www.bizjournals.com/columbus/inno/stories/fundings/2024/03/11/cayosoft-expansion-series-a-funding.html
+ |access-date=October 22, 2026
+}}</ref>
+
+Bobel started Cayo Software in 2013 as businesses were beginning to migrate toward [[cloud computing]]. Polevoi joined him in 2018, when the business was reincorporated as Cayosoft.<ref name="GhoseMar2024" />
+
+In March 2024, ''Columbus Inno'' reported that Cayosoft had raised $22.5 million after five years of funding its growth through revenue. The publication identified Bobel as the company's co-founder and chief executive officer.<ref name="GhoseMar2024" /> Later that year, ''Columbus Business First'' reported that Cayosoft had continued hiring and growing following the financing.<ref name="GhoseAug2024" />
+
+==Cybersecurity commentary==
+
+Bobel has commented publicly on [[ransomware]], identity infrastructure and recovery planning. In August 2024, following a cyberattack affecting the city of [[Columbus, Ohio]], ''Columbus Business First'' interviewed Bobel about ransomware and [[Active Directory]].<ref name="GhoseAug2024" />
+
+In discussing cyberattack preparedness, Bobel said organizations should plan for how they will respond if an attack occurs. He also discussed the role of Active Directory in identity and access management and approaches to recovering identity infrastructure following an attack.<ref name="GhoseAug2024" />
+
+==References==
+
+{{reflist}}
+
+==External links==
+
+* [https://www.cayosoft.com/about/leadership-team/ Robert Bobel] at Cayosoft
+
+[[:Category:Living people]]
+[[:Category:American technology chief executives]]
+[[:Category:American technology company founders]]
+[[:Category:Businesspeople from Ohio]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

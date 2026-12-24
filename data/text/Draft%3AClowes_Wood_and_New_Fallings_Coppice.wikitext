@@ -1,0 +1,43 @@
+{{AfC submission|d|nn|u=BaldyBassist|ns=118|decliner=Bastobasto|declinets=20261015165723|ts=20261001181743}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=All your sources are non-independent: they're by the owner and manager of the land. Also you can't use AI like that; you need to write the draft from scratch [[User:Bastobasto|Bastobasto]] ([[User talk:Bastobasto|talk]]) 16:57, 15 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude to research citations and sources for the facts, and to draft the initial wikitext. I then edited it, fixed links, and checked the statements against the cited sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:BaldyBassist|BaldyBassist]] ([[User talk:BaldyBassist|talk]]) 18:17, 1 October 2026 (UTC)}}
+
+----
+
+{{Short description|Nature reserve in Warwickshire, England}}
+{{Draft topics|geographical|northern-europe}}
+{{AfC topic|geo}}
+
+{{Infobox protected area
+| name = Clowes Wood and New Fallings Coppice
+| iucn_category = IV
+| location = [[Earlswood, Warwickshire]], England
+| nearest_city = [[Solihull]]
+| coordinates = {{coord|52.3635|-1.8541|display=inline,title}}
+| area = {{convert|45|ha|acre}}
+| established = 1974 (nature reserve)
+| governing_body = [[Warwickshire Wildlife Trust]]
+| designation = [[Site of Special Scientific Interest]]
+}}
+
+'''Clowes Wood and New Fallings Coppice''' is an area of ancient woodland and a [[Site of Special Scientific Interest]] (SSSI) near [[Earlswood, Warwickshire|Earlswood]], about five miles south of [[Solihull]], England. It covers around 45 hectares and is owned and managed by [[Warwickshire Wildlife Trust]].<ref name="wwt">{{cite web |title=Clowes Wood & New Fallings Coppice |url=https://www.warwickshirewildlifetrust.org.uk/nature-reserves/clowes-wood-new-fallings-coppice |access-date=1 October 2026 |publisher=Warwickshire Wildlife Trust}}</ref> The site adjoins [[Earlswood Lakes]], forming the western boundary of Terry's Pool.
+
+== History ==
+The land has probably been wooded since the end of the last ice age, although most of its trees were felled in the early 20th century.<ref name="wwt" /> In 1974 it became the first nature reserve owned by the Warwickshire Wildlife Trust (then the Warwickshire Nature Conservation Trust), purchased for £100,000 following a public appeal supported by Christopher Cadbury and an anonymous donor.<ref name="wwt" /><ref>{{cite web |title=History |url=https://www.warwickshirewildlifetrust.org.uk/history |access-date=1 October 2026 |publisher=Warwickshire Wildlife Trust}}</ref>
+
+== Ecology ==
+The [[North Warwickshire Line|Birmingham to Stratford railway]] divides the site. It consists mainly of broad-leaved woodland on acidic soils, together with streams, a pond, wet meadow and a remnant of heathland.<ref name="wwt" /><ref name="wt">{{cite web |title=Clowes Wood and New Fallings Coppice SSSI |url=https://www.woodlandtrust.org.uk/visiting-woods/woods/clowes-wood-and-new-fallings-coppice-sssi/ |access-date=1 October 2026 |publisher=Woodland Trust}}</ref> Plants include [[Hyacinthoides non-scripta|bluebell]], [[lily of the valley]], [[Melampyrum|cow-wheat]] and [[Vaccinium myrtillus|bilberry]].<ref name="wt" />
+
+Around fifty bird species breed in the wood, among them [[Eurasian woodcock|woodcock]], [[Eurasian jay|jay]], [[Eurasian nuthatch|nuthatch]], [[treecreeper]] and all three British species of [[woodpecker]].<ref name="wwt" /> [[European badger|Badgers]] live on the site, and [[red fox]], [[Reeves's muntjac|muntjac]] and [[European hare|brown hare]] are regular visitors.<ref name="wwt" />
+
+== Access ==
+The reserve is open to the public, with a small car park on Wood Lane, Earlswood.<ref name="wt" />
+
+== References ==
+{{reflist}}
+
+== External links ==
+
+* [https://designatedsites.naturalengland.org.uk/SiteDetail.aspx?SiteCode=S1001494 Natural England SSSI details]

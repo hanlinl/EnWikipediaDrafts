@@ -1,0 +1,127 @@
+{{Undisclosed paid|date=November 2026}}
+{{AfC submission|d|corp|u=EppKaasik|ns=118|decliner=JavaHurricane|declinets=20261119121452|reason2=ai|ts=20261119120501}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=EppKaasik|ns=118|decliner=ChrysGalley|declinets=20261119113209|reason2=corp|small=yes|ts=20261119110852}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Please do not remove the decline messages from the draft. ''[[User:JavaHurricane| <span style = "color:green">Java</span>]][[User talk:JavaHurricane|<span style = "color:red">Hurricane</span>]]'' 12:14, 19 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used AI to translate from Estonian.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:EppKaasik|EppKaasik]] ([[User talk:EppKaasik|talk]]) 12:05, 19 November 2026 (UTC)}}
+
+{{AfC comment|1=We can't accept AI assisted drafts, see [[WP:NOLLM]]. In the unlikely event this company qualifies for an article, it must meet [[WP:NCORP]] and avoid all the corporate trivia elements. It's also needs to be a summary of sources, this is very long for a company of this profile. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 11:32, 19 November 2026 (UTC)}}
+
+----
+
+{{Short description|Estonian hydrogen technology company}}
+{{Draft topics|business-and-economics|technology}}
+{{AfC topic|stem}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox company
+| name = Stargate Hydrogen
+| industry = Renewable energy technology
+| founded = 26 March 2021
+| founders = Marko Virkebau, Rainer Küngas, Taavi Madiberk
+| headquarters = Tallinn, Estonia
+| products = Alkaline electrolysers
+| website = {{URL|https://stargatehydrogen.com}}
+}}
+
+Stargate Hydrogen is an Estonian renewable energy technology company that develops and manufactures alkaline electrolyser systems for hydrogen production. Founded in 2021 and headquartered in Tallinn, the company focuses on industrial-scale hydrogen production solutions for sectors such as refining, chemicals, and steel manufacturing. Its systems are designed to produce green hydrogen, which is hydrogen generated using electricity from renewable energy sources.<ref name="ref1">{{cite web |title=Stargate Hydrogen opens new electrolyser factory despite industry headwinds |url=https://www.hydrogeninsight.com/electrolysers/stargate-hydrogen-opens-new-electrolyser-factory-despite-industry-headwinds/2-1-1830166/ |website=Hydrogen Insight}}</ref><ref name="ref2">{{cite web |title=Stargate Hydrogen secures €11m to scale electrolyser production and expand partnerships |url=https://www.h2-view.com/story/stargate-hydrogen-secures-e11m-to-scale-electrolyser-production-and-expand-partnerships/2122493.article/ |website=H2 View}}</ref>
+
+The company operates within the hydrogen economy and participates in efforts to scale hydrogen production technologies for decarbonisation of energy-intensive industries.
+
+== History ==
+
+Stargate Hydrogen was founded on 26 March 2021 in Tallinn, Estonia, by Marko Virkebau, Rainer Küngas, and Taavi Madiberk.<ref name="ref3">{{cite web |title=Stargate Hydrogen raises €11 million in Series A funding |url=https://hydrogeneurope.eu/stargate-hydrogen-raises-11-million-euro-series-a-for-scaling-up-precious-metal-free-electrolysers/ |website=Hydrogen Europe}}</ref> The company was established amid growing European Union initiatives to support hydrogen as part of climate neutrality strategies and industrial decarbonisation policies.
+
+In its early development phase, Stargate Hydrogen focused on research and development of alkaline electrolysis technology and building partnerships with academic institutions, including Tallinn University of Technology (TalTech).<ref name="ref4">{{cite web |title=Stargate Hydrogen expands its footprint in the Nordics via collaboration with VTT |url=https://renewable-carbon.eu/news/stargate-hydrogen-expands-its-footprint-in-the-nordics-via-collaboration-with-vtt/ |website=Renewable Carbon News}}</ref><ref name="ref5">{{cite web |title=Stargate Hydrogen solutions in collaboration with Finnish VTT |url=https://www.qcintel.com/ammonia/article/stargate-hydrogen-solutions-in-collaboration-with-finnish-vtt-31824.html |website=QC Intelligence}}</ref> The company became involved in European collaborative research ecosystems aimed at advancing hydrogen technologies and electrolyser performance.
+
+By the mid-2020s, Stargate Hydrogen expanded its participation in hydrogen-related research and demonstration programs across Europe. These included involvement in multi-partner projects focused on improving electrolyser diagnostics, efficiency, and integration with renewable energy systems. Such collaborative projects are a common mechanism within EU-funded innovation frameworks supporting clean energy technologies.<ref name="ref6">{{cite web |title=Stargate Hydrogen raises €11 million to scale up precious-metal-free electrolysers |url=https://hydrogentechworld.com/stargate-hydrogen-raises-e11-million-to-scale-up-precious-metal-free-electrolysers |website=Hydrogen Tech World}}</ref><ref name="ref7">{{cite web |title=Stargate Hydrogen raises €11 million in Series A funding |url=https://fuelcellsworks.com/2025/03/04/electrolyzer/stargate-hydrogen-raises-11-million-euro-series-a-for-scaling-up-precious-metal-free-electrolysers |website=FuelCellsWorks}}</ref>
+
+In March 2025, the company raised approximately €11 million in a Series A funding round,<ref name="ref7" /><ref name="ref8">{{cite web |title=Stargate Hydrogen secures €11m to scale electrolyser production and expand partnerships |url=https://www.gasworld.com/story/stargate-hydrogen-secures-e11m-to-scale-electrolyser-production-and-expand-partnerships/2242382.article/ |website=gasworld}}</ref> supporting the expansion of its manufacturing capacity and commercialisation efforts.
+
+In June 2025, Stargate Hydrogen inaugurated a dedicated electrolyser production facility in Tallinn, designed to scale manufacturing of its systems for industrial deployment. The facility was reported to have an initial production capacity of approximately 140 MW per year, with the potential for further expansion.<ref name="ref10">{{cite web |title=Stargate Hydrogen inaugurates 140 MW electrolyser factory in Estonia |url=https://renewablesnow.com/news/stargate-hydrogen-inaugurates-140-mw-electrolyser-factory-in-estonia-1276571/ |website=Renewables Now}}</ref><ref name="ref1" /><ref name="ref8" />
+
+In addition to financing and manufacturing expansion, the company strengthened its industry partnerships. Spanish energy company Repsol acquired a minority stake in Stargate Hydrogen through its venture arm,<ref name="ref11">{{cite web |title=Repsol takes minority stake in Estonian start-up Stargate Hydrogen |url=https://renewablesnow.com/news/repsol-takes-minority-stake-in-estonian-start-up-stargate-hydrogen-1279164 |website=Renewables Now}}</ref><ref name="ref12">{{cite web |title=Repsol backs Stargate Hydrogen's global electrolyzer scale-up |url=https://www.offshore-energy.biz/repsol-backs-stargate-hydrogens-global-electrolyzer-scale-up/ |website=Offshore Energy}}</ref> reflecting growing industrial interest in electrolyser technologies.<ref name="ref1" />
+
+The company has also expanded internationally, including market entry into the United Kingdom through a partnership with Seacht Group announced in 2026,<ref name="ref13">{{cite web |title=Stargate Hydrogen signs the first partnership in the UK |url=https://theenergyst.com/stargate-hydrogen-signs-the-first-partnership-in-the-uk/ |website=The Energyst}}</ref> as part of its broader commercial expansion strategy.
+
+In October 2026, Stargate Hydrogen acquired Cummins Accelera's alkaline electrolyser division, known as HySTAT.<ref name="ref22">{{cite web |title=Stargate Hydrogen, HySTAT and Cummins alkaline electrolyser |url=https://ptxbaltic.eu/stargate-hydrogen-hystat-cummins-alkaline-electrolyser |website=PtX Baltic}}</ref>
+
+== Technology ==
+
+Stargate Hydrogen develops alkaline electrolysers, a mature technology used for splitting water into hydrogen and oxygen using an alkaline electrolyte and electrical current. Alkaline electrolysis is one of the most established methods for hydrogen production and is widely used in industrial applications.<ref name="ref1" /><ref name="ref2" />
+
+The company’s systems are designed to operate with variable renewable energy inputs,<ref name="ref14">{{cite web |title=Stargate Hydrogen scales up its product portfolio |url=https://www.renewableenergymagazine.com/hydrogen/stargate-hydrogen-scales-up-its-product-portfolio-20251015 |website=Renewable Energy Magazine}}</ref><ref name="ref15">{{cite web |title=US caught napping while global green hydrogen industry moves on |url=https://cleantechnica.com/2025/09/12/us-caught-napping-while-global-green-hydrogen-industry-moves-on/ |website=CleanTechnica}}</ref> enabling production of green hydrogen. Green hydrogen refers to hydrogen produced using electricity from renewable sources, resulting in minimal direct greenhouse gas emissions.
+
+Its electrolyser systems emphasize modular design, scalability, and integration into industrial energy systems.<ref name="ref16">{{cite web |title=Stargate Hydrogen launches next-generation Gateway electrolyser product family |url=https://hydrogen-central.com/stargate-hydrogen-launches-next-generation-gateway-electrolyser-product-family/ |website=Hydrogen Central}}</ref><ref name="ref2" /> These characteristics allow deployment across different scales, from pilot installations to large industrial hydrogen production facilities.
+
+== Products ==
+
+Stargate Hydrogen develops modular electrolyser systems intended for industrial hydrogen production. In 2025, the company introduced systems including a 5 MW electrolyser stack and a 10 MW module,<ref name="ref17">{{cite web |title=New 10MW electrolyser system module from Stargate Hydrogen |url=https://www.engineerlive.com/content/new-10mw-electrolyser-system-module-stargate-hydrogen |website=Engineer Live}}</ref> designed for scalable deployment in industrial environments.<ref name="ref18">{{cite web |title=Stargate Hydrogen scales up its product portfolio with a compact outdoor 10MW electrolyser system module |url=https://fuelcellsworks.com/2025/10/07/electrolyzer/stargate-hydrogen-scales-up-its-product-portfolio-with-a-compact-outdoor-10mw-electrolyser-system-module |website=FuelCellsWorks}}</ref><ref name="ref2" />
+
+These systems are engineered to provide compact and high-capacity hydrogen production solutions, enabling flexible installation depending on customer requirements and project scale.<ref name="ref16" />
+
+== Operations ==
+
+The company is headquartered in Tallinn, Estonia, where it operates its engineering, production, and administrative functions.<ref name="ref19">{{cite web |title=Stargate Hydrogen company profile |url=https://www.crunchbase.com/organization/stargate-hydrogen-solutions |website=Crunchbase}}</ref><ref name="ref20">{{cite web |title=Stargate Hydrogen company profile |url=https://pitchbook.com/profiles/company/482197-24 |website=PitchBook}}</ref><ref name="ref21">{{cite web |title=Stargate Hydrogen company profile |url=https://www.cbinsights.com/company/stargate-hydrogen |website=CB Insights}}</ref> Its operations include electrolyser design, manufacturing, system integration, and project delivery.
+
+Stargate Hydrogen targets industries with significant hydrogen demand, including:
+* Refining and petrochemicals
+* Ammonia and fertilizer production
+* Steel manufacturing
+* Other industrial applications requiring hydrogen as a feedstock.<ref name="ref2" /><ref name="ref8" />
+
+Its production facility in Tallinn supports manufacturing and deployment of electrolyser systems for both European and international markets.<ref name="ref11" /><ref name="ref12" />
+
+== Research and development ==
+
+Research and development is a core component of Stargate Hydrogen’s operations.<ref name="ref6" /><ref name="ref4" /> The company participates in several European collaborative projects focused on advancing hydrogen production technologies.
+
+These include:
+* ELECTROLIFE
+* EXSOTHyC
+* ENDURE
+* GUESS WHY (Safe and Sustainable-by-Design Hydrogen Solutions for Europe)
+* DELYCIOUS (diagnostic tools for electrolysers)
+* Sea4Volt (sea water electrolysis technologies)<ref name="ref7" /><ref name="ref5" />
+
+These projects typically involve consortia of industrial partners, universities, and research institutions and are supported through European funding programmes. Their objectives include improving electrolyser efficiency, developing diagnostic systems, exploring new materials, and enhancing system sustainability.
+
+== Demonstration projects ==
+
+Stargate Hydrogen has participated in demonstration projects designed to validate its electrolyser technology in operational environments.<ref name="ref5" /><ref name="ref16" /><ref name="ref15" /> These projects are used to evaluate performance, reliability, and integration with renewable energy sources under real-world conditions.<ref name="ref8" /><ref name="ref7" />
+
+Demonstration activities include installations associated with industrial partners and renewable energy environments. Such projects represent an important step in transitioning electrolyser technologies from development to commercial deployment.
+
+== Partnerships and collaborations ==
+
+The company collaborates with industrial partners, energy companies, research institutions, and project consortia. Its partnerships include cooperation with renewable energy developers and participation in international hydrogen initiatives.<ref name="ref13" />
+
+Notable collaborations include agreements with companies such as Repsol and OX2,<ref name="ref10" /><ref name="ref11" /><ref name="ref8" /> as well as partnerships aimed at expanding into new markets, including the United Kingdom through Seacht Group.<ref name="ref13" /> These collaborations support both technology deployment and market expansion.
+
+== Funding ==
+
+In March 2025, Stargate Hydrogen raised approximately €11 million in a Series A funding round,<ref name="ref7" /><ref name="ref8" /> which was used to support scaling of manufacturing capacity, expansion of research and development, and commercialisation of its electrolyser technology.
+
+The company has also attracted strategic investment from industry players, including participation by Repsol’s venture arm, reflecting confidence in its technology and growth potential within the hydrogen sector.<ref name="ref11" /><ref name="ref10" />
+
+== Industry context ==
+
+Stargate Hydrogen operates within the hydrogen economy, which encompasses the production, storage, transport, and use of hydrogen as an energy carrier.<ref name="ref14" /><ref name="ref1" /> Its alkaline electrolyser technology is one of several approaches to hydrogen production, alongside alternatives such as proton exchange membrane (PEM) electrolysers.
+
+Green hydrogen is increasingly viewed as a key component in global decarbonisation strategies, particularly for sectors that are difficult to electrify directly.<ref name="ref10" /><ref name="ref3" />
+
+== See also ==
+* [[Green hydrogen]]
+* [[Alkaline electrolysis]]
+* [[Electrolyser]]
+* [[Hydrogen economy]]
+* [[Timeline of hydrogen technologies]]
+
+== References ==
+{{reflist}}
+
+[[:Category:Hydrogen technology]]
+[[:Category:Companies based in Tallinn]]
+[[:Category:Renewable energy companies]]

@@ -1,0 +1,74 @@
+{{AfC submission|d|ai|u=Тараненко Артем|ns=118|reviewer=Aeon Sentinel|reviewts=20261017131859|decliner=Aeon Sentinel|declinets=20261017142753|ts=20261005164923}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Тараненко Артем|ns=118|decliner=Gurkubondinn|declinets=20261005153518|small=yes|ts=20261004224121}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Тараненко Артем|ns=118|decliner=Sulfurboy|declinets=20261004191436|small=yes|ts=20261004171400}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Тараненко Артем|ns=118|decliner=Kisseran|declinets=20261004162817|small=yes|ts=20261004151703}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Before resubmitting, please resolve the issue with the usage of AI. I still can see some AI tells present in text. When you are positive that all of the content in the draft has been written by you, and not AI (please also carry the checks for what is supported by citations - AI frequently "hallucinates" information, and we cannot have it here.), you may remove the template ad resubmit.
+
+There are also some serious issues with the citations - several of them point at pages that do not contain the claim, for example ''Toponimia de Pueblos Neoespartanos'' is cited at pp. 13–14 for the Cariban etymology when those pages cover the political history of Nueva Esparta and plant toponyms and the Paraguachoa entry is actually on p. 10... [[User:Aeon Sentinel|Aeon Sentinel]] ([[User talk:Aeon Sentinel|talk]]) 14:27, 17 October 2026 (UTC)}}
+
+{{AfC comment|1=Yes, we remeber that it is a translation. But the [[WP:LLMT]] guideline only allows you to use the LLM as a tool to help you, it does not permit you to submit a [[WP:MACHINE]] translation. There are no shortcuts to submitting Wikipedia articles, you have to write them yourself. &#x2011;&#x2011;[[User talk:Gurkubondinn|gurkubondinn]] 15:35, 5 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I hope everyone remembers that it's a translation?</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Тараненко Артем|Тараненко Артем]] ([[User talk:Тараненко Артем|talk]]) 22:41, 4 October 2026 (UTC)}}
+
+{{AfC comment|1=Still blatantly LLM [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 19:14, 4 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>This time not</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Тараненко Артем|Тараненко Артем]] ([[User talk:Тараненко Артем|talk]]) 17:14, 4 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used IA for checking wikipedia formatting and correct scientific phrasing</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Тараненко Артем|Тараненко Артем]] ([[User talk:Тараненко Артем|talk]]) 15:17, 4 October 2026 (UTC)}}
+
+----
+
+{{Short description|Article about a geohistorical toponym}}
+{{Draft topics|south-america}}
+{{AfC topic|geo}}
+
+{{AI-generated|reason=see {{slink|WP:AIN|User:Тараненко Артем}}|date=October 2026}}
+
+{{Draft article|nomove=yes}}
+'''Paraguachoa''' is the ancestral name used by the indigenous [[Waikerí|Guaiquerí]] people to define their historical territory in northeastern Venezuela, which inicially embraced [[Margarita Island]], [[Coche Island|Coche]], and [[Cubagua Island|Cubagua]], as well as parts of the [[Sucre (state)|Sucre]] state mainland.<ref name="CaballerosDelMar">{{cite book |last1=Ayala Lafée-Wilbert |first1=Cecilia |last2=Rivas Gómez |first2=Pedro |last3=Wilbert |first3=Werner |title=Caballeros del mar: los Guaiquerí, un pueblo con historia |year=2016 |publisher=Academia de la Historia del Estado Nueva Esparta |pages=48–75 |language=es}}</ref>
+
+The Guaiquerí maintained their autonomy through the pre-Hispanic period and early colonial contact, and were known for their maritime navigation and fishing.<ref name="Toponimia">{{cite book |last=Mata García |first=Luis B. |title=Toponimia de Pueblos Neoespartanos |year=1998 |publisher=Fondo Editorial FONDENE |pages=13–14 |language=es}}</ref>
+
+== Etymology ==
+The name ''Paraguachoa'' originates from the [[Cariban languages|Cariban language]] family. Specifically, it belongs to the choto maimur (Coastal Carib) branch. This dialect was historically spoken by the Guaiquerí, [[Chaima language|Chaima]], and [[Cumanagoto people|Cumanagoto]] tribes.<ref name="Toponimia" /> It combines ''paragua'' ("sea", "large water") and ''choa'' (variant ''choto'', "people", "town"), translating to "people of the sea".<ref name="Montenegro">{{cite book |last=Montenegro |first=Juan Ernesto |title=Caracas y guayqueríes: razas caribes |year=1983 |publisher=Ediciones del Concejo Municipal del Distrito Federal |location=Caracas |language=es}}</ref>
+
+In his book El Gua, Gua, Gua de los Guaycos, [[José Joaquín Salazar Franco|Cheguaco]] pointed out the semantic discrepancies that occur in the geographical application and meaning of this name.
+
+{{quote|text=PARAGUACHOA: This is what historians claim the island's primitive inhabitants called Margarita Island. Some presume that it meant: abundance of fish; others that it was an abundance of pearls, and others, that it was nothing else but land of the men of the sea.|author=José Joaquín Salazar Franco (Cheguaco)|source=''El Gua, Gua, Gua de los Guaicos'' (2002), p. 12<ref>{{cite book |last=Salazar Franco |first=José Joaquín |title=El Gua Gua Gua De Los Guaicos |date=2002 |publisher=Fundación Cheguaco |page=12 |url=https://archive.org |access-date=October 5, 2026}}</ref>}}
+
+Some regional historical texts frequently translate it as "abundance of fish".<ref name="Subero46">{{cite book |last=Subero |first=Efraín |title=Los orígenes históricos de Margarita |year=1996 |publisher=Impresos Omar |location=Caracas |pages=46–47 |language=es |url=https://bibliotecadigitalne.org/biblioteca/historia/#flipbook-df_6530/1/}}</ref> This variant first appeared in 1921, when Andrés Sánchez offered it merely as a supposition in his ''Geografía médica de la Isla de Margarita''.<ref name="Sanchez">{{cite book |last=Sánchez |first=Andrés |title=Geografía médica de la Isla de Margarita |year=1921 |publisher=Tipografía Americana |location=Caracas |page=10 |language=es |url=http://resource.nlm.nih.gov/33810950R |via=United States National Library of Medicine}}</ref> Later toponymic research has shown that this reading does not fit Cariban morphology and is a later simplification.<ref name="Toponimia" /> Colonial records used ''Paraguachoa'' as a name for Margarita Island at least until 1594.<ref name="Subero53">{{cite book |last=Subero |first=Efraín |title=Los orígenes históricos de Margarita |year=1996 |publisher=Impresos Omar |location=Caracas |page=53 |language=es |url=https://bibliotecadigitalne.org/biblioteca/historia/#flipbook-df_6530/1/}}</ref>
+
+== Territorial extent ==
+The Guaiquerí territory extended well beyond present-day Margarita Island. Colonial records and ethnohistorical sources show that they navigated the [[Caribbean Sea]] in large dugout canoes (''curiaras''), reaching the mainland coast of [[Coro region|Coro]] and the mouth of the [[Orinoco|Orinoco River]].<ref name="Subero46" /> Ethnohistorical chronicles also place Guaiquerí groups deep into the inland plains (''llanos''), along the [[Apure River|Apure]], [[Guárico River|Guárico]], and [[Cojedes River|Cojedes]] rivers, often migrating to escape colonial slave raids or serving as guides in Spanish expeditions.<ref name="AyalaTerritory">{{cite book |last1=Ayala Lafée-Wilbert |first1=Cecilia |last2=Rivas Gómez |first2=Pedro |last3=Wilbert |first3=Werner |title=Caballeros del mar: los Guaiquerí, un pueblo con historia |year=2016 |publisher=Academia de la Historia del Estado Nueva Esparta |location=La Asunción |pages=75–78 |language=es}}</ref> By the late 16th century, Guaiquerí rowers participated in expeditions deep into Guayana, including a 1582 voyage that reached the [[Caroní River]].<ref name="Subero56">{{cite book |last=Subero |first=Efraín |title=Los orígenes históricos de Margarita |year=1996 |publisher=Impresos Omar |location=Caracas |pages=56–58 |language=es |url=https://bibliotecadigitalne.org/biblioteca/historia/#flipbook-df_6530/1/}}</ref>
+
+This shows that the territory of Paraguachoa was defined not by the boundaries of a state or an island, but by the routes of seasonal migrations, areas of shared fishing, and ancestral base camps.
+
+== Modern usage ==
+In modern physical geography and ecology the term ''Paraguachoa'' is frequently applied to the eastern, mountainous part of Margarita Island (also referred to as Eastern Margarita or ''Margarita Oriental''), in contrast to  [[Macanao Peninsula Municipality|Macanao Peninsula]]. In natural science research, the island is conventionally divided into two main geomorphological sections: the eastern sector, or Paraguachoa peninsula (area {{convert|741|km2|sqmi|abbr=on}}), and the Macanao peninsula to the west ({{convert|330|km2|sqmi|abbr=on}}).<ref name="Sanz2007">{{cite journal |last=Sanz |first=V. |title=¿Son las áreas protegidas de la Isla de Margarita suficientes para mantener su biodiversidad? |journal=Memoria de la Fundación la Salle de Ciencias Naturales |year=2007 |volume=67 |issue=167 |pages=7–28 |url=https://ve.scielo.org/pdf/mem/v67n167/art08.pdf |language=es}}</ref> This spatial division is a modern scientific convention adopted to describe distinct landscapes, microclimates, and endemic species' ranges. 
+
+== Toponymic legacy ==
+The ancestral name ''Paraguachoa'' survives in the modern toponymy of [[Nueva Esparta]] state, serving as a linguistic substrate of the extinct Guaiquerí language (a Cariban dialect of the ''choto maimur'' branch).<ref name="AyalaLinguistics">{{cite book |last1=Ayala Lafée-Wilbert |first1=Cecilia |last2=Rivas Gómez |first2=Pedro |last3=Wilbert |first3=Werner |title=Caballeros del mar: los Guaiquerí, un pueblo con historia |year=2016 |publisher=Academia de la Historia del Estado Nueva Esparta |location=La Asunción |pages=53–56 |language=es}}</ref> The most direct and notable survival is [[Paraguachí]], a town, valley, and historical indigenous settlement located in the [[Antolín del Campo Municipality|Antolín del Campo]] municipality. Its name derives directly from the ethno-toponym, preserving the memory of the ancestral territory.<ref name="Subero59">{{cite book |last=Subero |first=Efraín |title=Los orígenes históricos de Margarita |year=1996 |publisher=Impresos Omar |location=Caracas |page=59 |language=es |url=https://bibliotecadigitalne.org/biblioteca/historia/#flipbook-df_6530/1/}}</ref>
+== See also ==
+* [[Guaiquerí]]
+* [[Toponymy of Venezuela]]
+* [[Margarita Island]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://archive.org/details/caballeros-del-ma ''Caballeros del mar: los Guaiquerí, un pueblo con historia''] (Full text at Internet Archive) {{in lang|es}}
+* [https://www.academia.edu/115411723/Toponimia_de_Pueblos_Neoespartanos_Venezuela ''Toponimia de Pueblos Neoespartanos''] by Luis B. Mata García at Academia.edu {{in lang|es}}
+* [https://archive.org/details/el-gua-gua-gua-de-los-guaicos/page/12 ''El Gua, Gua, Gua de los Guaicos''] by José Joaquín Salazar Franco (Cheguaco) at Internet Archive {{in lang|es}}
+
+{{Authority control}}
+
+{{Draft categories|
+[[Category:Prehistory of Venezuela]]
+[[Category:Indigenous peoples in Venezuela]]
+[[Category:Margarita Island]]
+[[Category:Nueva Esparta]]
+}}
+
+{{Drafts moved from mainspace|date=October 2026}}

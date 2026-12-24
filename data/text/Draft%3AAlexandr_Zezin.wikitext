@@ -1,0 +1,115 @@
+{{AfC submission|d|ai|u=StepVerz|ns=118|decliner=S0091|declinets=20261207201759|ts=20261207201447}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Read [[WP:LLMTRANS]] and [[WP:Translation]].  [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 20:17, 7 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiI used an AI chatbot (Perplexity) to help create this draft. It was used to:
+- translate the existing Russian Wikipedia article (ru:Зезин, Александр Борисович, revision 156508199) into English and adapt it to English Wikipedia style (neutral tone, removal of promotional wording);
+- produce the wikitext (infobox, cite templates, categories, internal links);
+- suggest the correct attribution for the translation and the Wayback Machine archive links for sources.
+
+No new sources were added by the AI beyond those already cited in the Russian article. I checked [the text against the cited sources / the archive links / the dates and facts], and I accept responsibility for the content.
+
+Chat transcript: https://www.perplexity.ai/session/d0a8c140-f5ac-4431-acb2-a474cc48719c</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:StepVerz|StepVerz]] ([[User talk:StepVerz|talk]]) 20:14, 7 December 2026 (UTC)}}
+
+----
+
+
+{{AfC submission|||ts=20261208182431|u=StepVerz|ns=118}}
+{{Use dmy dates|date=December 2026}}
+{{Short description|Russian physical chemist (1939–2015)}}
+{{Infobox scientist
+| name              = Alexander Zezin
+| native_name       = Александр Борисович Зезин
+| native_name_lang  = ru
+| birth_date        = {{Birth date|1939|7|21|df=yes}}
+| birth_place       = [[Moscow]], Soviet Union
+| death_date        = {{Death date and age|2015|9|10|1939|7|21|df=yes}}
+| death_place       = [[Moscow]], Russia
+| citizenship       = {{ubl|Soviet|Russian}}
+| fields            = [[Polymer chemistry]], physical chemistry of [[polyelectrolyte]]s
+| workplaces        = [[Moscow State University]]
+| education         = [[Moscow State University]]
+| known_for         = Interpolyelectrolyte complexes
+| awards            = {{ubl|Lomonosov Prize of Moscow State University (1999)|[[Medal of the Order "For Merit to the Fatherland"]], 2nd class (2004)|V. A. Kargin Prize (2013)}}
+}}
+
+'''Alexander Borisovich Zezin''' ({{lang-ru|Александр Борисович Зезин}}; 21 July 1939 – 10 September 2015) was a Soviet and Russian physical chemist who specialized in macromolecular chemistry and the physical chemistry of [[polyelectrolyte]]s. He received the degree of [[Doctor of Sciences|Doctor of Chemical Sciences]] in 1977<ref name="istina">{{cite web |url=http://istina.msu.ru/profile/zezin/ |title=Зезин Александр Борисович. Профиль |trans-title=Zezin Alexander Borisovich (faculty profile) |publisher=ISTINA, Lomonosov Moscow State University |language=ru |access-date=8 December 2026 |archive-url=https://web.archive.org/web/20150527235621/http://istina.msu.ru/profile/zezin/ |archive-date=27 May 2015 |url-status=live}}</ref> and became a professor at [[Moscow State University]] (MSU) in 1979,<ref name="ras">{{cite web |title=Зезин Александр Борисович |trans-title=Zezin Alexander Borisovich |url=https://new.ras.ru/staff/chlen-korrespondent-ran/zezin-aleksandr-borisovich/ |publisher=Russian Academy of Sciences |language=ru |access-date=8 December 2026 |archive-url=https://web.archive.org/web/20260120214342/https://new.ras.ru/staff/chlen-korrespondent-ran/zezin-aleksandr-borisovich/ |archive-date=20 January 2026 |url-status=live}}</ref> and in 1997 he was elected a corresponding member of the [[Russian Academy of Sciences]].<ref name="ras" /><ref name="msu-mem">{{cite web |title=Зезин Александр Борисович |trans-title=Zezin Alexander Borisovich (memorial note) |url=http://www.chem.msu.ru/rus/history/acad/zezin.html |publisher=Faculty of Chemistry, Lomonosov Moscow State University |language=ru |access-date=8 December 2026 |archive-url=https://web.archive.org/web/20260521082002/https://www.chem.msu.ru/rus/history/acad/zezin.html |archive-date=21 May 2026 |url-status=live}}</ref> He published over 400 scientific papers; by 2019 they had received more than 5,000 citations.<ref name="psa2019">{{cite journal |last1=Yaroslavov |first1=A. A. |last2=Chernikova |first2=E. V. |last3=Khokhlov |first3=A. R. |title=On the 80th Anniversary of the Birth of Alexander Borisovich Zezin (1939–2015) |journal=Polymer Science, Series A |volume=61 |issue=6 |pages=735–736 |year=2019 |doi=10.1134/S0965545X19060142}}</ref>
+
+His principal research interests were the self-organization of macromolecules and the physical chemistry of polyelectrolytes,<ref name="msu-mem" /><ref name="psa2019" /> and the results of this work found practical application ranging from hemocompatible sorbents for cleaning blood to polymeric formulations used in the zone of the [[Chernobyl disaster]] to limit the transfer of radioactive contamination.<ref name="psa2019" /><ref name="msu-mem" />
+
+==Biography==
+
+Zezin was born in [[Moscow]] on 21 July 1939, and his entire academic career was linked to the Faculty of Chemistry of Moscow State University.<ref name="psa2019" /> According to his own recollections, his father was a chemical engineer in the field of paints and varnishes and his mother worked in paint production; other relatives were also chemists—an uncle was a chemist, and a cousin of one of his parents worked at the Institute of Petrochemical Synthesis.<ref name="oralhistory">{{cite web |url=http://oralhistory.ru/talks/orh-1435 |title=О семейной династии химиков, детстве на Плющихе и об университетских преподавателях и однокурсниках |trans-title=On the family dynasty of chemists, childhood on Plyushchikha, and university teachers and fellow students |publisher=Oral History Foundation |language=ru |access-date=8 December 2026 |archive-url=https://web.archive.org/web/20170311131512/http://oralhistory.ru/talks/orh-1435 |archive-date=11 March 2017 |url-status=live}}</ref> During the [[Second World War]] the family was evacuated to [[Chelyabinsk]], and as a schoolboy Zezin attended a chemistry club at the Faculty of Chemistry and began working in a university laboratory at an early age.<ref name="oralhistory" />
+
+He entered the Faculty of Chemistry of MSU in 1956—as he recalled, as a silver medalist—and graduated from the university in 1961.<ref name="psa2019" /><ref name="oralhistory" /> The academicians Valentin Kargin and, later, Viktor Kabanov guided his work at the university.<ref name="psa2019" /> He defended his [[Candidate of Sciences]] dissertation in 1971 and his [[Doctor of Sciences]] dissertation in 1977, becoming a professor at MSU in 1979.<ref name="ras" /><ref name="istina" />
+
+By his own recollection, it was Kargin who suggested that Zezin take up polyelectrolytes.<ref name="oralhistory" /> In 1968 Zezin became head of the Laboratory of Polyelectrolytes and Biopolymers (established on the basis of Kargin's research group) and led it until 2007.<ref name="ras" /><ref name="lab">{{cite web |url=https://www.chem.msu.ru/rus/chair/vms/polyel/welcome.html |title=Лаборатория полиэлектролитов и биополимеров |trans-title=Laboratory of Polyelectrolytes and Biopolymers |publisher=Faculty of Chemistry, Lomonosov Moscow State University |language=ru |access-date=8 December 2026 |archive-url=https://web.archive.org/web/20260508142842/https://www.chem.msu.ru/rus/chair/vms/polyel/welcome.html |archive-date=8 May 2026 |url-status=live}}</ref>{{efn|Zezin's RAS profile records that he took charge of the laboratory in 1968; the laboratory's own page at the Faculty of Chemistry dates its creation to 1970.}} From 2007 he headed the Department of Macromolecular Compounds of the Faculty of Chemistry of MSU for eight years.<ref name="psa2019" /><ref name="istina" /> He served on the editorial board of the journal ''Polymer Science'', on the academic council of the Faculty of Chemistry, and on dissertation councils.<ref name="psa2019" />
+
+Zezin died in Moscow on 10 September 2015.<ref name="msu-mem" /><ref name="ras" /> In 2019 the editorial board of ''Polymer Science'' announced that papers by his students and colleagues, dedicated to the 80th anniversary of his birth, would be published in the journal's forthcoming issues.<ref name="psa2019" />
+
+==Research==
+
+Zezin's scientific interests were centred on the physical chemistry of polyelectrolytes. His studies successively addressed linear polymers in the 1960s, charged colloidal particles such as microspheres and micelles in the 1970s, and, later, polyelectrolyte hydrogels, polymer brushes and dendrimer "stars".<ref name="psa2019" /> A key role in his work was played by the interactions of chemically complementary macromolecules and by the reactions of polyelectrolytes with low-molecular-weight amphiphiles.<ref name="msu-mem" />
+
+Together with Viktor Kabanov, Zezin developed the concept of the cooperative character of interpolyelectrolyte reactions; it was shown that mixing oppositely charged polymers yields associates whose properties cannot be reduced to those of the parent macromolecules.<ref name="msu-mem" /><ref name="pac1984" /> Initially, the products of such reactions were often insoluble; it was later established that nonstoichiometric complexes, in which one of the polyions is present in excess, can remain soluble, and such soluble interpolymer complexes were regarded as a new class of water-soluble polyelectrolytes.<ref name="pac1984">{{cite journal |last1=Kabanov |first1=V. A. |last2=Zezin |first2=A. B. |title=Soluble interpolymeric complexes as a new class of synthetic polyelectrolytes |journal=Pure and Applied Chemistry |volume=56 |issue=3 |pages=343–354 |year=1984 |doi=10.1351/pac198456030343}}</ref> This opened the way to studying the structure and behaviour of the complexes in aqueous and water–salt media.<ref name="pac1984" />
+
+Zezin's group developed approaches for the quantitative study of the equilibria and kinetics of reactions of polyelectrolytes, including those involving surfactants.<ref name="msu-mem" /> The molecular mass of the reacting polymers, the charge density along their chains, the acidity of the medium, the concentration of low-molecular-mass salts and temperature all help to determine which way an interpolymer reaction proceeds and where its equilibrium lies.<ref name="psa2019" /> The polyelectrolytes he studied represented all major classes: natural ones (proteins, nucleic acids), modified natural ones (cellulose derivatives, chitosan) and synthetic ones (poly(acrylic acid), polyethyleneimine).<ref name="psa2019" />
+
+Zezin was among the first to undertake the study of the mechanisms of exchange and substitution reactions of polyions in polyelectrolyte solutions; this work is of fundamental importance for understanding the structure and dynamics of interpolymer complexes.<ref name="msu-mem" />
+
+In his later work Zezin studied how linear polyions and charged amphiphiles interact with oppositely charged polyelectrolyte networks and are transported within them; in the course of this research a previously unknown phenomenon was discovered, the localized collapse of polyelectrolyte hydrogels.<ref name="msu-mem" /> His studies of polyelectrolyte complexes of various kinds were of key importance for explaining the pronounced biological activity of synthetic polyelectrolytes and contributed to the development of approaches to the design of biologically active polymeric agents and systems.<ref name="msu-mem" /> A separate line of his research concerned triple interpolyelectrolyte–metal complexes, the precursors of polymer–metal nanocomposites.<ref name="aci2010">{{cite journal |last1=Zezin |first1=A. B. |last2=Rogacheva |first2=V. B. |last3=Feldman |first3=V. I. |last4=Afanasiev |first4=P. |last5=Zezin |first5=A. A. |title=From triple interpolyelectrolyte–metal complexes to polymer–metal nanocomposites |journal=Advances in Colloid and Interface Science |volume=158 |issue=1–2 |pages=84–93 |year=2010 |doi=10.1016/j.cis.2009.09.002}}</ref>
+
+==Applications==
+
+Modern techniques for producing and using polymeric materials based on interpolyelectrolyte complexes rest on the cooperative interpolymer interactions studied by Zezin.<ref name="msu-mem" /> Practical applications of his research include hemocompatible sorbents used to purify blood, flocculants and sorbents that treat waste and circulating water, and structuring agents for dispersed systems such as soils and ground.<ref name="psa2019" /> Polymeric stabilizers were used for the protection of soils and ground against wind and water erosion.<ref name="aci2015">{{cite journal |last1=Zezin |first1=A. B. |last2=Mikheikin |first2=S. V. |last3=Rogacheva |first3=V. B. |last4=Zansokhova |first4=M. F. |last5=Sybachin |first5=A. V. |last6=Yaroslavov |first6=A. A. |title=Polymeric stabilizers for protection of soil and ground against wind and water erosion |journal=Advances in Colloid and Interface Science |volume=226 |pages=17–23 |year=2015 |doi=10.1016/j.cis.2015.06.006}}</ref>
+
+In 1986–1987 Zezin took part in the cleanup after the [[Chernobyl disaster]].<ref name="ras" /> This work included the development of polymeric formulations designed to stabilize the surface layer of radioactively contaminated soils, so that radioactive particles would not be carried away by wind and water.<ref name="msu-mem" /><ref name="aci2015" /> According to a 2019 article in ''Polymer Science, Series A'', he travelled to the site of the disaster together with Viktor Kabanov, I. M. Papisov and L. B. Stroganov, at a time when few chemists had yet been there. A single application of the developed formulations to the contaminated soil was enough to lower the radioactivity of its surface layer by a factor of between 20 and 50, and for several years Zezin monitored the quality of the polymeric coating in the 30-kilometre zone.<ref name="psa2019" />
+
+Following the accident at the [[Fukushima Daiichi Nuclear Power Plant|Fukushima Daiichi]] nuclear power plant, he worked with Japanese scientists in 2012–2014.<ref name="psa2019" />
+
+==Teaching==
+
+Zezin taught at the chemistry and biology faculties of Moscow State University, giving general and specialized courses;<ref name="psa2019" /> by his own recollection, he also taught in the laboratory practicum.<ref name="oralhistory" /> More than 30 Candidate of Sciences dissertations were completed under his supervision, and five of his students subsequently earned the Doctor of Sciences degree.<ref name="ras" /> He also edited a textbook of macromolecular chemistry, published in 2016, which is widely used in university courses.<ref name="psa2019" />
+
+==Awards and honours==
+
+* Lomonosov Prize of Moscow State University (1999)<ref name="psa2019" />
+* [[Medal of the Order "For Merit to the Fatherland"]], 2nd class (2004)<ref name="decree2004">{{cite web |url=http://www.kremlin.ru/acts/bank/21767 |title=Указ Президента Российской Федерации от 20 декабря 2004 года № 1576 «О награждении государственными наградами Российской Федерации» |trans-title=Decree of the President of the Russian Federation of 20 December 2004 No. 1576 "On awarding state awards of the Russian Federation" |publisher=Official website of the President of Russia |language=ru |access-date=8 December 2026 |archive-url=http://web.archive.org/web/20250221193519/http://www.kremlin.ru/acts/bank/21767 |archive-date=21 February 2025 |url-status=live}}</ref>
+* Prize of the academic publishing company Nauka/Interperiodica for the best publication of 2009 in its journals (2010)<ref name="istina" />
+* V. A. Kargin Prize of the Russian Academy of Sciences (2013), jointly with I. M. Papisov and V. B. Rogacheva, for the work "Interpolymer interactions and interpolymer complexes"<ref name="ras" /><ref name="istina" />
+
+==Selected publications==
+
+{{refbegin}}
+* {{cite journal |last1=Margolin |first1=A. L. |last2=Izumrudov |first2=V. A. |last3=Švedas |first3=V. K. |last4=Zezin |first4=A. B. |last5=Kabanov |first5=V. A. |last6=Berezin |first6=I. V. |title=Preparation and properties of penicillin amidase immobilized in polyelectrolyte complexes |journal=Biochimica et Biophysica Acta (BBA) – Enzymology |volume=660 |issue=2 |pages=359–365 |year=1981 |doi=10.1016/0005-2744(81)90181-9}}
+* {{cite journal |last1=Kabanov |first1=V. A. |last2=Zezin |first2=A. B. |title=Soluble interpolymeric complexes as a new class of synthetic polyelectrolytes |journal=Pure and Applied Chemistry |volume=56 |issue=3 |pages=343–354 |year=1984 |doi=10.1351/pac198456030343}}
+* {{cite journal |last1=Bakeev |first1=K. N. |last2=Shu |first2=Y. M. |last3=Zezin |first3=A. B. |last4=Kabanov |first4=V. A. |last5=Lezov |first5=A. V. |last6=Mel'nikov |first6=A. B. |last7=Kolomiets |first7=I. P. |last8=Rjumtsev |first8=E. I. |last9=MacKnight |first9=W. J. |title=Structure and properties of polyelectrolyte–surfactant nonstoichiometric complexes in low-polarity solvents |journal=Macromolecules |volume=29 |issue=4 |pages=1320–1325 |year=1996 |doi=10.1021/ma9511311}}
+* {{cite journal |last1=Karpushkin |first1=E. A. |last2=Kechek'yan |first2=A. S. |last3=Zezin |first3=A. B. |title=Interpolyelectrolyte reaction between the particles of oppositely charged microgels |journal=Polymer Science, Series B |volume=48 |issue=6 |pages=301–303 |year=2006 |doi=10.1134/S1560090406110017}}
+* {{cite journal |last1=Zezin |first1=A. B. |last2=Rogacheva |first2=V. B. |last3=Feldman |first3=V. I. |last4=Afanasiev |first4=P. |last5=Zezin |first5=A. A. |title=From triple interpolyelectrolyte–metal complexes to polymer–metal nanocomposites |journal=Advances in Colloid and Interface Science |volume=158 |issue=1–2 |pages=84–93 |year=2010 |doi=10.1016/j.cis.2009.09.002}}
+{{refend}}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://new.ras.ru/staff/chlen-korrespondent-ran/zezin-aleksandr-borisovich/ Zezin's profile] at the Russian Academy of Sciences website {{in lang|ru}}
+* [http://www.chem.msu.ru/rus/history/acad/zezin.html Memorial note] at the Faculty of Chemistry, Moscow State University {{in lang|ru}}
+* [http://istina.msu.ru/profile/zezin/ Alexander Zezin's profile] at ISTINA, Moscow State University {{in lang|ru}}
+
+{{Authority control}}
+{{DEFAULTSORT:Zezin, Alexander}}
+
+{{Draft categories|
+[[Category:1939 births]]
+[[Category:2015 deaths]]
+[[Category:Soviet chemists]]
+[[Category:Russian chemists]]
+[[Category:Corresponding Members of the Russian Academy of Sciences]]
+[[Category:Moscow State University alumni]]
+[[Category:Academic staff of Moscow State University]]
+[[Category:Polymer scientists and engineers]]
+[[Category:Chernobyl liquidators]]
+}}

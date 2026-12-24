@@ -1,0 +1,69 @@
+{{AfC submission|d|corp|u=Ruth (Resolve Medical Bills)|ns=118|decliner=LittlePuppers|declinets=20261215173157|ts=20261215171728}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=Ruth (Resolve Medical Bills)|ns=118|decliner=Sulfurboy|declinets=20261203191306|reason2=ai|small=yes|ts=20261203191005}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Going off of the three sources provided on {{u|Sulfurboy}}'s talk page: all three seem to discuss the company primarily via interviews/quotes, which are usually not considered [[WP:ORGIND|independent]].  The second and third sources mention Resolve briefly while focusing on other topics.  Our guidelines for including articles on companies are fairly strict; see [[WP:CORP]].
+
+Re: AI—our [[WP:NOLLM|policy]] states {{tq|The use of large language models (LLMs) to generate original or rewritten article content is strictly prohibited}}.  I don't know enough about your process to say what you have and haven't done, but "I checked the sources" isn't enough—the prose must all be human-written. [[User:LittlePuppers|LittlePuppers]] ([[User talk:LittlePuppers|talk]]) 17:31, 15 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic's AI assistant) to help find independent sources, format the wikitext and references, and reword sentences into neutral language. The original draft was prepared by a colleague and revised following his feedback. I personally checked every sentence against its cited source before submitting. I'm a disclosed paid employee of the company (see the talk page).</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Ruth (Resolve Medical Bills)|Ruth (Resolve Medical Bills)]] ([[User talk:Ruth (Resolve Medical Bills)|talk]]) 19:10, 3 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Ruth (Resolve Medical Bills)|Ruth (Resolve Medical Bills)]] ([[User talk:Ruth (Resolve Medical Bills)|talk]]) 22:31, 1 December 2026 (UTC)}}
+
+----
+{{Short description|American medical bill advocacy company}}
+{{AfC topic|other}}
+
+{{Draft topics|business-and-economics|medicine-and-health}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox company
+| name         = Resolve Medical Bills
+| type         = Private
+| industry     = Medical bill advocacy
+| founded      = {{start date and age|2019}}
+| founder      = Braden Pan
+| hq_location_city    = [[Virginia Beach, Virginia]]
+| hq_location_country = United States
+| key_people   = Michael Woodhead (CEO)
+| website      = {{URL|https://www.resolvemedicalbills.com}}
+}}
+'''Resolve Medical Bills''' is an American medical-bill advocacy company based in [[Virginia Beach, Virginia]].<ref name="site-about"/><ref name="site-terms"/> It works for patients with large medical bills by negotiating with hospitals and other providers, appealing insurance denials and applying for hospital [[financial assistance]], and it charges a fee based on the amount saved.<ref name="site-hww"/><ref name="site-faq"/> It was founded in 2019 by Braden Pan.<ref name="bnh2021"/>
+ 
+== Services ==
+Resolve Medical Bills provides medical bill advocacy services. This is a sub-specialty of patient advocay focused on the financial processes and impacts of medical care. For medical bills under $5,000, Resolve Medical Bills offers a self-service solution called "EZ File". The service prepares and submits finanacial assistance applications to hospitals and providers. For larger medical bills or sets of bills totaling over $5,000, Resolve Medical Bills provides what is calls the "concierge" advocacy service which is coordinated by a human advocate who works directly with the patient and providers. 
+ 
+To achieve savings, Resolve advocates team first develop an overall strategy that may combbine: reviewing the bills for errors, appealing insurance denials, apllying for hospital financial assistance and negotiating with hospitals and other providers on the patient's behalf. <ref name="site-hww"/><ref name="site-faq"/>
+ 
+It also takes bills that have already gone to collections.<ref name="site-hww"/> Each client is assigned a team of advocates that handles their case from start to finish. <ref name="site-faq"/>
+ 
+== Business model ==
+Clients pay a deposit, which is credited toward the final fee or refunded if no savings are found, and a success fee calculated as a percentage of the savings. The percentage is lower on larger bills, and a minimum fee applies.<ref name="site-faq"/> ''Business NH Magazine'' reported the fee in 2021 as 10 percent of the savings, or 25 percent for smaller bills,<ref name="bnh2021"/> and ''[[D Magazine]]'' gave the range in 2023 as 10 to 25 percent.<ref name="dmag2023"/> The company also offers its service to employees and members through employers, benefit providers and health plans.<ref name="site-partners"/>
+ 
+A 10% fee was reported in one published case by [[KFF Health News]]and [[NPR]] in February 2022, where a family was billed $117,084 for their twins' neonatal intensive care and left owing about $80,000. They hired the company, the bills were settled in fall 2021, and the family paid a fee of about $8,000. The report presented the case as an example of a gap in the [[No Surprises Act]].<ref name="kff2022"/>
+ 
+== History ==
+Braden Pan started the company in 2019. He had rceived large bills for a 15-minute medical consultation, and the experience led him to set up a company to help other patients get their bills lowered. By 2021 the company was based in [[Hanover, New Hampshire]], with Pan as chief executive.<ref name="bnh2021"/> Resolve Medical Bills grew from 16 employees in early 2022<ref name="kff2022"/> to more than 30 by May 2023.<ref name="dmag2023"/> In July 2022 it raised $3.3 million in seed funding in a round led by AlleyCorp.<ref name="forbes2022"/><ref name="bw2022"/> In between, In 2022, it raised $3.3 million in a seed round led by AlleyCorp. When ''D Magazine'' profiled the company in 2023, it reported that Resolve had saved patients about $30 million on their medical bills.<ref name="dmag2023"/> Resolve is now headquartered in Virginia Beach, Virginia,<ref name="site-about"/><ref name="site-terms"/> and Michael Woodhead is its chief executive.<ref name="site-ceo"/><ref name="ihr2026"/> Its legal name is Resolve Financial Solutions, LLC, though it operates as Resolve or Resolve Medical Bills. <ref name="site-terms"/>
+ 
+== See also ==
+* [[Medical-bill advocacy]]
+* [[Medical debt]]
+ 
+== References ==
+{{reflist|refs=
+<ref name="bnh2021">{{cite news |last=Currie |first=Judi |title=Resolve Determined to Lower Patients' Medical Bills |work=Business NH Magazine |date=October 1, 2021 |url=https://www.businessnhmagazine.com/article/resolve-determined-to-lower-patientsrsquo-medical-bills |access-date=December 2, 2026}}</ref>
+<ref name="kff2022">{{cite news |last=Hancock |first=Jay |title=An $80,000 Tab for Newborns Lays Out a Loophole in the New Law to Curb Surprise Bills |work=KFF Health News |date=February 23, 2022 |url=https://kffhealthnews.org/health-care-costs/nicu-surprise-bill-loophole-no-surprises-act/ |access-date=December 2, 2026}}</ref>
+<ref name="dmag2023">{{cite news |last=Maddox |first=Will |title=The Battle Against North Texas' Medical Debt |work=D Magazine |date=May 22, 2023 |url=https://www.dmagazine.com/healthcare-business/2023/05/the-battle-against-north-texas-medical-debt/ |access-date=December 2, 2026}}</ref>
+<ref name="forbes2022">{{cite news |last=Gordon |first=Deb |title=Medical Billing Startup Raises $3.3M In Seed Funding As Medical Debt Increases |work=Forbes |date=July 22, 2022 |url=https://www.forbes.com/sites/debgordon/2022/07/22/medical-billing-startup-raises-33m-in-seed-funding-as-medical-debt-increases/ |access-date=December 2, 2026}}</ref>
+<ref name="bw2022">{{cite press release |title=Resolve Raises $3.3M in Seed Funding |publisher=Business Wire |date=July 18, 2022 |url=https://www.businesswire.com/news/home/20220718005136/en/Resolve-Raises-%243.3M-in-Seed-Funding |access-date=December 2, 2026}}</ref>
+<ref name="site-about">{{cite web |title=About |publisher=Resolve Medical Bills |url=https://www.resolvemedicalbills.com/about |access-date=December 2, 2026}}</ref>
+<ref name="site-terms">{{cite web |title=Terms of Use |publisher=Resolve Medical Bills |url=https://www.resolvemedicalbills.com/terms-of-use |access-date=December 2, 2026}}</ref>
+<ref name="site-ceo">{{cite web |title=Michael Woodhead |publisher=Resolve Medical Bills |url=https://www.resolvemedicalbills.com/resolve-team/michael-woodhead |access-date=December 2, 2026}}</ref>
+<ref name="ihr2026">{{cite web |title=Inside the Loop Driving America's Medical Debt Crisis |website=Innovate Hampton Roads |date=May 6, 2026 |url=https://www.innovate757.org/2026/05/06/inside-the-loop-driving-americas-medical-debt-crisis/ |access-date=December 2, 2026}}</ref>
+<ref name="site-faq">{{cite web |title=Frequently Asked Questions |publisher=Resolve Medical Bills |url=https://www.resolvemedicalbills.com/faq |access-date=December 2, 2026}}</ref>
+<ref name="site-hww">{{cite web |title=How We Work |publisher=Resolve Medical Bills |url=https://www.resolvemedicalbills.com/how-we-work |access-date=December 2, 2026}}</ref>
+<ref name="site-partners">{{cite web |title=Partnerships |publisher=Resolve Medical Bills |url=https://www.resolvemedicalbills.com/partnerships |access-date=December 2, 2026}}</ref>
+}}
+ 
+[[:Category:American companies established in 2019]]
+[[:Category:Companies based in Virginia Beach, Virginia]]
+[[:Category:Health care companies of the United States]]

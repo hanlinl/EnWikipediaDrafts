@@ -1,0 +1,258 @@
+{{AfC submission|d|prof|u=Astrowinnie|ns=118|decliner=Ldm1954|declinets=20261003090525|reason2=essay|ts=20261002185739}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Please read [[WP:NPROF]] carefully, then reread it. Look at other pages.Vast amounts of this page are irrelevant, for instance his being involved in telescopes. None of that is notable. His personal life is also irrelevant. [[User:Ldm1954|Ldm1954]] ([[User talk:Ldm1954|talk]]) 09:05, 3 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Google gemini to look up citations and proof-read/grammar check paragraphs. I also used it for citation syntax and scientist syntax.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Astrowinnie|Astrowinnie]] ([[User talk:Astrowinnie|talk]]) 18:57, 2 October 2026 (UTC)}}
+
+----
+
+{{Short description|Canadian experimental cosmologist and radio astronomer}}
+{{Draft topics|biography|space}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox scientist
+| name              = Keith Vanderlinde
+| image             = 
+| caption           = 
+| fields            = [[Cosmology]], [[radio astronomy]], astronomical instrumentation
+| workplaces        = [[University of Toronto]]<br />[[Dunlap Institute for Astronomy & Astrophysics]]<br />[[McGill University]]
+| education        = [[Massachusetts Institute of Technology]] (BSc)<br />[[University of Chicago]] (PhD)
+| known_for         = [[Canadian Hydrogen Intensity Mapping Experiment|CHIME]]<br />[[Canadian Hydrogen Observatory and Radio-transient Detector|CHORD]]<br />[[South Pole Telescope]]
+| website           = {{URL|https://www.dunlap.utoronto.ca/~vanderlinde/}}
+}}
+
+'''Keith Vanderlinde''' is a Canadian experimental [[cosmologist]], [[radio astronomer]], and astronomical instrument builder. He is a professor at the [[University of Toronto]]'s David A. Dunlap Department of Astronomy & Astrophysics and the [[Dunlap Institute for Astronomy & Astrophysics]].<ref name="UofTProfile">{{cite web
+ |title=Keith Vanderlinde
+ |url=https://www.astro.utoronto.ca/people/faculty/name/keith-vanderlinde/
+ |publisher=University of Toronto, Department of Astronomy & Astrophysics
+ |access-date=1 October 2026
+}}</ref>
+
+Vanderlinde has played a major role in the development of the [[Canadian Hydrogen Intensity Mapping Experiment]] (CHIME), including leading the University of Toronto effort that developed its GPU-based spatial-processing system.<ref name="CHIMEGPU">{{cite web
+ |title=Canadian ingenuity crafts game-changing technology for CHIME telescope
+ |url=https://www.dunlap.utoronto.ca/canadian-ingenuity-crafts-game-changing-technology-for-chime-telescope/
+ |publisher=Dunlap Institute for Astronomy & Astrophysics
+ |date=7 September 2017
+ |access-date=1 October 2026
+}}</ref><ref name="Denman2020">{{cite journal
+ |last1=Denman
+ |first1=Nolan
+ |last2=Renard
+ |first2=Andre
+ |last3=Vanderlinde
+ |first3=Keith
+ |last4=Berger
+ |first4=Philippe
+ |last5=Masui
+ |first5=Kiyoshi
+ |last6=Tretyakov
+ |first6=Ian
+ |title=A GPU Spatial Processing System for CHIME
+ |journal=Journal of Astronomical Instrumentation
+ |volume=9
+ |issue=3
+ |date=2020
+ |doi=10.1142/S2251171720500142
+ |arxiv=2005.09481
+}}</ref> He is also a co-principal investigator and telescope architect of CHIME's successor, the [[Canadian Hydrogen Observatory and Radio-transient Detector]] (CHORD), a new radio telescope array under construction at the [[Dominion Radio Astrophysical Observatory]] in British Columbia.<ref name="CHORD">{{cite web
+ |title=CHORD
+ |url=https://www.dunlap.utoronto.ca/~vanderlinde/chord.html
+ |publisher=Dunlap Institute for Astronomy & Astrophysics, University of Toronto
+ |access-date=1 October 2026
+}}</ref>
+
+Earlier in his career, Vanderlinde worked on the [[South Pole Telescope]] (SPT). In 2008 he spent the Antarctic winter at the [[Amundsen–Scott South Pole Station]].<ref name="SmithsonianSPT">{{cite magazine
+ |title=Dark Energy: The Biggest Mystery in the Universe
+ |url=https://www.smithsonianmag.com/science-nature/dark-energy-the-biggest-mystery-in-the-universe-9482130/
+ |magazine=Smithsonian Magazine
+ |date=May 2010
+ |access-date=1 October 2026
+}}</ref>
+
+==Education and career==
+
+Vanderlinde received a Bachelor of Science degree in physics with electrical engineering from the [[Massachusetts Institute of Technology]] in 2002 and a PhD in physics from the [[University of Chicago]] in 2008.<ref name="VanderlindeProfile">{{cite web
+ |title=Keith Vanderlinde
+ |url=https://www.dunlap.utoronto.ca/~vanderlinde/
+ |publisher=Dunlap Institute for Astronomy & Astrophysics, University of Toronto
+ |access-date=1 October 2026
+}}</ref>
+
+During his doctoral work he was involved with the [[South Pole Telescope]], a 10-metre microwave telescope at the geographic South Pole designed to study the [[cosmic microwave background]], galaxy clusters, and cosmology. In 2008, Vanderlinde and Dana Hrubes spent the Antarctic winter operating the telescope.<ref name="UofTAntarctic">{{cite web
+ |last=Goldberg
+ |first=Brianna
+ |title=Tales from U of T's Antarctic Astronomer
+ |url=https://www.utoronto.ca/news/tales-u-t-antarctic-astronomer
+ |publisher=University of Toronto
+ |date=12 April 2013
+ |access-date=1 October 2026
+}}</ref>
+
+After completing his doctorate, Vanderlinde moved to [[McGill University]], where he was a postdoctoral researcher with Prof. Matt Dobbs and held a Trottier Fellowship and a [[Canadian Institute for Advanced Research]] Junior Fellowship.<ref name="TEDxBio">{{cite web
+ |title=Dunlap's Prof. Keith Vanderlinde at 2014 TEDxToronto, Oct. 2
+ |url=https://www.dunlap.utoronto.ca/dunlaps-prof-keith-vanderlinde-at-2014-tedxtoronto-oct-2/
+ |publisher=Dunlap Institute for Astronomy & Astrophysics
+ |date=12 September 2014
+ |access-date=1 October 2026
+}}</ref> He began working on the CHIME concept and spearheaded the effort to develop a GPU-based X-engine, an effort he carried to Toronto.
+
+He joined the Dunlap Institute at the University of Toronto in January 2013.<ref name="CFI2013">{{cite web
+ |title=CFI Funding for Dunlap Institute Long-Wavelength Laboratory
+ |url=https://www.dunlap.utoronto.ca/cfi-funding-for-dunlap-institute-long-wavelength-laboratory/
+ |publisher=Dunlap Institute for Astronomy & Astrophysics
+ |access-date=1 October 2026
+}}</ref> He subsequently became a professor in the David A. Dunlap Department of Astronomy & Astrophysics and leads a laboratory developing instrumentation for radio astronomy.<ref name="UofTProfile" />
+
+==Research==
+
+Vanderlinde's research combines observational cosmology with the development of radio and microwave astronomical instrumentation. His scientific interests include the use of large-scale structure to study the expansion history of the Universe, observations of the 21-cm emission line of neutral hydrogen, [[fast radio burst]]s (FRBs), pulsars, and high-performance digital signal processing for radio telescopes.<ref name="VanderlindeProfile" />
+
+===South Pole Telescope===
+
+Vanderlinde's early research involved the [[South Pole Telescope]] (SPT).
+
+In 2008, Vanderlinde was one of approximately 60 people who spent the Antarctic winter at the Amundsen–Scott South Pole Station.<ref name="McGillPole">{{cite web
+ |title=The Gazette: Icy cold helps Antarctic scientists
+ |url=https://www.mcgill.ca/newsroom/channels/news/gazette-icy-cold-helps-antarctic-scientists-163465
+ |publisher=McGill University
+ |date=10 May 2010
+ |access-date=1 October 2026
+}}</ref> Together with fellow winter-over Dana Hrubes, he was responsible for keeping the South Pole Telescope operating during the winter, when temperatures fell below −70 °C and aircraft could not reach the station.<ref name="SmithsonianSPT" />
+
+The experience subsequently received media attention both for the unusual conditions under which the telescope was operated and for Vanderlinde's photography of the Antarctic sky.<ref name="UofTPhotos">{{cite web
+ |last=Vendeville
+ |first=Geoffrey
+ |title=Glimpses of the South Pole sky through U of T astronomer's lens
+ |url=https://www.utoronto.ca/news/glimpses-south-pole-sky-through-u-t-astronomer-s-lens
+ |publisher=University of Toronto
+ |date=28 September 2017
+ |access-date=1 October 2026
+}}</ref> Some of his photographs from the winter were later used in publications about Antarctic astronomy and the South Pole Telescope.<ref name="SmithsonianSPT" />
+
+A major result of Vanderlinde's work with the South Pole Telescope was the first catalog of galaxy clusters selected through the [[Sunyaev–Zeldovich effect]] (SZE). In 2010 while at McGill University, Vanderlinde was lead author of an analysis of the SPT's 2008 survey data that identified 21 confirmed galaxy clusters in 178 square degrees of sky.<ref name="Vanderlinde2010">{{cite journal
+ |last1=Vanderlinde
+ |first1=K.
+ |last2=Crawford
+ |first2=T. M.
+ |last3=de Haan
+ |first3=T.
+ |last4=Dudley
+ |first4=J. P.
+ |last5=Shaw
+ |first5=L.
+ |display-authors=3
+ |title=Galaxy Clusters Selected with the Sunyaev-Zel'dovich Effect from 2008 South Pole Telescope Observations
+ |journal=The Astrophysical Journal
+ |volume=722
+ |issue=2
+ |pages=1180–1196
+ |date=2010
+ |doi=10.1088/0004-637X/722/2/1180
+ |arxiv=1003.0003
+}}</ref> The catalog demonstrated the ability of SZE surveys to find massive clusters over a wide range of redshifts. Because the strength of the SZE signal is nearly independent of a cluster's distance, the technique is particularly effective for finding massive clusters at high redshift. The abundance of such clusters is sensitive to the growth of cosmic structure. Combining the SPT cluster sample with seven-year [[Wilkinson Microwave Anisotropy Probe|WMAP]] data improved constraints on both the amplitude of matter fluctuations, {{math|σ{{sub|8}}}}, and the dark-energy equation-of-state parameter, {{math|w}}, by approximately 50 percent compared with WMAP alone.<ref name="Vanderlinde2010" />
+
+===CHIME===
+
+Vanderlinde led one of the three primary university teams that developed the [[Canadian Hydrogen Intensity Mapping Experiment]] (CHIME), a novel radio telescope at the [[Dominion Radio Astrophysical Observatory]] near Penticton, British Columbia.<ref name="NRCCHIME">{{cite web
+ |title=Canadian Hydrogen Intensity Mapping Experiment (CHIME)
+ |url=https://www.canada.ca/en/national-research-council/news/2017/09/canadian_hydrogenintensitymappingexperimentchime.html
+ |publisher=National Research Council Canada
+ |date=7 September 2017
+ |access-date=1 October 2026
+}}</ref>
+
+CHIME was originally conceived as a cosmological instrument for measuring the distribution of neutral hydrogen and using [[baryon acoustic oscillation]]s to study the expansion history of the Universe. Its unusual design uses four stationary cylindrical reflectors and a large digital correlator rather than mechanically steering the telescope.<ref>{{cite journal
+ |last=Vanderlinde
+ |first=Keith
+ |title=Unveiling the radio cosmos
+ |journal=Nature Astronomy
+ |volume=1
+ |pages=0037
+ |date=2017
+ |doi=10.1038/s41550-017-0037
+}}</ref> Later, a fast radio burst backend was conceived and added to the project.
+
+The design and implementation of CHIME was distributed among several Canadian institutions, with major hardware efforts based at the [[University of British Columbia]] led by Mark Halpern, [[McGill University]] led by Matt Dobbs, and the [[University of Toronto]] led by Keith Vanderlinde. Vanderlinde's group developed the GPU-based X-engine and spatial-processing system.<ref name="CHIMEGPU" /><ref name="Denman2020" />
+
+CHIME began science operations in 2017 and subsequently became an important instrument not only for hydrogen-intensity mapping but also for the discovery and study of [[fast radio burst]]s and for pulsar observations. Vanderlinde has remained a CHIME co-investigator and has also been involved in the development of the CHIME/FRB outrigger system for very-long-baseline localization of FRBs.<ref name="GGIA_acticle">{{cite web
+ |title=CHIME wins Governor General's Innovation Award
+ |url=https://www.utoronto.ca/celebrates/chime-wins-governor-general-s-innovation-award
+ |publisher=University of Toronto
+ |date=29 July 2020
+ |access-date=1 October 2026
+}}</ref><ref name="VanderlindeCHIME">{{cite web
+ |title=CHIME
+ |url=https://www.dunlap.utoronto.ca/~vanderlinde/chime.html
+ |publisher=Dunlap Institute for Astronomy & Astrophysics, University of Toronto
+ |access-date=1 October 2026
+}}</ref>
+
+===CHORD===
+
+Vanderlinde is a co-principal investigator and telescope architect and telescope architect<ref name="CHORD" /> of the Canadian Hydrogen Observatory and Radio-transient Detector (CHORD), a successor to CHIME being constructed at the Dominion Radio Astrophysical Observatory.<ref name="CHORD" /> McGill University identified Vanderlinde as the external team lead for the project when its major infrastructure funding was announced.<ref name="McGillCHORD">{{cite web
+ |title=$110M for Nine Innovative McGill Research Projects
+ |url=https://www.mcgill.ca/research/channels/news/110m-nine-innovative-mcgill-research-projects-329218
+ |publisher=McGill University
+ |access-date=1 October 2026
+}}</ref>
+
+CHORD extends the techniques developed for CHIME using an array of 512 six-metre dishes equipped with ultra-wideband receivers covering approximately 300 to 1500 MHz. The project is designed for studies of fast radio bursts, pulsars, neutral-hydrogen cosmology, and radio continuum sources.<ref name="CHORD" />
+
+==Personal life==
+
+Vanderlinde has undertaken long-distance bicycle touring. Before his academic career, he bicycled from Boston to San Francisco with two companions, Jacob Abernethy and Damien Burke.<ref name="AbernethyBike">{{cite web
+ |last=Abernethy
+ |first=Jacob
+ |title=Other Stuff
+ |url=https://jakeabernethy.github.io/other-stuff/
+ |access-date=1 October 2026
+}}</ref>
+
+<!-- NOTE FOR EDITORS:
+The bicycle trip is supported by a personal webpage belonging to one of
+Vanderlinde's cycling companions rather than an independent publication.
+A newspaper, magazine, alumni profile, interview, or other independent
+source should replace this citation if one can be located - but I couldn't find one.
+-->
+
+Vanderlinde took up photography during the winter at the South Pole as a way of documenting the environment and the Antarctic sky. His photographs include images of the South Pole Telescope, aurorae, the Milky Way, and atmospheric and ice phenomena around the station.<ref name="UofTPhotos" /> His photographs have subsequently appeared in science publications and articles about Antarctic astronomy.<ref name="SmithsonianSPT" />
+
+==Awards and honours==
+
+* [[Canadian Institute for Advanced Research]] Junior Fellowship<ref name="TEDxBio" />
+* Member of the CHIME collaboration awarded the 2020 Governor General's Innovation Award<ref name="GGIA">{{cite web
+ |title=Canadian Hydrogen Intensity Mapping Experiment (CHIME)
+ |url=https://innovation.gg.ca/winner/chime/
+ |website=Governor General's Innovation Awards
+ |publisher=Office of the Governor General of Canada
+ |access-date=2 October 2026
+}}</ref>
+* Shared the 2022 Brockhouse Canada Prize for Interdisciplinary Research in Science and Engineering <ref name="NSERCBrockhouse">{{cite web
+ |title=Canadian Hydrogen Intensity Mapping Experiment (CHIME) team
+ |url=https://nserc-crsng.canada.ca/en/profile/canadian-hydrogen-intensity-mapping-experiment-chime-team
+ |publisher=Natural Sciences and Engineering Research Council of Canada
+ |access-date=2 October 2026
+}}</ref><ref name="CIFARBrockhouse">{{cite web
+ |title=CHIME team wins Brockhouse Canada Prize; CIFAR members among recipients
+ |url=https://cifar.ca/cifarnews/2022/10/27/chime-team-wins-brockhouse-canada-prize-cifar-members-among-recipients/
+ |publisher=Canadian Institute for Advanced Research
+ |date=27 October 2022
+ |access-date=2 October 2026
+}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+
+==External links==
+* {{Official website|https://www.dunlap.utoronto.ca/~vanderlinde/}}
+
+{{Authority control}}
+
+[[:Category:Canadian cosmologists]]
+[[:Category:Canadian astrophysicists]]
+[[:Category:Radio astronomers]]
+[[:Category:Massachusetts Institute of Technology alumni]]
+[[:Category:University of Chicago alumni]]

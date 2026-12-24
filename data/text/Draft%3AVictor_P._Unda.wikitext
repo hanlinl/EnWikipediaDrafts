@@ -1,0 +1,128 @@
+{{AfC submission|d|ai|u=VUNDARP|ns=118|decliner=S0091|declinets=20261010174140|ts=20261010164218}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=This is will to be entirely rewritten without AI.  See [[WP:Your first article]].  [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 17:41, 10 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help organize, draft, and edit this biography, format Wikipedia citations, and identify possible sources. I reviewed and edited the content myself.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:VUNDARP|VUNDARP]] ([[User talk:VUNDARP|talk]]) 16:42, 10 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:VUNDARP|VUNDARP]] ([[User talk:VUNDARP|talk]]) 03:48, 10 October 2026 (UTC)}}
+
+----
+
+{{Short description|Chilean-American author and researcher}}
+{{Draft topics|biography}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+'''Victor P. Unda''' is a Chilean-American author, researcher, and visual artist. His work spans Chilean social history, agricultural bioinformatics, artificial intelligence, fiction, and painting. His academic publications include a 2005 dissertation concerning women's participation in the 1973 El Teniente miners' strike in Chile, a coauthored 2018 journal article on agricultural genomics databases, and a 2026 artificial intelligence preprint.<ref name="wsu"/><ref name="agbiodata"/><ref name="arxiv"/> His literary works include ''Truquerio'', ''La última noche de noviembre'', and ''Between Justice and Time''.<ref name="goodreads">{{cite web |title=Victor P. Unda (Author) |website=Goodreads |url=https://www.goodreads.com/author/show/20483482.Victor_P_Unda |access-date=2026-10-10}}</ref><ref name="booklife"/>
+
+[[File:Victor P Unda.jpg|thumb|Victor P. Unda]]
+
+== Background and family ==
+
+Victor P. Unda is Chilean-American and of Chilean and Basque ancestry. Born in Chile, he grew up on Washington's Olympic Peninsula in the United States.
+
+Unda's mother was Juana del Carmen Rodríguez Arias, known within her family as Juanita. According to Unda's family account, she participated in women's organizing in the El Teniente mining community of Rancagua, Chile, during the presidency of Salvador Allende, including activities associated with Radio Rancagua and the representation of mining families.
+
+Women's participation in the El Teniente labor conflict included the occupation of Radio Rancagua in May 1973. Historian Margaret Power documented the occupation and the involvement of women supporting the miners, drawing on contemporary reporting in ''El Rancagüino''.<ref>{{cite book |last=Power |first=Margaret |title=La mujer de derecha: El poder femenino y la lucha contra Salvador Allende, 1964–1973 |publisher=Centro de Investigaciones Diego Barros Arana |year=2008 |url=https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0064551.pdf |pages=118–119}}</ref>
+
+Contemporary newspaper coverage also documented a delegation of miners' wives who met President Salvador Allende at La Moneda in Santiago to discuss the labor dispute.<ref>{{cite news |title=Esposas de mineros piden a estos regresar a Rancagua |newspaper=La Nación |date=27 June 1973 |url=https://arpa.udp.cl/uploads/r/cenfoto-udp/d/4/b/d4ba38eabeb9acf0dc24ed5bce4023a132677439ca2f9f4d225349ddf19b4241/LN_1973_06_27_flat.pdf}}</ref>
+
+=== Religious affiliation ===
+
+In the early 1980s, Unda became acquainted with the [[Bahá'í Faith]] and subsequently became a Bahá'í. His interest in the faith was influenced by its emphasis on education, moral development, character, and service to humanity.
+
+The Bahá'í Faith emphasizes the importance of education and the development of moral and spiritual qualities.<ref name="bahai-education">{{cite web |title=The Right to Education |website=Bahá'í International Community |url=https://www.bahai.org/fa/documents/bic/right-education |access-date=2026-10-09}}</ref><ref name="bahai-character">{{cite web |title=Bahá'í Education |website=Bahá'í Reference Library |url=https://reference.bahai.org/en/t/c/BE/be-72.html |access-date=2026-10-09}}</ref>
+
+== Education ==
+
+Victor P. Unda studied computer science at NUR University in Bolivia and pursued studies in sociology and American Studies at Washington State University in the United States.
+
+In 2005, Unda completed a dissertation titled ''The spontaneous women's movement of Chile: the 1973 protest at El Teniente State Mining Company in Rancagua, Chile''. The dissertation, cataloged by Washington State University Libraries under the name Victor P. Unda Rodriguez, examines women's participation in the social and political conflict surrounding the El Teniente mining community in Rancagua, Chile.<ref name="wsu">{{cite thesis |last=Unda Rodriguez |first=Victor P. |title=The spontaneous women's movement of Chile: the 1973 protest at El Teniente State Mining Company in Rancagua, Chile |year=2005 |publisher=Washington State University Libraries |url=https://searchit.libraries.wsu.edu/discovery/fulldisplay?docid=alma99325847510101842}}</ref>
+
+Unda was accepted into a doctoral program at the [[University of Chile]] in Santiago but did not enroll.
+
+== Academic and professional career ==
+
+=== University teaching ===
+
+Unda's academic career has included teaching, educational technology, and course development at Washington State University, the University of California, Irvine, and the University of Kansas. His work has included online instruction and the development of university courses.
+
+He has also worked with NUR University and UPTESA in Bolivia, contributing to academic and educational activities.
+
+=== Humanitarian and community work ===
+
+Unda worked with International Hope on initiatives focused on healthcare access and community services in rural South American communities. This work formed part of his broader involvement in education, international development, and community-based projects.
+
+== Research ==
+
+=== Artificial intelligence and Victor Evidence ===
+
+Unda is the founder of Victor Evidence, an independent artificial intelligence research and technology initiative associated with the development of Victor Evidence and VictorMind. The systems are being developed and evaluated as part of research into evidence assessment, deterministic decision processes, and artificial intelligence applications.<ref name="victorevidence">{{cite web |title=Victor Evidence |website=Victor Evidence |url=https://victorevidence.com/ |access-date=2026-10-10}}</ref>
+
+In 2026, Unda authored the arXiv preprint ''Controllable Evidence Selection in Retrieval-Augmented Question Answering via Deterministic Utility Gating''. The paper examines deterministic evidence selection in retrieval-augmented question-answering systems.<ref name="arxiv">{{cite arXiv |last=Unda |first=Victor P. |title=Controllable Evidence Selection in Retrieval-Augmented Question Answering via Deterministic Utility Gating |eprint=2603.18011 |year=2026 |class=cs.CL }}</ref>
+
+The preprint is listed in academic literature databases including NASA Astrophysics Data System (ADS) and Semantic Scholar.<ref>{{Cite arXiv|last1=Unda |first1=Victor P. |title=Controllable Evidence Selection in Retrieval-Augmented Question Answering via Deterministic Utility Gating |date=2026 |class=cs.CL |eprint=2603.18011 }}</ref><ref>{{cite web |title=Controllable Evidence Selection in Retrieval-Augmented Question Answering via Deterministic Utility Gating |website=Semantic Scholar |s2cid=286669647 |url=https://www.semanticscholar.org/paper/Controllable-Evidence-Selection-in-Question-via-Unda/db9785ffd4341c261798cc2c30caf8f2e9f32b3f |access-date=2026-10-10}}</ref>
+
+The Victor Evidence website describes VictorMind and Victor Evidence as research systems undergoing testing and evaluation, rather than validated production or clinical systems.<ref name="victorevidence"/>
+
+=== Agricultural bioinformatics ===
+
+Unda was a coauthor of "AgBioData consortium recommendations for sustainable genomics and genetics databases for agriculture", published in ''Database'' in 2018. The paper addressed the long-term sustainability, interoperability, accessibility, and management of databases used in agricultural genomics and genetics research.<ref name="agbiodata">{{cite journal |last=Harper |first=Lisa |title=AgBioData consortium recommendations for sustainable genomics and genetics databases for agriculture |journal=Database |year=2018 |doi=10.1093/database/bay088 |pmid=30239679 |display-authors=etal |pmc=6146126 }}</ref>
+
+His affiliation in the publication was the Department of Horticulture at Washington State University.<ref name="agbiodata"/>
+
+=== Research on women's participation in the El Teniente mining conflict ===
+
+Unda's 2005 dissertation, ''The spontaneous women's movement of Chile: the 1973 protest at El Teniente State Mining Company in Rancagua, Chile'', examines the participation and political mobilization of women associated with the El Teniente mining community during the presidency of Salvador Allende. The dissertation is cataloged by Washington State University Libraries under the name Victor P. Unda Rodriguez.<ref name="wsu"/>
+
+The research draws on interviews with women involved in the movement, their accounts of organizing activities, and contemporary newspaper coverage. It examines how women in mining families participated in collective action and public debate during a period of political and economic conflict in Chile.<ref name="wsu"/>
+
+An important episode in this history was the occupation of Radio Rancagua by women supporting the El Teniente miners. Historian Margaret Power documents the occupation in ''La mujer de derecha: El poder femenino y la lucha contra Salvador Allende, 1964–1973'', drawing on contemporary reporting in ''El Rancagüino''. The occupation began in May 1973 and provided a means for the women to communicate their position publicly.<ref>{{cite book |last=Power |first=Margaret |title=La mujer de derecha: El poder femenino y la lucha contra Salvador Allende, 1964–1973 |publisher=Centro de Investigaciones Diego Barros Arana |year=2008 |url=https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0064551.pdf |pages=118–119}}</ref>
+
+Contemporary reporting also documented a delegation of miners' wives who met President Salvador Allende at La Moneda in Santiago in June 1973 to discuss the labor dispute.<ref>{{cite news |title=Esposas de mineros piden a estos regresar a Rancagua |newspaper=La Nación |date=27 June 1973 |url=https://arpa.udp.cl/uploads/r/cenfoto-udp/d/4/b/d4ba38eabeb9acf0dc24ed5bce4023a132677439ca2f9f4d225349ddf19b4241/LN_1973_06_27_flat.pdf}}</ref>
+
+The historical background included Chile's nationalization of its major copper mining operations, including El Teniente, in July 1971. During the following years, disputes developed over wages, salary adjustments, bonuses, and other employment benefits.
+
+Workers maintained that the state-owned mining company had not paid the full amounts owed under existing wage-adjustment provisions. Chilean parliamentary proceedings in 1973 documented claims concerning outstanding differences in salaries, bonuses, and other compensation.<ref name="wages">{{cite web |title=Antecedentes de hecho y de derecho |website=Biblioteca del Congreso Nacional de Chile |url=https://www.bcn.cl/laborparlamentaria/documento?id=579100 |access-date=2026-10-09}}</ref>
+
+The El Teniente miners' strike began in April 1973, during the presidency of Salvador Allende and several months before the military coup of 11 September 1973.<ref>{{cite web |title=Del Frente Popular al 11-09-1973 |website=Biblioteca del Congreso Nacional de Chile |url=https://www.bcn.cl/conmemoracion50-septiembre-1973/crisis_integral.html |access-date=2026-10-10}}</ref> Women's participation in the conflict, including their organizing activities and public interventions, forms the central subject of Unda's dissertation.<ref name="wsu"/>
+
+== Literary career ==
+
+Unda writes fiction in English and Spanish. His author listings include works addressing historical settings, political conflict, espionage, and related themes.<ref name="goodreads"/><ref name="authorprofile">{{cite web |title=Victor P. Unda |website=BookLife |url=https://booklife.com/profile/victor-p-unda-78770 |access-date=2026-10-10}}</ref>
+
+Unda's novel ''La última noche de noviembre'' was published through Caligrama, which maintains an author profile and lists the work in its catalogue.<ref>{{cite web |title=V. Unda |website=Caligrama Editorial |url=https://www.caligramaeditorial.com/autor/v-unda |access-date=2026-10-10}}</ref>
+
+=== Books ===
+
+* ''Truquerio''.<ref name="truquerio">{{cite web |title=Truquerio |website=Goodreads |url=https://www.goodreads.com/book/show/59641047-truquerio |access-date=2026-10-09}}</ref>
+* ''La última noche de noviembre: Un amor en tiempos del régimen'' (2018; Caligrama edition listed in 2021). ISBN 9788417505004.<ref name="noviembre">{{cite web |title=La última noche de noviembre |website=Goodreads |url=https://www.goodreads.com/book/show/57359645-la-ultima-noche-de-noviembre |access-date=2026-10-10}}</ref><ref>{{cite web |title=La última noche de noviembre |website=Librotea |date=15 November 2018 |url=https://librotea.eldiario.es/libros/la-ultima-noche-de-noviembre |access-date=2026-10-10}}</ref><ref>{{cite web |title=La última noche de noviembre: Un amor en tiempos del régimen |website=Escritores.org |url=https://escritores.org/libros/index.php/item/la-ultima-noche-de-noviembre-un-amor-en-tiempos-del-regimen |access-date=2026-10-10}}</ref>
+* ''Between Justice and Time'' (2020). ISBN 9798643350231.<ref name="booklife">{{cite web |title=Between Justice and Time by Victor P Unda |website=BookLife |url=https://booklife.com/project/between-justice-and-time-49114 |access-date=2026-10-09}}</ref>
+* ''El secreto de Frank: Un espía y su radio''.
+* ''A Secret Agent Abroad: Ferrer's Covert Mission''.
+
+=== Critical reception ===
+
+The BookLife project page for ''Between Justice and Time'' includes a critical discussion of the novel and reproduces commentary attributed to ''Self-Publishing Review''.<ref name="booklife"/>
+
+A critical assessment reproduced on the BookLife project page for ''Between Justice and Time'' described the novel as a historical espionage thriller combining wartime settings, political intrigue, and family relationships. The assessment praised its pacing and narrative scope while noting limitations in descriptive language and shifts in narrative perspective. The page also includes a favorable excerpt attributed to ''Self-Publishing Review''.<ref name="booklife"/>
+
+== Visual art ==
+
+Unda also produces paintings, with works listed through his Saatchi Art gallery.<ref name="gallery">{{cite web |title=Victor Unda |website=Saatchi Art |url=https://www.saatchiart.com/victorpunda |access-date=2026-10-09}}</ref>
+
+=== Selected paintings ===
+
+* ''Danger Planet'' (2025), acrylic on canvas.<ref name="danger">{{cite web |title=Danger Planet Painting by Victor Unda |website=Saatchi Art |url=https://www.saatchiart.com/art/Painting-Danger-Planet/2695899/12678731/view |access-date=2026-10-09}}</ref>
+* ''SOFIA''.<ref name="gallery"/>
+* ''W$R''.<ref name="gallery"/>
+
+== Selected academic publications ==
+
+* Unda Rodriguez, Victor P. (2005). ''The spontaneous women's movement of Chile: the 1973 protest at El Teniente State Mining Company in Rancagua, Chile''. Washington State University Libraries.<ref name="wsu"/>
+* Harper, Lisa, et al. (2018). "AgBioData consortium recommendations for sustainable genomics and genetics databases for agriculture". ''Database'', bay088. doi:10.1093/database/bay088.<ref name="agbiodata"/>
+* Unda, Victor P. (2026). ''Controllable Evidence Selection in Retrieval-Augmented Question Answering via Deterministic Utility Gating''. arXiv:2603.18011.<ref name="arxiv"/>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

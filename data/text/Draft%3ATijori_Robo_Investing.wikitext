@@ -1,0 +1,204 @@
+{{AfC submission|d|corp|u=Shazzi0507|ns=118|decliner=Silvers Rayleigh|declinets=20261023183421|ts=20261023155844}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help research and prepare an initial draft about Tijori Robo Investing, including its company background, history, platform features and services. I reviewed and edited the text and added references. I am the CEO of the company and have a conflict of interest regarding the subject.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Shazzi0507|Shazzi0507]] ([[User talk:Shazzi0507|talk]]) 15:58, 23 October 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Shazzi0507|Shazzi0507]] ([[User talk:Shazzi0507|talk]]) 15:43, 23 October 2026 (UTC)}}
+
+----
+
+{{Short description|Pakistani securities advisory company}}
+{{Draft topics|business-and-economics}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+== Introduction ==
+'''Tijori Robo Investing''' is a Pakistani digital investment advisory platform operated by Shaikha Robo Securities (Private) Limited, a securities adviser licensed by the Securities and Exchange Commission of Pakistan (SECP). The platform provides risk-based investment portfolios and securities advisory services, with brokerage execution and custody services provided through Chase Securities.<ref>{{Cite web |title=Tijori Robo Investing {{!}} Investing Without the Guesswork |url=https://www.tijoriinvest.pk/ |access-date=2026-10-23 |website=www.tijoriinvest.pk |language=en}}</ref>
+
+Tijori is designed primarily for individuals seeking to participate in Pakistan's equity markets through a structured investment approach without independently selecting and allocating every security in their investment portfolios. The platform incorporates features commonly associated with robo-investing technology, including investor risk profiling, model portfolio allocation, proportionate investment calculations and portfolio rebalancing tools.<ref>{{Cite web |title=Tijori Robo Investing {{!}} Investing Without the Guesswork |url=https://www.tijoriinvest.pk/ |access-date=2026-10-23 |website=www.tijoriinvest.pk |language=en}}</ref>
+
+Brokerage and custody services associated with the platform are provided through Chase Securities Pakistan (Private) Limited, a securities broker registered with the Securities and Exchange Commission of Pakistan (SECP) and a Trading Rights Entitlement Certificate (TREC) holder of the Pakistan Stock Exchange. Shaikha Robo Securities provides the technology platform and investment interface, while Chase Securities provides the brokerage infrastructure through which client securities transactions are processed.<ref>{{Cite web |title=Shaikha Robo Securities Pvt Ltd Securities Advisor License |url=https://www.tijoriinvest.pk/assets/SECP%20Securities%20Futures%20License%20Shaikha%20Robo%20Securities-BRzTSfXf.pdf}}</ref>
+
+The platform operates through a non-discretionary transaction model in which users retain responsibility for reviewing and authorizing securities transactions. Investment allocations and transaction calculations may be generated through software, but orders require client authorization before submission for execution.
+
+Tijori's investment approach focuses on portfolio construction, diversification, periodic contributions and long-term participation in the equity market. The platform also provides educational resources intended to explain financial markets and investment concepts to retail users.<ref>{{Cite web |title=Tijori Robo Investing {{!}} Investing Without the Guesswork |url=https://www.tijoriinvest.pk/ |access-date=2026-10-23 |website=www.tijoriinvest.pk |language=en}}</ref>
+
+== History ==
+
+=== Corporate background ===
+Tijori Robo Investing was developed as a digital investment initiative intended to make participation in Pakistan's capital markets more accessible to individual investors.
+
+The platform is associated with Shaikha Robo Securities (Private) Limited, a private company incorporated in Pakistan. Its founder and chief executive officer, Shahzeb Shaikha, has professional experience in financial services, securities brokerage and wealth management, including roles at Prudential Financial and Oppenheimer & Co. Inc. His professional background includes United States FINRA Series 7 and Series 66 registrations and Accredited Portfolio Management Advisor (APMA) credentials.<ref>{{Cite web |title=IAPD - Investment Adviser Public Disclosure - Homepage |url=https://adviserinfo.sec.gov/individual/summary/7816229 |access-date=2026-10-23 |website=adviserinfo.sec.gov}}</ref><ref>{{Cite web |title=IFMP Financial Advisors Certification |url=https://www.linkedin.com/in/shahzeb-shaikha-apma%C2%AE-a028a214/overlay/Certifications/1769333781/treasury/?profileId=ACoAAAL6nSIB8mTxna_nv4bdOpH_-JF1hppKta0}}</ref><ref>{{Cite web |title=APMA Certification |url=https://www.linkedin.com/in/shahzeb-shaikha-apma%C2%AE-a028a214/overlay/Certifications/1977458591/treasury/?profileId=ACoAAAL6nSIB8mTxna_nv4bdOpH_-JF1hppKta0}}</ref>
+
+The development of Tijori was influenced by the challenges encountered by retail investors when entering securities markets, including the need to select individual companies, assess investment risk, determine appropriate allocations and monitor securities holdings.
+
+The company sought to address these challenges by developing a digital platform combining model portfolio methodology with securities brokerage infrastructure.
+
+=== Platform development ===
+Development of the Tijori software platform took place during 2026, encompassing web and mobile applications, backend services, portfolio management tools and integration with brokerage systems.
+
+Software development was undertaken by a Pakistan-based software development firm. The project included the implementation of account-opening workflows, subscription management, portfolio allocation calculations, order-processing interfaces, investment activity monitoring and administrative functions.
+
+The portfolio management engine was designed to calculate stock allocations based on predefined portfolio models and available investment amounts. Because securities on the Pakistan Stock Exchange are generally traded in whole shares, the software incorporates calculations accounting for share quantities, market prices and residual cash.
+
+Additional functionality was developed to support proportionate investments, partial portfolio liquidation, cash withdrawals and portfolio rebalancing.
+
+The company also developed administrative workflows for reviewing investor information, processing account-related requests and coordinating activities with the executing brokerage firm.
+
+=== Relationship with Chase Securities ===
+Tijori established a technology and brokerage integration arrangement with Chase Securities Pakistan (Private) Limited to provide access to regulated securities-market infrastructure.
+
+Chase Securities was incorporated in April 2021 and holds Pakistan Stock Exchange TREC No. 526. It is registered as a securities broker with the Securities and Exchange Commission of Pakistan.<ref>{{Cite web |title=About Us - Chase Securities |url=https://chasesecurities.com/about-us/ |access-date=2026-10-23 |website=chasesecurities.com |language=en-US}}</ref>
+
+Under the operating arrangement, Chase Securities is responsible for brokerage account infrastructure, trade execution, custody arrangements and relevant broker-side compliance functions.
+
+Tijori provides a separate digital interface through which investors can access portfolio construction tools, account information and transaction functionality.
+
+The arrangement separates the software and investment interface from the brokerage services used to execute transactions on the Pakistan Stock Exchange.
+
+=== Commercial introduction ===
+During 2026, Shaikha Robo Securities undertook software development, brokerage integration, operational preparation and regulatory processes associated with introducing Tijori to the Pakistani retail investment market.
+
+The platform's initial product structure comprised two subscription-based service tiers: Robo Pro and Robo Elite.<ref>{{Cite web |title=Tijori Robo Investing {{!}} Investing Without the Guesswork |url=https://www.tijoriinvest.pk/pricing |access-date=2026-10-23 |website=www.tijoriinvest.pk |language=en}}</ref>
+
+Robo Pro was designed around model portfolio investing, while Robo Elite extended the platform's functionality to include separately managed individual stock selections by users.
+
+The company's commercial strategy emphasized mobile account access, investment education, structured portfolio construction and a subscription-based service model.
+
+The platform will be commercially launched very soon.
+
+== Platform and services ==
+
+=== Investment model ===
+Tijori uses a model portfolio approach in which securities are organized into predefined investment allocations.
+
+Rather than requiring investors to independently determine the percentage of their capital to allocate to each security, the platform uses portfolio models that specify target allocations.
+
+The intended allocation depends on the investor's selected risk profile. The platform calculates the share quantities associated with an investment amount, subject to applicable share prices and whole-share trading constraints.
+
+The resulting transactions are presented to the investor for authorization.
+
+As securities prices change, actual portfolio allocations may differ from their original targets. The platform includes rebalancing functionality intended to facilitate adjustments to these allocations.
+
+=== Investor risk profiling ===
+The platform uses investor risk profiling to help determine the suitability of available portfolio models.
+
+Its initial risk classifications include:
+
+* Conservative
+* Moderate
+* Aggressive
+* Very Aggressive
+
+These classifications distinguish portfolios according to their intended levels of investment risk and exposure to equity-market fluctuations.
+
+Investor information is collected during account opening, including financial circumstances, investment goals and risk-related preferences.
+
+The risk-profile process is intended to align portfolio selection with the user's stated investment characteristics. It does not eliminate investment risk or guarantee a particular investment outcome.
+
+=== Robo Pro ===
+'''Robo Pro''' is Tijori's model portfolio investment service, intended primarily for individuals seeking a structured approach to stock-market investing.
+
+The service provides access to predefined stock portfolios constructed according to investment risk classifications.
+
+After completing account onboarding and selecting a portfolio model, users may allocate funds to the portfolio through the application.
+
+The software determines proposed share quantities and investment allocations based on the portfolio's target weights, available capital and relevant market prices.
+
+Users review and authorize the proposed transactions before they are submitted for execution through Chase Securities.
+
+Robo Pro also provides portfolio valuation, holdings information, transaction records and tools for additional investments, withdrawals and portfolio rebalancing.
+
+The model is intended to reduce the amount of individual stock selection and allocation work required of retail investors while maintaining client control over transaction authorization.
+
+=== Robo Elite ===
+'''Robo Elite''' is an expanded subscription tier combining model portfolio investment functionality with self-directed securities investing.<ref>{{Cite web |title=Tijori Robo Investing {{!}} Investing Without the Guesswork |url=https://www.tijoriinvest.pk/invest/build |access-date=2026-10-23 |website=www.tijoriinvest.pk |language=en}}</ref>
+
+In addition to the model portfolio features provided through Robo Pro, Robo Elite allows users to select and trade eligible individual securities through a separate self-managed investment section.
+
+The service is intended for investors who wish to maintain a structured model portfolio while exercising independent control over additional stock selections.
+
+The platform distinguishes model portfolio holdings from self-managed holdings to support separate portfolio tracking and transaction management.
+
+Self-directed investment decisions remain the responsibility of the user, while transaction execution is provided through the integrated brokerage infrastructure.
+
+=== Portfolio construction and allocation ===
+Tijori's initial model portfolio system uses selected equities listed on the Pakistan Stock Exchange.
+
+Portfolio models specify target percentage allocations to individual securities. These allocations are used to calculate suggested securities purchases based on the investor's selected model and investment amount.
+
+The platform does not use fractional-share purchases. As a result, actual allocations may differ from target allocations when the investor's available capital cannot be divided precisely according to the model's percentage weights.
+
+Unallocated amounts may remain as cash within the brokerage account.
+
+Additional investments can be calculated with reference to portfolio targets and existing holdings.
+
+=== Rebalancing ===
+Portfolio rebalancing is a process through which the composition of an investment portfolio is adjusted toward its intended target allocations.
+
+Tijori includes functionality for calculating securities transactions associated with portfolio rebalancing.
+
+Changes in the market value of individual holdings can cause their weights within a portfolio to increase or decrease over time. Rebalancing calculations determine the securities transactions required to reduce these differences.
+
+The platform's initial design provides for optional, user-authorized rebalancing rather than continuous discretionary trading.
+
+Where rebalancing involves both sales and purchases, the transactions are handled through separate authorization stages.
+
+=== Deposits and withdrawals ===
+Tijori provides digital tools for viewing available brokerage cash balances, making additional investments and initiating withdrawals.
+
+The platform distinguishes between balances available for investment and settled balances eligible for withdrawal.
+
+Investors may request withdrawals from their available settled funds. Where a requested withdrawal exceeds the cash available for withdrawal, the platform can calculate securities sales intended to raise the required amount.
+
+Such sales remain subject to market conditions, execution charges, settlement requirements and user authorization.
+
+The platform also supports additional contributions to existing model portfolios, allowing investors to increase their holdings over time according to the selected investment structure.
+
+=== Brokerage integration and transaction execution ===
+Securities transactions initiated through Tijori are processed through Chase Securities' brokerage infrastructure.
+
+The platform supports transaction preparation and authorization through its mobile interface. Investors are required to authorize securities orders before they are submitted for execution.
+
+The software is designed around market-order execution during applicable Pakistan Stock Exchange trading hours.
+
+Brokerage commissions, statutory charges and other applicable transaction expenses may apply according to the relevant brokerage arrangements and market requirements.
+
+Securities transactions remain subject to execution availability, prevailing market conditions and settlement procedures.
+
+=== Portfolio monitoring and account activity ===
+Tijori provides a portfolio dashboard displaying account valuation, cash information, securities holdings and investment performance.
+
+The application includes transaction records covering securities purchases, sales and other account activity.
+
+Investors can view available cash information, including distinctions between settled and unsettled balances where applicable.
+
+The platform also includes graphical portfolio valuation tools intended to help users monitor changes in account value.
+
+Portfolio valuations reflect securities market prices and account cash balances and may fluctuate due to market movements, transactions and other account activity.
+
+=== Investment education and financial planning tools ===
+In addition to transaction functionality, Tijori incorporates educational resources intended for investors with varying levels of experience.
+
+The platform provides articles addressing investment principles, financial markets, risk, portfolio construction and long-term investing.
+
+It also includes a growth-potential calculator that allows users to model hypothetical investment outcomes using variables such as initial investment amount, recurring contributions, investment duration and assumed annual returns.<ref>{{Cite web |title=Tijori Robo Investing {{!}} Investing Without the Guesswork |url=https://www.tijoriinvest.pk/ |access-date=2026-10-23 |website=www.tijoriinvest.pk |language=en}}</ref>
+
+The calculator produces illustrations based on user-selected assumptions rather than predictions of future market performance.
+
+=== Investment risk ===
+Tijori's portfolios are exposed to the risks associated with investing in publicly traded securities.
+
+These include equity-market fluctuations, company-specific developments, liquidity conditions and changes in broader economic and financial-market conditions.
+
+Portfolio diversification and investment allocation methodologies may reduce concentration in individual securities but do not eliminate the possibility of financial loss.
+
+The platform's use of software-based investment calculations does not guarantee investment performance or protect investors against market declines.
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}The following sources provide factual background for this working draft. They are predominantly primary sources and do not, by themselves, establish the independent notability required for Wikipedia publication.
+
+# '''Tijori Robo Investing — Official Website.''' Information concerning the platform, investment services, product tiers, subscription structure and operating arrangements. <nowiki>https://www.tijoriinvest.pk/</nowiki>
+# '''Tijori Robo Investing — Who We Are.''' Company background, leadership, operating model and regulatory information. <nowiki>https://tijoriinvest.pk/about/who-we-are</nowiki>
+# '''Chase Securities Pakistan (Private) Limited — About Us.''' Information concerning the brokerage firm's incorporation, registration and Pakistan Stock Exchange trading entitlement. <nowiki>https://chasesecurities.com/about-us/</nowiki>

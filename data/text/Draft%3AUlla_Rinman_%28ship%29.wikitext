@@ -1,0 +1,70 @@
+{{AfC submission|d|ai|u=Jajego|ns=118|decliner=Helpful Raccoon|declinets=20260930235505|reason2=nn|ts=20260930141423}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=weser-maritime-news.de is a self-published blog, so not a [[WP:RS|reliable source]]. The Göteborgs-Posten article does not contain significant coverage of the ship, and Norlengs is not an independent source. Also, accepting newly added text from ChatGPT is not allowed under [[WP:LLM]]. [[User:Helpful Raccoon|Helpful Raccoon]] ([[User talk:Helpful Raccoon|talk]]) 23:55, 30 September 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://chatgpt.com/share/6abd1930-8a50-83eb-bb79-d4d762ab1cc3</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Jajego|Jajego]] ([[User talk:Jajego|talk]]) 14:14, 30 September 2026 (UTC)}}
+
+----
+
+{{Short description|Norwegian research and expedition vessel}}
+{{Draft topics|northern-europe|transportation}}
+{{AfC topic|other}}
+
+{{Infobox ship
+| infobox_caption = nodab
+| display_title   = ital
+
+| section1 = {{Infobox ship/image
+ | image         = Ulla Rinman Halmstad IMG 3697 built 1970.JPG
+ | image_caption = ''Ulla Rinman'' in Adventfjorden, Svalbard, in 2012
+ | image_alt     = Ulla Rinman on the water in Svalbard
+ }}
+
+| section2 = {{Infobox ship/career
+ | country        = Norway
+ | flag           = {{Shipboxflag|Norway}}
+ | name           = ''Ulla Rinman''
+ | operator       = Norlengs<ref name="norlengs">{{cite web |title=MV Ulla Rinman |url=https://www.norlengs.com/mv-ulla-rinman |website=Norlengs |access-date=2026-09-30 |language=en}}</ref>
+ | homeport       = [[Longyearbyen]], [[Svalbard]]<ref name="norlengs" />
+ | completed      = 1970<ref name="wmn2025" />
+ | identification = {{ubl
+  | {{Call sign|LKTQ}}
+  | {{MMSI|257183000}}
+  }}<ref name="norlengs" />
+ | status         = In service
+ }}
+
+| section3 = {{Infobox ship/characteristics
+ | header_caption        = Current configuration
+ | type                  = Research and expedition vessel<ref name="norlengs" />
+ | length                = {{convert|23.82|m|ftin|abbr=on}}<ref name="norlengs" />
+ | beam                  = {{convert|6.90|m|ftin|abbr=on}}<ref name="norlengs" />
+ | draught               = {{convert|3.10|m|ftin|abbr=on}}<ref name="norlengs" />
+ | speed                 = {{convert|8.5|kn|km/h mph|abbr=on}} (cruising)<ref name="norlengs" />
+ | range                 = {{convert|3000|nmi|km mi|abbr=on}}<ref name="norlengs" />
+ | endurance             = 60 days / 1,600 nautical miles<ref name="norlengs" />
+ | capacity              = Up to 15 passengers<ref name="norlengs" />
+ | characteristics_notes = Steel hull with ice-breaking bow; ice strengthened.<ref name="norlengs" />
+ }}
+
+}}
+
+'''Ulla Rinman''' is a Norwegian-flagged research and expedition vessel and a former Swedish sea-rescue cruiser. Built in 1970, the vessel served at [[Rörö]] in the [[Gothenburg archipelago]] for 33 years before being sold for private use and later converted for Arctic expeditions.<ref name="wmn2025">{{cite web |last=Eckardt |first=Christian |title=Kleinstes deutsches Expeditionsschiff „Ulla Rinman“ nimmt wieder Kurs auf Spitzbergen |url=https://www.weser-maritime-news.de/post/kleinstes-deutsches-expeditionsschiff-ulla-rinman-nimmt-wieder-kurs-auf-spitzbergen |website=Weser-Maritime-News |date=2025-04-06 |access-date=2026-09-30 |language=de}}</ref>
+
+== History ==
+
+The vessel entered service in 1970 with the [[Swedish Sea Rescue Society]] at Rörö, replacing the rescue cruiser ''Wilhelm R. Lundgren III''. Its construction was largely financed by the Gothenburg support association Sällskapet Livbojen, and it was named after the association's founder, Ulla Rinman.<ref name="wmn2025" /><ref name="gp2022">{{cite web |last=Domellöf-Wik |first=Maria |title=Sällskapet Livbojen lägger ner efter 111 år |url=https://www.gp.se/kultur/goteborgiana/sallskapet-livbojen-lagger-ner-efter-111-ar.1b1feb1b-3dcf-4058-a46f-888ffe9ff154 |website=Göteborgs-Posten |date=2022-10-08 |access-date=2026-09-30 |language=sv}}</ref>
+
+After 33 years of rescue service, ''Ulla Rinman'' was sold to a private owner in [[Halmstad]] in 2003. Following the owner's death, the vessel was sold to Norway in 2010 and was used for research and expedition voyages around [[Svalbard]].<ref name="wmn2025" />
+
+In 2019, Mana and Jan-Friedrich Walther acquired the vessel and brought it to Germany. They founded Norlengs to operate it following a refit in [[Bremerhaven]].<ref name="wmn2022">{{cite web |last=Eckardt |first=Christian |title=„Ulla Rinman“ nimmt am Sonntag wieder Kurs von Bremerhaven nach Spitzbergen |url=https://www.weser-maritime-news.de/post/ulla-rinman-nimmt-am-sonntag-wieder-kurs-von-bremerhaven-nach-spitzbergen |website=Weser-Maritime-News |date=2022-03-25 |access-date=2026-09-30 |language=de}}</ref>
+
+== Current operations ==
+
+Since 2019, ''Ulla Rinman'' has been operated by Norlengs. Based in [[Longyearbyen]], Svalbard, the vessel is available on a full-charter basis for small scientific expeditions and logistical support in Arctic coastal and fjord waters.<ref name="norlengs" />
+
+Norlengs lists research support, marine sampling, equipment transport and access to remote sites among the vessel's uses. Its current areas of operation include Svalbard, Greenland and Iceland.<ref name="norlengs-home">{{cite web |title=Norlengs: Your platform for Arctic expeditions |url=https://www.norlengs.com/ |website=Norlengs |access-date=2026-09-30 |language=en}}</ref>
+
+== References ==
+
+{{reflist}}

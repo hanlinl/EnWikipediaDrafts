@@ -1,0 +1,54 @@
+{{AfC submission|||u=Nemptis|ns=118|ts=20261018163945}} <!-- Do not remove this line! -->
+{{AfC submission|d|ns|u=Nemptis|ns=118|decliner=Sulfurboy|declinets=20261018161939|ts=20261018161742}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Please add more sources for verifiability. <span style="color:#9400D3;"><i>[[User:Josedimaria|Jô]]</i></span><sup>[[User talk:Josedimaria|''hola'']]</sup> 20:20, 18 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I wrote the original German article (de:CMoMa) myself. I used Claude (Anthropic) a bit at times to translate it into English and to help with wikitext formatting and finding citation details. I checked all content against the cited sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Nemptis|Nemptis]] ([[User talk:Nemptis|talk]]) 16:39, 18 October 2026 (UTC)}}
+
+----
+
+{{Short description|Form of genetic mosaicism}}
+{{Draft topics|stem}}
+{{AfC topic|stem}}
+
+{{lowercase title}}
+[[File:CMoMa_variant_distribution.png|thumb|Schematic distribution of the three cell lines in a cMoMa individual. Cells with variant 1 are violet, cells with variant 2 are pink and wild-type cells are orange.]]
+
+'''Clustered monoallelic mosaicism''' (abbreviated '''cMoMa''') is a term in the field of human genetics describing a rare form of [[Mosaic (genetics)|mosaicism]].<ref>{{Cite journal |last1=Biesecker |first1=Leslie G. |last2=Spinner |first2=Nancy B. |date=May 2013 |title=A genomic view of mosaicism and human disease |url=https://www.nature.com/articles/nrg3424 |journal=Nature Reviews Genetics |language=en |volume=14 |issue=5 |pages=307–320 |doi=10.1038/nrg3424 |pmid=23594909 |issn=1471-0056}}</ref> cMoMa individuals carry two distinct, closely spaced genetic variants (e.g. single-nucleotide deletions) that are both located on the same parental allele but are mutually exclusive at the level of individual sequencing reads. This results in three distinct cell lines: cells carrying variant 1, cells carrying variant 2, and wild-type cells.<ref name="Boehnlein2026">{{cite journal |last1=Böhnlein |first1=Jonas |last2=Maaß |first2=Johann |last3=Dennig |first3=Julia |display-authors=etal |title=Clustered monoallelic mosaicism in twins suggests previously unrecognized path of mutagenesis |journal=Human Genetics and Genomics Advances |volume=7 |issue=4 |year=2026 |article-number=100636 |doi=10.1016/j.xhgg.2026.100636 |pmid=42332879 |pmc=13356607}}</ref>
+
+The term, as well as the postulated mechanism, originates from a 2026 publication by the group of Christian Schaaf at the Institute of Human Genetics at Heidelberg University Hospital, in ''Human Genetics and Genomics Advances'' (HGG Advances). The team first observed the specific genetic constellation in two monozygotic twins with ''HNRNPU''-associated neurodevelopmental disorder (OMIM #617391).<ref name="Boehnlein2026" />
+
+== Background ==
+
+=== Recurrent, surprising genotype constellations ===
+In diagnostic human genetics, cases have repeatedly been described in which two distinct variants lie conspicuously close to each other on the same gene or allele, even though there was no indication that they shared a common origin (they behave like two independent mutational events). Such spatial proximity is statistically unlikely, although it is difficult to calculate exactly how unlikely.<ref name="Boehnlein2026" /><ref>{{Cite journal |last1=Besenbacher |first1=Søren |last2=Sulem |first2=Patrick |last3=Helgason |first3=Agnar |last4=Helgason |first4=Hannes |last5=Kristjansson |first5=Helgi |last6=Jonasdottir |first6=Aslaug |last7=Jonasdottir |first7=Adalbjorg |last8=Magnusson |first8=Olafur Th |last9=Thorsteinsdottir |first9=Unnur |last10=Masson |first10=Gisli |last11=Kong |first11=Augustine |last12=Gudbjartsson |first12=Daniel F. |last13=Stefansson |first13=Kari |date=November 2016 |title=Multi-nucleotide de novo Mutations in Humans |journal=PLOS Genetics |volume=12 |issue=11 |article-number=e1006315 |doi=10.1371/journal.pgen.1006315 |doi-access=free |issn=1553-7404 |pmc=5147774 |pmid=27846220}}</ref>
+
+Examples of such constellations, retrospectively attributed to the cMoMa pattern by the authors of the 2026 study, can be found in several published case reports:<ref name="Boehnlein2026" />
+
+* ''WAS'' gene: two different mutations in a single male germ cell, resulting in a female carrier who was mosaic for two different variants.<ref name="Journal-1">{{Cite journal |last1=Dobbs |first1=A. K. |last2=Yang |first2=T. |last3=Farmer |first3=D. M. |last4=Howard |first4=V. |last5=Conley |first5=M. E. |date=February 2007 |title=A possible bichromatid mutation in a male gamete giving rise to a female mosaic for two different mutations in the X-linked gene WAS |journal=Clinical Genetics |volume=71 |issue=2 |pages=171–176 |doi=10.1111/j.1399-0004.2007.00748.x |issn=0009-9163 |pmid=17250667}}</ref>
+* ''ACVRL1'' gene: germline mosaicism with two distinct mutant alleles in hereditary hemorrhagic telangiectasia with pulmonary arterial hypertension.<ref>{{Cite journal |last1=Eyries |first1=M. |last2=Coulet |first2=F. |last3=Girerd |first3=B. |last4=Montani |first4=D. |last5=Humbert |first5=M. |last6=Lacombe |first6=P. |last7=Chinet |first7=T. |last8=Gouya |first8=L. |last9=Roume |first9=J. |last10=Axford |first10=M. M. |last11=Pearson |first11=C. E. |last12=Soubrier |first12=F. |date=August 2012 |title=ACVRL1 germinal mosaic with two mutant alleles in hereditary hemorrhagic telangiectasia associated with pulmonary arterial hypertension |journal=Clinical Genetics |volume=82 |issue=2 |pages=173–179 |doi=10.1111/j.1399-0004.2011.01727.x |issn=1399-0004 |pmid=21651515}}</ref>
+* ''AHDC1'' gene (Xia-Gibbs syndrome): two adjacent mosaic deletions that likewise never occurred together on the same sequencing read.<ref>{{Cite journal |last1=Hu |first1=Jianhong |last2=Dawood |first2=Moez |last3=Mehta |first3=Heer Hemant |last4=Pasham |first4=Divya |last5=Kaur |first5=Manveer |last6=Kalra |first6=Divya |last7=Walker |first7=Kimberly |last8=Gingras |first8=Marie-Claude |last9=Lupski |first9=James R. |last10=Sabo |first10=Aniko |last11=Pehlivan |first11=Davut |last12=Gibbs |first12=Richard A. |date=July 2026 |title=Double Mosaicism in Xia-Gibbs Syndrome |journal=American Journal of Medical Genetics. Part A |volume=200 |issue=7 |pages=1657–1661 |doi=10.1002/ajmg.a.70086 |issn=1552-4833 |pmid=41738116}}</ref>
+
+=== Genetic diagnostics in the Heidelberg twins ===
+In the two twins in Heidelberg, two de novo 1-bp deletions (c.1463del, c.1466del; allele fractions ~20–39 %) were identified in the ''HNRNPU'' gene. The mosaicism was subsequently confirmed by Sanger sequencing in leukocytes and buccal mucosa. The two variants never occurred together on the same sequencing read, yet according to long-read sequencing both were located on the paternal allele; the maternal allele was wild-type throughout.<ref name="Boehnlein2026" />
+
+== Definition ==
+
+The authors define cMoMa by three criteria:<ref name="Boehnlein2026" />
+# Two closely adjacent genetic variants in the same gene.
+# Located on the same parental allele.
+# The variants are mutually exclusive at the read level.
+
+== Proposed mechanism ==
+Böhnlein and Maaß weighed two models against each other. Model 1 (two independent mutational events) would have required both deletions to arise independently within the same ±3-bp window before the twins separated – i.e. within roughly the first eight cell divisions; the calculated probability of this was 10⁻⁷ to 10⁻¹⁰, and the model was rejected as unlikely.<ref name="Boehnlein2026" />
+
+Model 2 (favoured) assumes a single mutational event, followed by divergent, error-prone repair on the two sister chromatids: one chromatid acquires deletion A, the other deletion B; after cell division, the two segregate into separate daughter cell lineages.<ref>{{Cite journal |last1=Gartler |first1=S. M. |last2=Francke |first2=U. |date=March 1975 |title=Half chromatid mutations: transmission in humans? |journal=American Journal of Human Genetics |volume=27 |issue=2 |pages=218–223 |issn=0002-9297 |pmc=1762757 |pmid=1124765}}</ref><ref name="Journal-1" /> This model explains both the mutual exclusivity and the shared paternal phase with only one mutational event.<ref name="Boehnlein2026" />
+
+== Relevance for genetic counseling ==
+The authors propose that the recurrence risk for parents of a child with cMoMa is not elevated above baseline, as the proposed mechanism acts postzygotically in the affected individual rather than in a parental germline.<ref name="Boehnlein2026" />
+
+== References ==
+<references />
+[[:Category:Genetics]]
+[[:Category:Mutation]]
+[[:Category:Human genetics]]

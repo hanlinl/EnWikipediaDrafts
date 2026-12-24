@@ -1,0 +1,179 @@
+{{Multiple issues|
+{{AI-generated|date=November 2026}}
+{{Paid contributions|date=November 2026}}
+}}
+{{AfC submission|d|corp|u=Gwenwen112|ns=118|decliner=Sulfurboy|declinets=20261126064013|reason2=ai|ts=20261126012517}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki><user_query>你好，我的公司CNGR需要创建维基百科英文词条，请问你能查询下CNGR现在公开的资料，模拟下现在的资料我们大概能做成什么样子，并把能引用的链接和资料都给我</user_query></nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Gwenwen112|Gwenwen112]] ([[User talk:Gwenwen112|talk]]) 01:25, 26 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Gwenwen112|Gwenwen112]] ([[User talk:Gwenwen112|talk]]) 09:50, 25 November 2026 (UTC)}}
+
+----
+
+{{Short description|Chinese battery materials company}}
+{{Draft topics|business-and-economics|technology}}
+{{AfC topic|other}}
+
+----{{Use dmy dates|date=November 2026}}
+{{Infobox company
+| name = CNGR Advanced Material Co., Ltd.
+| native_name = 中伟新材料股份有限公司
+| native_name_lang = zh
+| type = [[Public company|Public]]
+| traded_as = {{Unbulleted list|{{szse|300919}}|{{hkex|2579}}}}
+| ISIN = CNE1000076P8
+| industry = [[Battery]] materials
+| founded = {{Start date and age|2014|09}}
+| hq_location_city = [[Tongren]], [[Guizhou]] (registered); [[Changsha]], [[Hunan]] (operations)
+| hq_location_country = China
+| area_served = China, Indonesia, Morocco, South Korea
+| key_people = Deng Weiming (Chairman & CEO)
+| products = Ternary precursors (pCAM), cobalt tetroxide, nickel matte, iron phosphate, sodium-based materials
+| revenue = {{Increase}} [[RMB]] 48.14 billion (2025)
+| net_income = {{Increase}} RMB 1.57 billion (2025, attributable to shareholders)
+| num_employees = {{Increase}} 19,392 (June 2026)
+| parent = [[CNGR Group]]
+| website = {{URL|www.cngrgf.com.cn}}
+| footnotes = Financial data as of fiscal year 2025 (net income is the figure attributable to shareholders of the listed company).<ref name="ar2024" /> Employee figure as of 30 June 2026.<ref name="interim2026">{{cite report |title=2026 Interim Report |publisher=CNGR Advanced Material Co., Ltd. |date=17 September 2026 |url=https://www.hkexnews.hk/listedco/listconews/sehk/2026/0917/2026091700550.pdf |access-date=23 November 2026}}</ref>
+| production_output = {{Increase}} 420,000 tonnes of products shipped (2025)
+}}
+'''CNGR Advanced Material Co., Ltd.''' ({{zh|c=中伟新材料股份有限公司|p=Zhōngwěi Xīncáiliào Gǔfèn Yǒuxiàngōngsī}}) is a Chinese manufacturer of [[cathode]] active material precursors (pCAM) for [[Lithium-ion battery|lithium-ion batteries]].<ref name="profile">{{cite web |title=公司简介 (Company profile) |url=https://www.cngrgf.com.cn/mobile/gsjs.html |access-date=9 November 2026 |publisher=CNGR Advanced Material}}</ref> A subsidiary of [[CNGR Group]], it produces nickel-based (ternary) precursors, cobalt tetroxide, nickel matte and iron phosphate materials.<ref name="profile" /> According to ICC Xinluo data cited in its 2025 annual report summary, the company ranked first worldwide in ternary precursor shipments for the sixth consecutive year, with a 24% global share in 2025, and its cobalt-based products also ranked first globally by sales volume for the sixth consecutive year.<ref name="ar2025sum">{{cite report |url=https://www.cnfin.com/announ/detail/index.html?announ=lc&dannoun=lcdetail&id=828219304795 |title=2025年年度报告摘要 (2025 Annual Report Summary) |date=31 March 2026 |publisher=CNGR Advanced Material Co., Ltd. |access-date=23 November 2026}}</ref>
+
+The company's shares are traded on the Shenzhen Stock Exchange (300919) since December 2020<ref name="ar2020">{{cite report |url=https://static.cninfo.com.cn/finalpage/2021-04-09/1209657357.PDF |title=2020 Annual Report Summary |date=9 April 2021 |publisher=CNGR Advanced Material Co., Ltd. |access-date=9 November 2026}}</ref> and on the Hong Kong Stock Exchange (2579) since November 2025, when it raised approximately US$450 million in an initial public offering.<ref name="omm">{{cite web |date=17 November 2025 |title=O'Melveny Represents Joint Sponsors and Underwriters in the Approximate US$450 Million A+H Listing of CNGR Advanced Material |url=https://www.omm.com/news/press-releases/o-melveny-represents-joint-sponsors-and-underwriters-in-the-approximate-us450-million-aplush-listing-of-cngr-advanced-material/ |access-date=9 November 2026 |publisher=[[O'Melveny & Myers]]}}</ref><ref name="aastocks">{{cite news |date=7 November 2025 |title=New Energy Battery Material Provider CNGR's IPO Starts Today with LENS Among 9 Cornerstone Investors |url=https://www.aastocks.com/en/mobile/News.aspx?NewsID=NOW.1482189&NewsSource=HK6&NewsType= |access-date=9 November 2026 |work=[[AAStocks]]}}</ref>
+
+== History ==
+
+=== Founding and domestic expansion (2014–2020) ===
+The company was established in September 2014 as a materials manufacturing subsidiary of CNGR Group.<ref name="profile" /> It listed on the Shenzhen Stock Exchange on 23 December 2020 (stock code 300919).<ref name="ar2020" />
+
+=== Overseas expansion and the nickel matte route (2021–2024) ===
+In October 2021 the company's first overseas industrial base, in Morowali, Indonesia, began production, which the company describes as the first industrial application of the oxygen-enriched side-blown furnace (OESBF) process to produce nickel matte from laterite ore.<ref name="profile" />
+
+In June 2023 the company signed joint venture agreements with [[POSCO]] Group for nickel refining and precursor plants in Pohang, South Korea.<ref name="yonhap">{{cite news |date=21 June 2023 |title=POSCO to build 1.5 tln-won nickel, precursor factories in S. Korea with China's CNGR |url=https://m-en.yna.co.kr/view/AEN20230621007000320 |access-date=9 November 2026 |work=[[Yonhap News Agency]]}}</ref> In September 2023 it agreed with the Moroccan investment group [[Al Mada]] to establish a battery materials joint venture at Jorf Lasfar, Morocco.<ref name="profile" /> The two Korean joint ventures broke ground in May 2024.<ref name="posco">{{cite web |date=31 May 2024 |title=POSCO Group strengthens core rechargeable battery material value chain with concurrent groundbreakings for nickel and precursor production plants |url=https://newsroom.posco.com/en?p=25927 |access-date=9 November 2026 |publisher=[[POSCO]] Newsroom}}</ref>
+
+=== Morocco production and Hong Kong listing (2025) ===
+According to the company, the first ternary precursor production line at its Morocco industrial base began operation on 23 January 2025, and the phase-one nickel-based materials lines of the project were fully commissioned on 25 June 2025.<ref name="annual2025">{{cite web |date=January 2026 |title=逆风升维 破浪前行——中伟股份2025年度十大事件 |url=https://cngrgf.com.cn/gsxw/1721.html |access-date=9 November 2026 |publisher=CNGR Advanced Material}}</ref> Reuters reported in June 2025 that COBCO — the US$2 billion joint venture with Al Mada — had formally begun producing NMC precursors and cathode active materials at Jorf Lasfar, with a planned eventual capacity of 120,000 tonnes of NMC precursors and 60,000 tonnes of LFP cathodes annually.<ref name="cobco">{{cite news |date=26 June 2025 |title=Sino-Moroccan COBCO begins producing EV battery materials |url=https://www.timeslive.co.za/news/africa/2025-06-26-sino-moroccan-cobco-begins-producing-ev-battery-materials |access-date=9 November 2026 |work=[[TimesLIVE]] |agency=[[Reuters]]}}</ref>
+
+On 17 November 2025 the company listed on the Main Board of the Hong Kong Stock Exchange (2579), selling about 104 million H shares at HK$34.00 each and raising approximately US$450 million; the joint sponsors were Morgan Stanley and Huatai Financial Holdings. The public offering was subscribed 27.90 times and the international placing 4.08 times, and the IPO attracted nine cornerstone investors — including CALB Group, Lens Technology's Lens Hong Kong, Sunwoda Treasury, Baoda Investment (Xiamen ITG) and the Guizhou New Industrialization Fund — subscribing US$213.5 million in total.<ref name="dalong">{{cite news |date=19 November 2025 |title=中伟新材 (02579)，成功在香港上市 |url=https://www.dalong.gov.cn/xwzx/mtjj/202511/t20251119_88959132.html |access-date=9 November 2026 |work=Tongren Dalong Economic Development Zone (大龙经济开发区管委会，转载媒体报道)}}</ref><ref name="longport">{{cite news |date=7 November 2025 |title=CNGR, a new energy battery materials company, starts its IPO today, attracting nine institutional investors including Lens Technology |url=https://longportapp.com/en/news/264764507 |access-date=9 November 2026 |work=LongPort}}</ref> In December 2025 the company signed a joint venture agreement with POSCO Future M to build an LFP cathode material plant in Pohang.<ref name="annual2025" /> The same year it took controlling stakes in the Jama and Solaroz salt-lake lithium projects in Argentina, locking in over 10 million tonnes of lithium carbonate equivalent.<ref name="annual2025" />
+
+=== Upstream integration and recent developments (2026–present) ===
+On 15 January 2026 the company's Shenzhen-listed securities abbreviation was changed from ''Zhongwei Co.'' (中伟股份) to ''Zhongwei New Materials'' (中伟新材), aligning with its Hong Kong abbreviation; the stock code remained 300919.<ref name="namechange">{{cite report |url=https://www.hkexnews.hk/listedco/listconews/sehk/2026/0114/2026011401215_c.pdf |title=关于变更公司证券简称的公告 (Announcement on change of securities abbreviation) |date=15 January 2026 |publisher=CNGR Advanced Material Co., Ltd. |access-date=9 November 2026}}</ref>
+
+In the first half of 2026, attributable net profit rose about 84% year on year, driven by Indonesian nickel ramp-up and diversification into phosphorus- and sodium-based materials, with solid-state battery precursors entering the certification systems of mainstream battery manufacturers at hundred-tonne shipment scale.<ref name="jjckbh1">{{cite news |date=28 September 2026 |title=中伟新材：业绩高增与前沿卡位共振 多材料平台价值待重估 |url=http://jjckb.xinhuanet.com/20260928/f586dbbf06e14dfc8dd35635d529e4f6/c.html |access-date=9 November 2026 |work=Economic Information Daily (经济参考报) |publisher=[[Xinhua News Agency]]}}</ref>
+
+== Products ==
+
+=== Ternary precursors ===
+Nickel-based ternary precursors are the company's core product; its global market share in ultra-high-nickel ternary cathode precursors was 89.5% in 2024 according to Frost & Sullivan data cited in its prospectus,<ref name="prospectus">{{cite report |url=https://www.hkexnews.hk/listedco/listconews/sehk/2025/1107/2025110700058.htm |title=Global Offering — Prospectus |date=7 November 2025 |publisher=CNGR Advanced Material Co., Ltd. |access-date=9 November 2026}}</ref> a figure reiterated in its 2026 third-quarter disclosure, which also cited a 31.7% share in high-nickel precursors.<ref name="smm">{{cite news |date=29 October 2026 |title=Solid-state battery: CNGR Advanced Material holds an 89.5% global market share in ultra-high-nickel ternary cathode precursors |url=https://news.metal.com/en/newscontent/104187564-solid-state-battery-cngr-advanced-material-holds-an-895-global-market-share-in-ultra-high-nickel-ternary-cathode-precurs |access-date=9 November 2026 |work=SMM (Shanghai Metals Market)}}</ref>
+
+=== Cobalt tetroxide ===
+The company's global market share in cobalt-based pCAM was 28.0% in 2024 according to Frost & Sullivan data cited in its prospectus.<ref name="prospectus" />
+
+=== FP & LFP and sodium-based materials ===
+The company produces iron phosphate (FP), a precursor of lithium iron phosphate (LFP), as well as sodium-ion battery materials, and has built both layered-oxide and NFPP (sodium iron hexacyanoferrate-type polyanion) sodium routes at scale.<ref name="profile" /><ref name="stcnfp">{{cite news |date=12 April 2025 |title=中伟股份：多维技术突破构筑材料高地，锚定新能源未来赛道 |url=https://www.egsea.com/news/detail/2018872.html |access-date=23 November 2026 |work=Securities Times e Company (证券时报e公司)}}</ref><ref name="stcnq3">{{cite news |date=29 October 2026 |title=中伟新材前三季度扣非净利润同比增长68.57%，全链生态穿越周期 |url=https://www.stcn.com/article/detail/4294145.html |access-date=23 November 2026 |work=Securities Times (证券时报)}}</ref> Its iron phosphate sales ranked first in the external (non-captive) market according to ICC Xinluo data cited in 2026, and the Kaiyang base had iron phosphate capacity of nearly 200,000 tonnes plus 50,000 tonnes of LFP cathode material capacity.<ref name="jjckbh1" />
+
+=== Solid-state and specialty precursors ===
+Solid-state battery precursors reached hundred-tonne scale shipments in the first half of 2026, adapted for cells with energy density of at least 350 Wh/kg, and high-rate precursors for eVTOL (low-altitude aircraft) applications entered volume supply.<ref name="jjckbh1" /><ref name="stcnq3" />
+
+=== Energy metal products ===
+Nickel matte and related energy metal products are produced at its Indonesian and Chinese bases.<ref name="profile" />
+
+== Technology ==
+The company's OESBF (oxygen-enriched side-blown furnace) process converts laterite nickel ore into low-grade nickel matte, which is upgraded to high-grade matte at its Qinzhou base and refined into battery-grade nickel products — a vertically integrated route from raw ore to precursor.<ref name="profile" />
+
+== Facilities ==
+
+=== China ===
+Production bases are located in Tongren (Guizhou, the listing entity), Ningxiang (Hunan), Qinzhou (Guangxi) and Kaiyang (Guizhou).<ref name="profile" />
+
+=== Indonesia ===
+The company operates four industrial sites in Indonesia: Morowali, Weda Bay, North Morowali and South Kalimantan.<ref name="profile" />
+
+=== Morocco ===
+COBCO, the joint venture with Al Mada at Jorf Lasfar, represents an investment of approximately US$2 billion ultimately targeting annual capacity of 120,000 tonnes of NMC precursors and 60,000 tonnes of LFP cathodes, equivalent to around 70 GWh of batteries.<ref name="cobco" />
+
+=== South Korea ===
+Two joint ventures established in Pohang: POSCO CNGR Nickel Solution (60:40 with POSCO Holdings), with a designed capacity of 50,000 tonnes of high-purity nickel annually, and CNP New Material Technology (80:20 with POSCO Future M), with a designed capacity of 110,000 tonnes of precursors annually, a combined investment of approximately KRW 1.5 trillion and mass production originally scheduled from 2026.<ref name="posco" /><ref name="yonhap" /> In August 2026 the company said it would not proceed with the South Korea project for the time being and redirected about HK$1.2 billion of IPO proceeds to phosphate projects, citing changes in the global power battery market and increased uncertainty over demand and returns.<ref name="hkexproceeds">{{cite report |url=https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0824/2026082402103.pdf |title=Proposed Changes in Use of Raised Funds from the H Share Global Offering |date=24 August 2026 |publisher=CNGR Advanced Material Co., Ltd. |access-date=23 November 2026}}</ref>
+
+== Partners ==
+The company's largest partnerships are with [[POSCO]] in South Korea — including nickel-refining and precursor joint ventures signed in 2023 and an LFP joint venture with POSCO Future M signed in December 2025<ref name="posco" /><ref name="annual2025" /> — and [[Al Mada]] in Morocco.<ref name="cobco" /> According to ''[[Hunan Daily]]'', the group's products have entered the supply chains of CATL, LG and Samsung.<ref name="hndaily">{{cite news |date=8 June 2023 |title=衣锦还"湘"｜中伟集团邓伟明：打造世界领先的新材料科技公司 |url=https://news.qq.com/rain/a/20230608A0AVC600 |access-date=23 November 2026 |work=[[Hunan Daily]]}}</ref> Companies including CATL, Tesla, BYD, Toyota, LG Chem, Samsung SDI and SK On are named in its listing documents as customers or end-users.<ref name="prospectus" /><ref name="longport" />
+
+== Environmental, social and governance (ESG) ==
+The company has joined the United Nations Global Compact and supports its Sustainable Development Goals.<ref name="esgtargets">{{cite web |date=November 2025 |title=新能源材料"AH"第一股! 中伟股份成功登陆港交所, 全球化发展迈入新阶段 |url=http://www.cngr.com.cn/news/234.html |access-date=9 November 2026 |publisher=CNGR}}</ref> Aligned with the [[Paris Agreement]], it has set phased decarbonisation targets: 100% clean-energy electricity coverage by 2025, a 50% reduction in carbon emissions per tonne of product by 2030 against 2020 levels, operational carbon neutrality by 2040 and supply-chain carbon neutrality by 2050.<ref name="esgtargets" /> Its OESBF smelting process is stated to emit roughly 10% less carbon than traditional routes; Chinese bases used over 70% green electricity, and its recycling facilities processed 50,000 tonnes of retired batteries domestically in 2024.<ref name="esgtargets" /> The company's MSCI ESG rating rose from BBB to AA in 2025, and was upgraded to the highest AAA grade on 23 March 2026.<ref name="msciaaa">{{cite web |date=23 March 2026 |title=CNGR Advanced Material Co., Ltd. MSCI ESG rating has been awarded the world's highest AAA rating |url=https://www.cngrgf.com.cn/en-US/gsxw/1825.html |access-date=9 November 2026 |publisher=CNGR Advanced Material}}</ref> The company has been included in the ''[[Fortune (magazine)|Fortune]]'' China ESG Influence List in 2024 and 2025.<ref name="esgtargets" />
+
+== Shipments ==
+{| class="wikitable"
+!Metric
+!Value
+!Period
+|-
+|Total product shipments
+|~420,000 tonnes
+|2025
+|-
+|Ternary precursor global shipments
+|first (world No. 1)
+|2025
+|-
+|Ternary precursor global share
+|24% (ICC Xinluo)
+|2025
+|-
+|Ternary precursor global share
+|20.3%
+|2024
+|-
+|Cobalt-based pCAM global share
+|28.0%
+|2024
+|-
+|Ultra-high-nickel ternary cathode precursor global share
+|89.5%
+|2024
+|-
+|High-nickel precursor global share
+|31.7%
+|2026
+|}
+Global ternary precursor production reached 1.038 million tonnes in 2025 (up 7.7% year on year) according to ICC Xinluo data cited by the company, with CNGR remaining the world's largest shipper.<ref name="irrecord">{{cite web |date=26 January 2026 |title=中伟新材投资者关系活动记录表 (Investor relations activity record) |url=https://www.cnfin.com/announ/detail/index.html?dannoun=lcdetail&id=822734606985 |access-date=9 November 2026 |publisher=China Money Network (新华财经) via cninfo}}</ref>
+
+== Finances ==
+{{As of|2026|09|post=,}}
+{| class="wikitable"
+!Indicator (RMB bn)
+!2020
+!2021
+!2022
+!2023
+!2024
+!2025
+!9M 2026
+|-
+|Revenue
+|7.44
+|20.07
+|30.34
+|34.27
+|40.22
+|48.14
+|48.29
+|-
+|Net income (attributable)
+|0.42
+|0.94
+|1.54
+|1.95
+|1.47
+|1.57
+|1.81
+|}
+Financial figures for 2020 and 2024 are taken from the company's annual report summaries,<ref name="ar2020" /><ref name="ar2024">{{cite report |url=https://epaper.stcn.com/pic/202504/12/e4907e9938f18c83f06f979057686352.pdf |title=2024 Annual Report Summary |date=12 April 2025 |publisher=CNGR Advanced Material Co., Ltd. |access-date=9 November 2026}}</ref> the 2025 figures from its annual results announcement published in March 2026,<ref name="ar2025">{{cite report |url=https://www.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033004294.pdf |title=2025 Annual Results Announcement |date=30 March 2026 |publisher=CNGR Advanced Material Co., Ltd. |access-date=23 November 2026}}</ref> and the nine-month 2026 figures from its third-quarter report: revenue of RMB 48.29 billion (+45.04%), attributable net income of RMB 1.81 billion (+62.23%) and recurring net income of RMB 1.73 billion (+68.57%).<ref name="smm9m">{{cite news |date=30 October 2026 |title=CNGR 9M Net Profit Up 62% to RMB 1.81bn on Indonesian Nickel Ramp-Up |url=https://news.metal.com/en/newscontent/3IUGGD6U334WPVYOINRSVB6FGQ2RUGT34OL5KQY-smm-nickel-market-flash-cngr-9m-net-profit-up-62-to-rmb-181bn-on-indonesian-nickel-ramp-up |access-date=9 November 2026 |work=SMM (Shanghai Metals Market)}}</ref><ref name="stcnq3" />
+
+== External links ==
+
+* {{Official website|https://www.cngrgf.com.cn/}} (company) · {{Official website|http://www.cngr.com.cn/}} (group)
+* Company filings: [http://www.cninfo.com.cn/ cninfo.com.cn] (SZSE announcements) · [https://www.hkexnews.hk/ hkexnews.hk] (HKEX filings)
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+== References ==
+{{Reflist}}{{reflist}}

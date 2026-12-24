@@ -1,0 +1,62 @@
+{{AfC submission|d|n|u=Cimru97|ns=118|reviewer=Sulfurboy|reviewts=20261203072833|decliner=Sulfurboy|declinets=20261203073016|reject=yes|ts=20261202233314}} <!-- Do not remove this line! -->
+{{AfC submission|d|adv|u=Cimru97|ns=118|decliner=Theroadislong|declinets=20261202101717|small=yes|ts=20261202093024}} <!-- Do not remove this line! -->
+{{AfC submission|d|web|u=Cimru97|ns=118|decliner=Jishara|declinets=20261202085641|small=yes|ts=20261202083832}} <!-- Do not remove this line! -->
+{{AfC submission|d|nn|u=Cimru97|ns=118|decliner=Sulfurboy|declinets=20261202074023|small=yes|ts=20261202063335}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>This article has 25 varied sources, some of which are videos with 100k+ views and a dedicated article in the Linux Magazine. The project is also related to Degoog and SearxNG, 2 very notable projects. If you do decide to reject the article, please let me know what I can to to modify the article to make it "notable". This has plenty of noteworthy sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Cimru97|Cimru97]] ([[User talk:Cimru97|talk]]) 09:30, 2 December 2026 (UTC)}}
+
+----
+{{Short description|4get meta-search engine}}
+{{Draft topics|internet-culture|software|technology}}
+{{AfC topic|org}}
+<!-- Do not remove this line! -->
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox software
+| name = 4get search engine
+| logo = 4get logo.png
+| logo_size = 50px
+| screenshot = 4get homepage.png
+| developer = lolcat
+| latest_release_version = 
+| qid = Q122602765
+| programming_language = PHP
+| operating_system = [[Linux]], [[OpenBSD]], [[FreeBSD]]
+| license = AGPLv3-only
+| website = https://4get.ca
+}}
+
+'''4get''' is a [[Metasearch engine|meta-search engine]] written in [[PHP]]. It is [[Free and open-source software|free and open source]] and it provides privacy-oriented access to more than 29 [[List of search engines|search engines]]<ref>{{Cite web |title=038-041_Forgetful_Search |url=https://pdfhost.io/v/H8CwTSCWYA_038-041_Forgetful_Search |access-date=2026-12-02 |website=PDF Host |language=en}}</ref><ref>{{Cite web |last=Llorente |first=Rubén |title=Forgetful Search » Linux Magazine |url=http://www.linux-magazine.com/Issues/2025/291/FOSS-Metasearch-Engines |access-date=2026-12-02 |website=Linux Magazine |language=en-US}}</ref><ref>{{Cite web |last=lolcat |title=4get |url=https://git.lolcat.ca/lolcat/4get |access-date=2026-12-02 |website=lolcat's git serber |language=en-US}}</ref>. Users can use the [https://4get.ca official instance], use a [https://4get.ca/instances third-party instance] or [https://git.lolcat.ca/lolcat/4get/src/branch/master/docs/ self-host the software locally].
+
+== Background ==
+4get was developed as an alternative to existing search engine front-ends,<ref>{{Cite web |date=2026-09-13 |title=4get Alternatives: Top 12 Web Search & Image Search Engines |url=https://alternativeto.net/software/4get/ |access-date=2026-12-02 |website=AlternativeTo |language=en}}</ref> such as [[SearXNG|SearxNG]], [[github:Ahwxorg/LibreY|LibreY]], [[github:benbusby/whoogle-search/|Whoogle]] or [[github:Extravi/araa-search|Araa]]. Unlike most traditional [[Metasearch engine|meta-search engines]], 4get allows users to select an individual search engine (referred to as a "[[Scraper site|scraper]]") instead of querying all available engines simultaneously.<ref>{{Cite web |last=Llorente |first=Rubén |date=2025-01-07 |title=Forgetful Search |url=https://anestesistas.net/computer%20magazines/2025/01/07/Forgetful-Search.html |url-status=live |website=Anestesistas|access-date=}}</ref><ref>{{Cite web |date=2025-10-20 |title=[4get] Talking about a search engine with an incredible developer and features｜語ります |url=https://note.com/katarimasu/n/n02d8fc161962 |access-date=2026-12-02 |website=note（ノート） |language=en-US}}</ref> It also works without JavaScript enabled in the browser, while keeping resource usage low.<ref>{{Cite web |first=我就是全世界 |date=2025-07-22 |title=元搜索库终极对决：4get、SearXNG、DDGS…谁才是全网隐私之王？ |url=https://blog.csdn.net/qq_40999403/article/details/149534977|last=我就是全世界}}</ref><ref>{{Cite web |last=lolcat |title=Comparison between alternatives |url=https://git.lolcat.ca/lolcat/4get#totally-unbiased-comparison-between-alternatives |access-date=2026-12-02 |website=lolcat's git serber |language=en-US}}</ref>
+
+== Impact ==
+The developers of 4get also created [https://addons.mozilla.org/en-US/firefox/addon/4play/ 4play], a [[Firefox|Firefox browser]] [[Firefox extention|add-on]] used by both 4get and [[github:degoog-org/degoog|Degoog]] to access [[Google Search|Google search]] results.<ref>{{Cite web |date=2026-10-07 |title=degoog兼容层揭秘：零配置运行SearXNG和4get引擎，白嫖整个搜索引擎生态 |url=https://blog.csdn.net/gitblog_00460/article/details/167221257}}</ref> Degoog also introduced a compatibility layer for 4get in its 1.0.0 release,<ref>{{Cite web |title=[Stable Pony] 1.0.0 (FIRST STABLE) · degoog-org · Discussion #329 |url=https://github.com/orgs/degoog-org/discussions/329 |access-date=2026-12-02 |website=GitHub |language=en}}</ref> allowing users to access 4get's search engines through Degoog.
+
+Degoog was subsequently used by the [[Oak Ridge National Laboratory]] in an automated data-collection workflow for its ARISA Outreach Dashboard, which collected search results from [[DuckDuckGo]], [[Google]] and [[Brave Search|Brave search]].<ref>{{Cite web |title=Oak Ridge National Laboratory report |url=https://www.osti.gov/servlets/purl/17076277 |archive-date= |access-date=|date=September 2026}}</ref>
+
+Another project, [[github:cra88y/4get-hijacked|4get-hijacked]], adapted 4get's scrapers for use as SearxNG engines.
+
+== Features ==
+[[File:4get_search_page.png|thumb|4get search page with "wikipedia" as the search term]]
+
+=== Privacy ===
+4get strips potentially identifying information from requests forwarded to external search services, only forwarding your search term and supplied filtering parameters. However, the software holds basic request metadata for up to 15 minutes,<ref>{{Cite web |title=Information sharing |url=https://4get.ca/about#information-sharing |access-date=2026-12-02 |website=4get.ca}}</ref> and many instances force the usage of [[HTTP cookie|cookies]].<ref>{{Cite web |title=Search Engines - which one to choose? |url=https://digdeeper.love/articles/search.xhtml#4get |access-date=2026-12-02 |website=digdeeper.love}}</ref><ref>{{Cite web |title=Logging policy |url=https://4get.ca/about#logs |access-date=2026-12-02 |website=4get.ca}}</ref> Users can connect to the main instance using the [[Tor browser]] through its [[.onion]] domain.
+
+Users can deploy their own instances and share them with others, distributing search traffic across multiple servers.<ref>{{Cite web |title=How can I trust you? |url=https://4get.ca/about#schizo |access-date=2026-12-02 |website=4get.ca}}</ref>
+
+=== Categorical searching and filtering ===
+4get provides several search categories, including "[[World Wide Web|Web]]", "[[Image search|Images]]", "[[Video search engine|Videos]]", "[[News]]" and "[[Music search engine|Music]]". Each category supports its own set of filters, which vary depending on the selected search engine. The default search engine, basic content filtering rules and themes can be configured through its web interface.<ref>{{Cite AV media |url=https://www.youtube.com/watch?v=AnhwoARGNzo |title=Build Your Own Ad-Free Search Engine with 4get and Tailscale |language=en-GB |access-date=2026-12-02 |archive-url=http://web.archive.org/web/20260827201503/https://www.youtube.com/watch?v=AnhwoARGNzo |archive-date=2026-08-27}}</ref><ref>{{Cite web |title=Settings |url=https://4get.ca/settings |access-date=2026-12-02 |website=4get.ca}}</ref> The search results interface also provides links to [[Internet Archive|archival websites]] for individual results.<ref>{{Cite web |last=4get |date=2026-10-05 |title=If you click a favicon next to any URL, a little menu appears with a list of archive websites. It even pulls site-specific archives.. For… |url=https://bsky.app/profile/4getisdown.bsky.social/post/3mx44r2x5bc2k |access-date=2026-12-02 |website=Bluesky}}</ref>
+
+== See also ==
+{{Portal|Internet
+}}
+* [[Portal:Free and open-source software|Free and open-source software portal]]
+* [[Comparison of search engines]]
+*[[List of search engines]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

@@ -1,0 +1,95 @@
+{{Short description|Computational intelligence conference}}
+{{Draft topics|linguistics|stem}}
+{{AfC topic|other}}
+{{AfC submission|||ts=20261030171141|u=~2026-49997-34|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://chatgpt.com/c/6ae4cea4-6a24-83eb-8298-6a57bfae7bfb</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-49997-34|~2026-49997-34]] ([[User talk:~2026-49997-34|talk]]) 17:11, 30 October 2026 (UTC)}}
+{{AfC submission|d|nn|u=\~2026-49997-34|ns=118|decliner=DoubleGrazing|declinets=20261030132234|ts=20261030124425}} <!-- Do not remove this line! -->
+
+The '''IEEE World Congress on Computational Intelligence''' ('''WCCI''') is a scientific congress organized by the [[IEEE Computational Intelligence Society]]. Usually held every two years, it brings together three major conferences in the field of [[computational intelligence]]: the [[International Joint Conference on Neural Networks]] (IJCNN), the [[IEEE International Conference on Fuzzy Systems]] (FUZZ-IEEE), and the [[IEEE Congress on Evolutionary Computation]] (CEC).<ref name="archive">{{cite web
+|url=https://ewh.ieee.org/conf/wcci/
+|title=WCCI conference website archives
+|publisher=IEEE
+|access-date=30 October 2026
+}}</ref>
+
+== History ==
+
+The first World Congress on Computational Intelligence was held in [[Orlando, Florida]], in 1994. It combined conferences devoted to neural networks, fuzzy systems, and evolutionary computation under a single event.<ref name="archive"/>
+
+Later editions were held in cities including Anchorage, Honolulu, and Vancouver. From 2010 onward, WCCI has generally followed a biennial schedule.<ref name="archive"/>
+
+A number of books have also been published in connection with lectures presented at the congress. Following WCCI 2002, Wiley published ''Computational Intelligence: The Experts Speak'', edited by David B. Fogel and Charles J. Robinson.<ref>{{cite book
+|last1=Fogel
+|first1=David B.
+|last2=Robinson
+|first2=Charles J.
+|title=Computational Intelligence: The Experts Speak
+|publisher=John Wiley & Sons
+|year=2003
+|isbn=978-0-471-27454-4
+}}</ref>
+
+Material from WCCI 2008 was published by Springer as ''Computational Intelligence: Research Frontiers'', volume 5050 of the ''Lecture Notes in Computer Science'' series. The volume included contributions on neurocomputing, fuzzy systems, and evolutionary computation.<ref>{{cite book
+|last1=Zurada
+|first1=Jacek M.
+|last2=Yen
+|first2=Gary G.
+|last3=Wang
+|first3=Jun
+|title=Computational Intelligence: Research Frontiers
+|series=Lecture Notes in Computer Science
+|volume=5050
+|publisher=Springer
+|year=2008
+|doi=10.1007/978-3-540-68860-0
+|isbn=978-3-540-68858-7
+}}</ref>
+
+Springer later published ''Advances in Computational Intelligence'', a collection based on plenary and invited lectures from WCCI 2012.<ref>{{cite book
+|last1=Liu
+|first1=Jing
+|last2=Alippi
+|first2=Cesare
+|last3=Bouchon-Meunier
+|first3=Bernadette
+|last4=Greenwood
+|first4=Garrison W.
+|last5=Abbass
+|first5=Hussein A.
+|title=Advances in Computational Intelligence
+|series=Lecture Notes in Computer Science
+|publisher=Springer
+|year=2012
+|doi=10.1007/978-3-642-30687-7
+|isbn=978-3-642-30686-0
+}}</ref>
+
+In the ERA 2010 conference ranking recorded by the CORE/ICORE Conference Portal, WCCI was assigned an '''A''' ranking.<ref>{{cite web
+|url=https://portal.core.edu.au/conf-ranks/780/
+|title=IEEE World Congress on Computational Intelligence
+|website=ICORE Conference Portal
+|access-date=30 October 2026
+}}</ref>
+
+== Organization ==
+
+WCCI is organized around three constituent conferences:
+
+* the '''International Joint Conference on Neural Networks (IJCNN)''';
+* the '''IEEE International Conference on Fuzzy Systems (FUZZ-IEEE)''';
+* the '''IEEE Congress on Evolutionary Computation (CEC)'''.
+
+Although they take place within the same congress, the three conferences maintain their own technical programs and areas of specialization.<ref name="archive"/>
+
+== References ==
+
+{{reflist}}
+
+== External links ==
+
+* [https://ewh.ieee.org/conf/wcci/ WCCI conference archive]
+
+[[:Category:Science conferences]]
+[[:Category:Artificial intelligence conferences]]
+[[:Category:Computational intelligence]]
+[[:Category:IEEE conferences]]

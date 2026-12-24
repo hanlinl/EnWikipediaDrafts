@@ -1,0 +1,31 @@
+{{AfC submission|d|corp|u=Museologies|ns=118|decliner=Sulfurboy|declinets=20261121154216|ts=20261121135652}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Chat GPT helped with identifying sources and structuring.  All content was written manually, reviewed and checked against references.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Museologies|Museologies]] ([[User talk:Museologies|talk]]) 13:56, 21 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Museologies|Museologies]] ([[User talk:Museologies|talk]]) 12:45, 21 November 2026 (UTC)}}
+
+----
+
+{{Short description|British music technology company}}
+{{Draft topics|music|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+Bonza Music is a British music technology company founded in 2020. It develops software enabling musicians to perform together in real time over the internet.  Its technology combines ultra-low latency peer-to-peer audio and video communication with spatial audio processing and virtual acoustic environments.<ref>{{Cite news |last=Gallant |first=David |date=November 2026 |title=Bonza Music virtual rehearsal platform |work=Jazzwise |publisher=Jazzwise |pages=56}}</ref><ref>{{Cite news |last=Paine |first=Andre |date=12 August 2025 |title=Start Me Up: Bonza Music |url=https://www.musicweek.com/interviews/read/start-me-up-bonza-music/092450 |url-status=live |access-date=21 November 2026 |work=Music Week |publisher=Future plc}}</ref>
+
+== History ==
+
+During its early development, Bonza collaborated with the University of York's AudioLab on spatial audio technology and the creation of virtual acoustic environments.<ref>{{Cite web |last=Johnston |first=David |date=2026-03-16 |title=Bonza: Using AI to unlock new spaces for real-time musical collaboration – AI in the Screen Sector: Casebook |url=https://costar-foresight-lab.github.io/ai-casebook/case-studies/posts/bonzamusic/index.html |access-date=2026-11-21 |website=costar-foresight-lab.github.io |language=en}}</ref>
+
+In 2023, Bonza filed a patent application for its technology, which was granted in 2025. That year, its technology was demonstrated at the launch of the CoSTAR Live Lab featuring musician Jamie Cullum.<ref>{{Cite web |last=York |first=University of |title=Musician Jamie Cullum headlines launch of CoSTAR Live Lab in Wakefield |url=https://www.york.ac.uk/news-and-events/news/2025/events/costar-live-lab/ |access-date=2026-11-21 |website=University of York |language=en-GB}}</ref><ref>{{Cite web |title=Production Park — CoSTAR Live Lab Officially Opens at Production Park: A New Era for the Creative Industries |url=https://www.productionpark.com/news/costar-live-lab-officially-opens-at-production-park-a-new-era-for-the-creative-industries? |access-date=2026-11-21 |website=www.productionpark.com |language=en}}</ref>
+
+In October 2025, researchers from Bonza and the University of York's AudioLab published a study evaluating the perceptual plausibility of spatial room impulse responses extrapolated from mono recordings.<ref>{{Citation |last=Heritage |first=Ben |title=Perceptual Evaluation of Extrapolated Spatial Room Impulse Responses From a Mono Source |date=2025-10-06 |url=http://arxiv.org/abs/2510.04937 |access-date=2026-11-21 |publisher=arXiv |doi=10.48550/arXiv.2510.04937 |id=arXiv:2510.04937 |last2=Ryder |first2=Fiona |last3=McLoughlin |first3=Michael |last4=Prawda |first4=Karolina}}</ref>
+
+In December 2025, Bonza announced its acquisition of the intellectual property rights to Soundjack, a networked music performance system developed by Professor Alexander Carôt.<ref>{{Cite web |last=Phillips |first=Greg |date=2025-12-16 |title=BONZA MUSIC ACQUIRES SOUNDJACK IP |url=https://australianmusician.com.au/bonza-music-acquires-soundjack-ip/ |access-date=2026-11-21 |website=Australian Musician Magazine |language=en-AU}}</ref>
+
+Bonza launched commercially for macOS in spring 2026, followed by the release of version 3.0 for macOS and Windows in November 2026, enabling cross-platform sessions.<ref>{{Cite web |title=Record of the Day - In tune. Informed. Indispensable |url=https://www.recordoftheday.com/on-the-move/news-press/bonza-music-launches-commercially-bringing-immersive-real-time-collaboration-to-music-education-and-professional-audio-workflows? |access-date=2026-11-21 |website=www.recordoftheday.com}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

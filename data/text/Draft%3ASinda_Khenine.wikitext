@@ -1,0 +1,45 @@
+{{AfC submission|d|ai|u=Skatalystai|ns=118|decliner=Kisseran|declinets=20261105093642|ts=20261104142645}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help research the subject, suggest references, structure the biography, and generate an initial draft. The draft requires independent rewriting and verification of its sources before publication.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Skatalystai|Skatalystai]] ([[User talk:Skatalystai|talk]]) 14:26, 4 November 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Skatalystai|Skatalystai]] ([[User talk:Skatalystai|talk]]) 14:24, 4 November 2026 (UTC)}}
+
+----
+
+{{Short description|German-based AI and data engineer}}
+{{Draft topics|computing|technology}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''Sinda Khenine''' is an AI and data engineer and technology conference speaker based in Germany. Her professional work encompasses data engineering, business intelligence, predictive analytics, machine learning, and the development of intelligent software systems.
+
+== Career ==
+Khenine works at Electrolux, where her engineering activities include software development and the use of artificial intelligence in technical workflows. Her professional interests include enterprise data platforms, predictive modeling, and AI-assisted software engineering.<ref name="Sinda_Khenine-1">{{Cite web |title=Sinda Khenine {{!}} Founder of SKatalyst AI & AI Engineer |url=https://sindakhenine.com/ |access-date=2026-11-04 |website=Sinda Khenine |language=en}}</ref>
+
+Her work addresses the integration of structured and unstructured information into analytical systems, with an emphasis on transforming enterprise data into practical tools for decision-making.
+
+== Public speaking and technical education ==
+Khenine has participated as a speaker in conferences and technical events covering artificial intelligence, data engineering, and machine learning.<ref name="Sinda_Khenine-1" />
+
+In 2025, she presented ''Unlocking Strategic Insight with Unified Data Repositories and AI Copilots'' at ML Conference. The session addressed the consolidation of fragmented enterprise data and the combination of traditional analytics, machine learning, and AI copilots.<ref name="Sinda_Khenine-1" />
+
+In 2026, she was listed as a speaker for ML Conference Berlin, scheduled for November 16–20. Her planned sessions include ''Context Engineering Is the New Prompt Engineering: Practical Patterns for Reliable Enterprise AI Agents'' and ''From Answering to Acting: Engineering Reliable Autonomous Enterprise Agents''.<ref name="Sinda_Khenine-1" />
+
+Her conference topics examine the design of enterprise AI systems, including contextual information management, agent reliability, evaluation, and operational controls.<ref name="Sinda_Khenine-1" />
+
+== Media coverage ==
+In September 2026, Khenine was interviewed by journalist Rani Molla for Business Insider in an article examining how artificial intelligence is changing engineering responsibilities.<ref name="Sinda_Khenine-1" />
+
+The article discussed her experience coordinating AI agents, reviewing their output, and managing AI-assisted development workflows. She described the shift from direct software implementation toward the supervision and integration of AI-generated work.
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+
+# https://www.businessinsider.com/workers-managing-ai-agents-bots-promotions-raises-2026-9
+# https://devm.io/mlcon-2025-recap/
+# https://mlconference.ai/berlin/program-berlin/
+# https://mlconference.ai/berlin/
+# https://devm.io/live-events/from-models-to-autonomous-minds/
+# https://vibekode.it/blog/context-engineering-enterprise-ai-agents/?loc=ber&utm_source=S%26S+Media+Konferenzen&utm_campaign=3909eb4df7-VK+BER+CW+41+-+Blog+EN&utm_medium=email&utm_term=0_1c063c1506-3909eb4df7-297303856

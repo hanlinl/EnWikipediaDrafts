@@ -1,0 +1,21 @@
+{{Short description|Bicycle wheel truing process}}
+{{Draft topics|sports}}
+{{AfC topic|other}}
+{{AfC submission|||ts=20261025115818|u=Howard-734|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>to find sources only.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Howard-734|Howard-734]] ([[User talk:Howard-734|talk]]) 11:58, 25 October 2026 (UTC)}}
+{{AfC submission|t||ts=20261025114045|u=Howard-734|ns=118|demo=}}
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{hatnote| See also: [[Wheel truing stand]] and [[Bicycle tools]].}}
+[[File:Wheel truing stand.jpg|alt=A rim on a bicycle wheel truing stand|thumb|A rim on a bicycle wheel [[Wheel truing stand|truing stand]]]]
+'''Bicycle wheel truing''' is a process that involves adjusting the tension of [[Spoke|spokes]] of bicycle wheel rims to improve the overall straightness and roundness of the wheel.<ref>{{Cite web |title=Wheel Truing (Lateral & Radial) |url=https://www.parktool.com/en-int/blog/repair-help/wheel-and-rim-truing |access-date=2026-10-25 |website=Park Tool |language=en}}</ref> Wheel rims can be out of round in either the radial{{Efn|Meaning the wheel is not perfectly circular.}} or axial{{Efn|Meaning the wheel wobbles from side to side.}} direction.<ref name="Website-1">{{Cite web |date=2012-07-20 |title=How to True Bicycle wheels |url=https://www.ifixit.com/Guide/How+to+True+Bicycle+wheels/9839 |access-date=2026-10-25 |website=iFixit |language=en}}</ref>
+== Methodology ==
+
+The wheel needs to be fit onto a [[Wheel truing stand|truing stand]] (pictured), with quick-release nuts and levers tightened, to ensure a snug fit. The wheel should then be gently spun, until a deviation is noticed. Where the observation is made, the spoke nipples that attach to the same side should be loosened using a [[Spoke wrench|spoke key]]. At the same time, the spokes that attach to the opposite side of the hub should be tightened. Repeat multiple times until wheel is aligned. The process typically takes roughly 45 minutes.<ref name="Website-1" />
+== Equipment needed==
+A [[truing stand]], a [[Spoke wrench|spoke key]] and refernce points to notice deviation are neccessary. A tension meter and tire lever (for removing the tire) may also be useful.<ref>{{Cite web |last=Chandran |first=Priya |date=2026-10-03 |title=How to True a Bike Wheel at Home: Simple Guide (2026) |url=https://www.northroadcycles.com/how-to-true-a-bike-wheel-at-home/ |access-date=2026-10-25 |language=en-US}}</ref>
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+== Notes ==
+{{notelist}}

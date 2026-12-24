@@ -1,0 +1,84 @@
+{{AfC submission|d|ai|u=PayamAvarwand|ns=118|decliner=S0091|declinets=20261028143419|ts=20261009172753}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Per block.  [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 14:34, 28 October 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Of course not! I didn't use AI! I just translated and converted the persian version into the english version, not more! But now I fount out just after sending it to draf list that it has used the chatgpt! I'm sorry! I have corrected it.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:PayamAvarwand|PayamAvarwand]] ([[User talk:PayamAvarwand|talk]]) 17:27, 9 October 2026 (UTC)}}
+
+----
+
+{{Short description|I spent a lot of time preparing this page for English Wikipedia, and it was simply moved to draft!}}
+{{Draft topics|biography|west-asia}}
+{{AfC topic|blp}}
+
+{{AI-generated|date=October 2026|reason=Translated from AI-generated Persian article}}
+{{Infobox scientist
+| name              = Dariush Farhoud
+| native_name_lang  = fa
+| image             = Dariush Farhood.jpg
+| caption           = Farhoud in 2019
+| birth_date        = {{birth date and age|1938|3|24|df=y}}<!-- verify against the TWAS Year Book profile -->
+| birth_place       = [[Tehran]], Iran
+| fields            = [[Human genetics]], [[medical genetics]]
+| workplaces        = [[University of Tehran]]<br />[[Tehran University of Medical Sciences]]
+| education         = [[University of Erlangen–Nuremberg]] (MD)<br />[[University of Mainz]] (PhD)
+}}
+'''Dariush D. Farhoud''' (also spelled '''Farhud'''; {{langx|fa|داریوش فرهود}}; born 24 March 1938) is an Iranian physician and geneticist. He has been editor-in-chief of the ''[[Iranian Journal of Public Health]]'' since 1981<ref name="IJPH2021"/> and was elected a Fellow of [[The World Academy of Sciences]] (TWAS) in 1995.<ref name="TWAS"/> Iranian media often call him the "father of Iranian genetics".<ref name="ISNAScreen"/><ref name="RFERL"/>
+
+== Early life and education ==
+Farhoud was born in Tehran in 1938.<ref name="TWASbook"/> He studied medicine at the [[University of Erlangen–Nuremberg|University of Erlangen]], graduating in 1969, and received a doctorate in human genetics and anthropology from the [[University of Mainz]] in 1972.<ref name="TWASbook"/>
+
+== Career ==
+Farhoud returned to Iran in 1972 and joined the School of Public Health at the University of Tehran, where he worked in human genetics and anthropology.<ref name="TWASbook"/> In 1975 he founded a genetics clinic in Tehran.<ref name="TWASbook"/><!-- verify year and wording on the TWAS Year Book page --> His staff at the clinic were the ones who reported him missing in 2022.<ref name="RFERL"/>
+
+He became editor-in-chief of the ''Iranian Journal of Public Health'', published by Tehran University of Medical Sciences since 1971, in 1981.<ref name="IJPH2021"/> He still held the post in 2025.<ref name="IJPH2025"/>
+
+== Research ==
+According to his TWAS profile, Farhoud's work includes the description of a [[transferrin]] variant named "Tf Iran" in 1988 and a report of a multiple synostosis syndrome in an Iranian family in 1999.<ref name="TWASbook"/> In 2024 he and colleagues published clinical findings and [[exome sequencing]] results for a five-generation Iranian family with multiple synostoses syndrome type 2, which the paper calls the "Farhud type".<ref name="SYNS"/> He has also written on ethical questions raised by [[artificial intelligence in healthcare]].<ref name="AIethics"/>
+
+== Public statements ==
+In 2022 Farhoud criticised parliament's plans to restrict prenatal screening. In April that year he called the proposed ban an affront to human rights,<ref name="RFERL"/> and in August he again warned of the importance of fetal screening.<ref name="ISNAScreen"/> He also expressed support for the [[Mahsa Amini protests]].<ref name="RFERL"/>
+
+== 2022 abduction ==
+On 30 October 2022, staff at Farhoud's clinic reported him missing. The next day he told the [[Iranian Students' News Agency]] (ISNA) that two men had approached him outside his home, taken him to another location and questioned him for about 26 hours before releasing him.<ref name="ISNA2022"/><ref name="RFERL"/> According to [[Radio Farda]], he said they had asked about his contacts and his criticism of the government.<ref name="RFERL"/>
+
+ISNA reported on 31 October that no security agency had arrested him.<ref name="ISNAdenial"/> On 3 November 2022, Tehran's criminal investigation police said the case was a kidnapping for extortion and that suspects had been arrested.<ref name="MehrKidnapping"/><!-- verify the official's title and statement in the Mehr article -->
+
+== References ==
+{{reflist|refs=
+<ref name="TWAS">{{cite web |title=Farhud, Dariush D. |url=https://twas.org/directory/farhud-dariush-d |publisher=The World Academy of Sciences |access-date=9 October 2026}}</ref>
+<ref name="TWASbook">{{cite book |title=TWAS Year Book 2016 |url=https://twas.org/sites/default/files/twas_yearbook_2016_r_0.pdf |publisher=The World Academy of Sciences |year=2016 |page=237 |access-date=9 October 2026}}<!-- open the PDF and confirm the page number of Farhud's biographical profile --></ref>
+<ref name="IJPH2021">{{cite journal |last=Farhud |first=Dariush D. |title=Iranian Journal of Public Health: Half a Century of Service to the Health of Iran and the Region |journal=Iranian Journal of Public Health |year=2021 |volume=50 |issue=1 |pages=i–ii |doi=10.18502/ijph.v50i1.5098 |pmid=34178789}}</ref>
+<ref name="IJPH2025">{{cite journal |last=Farhud |first=Dariush D. |title=Annual Output of "Iranian Journal of Public Health" from 2021–2024 |journal=Iranian Journal of Public Health |year=2025 |volume=54 |issue=2 |pages=236–239 |pmid=40225249}}</ref>
+<ref name="SYNS">{{cite journal |last=Farhud |first=Dariush D. |display-authors=etal |title=Clinical Presentation and WES Analysis of a Large Iranian Pedigree in Five Successive Generation Affected to Sever Multiple Synostosis 2 (SYNS2, Farhud Type) |journal=Iranian Journal of Public Health |year=2024 |volume=53 |issue=6 |pages=1381–1393 |pmc=11488561}}</ref>
+<ref name="AIethics">{{cite journal |last1=Farhud |first1=Dariush D. |last2=Zokaei |first2=Shaghayegh |title=Ethical Issues of Artificial Intelligence in Medicine and Healthcare |journal=Iranian Journal of Public Health |year=2021 |volume=50 |issue=11 |pages=i–v |doi=10.18502/ijph.v50i11.7600 |pmid=35223619}}</ref>
+<ref name="RFERL">{{cite news |last=Tayebi |first=Ardeshir |title=Iranian Professor Confirms He Was Kidnapped By Security Agents |url=https://www.rferl.org/a/iran-professor-confirms-kidnapping-security-agents/32110924.html |work=[[Radio Free Europe/Radio Liberty]] |date=1 November 2022 |access-date=9 October 2026}}</ref>
+<ref name="ISNAScreen">{{cite news |title=هشدار دوباره پدر علم ژنتیک ایران درخصوص اهمیت غربالگری جنین |trans-title=Renewed warning from the father of Iranian genetics on the importance of fetal screening |url=https://www.isna.ir/news/1401052517997/ |work=[[Iranian Students' News Agency]] |date=16 August 2022 |language=fa |access-date=9 October 2026}}</ref>
+<ref name="ISNA2022">{{cite news |title=پروفسور فرهود: من در سلامت هستم |trans-title=Professor Farhoud: I am well |url=https://www.isna.ir/news/1401080906295/ |work=Iranian Students' News Agency |date=31 October 2022 |language=fa |access-date=9 October 2026}}</ref>
+<ref name="ISNAdenial">{{cite news |title=هیچ نهاد امنیتی «پروفسور فرهود» را دستگیر نکرده است |trans-title=No security body has arrested "Professor Farhoud" |url=https://www.isna.ir/news/1401080906167/ |work=Iranian Students' News Agency |date=31 October 2022 |language=fa |access-date=9 October 2026}}</ref>
+<ref name="MehrKidnapping">{{cite news |title=ماجرای دستگیری پدر علم ژنتیک/ پای اخاذی ۸ میلیاردی در میان بود |trans-title=The story of the arrest of the father of genetics: an 8-billion extortion was involved |url=https://www.mehrnews.com/news/5623478/ |work=[[Mehr News Agency]] |date=3 November 2022 |language=fa |access-date=9 October 2026}}</ref>
+}}
+
+== Further reading ==
+* {{cite book |last=Burton |first=Elise K. |title=Genetic Crossroads: The Middle East and the Science of Human Heredity |publisher=Stanford University Press |year=2021 |isbn=9781503614567}}
+
+== External links ==
+* [https://pubmed.ncbi.nlm.nih.gov/?term=Farhud+DD Publications by Dariush D. Farhud] on [[PubMed]]
+
+{{Authority control}}
+
+{{DEFAULTSORT:Farhoud, Dariush}}
+{{Draft categories|
+[[Category:1938 births]]
+[[Category:Living people]]
+[[Category:People from Tehran]]
+[[Category:Iranian geneticists]]
+[[Category:Iranian medical researchers]]
+[[Category:Academic staff of the University of Tehran]]
+[[Category:Academic staff of Tehran University of Medical Sciences]]
+[[Category:University of Erlangen-Nuremberg alumni]]
+[[Category:Johannes Gutenberg University Mainz alumni]]
+[[Category:TWAS fellows]]
+[[Category:Medical journal editors]]
+}}
+
+{{Drafts moved from mainspace|date=October 2026}}

@@ -1,0 +1,82 @@
+{{AfC submission|d|ai|u=~2026-59897-82|ns=118|decliner=S0091|declinets=20261112181738|ts=20261112081106}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Sani939|ns=118|decliner=ChrysGalley|declinets=20261111083651|small=yes|ts=20261111065226}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Yes, you should be verifying everything as that is required.  You also need to follow both [[WP:LLMTRANS]] and [[HELP:Translation]].  [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 18:17, 12 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiThank you for your feedback.
+
+I would like to clarify that I used the existing Georgian Wikipedia article about Dodo Tsintsadze as the source text for the English draft.
+
+Original Georgian article:
+https://ka.wikipedia.org/wiki/დოდო_ცინცაძე
+
+Georgian is my native language, and I am fluent in English. My intention was to translate the existing Georgian article into English, in accordance with the LLM-assisted translation exception described in the English Wikipedia guidelines.
+
+I understand that the English draft may contain wording or material beyond a direct translation. I am willing to review the draft, remove any content that does not qualify under the translation exception, and verify every statement against the cited independent sources.
+
+I would appreciate your guidance on whether the draft can be reconsidered after these corrections.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-59897-82|~2026-59897-82]] ([[User talk:~2026-59897-82|talk]]) 08:11, 12 November 2026 (UTC)}}
+
+{{AfC comment|1=I don't think this meets the carve out for translations under [[WP:NOLLM]] but it clearly is LLM assisted: there is a mismatch between the words of the obituary and the text in the draft; the existing Georgian article is nowhere near the English version. NOLLM only allows direct AI translation from 2 wikis, which this is not. Also, while the Fortuna article is useful, we normally need 3 such reliable sources in all, two would be a questionable minimum. So some more work is needed on this - I do see this could be OK as an article with better sourcing. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 08:36, 11 November 2026 (UTC)}}
+
+----
+
+{{Short description|Famous Georgian pianist and piano teacher, Professor (1946–2024)}}
+{{Draft topics|biography|asia}}
+{{AfC topic|bdp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox person
+| name               = Dodo Tsintsadze
+| native_name        = დოდო ცინცაძე
+| native_name_lang   = ka
+| image              = დოდო (დარეჯან) ცინცაძე.jpg
+| other_names        = Darejan Tsintsadze
+| occupation         = Piano teacher
+| known_for          = Teaching at the Z. Paliashvili Central Music School for Gifted Children
+| awards             = Medal of Honor (Georgia)
+}}
+
+'''Dodo Tsintsadze''' (Georgian: დოდო ცინცაძე), also known as '''Darejan Tsintsadze''', was a Georgian piano teacher associated with the Z. Paliashvili Central Music School for Gifted Children in Tbilisi. She taught at the school for approximately five decades and trained several generations of pianists, some of whom received awards at international music competitions.<ref name="FortunaObit">{{cite news |date=1 March 2024 |title=„იყო ღვაწლმოსილი პედაგოგი, მის კლასში არაერთი ვარსკვლავი აღიზარდა“ – მუსიკოსი დოდო ცინცაძე გარდაიცვალა |trans-title=Musician Dodo Tsintsadze, an esteemed teacher whose class produced many stars, has died |url=https://fortuna.ge/iyo-ghvawlmosili-pedagogi-mis-klasshi-araerti-varskvlavi-aghizarda-musikosi-dodo-cincadze-gardaicvala/ |work=Fortuna |language=ka}}</ref>
+
+== Teaching career ==
+Tsintsadze was associated with the Z. Paliashvili Central Music School for Gifted Children in Tbilisi, where she worked as a piano teacher for approximately fifty years. According to reports published following her death, generations of students from her class went on to receive prizes and laureate titles at international competitions and festivals.<ref name="FortunaObit2" />
+
+A 2009 article in the Russian-language newspaper ''Svobodnaya Gruziya'', published in connection with the young pianist Ana Gogava, described Tsintsadze as an outstanding contemporary teacher. The article also noted that her students lived in different countries and performed internationally.<ref>{{cite news |date=30 December 2009 |title=Есть еще одна победа! |trans-title=Another victory |url=https://dspace.nplg.gov.ge/bitstream/1234/551635/1/Svobodnaia_Gruzia_2009_N105-106.pdf |work=Свободная Грузия |language=ru}}</ref>
+
+In 2013, the newspaper ''Tbilisskaya Nedelya'' published an article about young pianist Dato Khrikuli, identifying Tsintsadze as his piano teacher. The article also included comments from Tsintsadze about the young pianist and his participation in an international competition in Aarhus, Denmark.<ref>{{cite news |date=2013 |title=Талантливый юный джентльмен |trans-title=A talented young gentleman |url=https://dspace.nplg.gov.ge/bitstream/1234/14568/1/TbiliskaiaNedelia_2013_N14.pdf |work=Тбилисская неделя |language=ru}}</ref>
+
+International competition biographies have also identified Tsintsadze as the teacher of Georgian pianists. Avtandil Vartagava, for example, studied in her class at the Z. Paliashvili Central Music School from 2017 to 2024.<ref>{{cite web |title=Vartagava, Avtandil |url=https://pianocompetition.com/participant/vartagava-avtandil/ |access-date=11 November 2026 |website=Piano Competition}}</ref>
+
+== Awards and recognition ==
+In December 2021, Tsintsadze was awarded Georgia's Medal of Honor by President Salome Zourabichvili. The award recognized her contribution to the development of Georgian music and performing arts, as well as her long-standing work as a music teacher.<ref>{{cite news |date=3 December 2021 |title=სალომე ზურაბიშვილმა ღირსების მედლით „ნიჭიერთა ათწლედის“ პედაგოგები, ვერა სვანიძე და დარეჯან ცინცაძე დააჯილდოვა |trans-title=Salome Zourabichvili awarded teachers of the Z. Paliashvili Central Music School with the Medal of Honor |url=https://1tv.ge/news/salome-zurabishvilma-ghirsebis-medlit-nichierta-atwledis-pedagogebi-vera-svanidze-da-darejan-cincadze-daajildova/ |work=1TV |language=ka}}</ref>
+
+== Legacy ==
+In November 2024, the establishment of the Dodo Tsintsadze International Festival was announced. The festival was initiated by pianist Valerian Shiukashvili and organized by the Z. Paliashvili Central Music School for Gifted Children. Its first announced edition was scheduled for 1–4 December 2024.<ref>{{cite news |date=27 November 2024 |title=„დოდო ცინცაძის სახელობის საერთაშორისო ფესტივალი“ დაფუძნდა, რომელიც 1-4 დეკემბერს გაიმართება |trans-title=The Dodo Tsintsadze International Festival has been established |url=https://fortuna.ge/dodo-cincadzis-sakhelobis-saertashoriso-festivalidafudznda-romelic-1-4-dekembers-gaimarteba/ |work=Fortuna |language=ka}}</ref>
+
+== Death ==
+Tsintsadze died on 1 March 2024. Her death was announced by the Z. Paliashvili Central Music School for Gifted Children, where she had spent much of her professional life.<ref name="FortunaObit2" />
+
+References
+{{reflist}}
+
+== Sources ==
+
+* "სალომე ზურაბიშვილმა ღირსების მედლით ნიჭიერთა ათწლედის პედაგოგები ვერა სვანიძე და დარეჯან ცინცაძე დააჯილდოვა." ''1TV'', 3 December 2021. [https://1tv.ge/news/salome-zurabishvilma-ghirsebis-medlit-nichierta-atwledis-pedagogebi-vera-svanidze-da-darejan-cincadze-daajildova/ Link]. (In Georgian).
+
+* "იყო ღვაწლმოსილი პედაგოგი, მის კლასში არაერთი ვარსკვლავი აღიზარდა — მუსიკოსი დოდო ცინცაძე გარდაიცვალა." ''Fortuna'', 1 March 2024. [https://fortuna.ge/iyo-ghvawlmosili-pedagogi-mis-klasshi-araerti-varskvlavi-aghizarda-musikosi-dodo-cincadze-gardaicvala/ Link]. (In Georgian).
+
+* "დოდო ცინცაძის სახელობის საერთაშორისო ფესტივალი დაფუძნდა." ''Fortuna'', 27 November 2024. [https://fortuna.ge/dodo-cincadzis-sakhelobis-saertashoriso-festivalidafudznda-romelic-1-4-dekembers-gaimarteba/ Link]. (In Georgian).
+
+* ''Svobodnaya Gruzia''. Newspaper issue, 2009. National Parliamentary Library of Georgia digital archive. [https://dspace.nplg.gov.ge/bitstream/1234/551635/1/Svobodnaia_Gruzia_2009_N105-106.pdf PDF]. (In Russian).
+
+* "Davit Khrikuli, 10, Schüler Prof. Darejan Tsintsadze." ''Museum für Kunst und Gewerbe Hamburg''. [https://www.mkg-hamburg.de/en/sammlung/objekt/davit-khrikuli-10-schuler-prof-darejan-tsintsadze-oktober-2011-serie-paliashvili Link].
+
+* "Avtandil Vartagava." ''Kharkiv Meets Zurich''. [https://kharkivmeetszurich.ch/participants/102.html Link].
+
+* "Avtandil Vartagava." ''Piano Competition''. [https://pianocompetition.com/participant/vartagava-avtandil/ Link].
+
+* "Natia & Tamar Beraia." Official artist biography. [https://tamarberaia.com/natia-tamar-beraia/ Link].
+
+* "Tamar Kordzadze — Biography." [https://www.tamarakordzadze.com/biography Link].
+
+* ''Tbilisskaya Nedelya''. Newspaper issue, 2013. National Parliamentary Library of Georgia digital archive. [https://dspace.nplg.gov.ge/bitstream/1234/14568/1/TbiliskaiaNedelia_2013_N14.pdf PDF]. (In Russian).

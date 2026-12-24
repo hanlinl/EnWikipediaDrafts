@@ -1,0 +1,63 @@
+{{AfC submission|d|prof|u=HarveySpecter71|ns=118|decliner=Ldm1954|declinets=20261220160258|reason2=bio|ts=20261219101811}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=He is starting to get some notice for his work, with his citations improving respectably. However, they are not there as yet, and I expect it to be at least 3 years before he passes [[WP:NSCHOLAR]]. If he has 2 or more books that have been reviewed in journals he might pass [[WP:NAUTHOR]], and significant coverage of him in some detail [[WP:SIGCOV]] in several places might be enough for [[WP:GNG]]. Without one of these you should wait some years, and not resubmit. [[User:Ldm1954|Ldm1954]] ([[User talk:Ldm1954|talk]]) 16:02, 20 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used an AI assistant only to format verified facts, dates, and DOIs from University of Kashmir, IRINS, ORCID, and Ohio State University records into Wikitext; all sources and claims were manually verified.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:HarveySpecter71|HarveySpecter71]] ([[User talk:HarveySpecter71|talk]]) 10:18, 19 December 2026 (UTC)}}
+
+----
+{{Short description|Indian condensed matter physicist}}
+{{Draft topics|biography|physics}}
+{{AfC topic|blp}}
+
+{{Infobox scientist
+| name              = Basharat Ahmad Want
+| honorific_suffix  =
+| alt               =
+| caption           =
+| education         = [[University of Kashmir]] (PhD, 2008)
+| citizenship       = India
+| fields            = [[Condensed matter physics]], [[materials science]], [[multiferroics]], [[density functional theory]]
+| workplaces        = [[University of Kashmir]]
+| notable_students  =
+| awards            = Sultana N. Nahar Prize for Distinction in Physics Teaching (2014)
+| website           = {{URL|https://basharatwant.in/}}
+}}
+
+'''Basharat Ahmad Want''' (also published as '''Basharat Want''') is an Indian physicist and Senior Professor of Physics at the [[University of Kashmir]] in Srinagar, India, where he also served as Head of the Department of Physics from 2021 to 2024.<ref name="uok">{{cite web |url=https://phy.uok.edu.in/Main/ProfilePage.aspx?Profile=IWjPki5I |title=Prof. Basharat Ahmad Want |website=Department of Physics, University of Kashmir |access-date=2026-12-19}}</ref><ref name="irins">{{cite web |url=https://kashmiruniversity.irins.org/profile/171314 |title=Basharat Ahmad Want — IRINS Profile |website=University of Kashmir IRINS |access-date=2026-12-19}}</ref><ref name="site-about">{{cite web |url=https://basharatwant.in/about/ |title=About — Prof. Basharat Ahmad Want |website=basharatwant.in |access-date=2026-12-19}}</ref> His research focuses on experimental solid-state physics, crystal growth, [[multiferroic]] and [[ferrite]]–[[ferroelectric]] composite materials, [[metal–organic framework]]s, and first-principles [[density functional theory]] (DFT) studies of functional oxides and double perovskites.<ref name="irins" />
+
+== Education and academic career ==
+Want earned his PhD in Physics from the [[University of Kashmir]] in 2008, specialising in experimental solid-state physics.<ref name="site-about" />
+
+He began teaching in March 1996 as a Lecturer in Physics in the Higher Education Department of the Government of Jammu and Kashmir, later serving as an Assistant Professor at Islamia College of Science and Commerce, Srinagar (November 1999 – November 2000) and in the Higher Education Department (December 2000 – June 2010).<ref name="site-about" />
+
+In July 2010, he joined the Department of Physics at the University of Kashmir as an Associate Professor, and was appointed Professor of Physics in July 2016.<ref name="uok" /><ref name="site-about" /> From February 2021 to 2024, he served as Head of the Department of Physics, and he has held the rank of Senior Professor since July 2026.<ref name="site-about" /> Within the university, he has chaired the Departmental Research Committee (2022) and the Board of Undergraduate Studies in Physics (2022–2023), and served as a member of the Board of Postgraduate Studies in Physics (2025).<ref name="bougs">{{cite web |url=https://phy.uok.edu.in/Files/1802f12c-ef6d-4d50-890e-bb9f7f678a23/Menu/BoUGS_Physics_2nd_Nov_23_6f0aa80a-a091-44f1-abb4-9c9cc2327caf.pdf |title=Minutes of the Board of Undergraduate Studies in Physics |publisher=University of Kashmir |date=2023-11-02 |access-date=2026-12-19}}</ref><ref name="drc">{{cite web |url=https://phy.uok.edu.in/Files/1802f12c-ef6d-4d50-890e-bb9f7f678a23/Menu/Revised_Committees_ecc21466-4260-4b58-8150-570950cc0bde-1_cfd7708f-06e5-4288-a764-23603e048d1f.pdf |title=Departmental Research Committee Notification |publisher=University of Kashmir |access-date=2026-12-19}}</ref>
+
+== Research and supervision ==
+At the University of Kashmir, Want leads the Solid-State Research Laboratory, investigating single-crystal growth by low-temperature solution and gel methods, single-phase and composite multiferroic systems (such as rare-earth-substituted [[bismuth ferrite]] and [[barium titanate]]–[[cobalt ferrite]] composites), rare-earth coordination compounds, metal–organic frameworks, and europium-doped nanoscale [[zinc oxide]] thin films.<ref name="irins" /><ref name="site-projects">{{cite web |url=https://basharatwant.in/projects/ |title=Sponsored Research Projects |website=basharatwant.in |access-date=2026-12-19}}</ref> His group also performs computational DFT investigations of halide and oxide double perovskites for optoelectronic, spintronic, and thermoelectric applications.<ref>{{cite journal |last1=Dar |first1=S. A. |last2=Want |first2=B. |title=Direct band gap double perovskite halide Cs2ScInCl6 for optoelectronic applications — A first principle study |journal=Computational Condensed Matter |year=2022 |volume=33 |pages=e00736 |doi=10.1016/j.cocom.2022.e00736}}</ref><ref>{{cite journal |last1=Teli |first1=N. A. |last2=Mir |first2=S. H. |last3=Want |first3=B. |title=DFT study of dynamical stability, electronic structure, and thermoelectric properties of the Cs2CuOsCl6 double perovskite |journal=Physica B: Condensed Matter |year=2025 |volume=714 |pages=417479 |doi=10.1016/j.physb.2025.417479}}</ref>
+
+Want has served as principal investigator on sponsored research projects funded by the [[University Grants Commission (India)|University Grants Commission]] (UGC), the [[Department of Science and Technology (India)|Department of Science and Technology]] (DST), and the [[Science and Engineering Research Board]] (SERB), covering solution crystal growth (UGC, 2011–2014), ferroelectric rare-earth coordination compounds (DST-SERB, 2013–2017), ferroelectric–ferrite composites (DST, 2016), rare-earth metal–organic frameworks (SERB, 2021), and europium-doped nanoscale zinc oxide thin films (DST, 2022).<ref name="uok-proj">{{cite web |url=https://phy.uok.edu.in/Main/ViewPage.aspx?Page=ListofFundedProjects |title=List of Funded Projects |website=Department of Physics, University of Kashmir |access-date=2026-12-19}}</ref><ref name="site-projects" /> He has supervised doctoral (PhD and Integrated PhD) and MPhil scholars as well as UGC (2020) and DST–ANRF (2023) postdoctoral research projects.<ref name="site-group">{{cite web |url=https://basharatwant.in/research-group/ |title=Research Group |website=basharatwant.in |access-date=2026-12-19}}</ref><ref name="site-projects" />
+
+== Awards and recognition ==
+In 2014, Want received the Sultana N. Nahar Prize for Distinction in Physics Teaching at the University of Kashmir for the 2013–14 academic year.<ref name="nahar">{{cite web |url=https://www.astronomy.ohio-state.edu/nahar.1/physawards-kashmiru.html#awardees |title=Sultana N. Nahar Prizes for Distinction in Physics Teaching and Research — Awardees |publisher=Ohio State University |access-date=2026-12-19}}</ref>
+
+== Selected publications ==
+* {{cite journal |last1=Ganie |first1=A. N. |last2=Ghosh |first2=A. |last3=Irshad |first3=I. |last4=Junaid |first4=G. |last5=Want |first5=B. |title=Synergistic enhancement of magnetic, ferroelectric, optical, dielectric, and electrochemical properties in Gd-doped BiFeO3 |journal=Ceramics International |year=2026 |doi=10.1016/j.ceramint.2026.10.435}}
+* {{cite journal |last1=Tahir |first1=A. |last2=Bujran |first2=M. A. |last3=Rafiq |first3=M. |last4=Irfan |first4=S. |last5=Farooq |first5=J. |last6=Sheikh |first6=F. A. |last7=Want |first7=B. |title=Nickel-doped TiO2 Nanofibers: A bifunctional material for sustainable hydrogen production and chromium (VI) sensing |journal=Journal of Power Sources |year=2026 |volume=664 |pages=238950 |doi=10.1016/j.jpowsour.2025.238950}}
+* {{cite journal |last1=Hassan |first1=N. |last2=Samad |first2=R. |last3=Want |first3=B. |title=Exploring the first order reversal curves of Mn, Nd doped CoFe2O4-Yb doped PbZrTiO3 based composites |journal=Journal of Electroceramics |year=2025 |volume=53 |issue=3 |pages=368–376 |doi=10.1007/s10832-025-00403-2}}
+* {{cite journal |last1=Teli |first1=N. A. |last2=Mir |first2=S. H. |last3=Want |first3=B. |title=DFT study of dynamical stability, electronic structure, and thermoelectric properties of the Cs2CuOsCl6 double perovskite |journal=Physica B: Condensed Matter |year=2025 |volume=714 |pages=417479 |doi=10.1016/j.physb.2025.417479}}
+* {{cite journal |last1=Dar |first1=S. A. |last2=Want |first2=B. |title=Direct band gap double perovskite halide Cs2ScInCl6 for optoelectronic applications — A first principle study |journal=Computational Condensed Matter |year=2022 |volume=33 |pages=e00736 |doi=10.1016/j.cocom.2022.e00736}}
+* {{cite journal |last1=Rather |first1=M. U. D. |last2=Samad |first2=R. |last3=Want |first3=B. |title=Ferroelectric and magneto-dielectric properties of yttrium doped BaTiO3- CoFe2O4 multiferroic composite |journal=Journal of Materials Science: Materials in Electronics |year=2018 |volume=29 |doi=10.1007/s10854-018-0043-8}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://basharatwant.in/}}
+* {{ORCID|0000-0002-9869-4367}}
+* {{Google Scholar id|n5Od9IpRNLMC}}
+
+{{Authority control}}
+
+[[:Category:Indian physicists]]
+[[:Category:Condensed matter physicists]]
+[[:Category:Living people]]

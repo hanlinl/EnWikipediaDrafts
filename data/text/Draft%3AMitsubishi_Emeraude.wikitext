@@ -1,0 +1,148 @@
+{{Short description|Motor vehicle}}
+{{Draft topics|business-and-economics|transportation|engineering}}
+{{AfC topic|product}}
+{{AfC submission|||ts=20260930085044|u=Haysnawri10|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Gemini AI to improve my writing</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Haysnawri10|Haysnawri10]] ([[User talk:Haysnawri10|talk]]) 08:50, 30 September 2026 (UTC)}}
+{{AfC submission|t||ts=20260929044758|u=Haysnawri10|ns=118|demo=}}
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox automobile
+| name = Mitsubishi Emeraude
+| image = File:1992 Mitsubishi Emeraude 01.jpg
+| caption = 1992–1994 Mitsubishi Emeraude 
+| model_code = {{ubl | E50 (FWD) | E60 (FWD 4WS) | E70 (AWD) | E80 (AWD 4WS) }}
+| production = July 1992–August 1996
+| assembly = Japan: [[Mitsubishi Motors#Locations|Nagoya plant]], [[Okazaki, Aichi]]
+| class = [[Mid-size car]]
+| body_style = 4-door [[hardtop]] [[Sedan (automobile)|sedan]]
+| layout = [[Front-engine, front-wheel-drive layout|Front-engine, front-wheel-drive]] or [[Front-engine, four-wheel-drive layout|four-wheel-drive]]
+| related = {{unbulleted list
+ | [[Mitsubishi Galant#E50|Mitsubishi Galant]]
+ | [[Mitsubishi Galant#E50|Mitsubishi Eterna]]
+ | [[Mitsubishi Eclipse#D31A|Mitsubishi Eclipse]]
+ | [[Eagle Talon#1995|Eagle Talon]]
+ | [[Proton Perdana (first generation)|Proton Perdana]] }}
+| engine = {{unbulleted list
+ | 1.8&nbsp;L ''[[Mitsubishi 4G9 engine#4G93|4G93]]'' [[Straight-four engine|I4]]
+ | 1.8&nbsp;L ''[[Mitsubishi 6A1 engine#6A11|6A11]]'' [[V6 engine|V6]]
+ | 2.0&nbsp;L ''[[Mitsubishi 6A1 engine#6A12|6A12]]'' V6 }}
+| transmission = {{unbulleted list
+ | 5-speed [[Manual transmission|manual]]
+ | 4-speed [[INVECS]] [[Automatic transmission|automatic]] }}
+| wheelbase = {{convert|2635|mm|in|1|abbr=on}}
+| length = {{convert|4610|mm|in|1|abbr=on}}
+| width = {{convert|1730|mm|in|1|abbr=on}}
+| height = {{ubl
+ | {{convert|1370|mm|in|1|abbr=on}} (FWD)
+ | {{convert|1380|mm|in|1|abbr=on}} (AWD) }}
+| weight = {{ubl
+ | {{convert|1180-1330|kg|0|abbr=on}} (FWD)
+| {{convert|1390-1440|kg|0|abbr=on}} (AWD) }}
+| predecessor = [[Mitsubishi Galant#hardtop|Mitsubishi Galant/Eterna Σ]] hardtop sedan
+| successor = [[Mitsubishi Diamante#second|Mitsubishi Diamante]] (integrated)}}
+
+The {{nihongo|'''Mitsubishi Emeraude'''|三菱・エメロード|Mitsubishi Emerōdo|lead=yes}} is a [[mid-size car|mid-size]] [[hardtop]] [[sedan (automobile)|sedan]] manufactured by [[Mitsubishi Motors]] from 1992 to 1996. Based on the [[Mitsubishi Galant#E50|seventh-generation Galant]] chassis, the vehicle was developed during the height of [[Japanese asset price bubble|Japan's bubble economy]], a period when hardtop sedans enjoyed significant popularity in the Japanese domestic market.
+
+The name Emeraude is derived from the French word for "[[emerald]]." This [[gemstone]]-based naming convention followed the larger [[Mitsubishi Diamante|Diamante]], which takes its name from the Italian, Spanish, and Portuguese word for "[[diamond]]."
+
+==Overview==
+Following the reformation of the Japanese automobile tax system in April 1989—which significantly altered the tax structure for "[[Vehicle size class#Japan|3-number]]" class vehicles (the top passenger car class in Japan)<ref name="bestcarweb">{{cite web|url=https://bestcarweb.jp/feature/column/840203|title=3ナンバーは高嶺の花! そんな常識をぶち壊した三菱ディアマンテが忘れられない!|language=Japanese|website=bestcarweb.jp|date=13 April 2024}}</ref>—Mitsubishi took advantage of the shift by launching the [[full-size car|full-size]] [[Mitsubishi Diamante#first|Diamante]]. It succeeded the longer, 3.0-liter, 3-number [[Mitsubishi Galant#hardtop|E10 series]] Galant Σ and Eterna Σ "Duke" hardtop sedans (sold as the Sapporo in Europe and Sigma in the United States).
+
+In October 1992, the smaller [[mid-size car|mid-size]] Emeraude was introduced as the successor to the shorter, 2.0-liter, "[[Vehicle size class#Japan|5-number]]" compact class version of the Galant Σ and Eterna Σ hardtop sedans. Despite its smaller displacement options, the Emeraude was classified as a 3-number vehicle because its overall width exceeded {{cvt|1700|mm|in|1|abbr=on}}. Unlike their predecessors, which were sold separately through ''Galant Shop'' and ''Car Plaza'' dealerships respectively, both the Emeraude and Diamante were sold alongside each other at both dealership networks. In this segment, Mitsubishi shifted its strategy from selling twin models with minor cosmetic differences across separate networks to offering two distinctly styled models in the same segment across both channels.
+
+Like most Japanese hardtop sedans of the era, the Emeraude was exclusive to the [[Japanese domestic market]] (JDM). Its primary competitors with similar design characteristics were the 1993 [[Toyota Carina ED#T200|Toyota Carina ED]] and [[Toyota Corona EXiV#T200|Corona EXiV]] duo.
+
+The Emeraude can be considered the hardtop sedan variant of the 1992 Eterna sedan (which was rebadged as the [[Proton Perdana (first generation)|Proton Perdana]] in Malaysia) as it shared the same bumper designs. At launch, the Emeraude was offered in three trim levels: the TR (1.8-liter [[inline-four engine|inline-four]]), TG (1.8-liter [[V6 engine|V6]]), and the Super Touring series (2.0-liter V6). Unlike the Japanese-market Galant and Eterna sedans, the 2.0-liter [[Mitsubishi 6A1 engine#6A12|6A12]] [[twin-turbo]] V6 engine, the 2.0-liter [[Mitsubishi Sirius engine#4D68|4D68]] [[turbodiesel]] engine, and the [[all-wheel-drive]] option for the 1.8-liter inline-four engine were not available. All engines were paired with either a five-speed manual or an [[INVECS]] four-speed automatic transmission.<ref name="Emeraude">{{cite web|url=https://www.goo-net-exchange.com/catalog/MITSUBISHI__EMERAUDE/|title=10/92–10/96 Emeraude|website=www.goo-net-exchange.com}}</ref> The all-wheel-drive layout with a standard [[four-wheel steering]] (4WS) system was exclusive to the 2.0-liter V6 [[DOHC]] Super Touring-4 trim. Additionally, an [[active suspension]] system with [[sonar]] sensors was offered as a factory option on front-wheel-drive Super Touring models equipped with the DOHC engine.<ref>{{cite web|url=https://www.youtube.com/watch?v=dmOWRhB-gXo&pp=iggCQAE%3D|title=1992 Mitsubishi Emeraude brochure|language=Japanese|publisher=Mitsubishi Motors|via=YouTube}}</ref>
+
+In February 1994, a high-performance trim called the Super Touring-R was added to the lineup. It featured an upgraded version of the 2.0-liter 6A12 DOHC V6 engine equipped with [[MIVEC]] [[variable valve timing]], producing {{cvt|200|PS|kW hp|0|abbr=on}} in manual transmission models (featuring [[MIVEC#MIVEC-MD|MIVEC-MD]] [[variable displacement|cylinder deactivation]] technology) and {{cvt|195|PS|kW hp|0|abbr=on}} in automatics. The 4WS system was offered as an option on this trim, while the dark red interior option was removed from the catalog.<ref name="Emeraude"/><ref>{{cite web|url=https://aucview.aucfan.com/yahoo/v1127377700|title=February 1994 Mitsubishi Emeraude brochure|language=Japanese|publisher=Mitsubishi Motors|website=aucview.aucfan.com|archive-url=https://web.archive.org/web/20261020221946/https://aucview.aucfan.com/yahoo/v1127377700|archive-date=20 October 2026}}</ref> 
+
+The car received a facelift in October 1994, featuring a redesigned front bumper (again shared with the Eterna), updated grille and taillights, a three-spoke steering wheel (from [[Mitsubishi Galant VR-4#Seventh generation (E84A/E74A)|Galant VR-4]]) for the Super Touring-R trim, standard alloy wheels, standard {{cvt|200|PS|kW hp|0|abbr=on}} MIVEC-MD engine for the automatic Super Touring-R trim and a streamlined lineup where all trim levels were unified under the Super Touring designation. Following the [[Lost Decades|collapse of the Japanese asset bubble]], several features were dropped as cost-saving measures, including the 1.8-liter inline-four engine, front-wheel-drive model for the 2.0-liter DOHC engine, the 4WS system, premium interior materials, and the optional active suspension system.<ref>{{cite web|url=http://www.wald-licht.com/~oldcar/92_m_emeraude_01.html|title=October 1994 Mitsubishi Emeraude brochure|language=Japanese|website=www.wald-licht.com}}</ref> The final update occurred in October 1995, which brought a standard driver-side [[airbag]] for all 2.0-liter models.<ref>{{cite web|url=https://www.youtube.com/watch?v=F5NhOVQSwyc&pp=0gcJCYsCo7VqN5tDiggCQAE%3D|title=October 1995 Mitsubishi Emeraude brochure|language=Japanese|publisher=Mitsubishi Motors|via=YouTube}}</ref>
+
+Production of the Emeraude ended in August 1996 alongside the Galant and Eterna models.<ref>{{cite web|url=https://www.amayama.com/en/part/mitsubishi/mb907643?sid=3H2TA5T.65134|title=FLOOR,RR Genuine Mitsubishi (MB907643)|website =www.amayama.com}}</ref> The Emeraude was not well received in the market and was largely overshadowed by the larger Diamante, which had won the 1990–1991 [[Car of the Year Japan]] award. It failed to replicate the success of the Diamante, as Japanese buyers increasingly favored 3-number vehicles with engine capacities above 2.0-liter following the 1989 tax reforms.<ref name="bestcarweb"/>
+
+== Powertrains ==
+{| class="wikitable"
+|+
+!Code
+!Year
+!Engine
+!Power
+!Torque
+!Transmission
+!Layout 
+!Trim
+|-
+|E52A
+|1992–1994
+|{{convert|1834|cc|L|1|abbr=on}}<br/>[[Mitsubishi 4G9 engine#4G93|4G93]] [[SOHC]] [[multi-valve|16-valve]] [[Inline-four engine|I4]]<br/>[[carburetor]]
+|{{convert|110|PS|kW hp|0|abbr=on}} at 6000 rpm
+|{{convert|154|Nm|lbft kg.m|0|abbr=on}} at 3000 rpm
+|rowspan="3"|F5M22 5-speed manual<br />F4A22 4-speed automatic
+|rowspan="5"|[[Front-wheel-drive]]
+|TR
+|-
+|E53A
+|1992–1996
+|{{convert|1829|cc|L|1|abbr=on}}<br/>[[Mitsubishi 6A1 engine#6A11|6A11]] SOHC 24-valve [[v6 engine|V6]]<br/>[[multi-point injection]]
+|{{convert|135|PS|kW hp|0|abbr=on}} at 6000 rpm
+|{{convert|167|Nm|lbft kg.m|0|abbr=on}} at 4500 rpm
+|TG (1992–1994)<br/>Super Touring (1994–1996)<br/>Super Touring Special (May 1994)
+|-
+|rowspan="3"|E54A
+|rowspan="2"|1992–1994
+|{{convert|1998|cc|L|1|abbr=on}}<br/>[[Mitsubishi 6A1 engine#6A12|6A12]] SOHC 24-valve V6<br/>multi-point injection
+|{{convert|145|PS|kW hp|0|abbr=on}} at 6000 rpm
+|{{convert|182|Nm|lbft kg.m|0|abbr=on}} at 4500 rpm
+|Super Touring<br/>Super Touring Special (May 1994)
+|-
+|{{convert|1998|cc|L|1|abbr=on}}<br/>6A12 [[DOHC]] 24-valve V6<br/>multi-point injection
+|{{convert|170|PS|kW hp|0|abbr=on}} at 7000 rpm
+|{{convert|186|Nm|lbft kg.m|0|abbr=on}} at 4000 rpm
+|F5M31 5-speed manual<br/>F4A23 4-speed automatic
+|Super Touring DOHC
+|-
+|1994–1996
+|{{convert|1998|cc|L|1|abbr=on}}<br>6A12 DOHC [[MIVEC]] 24-valve V6<br>multi-point injection
+|{{convert|200|PS|kW hp|0|abbr=on}} at 7500 rpm<br/><br/>{{convert|195|PS|kW hp|0|abbr=on}} at 7500 rpm (January–October 1994 with automatic)
+|{{convert|200|Nm|lbft kg.m|0|abbr=on}} at 6000 rpm<br/><br/>{{convert|202|Nm|lbft kg.m|0|abbr=on}} at 6000 rpm (January–October 1994 with automatic)
+|F5M31 5-speed manual<br/>F4A33 4-speed automatic
+|Super Touring-R<br/>Super Touring-R Special (January 1994)
+|-
+|rowspan="2"|E64A
+|1992–1994
+|{{convert|1998|cc|L|1|abbr=on}}<br/>6A12 DOHC 24-valve V6<br/>multi-point injection
+|{{convert|170|PS|kW hp|0|abbr=on}} at 7000 rpm
+|{{convert|186|Nm|lbft kg.m|0|abbr=on}} at 4000 rpm
+|F5M31 5-speed manual<br/>F4A23 4-speed automatic
+|rowspan="2"|Front-wheel-drive with [[four-wheel steering|4WS]]
+|Super Touring DOHC 
+|-
+|1994
+|{{convert|1998|cc|L|1|abbr=on}}<br>6A12 DOHC MIVEC 24-valve V6<br>multi-point injection
+|{{convert|200|PS|kW hp|0|abbr=on}} at 7500 rpm<br/><br/>{{convert|195|PS|kW hp|0|abbr=on}} at 7500 rpm (January–October 1994 with automatic)
+|{{convert|200|Nm|lbft kg.m|0|abbr=on}} at 6000 rpm<br/><br/>{{convert|202|Nm|lbft kg.m|0|abbr=on}} at 6000 rpm (January–October 1994 with automatic)
+|F5M31 5-speed manual<br/>F4A33 4-speed automatic
+|Super Touring-R 
+|-
+|E74A
+|1994–1996
+|rowspan="2"|{{convert|1998|cc|L|1|abbr=on}}<br/>6A12 DOHC 24-valve V6<br/>multi-point injection
+|rowspan="2"|{{convert|170|PS|kW hp|0|abbr=on}} at 7000 rpm
+|rowspan="2"|{{convert|186|Nm|lbft kg.m|0|abbr=on}} at 4000 rpm
+|rowspan="2"|W5M31 5-speed manual<br/>W4A32 4-speed automatic
+|[[All-wheel-drive]]
+|rowspan="2"|Super Touring-4
+|-
+|E84A
+|1992–1994
+|All-wheel-drive with 4WS
+|}
+
+{{clear}}
+
+== See also ==
+*[[List of Mitsubishi Motors vehicles]]
+*[[List of Mitsubishi engines]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

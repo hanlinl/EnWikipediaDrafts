@@ -1,0 +1,40 @@
+{{AfC submission|d|ai|u=Bisimusic|ns=118|decliner=Sulfurboy|declinets=20261130022241|ts=20261110004423}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Bisimusic|ns=118|decliner=Reading Beans|declinets=20261108103822|small=yes|ts=20261030162454}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: the text is based on my own answers, given in a dictated interview with an AI assistant. The assistant transcribed and formatted them and added the citations, and I reviewed the final text. [[User:Bisimusic|Bisimusic]] ([[User talk:Bisimusic|talk]]) 16:05, 17 November 2026 (UTC)}}
+
+----
+{{Short description|Immigration legal technology company}}
+{{Draft topics|north-america|business-and-economics}}
+{{AfC topic|other}}
+
+{{Infobox company
+| name         = JustiGuide
+| type         = Private
+| industry     = [[Legal technology]]
+| founder      = Bisi Obateru
+| key_people   = Bisi Obateru (CEO)
+| hq_location_city = [[San Francisco]], California
+| hq_location_country = United States
+| website      = {{URL|https://www.justi.guide/}}
+}}
+'''JustiGuide''' is a legal immigration platform based in [[San Francisco]] that builds expert tools for immigrants, including founders, international students and [[H-1B visa|H-1B]] holders, and for the immigration lawyers who represent them.<ref name="tc" /><ref name="cbs" /> It was founded by Bisi Obateru, a Nigerian immigrant.<ref name="time" />
+
+== History ==
+Obateru came to the United States as an [[F visa|F-1]] international student. He has said that his experience as an international student led him to build JustiGuide.<ref name="cbs" /><ref name="tc" /> Early on, JustiGuide used its AI assistant to search social media for people asking immigration questions and respond to them.<ref name="tc" /> In October 2025, ''[[Time (magazine)|Time]]'' named the company's ReLo platform one of its Best Inventions of 2025.<ref name="time" /> That month, the company also won best pitch in the Policy + Protection category at [[TechCrunch Disrupt]] 2025.<ref name="tc" />
+
+== Platform ==
+Users begin by taking an assessment about their goals, background and country of origin, which the platform uses to identify the visa options available to them. The platform helps users prepare their filings and connects them with immigration lawyers.<ref name="tc" /><ref name="time" />
+
+== References ==
+{{Reflist|refs=
+<ref name="tc">{{cite web |last=Franceschi-Bicchierai |first=Lorenzo |title=JustiGuide wants to use AI to help people navigate the US immigration system |url=https://techcrunch.com/2025/11/26/justiguide-wants-to-use-ai-to-help-people-navigate-the-u-s-immigration-system/ |work=[[TechCrunch]] |date=November 26, 2025 |access-date=October 30, 2026}}</ref>
+<ref name="cbs">{{cite web |last=Choi |first=Kenny |title=San Francisco startup using AI to streamline immigration processes worldwide |url=https://www.cbsnews.com/sanfrancisco/news/justiguide-ai-immigration-process-artificial-intelligence/ |work=[[CBS News]] |date=February 7, 2025 |access-date=October 30, 2026}}</ref>
+<ref name="time">{{cite magazine |last=Alderton |first=Matt |title=JustiGuide Relo: The Best Inventions of 2025 |url=https://time.com/collections/best-inventions-2025/7318500/justiguide-relo/ |magazine=[[Time (magazine)|Time]] |date=October 9, 2025 |access-date=October 30, 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://www.justi.guide/}}
+
+[[:Category:Legal technology companies]]
+[[:Category:Companies based in San Francisco]]

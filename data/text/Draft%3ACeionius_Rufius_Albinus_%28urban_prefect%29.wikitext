@@ -1,0 +1,60 @@
+{{Short description|Roman politician and scholar (fl. 389–391)}}
+{{Draft topics|biography|history}}
+{{AfC topic|bdp}}
+{{AfC submission|||ts=20261130155607|u=Marcospanuco|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Google Gemini to translate my existing article from Spanish Wikipedia ([[es:Ceyonio Rufio Albino]]) and, following the reviewer's feedback, to help restructure the citations so that the article relies exclusively on modern secondary academic sources rather than primary ancient texts. All added secondary references (PLRE I, Alan Cameron's *The Last Pagans of Rome*, John Matthews's *Western Aristocracies and Imperial Court*, Robert A. Kaster's scholarly introduction to the Loeb *Saturnalia*, and *Brill's New Pauly*) were manually verified to ensure accuracy and proper attribution.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Marcospanuco|Marcospanuco]] ([[User talk:Marcospanuco|talk]]) 15:56, 30 November 2026 (UTC)}}
+{{AfC submission|d|bio|u=Marcospanuco|ns=118|decliner=QuicoleJR|declinets=20261127233552|ts=20261126143524}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We need more than one secondary source to show that he is notable. The book he is a character in does not count as a source for the purpose of establishing this notability. Please add more sources like the Prosopography source. [[User:QuicoleJR|QuicoleJR]] ([[User talk:QuicoleJR|talk]]|[[Special:Contributions/QuicoleJR|edits]]) 23:35, 27 November 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Google Gemini strictly as a translation assistant to translate my own existing article from Spanish Wikipedia ([[es:Ceyonio Rufio Albino]]) into English and to adapt the formatting to English Wikipedia standards (such as converting Spanish templates like {{cita libro}} and {{Ficha de persona}} to {{cite book}} and {{Infobox person}}, and adding a disambiguation hatnote to distinguish him from his grandfather, Ceionius Rufius Albinus). I manually reviewed the entire translation against the original Spanish text and verified all academic citations (PLRE I and Kaster's Loeb Classical Library edition of Macrobius's Saturnalia) to ensure accuracy and no hallucinated content.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Marcospanuco|Marcospanuco]] ([[User talk:Marcospanuco|talk]]) 14:35, 26 November 2026 (UTC)}}
+
+{{AfC comment|1=While the secondary sources are necessary, in history articles (and especially classical history), the original sources should also be cited.  This is especially true since all of the modern sources are fairly recent and under copyright, so they will not be available to many readers—or may be paywalled.  Since most classical writers can be found in public domain sources, readers should be able to locate the original texts upon which this article is based, and see exactly what it is they have to say, instead of relying entirely on secondary sources that cannot easily be reviewed to distill all of the facts.  Additionally, the original title seems preferable to me ["Ceionius Rufius Albinus (praefectus urbi 389)"].  Since many Romans share similar names, years help us establish context without the need to read each article in order to determine whether it's what we're looking for, and this is the purpose of disambiguation.  I would not have translated the title, since the original is reasonably common in English-language sources.  If the reference errors are corrected, or due to this being at AfC, then I think the article could be published in mainspace now.  But I still think that the original sources belong here as well.  [[User:P Aculeius|P Aculeius]] ([[User talk:P Aculeius|talk]]) 14:41, 2 December 2026 (UTC)}}
+
+----
+
+
+
+{{About|the urban prefect of Rome in 389–391|his grandfather, the consul of 335|Ceionius Rufius Albinus}}
+{{Infobox person
+| name = Ceionius Rufius Albinus
+| native_name = Ceionius Rufius Albinus
+| native_name_lang = la
+| occupation = Politician and scholar
+
+| office = [[Praefectus urbi|Urban Prefect of Rome]]
+| term = 389–391
+| predecessor = [[Sextus Aurelius Victor]]
+| successor = [[Faltonius Probus Alypius]]
+| birth_date = 4th century
+| death_date = After 391
+| parents = [[Gaius Ceionius Rufius Volusianus Lampadius]] and Caecinia Lolliana
+| relatives = [[Ceionia gens]]
+}}
+'''Ceionius Rufius Albinus''' ([[floruit|fl.]] 389–391) was a Roman aristocrat, scholar, and politician of the late [[4th century]] who served as [[praefectus urbi|urban prefect]] of Rome and appears as one of the main interlocutors in [[Macrobius]]'s ''[[Saturnalia (Macrobius)|Saturnalia]]''.
+
+== Biography ==
+A member of the influential ''[[Ceionia gens]]'', he was the son of [[Gaius Ceionius Rufius Volusianus Lampadius]], who had also served as urban prefect of Rome in 365, and Caecinia Lolliana.{{sfn|Jones|Martindale|Morris|1971|pp=37–38}}{{sfn|Portmann|2006}} His paternal grandfather was his namesake [[Ceionius Rufius Albinus]], consul in 335.{{sfn|Jones|Martindale|Morris|1971|pp=37–38}}
+
+Like much of the Roman senatorial aristocracy of his time, Albinus adhered to traditional paganism.{{sfn|Cameron|2011|pp=140, 240}}{{sfn|Portmann|2006}} Between June 389 and February 391, he held the office of ''praefectus urbi'' of Rome under the reign of Emperor [[Theodosius I]].{{sfn|Jones|Martindale|Morris|1971|pp=37–38}}{{sfn|Matthews|1975|pp=227, 232}} During his magistracy, he is attested in inscriptions as having dedicated statues and monuments in the [[Roman Forum]] in honor of the ruling imperial family (Theodosius, [[Valentinian II]], and [[Arcadius]]).{{sfn|Jones|Martindale|Morris|1971|pp=37–38}}
+
+== Role in Macrobius's ''Saturnalia'' ==
+Ceionius Rufius Albinus is portrayed as one of the prominent interlocutors at the literary banquet depicted in [[Macrobius]]'s ''[[Saturnalia (Macrobius)|Saturnalia]]'', where he is usually referred to by his shortened name, '''Rufius Albinus'''.{{sfn|Kaster|2011|p=xxix}}{{sfn|Cameron|2011|p=240}} According to modern classical scholarship, Macrobius presents him alongside his relative [[Publilius Caeionius Caecina Albinus|Caecina Albinus]]—whom the dialogue occasionally groups together as "the Albini"—as one of the most learned Roman nobles of his generation and an authority on Roman antiquities.{{sfn|Kaster|2011|p=xxix}}{{sfn|Jones|Martindale|Morris|1971|pp=37–38}}
+
+In the structure of the dialogue, modern commentators highlight two major discourses assigned to him on Roman history and Latin literature:{{sfn|Kaster|2011|p=xxix}}{{sfn|Portmann|2006}}
+* '''Roman customs and sumptuary laws (Book III):''' Continuing Caecina Albinus's exposition on ancient Roman traditions, Rufius Albinus discusses the culinary luxury of earlier eras and the [[sumptuary law]]s enacted to curb it, defending respect for ancestral customs.{{sfn|Kaster|2011|p=xxix}}{{sfn|Cameron|2011|p=567}}
+* '''Virgil's literary borrowings (Book VI):''' He leads much of the philological discussion analyzing how [[Virgil]] borrowed verses, expressions, and ideas from archaic Latin poets such as [[Ennius]], [[Lucretius]], and [[Accius]].{{sfn|Kaster|2011|p=xxix}}{{sfn|Cameron|2011|p=567}}
+
+== References ==
+{{Reflist}}
+
+== Bibliography ==
+* {{cite book |last=Cameron |first=Alan |title=[[The Last Pagans of Rome]] |publisher=Oxford University Press |year=2011 |isbn=978-0-19-974727-6 |ref={{harvid|Cameron|2011}}}}
+* {{cite book |last1=Jones |first1=A. H. M. |last2=Martindale |first2=J. R. |last3=Morris |first3=J. |title=[[Prosopography of the Later Roman Empire|The Prosopography of the Later Roman Empire]], Volume I: A.D. 260–395 |publisher=Cambridge University Press |year=1971 |isbn=0-521-07233-6 |ref={{harvid|Jones|Martindale|Morris|1971}}}}
+* {{cite book |last=Kaster |first=Robert A. |title=Introduction |book-title=Macrobius: Saturnalia, Volume I: Books 1–2 |series=Loeb Classical Library 510 |publisher=Harvard University Press |year=2011 |pages=xi–lvi |isbn=978-0-674-99649-6 |ref={{harvid|Kaster|2011}}}}
+* {{cite book |last=Matthews |first=John |title=Western Aristocracies and Imperial Court A.D. 364–425 |publisher=Oxford University Press |year=1975 |isbn=0-19-814817-8 |ref={{harvid|Matthews|1975}}}}
+* {{cite encyclopedia |last=Portmann |first=Werner |title=Ceionius C. Rufius Albinus |encyclopedia=[[Brill's New Pauly]] |publisher=Brill |year=2006 |doi=10.1163/1574-9347_bnp_e229590 |ref={{harvid|Portmann|2006}}}}
+
+[[:Category:4th-century Romans]]
+[[:Category:Praefecti urbi of Rome]]
+[[:Category:Ceionii]]

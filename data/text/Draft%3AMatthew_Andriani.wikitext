@@ -1,0 +1,111 @@
+{{AfC submission|d|bio|u=BetweenTheFootnotes|ns=118|decliner=Sulfurboy|declinets=20261216085908|ts=20261216043520}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I research and write everything and use AI to copyedit, Google translate to translate various news articles (Hebrew to English).</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:BetweenTheFootnotes|BetweenTheFootnotes]] ([[User talk:BetweenTheFootnotes|talk]]) 04:35, 16 December 2026 (UTC)}}
+
+----
+{{Short description|Cybersecurity entrepreneur and executive}}
+{{Draft topics|software|technology}}
+{{AfC topic|blp}}
+
+{{Infobox person
+| name = Matthew Andriani
+| birth_place = Zimbabwe
+| education = {{plainlist|
+* [[St. George's College, Harare]]
+* [[Technion – Israel Institute of Technology]] (diploma)
+}}
+| occupation = {{hlist|Entrepreneur|cybersecurity executive}}
+| title = Founder and CEO of MazeBolt Technologies Ltd.}}
+
+'''Matthew Andriani''' is a cybersecurity entrepreneur and founder and CEO of MazeBolt Technologies Ltd. He founded MazeBolt in 2013 after management roles at [[Radware]] and [[Check Point]].<ref name="israeldefense">{{cite news |last=Kogosovsky |first=Mendy |title=ראיון מיוחד {{!}} קניתם הגנת DDoS, אבל האם אתם באמת מוגנים? |trans-title=Special interview: You bought DDoS protection, but are you really protected? |url=https://www.israeldefense.co.il/node/69750 |work=Israel Defense |date=14 July 2026 |language=he |access-date=14 December 2026}}</ref> He is named as the sole inventor of two U.S. patents for non-disruptive [[DDoS]] attack testing.<ref name="patent909">{{cite patent |country=US |number=10509909 |status=patent |title=Non-disruptive DDoS testing |fdate=2015-09-03 |gdate=2019-12-17 |invent1=Andriani, Matthew |assign1=MazeBolt Technologies Ltd.}}</ref><ref name="patent675">{{cite patent |country=US |number=12401675 |status=patent |title=Non-disruptive diagnostic and attack testing methods and systems |fdate=2023-01-10 |gdate=2025-08-26 |invent1=Andriani, Matthew |assign1=MazeBolt Technologies Ltd.}}</ref> MazeBolt's RADAR platform tests DDoS protection systems by running simulated attacks against live production environments. VectorAI, an add-on module, uses [[artificial intelligence]] to generate new attack patterns to add to the simulations.<ref name="siliconangle">{{cite news |last=Riley |first=Duncan |title=MazeBolt launches RADAR VectorAI to test enterprise defenses against AI-generated DDoS attacks |url=https://siliconangle.com/2026/06/02/mazebolt-launches-radar-vectorai-test-enterprise-defenses-ai-generated-ddos-attacks/ |work=SiliconANGLE |date=2 June 2026 |access-date=14 December 2026}}</ref>
+
+== Early life and education ==
+Andriani was born in Zimbabwe and later immigrated to Israel.<ref name="bizportal">{{cite news |last=Bartal |first=Hadas |title=החזון הוא עולם שבו מערכות ההגנה ידעו לזהות חולשות ולתקן את עצמן באופן אוטומטי |trans-title=The vision is a world in which defense systems will know how to identify weaknesses and fix themselves automatically |url=https://www.bizportal.co.il/BizTech/news/article/20029393 |work=Bizportal |date=26 March 2026 |language=he |access-date=14 December 2026}}</ref> He earned IT certifications while in high school.<ref name="linkedin">{{cite web |title=Matthew Andriani |url=https://www.linkedin.com/in/matthew-andriani-1598529/ |website=LinkedIn |access-date=14 December 2026}}</ref> He completed his mandatory service in the [[Israel Defense Forces]], serving as a [[Krav Maga]] instructor and later as a chief instructor in a counterterrorism unit.<ref name="bizportal" /> He studied data structures and algorithms at the Technion.<ref name="bizportal" /><ref name="linkedin" />
+
+==Career==
+===Early career===
+Andriani started his career in tech support at [[LivePerson]] in 2006. He joined [[Check Point|Check Point Software Technologies]] in 2007 where he worked as a support engineer and later as an escalation engineer handling VPN and endpoint product issues.<ref name="linkedin" /> In 2011, he was director of professional services at Corrigon, an image recognition company which [[eBay]] acquired in 2016.<ref name="linkedin" /><ref name="venturebeat">{{cite news |last=Yeung |first=Ken |title=eBay acquires Corrigon to add image recognition technology to its shopping experience |url=https://venturebeat.com/commerce/ebay-acquires-corrigon-to-add-image-recognition-technology-to-its-shopping-experience |work=VentureBeat |date=5 October 2016 |access-date=14 December 2026}}</ref>
+
+===Radware===
+Andriani joined Radware in 2011 as a security researcher on its Emergency Response Team, focusing on DDoS attack mitigation.<ref name="linkedin" /><ref name="techstrong-june">{{cite web |last=Shimel |first=Alan |title=Why Your DDoS Defenses Are Failing |url=https://www.youtube.com/watch?v=CcUGKXYWRvw |website=Techstrong TV |date=15 June 2026 |access-date=14 December 2026}}</ref><ref name="techstrong-march">{{cite web |last=Swartz |first=Jon |title=The End of Reactive Security: MazeBolt CEO Matthew Andriani on Preemptive DDoS Defense |url=https://techstrong.tv/videos/interviews/the-end-of-reactive-security-mazebolt-ceo-matthew-andriani-on-preemptive-ddos-defense |website=Techstrong TV |date=23 March 2026 |access-date=14 December 2026}}</ref> He was promoted to head of the team in 2012.<ref name="linkedin" /><ref name="techdecisions">{{cite web |title=My TechDecisions Podcast Episode 55: Matthew Andriani of MazeBolt |url=https://mytechdecisions.com/podcast/my-techdecisions-podcast-episode-55-matthew-andriani-of-mazebolt/ |website=My TechDecisions |date=January 2019 |access-date=14 December 2026}}</ref>
+
+In 2026 interviews, Andriani said that during this period he saw organizations with DDoS protection suffer outages because of configuration gaps in their defenses,<ref name="israeldefense" /> and that this led him to start MazeBolt.<ref name="techstrong-june" /><ref name="techstrong-march" />
+
+===MazeBolt===
+Andriani founded MazeBolt Technologies in 2013 as an offensive security company, running red-team DDoS tests for banks, payment processors and government bodies.<ref name="israeldefense" /><ref name="techstrong-june" />
+
+Andriani said that large banks and financial institutions suffered serious outages despite strong defenses because of undetected configuration weaknesses.<ref name="bizportal" /> The company's RADAR platform reached the market in 2021,<ref name="bizportal" /><ref name="jpost">{{cite news |last=Hennessey |first=Zachy |title=Cyber Sec startup MazeBolt raises $10m to stop DDoS attacks |url=https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-707360 |work=The Jerusalem Post |date=22 May 2022 |access-date=14 December 2026}}</ref><ref name="ice">{{cite news |title=החברה הישראלית בשיתוף פעולה מסקרן עם חברת F5 העולמית |trans-title=The Israeli company in an intriguing collaboration with the global company F5 |url=https://www.ice.co.il/digital-140/news/article/967516 |work=Ice |date=16 June 2023 |language=he |access-date=14 December 2026}}</ref> and runs ongoing DDoS attack simulations against an organization's live network to find weaknesses in its defenses.<ref name="jpost" /><ref name="siliconangle" />
+
+In 2024, Microsoft announced a collaboration with MazeBolt, adding RADAR as a non-disruptive DDoS simulation partner for Azure DDoS Protection customers.<ref name="microsoft">{{cite web |title=Enhancing Security: Non-Disruptive DDoS Attack Simulations with MazeBolt RADAR |url=https://techcommunity.microsoft.com/blog/azurenetworksecurityblog/microsoft-announces-new-collaboration-with-mazebolt-radar%E2%84%A2-ddos-testing/4111904 |website=Microsoft Tech Community |publisher=Microsoft |date=April 2024 |access-date=14 December 2026}}</ref>
+
+==Patents==
+Andriani is the sole inventor of two granted United States patents and co-inventor of two pending applications covering non-disruptive DDoS and attack testing, and predictive vulnerability identification in live production environments.<ref name="patent909" /><ref name="patent675" /><ref name="wo2024" /><ref name="wo2025" />
+
+=== Non-disruptive DDoS testing ===
+{| class="wikitable"
+! Jurisdiction !! Number !! Date
+|-
+| United States || US 10,509,909 B2 || December 17, 2019
+|-
+| European Patent Office || EP 3195066 B1 || August 7, 2019
+|-
+| WIPO (PCT) || WO 2016/035083 A2 || March 10, 2016
+|}
+The patent covers a method for testing and validating that a company's DDoS  mitigation strategy works without interrupting the company's daily operations.Patents from companies including [[Amazon (company)|Amazon]], [[Cloudflare]] and [[Fortinet]] cite this patent as a reference.<ref name="patent909" />
+
+=== Non-disruptive diagnostic and attack testing ===
+{| class="wikitable"
+! Jurisdiction !! Number !! Date 
+|-
+| United States || US 12,401,675 B2 || August 26, 2025
+|-
+| WIPO (PCT) || WO 2023/057950 A1 || April 13, 2023
+|-
+| European Patent Office || EP 4413697 A1 (Pending) || August 14, 2024
+|}
+This patent covers non-disruptive testing of a company's perimeter security system including, firewalls, web application firewalls, anti-virus, anti-malware, sandbox, and intrusion prevention systems. The diagnostic testing and an attack simulation services allow the system to be tested while it continues to run standard operations.<ref name="wo2023">{{cite web |title=WO2023057950A1: Non-disruptive diagnostic and attack testing methods and systems |url=https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2023057950 |website=WIPO PatentScope |publisher=World Intellectual Property Organization |date=13 April 2023 |access-date=14 December 2026}}</ref><ref name="patent675" />
+
+Patents from companies like [[Microsoft]], [[Bank of America]], and [[Cisco]] cite this patent as a reference.<ref name="patent675" />
+
+=== Predictive distributed denial of service vulnerability identification ===
+{| class="wikitable"
+! Jurisdiction !! Number !! Date
+|-
+| WIPO (PCT) || WO 2024/256931 A1 || December 19, 2024
+|-
+| United States || 19/489680 || Pending
+|-
+| European Patent Office || EP 4706215 A1 (Pending) || March 11, 2026
+|}
+This application covers the methodology of training a predictive model on DDoS test results, then using the model to flag which live production systems are vulnerable to attack.<ref name="wo2024">{{cite web |title=WO2024256931A1: Predictive distributed denial of service vulnerability identification for production environments |url=https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2024256931 |website=WIPO PatentScope |publisher=World Intellectual Property Organization |date=19 December 2024 |access-date=14 December 2026}}</ref>
+
+=== Method and system for abnormal attack rate control ===
+{| class="wikitable"
+! Jurisdiction !! Number !! Date 
+|-
+| WIPO (PCT) || WO 2025/074219 A1 || April 10, 2025
+|-
+| United States || 19/517200 || Pending
+|-
+| European Patent Office || EP 24874156A (Pending)|| August 12, 2026
+|}
+This application covers how to control simulated attacks. The system monitors the simulation  and if it exceeds a set limit, the system stops it or slows it down.<ref name="wo2025">{{cite web |title=WO2025074219A1: Method and system for abnormal attack rate control |url=https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2025074219 |website=WIPO PatentScope |publisher=World Intellectual Property Organization |date=10 April 2025 |access-date=14 December 2026}}</ref>
+
+==Industry commentary==
+Andriani has argued that organizations assessing DDoS resilience at a single point in time may develop a false sense of security as their infrastructure changes.<ref name="infosecurity">{{cite web |last=Andriani |first=Matthew |title=The Readiness Gap: What Wimbledon Reveals About Modern Cyber Defense |url=https://www.infosecurity-magazine.com/opinions/what-wimbledon-reveals-about-cyber/ |website=Infosecurity Magazine |date=30 June 2026 |access-date=14 December 2026}}</ref> He has also described a long-term goal where defensive systems identify and correct their own weaknesses automatically.<ref name="bizportal" />
+
+==Selected publications==
+Andriani has written articles on DDoS threats and defensive testing for several cybersecurity and business publications:
+* "Denial of Service Attacks: The Silent Threat to Israeli Websites," ''Calcalist'' (Hebrew, November 2021)<ref name="calcalist-oped">{{cite news |last=Andriani |first=Matthew |title=מתקפות מניעת שירות: האיום השקט על אתרי האינטרנט הישראליים |trans-title=Denial of Service Attacks: The Silent Threat to Israeli Websites |url=https://www.calcalist.co.il/calcalistech/article/byftkoqwf |work=Calcalist |date=11 November 2021 |language=he |access-date=14 December 2026}}</ref>
+* "Botnets Before the Ballots: US Midterms at Risk?," ''SC Media'' (April 2026)<ref name="scmedia">{{cite web |last=Andriani |first=Matthew |title=Botnets Before the Ballots: US Midterms at Risk? |url=https://www.scworld.com/perspective/botnets-before-the-ballots-us-midterms-at-risk |website=SC Media |date=13 April 2026 |access-date=14 December 2026}}</ref>
+* "Why Orgs Need to Test Networks to Withstand DDoS Attacks During Peak Loads," ''Dark Reading'' (April 2026)<ref name="darkreading">{{cite web |last=Andriani |first=Matthew |title=Why Orgs Need to Test Networks to Withstand DDoS Attacks During Peak Loads |url=https://www.darkreading.com/cloud-security/test-networks-withstand-ddos-attacks-peak-loads |website=Dark Reading |date=13 April 2026 |access-date=14 December 2026}}</ref>
+* "The Readiness Gap: What Wimbledon Reveals About Modern Cyber Defense," ''Infosecurity Magazine'' (June 2026)<ref name="infosecurity" />
+
+==Recognition==
+In 2018, Andriani was ranked 20th on a list of the 50 most connected people in Israeli cybersecurity, compiled in a study by IVC and Tel Aviv University's Interdisciplinary Cyber Research Center that examined network ties among about 2,300 people in the sector.<ref name="calcalist50">{{cite news |last=Ravet |first=Hagar |title=מצ'ק פוינט, דרך 8200 ועד מיקרוסופט: אלה 50 האנשים המקושרים ביותר בסייבר הישראלי |trans-title=From Check Point, through 8200, to Microsoft: these are the 50 most connected people in Israeli cyber |url=https://www.calcalist.co.il/internet/articles/0,7340,L-3740359,00.html |work=Calcalist |date=17 June 2018 |language=he |access-date=14 December 2026}}</ref>
+
+== References ==
+<!-- See https://en.wikipedia.org/wiki/Help:Referencing_for_beginners on how to create references. -->
+{{Reflist}}
+
+<!-- Categories -->

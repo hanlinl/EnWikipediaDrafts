@@ -1,0 +1,112 @@
+{{AI-generated|date=December 2026}}
+{{AfC submission|d|ai|u=Damo2929|ns=118|decliner=Sulfurboy|declinets=20261214220946|ts=20261214171808}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow AI usage such as you disclosed and is present in this draft. Please see [[WP:NOLLM]] . This draft will need to be fully re-written, not merely re-phrased, using your own words and citing sources that you check before it should be submitted again. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 22:09, 14 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic), an AI assistant, to help research sources, draft and simplify the wording, and format citations. I checked the facts against the cited sources and reviewed the text myself. I am a croit employee writing in my own time (disclosed on my user page). I am submitting croit as an organisation for review because it is active in the Ceph storage community, as shown by the independent coverage cited.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Damo2929|Damo2929]] ([[User talk:Damo2929|talk]]) 17:18, 14 December 2026 (UTC)}}
+
+----
+{{Short description|German storage software company}}
+{{Draft topics|software|computing|technology}}
+{{AfC topic|org}}
+
+<!-- COI: drafted on behalf of a croit employee. Disclose per [[WP:PAID]] / [[WP:COI]] and submit via [[WP:AfC]] rather than moving to mainspace directly. -->
+{{Infobox company
+| name             = croit GmbH
+| logo             = Croit logo.svg
+| logo_alt         = croit wordmark
+| type             = [[Gesellschaft mit beschränkter Haftung|GmbH]] (private)
+| industry         = [[Computer data storage]], [[Software]]
+| founded          = {{start date and age|2017|01|31|df=yes}}
+| founder          = Martin Verges, Paul Emmerich, Matthias Grandl
+| headquarters_location = [[Munich]], Germany
+| key_people       = Martin Verges, Andy Muthmann (managing directors)<ref name="northdata" />
+| num_employees    = 21<ref name="top100" />
+| num_employees_year = 2023
+| products         = croit (management software for [[Ceph (software)|Ceph]])
+| subsidiaries     = croit North America, Inc.
+| website          = {{URL|https://www.croit.io}}
+}}
+'''croit GmbH''' is a German software company based in [[Munich]]. It makes software for running [[Ceph (software)|Ceph]], an [[Open-source software|open-source]] storage system, and sells support, consulting and training around it.<ref name="bf2021">{{cite web |last=Mellor |first=Chris |title=Why croit thinks Ceph is 'unbeatable general storage solution' – and why it will only get better |url=https://blocksandfiles.com/2021/04/21/ceph-croit-interview/ |work=Blocks & Files |date=21 April 2021 |access-date=14 December 2026}}</ref>
+
+== History ==
+croit was founded on 31 January 2017 by Martin Verges, Paul Emmerich and Matthias Grandl.<ref name="history">{{cite web |title=A short history of croit |url=https://www.croit.io/blog/a-short-history-of-croit |publisher=croit GmbH |date=31 January 2017 |access-date=14 December 2026}}</ref><ref name="top100">{{cite web |title=croit GmbH: Probleme sind dazu da, gelöst zu werden |trans-title=croit GmbH: Problems are there to be solved |url=https://www.top100.de/croit-gmbh-2023/ |website=TOP 100 |publisher=compamedia |language=de |year=2023 |access-date=14 December 2026}}</ref> It was entered in the commercial register at the Munich District Court on 11 February 2017.<ref name="northdata">{{cite web |title=croit GmbH, München, Amtsgericht München HRB 231263 |url=https://www.northdata.com/croit+GmbH,+M%C3%BCnchen/Amtsgericht+M%C3%BCnchen+HRB+231263 |website=North Data |access-date=14 December 2026}}</ref> According to the company, the idea came from Verges's work at the Munich hosting provider First Colo in 2016, where managing Ceph clusters kept causing problems.<ref name="history" />
+
+When the [[Linux Foundation]] launched the [[Ceph (software)#History|Ceph Foundation]] in November 2018, croit joined as one of its founding general members.<ref name="lf2018">{{cite press release |last=Olin |first=Emily |title=The Linux Foundation Launches Ceph Foundation To Advance Open Source Storage |url=https://www.linuxfoundation.org/press/press-release/the-linux-foundation-launches-ceph-foundation |publisher=The Linux Foundation |date=12 November 2018 |access-date=14 December 2026}}</ref> In 2021, Verges told ''Blocks & Files'' that croit had more than 200 customers. Its income came from software licences, consulting, support and training.<ref name="bf2021" />
+
+In November 2022, croit came tenth in [[Deloitte]]'s Technology Fast 50 award, which ranks fast-growing technology companies by revenue growth over four years. croit's growth over that period was 854.3 per cent. The same year, it exhibited at the SC22 supercomputing conference and announced plans to open its first office in the United States.<ref name="si2023">{{cite news |last=Hensel |first=Martin |title=croit erhält „Technology Fast 50 Award" |trans-title=croit receives Technology Fast 50 Award |url=https://www.storage-insider.de/croit-erhaelt-technology-fast-50-award-a-ea99b2e8dec6fa9a7138310de6cf562d/ |work=Storage-Insider |language=de |date=4 January 2023 |access-date=14 December 2026}}</ref> In 2023, croit received a TOP 100 award, an annual innovation award for small and medium-sized German companies. Its award profile described it as having 21 employees in ten countries.<ref name="top100" />
+
+The company says it is owned by Verges, Grandl and Andy Muthmann, with no outside investors.<ref name="mission">{{cite web |title=Our Mission |url=https://www.croit.io/company/our-mission |publisher=croit GmbH |access-date=14 December 2026}}</ref>
+
+croit also has a United States company, croit North America, Inc., a [[Delaware]] corporation based in [[McKinney, Texas]]. It has been registered to do business in Texas since February 2025.<ref name="txcpa">{{cite web |title=Franchise Tax Account Status: Croit North America, Inc. |url=https://comptroller.texas.gov/taxes/franchise/account-status/search/32099040019 |publisher=Texas Comptroller of Public Accounts |access-date=14 December 2026}}</ref>
+
+== Products and services ==
+croit's main product manages Ceph clusters built on standard servers.<ref name="bf2021" /> Its management software runs in a [[Docker (software)|Docker]] container, and storage servers start up over the network using [[Preboot Execution Environment|PXE]]. croit supplies updates as a tested operating system image, which is rolled out across the cluster one server at a time.<ref name="si2020">{{cite news |last=Matzer |first=Michael |title=Optimierte, benutzerfreundliche Nutzung von Ceph-Clustern mit Croit |trans-title=Optimised, user-friendly use of Ceph clusters with croit |url=https://www.storage-insider.de/optimierte-benutzerfreundliche-nutzung-von-ceph-clustern-mit-croit-a-975634/ |work=Storage-Insider |language=de |date=9 November 2020 |access-date=14 December 2026}}</ref> From a web interface, administrators can add storage daemons, control how data is spread across the cluster, and set up file systems, block storage for virtual machines, and S3, NFS, SMB and iSCSI services.<ref name="si2020" />
+
+croit also works with the [[Proxmox Virtual Environment]], and Proxmox Server Solutions lists it as a partner.<ref name="proxmox">{{cite web |title=croit – Partner |url=https://www.proxmox.com/en/partners/find-partner/all/partner/croit |publisher=Proxmox Server Solutions GmbH |access-date=14 December 2026}}</ref>
+
+In July 2025, croit, ScaleFlux and ICC announced a joint Ceph storage appliance for [[artificial intelligence]] and [[high-performance computing]] work.<ref name="scaleflux">{{cite press release |title=Ceph Storage Gets Simpler and Faster Thanks to New Collaboration Between ScaleFlux, ICC, and Croit |url=https://www.prnewswire.com/news-releases/ceph-storage-gets-simpler-and-faster-thanks-to-new-collaboration-between-scaleflux-icc-and-croit-302514367.html |publisher=PR Newswire |date=July 2025 |access-date=14 December 2026}}</ref>
+
+croit builds its Ceph packages from its own public copy of the Ceph source code, which adds changes on top of each official release. Its "enhanced" builds include CephFS features that are not part of standard Ceph, such as sending file system change notifications to [[Apache Kafka|Kafka]] or UDP endpoints, a progress indicator for file system checks (scrubs), and changes to CephFS mirroring.<ref name="croitfork">{{cite web |title=croit/ceph: commits on the croit_20.2.5_enhanced branch |url=https://github.com/croit/ceph/commits/croit_20.2.5_enhanced |website=GitHub |publisher=croit GmbH |access-date=14 December 2026}}</ref>
+
+croit's engineers also contribute to Ceph itself. In April 2023, a feature called snapdiff, written by croit developers Igor Fedotov and Denis Barahtanov, was merged into [[CephFS]].<ref name="snapdiff">{{cite web |title=cephfs: implement snapdiff (pull request #43546) |url=https://github.com/ceph/ceph/pull/43546 |website=GitHub |publisher=Ceph project |date=13 April 2023 |access-date=14 December 2026}}</ref><ref name="croitsnap">{{cite web |last=Fedotov |first=Igor |title=Introducing the Innovative CephFS Snapdiff Feature |url=https://www.croit.io/blog/introducing-the-innovative-cephfs-snapdiff-feature |publisher=croit GmbH |date=5 September 2023 |access-date=14 December 2026}}</ref> It lets programs list only the files that changed between two snapshots, instead of comparing the whole file system, which speeds up backup and synchronisation tools.<ref name="croitsnap" /> It was included in the Ceph 18.2.1 "Reef" release, whose release notes credit it to Fedotov, Lucian Petrut and Barahtanov.<ref name="reefnotes">{{cite web |title=Reef release notes: v18.2.1 |url=https://docs.ceph.com/en/latest/releases/reef/ |website=Ceph Documentation |publisher=Ceph Foundation |access-date=14 December 2026}}</ref> From Ceph 19.2.1 "Squid", Ceph's own file system mirroring tool, cephfs-mirror, uses the snapdiff interface to copy only what has changed between snapshots.<ref name="squidnotes">{{cite web |title=Squid release notes: v19.2.1 |url=https://docs.ceph.com/en/latest/releases/squid/ |website=Ceph Documentation |publisher=Ceph Foundation |access-date=14 December 2026}}</ref><ref name="mirrordoc">{{cite web |title=CephFS Mirroring |url=https://docs.ceph.com/en/latest/cephfs/cephfs-mirroring/ |website=Ceph Documentation |publisher=Ceph Foundation |access-date=14 December 2026}}</ref> Another croit developer, Md Mahamudur Rahaman Sajib, added two health warnings to BlueStore that alert administrators to slow or stalled drives, which can indicate a failing drive. The change is included from Ceph 18.2.5 "Reef" and 19.2.1 "Squid".<ref name="reefnotes" /><ref name="squidnotes" /><ref name="healthchecks">{{cite web |title=Health checks: BLUESTORE_SLOW_OP_ALERT |url=https://docs.ceph.com/en/latest/rados/operations/health-checks/ |website=Ceph Documentation |publisher=Ceph Foundation |access-date=14 December 2026}}</ref> Ceph's release notes also credit him with fixes to the OSD and to CephFS file system checks.<ref name="reefnotes" /><ref name="tentaclenotes">{{cite web |title=Tentacle release notes |url=https://docs.ceph.com/en/latest/releases/tentacle/ |website=Ceph Documentation |publisher=Ceph Foundation |access-date=14 December 2026}}</ref>
+
+<!-- PENDING UPSTREAM WORK (as of 14 December 2026). Not yet merged into Ceph, so not in the article. Add only once merged and listed in Ceph release notes or covered by an independent source.
+ Igor Fedotov (main branch):
+ * ceph/ceph #71443 - BlueStore: tail data caching for appends (performance)
+ * ceph/ceph #71700 - BlueStore: avoid allocation-map rebuild after reshard/compact (tracker 71403)
+ * ceph/ceph #72707 - BlueStore: better compression alerts and setting validation (tracker 74257)
+ Igor Fedotov (approved, awaiting release): #71593 BlueFS journal race fix (Tentacle backport, tracker 79068)
+ Md Mahamudur Rahaman Sajib (main branch):
+ * ceph/ceph #72752 - RGW multisite: null-version deletion/purge can leave data on a replica (tracker 81619, High)
+ * ceph/ceph #68215 - CephFS client: readdirplus cache eviction race (tracker 75870, High)
+ * ceph/ceph #75193 - CephFS MDS: journal writeable-range removals in batches (tracker 84276)
+ * ceph/ceph #74887 - cephfs-data-scan: keep primary dentry over stray copy (tracker 84036)
+ * ceph/ceph #72762 - RGW: null instance relinked as noncurrent keeps CURRENT flag (tracker 81812)
+ FIXES CROIT ALREADY SHIPS IN ITS "CORE" BUILDS (croit/ceph branch croit_21.2.0_core), PENDING UPSTREAM:
+ Not yet submitted upstream (croit-only for now), Md Mahamudur Rahaman Sajib:
+ * mds: preserve create reply encoding when async dirops are disabled (+ qa test)
+ * mds: initialize mds_allow_async_dirops from config at startup
+ * mds: drop locks before waiting for a cached directory's filelock in path_traverse
+ * mds: add an option to skip remote links to a purging inode
+ * mds: record who pins a stray while it is purged (+ debug log for inode pins while purging)
+ Submitted upstream, under review, Md Mahamudur Rahaman Sajib:
+ * RGW multisite NULL-version / purge / CURRENT-flag fixes (10 commits) = ceph/ceph #72752 and #72762
+ Merged upstream, waiting for the Umbrella (21.2.x) backport, Igor Fedotov:
+ * mon: fix crash when using 'set allow_standby_replay' within 'fs new' = ceph/ceph #71806 (backport #72612)
+-->
+=== ceph-rust ===
+In November 2026, croit released a public preview of ''ceph-rust'', a set of Ceph components written in [[Rust (programming language)|Rust]].<ref name="github" /> Its main component is FlashStore OSD, a new version of the Ceph object storage daemon (OSD), the part of Ceph that stores data on each drive. FlashStore is built for [[NVM Express|NVMe]] flash drives.<ref name="cephio">{{cite web |last=Nelson |first=Mark |title=Performance Testing of croit FlashStore |url=https://ceph.io/en/news/blog/2026/flashstore-see-you-space-cowboy/ |work=Ceph Blog |publisher=Ceph Foundation |date=7 December 2026 |access-date=14 December 2026}}</ref> It was built by croit engineers Igor Fedotov and Md Mahamudur Rahaman Sajib, with chief executive Martin Verges.<ref name="si2026" /> Fedotov is one of the original authors of BlueStore, Ceph's standard storage back end.<ref name="cephio" /> He is a member of the Ceph Steering Committee, where the Ceph project lists him as its BlueStore representative.<ref name="si2026" /><ref name="cephteam">{{cite web |title=Team |url=https://ceph.io/en/community/team/ |website=Ceph.io |publisher=Ceph Foundation |access-date=14 December 2026}}</ref> FlashStore runs inside existing Ceph clusters, alongside standard OSDs.<ref name="cephio" /> ceph-rust also includes Rust client libraries for RADOS and RBD. FlashStore is licensed under the [[GNU Lesser General Public License|LGPL-3.0]] and the client libraries under the [[Mozilla Public License|MPL-2.0]].<ref name="itbrief">{{cite news |last=Sugue |first=Mara |title=croit unveils Rust-based Ceph FlashStore OSD preview |url=https://itbrief.co.uk/story/croit-unveils-rust-based-ceph-flashstore-osd-preview |work=IT Brief UK |date=19 November 2026 |access-date=14 December 2026}}</ref> The source code is on [[GitHub]] in croit's ''ceph-rust'' repository.<ref name="github">{{cite web |title=croit/ceph-rust |url=https://github.com/croit/ceph-rust |website=GitHub |publisher=croit GmbH |access-date=14 December 2026}}</ref>
+
+croit says the main reason for the rewrite is performance on flash storage. On NVMe drives, Ceph is held back by the CPU time its storage daemon spends on each operation, not by the drive itself.<ref name="si2026" /> The classic OSD was designed when hard disks were the main bottleneck.<ref name="si2026" /> FlashStore is built differently: each CPU core owns its share of the data, so threads do not wait on each other's locks. It also replaces [[RocksDB]] with a new storage engine, uses [[io_uring]] for drive and network access, and avoids copying data where it can.<ref name="itbrief" />
+
+The Rust components are written from scratch rather than built on Ceph's existing C++ code, but they use Ceph's standard network protocol. This lets them run alongside the standard Ceph software without changes to it, and croit describes them as not a fork of Ceph.<ref name="itbrief" /><ref name="si2026">{{cite news |last=Lück |first=Bernhard |title=Croit veröffentlicht Rust-basierten Ceph-OSD für NVMe als Preview |trans-title=Croit releases Rust-based Ceph OSD for NVMe as a preview |url=https://www.storage-insider.de/croit-veroeffentlicht-rust-basierten-ceph-osd-fuer-nvme-als-preview-a-2f2913b83666d9ad9c29d71f9c5cd6cb/ |work=Storage-Insider |language=de |date=14 December 2026 |access-date=14 December 2026}}</ref> ceph-rust also includes an [[Remote direct memory access|RDMA]] network transport between its client libraries and FlashStore OSDs.<ref name="si2026" /> croit says it will offer the work to the upstream Ceph project, and that whether and how it is merged is up to the Ceph community.<ref name="si2026" />
+
+FlashStore's code was written entirely by [[Generative artificial intelligence|AI]], under the direction of these Ceph engineers.<ref name="cephio" /><ref name="si2026" /> According to croit, the engineers handle the design, review and testing, and every change is benchmarked against BlueStore.<ref name="si2026" /> Nelson said the team had built in months what would previously have taken years.<ref name="cephio" /> He also noted that the Ceph project had spent the past year working out how to balance the use of AI with the need for human review of contributions.<ref name="cephio" />
+
+croit's own tests showed about 50 per cent more throughput than BlueStore.<ref name="itbrief" /><ref name="si2026" /> The preview is not yet recommended for production data.<ref name="si2026" /> Mark Nelson, the Ceph project's performance lead, tested FlashStore and published the results on the Ceph blog. He found that it roughly doubled small random read performance and, once tuned, did about twice as much work per CPU core as BlueStore. It was not faster everywhere: large reads were slightly slower, and small random writes under heavy load had long delays on some requests.<ref name="cephio" />
+
+=== Other open-source software ===
+croit also develops croit AIplane, a self-hosted platform for using [[Large language model|AI models]], agents and tools within an organisation. It provides an [[OpenAI]]-compatible interface and can route requests between models run in-house and hosted AI services. It began as croit's internal AI system, running the company's own models on its own hardware for staff, its support work and its engineers, who use it to search croit's code.<ref name="croitai">{{cite web |last=Verges |first=Martin |title=How croit Built In-House AI for Ceph Storage Operations |url=https://www.croit.io/blog/how-we-built-ai-into-the-way-croit-works |publisher=croit GmbH |date=19 June 2026 |access-date=14 December 2026}}</ref> AIplane is written in Rust and was first published on GitHub in June 2026 as open-source software under the [[GNU Affero General Public License|AGPL-3.0]] licence, so anyone can download, use and modify it free of charge.<ref name="aiplanegh">{{cite web |title=croit/aiplane |url=https://github.com/croit/aiplane |website=GitHub |publisher=croit GmbH |access-date=14 December 2026}}</ref><ref name="aiplaneweb">{{cite web |title=croit AIplane |url=https://www.croit.io/solutions/aiplane |publisher=croit GmbH |access-date=14 December 2026}}</ref>
+
+In 2026, croit also released keepAfloatD, a program written in Rust that keeps [[Virtual IP address|virtual IP addresses]] available across a group of servers, as an alternative to Keepalived. It uses the [[Raft (algorithm)|Raft]] consensus algorithm, and several servers can host services and addresses at the same time rather than one server waiting on standby. Anyone can use it free of charge under the AGPL-3.0 licence, and croit also offers the same software under a commercial licence.<ref name="keepafloatd">{{cite web |title=croit/keepAfloatD |url=https://github.com/croit/keepAfloatD |website=GitHub |publisher=croit GmbH |access-date=14 December 2026}}</ref>
+
+== See also ==
+* [[Ceph (software)]]
+* [[Software-defined storage]]
+* [[Linux Foundation]]
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://www.croit.io}}
+* [https://github.com/croit/ceph-rust croit ceph-rust] on GitHub
+* [https://ceph.io/en/news/blog/2026/flashstore-see-you-space-cowboy/ Performance Testing of croit FlashStore] on the Ceph Blog
+
+<!-- Categories disabled while in user space (WP:USERNOCAT); restore on move to mainspace
+[[:Category:Software companies of Germany]]
+[[:Category:Companies based in Munich]]
+[[:Category:Software companies established in 2017]]
+[[:Category:German companies established in 2017]]
+-->

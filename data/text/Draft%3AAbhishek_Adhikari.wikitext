@@ -1,0 +1,41 @@
+{{AfC submission|d|bio|u=Neppixel|ns=118|decliner=Qcne|declinets=20261213185919|ts=20261213161147}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I have used Grammarly to fix grammar mistakes.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Neppixel|Neppixel]] ([[User talk:Neppixel|talk]]) 16:11, 13 December 2026 (UTC)}}
+
+----
+{{Short description|Nepalese agritech entrepreneur}}
+{{Draft topics|biography}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+[[File:Abhishek Adhikari.jpg|thumb|Abhishek Adhikari speaking at an event in Hetauda in February 2026]]
+'''Abhishek Adhikari''' is a Nepalese agritech entrepreneur and open-source contributor from Manahari, Makwanpur. He established Himalaya Krishi, an agricultural and livestock enterprise, and has contributed to open-source projects related to artificial intelligence (AI).<ref name="Ratopati">{{cite news |last=Dulal |first=Ganesh |title=कृषि उद्यम र प्रविधिमा उत्तिकै सक्रिय अभिषेक : भैँसीपालनदेखि एआईको कोडसम्म |trans-title=Agricultural enterprise and technology: Abhishek active in both, from buffalo farming to AI code |url=https://www.ratopati.com/story/600468/abhishek-is-equally-active-in-agricultural-enterprises-and-technology-from-buffalo-farming-to-ai-code |work=Ratopati |language=ne}}</ref>
+
+==Background==
+Adhikari is from Manahari in Makwanpur District. ''Ratopati'' reported that his grandfather, Thapaprasad Adhikari, and father, Kedarprasad Adhikari, were involved in buffalo farming, and described Adhikari as building on that family experience in his own agricultural work.<ref name="Ratopati"/>
+
+==Career==
+===Agriculture===
+Adhikari established Himalaya Krishi, also referred to in news coverage as Himalaya Krishi Tatha Pashupalan Farm, in Manahari. The farm raises Murrah buffalo and produces dairy and agricultural products.<ref name="Ekripa">{{cite news |title=युवा कृषक अभिषेक अधिकारीको १० करोडको लगानीमा ‘हिमालयन कृषि तथा पशुपालन फर्म’ |trans-title=Young farmer Abhishek Adhikari's investment in Himalaya Krishi and Livestock Farm |url=https://www.ekripa.com/2025/05/40153/ |work=E-kripa |date=7 May 2025 |language=ne}}</ref><ref name="Kandara">{{cite news |title=नयाँसोच लिएर गाउँमै दिगो कृषि, प्रविधिमा अभिषेक अधिकारीको लोभलाग्दो प्रगति |trans-title=Sustainable agriculture in the village with new ideas: Abhishek Adhikari's progress in technology |url=https://kandarasamachar.com/economy/68692/ |work=Kandara Samachar |language=ne}}</ref>
+
+The farm combines traditional agricultural practices with modern technology and uses organic inputs.<ref name="Ekripa"/><ref name="Kandara"/>
+
+===Open-source work===
+Adhikari has contributed to open-source projects related to AI. In June 2026, ''ICT Frame'' reported on his contributions to the project then called ''Antigravity Awesome Skills''.<ref name="ICT">{{cite news |title=विश्व प्रविधि मञ्चमा चम्किए हेटौंडाका अभिषेक: 'एन्टिग्र्याभिटी' परियोजनाको शीर्ष १० मा नेपालीको नाम |trans-title=Hetauda's Abhishek shines on the global technology stage: Nepali name in the top 10 of the 'Antigravity' project |url=https://np.ictframe.com/hetaudas-abhishek-secures-spot-in-global/ |work=ICT Frame |date=8 June 2026 |language=ne}}</ref> A later profile in ''Ratopati'' also discussed his work on AI-related open-source projects.<ref name="Ratopati"/>
+
+===Technology and community work===
+The Secure Developer Conference speaker page identifies Adhikari as a co-founder of DEV Community Nepal.<ref name="SDC">{{cite web |title=Abhishek Adhikari |url=https://conference.devcommunitynepal.org/speaker-detail.html?speaker=abhishek-adhikari |website=Secure Developer Conference}}</ref>
+
+A Hetauda School of Management and Social Sciences event page says that the school’s IT Club held a seven-day UI/UX boot camp beginning on 2 July 2024, with Adhikari as its design mentor.<ref name="HSMSS">{{cite web |title=7 Day UI/UX Boot Camp |url=https://hsm.edu.np/news-events.php?id=4173 |website=Hetauda School of Management and Social Sciences}}</ref>
+
+Adhikari was listed as a speaker at WordCamp Kathmandu 2026 and Secure Developer Conference 2083. The Secure Developer Conference event listing also identifies him as its host.<ref name="WCK">{{cite web |title=Abhishek Adhikari |url=https://kathmandu.wordcamp.org/2026/speaker/abhishek-adhikari/ |website=WordCamp Kathmandu 2026}}</ref><ref name="SDC"/><ref name="Luma">{{cite web |title=Secure Developer Conference 2026 |url=https://luma.com/1d6w9vfq |website=Luma}}</ref>
+
+The Hacktoberfest Hack Day speakers page lists Adhikari under “Mentors & speakers” for a session titled “Open to Open Source: Start Your Career in Open Source with AI.”<ref name="Hacktoberfest">{{cite web |title=Speakers |url=https://hacktoberfest.graphillatechnology.com/speakers |website=Hacktoberfest Hack Day}}</ref>
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://abhishekadhikari.com/ Official website]
+* [https://github.com/WHOISABHISHEKADHIKARI GitHub profile]
+* [https://krishihimalaya.com/ Himalaya Krishi]
