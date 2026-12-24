@@ -288,6 +288,17 @@ def main():
         d = api(action="query", generator="search", gsrsearch=f'insource:"{PHRASE}"',
                 gsrnamespace="0|118", gsrlimit=50, gsrsort="create_timestamp_desc",
                 prop="info|revisions", rvprop="content", rvslots="main", **cont)
+        if "error" in d or ("query" not in d and not cont):
+            # a search hiccup must not look like "no new drafts": retry, then fail loudly
+            for _ in range(4):
+                time.sleep(20)
+                d = api(action="query", generator="search", gsrsearch=f'insource:"{PHRASE}"',
+                        gsrnamespace="0|118", gsrlimit=50, gsrsort="create_timestamp_desc",
+                        prop="info|revisions", rvprop="content", rvslots="main", **cont)
+                if "error" not in d and "query" in d:
+                    break
+            else:
+                raise RuntimeError("search failed: %s" % json.dumps(d)[:300])
         pages = sorted(d.get("query", {}).get("pages", []), key=lambda p: p.get("index", 0))
         for p in pages:
             if over():
