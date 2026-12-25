@@ -1,0 +1,52 @@
+{{AfC submission|||u=Zikuan|ns=118|ts=20261225030153}} <!-- Do not remove this line! -->
+{{AfC submission|d|adv|u=Zikuan|ns=118|decliner=Theroadislong|declinets=20261225025328|ts=20261225025113}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=zero indication of passing [[WP:NCORP]] and [[WP:YESPROMO]]. [[User:Theroadislong|Theroadislong]] ([[User talk:Theroadislong|talk]]) 03:04, 25 December 2026 (UTC)}}
+
+{{AfC comment|1=just blatant advertising. [[User:Theroadislong|Theroadislong]] ([[User talk:Theroadislong|talk]]) 02:53, 25 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Gemini to assist in generating wikitext /template code. I manually tested, reviewed and adjusted the code.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Zikuan|Zikuan]] ([[User talk:Zikuan|talk]]) 02:51, 25 December 2026 (UTC)}}
+
+----
+{{Short description|a software company}}
+{{Draft topics|internet-culture|media|business-and-economics|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox company
+| name               = Nano Systems H.K. Limited
+| type               = [[Private company limited by shares]]
+| industry           = Amusement industry software and hardware
+| founded            = {{Start date|2024|08|20}} (Hong Kong entity)
+| parent             = Guangzhou Youcaihua Information Technology Co., Ltd.
+| location_city      = [[Guangzhou]], Guangdong
+| location_country   = China
+| area_served        = Worldwide
+| products           = Cashless payment systems, RFID card readers, management software
+| website            = {{URL|https://nanosystems.ltd/}}
+}}
+
+'''Nano Systems H.K. Limited''' (also known as '''Nano Systems''') is a technology supplier for the amusement and entertainment industry. It operates as the international brand of Guangzhou Youcaihua Information Technology Co., Ltd., a company based in Guangzhou, China.<ref name="iaapa-marketplace">{{cite web |url=https://iaapa.org/partners/marketplace/funbutler-technologies-limited |title=Nano Systems H.K. Limited |website=IAAPA Marketplace |publisher=International Association of Amusement Parks and Attractions |access-date=2026-12-25}}</ref>
+
+== Overview ==
+Nano Systems traces its operations to 2012 through its parent company.<ref name="mediaindonesia">{{cite news |url=https://mediaindonesia.com/ekonomi/918880/menatap-masa-depan-industri-hiburan-lewat-inovasi-dan-ekspansi |title=Menatap Masa Depan Industri Hiburan lewat Inovasi dan Ekspansi |work=Media Indonesia |date=2026-08-06 |language=id |access-date=2026-12-25}}</ref> Its Hong Kong entity, Nano Systems H.K. Limited, was incorporated as a private company limited by shares on August 20, 2024 (Business Registration Number: 76959847).<ref name="hkreg">{{cite web |url=https://www.totalcredit.hk/companies/xnge82cy/ |title=Nano Systems H.K. Limited |website=Total Credit |access-date=2026-12-25}}</ref>
+
+The company develops [[Radio-frequency identification|RFID]]-based cashless payment systems and management software used in [[family entertainment center]]s, [[amusement arcade]]s, and other leisure venues.<ref name="mediaindonesia" /> In 2026, ''Media Indonesia'' reported that the company exhibited at the 6th Fun Asia Expo in Indonesia and stated that its systems were deployed in over 20,000 venues across 21 countries, including the United States, Singapore, and Mexico.<ref name="mediaindonesia" />
+
+Nano Systems is listed as a manufacturer in the marketplace directory of the [[International Association of Amusement Parks and Attractions]] (IAAPA) and exhibits at IAAPA trade shows.<ref name="iaapa-marketplace" /><ref name="iaapa-expo">{{cite web |url=https://iea27.mapyourshow.com/8_0/exhibitor/exhibitor-details.cfm?exhid=1339184 |title=Nano Systems H.K. Limited – Exhibitor Details |website=IAAPA Expo Asia |access-date=2026-12-25}}</ref>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://nanosystems.ltd/}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://nanosystems.ltd/}}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
