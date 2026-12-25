@@ -1,0 +1,38 @@
+{{Short description|Co-Founder & CEO | Software Engineer & Entrepreneur}}
+{{Draft topics|software|technology}}
+{{AfC topic|blp}}
+{{AfC submission|||ts=20261225162149|u=Levon201996|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The first draft was generated with an AI assistant (Claude, by Anthropic) from facts I supplied. I then edited it myself. I have a conflict of interest: I am the subject and the founder of the company.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Levon201996|Levon201996]] ([[User talk:Levon201996|talk]]) 16:21, 25 December 2026 (UTC)}}
+{{AfC submission|T}}
+
+{{Infobox person
+| name        = Levon Bakunts
+| image       = Levon Bakunts.jpg
+| image_size  = 220px
+| alt         = Portrait of Levon Bakunts, a man in a black hooded top with his arms crossed, against a grey background
+| occupation  = Software Engineer
+| known_for   = Co-Founder & CEO <br> Cyber Place Technology
+}}
+'''Levon Bakunts''' is a Armenian Software Engineer and the lead founder of '''Cyber Place Technology''', a company that develops management software for gaming clubs.<ref name="cpt">{{cite web |url=https://cyberplace.pro/en/ |title=Cyber Place Technology {{!}} Gaming club management system |website=cyberplace.pro |publisher=Cyber Place Technology LLC |access-date=25 December 2026}}</ref>
+
+== Career ==
+=== Engineering ===
+Levon works on the part of a software product that its users never see: the servers, the infrastructure they run on, the security around them and, more recently, the machine-learning models built into them.{{cn|date=December 2026}} His background is in backend development, where he designs the server-side systems and APIs that other parts of a product depend on.{{cn|date=December 2026}}
+
+His work extends from writing the software to running it. He handles the deployment and operation of the infrastructure that the systems run on, and he has a deep working knowledge of Linux-based systems.{{cn|date=December 2026}} On the security side, he works mostly at the level of system administration, automating routine protection and maintenance tasks with Bash scripts.{{cn|date=December 2026}}
+
+=== Cyber Place Technology ===
+Levon applied this range of skills to a specific industry. He founded Cyber Place Technology LLC, a company registered in Armenia, to run a gaming club as a single system rather than as a set of separate tools. The company's software covers seat and session management and sales and revenue reporting.<ref name="cpt" />
+
+Levon leads the technology behind the platform, from its server side to its security and infrastructure.{{cn|date=December 2026}}
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [https://cyberplace.pro/en/ Cyber Place Technology], company website
+
+{{DEFAULTSORT:Bakunts, Levon}}
+[[Category:Living People]]
+[[Category:Armenian Software Engineers]]
+[[Category:Armenian Businesspeople]]
