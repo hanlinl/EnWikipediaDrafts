@@ -1,0 +1,45 @@
+{{Short description|App Store apps impersonating Meta software to steal Facebook accounts}}
+{{Draft topics|internet-culture|software|computing|technology}}
+{{AfC topic|stem}}
+{{AfC submission|||ts=20261225092600|u=Itshusseinsaleh|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>An earlier version of this draft was AI-assisted and was declined for that reason. I have since rewritten the article in my own words. AI was then used only to check that each statement matched its cited source and to fix citation formatting, not to generate or rewrite the article's prose.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Itshusseinsaleh|Itshusseinsaleh]] ([[User talk:Itshusseinsaleh|talk]]) 09:26, 25 December 2026 (UTC)}}
+{{AfC submission|d|ai|u=Itshusseinsaleh|ns=118|decliner=ChrysGalley|declinets=20261225084845|ts=20261225084235}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=This is probably an issue that really does need highlighting, however this draft as written appears to be AI assisted, given all the examples of [[WP:AIATTR]]. Kindly rewrite this, using just human words, and without reference to AI text. Another reliable source or two would also be good, I think the issue has been covered by mainstream newspapers, for example. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 08:48, 25 December 2026 (UTC)}}
+
+'''Fake Meta apps on the App Store''' are mobile apps distributed through [[Apple]]'s [[App Store (Apple)|App Store]] that pose as software from [[Meta Platforms]], such as Meta Ads Manager and Meta's Muse AI agent, to steal users' [[Facebook]] accounts. In late 2026, about two dozen such apps passed [[App Store#App Review|App Review]] by presenting themselves as ordinary business or [[artificial intelligence]] tools. Once in use, they showed a genuine Facebook login and captured the session it created. Two of them ran as paid advertisements above Meta's own apps in App Store search results.
+
+== Background ==
+Apple reviews the apps developers submit to the App Store, and its App Store Review Guidelines prohibit impersonation.<ref name="appleinsider"/> Meta Ads Manager is Meta's app for creating, running and tracking paid ads on Facebook and Instagram.<ref name="bleeping"/> Muse is an AI agent Meta launched in 2026.<ref name="newsnation"/>
+
+== 2026 Ads Manager campaign ==
+Between 18 and 30 November 2026, 19 apps impersonating Meta Ads Manager appeared on the App Store. Each was published under a different developer account, and their icons resembled those of Meta's official apps.<ref name="fox"/><ref name="9to5"/> Independent security researcher Hussein Saleh published an investigation into the apps on 1 December 2026.<ref name="fox"/><ref name="9to5"/> Two of the apps, AdCampaign Analytics and Ads Manager Marketing Suite, were shown as paid advertisements above Meta's own Ads Manager and Business Suite apps in App Store search results.<ref name="fox"/><ref name="9to5"/>
+
+The apps were presented to App Review as business tools, and 9to5Mac reported they still looked that way when opened in airplane mode.<ref name="9to5"/> With an internet connection, they showed Facebook's real login page, often with Meta Ads Manager branding.<ref name="appleinsider"/> BleepingComputer reported that the apps opened this page inside a browser they controlled, which let them read Facebook's session cookies, and that the behaviour was built into the apps rather than added by a later update.<ref name="bleeping"/> Saleh said [[two-factor authentication]] did not protect against this.<ref name="bleeping"/><ref name="9to5"/>
+
+Saleh had reported an earlier campaign using the same technique to Apple in July 2025. According to 9to5Mac, Apple's Product Security team closed his report that August, saying malicious apps were outside its scope.<ref name="9to5"/><ref name="bleeping"/>
+
+== 2026 Muse campaign ==
+In December 2026, Saleh reported five apps impersonating Muse. The Hacker News listed them as "Muse Agent - Advertisers" ({{mono|com.elinorfairmont.museagentchatads}}), "Agen AI – Profit Tracker" ({{mono|com.dragon.agenprofit}}), "Business Manager Pilot AI" ({{mono|com.businesspopup.pilot}}), "Muse: AI Agent - AI Assistant" ({{mono|com.muse.companion}}) and "Muse Ai Prompt Helper: Agent" ({{mono|com.nine.mice.assistant}}), and said all five had been removed from the App Store by the time of its report.<ref name="thn"/> The apps passed review as AI tools. After approval, they contacted an external server ({{mono|support-url.fly.dev}}) and loaded a Facebook login kit, which captured the user's session after they signed in.<ref name="thn"/> According to NewsNation, the attackers were after business accounts and pages with ad budgets and saved payment cards.<ref name="newsnation"/> Saleh linked the apps to a phishing service that he said other operators could sign up for.<ref name="thn"/>
+
+== Apple's response ==
+Apple removed all 19 Ads Manager apps from the App Store shortly after the investigation was published.<ref name="9to5"/><ref name="bleeping"/> On 14 December 2026, Apple confirmed the removals to Fox News. It said nine of the apps "contained features that allowed them to change how they operated after approval", and that it had removed or was removing the developers behind them from the Apple Developer Program.<ref name="fox"/> BleepingComputer said Apple did not answer its questions about the campaign.<ref name="bleeping"/> AppleInsider wrote that it was unclear whether Apple had taken any further steps to stop such apps from returning.<ref name="appleinsider"/>
+
+== See also ==
+* [[App Store (Apple)]]
+* [[Phishing]]
+
+== References ==
+{{reflist|refs=
+<ref name="fox">{{cite news |last=Knutsson |first=Kurt |title=Apple removes 19 fake apps targeting Facebook accounts |work=Fox News |date=14 December 2026 |url=https://www.foxnews.com/tech/apple-removes-19-fake-apps-targeting-facebook-accounts |access-date=25 December 2026}}</ref>
+<ref name="9to5">{{cite web |last=Mendes |first=Marcus |title=Apple pulls 19 fake Meta Ads Manager apps from the App Store following security investigation |work=9to5Mac |date=2 December 2026 |url=https://9to5mac.com/2026/12/02/apple-pulls-19-fake-meta-ads-manager-apps-from-the-app-store-following-security-investigation/ |access-date=25 December 2026}}</ref>
+<ref name="bleeping">{{cite web |last=Toulas |first=Bill |title=Fake Meta Ads Manager apps in App Store stole Facebook accounts |work=BleepingComputer |date=3 December 2026 |url=https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/ |access-date=25 December 2026}}</ref>
+<ref name="thn">{{cite web |last=Lakshmanan |first=Ravie |title=Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA |work=The Hacker News |date=19 December 2026 |url=https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html |access-date=25 December 2026}}</ref>
+<ref name="appleinsider">{{cite web |last=Zivkovic |first=Marko |title=Apple pulls fake Meta Ads Manager apps, but ignores the pattern |work=AppleInsider |date=2 December 2026 |url=https://appleinsider.com/articles/26/12/02/apple-pulls-fake-meta-ads-manager-apps-but-ignores-the-larger-pattern |access-date=25 December 2026}}</ref>
+<ref name="newsnation">{{cite web |last=Fischels |first=Josie |title=Apps pretending to be Meta's Muse AI are stealing Facebook accounts |work=NewsNation |date=22 December 2026 |url=https://www.newsnationnow.com/cybersecurity/fake-meta-muse-ai-apps-facebook/ |access-date=25 December 2026}}</ref>
+}}
+
+[[Category:Phishing]]
+[[Category:Apple Inc.]]
+[[Category:Meta Platforms]]
+[[Category:2026 in computing]]

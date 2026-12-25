@@ -1,0 +1,51 @@
+{{AfC submission|d|n|u=Rishi88h|ns=118|decliner=Sulfurboy|declinets=20261225110411|reason2=e|reject=yes|ts=20261225104441}} <!-- Do not remove this line! -->
+{{AfC submission|d|v|u=Rishi88h|ns=2|decliner=Timtrent|declinets=20261225103654|reason2=creative|small=yes|ts=20261225103109}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=LLM generated. Not notable. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 11:04, 25 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>i use gemini</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Rishi88h|Rishi88h]] ([[User talk:Rishi88h|talk]]) 10:44, 25 December 2026 (UTC)}}
+
+----
+{{Short description|Indian television actress}}
+{{Draft topics|women|south-asia}}
+{{AfC topic|blp}}
+
+<!-- EDIT BELOW THIS LINE -->
+{{Infobox person
+| name          = Alice Kaushik
+| image         = <!--[[File:Alice image jpg.webp|thumb|Alice kaushik in 2026]]-->
+| alt           = 
+| caption       = 
+| birth_name    = Alice Saraswat
+| birth_date    = {{Birth date and age|1997|10|29|df=yes}}
+| birth_place   = Delhi, India
+| occupation    = {{Hlist|Actress|model}}
+| years_active  = 2015–present
+| known_for     = ''Pandya Store''
+}}
+
+'''Alice Kaushik''' (born 29 October 1997) is an Indian television actress and model. She is known for portraying Raavi Pandya in the Star Plus drama series ''Pandya Store'' and for appearing as a contestant on ''Bigg Boss 18''.
+
+== Early life ==
+Kaushik was born in Delhi, India. Details of her education and family background require independent, reliable sources before inclusion in a mainspace biography.
+
+== Career ==
+Kaushik began appearing in Indian television with reported early credits including ''Suryaputra Karn'', ''Dhhai Kilo Prem'', ''Kahaan Hum Kahaan Tum'', and ''Kaatelal & Sons''. She gained wider recognition as Raavi Pandya on ''Pandya Store'' (2021–2023)<ref name="example-source">{{cite web |last= |first= |date= |title= |url= |website= |publisher= |access-date=25 December 2026}}</ref> and later joined ''Bigg Boss 18'' in 2024.
+
+== Television ==
+{| class="wikitable sortable"
+|+ Television credits
+! Year !! Title !! Role !! Notes !! Ref.
+|-
+| 2015–2016 || ''Suryaputra Karn'' || Uttara || || <ref name="example-source" />
+|-
+| 2017 || ''Dhhai Kilo Prem'' || || || <ref name="example-source" />
+|-
+| 2019 || ''Kahaan Hum Kahaan Tum'' || || || <ref name="example-source" />
+|-
+| 2020–2021 || ''Kaatelal & Sons'' || || || <ref name="example-source" />
+|-
+| 2021–2023 || ''Pandya Store'' || Raavi Pandya || || <ref name="example-source" />
+|-
+| 2024 || ''Bigg Boss 18'' || Contestant || Evicted Day 49 || <ref name="example-source" />
+|}
