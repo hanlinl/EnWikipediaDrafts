@@ -1,0 +1,69 @@
+{{AfC submission|d|ai|u=AlsammanAlsamman|ns=118|decliner=Theroadislong|declinets=20261224225618|ts=20261224220411}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Claude (Anthropic) wrote the first version of this draft. I then rewrote the text in my own words. Claude corrected my grammar, suggested facts from the sources, shortened or joined some sentences, removed claims without a source, and added the citations and wiki formatting. I checked the final text.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:AlsammanAlsamman|AlsammanAlsamman]] ([[User talk:AlsammanAlsamman|talk]]) 22:04, 24 December 2026 (UTC)}}
+
+----
+{{Short description|Genetic epidemiologist}}
+{{Draft topics|biology}}
+{{AfC topic|blp}}
+
+{{Infobox scientist
+| name              = Swapan K. Nath
+| fields            = [[Genetic epidemiology]], [[Systemic lupus erythematosus|lupus]] genetics
+| workplaces        = [[Oklahoma Medical Research Foundation]]<br />[[University of Oklahoma Health Sciences Center]] (adjunct)
+| education         = [[University of Calcutta]] (BSc, MSc)<br />[[Indian Statistical Institute]] (PhD)
+| known_for         = Genetic studies of [[systemic lupus erythematosus]]
+}}
+
+'''Swapan K. Nath''' is a lupus geneticist at the [[Oklahoma Medical Research Foundation]] (OMRF) who led and helped in the discovery and functional validation of several genetic loci associated with [[systemic lupus erythematosus|lupus]].<ref name="omrf-faculty" /><ref name="nath2008" /><ref name="sun2016" /><ref name="singh2024" />
+
+==Education==
+Nath received his bachelor's degree in 1986 and his master's degree in 1989, both from the [[University of Calcutta]],<ref name="ouhsc-faculty" /> and his PhD from the [[Indian Statistical Institute]] in 1995.<ref name="omrf-faculty" /> He was then a postdoctoral researcher at [[Case Western Reserve University]] from 1995 to 2000.<ref name="omrf-faculty" />
+
+==Career==
+Nath was hired at OMRF in 2000 and has held the William H. and Rita Bell Chair in Biomedical Research since 2018.<ref name="omrf-faculty" /> He is also an adjunct professor in pediatrics (genetics) and a member of the graduate faculty in pathology at the [[University of Oklahoma Health Sciences Center|University of Oklahoma]].<ref name="ouhsc-faculty" />
+
+==Research==
+In 2008, Nath identified a coding [[nonsynonymous substitution|nonsynonymous variant]] in the ''[[ITGAM]]'' gene that is associated with lupus.<ref name="nath2008" /><ref name="imperial2008" />
+
+In 2016, Nath led a team of 37 researchers from around the globe in discovering 10 lupus loci in Asian populations. They used the genotyping of more than 17,000 individuals and found a strong association between the ''[[GTF2I]]'' gene and lupus.<ref name="sun2016" /><ref name="omrf2016" /><ref name="newsok2016" />
+
+In 2024, his lab at OMRF validated the function of a ''[[KLF2]]'' variant in lupus pathogenesis in individuals of Asian descent, using [[CRISPR]] technology.<ref name="singh2024" /><ref name="omrf2024" />
+
+Across his career, he has attracted several funders to support his research, including the [[National Institutes of Health]], which supported him in 2026 with a $3.4 million, four-year grant to study variants that disrupt [[autophagy]].<ref name="omrf2026" />
+
+==Awards and honors==
+* Young Scientist Award in Population Genetics, Indian Society of Human Genetics (1993)<ref name="omrf-faculty" />
+* Merrick Award for Outstanding Research (2006)<ref name="omrf-faculty" />
+* J. Donald and Patricia H. Capra Distinguished Scientist (2008)<ref name="omrf-faculty" />
+* Edward L. and Thelma Gaylord Prize for Scientific Excellence (2016)<ref name="omrf-faculty" /><ref name="omrf-gaylord2016" />
+* William H. and Rita Bell Chair in Biomedical Research (2018)<ref name="omrf-faculty" />
+
+==Selected publications==
+* {{cite journal |last1=Nath |first1=Swapan K. |display-authors=etal |title=A nonsynonymous functional variant in integrin-αM (encoded by ITGAM) is associated with systemic lupus erythematosus |journal=Nature Genetics |volume=40 |issue=2 |pages=152–154 |year=2008 |doi=10.1038/ng.71}}
+* {{cite journal |last1=Molineros |first1=Julio E. |display-authors=etal |title=Admixture mapping in lupus identifies multiple functional variants within IFIH1 associated with apoptosis, inflammation, and autoantibody production |journal=PLOS Genetics |volume=9 |issue=2 |article-number=e1003222 |year=2013 |doi=10.1371/journal.pgen.1003222 |doi-access=free |pmid=23441136 |pmc=3575474}}
+* {{cite journal |last1=Sun |first1=Celi |display-authors=etal |title=High-density genotyping of immune-related loci identifies new SLE risk variants in individuals with Asian ancestry |journal=Nature Genetics |volume=48 |issue=3 |pages=323–330 |year=2016 |doi=10.1038/ng.3496 |pmid=26808113 |pmc=4767573 }}
+* {{cite journal |last1=Singh |first1=Manish Kumar |display-authors=etal |title=KLF2 enhancer variant rs4808485 increases lupus risk by modulating inflammasome machinery and cellular homoeostasis |journal=Annals of the Rheumatic Diseases |volume=83 |issue=7 |pages=879–888 |year=2024 |doi=10.1136/ard-2023-224953 |pmid=38373841 |pmc=11168881 }}
+
+==References==
+{{reflist|refs=
+<ref name="ouhsc-faculty">{{cite web |title=Dr. Nath, Swapan K. |url=https://apps.ouhsc.edu/newfacappt/ApplicantDetails.aspx?ApplicantID=ox/PiuaaQ6M= |publisher=University of Oklahoma Health Sciences Center |access-date=2026-12-24}}</ref>
+<ref name="omrf-gaylord2016">{{cite press release |title=OMRF adds board member, honors scientists at spring meeting |url=https://omrf.org/omrf-adds-board-member-honors-scientists-at-spring-meeting/ |publisher=Oklahoma Medical Research Foundation |date=14 April 2016 |access-date=2026-12-24}}</ref>
+<ref name="omrf-faculty">{{cite web |title=Swapan K. Nath, Ph.D. |url=https://omrf.org/research-faculty/scientists/nath-swapan-k |publisher=Oklahoma Medical Research Foundation |access-date=2026-12-23}}</ref>
+<ref name="nath2008">{{cite journal |last1=Nath |first1=Swapan K. |display-authors=etal |title=A nonsynonymous functional variant in integrin-αM (encoded by ITGAM) is associated with systemic lupus erythematosus |journal=Nature Genetics |volume=40 |issue=2 |pages=152–154 |year=2008 |doi=10.1038/ng.71}}</ref>
+<ref name="imperial2008">{{cite press release |title=Genes linked with lupus are revealed, giving hope for new treatments |url=https://www.imperial.ac.uk/news/24774/genes-linked-with-lupus-revealed-giving/ |publisher=Imperial College London |date=21 January 2008 |access-date=2026-12-23}}</ref>
+<ref name="sun2016">{{cite journal |last1=Sun |first1=Celi |display-authors=etal |title=High-density genotyping of immune-related loci identifies new SLE risk variants in individuals with Asian ancestry |journal=Nature Genetics |volume=48 |issue=3 |pages=323–330 |year=2016 |doi=10.1038/ng.3496 |pmid=26808113 |pmc=4767573 }}</ref>
+<ref name="omrf2016">{{cite press release |title=Researchers discover 10 new lupus genes in Asian population study |url=https://omrf.org/2016/01/25/researchers-discover-10-new-lupus-genes-in-asian-population-study |publisher=Oklahoma Medical Research Foundation |date=25 January 2016 |access-date=2026-12-23}}</ref>
+<ref name="newsok2016">{{cite news |last=Cosgrove |first=Jaclyn |title=Oklahoma City researcher helps identify 10 new genes associated with lupus |work=NewsOK |date=1 February 2016 |url=https://www.greateroklahomacity.com/news/2016/02/01/newsok/oklahoma-city-researcher-helps-identify-10-new-genes-associated-with-lupus/ |access-date=2026-12-23}}</ref>
+<ref name="singh2024">{{cite journal |last1=Singh |first1=Manish Kumar |display-authors=etal |title=KLF2 enhancer variant rs4808485 increases lupus risk by modulating inflammasome machinery and cellular homoeostasis |journal=Annals of the Rheumatic Diseases |volume=83 |issue=7 |pages=879–888 |year=2024 |doi=10.1136/ard-2023-224953 |pmid=38373841 |pmc=11168881 }}</ref>
+<ref name="omrf2024">{{cite press release |title=OMRF scientist links genetic variant to lupus |url=https://omrf.org/2024/12/26/omrf-scientist-links-genetic-variant-to-lupus |publisher=Oklahoma Medical Research Foundation |date=26 December 2024 |access-date=2026-12-23}}</ref>
+<ref name="omrf2026">{{cite press release |title=OMRF receives $3.4 million to explore genetic links to lupus |url=https://omrf.org/2026/01/02/omrf-receives-3-4-million-to-explore-genetic-links-to-lupus |publisher=Oklahoma Medical Research Foundation |date=7 January 2026 |access-date=2026-12-23}}</ref>
+}}
+
+{{DEFAULTSORT:Nath, Swapan K.}}
+{{Draft categories|
+[[Category:Living people]]
+[[Category:Genetic epidemiologists]]
+[[Category:University of Calcutta alumni]]
+[[Category:Indian Statistical Institute alumni]]
+}}
