@@ -1,0 +1,97 @@
+{{AfC submission|d|corp|u=HelloYefwick|ns=118|decliner=A.Classical-Futurist|declinets=20261226005402|ts=20261226000525}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In order for a topic to meet [[WP:GNG]] it requires multiple references to reliable, secondary sources. This draft only cites primary ones. [[User:A.Classical-Futurist|A.Classical-Futurist]] ([[User talk:A.Classical-Futurist|talk]]) 00:54, 26 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I Translated words into English using google translate</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:HelloYefwick|HelloYefwick]] ([[User talk:HelloYefwick|talk]]) 00:05, 26 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:HelloYefwick|HelloYefwick]] ([[User talk:HelloYefwick|talk]]) 23:56, 25 December 2026 (UTC)}}
+
+----
+{{Short description|Defunct Japanese technology and digital media holding company}}
+{{Draft topics|internet-culture|software|business-and-economics|technology}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox company
+| name = Arclen
+| native_name = <!-- Add Japanese name if applicable, e.g., アークレン -->
+| native_name_lang = ja
+| type = Private
+
+| industry = {{ubl|Technology|Software development|Artificial intelligence|Digital media|Video games}}
+| founded = {{Start date|2020|03|17}}
+| founder = Runa Hoshino
+
+| defunct = {{End date|2026|12|05}}
+| successor = Stellra
+| headquarters = <!-- City, Prefecture, Japan -->
+| area_served = Worldwide
+| key_people = Runa Hoshino (Founder)
+
+| products = {{ubl|Astra (streaming bot and AI tools)|''Flip Me Not''}}
+| divisions = {{ubl|Astra (formerly Team Astro)|Apexion Studios}}
+| url = {{URL|https://arclen.co.jp}}
+}}
+
+'''Arclen''' was a Japanese technology and digtal media holding corporation founded by Runa Hoshino on March 17, 2020.<ref name="corp-about">{{cite web |title=Corporate Overview |url=https://arclen.co.jp |website=Arclen Corporate |access-date=December 25, 2026}}</ref> Hoshino established the company roughly one year after departing '''Team Astro''', an independent livestreaming software group she had previously worked with, and later acquired the project to rebrand it as '''Astra'''.<ref name="corp-about" /><ref name="help-astra">{{cite web |title=Astra Documentation and Service History |url=https://arclen.co.jp |website=Arclen Help Center |access-date=December 25, 2026}}</ref> Operating across creator-focused software utilities, artificial inteligence research, and independant video game development, the corporation oversaw multiple operating divisions and subsidaries, most notably Astra and '''Apexion Studios'''.<ref name="main-site">{{cite web |title=Arclen Services and Divisions |url=https://arclen.co.jp |website=Arclen |access-date=December 25, 2026}}</ref> Following more than six years of operation, Arclen formally ceased operations on December 5, 2026, and was succeeded one day leter by a new corporate entity, '''Stellra'''.<ref name="corp-notice">{{cite web |title=Notice of Closure and Corporate Transition |url=https://arclen.co.jp |website=Arclen Corporate |access-date=December 25, 2026}}</ref>
+
+== History ==
+
+=== Background, founding, and early acquisitions (2019–2022) ===
+Prior to establishing Arclen, Runa Hoshino worked alongside '''Team Astro''', a development group focused on livestreaming tools and chat automation.<ref name="help-astra" /> After departing Team Astro, Hoshino founded Arclen roughly a year later on March 17, 2020.<ref name="corp-about" />
+
+In its intial phase, Arclen focused on building lightweight web utilities and community managment tools tailored to online content creators and livestreamers.<ref name="main-site" /> Arclen subsequently acquired Team Astro and brought Hoshino's former project under its corporate umbrella.<ref name="help-astra" />
+
+=== Portfolio expansion and diversification (2022–2025) ===
+As its software infastructure matured, Arclen expanded into a multi-subsidiary holding structure.<ref name="corp-about" /> Following its acquisition, Team Astro was rebranded as '''Astra''', broadening its platform intergrations across major livestreaming and social media ecosystems.<ref name="help-astra" /> Alongside its core software operations, Arclen established '''Apexion Studios''' to explore interactive entertainment and rapid prototyping in independant game development.<ref name="main-site" />
+
+Following the eventual retirement of Astra's multi-platform streaming bot, Arclen shifted its primary technical roadmap toward [[artificial intelligence]] aplications and internal research initiatives.<ref name="main-site" /><ref name="help-astra" />
+
+=== Closure and transition to Stellra (2026) ===
+On December 5, 2026, Arclen officially shut down its corporate operatons.<ref name="corp-notice" /> On December 6, 2026—one day after Arclen's closure—a successor organization named '''Stellra''' launched to carry forward post-closure operations.<ref name="corp-notice" /> <!-- Add 1–2 sentences detailing how user accounts, intellectual property, or ongoing services were migrated or archived, if documented in public notices. -->
+
+== Corporate structure and governance ==
+Arclen functioned as a parent holding entity managing distinct product teams and wholly owned subsidaries.<ref name="corp-about" /> Corporate communications, investor and partner notices, and organizational policies were maintaned through its corporate portal (<code>corp.arclen.co.jp</code>), while end-user documentation and technical support across subsidiaries were centralized through the Arclen Help Center (<code>help.arclen.co.jp</code>).<ref name="corp-about" /><ref name="help-general">{{cite web |title=Arclen Help Center |url=https://arclen.co.jp |website=Arclen Help Center |access-date=December 25, 2026}}</ref>
+
+=== Leadership ===
+* '''Runa Hoshino''' – Founder (2020–2026); former Team Astro contributor<ref name="corp-about" /><ref name="help-astra" />
+<!-- Add any additional executives, division leads, or board members here if verified by public sources. -->
+
+== Subsidiaries and divisions ==
+
+=== Astra ===
+'''Astra''' (formerly '''Team Astro''') was Arclen's flagship software and platform services divison, formed after Arclen acquired the original Team Astro project—where founder Runa Hoshino had previously worked—and rebranded it.<ref name="help-astra" />
+* '''Multi-platform streaming bot:''' Originally launched as Team Astro prior to its acquisition by Arclen, the unit developed and operated an automated livestreaming bot supporting [[YouTube]], [[Twitch (service)|Twitch]], [[Kick (service)|Kick]], and [[Twitter|X]].<ref name="help-astra" /> The service provided cross-platform chat utilities, moderation tools, and stream automation featuers for broadcasters.<ref name="help-astra" />
+* '''Pivot to artificial intelligence:''' Arclen later discontinued the streaming bot service, prompting Astra to reorient its engineering and product focus toward [[artificial intelligence]] software and automated tooling.<ref name="main-site" /><ref name="help-astra" />
+
+=== Apexion Studios ===
+'''Apexion Studios''' was Arclen's video game development subsidiary, created to experment with interactive software and compact game design.<ref name="main-site" /><ref name="help-apexion">{{cite web |title=Apexion Studios Support and Releases |url=https://arclen.co.jp |website=Arclen Help Center |access-date=December 25, 2026}}</ref>
+* '''''Flip Me Not'':''' Developed as an experimental test project, ''Flip Me Not'' was designed around deliberately minimalist mechanics to allow the studio to test new development pipeliness and gameplay concepts outside Arclen's traditional software products.<ref name="help-apexion" />
+
+=== Other divisions ===
+<!-- Add additional subsidiaries, product lines, or internal labs here with inline citations. -->
+
+== Products and services ==
+{| class="wikitable"
+|+ Major products and divisions under Arclen
+|-
+! Product / Project !! Division !! Category !! Status
+|-
+
+| Astra Streaming Bot || Astra (acquired as Team Astro) || Livestreaming automation (YouTube, Twitch, Kick, X) || Discontinued<ref name="help-astra" />
+|-
+
+| Astra AI Initiatives || Astra || Artificial intelligence software || Transitioned / Closed with parent<ref name="main-site" />
+|-
+
+| ''Flip Me Not'' || Apexion Studios || Experimental video game || Released as test title<ref name="help-apexion" />
+|}
+
+== See also ==
+* [[List of companies of Japan]]
+* [[List of video game developers]]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
