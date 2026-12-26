@@ -1,0 +1,96 @@
+{{Short description|French physicist and self-taught artist (1940–2015)}}
+{{Draft topics|biography|western-europe}}
+{{AfC topic|bdp}}
+{{AfC submission|||ts=20261226152216|u=JDALA|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I translated my French Wikipedia article with help from Claude (Anthropic), which also revised the wording and prepared the code. I am the subject's daughter (declared). I checked every sentence against its source.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:JDALA|JDALA]] ([[User talk:JDALA|talk]]) 15:22, 26 December 2026 (UTC)}}
+{{AfC submission|t||ts=20261226150130|u=JDALA|ns=118|demo=}}
+{{Use British English|date=December 2026}}
+{{Use dmy dates|date=December 2026}}
+{{Infobox person
+| name         = Jean-Daniel Allanche
+| image        = Jean-Daniel Allanche, Ouagadougou, Burkina Faso, 1989.jpg
+| caption      = Allanche in front of his mural ''Où suis-je?'' (Ouagadougou, Burkina Faso, 1989)
+| birth_date   = {{birth date|1940|3|7|df=y}}<ref name="BnF">{{cite web |title=Allanche, Jean-Daniel (1940–2015) |website=Catalogue général de la BnF |publisher=Bibliothèque nationale de France |url=https://catalogue.bnf.fr/ark:/12148/cb18097020f |language=fr |access-date=23 December 2026}}</ref>
+| birth_place  = [[Sfax]], [[French protectorate of Tunisia|French Tunisia]]
+| death_date   = {{death date and age|2015|8|11|1940|3|7|df=y}}<ref name="BnF" />
+| death_place  = [[Viry-Châtillon]], France
+| nationality  = French
+| occupation   = Physicist, university lecturer, painter
+| employer     = [[Paris Diderot University|Paris VII University]]
+| movement     = [[Art brut]]
+}}
+
+'''Jean-Daniel Allanche''' (7 March 1940 – 11 August 2015) was a French physicist, university lecturer and self-taught artist.<ref name="BnF" /><ref name="abcd">{{cite web |title=ALLANCHE Jean-Daniel |website=abcd – Art Brut Decharme Collection |url=https://abcd-artbrut.net/en/collection-en/allanche-jean-daniel-en/ |access-date=24 December 2026}}</ref>
+
+A lecturer and researcher in physics at [[Paris Diderot University|Paris VII University]],<ref name="SPACES">{{cite web |last=van Es |first=Henk |title=Jean-Daniel Allanche |website=SPACES Archives |url=https://www.spacesarchives.org/explore/search-the-online-collection/jean-daniel-allanche/ |access-date=27 November 2026}}</ref> he also taught in Africa on university cooperation assignments.<ref name="RousseauSysteme">{{cite book |last=Rousseau |first=Valérie |chapter=Système Allanche: Achever l'œuvre du hasard |title=Jean-Daniel Allanche L'atelier moléculaire de Saint-Germain-des-Prés |location=Lyon |publisher=Fage éditions |year=2022 |page=7 |isbn=978-2-84975-733-8 |language=fr}}</ref>
+
+Alongside his scientific career, he spent several decades studying chance through the game of roulette, recording his findings in numerous notebooks. He also transformed his apartment into a painted environment regarded as a "total work of art",<ref name="abcd" /> which he called {{lang|fr|L'atelier moléculaire de Saint-Germain-des-Prés|italic=yes}} ("The Molecular Studio of Saint-Germain-des-Prés"). This body of work, discovered after his death, is presented in the context of [[art brut]].<ref name="abcd" /> His works are held in collections including those of the [[Centre Pompidou]], the [[Lille Métropole Museum of Modern, Contemporary and Outsider Art|LaM]] and the [[American Folk Art Museum]].
+
+== Life and career ==
+Allanche was born in [[Sfax]], [[French protectorate of Tunisia|French Tunisia]], into a family of Jewish shopkeepers. He moved to France in the late 1950s and later defended two doctoral theses in physics there.<ref name="AFAM">{{cite web |last=Meier |first=Allison C. |title=Jean-Daniel Allanche |website=American Folk Art Museum |date=2025 |url=https://collection.folkartmuseum.org/people/2427/jeandaniel-allanche |access-date=27 November 2026}}</ref><ref name="RousseauSysteme" /> Naturalised as a French citizen in 1970,<ref name="MuInTheCity">{{cite web |last=Roure |first=Caroline |title=La peinture moléculaire de Jean-Daniel Allanche |website=Mu in the City |date=2 February 2023 |url=https://www.mu-inthecity.com/jean-daniel-allanche-modesti-perdriolle |archive-url=https://web.archive.org/web/20230930062509/https://www.mu-inthecity.com/jean-daniel-allanche-modesti-perdriolle |archive-date=30 September 2023 |language=fr |access-date=3 December 2026}}</ref> he pursued a career as a lecturer and researcher at Paris VII University.<ref name="SPACES" /> He also devoted himself to learning music and languages, and to poetry.<ref name="RousseauSysteme" /> He is described as a [[polymath]], for the breadth of his knowledge and interests.<ref name="RousseauSysteme" />
+
+From 1971 to 1975 and from 1989 to 1995, he took part in university cooperation programmes in French-speaking Africa, teaching in Benin, Congo and Burkina Faso. In Ouagadougou his subjects included quantum mechanics and electromagnetism.<ref name="RousseauSysteme" />
+
+Allanche died in [[Viry-Châtillon]], France, on 11 August 2015.<ref name="BnF" />
+
+== Research on chance ==
+From the 1960s, Allanche was interested in chance through the game of roulette, which he studied until the last years of his life.<ref name="Safarova">{{cite book |last=Safarova |first=Barbara |chapter=Jean-Daniel Allanche: Corrélations et chaos |title=Jean-Daniel Allanche L'atelier moléculaire de Saint-Germain-des-Prés |location=Lyon |publisher=Fage éditions |year=2022 |pages=159–161 |isbn=978-2-84975-733-8 |language=fr}}</ref> Hoping to devise a winning betting system, he tried to beat chance by drawing on combinatorics and close observation of croupiers, among other methods.<ref name="Berst2022">{{cite book |editor1-last=Berst |editor1-first=Élisabeth |editor2-last=Berst |editor2-first=Christian |title=Art Brut. Le livre des livres / The Book of Books |location=Milan |publisher=5 Continents Éditions |year=2022 |pages=360–365 |isbn=978-88-7439-966-6}}</ref> He sought to understand how certain configurations emerge and organise themselves from apparently independent events, and to show "the existence of 'structures' where it has been assumed that there is only chance".<ref name="abcdPDF">{{cite web |author=Collection abcd / Bruno Decharme |title=Jean-Daniel Allanche |website=abcd-artbrut.net |format=PDF |url=https://abcd-artbrut.net/wp-content/uploads/2026/05/allanche-jean-daniel.pdf |language=fr |access-date=27 November 2026}}</ref> This long-running research is linked to his reflections on possible correlations in pseudo-random systems, developed in a 1990 study, {{lang|fr|Corrélations et chaos|italic=yes}}.<ref name="Safarova" /> His last work on the subject, {{lang|fr|Méthode dissipative|italic=yes}} ("Dissipative Method"), dates from 2013.<ref name="RousseauSysteme" />
+
+He recorded this work in notebooks and hundreds of sheets, on which he built series and combinations of numbers and symbols in various colours.<ref name="Safarova" /> Barbara Safarova describes these pages, beyond their original research purpose, as "litanies of signs" that read "like musical scores"; she sees the underlined, circled and boxed numbers as evidence of "an adventure of the mind whose creative intensity we can well imagine".<ref name="Safarova" /> She also notes similarities between Allanche's approach and certain methods used by [[Georges Perec]], notably the enumeration of details through the analysis of series.<ref name="Safarova" />
+
+== The molecular studio of Saint-Germain-des-Prés ==
+In the mid-1970s, Allanche acquired an apartment on the rue des Ciseaux, in Saint-Germain-des-Prés, Paris.<ref name="SPACES" /><ref name="LaLibre">{{cite news |last=Gribaumont |first=Gwennaëlle |title=Jean-Daniel Allanche, l'électron libre |newspaper=La Libre Belgique |date=15 February 2023 |page=24 |language=fr}}</ref> Although he had no formal artistic training, he painted there, among other works, the canvas {{lang|fr|Freud|italic=yes}}. It belongs to a group of about forty paintings and a hundred gouaches on paper.<ref name="RousseauSysteme" /> From the end of the 1970s he began to paint directly on every available surface{{snd}}walls, ceilings, floors, doors and furniture<ref name="SPACES" />{{snd}}in a style he called {{lang|fr|peinture-molécules|italic=yes}} ("molecule painting").<ref name="LaLibre" /> He developed a harmonic theory of colour, based on correspondences with the twelve tones of the chromatic scale, which he formalised in 1978.<ref name="RousseauSysteme" /> He believed he had demonstrated the close link between musical and colour harmony.<ref name="LaLibre" /> His notes describe and analyse, in the manner of a scientist, how this theory applies to his works.<ref name="RousseauSysteme" />
+
+Valérie Rousseau compares his style, which she describes as embryonic, and his molecular signature to the work of [[Eugène Gabritschevsky]], another scientist turned artist. She points to a metaphysical exploration of the microscopic and the imperceptible in both artists, and to the place of experimentation and the world of the laboratory in their approach.<ref name="RousseauSysteme" /> The oil paintings and gouaches of the late 1970s are also presented as possible preparatory studies for the mural work.<ref name="SPACES" />
+
+After his death, photographers documented the apartment.<ref name="PerdriolleHarmonie">{{cite book |last=Perdriolle |first=Hervé |chapter=Harmonie et Anharmonie |title=Jean-Daniel Allanche L'atelier moléculaire de Saint-Germain-des-Prés |location=Lyon |publisher=Fage éditions |year=2022 |pages=171–173 |isbn=978-2-84975-733-8 |language=fr}}</ref> Before the painted elements were removed, a few enthusiasts of {{lang|fr|art singulier|italic=yes}} (a French strand of outsider art) were allowed to visit it.<ref name="PerdriolleHarmonie" /> Integral parts of the studio, notably doors, mirrors and panels, were saved and restored.<ref name="SPACES" /> The monograph published by Fage éditions in 2022 was reviewed in ''[[Raw Vision]]'', which highlighted the documentation and preservation work carried out.<ref name="RawVision">{{cite magazine |last=Maizels |first=John |title=Review of ''Jean-Daniel Allanche L'atelier moléculaire de Saint-Germain-des-Prés'' |magazine=Raw Vision |issue=113 |year=2023 |page=76}}</ref>
+
+== Collections ==
+* [[American Folk Art Museum]], New York<ref name="AFAM" />
+* [[Lille Métropole Museum of Modern, Contemporary and Outsider Art|LaM – Lille Métropole Museum of Modern, Contemporary and Outsider Art]], [[Villeneuve-d'Ascq]]<ref name="LaMCollection">{{cite web |title=Collection en ligne |website=LaM |url=https://www.musee-lam.fr/fr/la-collection-en-ligne?query=Allanche |language=fr |access-date=27 November 2026}}</ref>
+* [[Musée National d'Art Moderne]] – Centre Pompidou, Paris (Bruno Decharme donation)<ref name="Pompidou">{{cite web |title=Jean-Daniel Allanche |website=Centre Pompidou |url=https://www.centrepompidou.fr/fr/ressources/personne/sTRvQxf |language=fr |access-date=27 November 2026}}</ref>
+* Collection abcd / Bruno Decharme<ref name="abcd" />
+
+== Exhibitions ==
+* 21 January – 27 May 2018: ''Vestiges & Verse: Notes from the Newfangled Epic'', American Folk Art Museum, New York<ref name="AFAMVestiges">{{cite web |title=Vestiges & Verse: Notes from the Newfangled Epic |website=American Folk Art Museum |url=https://folkartmuseum.org/exhibitions/vestiges-verse-notes-from-the-newfangled-epic/ |access-date=7 December 2026}}</ref>
+* 21 January – 5 September 2022: ''Multitudes'', the American Folk Art Museum's 60th-anniversary exhibition, New York<ref name="Multitudes">{{cite web |author=American Folk Art Museum |title=Multitudes: Official checklist |date=2022 |format=PDF |url=https://folkartmuseum.org/content/uploads/2022/08/4.AFAM_Multitudes_Checklist-1.pdf |access-date=27 November 2026}}</ref><ref name="MultitudesAllanche">{{cite web |title=Jean-Daniel Allanche |website=Multitudes – American Folk Art Museum |url=https://www.folkartmuseum-multitudes.org/allanche |access-date=10 December 2026}}</ref>
+* 20 June – 21 September 2025: {{lang|fr|Art brut. Dans l'intimité d'une collection. La donation Decharme au Centre Pompidou|italic=yes}}, [[Grand Palais]], Paris<ref name="Decharme2025">{{cite book |editor1-last=Decharme |editor1-first=Bruno |editor2-last=Safarova |editor2-first=Barbara |title=Art brut. Dans l'intimité d'une collection: La donation Decharme au Centre Pompidou |location=Paris |publisher=Éditions du Centre Pompidou / Flammarion |year=2025 |pages=74–75 |isbn=978-2-7118-8097-3 |language=fr}}</ref>
+* 12 June 2026 – 31 December 2027: ''Obsession'', display from the permanent collection, LaM, Villeneuve-d'Ascq<ref name="LaMObsession">{{cite web |title=Obsession |website=LaM |url=https://www.musee-lam.fr/fr/obsession |language=fr |access-date=27 November 2026}}</ref>
+
+== Selected publications ==
+* {{lang|fr|S₄ comme une possibilité de groupe d'invariance forte des quatre champs fondamentaux|italic=yes}}, third-cycle doctoral thesis in theoretical physics, supervised by {{ill|Moshé Flato|fr}}, Faculty of Sciences of the University of Lyon, 1965.<ref name="RousseauSysteme" />
+* "Sur S₄ comme une possibilité de groupe d'invariance des quatre champs fondamentaux" ([https://gallica.bnf.fr/ark:/12148/bpt6k62368375/f437.image Gallica]), {{lang|fr|Comptes rendus de l'Académie des sciences de Paris|italic=yes}}, vol. 263, series B, 12 September 1966, pp. 665–669 (note signed Daniel Allouche, presented by [[Louis de Broglie]]).
+* {{lang|fr|Étude de la propagation d'ondes électromagnétiques modulées en fréquence dans les plasmas froids. Effets non linéaires associés|italic=yes}}, state doctoral thesis in physical sciences, supervised by Raymond Jancel and {{ill|Théo Kahan|fr}}, Faculty of Sciences of Paris, 1970.<ref name="RousseauSysteme" />
+* "Je ne sais rien", {{lang|fr|Caractères: revue internationale de poésie|italic=yes}}, no. 14, 1970.
+* "Groupes de permutation et interactions fortes", ''[[Il Nuovo Cimento]] A'', vol. 14, 1973, pp. 71–84, {{doi|10.1007/BF02734604}}.
+* With Raymond Jancel and Théo Kahan, "Behavior of a plasma in a frequency-modulated electric field and associated nonlinear effects", ''[[Physical Review A]]'', vol. 10, no. 2, 1974, pp. 637–643, {{doi|10.1103/PhysRevA.10.637}}.
+
+== Further reading ==
+* {{cite book |editor1-last=Decharme |editor1-first=Bruno |editor2-last=Safarova |editor2-first=Barbara |title=Art brut. Dans l'intimité d'une collection: La donation Decharme au Centre Pompidou |location=Paris |publisher=Éditions du Centre Pompidou / Flammarion |year=2025 |isbn=978-2-7118-8097-3 |language=fr}}
+* {{cite book |editor1-last=Berst |editor1-first=Élisabeth |editor2-last=Berst |editor2-first=Christian |title=Art Brut. Le livre des livres / The Book of Books |location=Milan |publisher=5 Continents Éditions |year=2022 |isbn=978-88-7439-966-6}}
+* {{cite book |last=Allanche |first=Lucile |title=Jean-Daniel Allanche L'atelier moléculaire de Saint-Germain-des-Prés |location=Lyon |publisher=Fage éditions |year=2022 |isbn=978-2-84975-733-8 |language=fr}} With contributions by Valérie Rousseau, Barbara Safarova and Hervé Perdriolle.
+* {{cite book |editor-last=Rousseau |editor-first=Valérie |title=Vestiges & Verse: Notes from the Newfangled Epic |location=New York |publisher=American Folk Art Museum |year=2018 |isbn=978-0-692-05649-3}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://www.centrepompidou.fr/fr/ressources/personne/sTRvQxf Jean-Daniel Allanche] at the Centre Pompidou
+* [https://www.musee-lam.fr/fr/la-collection-en-ligne?query=Allanche Jean-Daniel Allanche] in the LaM online collection
+* [https://collection.folkartmuseum.org/people/2427/jeandaniel-allanche/objects Jean-Daniel Allanche] in the American Folk Art Museum collection
+* [https://abcd-artbrut.net/en/collection-en/allanche-jean-daniel-en/ Jean-Daniel Allanche] at the abcd / Bruno Decharme collection
+
+<!-- Once the draft is accepted, activate:
+{{Authority control}}
+{{DEFAULTSORT:Allanche, Jean-Daniel}}
+-->
+{{Draft categories|
+[[Category:1940 births]]
+[[Category:2015 deaths]]
+[[Category:People from Sfax]]
+[[Category:Tunisian emigrants to France]]
+[[Category:20th-century French physicists]]
+[[Category:Outsider artists]]
+[[Category:20th-century French painters]]
+[[Category:Academic staff of Paris Diderot University]]
+}}

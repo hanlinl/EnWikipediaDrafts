@@ -1,0 +1,212 @@
+{{db-spam|help=off}}
+{{AfC submission|d|corp|u=FlyingJacket3980|ns=118|decliner=Qcne|declinets=20261226171616|reason2=adv|ts=20261226165327}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Grammarly to cross check the grammar and spelling mmistakes</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:FlyingJacket3980|FlyingJacket3980]] ([[User talk:FlyingJacket3980|talk]]) 16:53, 26 December 2026 (UTC)}}
+
+----
+{{Short description|British restaurant software company}}
+{{Draft topics|business-and-economics}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''MyFoodFast''' is a British software company that provides online ordering, point-of-sale and restaurant management systems to takeaways and restaurants in the United Kingdom. Its products include branded ordering websites and mobile apps, a point-of-sale (POS) system, kitchen display screens, self-service kiosks, delivery management and marketing tools, which share one menu and one administration system. The company is based in London and was founded by Atif Mahmood.
+
+MyFoodFast is not a food delivery marketplace. Each business that uses it takes orders through a website and app under its own name.
+{| class="wikitable"
+! colspan="1" rowspan="1" |
+! colspan="1" rowspan="1" |
+|-
+| colspan="1" rowspan="1" |'''Type'''
+| colspan="1" rowspan="1" |Private limited company
+|-
+| colspan="1" rowspan="1" |'''Industry'''
+| colspan="1" rowspan="1" |Restaurant software
+|-
+| colspan="1" rowspan="1" |'''Launched'''
+| colspan="1" rowspan="1" |2024 (company history)
+|-
+| colspan="1" rowspan="1" |'''Incorporated'''
+| colspan="1" rowspan="1" |20 January 2025, as MyFoodFast Ltd (Companies House)
+|-
+| colspan="1" rowspan="1" |'''Founder'''
+| colspan="1" rowspan="1" |Atif Mahmood
+|-
+| colspan="1" rowspan="1" |'''Headquarters'''
+| colspan="1" rowspan="1" |London, England
+|-
+| colspan="1" rowspan="1" |'''Area served'''
+| colspan="1" rowspan="1" |United Kingdom
+|-
+| colspan="1" rowspan="1" |'''Products'''
+| colspan="1" rowspan="1" |Online ordering, mobile apps, POS, kitchen display, kiosk, collection display, delivery management, Voice Agent, Back Office
+|-
+| colspan="1" rowspan="1" |'''Predecessor'''
+| colspan="1" rowspan="1" |MyOrderBox
+|-
+| colspan="1" rowspan="1" |'''Website'''
+| colspan="1" rowspan="1" |myfoodfast.com
+|}
+
+== History ==
+Mahmood joined the fried chicken chain Dixy Chicken as finance director in 2005. According to the company, the chain grew from 35 shops to more than 100 in the UK and abroad, and he later sat on the board of Texas Chicken in the UK, where he was responsible for food costs and supply chain. He has supplied chicken shops since 2009 (company history).<ref>{{Cite web |title=Our Story: Built by People Who Ran Takeaways |url=https://myfoodfast.com/about |access-date=2026-12-26 |website=MyFoodFast |language=en}}</ref>
+
+The company’s first ordering system, MyOrderBox, launched in 2016. MyFoodFast followed in 2024 as a complete rebuild, developed with the assistance of artificial intelligence (company history). MyFoodFast Ltd was incorporated on 20 January 2025 (Companies House).<ref>{{Cite web |title=Our Story: Built by People Who Ran Takeaways |url=https://myfoodfast.com/about |access-date=2026-12-26 |website=MyFoodFast |language=en}}</ref>
+
+In 2025 the company opened a community board where customers suggest and vote on product changes. It introduced separate pricing for each product in 2026 (company history).<ref>{{Cite web |title=Our Story: Built by People Who Ran Takeaways |url=https://myfoodfast.com/about |access-date=2026-12-26 |website=MyFoodFast |language=en}}</ref>
+
+Releases during 2026 included a handheld version of the POS for Android phones in November, and automatic grouping of delivery orders and on-demand courier requests in December.<ref>{{Cite web |date=2026-11-27 |title=How orders reach the kitchen: pre-orders arrive when it's time to cook |url=https://help.myfoodfast.com/pos-myfoodfast/how-orders-reach-the-kitchen |access-date=2026-12-26 |website=help.myfoodfast.com |language=en}}</ref>
+
+== Products and features ==
+All MyFoodFast products use the same menu, so a price or item changed in the Back Office updates on the website, app, POS and kiosk. Orders scheduled for later are held and sent to the kitchen when their preparation time arrives, rather than when they are placed (help centre).<ref>{{Cite web |date=2026-11-27 |title=How orders reach the kitchen: pre-orders arrive when it's time to cook |url=https://help.myfoodfast.com/pos-myfoodfast/how-orders-reach-the-kitchen |access-date=2026-12-26 |website=help.myfoodfast.com |language=en}}</ref>
+
+=== Online ordering website ===
+Each business receives an ordering website under its own brand when it signs up (product page).<ref>{{Cite web |title=Online Ordering System for Takeaways and Restaurants |url=https://myfoodfast.com/online-ordering |access-date=2026-12-26 |website=MyFoodFast |language=en}}</ref>
+
+* '''Branding:''' logo, colours, fonts, favicon, homepage video and the business’s own domain name.
+* '''Menu:''' search, dietary labels, allergen information, featured and “New” badges, and the previous price shown beside an offer.
+* '''Ordering:''' a store picker with opening status, collection and delivery, scheduled orders, meal deals with any extra charges shown, suggested additional items and minimum-order prompts.
+* '''Payment:''' cards, Apple Pay, Google Pay and Link.
+* '''Accounts:''' order history, one-tap reordering, loyalty rewards and an optional first-order discount.
+* '''Tracking:''' live order status, driver location and estimated arrival time.
+* '''Capacity limits:''' a maximum number of orders, or of products such as pizzas, in each time slot. Customers are offered the next slot with room (help centre).
+* '''Marketing and compliance:''' links that open a deal and apply its code, cookie consent, analytics tags and consent for offers by text message.
+* '''Table ordering:''' customers can order and pay from a table by scanning a QR code (help centre).
+* '''Catering:''' separate catering sites with their own landing and town pages (product page).
+
+=== Mobile apps ===
+MyFoodFast produces iOS and Android ordering apps published under each business’s own name (product page).<ref>{{Cite web |title=Your Own Takeaway Ordering App for iPhone and Android |url=https://myfoodfast.com/app |access-date=2026-12-26 |website=MyFoodFast |language=en}}</ref>
+
+* Order progress on the iPhone lock screen and Dynamic Island, and in a continuous notification on Android (help centre).
+* A delivery map showing the restaurant, the route, the customer’s address and the driver’s arrival time.
+* Saved addresses and cards, Apple Pay and Google Pay, reordering and a rewards timeline.
+* Push notifications for order updates and promotions, with a separate switch for offers.
+* A menu that shows only the items available for the chosen order type.
+* Links that open directly in the app, and a prompt to rate the app after an order.
+* Support for screen readers and large text.
+
+=== Point of sale ===
+MyFoodFast POS runs on Android, Windows and in a web browser. It handles counter, telephone, collection, delivery and table orders (product page).<ref>{{Cite web |title=Takeaway EPOS and Restaurant POS System |url=https://myfoodfast.com/pos |access-date=2026-12-26 |website=MyFoodFast |language=en}}</ref>
+
+* '''Payments:''' cash, card payments and card refunds on in-store terminals, split payments, bills split by item, and payment links for telephone orders.
+* '''Order handling:''' discounts and coupons, half-and-half pizzas, repeat of a customer’s last order, priority for urgent orders and daily order numbers.
+* '''Availability:''' items can be marked as temporarily unavailable from the POS.
+* '''Customer details:''' caller identification with the customer’s address, history and open order, using a USB device on Android.
+* '''Printing:''' receipt, kitchen, label and allergen-label printing on built-in and network printers.
+* '''Staff and cash control:''' staff PINs, clocking in and out, shifts, and X and Z reports.
+* '''Customer display:''' a second screen facing the customer on supported terminals.
+* '''Windows version:''' updates itself automatically.
+
+The '''MyFoodFast POS Handheld''' runs the same POS on Android phones and handheld devices. Staff can take table and takeaway orders, send them to the kitchen, split bills, add tips and accept contactless payments on the phone (product page).<ref>{{Cite web |title=POS on Your Phone: Handheld POS with Tap to Pay for UK Restaurants |url=https://myfoodfast.com/handheld-pos |access-date=2026-12-26 |website=MyFoodFast |language=en}}</ref>
+
+'''OrderHub''' is a version for businesses that receive online orders but do not take orders at a counter (pricing).<ref>{{Cite web |title=Takeaway POS and Online Ordering Pricing |url=https://myfoodfast.com/pricing |access-date=2026-12-26 |website=MyFoodFast |language=en}}</ref>
+
+=== Kitchen display ===
+The kitchen display replaces printed tickets with screens (product page).<ref>{{Cite web |title=Kitchen Display System (KDS) for Takeaways |url=https://myfoodfast.com/kds |access-date=2026-12-26 |website=MyFoodFast |language=en}}</ref>
+
+* Orders are routed to stations such as pizza, grill or fryer.
+* One or more expo screens bring together the items for each order before it leaves.
+* Staff mark single items or whole orders as finished.
+* Changes to an order appear on screen as they are made, and urgent orders carry a priority badge.
+* Later orders and orders on hold are shown separately, and deliveries leaving together appear side by side.
+* The screen can carry the business’s own logo and reconnects by itself after a network fault.
+
+=== Self-service kiosk ===
+Customers order and pay at the kiosk, for eating in or taking away (product page). It accepts cards. Orders to be paid in cash are held until staff take the payment. The kiosk shows offers, previous prices, “New” badges and any extra charges within deals. It carries the business’s own branding and can be locked so that customers cannot leave the ordering screen.<ref>{{Cite web |title=Self-Order Kiosks for Takeaways: Are They Worth It? |url=https://myfoodfast.com/kiosk |access-date=2026-12-26 |website=MyFoodFast |language=en}}</ref>
+
+=== Collection display ===
+The collection display shows customers and couriers which orders are being prepared and which are ready. It runs on Android TV and other screens and can show the business’s logo (product page).<ref>{{Cite web |title=Order Ready Screen for Takeaways: Collection Display |url=https://myfoodfast.com/collection-display |access-date=2026-12-26 |website=MyFoodFast |language=en}}</ref>
+
+=== Delivery management and Driver App ===
+MyFoodFast supplies tools for businesses that use their own drivers, and can also request couriers (product page).<ref>{{Cite web |title=Order Ready Screen for Takeaways: Collection Display |url=https://myfoodfast.com/collection-display |access-date=2026-12-26 |website=MyFoodFast |language=en}}</ref>
+
+* '''Automatic Dispatch:''' groups orders travelling in the same direction, sets the order of stops and assigns them to a driver.
+* '''Smart Kitchen:''' holds each delivery order so that it is cooked for the driver’s return (help centre).
+* '''Dispatch console:''' shows waiting orders, drivers and routes on a live map, with suggested groupings and a wall-screen mode (help centre).
+* '''Driver App:''' sign-in by text message code, an online and offline switch, delivery alerts, numbered stops, live location and daily earnings.
+* '''On-demand couriers:''' can be requested when a business’s own drivers are busy.
+* '''Delivery Performance report:''' measures on-time rate, waiting time, driving time and orders per trip (help centre).
+* '''Delivery zones:''' set by postcode or area, with separate charges.
+
+=== Voice Agent ===
+The Voice Agent is an automated telephone assistant that uses artificial intelligence to take orders. As of December 2026 the company describes it as a private beta (pricing). It checks the live menu, handles deals, topping changes and scheduled orders, confirms the total and can text the caller a payment link. Calls about allergies, complaints or existing orders, and callers who ask for a person, can be transferred to staff (help centre). Callers are told that the call is recorded.<ref>{{Cite web |title=AI Phone Ordering for Takeaways (Private Beta) |url=https://myfoodfast.com/voice-agent |access-date=2026-12-26 |website=MyFoodFast |language=en}}</ref>
+
+=== Back Office ===
+The Back Office is the web-based administration system for all the products.
+
+==== Menu management ====
+
+* Import of an existing menu, including photographs, sizes and options.
+* Meal deals, build-your-own and half-and-half pizzas, free topping allowances and time-restricted products.
+* Allergen records, bulk editing in Excel and quick removal of unavailable items from every channel.
+* Separate menus and prices for each brand and for delivery apps.
+* Optimise Menu, which checks a menu for improvements and can list the best sellers first (help centre).
+
+==== Marketing and loyalty ====
+
+* Automated push and text message campaigns, including messages to first-time customers and on a customer’s usual ordering day (product page).
+* Text campaigns written by the business and sent to recent customers, with opt-outs applied automatically.
+* Reminders to customers who leave a basket without ordering (help centre).
+* Points, stamp cards and free-item rewards (product page).
+* Promotions, coupon codes, a customer database, consent records and customer feedback scores.
+* Connection to a Google Business Profile, so that its ordering and menu links lead to the business’s own site.
+
+==== Reporting ====
+
+* Sales by product, store and brand, including virtual brands (product page).
+* Forecast Sales, which estimates the following week’s takings by day (help centre).
+* Reports on marketing, suggested items, shifts, labour costs and card payments.
+* A monthly summary for each store, scheduled email reports and a log of changes made by users.
+
+==== Stock control ====
+
+* Recipes, food cost, ingredients and stock levels, which can be reduced automatically as items are sold (product page).
+* Supplier records, purchase orders, stock counts and adjustments.
+* Ordering by franchisees from a franchisor.
+
+==== Staff management ====
+
+* Staff records with roles and permissions.
+* Rotas drafted from the sales forecast, with shift swaps by phone (help centre).
+* Holiday requests and holiday pay calculated from hours worked (help centre).
+* A payroll file for the business’s accountant (help centre).
+
+==== Multiple sites and brands ====
+
+* Head-office control of several stores, with company-wide or store-level menus.
+* Virtual brands that sell from the same kitchen under a different name, menu, prices and website (product page).
+* A call centre for taking telephone orders on behalf of several stores.
+
+==== Setup and support ====
+
+* A setup checklist for new stores and self-service activation of card payments.
+* An assistant, in beta, that answers questions about orders, devices, shifts and payments and can refer the user to a person.
+
+== Integrations ==
+MyFoodFast can receive orders from third-party delivery apps on the same screen as a business’s own orders, and can send menus, opening hours and stock availability to them (product page). It also connects to:<ref>{{Cite web |title=Just Eat, Uber Eats and Deliveroo Integration |url=https://myfoodfast.com/integrations |access-date=2026-12-26 |website=MyFoodFast |language=en}}</ref>
+
+* '''Order and menu services:''' HubRise, Deliverect and UrbanPiper. The HubRise connection exchanges orders, customer details, menus and order status (HubRise).
+* '''Marketing services:''' Omnisend and Mailchimp.
+* '''Communications and analytics:''' Twilio and Google Tag Manager.
+
+== Business model ==
+MyFoodFast charges a monthly subscription for most products, with an ordering website included in its base plans. It adds a 1% fee to online card orders, in addition to payment processing costs, and customers pay a service fee on each order. The mobile app, Voice Agent and automated marketing are charged as a percentage of the orders they bring in, with a one-off setup fee for the app. Subscriptions run month to month without a minimum term (pricing).<ref>{{Cite web |title=Takeaway POS and Online Ordering Pricing |url=https://myfoodfast.com/pricing |access-date=2026-12-26 |website=MyFoodFast |language=en}}</ref>
+
+== See also ==
+
+* Online food ordering
+* Point of sale
+* Kitchen display system
+* Self-service kiosk
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}MyFoodFast Ltd, company number 16196256. Companies House.
+
+MyFoodFast overview. HubRise.
+
+Our story. MyFoodFast.
+
+Pricing. MyFoodFast.
+
+MyFoodFast Help Centre. MyFoodFast.
