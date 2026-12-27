@@ -1,0 +1,104 @@
+{{AfC submission|d|n|u=Sesaminho|ns=118|decliner=Guninvalid|declinets=20261227174938|reject=yes|ts=20261227174842}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Sesaminho|ns=118|decliner=Theroadislong|declinets=20261227170018|small=yes|ts=20261227164702}} <!-- Do not remove this line! -->
+{{AfC submission|d|nn|u=Sesaminho|ns=118|decliner=Lynch44|declinets=20261227163231|small=yes|ts=20261227162328}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>• I used an AI assistant to help format the Wikitext templates, tables, and citations based on verified Mongolian news sources (iKon.mn, Time.mn, UB.Life, iSee.mn) and official league statistics that I provided.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Sesaminho|Sesaminho]] ([[User talk:Sesaminho|talk]]) 16:47, 27 December 2026 (UTC)}}
+
+----
+{{Short description|Mongolian basketball team}}
+{{Draft topics|sports|central-asia}}
+{{AfC topic|org}}
+{{Infobox basketball club
+| clubname      = SG Apes
+| logo          = 
+| color1        = #FFFFFF
+| color2        = #FF5500
+| color3        = #6A0DAD
+| founded       = 2022
+| history       = '''IHC Apes''' (2022–2025)<br>'''SG Apes''' (2025–present)
+
+| league        = [[The League (Mongolia)|The League]]
+| location      = [[Ulaanbaatar]], Mongolia
+| arena         = [https://mbankarena.mn M Bank Arena]
+
+| colours       = Orange and purple<br>{{Color box|#FF5500}} {{Color box|#6A0DAD}} {{Color box|#FFFFFF}}
+| coach         = 
+| championships = 
+| website       = https://sgapes.com
+}}
+
+'''SG Apes''' ({{Langx|mn|Эс Жи Эйпс}}), formerly known as '''IHC Apes''', are a [[Mongolia|Mongolian]] professional [[basketball]] club based in [[Ulaanbaatar]]. The team competes in [[The League (Mongolia)|The League]], the top-tier professional basketball league in Mongolia.<ref>{{cite web |title=SG Apes official website |url=https://sgapes.com |website=SG Apes |access-date=28 December 2026}}</ref><ref>{{cite web |title=SG Apes team profile |url=https://mongolia.basketball |website=Mongolian Basketball Association |access-date=28 December 2026}}</ref>
+
+== History ==
+The club entered Mongolia's top-flight basketball competition, [[The League (Mongolia)|The League]], ahead of the 2022–23 season under the name '''IHC Apes'''.<ref>{{cite web |title=Mongolian Basketball League (2022–2023) |url=https://asia-basket.com |website=Asia-Basket |access-date=28 December 2026}}</ref> In their debut season, the Apes finished fourth in the regular season with an 11–7 record before falling to [[BCH Knights]] in the quarterfinals.<ref>{{cite web |title=Mongolian Basketball League (2022–2023) |url=https://asia-basket.com |website=Asia-Basket |access-date=28 December 2026}}</ref>
+
+During the [[2023–24 The League season|2023–24 season]], the team finished third in the regular season (19–5) and reached the semifinals.<ref>{{cite web |title=Mongolian Basketball League (2023–2024) |url=https://asia-basket.com |website=Asia-Basket |access-date=28 December 2026}}</ref> Ahead of the 2025–26 season, the club rebranded as '''SG Apes'''. In the 2025–26 season, under head coach [[José Neto (basketball)|José Neto]], the team won the Mongolian Cup and finished first in the regular season with an 18–9 record.<ref>{{cite web |title=Mongolian Basketball League (2025–2026) |url=https://asia-basket.com |website=Asia-Basket |access-date=28 December 2026}}</ref>
+
+== Honours ==
+* '''Mongolian Cup'''
+** '''Winners (1):''' 2025–26
+
+== Season-by-season record ==
+{| class="wikitable" style="text-align:center;"
+|-
+! Season !! League !! Finish !! W !! L !! Win% !! Playoffs !! Head coach
+|-
+
+| 2022–23 || [[The League (Mongolia)|The League]] || 4th || 11 || 7 || .611 || Lost Quarterfinals ([[BCH Knights]]) 2–4 || —
+|-
+
+| [[2023–24 The League season|2023–24]] || [[The League (Mongolia)|The League]] || 3rd || 19 || 5 || .792 || Won Quarterfinals (Nalaikh Bison) 4–1<br>Lost Semifinals ([[Tenuun Olziy Metal]]) 3–4 || —
+|-
+
+| 2024–25 || [[The League (Mongolia)|The League]] || 3rd || 16 || 11 || .593 || Won Quarterfinals ([[Erdenet Miners]]) 4–2<br>Lost Semifinals ([[Tenuun Olziy Metal|Bishrelt Metal]]) 2–3 || —
+|-
+
+| 2025–26 || [[The League (Mongolia)|The League]] || 1st || 18 || 9 || .667 || Won Quarterfinals (Zavkhan Brothers) 4–1<br>Lost Semifinals ([[Selenge Bodons]]) 3–4 || [[José Neto (basketball)|José Neto]]
+|}
+
+=== Current roster ===
+{{Basketball roster header |team=SG Apes |bg1=#FF5500 |color1=#FFFFFF |bg2=#6A0DAD |color2=#FFFFFF |wt=no}}
+{{player3 |num=1 |nat=MGL |name=Amartuvshin Tumur |pos=PF |m=2.00}}
+{{player3 |num=2 |nat=USA |nat2=JOR |name=Jalen Harris |link=Jalen Harris |pos=SG |m=1.96 |year=1998 |month=8 |day=14 |note=I}}
+{{player3 |num=5 |nat=MGL |name=Saruul-Erdene Enkhbaatar |pos=SG |m=1.86}}
+{{player3 |num=6 |nat=MGL |name=Ulzii-Orshikh Myagmarsuren |pos=PG |m=1.80}}
+{{player3 |num=7 |nat=MGL |name=Tului Bataa |pos=SF |m=1.90}}
+{{player3 |num=8 |nat=MGL |name=Dulguun Gankhuyag |pos=C |m=2.03}}
+{{player3 |num=10 |nat=MGL |name=Ochirbat Otgonbayar |pos=C |m=1.96}}
+{{player3 |num=12 |nat=MGL |name=Munkhbayar Enkhbaatar |pos=PF |m=1.92}}
+{{player3 |num=13 |nat=USA |name=Braxton Keith Lee Jr. |pos=SG |m=1.95 |note=I}}
+{{player3 |num=23 |nat=MGL |name=Bolortulga Purevjav |pos=C |m=1.98}}
+{{player3 |num=25 |nat=MAS |nat2=NGA |name=Joseph Obasa |pos=C |m=2.08 |note=AI}}
+{{player3 |num=33 |nat=MGL |name=Tenger Batzayaa |pos=SF |m=2.03}}
+{{player3 |num=35 |nat=MGL |name=Munkh-Erdene Munkhbat |pos=PG |m=1.93}}
+{{Basketball roster footer
+
+|head_coach = * {{flagicon|USA}} Garrett Kelly
+|otherlegend= * '''(AI)''' Asian import
+|roster_url = https://mongolia.basketball
+|accessdate = December 28, 2026
+}}
+
+=== Notable players ===
+{{columns-list|colwidth=22em|
+* {{flagicon|USA}} [[Josh Selby]] (2022–2023)
+* {{flagicon|USA}} [[Durrell Summers]] (2022–2023)
+* {{flagicon|USA}} [[Todd O'Brien]] (2022–2023)
+* {{flagicon|USA}} [[Doral Moore]] (2022–2023)
+* {{flagicon|USA}} [[Kyree Walker]] (2023–2024)
+* {{flagicon|USA}} [[Kris Clyburn]] (2024–2025)
+* {{flagicon|SSD}} [[Deng Acuoth]] (2024–2025)
+* {{flagicon|USA}} [[Earnest Ross]] (2024–2025)
+* {{flagicon|IND}} [[Princepal Singh]] (2025–2026)
+* {{flagicon|USA}} [[Thomas Robinson (basketball)|Thomas Robinson]] (2025–2026)
+* {{flagicon|SSD}} [[Peter Jok]] (2025–2026)
+* {{flagicon|CAN}} [[James Karnik]] (2025–2026)
+* {{flagicon|USA}} [[Jalen Harris]] (2025–present)
+}}
+
+== References ==
+{{Reflist}}
+
+[[:Category:Basketball teams in Mongolia]]
+[[:Category:Sport in Ulaanbaatar]]
+[[:Category:Basketball teams established in 2022]]
