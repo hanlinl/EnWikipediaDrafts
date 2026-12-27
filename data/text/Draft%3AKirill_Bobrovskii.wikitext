@@ -1,0 +1,77 @@
+{{AfC submission|d|n|u=~2026-66210-72|ns=118|decliner=S0091|declinets=20261227143917|reject=yes|ts=20261227131150}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=~2026-66210-72|ns=118|decliner=TurquoiseGoose|declinets=20261227121145|reason2=prof|small=yes|ts=20261227114827}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=~2026-66210-72|ns=118|decliner=Gurkubondinn|declinets=20261227084222|small=yes|ts=20261221151711}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>AI was used to translate the entire article into English, with a review of its meaning and content.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-66210-72|~2026-66210-72]] ([[User talk:~2026-66210-72|talk]]) 13:11, 27 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[Special:Contributions/~2026-66210-72|~2026-66210-72]] ([[User talk:~2026-66210-72|talk]]) 15:14, 21 December 2026 (UTC)}}
+
+----
+{{Draft topics|physics}}
+{{AfC topic|blp}}
+
+{{AI-generated|reason=[[Special:Diff/1393465267]]|date=December 2026}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox scientist
+| name              = Kirill Bobrovskii
+| fields            = [[Theoretical physics]], [[cosmology]], [[particle physics]]
+| workplaces        = Independent researcher
+| known_for         = Apparent distance excess factor (k) framework and dark-sector candidate taxonomy
+}}
+
+'''Kirill V. Bobrovskii''' is an independent researcher working in [[theoretical physics]] and [[cosmology]], focusing on non-Euclidean signal propagation and hypothetical [[dark matter]] candidates.
+
+== Research themes ==
+
+=== Apparent distance excess factor ===
+One of the main ideas discussed in Bobrovskii’s manuscripts is a proposed comparison between two different quantities: an apparent optical distance inferred from the travel time of a signal, and a shorter geometric or topological path length that the author assumes could exist in certain theoretical situations. In the author’s description, the ratio between these two quantities can be interpreted as an apparent effective speed, while the local propagation speed is assumed to remain equal to the speed of light. {{citation needed}}
+
+This interpretation is intended to avoid claiming that information or particles locally exceed the speed of light. Instead, it treats the apparent excess distance as an effective coordinate effect associated with a hypothetical shortcut or non-Euclidean propagation geometry. {{citation needed}}
+
+The manuscripts also mention comparisons with historical time-of-flight anomalies, such as the retracted OPERA neutrino timing claim, and with timing measurements in strong gravitational lensing systems. According to Bobrovskii, such comparisons can constrain how large a universal apparent shortcut effect could be in ordinary near-Earth or astrophysical observations. However, these analyses have so far been presented only in Bobrovskii’s own manuscripts and have not been shown to have been independently reviewed, adopted, or discussed by other researchers. {{citation needed}}
+
+=== Provisional dark-sector candidates ===
+In several manuscripts co-authored with Alex Verner, Bobrovskii proposes a provisional taxonomy of hypothetical entities associated with possible dark-sector or topological-structure candidates. The authors explicitly describe these names as their own proposed labels rather than established terminology used in peer-reviewed physics literature. {{citation needed}}
+
+The proposed names mentioned in the manuscripts are:
+
+* '''Liston''' – described by the authors as a hypothetical real scalar candidate.
+* '''Linzon''' – described by the authors as a hypothetical massive Abelian vector mediator.
+* '''Nekion''' – described by the authors as a hypothetical neutral Dirac fermion.
+* '''Domenon''' – described by the authors as a hypothetical topological domain-wall structure.
+
+Each candidate is discussed within the authors’ framework in connection with different observational contexts and possible parameter ranges. The authors state that the classification is intended only as a provisional organizational scheme for their ongoing work. At present, these names are not independent indicators of notability and should not be presented as accepted terms in mainstream physics. {{citation needed}}
+
+=== Experimental and theoretical contexts mentioned by the authors ===
+The manuscripts discuss several observational topics that, according to the authors, could provide constraints on the proposed framework or on the hypothetical candidates. These topics include:
+
+* neutrino time-of-flight measurements, including comparisons with the retracted 2011 OPERA anomaly and later CERN–Gran Sasso constraints;
+* arrival-time delays in strong gravitational lensing, such as measurements involving quadruply imaged quasars;
+* positron annihilation radiation, including the Galactic 511 keV line;
+* anomalous magnetic moment measurements, particularly the muon anomalous magnetic moment;
+* searches for light scalar dark matter candidates;
+* searches for light vector mediators;
+* cosmic-ray antihelium signatures, including discussions involving AMS-02.
+
+The authors describe these contexts as possible areas where their proposed candidates or frameworks could be tested or limited. However, the discussions are currently contained in self-published manuscripts by the researchers themselves. No independent reviews or secondary assessments of these discussions have been identified. {{citation needed}}
+
+== Selected manuscripts ==
+
+This section lists manuscripts reported by the subject or closely associated with the subject. They should be treated as primary sources for the purposes of the article and do not by themselves establish notability.
+
+* Bobrovskii, K. V. (December 20, 2026). ''Apparent Distance Excess Factor: Phenomenological Axiomatics of Nonlinear Space and Its Experimental Constraints''. ArxivOrg.Ru, AX-137749.<ref name="ax137749">{{cite report |last1=Bobrovskii |first1=K. V. |title=Apparent Distance Excess Factor: Phenomenological Axiomatics of Nonlinear Space and Its Experimental Constraints |date=December 20, 2026 |publisher=ArxivOrg.Ru |id=AX-137749 |url=https://ArxivOrg.Ru/AX-137749 <!-- Replace with verified URL or DOI. --> }}</ref>
+
+* Verner, A.; Bobrovskii, K. V. (December 21, 2026). ''Observational Signatures, Effective Field Formulation, and Detection Criteria for Hypothetical Dark-Sector and Topological-Shortcut Particles: Liston, Linzon, Nekion, and Domenon''. ArxivOrg.Ru, AX-137760.<ref name="ax137760">{{cite report |last1=Verner |first1=A. |last2=Bobrovskii |first2=K. V. |title=Observational Signatures, Effective Field Formulation, and Detection Criteria for Hypothetical Dark-Sector and Topological-Shortcut Particles: Liston, Linzon, Nekion, and Domenon |date=December 21, 2026 |publisher=ArxivOrg.Ru |id=AX-137760 |url=https://ArxivOrg.Ru/AX-137760 <!-- Replace with verified URL or DOI. --> }}</ref>
+
+* Verner, A.; Bobrovskii, K. V. (December 23, 2026). ''Liston: Observational Status, Diagnostic Signature, Full Verification over the 2018–2026 Corpus, and Roadmap for Further Research''. Independent Research Group, Theoretical Physics and Cosmology / ArxivOrg.Ru, AX-137781.<ref name="ax137781">{{cite report |last1=Verner |first1=A. |last2=Bobrovskii |first2=K. V. |title=Liston: Observational Status, Diagnostic Signature, Full Verification over the 2018–2026 Corpus, and Roadmap for Further Research |date=December 23, 2026 |publisher=ArxivOrg.Ru |id=AX-137781 |url=https://ArxivOrg.Ru/AX-137781 <!-- Replace with verified URL or DOI. --> }}</ref>
+
+* Bobrovskii, K. V.; Verner, A. (December 27, 2026). ''Vector Mediator Linzon (Z′) and Light Dirac Fermion Nekion (χ): Constraints from 2018–2026 Data, Separated Decay Channels, and Experimental Confirmation Roadmap''. Independent Research Group / ArxivOrg.Ru, AX-137812.<ref name="ax137812">{{cite report |last1=Bobrovskii |first1=K. V. |last2=Verner |first2=A. |title=Vector Mediator Linzon (Z′) and Light Dirac Fermion Nekion (χ): Constraints from 2018–2026 Data, Separated Decay Channels, and Experimental Confirmation Roadmap |date=December 27, 2026 |publisher=ArxivOrg.Ru |id=AX-137812 |url=https://ArxivOrg.Ru/AX-137812 <!-- Replace with verified URL or DOI. --> }}</ref>
+
+== Current status ==
+The research is ongoing as of December 2026. The main issue for inclusion in an encyclopedia is not whether the ideas are correct, but whether the subject has received significant coverage in reliable sources that are independent of the author. At present, no independent peer-reviewed reviews, unrelated research articles, conference critiques, journal assessments, or third-party authoritative discussions of Bobrovskii’s proposed framework have been identified. {{notability|academics|date=December 2026}}
+
+Because of this, the draft should not currently be resubmitted as a finished article based only on self-published manuscripts. If independent sources appear in the future, the article should be rewritten around those independent sources rather than around Bobrovskii’s own descriptions.
+
+== References ==
+{{Reflist}}
