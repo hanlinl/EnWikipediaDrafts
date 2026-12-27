@@ -1,0 +1,60 @@
+{{AfC submission|d|ai|u=Orchidpedia|ns=118|decliner=Sulfurboy|declinets=20261227081922|ts=20261227075322}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Orchidpedia|ns=118|decliner=TurquoiseGoose|declinets=20261227074311|small=yes|ts=20261227071319}} <!-- Do not remove this line! -->
+{{AfC submission|d|prof|u=Orchidpedia|ns=118|decliner=Sulfurboy|declinets=20261226225343|small=yes|ts=20261226204254}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow LLMs to be used to summarize someone's works. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 08:19, 27 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>https://claude.ai/share/d5f92f7f-2f62-4eec-90ad-186b536d0d1e I used to help me summarize Prof. Fernandez's research for the section "Selected Research" because it is quite extensive.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Orchidpedia|Orchidpedia]] ([[User talk:Orchidpedia|talk]]) 07:13, 27 December 2026 (UTC)}}
+
+----
+{{Short description|Spanish mathematician}}
+{{Draft topics|biography|southern-europe}}
+{{AfC topic|blp}}
+
+{{Family name hatnote|Fernández|Pérez|lang=Spanish}}{{Infobox scientist
+| name              = José Luis Fernández Pérez
+| birth_date        = {{birth date and age|1956|7|13|df=y}}
+| birth_place       = [[Santa Cruz de Tenerife]], Spain
+| fields            = [[Mathematical analysis]]
+| workplaces        = [[Autonomous University of Madrid]]
+| thesis_title      = On the coefficients of Bloch functions
+| thesis_year       = 1983
+| doctoral_advisor  = [[Albert Baernstein II]]
+| doctoral_students = Jose Manuel Rodriguez<br />Domingo Pestana<br />Ana Granados<br />Alicia Canton<br />Jose Gonzalez Llorente<br />Maria Victoria Melian<br />Marta Pou Bueno<br />Victor J. Macia<br />Juan José Arriate Sudupe<ref name="mgp">{{MathGenealogy|id=2074}}</ref>
+| awards            = Corresponding member, [[Spanish Royal Academy of Sciences]] (2004)<br />Honorary doctorate, [[University of La Laguna]] (2009)<br />Medal of the [[Royal Spanish Mathematical Society]] (2015)<ref name="rsme-boletin">{{cite web |title=Boletín de la RSME, n.º 454 |url=https://web.rsme.es/wp-content/uploads/2006/06/Boletin454.pdf |publisher=Real Sociedad Matemática Española |date=29 June 2015 |language=es}}</ref>
+| alma_mater        = [[University of Zaragoza]]<br />[[Washington University in St. Louis]]
+}}
+'''José Luis Fernández Pérez''' (born 13 July 1956) is a Spanish mathematician working in [[mathematical analysis]] and complex geometry. He is professor emeritus at the [[Autonomous University of Madrid]], where he was full professor of mathematical analysis from 1988 to 2021. From 1988 to 2020 he was co-editor-in-chief, with Antonio Córdoba, of the ''[[Revista Matemática Iberoamericana]]'', the research journal of the [[Royal Spanish Mathematical Society]] (RSME),<ref name="ems-interview" /> and he was one of the founding directors of the society's ''La Gaceta de la RSME''.<ref name="rsme-boletin" /> He is a corresponding member of the [[Spanish Royal Academy of Sciences]], and in 2015 he was one of the first three recipients of the RSME Medal.<ref name="rsme-boletin" />
+
+== Early life and education ==
+Fernández Pérez was born in [[Santa Cruz de Tenerife]]. He graduated in mathematics from the [[University of Zaragoza]] in June 1978, receiving the Extraordinary Degree Award. In May 1983 he obtained his doctorate in mathematics from [[Washington University in St. Louis]] with the thesis ''On the coefficients of Bloch functions'', supervised by Professor [[Albert Baernstein II|Albert Baernstein]].<ref name="rac">{{cite web |title=Miembro de la Academia - Real Academia de Ciencias Exactas, Físicas y Naturales |url=https://rac.es/sobre-nosotros/miembros/academicos/correspondiente-nacional/76/ |access-date=28 December 2025 |website=rac.es |language=es}}</ref>
+
+== Academic career ==
+He was an assistant lecturer at the [[Complutense University of Madrid]] (1978–1979) and a teaching assistant at Washington University in St. Louis (1979–1983). He was then a researcher at the [[Mittag-Leffler Institute]] in Stockholm (1983), assistant professor at the [[University of Wisconsin–Madison]] (1983–1986), NSF Fellow at the [[Mathematical Sciences Research Institute]] in Berkeley (1986) and assistant professor at the [[University of Maryland, College Park]] (1985–1987).<ref name="rac" />
+
+In 1987 he joined the [[Autonomous University of Madrid]] as an associate professor (''profesor titular''), and in 1988 he became full professor (''catedrático'') of mathematical analysis, a position he held until 2021. Between 2001 and 2010 he worked part-time and became a partner at Analistas Financieros Internacionales. Since 2021 he has been professor emeritus at the same university.<ref name="rac" />
+
+He has been a researcher at the [[Centre de Recerca Matemàtica]] in Barcelona (1987), [[Bar-Ilan University]] in Israel (1987), the Rolf Nevanlinna Institute of the Academy of Finland (1988), the Mittag-Leffler Institute in Sweden (1989), the [[Venezuelan Institute for Scientific Research]] (1990), the Banach Institute in Poland (1992) and [[Pierre and Marie Curie University|Paris VI University]] (1996).<ref name="rac" />
+
+== Editorial and organisational work ==
+In 1988 Antonio Córdoba, the founder of the ''[[Revista Matemática Iberoamericana]]'', invited Fernández to join him as co-editor-in-chief, and the two led the journal together until 2020.<ref name="ems-interview">{{cite journal |last1=Fernández |first1=Isabel |last2=Ortega-Cerdà |first2=Joaquim |title=Interview with Antonio Córdoba Barba and José Luis Fernández, founders of the Revista Matemática Iberoamericana |journal=European Mathematical Society Magazine |issue=130 |year=2023 |pages=17–20 |doi=10.4171/MAG/156 |doi-access=free }}</ref><ref name="rac-cv">{{cite web |title=José Luis Fernández Pérez: curriculum vitae |url=https://rac.es/ficheros/doc/60fbdac5616b0b46.pdf |publisher=Real Academia de Ciencias Exactas, Físicas y Naturales |language=es |access-date=27 December 2026}}</ref> During that period it became a journal of the [[Royal Spanish Mathematical Society]] (RSME) and, around 2012, moved to the publishing house of the [[European Mathematical Society]].<ref name="ems-interview" /> In 2022 the journal dedicated a special issue to Córdoba and Fernández as its founding editors.<ref>{{cite web |title=Special issue of the Revista Matemática Iberoamericana in honor of Antonio Córdoba and José Luis Fernández |url=https://ems.press/updates/2022-12-23-revista-matematica-iberoamericana-special-issue |publisher=EMS Press |date=23 December 2022}}</ref>
+
+Fernández took part in the re-establishment of the RSME, has held several posts in the society, and was one of the founding directors of its journal ''La Gaceta de la RSME''.<ref name="rsme-boletin" /> He chaired the Spanish committee for the World Mathematical Year 2000.<ref name="ull-hc" /> According to the RSME, his international work was decisive in bringing the 2006 [[International Congress of Mathematicians]] to Madrid.<ref name="rsme-boletin" />
+
+== Awards and honours ==
+On 25 February 2004 he was appointed a national corresponding member (''académico correspondiente nacional'') of the [[Spanish Royal Academy of Sciences|Royal Academy of Exact, Physical and Natural Sciences]] of Spain.<ref name="rac" />
+
+On 11 February 2009 the [[University of La Laguna]] awarded him an honorary doctorate.<ref name="ull-hc">{{cite web |title=El matemático José Luis Fernández forma ya parte del claustro de la Universidad de La Laguna |url=https://www.ull.es/portal/noticias/?p=16456 |date=11 February 2009 |website=ULL - Noticias |language=es}}</ref>
+
+In 2015 he was one of the first three recipients of the Medal of the [[Royal Spanish Mathematical Society]], awarded by unanimous decision of its governing board.<ref name="rsme-boletin" /><ref>{{cite web |title=Boletín de la RSME, n.º 454 |url=https://web.rsme.es/wp-content/uploads/2006/06/Boletin454.pdf |publisher=Real Sociedad Matemática Española |date=June 2015 |language=es}}</ref><ref>{{cite web |author=gaprsa |date=13 November 2015 |title=Entregados en Madrid los premios de la Real Sociedad Matemática, entre quienes hay dos egresados de la ULL |url=https://www.ull.es/portal/noticias/2015/entregados-en-madrid-los-premios-de-la-real-sociedad-matematica-entre-quienes-hay-dos-egresados-de-la-ull/ |url-status=dead |archive-url=https://web.archive.org/web/20260106213708/https://www.ull.es/portal/noticias/2015/entregados-en-madrid-los-premios-de-la-real-sociedad-matematica-entre-quienes-hay-dos-egresados-de-la-ull/ |archive-date=6 January 2026 |access-date=28 December 2025 |website=ULL - Noticias |language=es}}</ref>
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{MathGenealogy|id=2074}}
+* [https://www.uam.es/ciencias/facultad/departamentos/matematicas/listado-pdi/josechu-fernandez Staff page] at the Autonomous University of Madrid (in Spanish)
+* [https://rac.es/sobre-nosotros/miembros/academicos/correspondiente-nacional/76/ Member profile] at the Royal Academy of Exact, Physical and Natural Sciences (in Spanish)
+* [https://www.akusmatika.org Akusmatika: Oidores de las matemáticas], Fernández's personal website (in Spanish)
+
+{{Authority control|qid=Q60289288}}
