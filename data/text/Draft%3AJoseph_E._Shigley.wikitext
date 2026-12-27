@@ -1,0 +1,61 @@
+{{AfC submission|d|bio|u=NHamann|ns=118|decliner=TurquoiseGoose|declinets=20261227020549|reason2=v|ts=20261227012316}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Used AI to help draft and format the wikitext</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:NHamann|NHamann]] ([[User talk:NHamann|talk]]) 01:23, 27 December 2026 (UTC)}}
+
+----
+{{Short description|Arguably the most internationally recognized mechanical engineer author (1909–1994)}}
+{{Draft topics|biography|stem}}
+{{AfC topic|bdp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox scientist
+| name              = Joseph E. Shigley
+| birth_name        = Joseph Edward Shigley
+| birth_date        = {{birth date|1909|4|10|df=y}}
+| death_date        = {{death date and age|1994|5|19|1909|4|10|df=y}}
+| death_place       = Gerrish Township, Michigan, U.S.
+| fields            = [[Mechanical engineering]], [[machine design]]
+| workplaces        = [[Clemson University]]<br>[[University of Michigan]]
+| education         = [[Purdue University]]<br>[[University of Michigan]]
+| known_for         = ''Mechanical Engineering Design''<br>''Theory of Machines and Mechanisms''
+}}
+
+'''Joseph Edward Shigley''' (10 April 1909 – 19 May 1994) was an American [[mechanical engineering|mechanical engineer]], educator, and textbook author.<ref name="wikidata">{{cite web |title=Joseph E. Shigley |url=https://www.wikidata.org/wiki/Q10308584 |website=Wikidata}}</ref> He is best known for ''Mechanical Engineering Design'' (later titled ''Shigley's Mechanical Engineering Design''), one of the most widely used undergraduate mechanical engineering textbooks worldwide.<ref name="jubilee">{{cite journal |title=Jubilee Review: The 65 Years of the ASME Machine Design Award (1958–2023) |journal=Journal of Mechanical Design |publisher=ASME |volume=145 |issue=8 |date=2023 |doi=10.1115/1.4062666}}</ref>
+
+== Early life and education ==
+Shigley earned bachelor's degrees in electrical engineering and mechanical engineering from [[Purdue University]], followed by a master's degree in engineering mechanics from the [[University of Michigan]].<ref name="clemson">{{cite web |title=Joseph E. Shigley Papers (Mss-0058) |url=https://public.special.clemson.edu/repositories/2/resources/58 |website=Clemson University Libraries Special Collections}}</ref>
+
+== Academic career ==
+Shigley served on the faculty of [[Clemson College]] (now [[Clemson University]]) from 1936 to 1954, including as professor and head of mechanical design and drawing; his papers are held in the Clemson University Libraries special collections.<ref name="clemson" />
+
+In 1956, he joined the Department of Mechanical Engineering at the [[University of Michigan]], teaching there for 22 years until retiring as professor emeritus in 1978.<ref name="clemson" /> His teaching and publications focused on machine design, kinematics, and mechanical systems.<ref name="openlibrary">{{cite web |title=Joseph Edward Shigley |url=https://openlibrary.org/authors/OL581540A/Joseph_Edward_Shigley |website=Open Library}}</ref>
+
+== Awards and honors ==
+* Fellow, [[American Society of Mechanical Engineers]] (1968)
+* [[ASME Mechanisms and Robotics Award|ASME Mechanisms Committee Award]] (1974)
+* [[Worcester Reed Warner Medal]] (1977)
+* ASME Machine Design Award (1985)<ref name="jubilee" />
+
+== Selected works ==
+* ''Machine Design'' (1956)
+* ''Kinematic Analysis of Mechanisms'' (1959)
+* ''Dynamic Analysis of Machines'' (1961)
+* ''Theory of Machines'' (1961)
+* ''Mechanical Engineering Design'' (first published as ''Machine Design'', evolving into ''Mechanical Engineering Design'' across early editions with coauthors including Larry Mitchell and Charles R. Mischke)<ref name="openlibrary" />
+* ''Simulation of Mechanical Systems: An Introduction'' (1967)
+* ''Theory of Machines and Mechanisms'' (with John J. Uicker Jr. and later Gordon R. Pennock)
+* ''Standard Handbook of Machine Design'' (coeditor-in-chief, with Charles R. Mischke)<ref name="openlibrary" />
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [https://he.wikipedia.org/wiki/%D7%92%27%D7%95%D7%96%D7%A3_%D7%90%D7%93%D7%95%D7%90%D7%A8%D7%93_%D7%A9%D7%99%D7%92%D7%9C%D7%99 Joseph E. Shigley on Hebrew Wikipedia]
+
+[[:Category:1909 births]]
+[[:Category:1994 deaths]]
+[[:Category:American mechanical engineers]]
+[[:Category:Purdue University alumni]]
+[[:Category:University of Michigan faculty]]
+[[:Category:Clemson University faculty]]
+[[:Category:Fellows of the American Society of Mechanical Engineers]]

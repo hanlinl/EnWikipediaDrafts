@@ -1,0 +1,88 @@
+{{AfC submission|d|ai|u=Peterhoneyman|ns=118|decliner=TurquoiseGoose|declinets=20261227020502|ts=20261227012807}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I asked to Claude to review my draft for accuracy and I incorporated some of its suggestions.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Peterhoneyman|Peterhoneyman]] ([[User talk:Peterhoneyman|talk]]) 01:28, 27 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Peterhoneyman|Peterhoneyman]] ([[User talk:Peterhoneyman|talk]]) 01:24, 27 December 2026 (UTC)}}
+
+----
+{{Short description|American cryptographer}}
+{{Draft topics|software|computing|technology}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox scientist
+| name              = Paul Grubbs
+| birth_name        = Paul Allen Grubbs
+| birth_date        =
+| birth_place       =
+| fields            = {{ublist|
+* [[Cryptography]]
+* [[Computer security]]}}
+| workplaces        = {{ublist|
+* [[University of Michigan]]
+* [[New York University]] (postdoctoral researcher)
+* [[Cornell Tech]]}}
+| education        = {{ublist|
+* [[Indiana University Bloomington]]
+* [[Cornell University]] (Ph.D.)}}
+| doctoral_advisor  = [[Thomas Ristenpart]]
+| awards            = {{ublist|
+* NSF CAREER Award (2023)
+* IEEE Symposium on Security and Privacy Distinguished Paper Award (2023)
+* USENIX Security Distinguished Paper Award (2020)
+* NSF Graduate Research Fellowship (2017)}}
+| website           = {{URL|https://web.eecs.umich.edu/~paulgrub/}}
+}}
+
+'''Paul Grubbs''' is a [[cryptographer]] and computer scientist. He is Assistant Professor of Computer Science and Engineering at the [[University of Michigan]]<ref name="umich-eecs">{{cite web |title=Grubbs, Paul |url=https://eecs.engin.umich.edu/people/grubbs-paul/ |publisher=University of Michigan, Department of Electrical Engineering and Computer Science |access-date=2026-09-21}}</ref>
+where his research focuses on [[applied cryptography]] and the security of systems that rely on encryption, including encrypted databases, end-to-end encrypted messaging, and [[zero-knowledge proof]] systems.<ref name="umich-personal">{{cite web |title=Paul Grubbs |url=https://web.eecs.umich.edu/~paulgrub/ |publisher=University of Michigan |access-date=2026-09-21}}</ref>
+
+== Education ==
+Grubbs earned a bachelor's degree in mathematics and computer science from [[Indiana University Bloomington]], where he began undergraduate research under cryptographer Steven Myers.<ref name="getknow">{{cite web |title=Get to know: Paul Grubbs |url=https://cse.engin.umich.edu/stories/get-to-know-paul-grubbs |publisher=University of Michigan, Computer Science and Engineering |access-date=2026-09-21}}</ref>
+After working as a cryptography engineer, he earned a Ph.D. in computer science from [[Cornell University]] in 2020, studying at the [[Cornell Tech]] campus in New York City under the supervision of [[Thomas Ristenpart]].
+His dissertation, ''Breaking and Building Encrypted Databases'',<ref name="dissertation">{{cite web |title=Breaking and Building Encrypted Databases (dissertation) |url=https://dl.acm.org/doi/10.5555/AAI28089155 |publisher=Cornell University, Ithaca, NY |access-date=2026-09-21}}</ref> won the Cornell Department of Computer Science's dissertation award.<ref name="umich-personal" />
+He subsequently completed a postdoctoral fellowship at [[New York University]] from 2020 to 2021, working with Michael Walfish and Joseph Bonneau.<ref name="umich-personal" />
+
+== Career ==
+Before beginning his doctoral studies, Grubbs worked for about two and a half years as a cryptography engineer at Skyhigh Networks (later acquired by [[McAfee]]).<ref name="umich-personal" />
+He joined the University of Michigan as an assistant professor in the fall of 2021.<ref name="getknow" /><ref name="umich-personal" />
+
+== Research ==
+Grubbs' research combines theoretical cryptographic analysis with the study of how cryptographic primitives are deployed—and sometimes misused—in real systems.<ref name="getknow" /> According to Google Scholar, his publications had been cited more than 3,400 times as of September 2026, with an [[h-index]] of 22.<ref name="scholar">{{cite web |title=Paul Grubbs |url=https://scholar.google.com/citations?user=LpknufIAAAAJ&hl=en |publisher=Google Scholar |access-date=2026-09-21}}</ref>
+
+=== Encrypted databases ===
+With David Cash, Jason Perry, and Thomas Ristenpart, Grubbs introduced ''leakage-abuse attacks'' against searchable encryption, showing that an adversary observing which encrypted records a query returns can recover information about the underlying plaintext data (ACM CCS 2015);<ref name="leakage2015">{{cite web |title=Leakage-Abuse Attacks Against Searchable Encryption |url=https://dl.acm.org/doi/10.1145/2810103.2813700 |publisher=Association for Computing Machinery, New York, NY |access-date=2026-09-21}}</ref> it is his most-cited work.<ref name="scholar" />
+He and coauthors extended the approach to order-revealing encryption (IEEE S&P 2017).<ref name="leakage2017">{{cite web |title=Leakage-Abuse Attacks against Order-Revealing Encryption |url=https://www.ieee-security.org/TC/SP2017/papers/433.pdf |publisher=IEEE Symposium on Security and Privacy 2017 |access-date=2026-09-21}}</ref> With Marie-Sarah Lacharité, Brice Minaud, and [[Kenny Paterson]], he subsequently published reconstruction attacks based on query volume ("Pump up the Volume," ACM CCS 2018) and on statistical learning theory ("Learning to Reconstruct", IEEE S&P 2019).<ref name="pumpvolume">{{cite web |title=Pump up the Volume: Practical Database Reconstruction from Volume Leakage on Range Queries |url=https://eprint.iacr.org/2018/965 |publisher=IACR Cryptology ePrint Archive |access-date=2026-09-21}}</ref><ref name="learntoreconstruct">{{cite web |title=Learning to Reconstruct: Statistical Learning Theory and Encrypted Database Attacks |url=https://eprint.iacr.org/2019/011 |publisher=IACR Cryptology ePrint Archive |access-date=2026-09-21}}</ref> He later co-authored "Pancake: Frequency Smoothing for Encrypted Data Stores" (with Anurag Khandelwal and coauthors), a defense against frequency-leakage attacks, which received a Distinguished Paper Award at [[USENIX Security Symposium|USENIX Security 2020]].<ref name="pancake">{{cite web |title=Pancake: Frequency Smoothing for Encrypted Data Stores |url=https://www.usenix.org/conference/usenixsecurity20/presentation/grubbs |publisher=USENIX |access-date=2026-09-21}}</ref><ref name="cornell-news">{{cite web |title=USENIX Best Papers |url=https://www.usenix.org/conferences/best-papers |publisher=USENIX Association |access-date=2026-12-26}}</ref>
+
+=== Committing authenticated encryption ===
+With Jiahui Lu and [[Thomas Ristenpart]], Grubbs introduced ''compactly committing'' [[authenticated encryption]], in which a small part of the ciphertext serves as a commitment to the message. The same paper gave what the authors described as the first formal analysis of message franking, the technique [[Meta Platforms|Facebook]] uses to let recipients report abusive end-to-end encrypted messages (CRYPTO 2017).<ref name="crypto2017">{{cite web |title=Message Franking via Committing Authenticated Encryption |url=https://eprint.iacr.org/2017/664 |publisher=IACR Cryptology ePrint Archive |access-date=2026-12-26}}</ref> With Yevgeniy Dodis, Ristenpart, and Joanne Woodage, he then showed that Facebook's handling of attachments, which were encrypted with a non-committing scheme, allowed a malicious sender to deliver an abusive image that the recipient could not report, an attack nicknamed "invisible salamanders" (CRYPTO 2018).<ref name="crypto2018">{{cite web |title=Fast Message Franking: From Invisible Salamanders to Encryptment |url=https://eprint.iacr.org/2019/016 |publisher=IACR Cryptology ePrint Archive |access-date=2026-12-26}}</ref><ref name="darkreading-edge">{{cite web |title=Vulnerable Invisible Salamanders and You: A Tale of Encryption Weakness |url=https://www.darkreading.com/edge/vulnerable-invisible-salamanders-and-you-a-tale-of-encryption-weakness |publisher=Dark Reading |date=2020-07-23 |access-date=2026-12-26}}</ref><ref name="darkreading">{{cite web |title=On 'Invisible Salamanders' and Insecure Messages |url=https://www.darkreading.com/application-security/on-invisible-salamanders-and-insecure-messages |publisher=Dark Reading |access-date=2026-09-21}}</ref> Facebook patched its servers and paid the researchers a bug bounty.<ref name="crypto2018" /> According to a University of Michigan profile, Google security researchers found related bugs in internal systems, Zoom uses an encryption scheme designed by Grubbs and his coauthors, and Amazon deployed committing authenticated encryption in its AWS Encryption SDK.<ref name="getknow" />
+
+=== Zero-knowledge proofs and network middleboxes ===
+Grubbs has also studied the security of [[zero-knowledge proof]] systems used in applications such as cryptocurrencies. With Quang Dao, Jim Miller, and Opal Wright, he co-authored "Weak Fiat–Shamir Attacks on Modern Proof Systems", which identified security risks in the [[Fiat–Shamir heuristic|Fiat–Shamir]] transformations used by several deployed zero-knowledge proof systems and received a Distinguished Paper Award at [[IEEE Symposium on Security and Privacy|IEEE S&P 2023]].<ref name="ieeesp2023award">{{cite web |title=Distinguished Paper Awards |url=https://sp2023.ieee-security.org/program-awards.html |publisher=IEEE Symposium on Security and Privacy 2023 |access-date=2026-09-21}}</ref><ref name="umich-ieeeaward">{{cite web |title=Paul Grubbs and coauthors win IEEE S&P Distinguished Paper Award for research on security risks in modern zero-knowledge proof systems |url=https://cse.engin.umich.edu/stories/paul-grubbs-and-coauthors-win-ieee-sp-distinguished-paper-award-for-research-on-security-risks-in-modern-zero-knowledge-proof-systems/ |publisher=University of Michigan, Computer Science and Engineering |access-date=2026-09-21}}</ref> Separately, he has proposed cryptographic techniques—including "Zero-Knowledge Middleboxes" and its successor "Zombie: Middleboxes that Don't Snoop" (with Collin Zhang and coauthors)—that let network operators enforce policies on encrypted traffic without decrypting or inspecting user content.<ref name="zkmiddleboxes">{{cite web |title=Zero-Knowledge Middleboxes |url=https://www.usenix.org/system/files/sec22fall_grubbs.pdf |publisher=USENIX Security 2022 |access-date=2026-09-21}}</ref><ref name="zombie">{{cite web |title=Zombie: Middleboxes that Don't Snoop |url=https://www.usenix.org/conference/nsdi24/presentation/zhang-collin |publisher=USENIX NSDI 2024 |access-date=2026-09-21}}</ref>
+
+== Awards and honors ==
+* [[National Science Foundation|NSF]] Graduate Research Fellowship (2017)<ref name="umich-personal" />
+* USENIX Security Distinguished Paper Award (2020), for "Pancake: Frequency Smoothing for Encrypted Data Stores"<ref name="cornell-news" />
+* Cornell University Department of Computer Science Dissertation Award<ref name="umich-personal" />
+* Meta Privacy-Enhancing Technologies award (2022), for research on interoperability in end-to-end encrypted messaging<ref name="meta-award">{{cite web |title=Paul Grubbs earns Meta award to study interoperability in end-to-end encrypted messaging |url=https://cse.engin.umich.edu/stories/paul-grubbs-earns-meta-award-to-study-interoperability-in-end-to-end-encrypted-messaging |publisher=University of Michigan, Computer Science and Engineering |access-date=2026-09-21}}</ref>
+* IEEE S&P Distinguished Paper Award (2023), for "Weak Fiat–Shamir Attacks on Modern Proof Systems"<ref name="ieeesp2023award" />
+* [[National Science Foundation|NSF]] CAREER Award (2023)<ref name="career">{{cite web |title=Paul Grubbs earns NSF CAREER Award to build more secure, private networks |url=https://cse.engin.umich.edu/stories/paul-grubbs-earns-nsf-career-award-to-build-more-secure-private-networks |publisher=University of Michigan, Computer Science and Engineering |access-date=2026-09-21}}</ref>
+
+== Selected publications ==
+* D. Cash, P. Grubbs, J. Perry, T. Ristenpart, "Leakage-Abuse Attacks Against Searchable Encryption", ''ACM CCS'' 2015.<ref name="leakage2015" />
+* P. Grubbs, K. Sekniqi, V. Bindschaedler, M. Naveed, T. Ristenpart, "Leakage-Abuse Attacks against Order-Revealing Encryption", ''IEEE S&P'' 2017.<ref name="leakage2017" />
+* P. Grubbs, J. Lu, T. Ristenpart, "Message Franking via Committing Authenticated Encryption", ''CRYPTO'' 2017.<ref name="crypto2017" />
+* Y. Dodis, P. Grubbs, T. Ristenpart, J. Woodage, "Fast Message Franking: From Invisible Salamanders to Encryptment", ''CRYPTO'' 2018.<ref name="crypto2018" />
+* P. Grubbs, M.-S. Lacharité, B. Minaud, K. G. Paterson, "Pump up the Volume: Practical Database Reconstruction from Volume Leakage on Range Queries", ''ACM CCS'' 2018.<ref name="pumpvolume" />
+* P. Grubbs, M.-S. Lacharité, B. Minaud, K. G. Paterson, "Learning to Reconstruct: Statistical Learning Theory and Encrypted Database Attacks", ''IEEE S&P'' 2019.<ref name="learntoreconstruct" />
+* P. Grubbs, A. Khandelwal, M.-S. Lacharité, L. Brown, L. Li, R. Agarwal, T. Ristenpart, "Pancake: Frequency Smoothing for Encrypted Data Stores", ''USENIX Security'' 2020.<ref name="pancake" />
+* P. Grubbs, A. Arun, Y. Zhang, J. Bonneau, M. Walfish, "Zero-Knowledge Middleboxes", ''USENIX Security'' 2022.<ref name="zkmiddleboxes" />
+* Q. Dao, J. Miller, O. Wright, P. Grubbs, "Weak Fiat–Shamir Attacks on Modern Proof Systems", ''IEEE S&P'' 2023.<ref name="ieeesp2023award" />
+* C. Zhang, Z. DeStefano, A. Arun, J. Bonneau, P. Grubbs, M. Walfish, "Zombie: Middleboxes that Don't Snoop", ''USENIX NSDI'' 2024.<ref name="zombie" />
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://web.eecs.umich.edu/~paulgrub/}}
+* [https://scholar.google.com/citations?user=LpknufIAAAAJ&hl=en Paul Grubbs] on [[Google Scholar]]

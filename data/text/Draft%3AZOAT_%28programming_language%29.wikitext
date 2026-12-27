@@ -1,0 +1,46 @@
+{{AfC submission|d|n|u=Enogrob|ns=118|decliner=TurquoiseGoose|declinets=20261227035915|reject=yes|ts=20261227035834}} <!-- Do not remove this line! -->
+{{AfC submission|d|ai|u=Enogrob|ns=118|decliner=TurquoiseGoose|declinets=20261227033810|reason2=nn|small=yes|ts=20261227031921}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help draft and organize the article using the public ZOAT GitHub repository and its documentation. It assisted with neutral wording, section structure, and Wikipedia formatting. I am the creator of ZOAT and disclose this connection. The draft currently relies on primary project sources.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Enogrob|Enogrob]] ([[User talk:Enogrob|talk]]) 03:19, 27 December 2026 (UTC)}}
+
+----
+{{Short description|Experimental intent-oriented notation}}
+{{Draft topics|computing|technology}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+ZOAT
+
+ZOAT is an experimental language for specifying ‘intent’ and related aspects (inquiry, knowledge and fulfilment) to interact with large language models (LLMs) to support Intent-Oriented Programming. No Ruby environment is required to interpret ZOAT.
+
+Background
+
+ZOAT was developed by Roberto Nogueira at Zoatworks. It investigates using Ruby’s language constructs to express ‘intent’ when working with AI to assist with tasks.
+
+Language
+
+ZOAT specifies three components:
+
+Core IOP – for specifying intent, query, knowledge and adequacy and providing justifications.
+
+AI domain – specifying entities (for example, AI agents and competences) and information (for example, information sources and retrieval enhanced generation).
+
+Host realisation – specifying what can and cannot be done to fulfill requests.
+
+HOLOFLUX
+
+Optional advice is also provided on how to perform relational queries and assess changes in knowledge (HOLOFLUX).
+
+Limitations
+
+As an experimental facility, ZOAT requires that appropriate tools, environments and storage are provided by the host system. Correctness and re-producibility are not assured purely from using ZOAT.
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [https://github.com/enogrob/project-zoat ZOAT project repository]
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

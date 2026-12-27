@@ -1,0 +1,150 @@
+{{AfC submission|d|ai|u=CelticGreekMusic|ns=118|decliner=Sulfurboy|declinets=20261227003229|ts=20261227002952}} <!-- Do not remove this line! -->
+{{AfC submission|d|reason|The LLM translation review needs to be completed before we can review this ourselves.|u=CelticGreekMusic|ns=118|decliner=Sulfurboy|declinets=20261226233606|small=yes|ts=20261226232740}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Procedural decline. We do not allow AI usage such as you disclosed and is present in this draft. Please see [[WP:NOLLM]]. This is also clearly not a direct translation of the page attributed. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 00:32, 27 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I provided the biographical information and used ChatGPT to assist with Greek-to-English translation, English wording, reference organization and Wikipedia formatting. I personally reviewed the translation and the information presented.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:CelticGreekMusic|CelticGreekMusic]] ([[User talk:CelticGreekMusic|talk]]) 00:29, 27 December 2026 (UTC)}}
+
+----
+{{Short description|Greek composer, film director, and journalist}}
+{{Draft topics|biography|media}}
+{{AfC topic|blp}}
+
+<!-- Selected translation of [[:el:Δημήτρης Κατής]], revision 11801575, by Greek Wikipedia contributors. https://el.wikipedia.org/w/index.php?oldid=11801575 • CC BY-SA 4.0. Abridged, reorganized, and checked against additional sources. -->
+
+{{Infobox person
+| name = Demetrios Katis
+| native_name = Δημήτρης Κατής
+| native_name_lang = el
+| image = Demetrios Katis' speech after receiving award - November 2008.png
+| caption = Katis at the Hollywood Music Awards, 2008
+| occupation = {{flatlist|
+* Composer
+* Guitarist
+* Lyricist
+* Journalist
+* Film director
+* Screenwriter
+* Producer
+}}
+| known_for = {{plainlist|
+* Exoristoi
+* Epic orchestral and symphonic music
+* ''Broken Circle''
+* ''HELICON''
+* Muses Film Awards
+}}
+| organization = Muses Film Awards – Levadia International Film Festival
+| title = Founder, President and Artistic Director<ref name="muses">{{cite news |url=https://www.ertnews.gr/eidiseis/to-muses-film-awards-epistrefei-sti-livadeia-apo-tis-7-eos-tis-10-maiou/ |title=Το Muses Film Awards επιστρέφει στη Λιβαδεία από τις 7 έως τις 10 Μαΐου |work=ERT News |language=el}}</ref>
+| boards = Athanasios V. Botsis Foundation for the Promotion of Journalism<ref name="botsis">{{cite web |url=https://idrymabotsi.gr/en/διοίκηση/ |title=Administration |website=Athanasios V. Botsis Foundation for the Promotion of Journalism}}</ref>
+}}
+
+'''Demetrios Katis''' ({{langx|el|Δημήτρης Κατής}}) is a Greek composer, guitarist, journalist and film director.<ref name="y60">{{cite web |url=https://www.ertecho.gr/mousika-synola/orxistra-sygxronis-mousikis-ert/ondemand/414466/mousika-synola-tis-ert-dimitris-katis/ |title=Μουσικά Σύνολα της ΕΡΤ – Δημήτρης Κατής! |website=ERT Echo |date=2023-06-29 |language=el}}</ref><ref name="sir">{{cite web |url=https://siriosfm.gr/livadeia-premiera-tis-tainias-broken-circle-me-vravefsi-tou-voiotou-skinotheti-dimitri-kati/ |title=Λιβαδειά: πρεμιέρα της ταινίας “Broken Circle” με βράβευση του Βοιωτού σκηνοθέτη Δημήτρη Κατή |website=Sirios FM |language=el}}</ref>
+
+He founded the Greek heavy metal band Exoristoi (Εξόριστοι) and played guitar in the group.<ref name="q26">{{cite web |url=https://www.rockmachine.gr/2023/01/blog-post.html |title=ΔΗΜΗΤΡΗΣ ΚΑΤΗΣ-ΕΞΟΡΙΣΤΟΙ: Ο ΠΡΩΤΟΣ ΔΙΣΚΟΣ, Η ΣΥΝΕΝΤΕΥΞΗ |website=Rockmachine.gr |language=el}}</ref><ref name="z33">{{cite web |url=https://www.southernrock.gr/index.php/articles/heavy-and-south-flashback/9898-1990-review |title=ΕΞΟΡΙΣΤΟΙ - "Εξόριστοι" (1989) |website=SouthernRock.gr |author=Ηλίας Κωστόπουλος |language=el}}</ref>
+
+He directed the feature film ''Broken Circle'' and founded the Muses Film Awards – Levadia International Film Festival.<ref name="film">{{cite web |url=https://www.protothema.gr/culture/cinema/article/1270147/broken-circle-i-tainia-megalou-mikous-tou-dimitri-kati/ |title=«Broken circle»: Η ταινία μεγάλου μήκους του Δημήτρη Κατή |website=Proto Thema |date=2022-07-31 |language=el}}</ref><ref name="tv">{{cite web |url=https://tvstar.gr/2024/06/14/pio-konta-sto-1o-diethnes-festival-kinimatografou-sti-livadeia-video/ |title=Πιο κοντά στο 1ο Διεθνές Φεστιβάλ Κινηματογράφου στη Λιβαδειά |website=Star Central Greece |date=2024-06-14 |language=el}}</ref><ref name="muses"/>
+
+== Music ==
+
+=== Early recordings and Exoristoi ===
+
+Before forming Exoristoi, Katis released ''Dorieis – Epistrofi sti Gi'' (Δωριείς – Επιστροφή στη Γη), a largely instrumental recording that combined symphonic music and rock.<ref name="z21">{{cite web |url=https://www.reader.gr/pop-culture/moysiki/o-synthetis-dimitris-katis-pote-den-stamatise-na-niothei-exoristos/662461 |title=O συνθέτης Δημήτρης Κατής ποτέ δεν σταμάτησε να νιώθει Εξόριστος |website=Reader.gr |author=Γιάννης Δημητρέλλος |date=2026-10-05 |language=el}}</ref><ref name="q23">{{cite web |url=https://www.greekdiscography.gr/SingerByRecords.htm?Singer=%CE%A4%CE%A3%CE%91%CE%93%CE%9A%CE%91%CE%A3+%CE%A7%CE%A1%CE%97%CE%A3%CE%A4%CE%9F%CE%A3 |title=Ελληνική Δισκογραφία |website=Greek Discography |language=el}}</ref>
+
+Katis formed Exoristoi in [[Vrilissia]] in 1989.<ref name="hf">{{cite magazine |author=Κώστας Κουσιουρής |title=Exoristoi |magazine=Hellenic Forces |issue=6 |date=December 2011 |pages=28–30 |language=el}}</ref><ref name="z34">{{cite web |url=https://avalonofthearts.gr/%CE%BF%CE%B9-%CE%B5%CE%BE%CF%8C%CF%81%CE%B9%CF%83%CF%84%CE%BF%CE%B9-%CF%84%CE%BF%CF%85-%CE%B4%CE%B7%CE%BC%CE%AE%CF%84%CF%81%CE%B7-%CE%BA%CE%B1%CF%84%CE%AE-%CE%B3%CE%B9%CE%BF%CF%81%CF%84/ |title=Οι «Εξόριστοι» του Δημήτρη Κατή γιορτάζουν τα 30χρονα τους στο «Κύτταρο» |website=Avalon of the Arts |language=el}}</ref>
+
+The band sang in Greek. Its lyrics drew on Greek history and mythology as well as medieval history.<ref name="proto">{{cite web |url=https://www.protothema.gr/culture/music/article/729535/i-kallitehniki-poreia-tou-suntheti-dimitri-kati-kai-oi-vraveuseis-sto-exoteriko-/ |title=Η καλλιτεχνική πορεία του συνθέτη Δημήτρη Κατή και οι βραβεύσεις στο εξωτερικό |website=Proto Thema |date=2017-11-08 |language=el}}</ref><ref name="z34"/>
+
+Its self-titled debut album, released in 1989, included "Kano mia efchi" (Κάνω μια ευχή), "Doxa kai timi" (Δόξα και τιμή) and "Synora pantou" (Σύνορα παντού).<ref name="z33"/> ''Proto Thema'' reported that the album went platinum in Greece.<ref name="proto"/><ref name="z22">{{cite web |url=https://www.protothema.gr/culture/music/article/679630/o-diethnous-fimis-poluvraveumenos-ellinas-sunthetis-dimitris-katisgiortase-ta-30-hronia-mousikis-tou-poreias/ |title=Ο βραβευμένος συνθέτης, Δημήτρης Κατής, γιόρτασε τα 30 χρόνια μουσικής του πορείας |website=Proto Thema |language=el}}</ref>
+
+=== Symphonic and orchestral music ===
+
+For ''Pyrini Poreia'' (Πύρινη Πορεία), Katis set poetry by his father, Kostas Katis, to music.<ref name="y41">{{cite web |url=https://www.livanis.gr/wc-author/katis-kostas-k/ |title=Κατής Κώστας Κ. |website=Livanis |language=el}}</ref><ref name="z21"/> The work was included in a Greek school library program in 2001.<ref name="y60"/>
+
+His other works include the symphonic rock opera ''300 Spartans''.<ref name="proto"/>
+
+{| class="wikitable"
+|+ Selected orchestral recordings
+! Year
+! Composition
+! Orchestra
+! Conductor
+! References
+|-
+| 2007
+| ''Arrogance and Fear''<br />''Masterworks of the New Era, Vol. 10''
+| Kyiv, Ukraine
+| Robert Ian Winstin
+|<ref name="y60"/><ref name="founder">{{cite web |url=https://www.livadia-international-film-festival.com/the-team/founder |title=The Founder – Demetrios Katis |website=Muses Film Awards – Levadia International Film Festival}}</ref>
+|-
+| 2023
+| ''Epic Harmonies'' (Επικές Αρμονίες)
+| ERT Contemporary Music Orchestra
+| Giorgos Aravidis
+| <ref name="y60"/>
+|}
+
+== Journalism and broadcasting ==
+
+Katis worked as a journalist.<ref name="y60"/> His broadcasting career included work at the municipal radio station Athens 9.84.<ref name="y80">{{cite web |url=https://tvxs.gr/news/media/perikopes-dapanon-kai-prosopikoy-ston-athina-984/ |title=Περικοπές δαπανών και προσωπικού στον «Αθήνα 9,84» |website=TVXS |date=2011-03-02 |language=el}}</ref>
+
+In the early 1990s, Katis presented ''Metal Mania'', a program about rock and heavy metal on the Greek public broadcaster [[Hellenic Broadcasting Corporation|ERT]].<ref name="z21"/> He also presented ''Star Club''.<ref name="proto"/>
+
+=== Professional affiliations ===
+
+* Athanasios V. Botsis Foundation for the Promotion of Journalism – Advisor, Board of Directors.<ref name="botsis"/>
+
+== Film and festivals ==
+
+In 2022, Katis produced and directed ''Broken Circle'', a feature film that draws on the myth of [[Electra]].<ref name="film"/><ref name="sir"/><ref name="q11">{{cite web |url=https://www.athinorama.gr/cinema/cinema-reviews/3015180/broken-circle/ |title=Broken Circle - Κριτική |website=Athinorama.gr |language=el}}</ref>
+
+In 2024, Katis was named to the jury of the Tony Curtis International Film Festival in Hungary.<ref name="bud">{{cite web |url=https://www.budapestreporter.com/back-to-the-roots-with-tony-curtis-the-jury-is-out-for-the-tony-curtis-international-film-festival/ |title=Back to the Roots with Tony Curtis – The Jury is Out for the Tony Curtis International Film Festival |website=Budapest Reporter |date=2024-05-04}}</ref>
+
+In June of that year, he announced the establishment of the Levadia International Film Festival at an event in [[Livadeia]].<ref name="tv"/> He served as president of the inaugural festival in April 2025.<ref name="muses"/><ref name="h34">{{cite web |url=https://permissos.gr/2025/04/04/ekdiloseis/permissosgmail-com/%CF%84%CE%BF-1%CE%BF-%CE%B4%CE%B9%CE%B5%CE%B8%CE%BD%CE%AD%CF%82-%CF%86%CE%B5%CF%83%CF%84%CE%B9%CE%B2%CE%AC%CE%BB-%CE%BA%CE%B9%CE%BD%CE%B7%CE%BC%CE%B1%CF%84%CE%BF%CE%B3%CF%81%CE%AC%CF%86%CE%BF%CF%85/ |title=Το 1ο Διεθνές Φεστιβάλ Κινηματογράφου στη Λιβαδειά είναι γεγονός |website=Permissos |date=2025-04-04 |language=el}}</ref>
+
+=== Filmography ===
+
+{| class="wikitable"
+! Year
+! Film
+! Credits
+! References
+|-
+| 2022
+| ''Broken Circle''
+| Director, producer
+| <ref name="film"/><ref name="sir"/><ref name="q11"/>
+|-
+| 2026
+| ''HELICON''
+| Writer, director, producer, composer and editor<br />AI-assisted science fiction feature film
+| <ref name="Newsit2026">{{cite news |author=Κώστας Παπαδόπουλος |title=HELICON: Ο Δημήτρης Κατής ολοκλήρωσε μία από τις πρώτες AI ταινίες μεγάλου μήκους παγκοσμίως |url=https://www.newsit.gr/politismos/helicon-o-dimitris-katis-oloklirose-mia-apo-tis-protes-ai-tainies-megalou-mikous-pagkosmios/4743267/ |work=Newsit |date=2026-08-03 |language=el}}</ref><ref name="HNA2026">{{cite news |title=HELICON {{!}} An Epic AI-Assisted Sci-Fi Revelation in the Hellenistic World |url=https://hellenicnews.com/2026/08/04/helicon-an-epic-ai-assisted-sci-fi-revelation-unfolds-in-the-hellenistic-world/ |work=Hellenic News of America |date=2026-08-04}}</ref><ref name="founder"/>
+|}
+
+== Awards ==
+
+Katis received the award for best classical composer at the 2007 Los Angeles Music Awards.<ref name="y60"/>
+
+In 2008, he received the Hollywood Music Award for classical and orchestral music and the Hollywood F.A.M.E. award for international composer.<ref name="proto"/> The [[American Hellenic Educational Progressive Association]] presented him with its Award of Hellenism in 2008. The Euro-American Women's Council honored him with an Artemis Award in 2009.<ref name="proto"/>
+
+At the 2008 Billboard World Song Contest, Katis placed second in the Electronica/Soundtrack category.<ref name="z14">{{cite web |url=https://broadcast.branson.com/2008/03/03/the-15th-annual-billboard-world-song-contest-has-announced-tomorrow%E2%80%99s-hit-makers/ |title=The 15th Annual Billboard World Song Contest Has Announced Tomorrow’s Hit Makers |website=Broadcast Branson |date=2008-03-03}}</ref> In 2011, he won first prize in the Electronica category.<ref name="epikaira">{{cite magazine |last=Λουκάς |first=Βασίλης |title=Κορυφαίος στις ΗΠΑ |magazine=Επίκαιρα |date=2011-12-29 |page=124 |language=el}}</ref><ref name="y60"/>
+
+== Selected discography ==
+
+=== With Exoristoi ===
+
+* ''Exoristoi'' (Εξόριστοι, 1989)<ref name="z33"/><ref name="z22"/>
+* ''Dekaennia'' (Δεκαεννιά, 1991)<ref name="z33"/>
+* ''O Lytrotis'' (Ο Λυτρωτής, 1993)<ref name="z33"/><ref name="hf"/>
+* ''Live sti Servia'' (Live στη Σερβία, 1995)<ref name="z33"/>
+* ''I Genia ton Ariston'' (Η Γενιά των Αρίστων, 1998)<ref name="z33"/>
+
+=== Solo recordings ===
+
+* ''Dorieis – Epistrofi sti Gi'' (Δωριείς – Επιστροφή στη Γη, 1987)<ref name="q23"/><ref name="hf"/>
+* ''Pyrini Poreia'' (Πύρινη Πορεία, 2000)<ref name="hf"/><ref name="y41"/>
+* ''Epic Drama'' (2002)<ref name="hf"/>
+* ''Real Epic'' (2003)<ref name="z22"/>
+
+== References ==
+{{reflist}}
