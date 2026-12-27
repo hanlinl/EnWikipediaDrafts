@@ -1,0 +1,49 @@
+{{Short description|Iranian mathematician}}
+{{Draft topics|biography|west-asia}}
+{{AfC topic|blp}}
+{{AfC submission|||ts=20261227123919|u=Artpnh|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>i used the ai to help me with the translation and grmaer becasue english is not my first language</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Artpnh|Artpnh]] ([[User talk:Artpnh|talk]]) 12:39, 27 December 2026 (UTC)}}
+{{AfC submission|d|ai|u=Artpnh|ns=118|decliner=TurquoiseGoose|declinets=20261227112712|ts=20261227112558}} <!-- Do not remove this line! -->
+{{Infobox scientist
+| name = Arman Aashtab
+| native_name = آرمان آشتاب
+| native_name_lang = fa
+| birth_date = 28 June 1991
+| birth_place = Shahroud, Semnan province, Iran
+| education = Kharazmi University (BSc, October 2009–October 2013); Sharif University of Technology (MSc, October 2013–October 2015; PhD, October 2015–October 2022)
+| occupation = Mathematician, university instructor, software entrepreneur
+| workplaces = Sharif University of Technology
+| fields = Graph theory, combinatorics
+| known_for = Graph energy, graph indices, and vertex partitioning of graphs
+| awards = Silver medal, 36th Iranian Student Mathematics Competition<br />
+Gold medal, 37th Iranian Student Mathematics Competition<br />
+Bronze medal and seventh place, 14th International Scientific Olympiad in Mathematics
+}}
+'''Arman Aashtab''' ([[Persian]]: آرمان آشتاب, pronounced {{IPA|[ɒːɾˈmɒːn ɒːʃˈtɒːb]}} 28 June 1991) is an iranian [[mathematician]] and a Instructor of mathematics at [[Sharif University of Technology]]<ref>{{cite web
+|title=Arman Aashtab
+|url=https://www.researchgate.net/profile/Arman-Aashtab
+|publisher=ResearchGate
+}}</ref>. His research focuses on [[Graph energy]], graph indices, and vertex partitioning of graphs.
+
+Born and raised in [[Shahroud]], Iran, Aashtab earned a [[bachelor's degree]] in pure mathematics from [[Kharazmi University]] in 2013. He then earned a [[master's degree]] in pure mathematics from [[Sharif University of Technology]] in 2015 and a [[Doctor of Philosophy|PhD]] in algebra from the same university in 2022.
+
+While studying at [[Kharazmi University]], Aashtab received a silver medal in the 36th Iranian Student Mathematics Competition and a gold medal in the 37th competition.<ref name="IMS">{{cite web
+|title=List of medal winners in the Iranian Student Mathematics Competition
+|url=https://fa.ims.ir/%d9%84%db%8c%d8%b3%d8%aa-%d9%85%d8%af%d8%a7%d9%84%e2%80%8c%d8%a2%d9%88%d8%b1%d8%a7%d9%86-%d9%85%d8%b3%d8%a7%d8%a8%d9%82%d9%87-%d8%b1%db%8c%d8%a7%d8%b6%db%8c-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c/
+|publisher=Iranian Mathematical Society
+|language=fa
+}}</ref> In 2013, he won a bronze medal and placed seventh in the 14th International Scientific Olympiad in Mathematics in Isfahan.<ref name="YJC">{{cite web
+|title=Announcement of the winners of the International Mathematics Olympiad in Isfahan
+|url=https://www.yjc.ir/fa/news/4512379/
+|publisher=Young Journalists Club
+|language=fa
+}}</ref> During his studies at [[Sharif University of Technology]], he presented papers at conferences on algebraic and geometric structures in 2015 and graph theory and algebraic combinatorics in 2016.<ref name="Chenar">{{cite web
+|title=Arman Aashtab
+|url=https://chenarkhayyam.com/team/arman-aashtab/
+|publisher=Chenar Khayyam
+|language=fa
+}}</ref>
+== Career ==
+In 2011–2012, Aashtab founded Chenar Khayyam, initially bringing together a group of students to work on software and technology projects.<ref name="Chenar" />The company later expanded its research activities to include artificial intelligence and machine learning.<ref name="Chenar" />
+== References ==
+{{reflist}}
