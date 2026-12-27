@@ -1,0 +1,172 @@
+{{AfC submission|d|ai|u=Naturephoto-butch|ns=118|decliner=Theroadislong|declinets=20261226201645|ts=20261226195534}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: The original article was written by a colleague at the Helping Africa Foundation. I personally revised the document, using ChatGPT for editorial guidance and suggestions. ChatGPT's principal role in preparing the final draft was to identify and assess published sources, organise references and inline citations, and convert the Word document into Wikipedia formatting. I also personally reviewed the references. The full conversation contains confidential organisational discussions and unrelated personal information, so I have not included the transcript. <!--Comment automatically added by the Submission Wizard--> [[User:Naturephoto-butch|Naturephoto-butch]] ([[User talk:Naturephoto-butch|talk]]) 19:55, 26 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:Naturephoto-butch|Naturephoto-butch]] ([[User talk:Naturephoto-butch|talk]]) 19:41, 26 December 2026 (UTC)}}
+
+----
+{{Short description|Technology-enabled education in Africa}}
+{{Draft topics|western-africa}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox
+| above = Yamoransa Model of Sustainable Development
+| label1 = Abbreviation
+| data1 = YM
+| label2 = Type
+| data2 = Technology-enabled education and community development programme
+| label3 = First lab dedicated
+| data3 = 13 August 2016, Yamoransa, Cape Coast, Ghana
+| label4 = Principal funder
+| data4 = Helping Africa Foundation
+| label5 = Project management
+| data5 = IMPLEMENTERS
+| label6 = Technology partner
+| data6 = TECHAiDE (ASANKA platform)
+| label7 = Countries served
+| data7 = Ghana, The Gambia, Liberia
+| label8 = Founder
+| data8 = Deborah Rose
+| label9 = Website
+| data9 = {{URL|https://yamoransamodel.org/}}
+}}
+
+'''The Yamoransa Model''' ('''YM'''), formally the '''Yamoransa Model of Sustainable Development''', is a collaboration between the Helping Africa Foundation (HAF), the Ghanaian non-profit organisation IMPLEMENTERS, and the technology company TECHAiDE. The initiative supports under-resourced communities in Africa to build and manage solar-powered [[Information and communications technology|ICT]] and [[STEAM education|STEAM]] learning centres, known as '''YM Labs'''. The first lab was dedicated in Yamoransa, a town near [[Cape Coast]] in [[Ghana]], on 13 August 2016. The programme has since spread to other regions of Ghana, [[The Gambia]] and [[Liberia]].<ref name="ym-ref-01" /><ref name="ym-ref-02" /><ref name="ym-ref-03" /><ref name="ym-ref-04" /><ref name="ym-ref-05" />
+
+== History ==
+
+=== Origins in Yamoransa ===
+
+The programme grew out of volunteer work in Yamoransa, a town near Cape Coast in Ghana. The Yale Alumni Service Corps (YASC) asked the AFS Intercultural Exchange Programme in Ghana to help it find a community for volunteer work. After a visit in 2011, YASC chose Yamoransa for its 2012 project. Volunteers worked with local builders on the early stages of a two-storey building meant to house an information and communications technology (ICT) centre and to serve as a community venue.<ref name="ym-ref-06" /><ref name="ym-ref-07" /><ref name="ym-ref-04" />
+
+The volunteer initiative grew beyond its original scope with support from the Helping Africa Foundation, led by Dr Deborah Rose, one of the original YASC volunteers in Yamoransa, which paid to complete and equip the building. The centre was dedicated on 13 August 2016. The ceremony was attended by the then US Ambassador to Ghana, Robert P. Jackson, YASC members, HAF Executive Director Japhet Aryiku and Kafui Prebbie of TECHAiDE and IMPLEMENTERS. This centre became the first Yamoransa Model lab. In May 2014 Rose had been enstooled as a queen mother for development of Yamoransa, with the title ''Nana Abena Nkosuo Hemaa''.<ref name="ym-ref-06" /><ref name="ym-ref-01" /><ref name="ym-ref-08" />
+
+=== Replication across Ghana ===
+
+By the end of 2019, five labs were functional in Ghana: Yamoransa (Cape Coast), Gbawe (Accra), Sekyedumase (Ejura), Choggu (Tamale) and Kyebi (Abuakwa South).<ref name="ym-ref-09" /><ref name="ym-ref-10" />
+
+From 2020 to 2022, the number of labs increased from five to thirteen. In 2020, one new lab was built in each of the regions of Volta, Oti, and Western. In 2021, three more labs were established in the Ashanti, Ahafo and Bono East regions. In 2022, labs were built in Western North and Bono regions.<ref name="ym-ref-03" /><ref name="ym-ref-11" /><ref name="ym-ref-12" /><ref name="ym-ref-13" /><ref name="ym-ref-26" />
+
+From 2023 to 2026, four more labs were built – a second lab was built in the Central Region, and new labs were added to the Savannah (2026), Upper West (2025) and Upper East (2025) regions.<ref name="ym-ref-14" /><ref name="ym-ref-15" /><ref name="ym-ref-16" /><ref name="ym-ref-17" />
+
+Support for the labs grew as the network expanded. For example, Lab 14 in Nadowli-Kaleo, in the Upper West Region, was financed by the Speaker of Parliament, [[Alban Bagbin]], while the lab in the Savannah Region was commissioned and dedicated by President [[John Dramani Mahama]] on 23 May 2026.<ref name="ym-ref-18" /><ref name="ym-ref-16" /><ref name="ym-ref-15" />
+
+=== International expansion ===
+
+In 2021, the first YM lab was established outside of Ghana with the dedication of a lab at the St. Joseph's Senior Secondary School in Banjul, The Gambia. In 2024, YM partnered with the Joseph Jenkins Roberts Educational Foundation to establish the first YM lab in Monrovia, Liberia.<ref name="ym-ref-19" /><ref name="ym-ref-01" /><ref name="ym-ref-20" />
+
+By December 2026, 19 labs were functioning across three countries, with 17 labs in Ghana, one lab in The Gambia and one in Liberia.<ref name="ym-ref-05" /><ref name="ym-ref-21" /><ref name="ym-ref-22" />
+
+=== Tenth anniversary ===
+
+In September 2026 HAF marked ten years of the programme under the theme "A Decade of Impact: Empowering the Next Generation". The programme included a documentary on the model's history and testimonials from students and centre managers.<ref name="ym-ref-22" /><ref name="ym-ref-21" />
+
+== Model and components ==
+
+The Yamoransa Model is designed to overcome the common obstacles to quality education and digital learning in rural communities. A typical lab includes the following:<ref name="ym-ref-02" /><ref name="ym-ref-23" />
+
+* '''EduLab:''' The lab typically has two computer classrooms, with the number of computers depending on the centre. The computers are programmed with learning software and are connected wirelessly to an ASANKA device.<ref name="ym-ref-02" /><ref name="ym-ref-14" /><ref name="ym-ref-01" />
+* '''ASANKA:''' an offline learning device developed by TECHAiDE. It broadcasts Education Service-approved curriculum content, digital learning materials, videos and practice exams, etc. to lab computers via Wi-Fi without the need for internet access.<ref name="ym-ref-10" /><ref name="ym-ref-24" /><ref name="ym-ref-25" /><ref name="ym-ref-26" />
+* '''MakerSpace:''' a hands-on STEM space with robotics kits, electronics such as Arduino, 3D printing and augmented and virtual reality.<ref name="ym-ref-02" /><ref name="ym-ref-01" />
+* '''Supporting infrastructure:''' solar panels with battery backup, an independent water supply, accessible washrooms, a conference room and an office for the centre manager.<ref name="ym-ref-02" /><ref name="ym-ref-13" /><ref name="ym-ref-16" />
+* '''Teacher training:''' Teachers at schools served by the YM centre receive comprehensive training on digital technology, improved teaching methodologies, and learner-centred instruction. For example, more than 50 STEAM teachers were trained for Lab 1.1.<ref name="ym-ref-23" /><ref name="ym-ref-09" /><ref name="ym-ref-27" />
+
+The programme's published theory of change describes working through ground partners to support communities in sustainable projects.<ref name="ym-ref-28" /><ref name="ym-ref-21" />
+
+== Implementation and governance ==
+
+The Helping Africa Foundation provides funding for computers, robotics equipment and educational resources for the project. IMPLEMENTERS oversee the day-to-day management of the project, facilitate government relations, and provide regular support and training to the labs. A local Promoter, typically an elected official, businessperson, or other individual with strong ties to the community, mobilises local stakeholders to secure land for the building site and finance the construction of the centre.<ref name="ym-ref-09" /><ref name="ym-ref-13" /><ref name="ym-ref-18" /><ref name="ym-ref-29" />
+
+Each centre is fully integrated into the educational system. Typically, 10–15 schools are served by a centre, and classes rotate through the labs daily. In Ghana, the government pays the salaries of the centre managers.<ref name="ym-ref-19" /><ref name="ym-ref-01" /><ref name="ym-ref-15" /><ref name="ym-ref-30" />
+
+Lab operation is led by a local management committee composed of parents, teachers, administrators, government representatives, and traditional leaders. The project actively promotes female participation, and the management committee strives to have at least 50% women members.<ref name="ym-ref-02" /><ref name="ym-ref-22" />
+
+After an initial period of training support, typically two years, the labs are independent and community-owned.<ref name="ym-ref-09" /><ref name="ym-ref-16" /><ref name="ym-ref-22" />
+
+== Impact ==
+
+The Yamoransa Model website reports the following educational outcomes based on a programme impact evaluation:<ref name="ym-ref-31" />
+
+* '''Examination results:''' the [[Basic Education Certificate Examination]] (BECE) pass rate in beneficiary schools rose from 66 per cent to 85 per cent. In non-beneficiary schools it rose from 67.0 per cent to 78.4 per cent.<ref name="ym-ref-31" />
+* '''Girls:''' the BECE pass rate among beneficiary girls rose from 63 per cent to 87 per cent.<ref name="ym-ref-31" />
+* '''Teaching:''' 89 per cent of teachers in beneficiary schools used learner-centred methods.<ref name="ym-ref-31" />
+* '''STEM pathways:''' 88 per cent of beneficiary-school alumni enrolled in STEM courses at senior high school.<ref name="ym-ref-31" />
+
+== Expansion and advocacy ==
+
+HAF noted that the governments of Liberia and Ghana have both formally endorsed the Yamoransa Model project in their respective countries, demonstrating growing support. It also said that Ghana's Minister of Education had requested a proposal for an additional 20 YM centres.<ref name="ym-ref-22" /><ref name="ym-ref-20" /><ref name="ym-ref-32" />
+
+In 2026 HAF said that education officials from Tanzania and Zanzibar requested YM labs.<ref name="ym-ref-22" /><ref name="ym-ref-33" />
+
+IMPLEMENTERS also organises the Annual Impact Roundtable Discussions (AIRTAD) and a robotics competition. These bring together students, policymakers, educators and private-sector leaders. The 2024 edition was themed "The Yamoransa Model Labs Program – Investing in the Future" and included exhibitions by students from 13 labs.<ref name="ym-ref-34" /><ref name="ym-ref-35" /><ref name="ym-ref-36" /><ref name="ym-ref-37" />
+
+== Leadership and partners ==
+
+The programme is led through the Helping Africa Foundation and its delivery partners.<ref name="ym-ref-38" /><ref name="ym-ref-01" />
+
+Deborah Rose, President of the Helping Africa Foundation and founder of the Yamoransa Model. Rose holds degrees from Yale University and received an honorary doctorate from the University of Cape Coast in 2023 and another from United Methodist University in Liberia.<ref name="ym-ref-08" /><ref name="ym-ref-39" /><ref name="ym-ref-40" />
+
+* Japhet Aryiku, Executive Director of the Helping Africa Foundation.<ref name="ym-ref-38" /><ref name="ym-ref-19" />
+* Jonathan Wiesner, Deputy Executive Director of the Helping Africa Foundation since January 2020.<ref name="ym-ref-41" /><ref name="ym-ref-22" />
+* Kafui Prebbie, founder and chief executive of TECHAiDE and project director of the YM programme at IMPLEMENTERS.<ref name="ym-ref-42" /><ref name="ym-ref-01" />
+
+Other partners have included the Helping Africa Foundation's board and advisers, local education directorates, district assemblies and traditional councils. Lab sponsors have included members of parliament and local Promoters.<ref name="ym-ref-13" /><ref name="ym-ref-09" />
+
+== See also ==
+
+* [[Education in Ghana]]
+* [[Basic Education Certificate Examination]]
+* [[Ghana]]
+
+== References ==
+<references>
+<ref name="ym-ref-01">{{cite news|url=https://frontpageafricaonline.com/liberia-modern-ict-center-launched-in-monrovia-to-enhance-stem-education-for-students/|title=Liberia: Modern ICT Center Launched in Monrovia to Enhance STEM Education for Students|work=FrontPageAfrica|author=Yawah Y. Jaivey|date=29 July 2024|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-02">{{cite web|url=https://solve.mit.edu/solutions/96480|title=The Yamoransa Model (2025 Global Learning Challenge)|website=MIT Solve (HAF/IMPLEMENTERS submission)|date=2025|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-03">{{cite web|url=https://yamoransamodel.org/who-we-are/history/|title=Our history|website=The Yamoransa Model|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-04">{{cite news|url=https://www.modernghana.com/news/711762/yamoransa-community-gets-ict-centre.html|title=Yamoransa Community gets ICT Centre|work=Ghana News Agency / ModernGhana|author=Afedzi Abdullah|date=14 August 2016|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-05">{{cite web|url=https://yamoransamodel.org/celebrating-a-decade-of-impact-the-yamoransa-model-labs-program-turns-10/|title=Celebrating a Decade of Impact: The Yamoransa Model Labs Program Turns 10!|website=The Yamoransa Model|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-06">{{cite web|url=https://techaide.global/projects/yamoransa-model-lab-1-with-edulab-gold-makerspace-and-asanka|title=Yamoransa Model Lab 1 with EDULab Gold, Makerspace and ASANKA|website=TECHAiDE|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-07">{{cite news|url=https://news.yale.edu/2016/07/29/yale-alumni-return-yamoransa-ghana-celebrate-completed-community-center-and-continuing-pa|title=Yale alumni return to Yamoransa, Ghana, to celebrate completed community center and continuing partnership|work=Yale News|author=Michael Morand|date=29 July 2016|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-08">{{cite web|url=https://webdbmf.org/deborahrose/|title=Deborah Rose|website=W. E. B. Du Bois Museum Foundation|date=8 October 2024 |access-date=26 December 2026}}</ref>
+<ref name="ym-ref-09">{{cite web|url=https://theimplementers.org/the-yamoransa-model-labs-program/|title=The Yamoransa Model Labs Program|website=IMPLEMENTERS|date=25 January 2022|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-10">{{cite news|url=https://www.myjoyonline.com/akufo-addo-lauds-two-ngos-for-building-ict-labs-across-the-country/|title=Akufo-Addo lauds two NGOs for building ICT labs across the country|work=MyJoyOnline|date=16 September 2019|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-11">{{cite news|url=https://www.myjoyonline.com/ict-has-changed-the-face-of-education-globally-prestea-huni-valley-education-director/|title=ICT has changed the face of education globally – Prestea/Huni-Valley education director|work=MyJoyOnline|date=25 November 2020|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-12">{{cite news|url=https://www.myjoyonline.com/helping-africa-foundation-provides-3-communities-with-ict-centers/|title=Helping Africa Foundation provides 3 communities with ICT Centers|work=MyJoyOnline|date=6 November 2021|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-13">{{cite news|url=https://www.myjoyonline.com/helping-africa-foundation-provides-2-ghanaian-communities-with-ict-centres/|title=Helping Africa Foundation provides 2 Ghanaian communities with ICT centres|work=MyJoyOnline|date=15 December 2022|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-14">{{cite web|url=https://yamoransamodel.org/breaking-digital-barriers-in-education-yamoransa-model-lab-1-1-dedicated-in-assin-kushea/|title=Breaking Digital Barriers in Education: Yamoransa Model Lab 1.1 Dedicated in Assin Kushea|website=The Yamoransa Model|date=30 January 2026|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-15">{{cite news|url=https://www.myjoyonline.com/mahama-commissions-yamoransa-model-lab-13-to-advance-stem-and-digital-skills-training/|title=Mahama commissions Yamoransa Model Lab 13 to advance STEM and digital skills training|work=MyJoyOnline|author=Maxwell Agbagba|date=23 May 2026|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-16">{{cite news|url=https://www.graphic.com.gh/news/general-news/ghana-news-speaker-inaugurates-model-ict-lab-for-kaleo.html|title=Speaker inaugurates model ICT lab for Kaleo|work=Graphic Online|author=Kwadwo Baffoe Donkor|date=26 March 2025|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-17">{{cite news|url=https://www.modernghana.com/news/1430743/tempane-mp-warn-contractors-against-shoddy-work.html|title=Tempane MP warn contractors against shoddy work|work=ModernGhana|author=Atubugri Simon Atule|date=9 September 2025|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-18">{{cite news|url=https://3news.com/news/speaker-bagbin-commissions-yamoransa-model-lab-14-to-boost-steam-education-in-kaleo|title=Speaker Bagbin commissions Yamoransa Model Lab 14 to boost STEAM education in Kaleo|work=3News|author=Ibrahim Wangara|date=23 March 2025|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-19">{{cite news|url=https://standard.gm/yamoransa-model-gambia-launched-at-st-josephs/|title=Yamoransa Model-Gambia launched at St. Joseph's|work=The Standard|author=Lamin Cham|date=19 July 2021|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-20">{{cite news|url=https://www.micat.gov.lr/index.php/media/lina-daily-news-bulletin/minister-jallah-commits-gol-combating-digital-illiteracy|title=Minister Jallah Commits GoL To Combating Digital Illiteracy|work=Liberia News Agency / Ministry of Information|author=T. Ezekiel Geeplay|date=31 July 2024|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-21">{{cite web|url=https://yamoransamodel.org/|title=The Yamoransa Model|website=The Yamoransa Model|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-22">{{cite news|url=https://thevaultznews.com/2026/09/14/yamoransa-model-marks-10-years-of-expanding-stem-education/|title=Yamoransa Model Marks 10 Years of Expanding STEM Education|work=The Vaultz News|author=Dorcas Ansah|date=14 September 2026|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-23">{{cite web|url=https://www.unesco.org/en/global-education-coalition/helping-africa-foundation|title=Helping Africa Foundation|website=UNESCO Global Education Coalition (member profile)|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-24">{{cite news|url=https://www.graphic.com.gh/news/education/techaide-launches-new-educational-learning-device.html|title=TECHAiDE launches new educational learning device|work=Graphic Online|date=2018|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-25">{{cite news|url=https://standard.gm/yamoransa-model-gambia-project-launches-asanka-device/|title=Yamoransa Model Gambia project launches Asanka device|work=The Standard|date=29 June 2022|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-26">{{cite news|url=https://www.myjoyonline.com/yamoransa-model-labs-are-meant-to-promote-ict-education-helping-africa-foundation-president/|title=Yamoransa Model Labs are meant to promote ICT education – Helping Africa Foundation president|work=MyJoyOnline|date=18 November 2020|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-27">{{cite web|url=https://www.linkedin.com/posts/kafuiprebbie_yamoransamodellab-ymlab11-assinkushea-activity-7427366663374667777-PoMB|title=Post on commissioning YM Lab 1.1 and training its teachers|website=Kafui Prebbie, LinkedIn|date=11 February 2026 |access-date=26 December 2026}}</ref>
+<ref name="ym-ref-28">{{cite web|url=https://yamoransamodel.org/who-we-are/|title=Who we are|website=The Yamoransa Model|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-29">{{cite web|url=https://theimplementers.org/portfolio/yamoransa-model-labs-program-africa/|title=Yamoransa Model Labs Program Africa|website=IMPLEMENTERS|date=18 November 2024 |access-date=26 December 2026}}</ref>
+<ref name="ym-ref-30">{{cite web|url=https://techaide.global/impactReports/2021-22-Impact-Assessment-Report.pdf#page=10|title=Annual Impact Report 2021/2022 (p. 10)|website=TECHAiDE|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-31">{{cite web|url=https://yamoransamodel.org/impact/|title=Our impact|website=The Yamoransa Model|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-32">{{cite web|url=https://webdbmf.org/helping-africa-foundation-and-partners-dedicate-yamoransa-model-lab-13-in-damongo-president-mahama-supports-expansion/|title=Helping Africa Foundation and Partners Dedicate Yamoransa Model Lab 13 in Damongo, President Mahama Supports Expansion|website=W. E. B. Du Bois Museum Foundation|date=23 May 2026|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-33">{{cite news|url=https://www.modernghana.com/news/1530142/10-years-of-impact-helping-africa-foundation-call.html|title=10 Years of Impact: Helping Africa Foundation calls for nationwide expansion of Nyamransa ICT model|work=ModernGhana|author=Beyonce Diamond Kpogli|date=23 September 2026|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-34">{{cite web|url=https://theimplementers.org/advancing-steam-education-highlights-from-the-third-edition-of-airtad-and-the-yamoransa-model-labs-program-exhibition/|title=Highlights from the Third Edition of AIRTAD and Robotics Competition|website=IMPLEMENTERS|date=27 March 2024 |access-date=26 December 2026}}</ref>
+<ref name="ym-ref-35">{{cite web|url=https://prebbiegroup.com/ceo-of-implementers-excited-about-impact-of-yamoransa-ict-labs-on-deprived-communities/|title=CEO of IMPLEMENTERS excited about impact of Yamoransa ICT labs on deprived communities|website=Prebbie Group|date=2024|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-36">{{cite news|url=https://www.graphic.com.gh/news/general-news/ghana-news-achimota-shs-wins-2025-airtad-robotics-competition-in-accra.html|title=Achimota SHS wins 2025 AIRTAD robotics competition in Accra|work=Graphic Online|author=Jemima Okang Addae|date=1 March 2025|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-37">{{cite news|url=https://gna.org.gh/2026/03/private-sector-support-vital-for-stem-growth/|title=Private sector support vital for STEM growth|work=Ghana News Agency|author=Jesse Ampah Owusu|date=9 March 2026|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-38">{{cite web|url=https://helpingafrica.org/|title=Helping Africa Foundation|website=Helping Africa Foundation|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-39">{{cite web|url=https://news.ucc.edu.gh/ucc-awards-honorary-doctorate-degree-to-seven-distinguished-personalities-009y|title=UCC Awards Honorary Doctorate Degree to Seven Distinguished Personalities|website=University of Cape Coast|date=4 August 2023|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-40">{{cite web|url=https://webdbmf.org/dr-deborah-rose-receives-fourth-doctorate-in-liberia/|title=Dr. Deborah Rose Receives Fourth Doctorate in Liberia as Du Bois Foundation Delegation Stands in Support|website=W. E. B. Du Bois Museum Foundation|date=31 March 2026|access-date=26 December 2026}}</ref>
+<ref name="ym-ref-41">{{cite web|url=https://webdbmf.org/jonathanwiesner/|title=Jonathan Wiesner|website=W. E. B. Du Bois Museum Foundation|date=8 October 2024 |access-date=26 December 2026}}</ref>
+<ref name="ym-ref-42">{{cite news|url=https://ameyawdebrah.com/watch-promoting-stem-education-and-highlights-from-the-yamoransa-model-airtad22-and-robotics-competition/|title=Watch: Promoting STEM education and highlights from The Yamoransa Model AIRTAD'22 and Robotics Competition|work=Ameyaw Debrah|access-date=26 December 2026}}</ref>
+</references>
+
+== External links ==
+* [https://yamoransamodel.org/ Official website of the Yamoransa Model]
+* [https://www.youtube.com/@yamoransamodel/videos Yamoransa Model on YouTube]
+* [https://helpingafrica.org/ Helping Africa Foundation]
+* [https://theimplementers.org/ IMPLEMENTERS]
