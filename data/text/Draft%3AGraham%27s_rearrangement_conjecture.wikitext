@@ -1,0 +1,163 @@
+{{AfC submission|d|ai|u=NocnyBiegaczPoTorach|ns=118|decliner=Sulfurboy|declinets=20261227225802|ts=20261227195525}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow LLMs to do translation because you do not have a solid understanding of English. Translations such as this can only be done in the case of [[WP:LLMTRANSLATE]]. Otherwise, you have to have the [[WP:COMPETENCE]] to read and write in English to participate on the English WIkipedia. We would much rather have a draft that has poor English but doesn't have AI assistance. Thanks. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 22:58, 27 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI-based language tool to proofread and polish the English in this draft because English is not my native language. The AI was used only to improve grammar, clarity, and wording; the substantive content, ideas, and arguments are my own. I no longer have the chat transcript, so I am describing how I used AI rather than providing a transcript.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:NocnyBiegaczPoTorach|NocnyBiegaczPoTorach]] ([[User talk:NocnyBiegaczPoTorach|talk]]) 19:55, 27 December 2026 (UTC)}}
+
+----
+{{Short description|Conjecture on orderings of subsets of the integers modulo a prime with distinct partial sums}}
+{{Draft topics|mathematics}}
+{{AfC topic|stem}}
+
+{{Draft article|nomove=yes}}
+
+<!-- Note: The following pages were redirects to [[Graham's_rearrangement_conjecture]] before draftification:
+*[[User:NocnyBiegaczPoTorach/sandbox]]
+-->
+{{Use dmy dates|date=December 2026}}
+{{Infobox mathematical statement
+| name = Graham's rearrangement conjecture
+| field = [[Additive combinatorics]], [[combinatorial group theory]]
+| conjectured by = [[Ronald Graham]]
+| conjecture date = 1971
+| first proof by = [[Huy Tuan Pham]] and [[Lisa Sauermann]] (completing the case of all sufficiently large primes)
+| first proof date = 2026
+| open problem = Partly (small primes; in general finite groups, sets below an absolute size)
+| generalizations = [[#Generalizations|Alspach–Liversidge conjecture]]; rainbow paths in [[Cayley graph]]s
+}}
+'''Graham's rearrangement conjecture''' is a [[conjecture]] in [[additive combinatorics]] and [[combinatorics|combinatorial]] [[group theory]] posed by [[Ronald Graham]] in 1971. It asserts that for every [[prime number]] {{mvar|p}}, every set {{mvar|S}} of nonzero residues modulo {{mvar|p}} can be listed in some order <math>s_1, s_2, \dots, s_n</math> so that the {{mvar|n}} partial sums <math>s_1,\; s_1+s_2,\; \dots,\; s_1+s_2+\dots+s_n</math> are pairwise distinct in <math>\mathbb{Z}_p</math>.<ref name="pham2026" /> The question was repeated by [[Paul Erdős]] and Graham in a 1980 monograph and has also been catalogued as Erdős problem number 475.<ref name="erdosgraham1980" /><ref name="kravitz2024" />
+
+For most of its history the conjecture was known only for very small sets (at most 12 elements) and a few special families.<ref name="bedertkravitz" /> From 2022 onward, a sequence of papers combining [[probabilistic method|probabilistic]], [[Fourier analysis|Fourier-analytic]] and additive-combinatorial techniques established it for larger and larger ranges of set sizes. The last gap, concerning sets of intermediate size, was closed by Pham and Sauermann in February 2026, which together with the earlier results settles the conjecture for all sufficiently large primes {{mvar|p}}.<ref name="pham2026" /><ref name="quanta" /> The statement has also been generalised to arbitrary finite groups, where in late 2026 it was shown that every sufficiently large set of non-identity elements admits such an ordering.<ref name="kuangwang_fin" />
+
+==Statement==
+===Valid orderings===
+Let {{mvar|G}} be a [[finite group]] and let {{mvar|S}} be a subset of the non-identity elements of {{mvar|G}} with <math>|S| = n</math>. An ordering <math>s_1, \dots, s_n</math> of {{mvar|S}} is called ''valid'' if its nonempty partial products
+<math display="block">s_1,\quad s_1 s_2,\quad \dots,\quad s_1 s_2 \cdots s_n</math>
+are pairwise distinct. A set that admits a valid ordering is called ''rearrangeable''.<ref name="kuangwang_fin" /> For an abelian group written additively the partial products become partial sums. The conjecture in its original form concerns the cyclic group of prime order.
+
+{{Math theorem|name=Graham's rearrangement conjecture|math_statement=Let {{mvar|p}} be a prime. Then every subset <math>S \subseteq \mathbb{Z}_p \setminus \{0\}</math> is rearrangeable.<ref name="kuangwang_fin" />}}
+
+The set {{mvar|S}} may have any size from 1 to {{math|<var>p</var> − 1}}, and the difficulty varies sharply with its size: much of the earlier work concerned the two extreme regimes in which {{math|{{abs|<var>S</var>}}}} is very small or very large.<ref name="kuangwang_fin" />
+
+===Reformulation via zero-sum blocks===
+Distinctness of the partial sums can be expressed in terms of sums of consecutive terms.
+
+{{Math theorem|name=Zero-sum block criterion|math_statement=An ordering <math>s_1, \dots, s_n</math> of a subset of an abelian group is valid if and only if there are no indices <math>1 \le i < j \le n</math> with <math>s_{i+1} + s_{i+2} + \dots + s_j = 0</math>.}}
+{{Math proof|proof=Write <math>\sigma_k = s_1 + \dots + s_k</math>. For <math>i < j</math> one has <math>\sigma_j - \sigma_i = s_{i+1} + \dots + s_j</math>, so <math>\sigma_i = \sigma_j</math> exactly when this block sums to zero. The partial sums are pairwise distinct precisely when no such coincidence occurs.}}
+
+Note that a block beginning at the first term is allowed to sum to zero, since the empty partial sum is not counted. This reformulation underlies the probabilistic approach: in a uniformly random ordering one needs to control the zero-sum blocks and then repair them.<ref name="quanta" />
+
+===Examples===
+Take {{math|<var>p</var> {{=}} 7}} and <math>S = \{1,2,3,4\}</math>. The increasing order <math>1,2,3,4</math> has partial sums <math>1,3,6,3</math> modulo 7, which repeat because <math>3+4 \equiv 0 \pmod 7</math>. The ordering <math>1,3,2,4</math> gives <math>1,4,6,3</math>, which are distinct, so {{mvar|S}} is rearrangeable.
+
+For {{math|<var>p</var> {{=}} 5}} and the full set <math>S = \{1,2,3,4\}</math>, the ordering <math>1,2,4,3</math> has partial sums <math>1,3,2,0</math>, all distinct. In this case the last partial sum is {{math|0}}, which is permitted.
+
+===Symmetry===
+If <math>s_1,\dots,s_n</math> is a valid ordering of {{mvar|S}} and {{mvar|c}} is a unit of <math>\mathbb{Z}_p</math>, then <math>cs_1,\dots,cs_n</math> is a valid ordering of <math>cS</math>, because the partial sums are multiplied by {{mvar|c}}. Consequently the conjecture for {{mvar|S}} is equivalent to the conjecture for any dilate of {{mvar|S}}.
+
+==Equivalent formulation: rainbow paths==
+For a finite group {{mvar|G}} and a subset {{mvar|S}} of non-identity elements, the [[Cayley graph|Cayley digraph]] <math>\mathrm{Cay}(G,S)</math> has vertex set {{mvar|G}} and an arc <math>x \to xs</math> of colour {{mvar|s}} for each <math>x \in G</math> and each <math>s \in S</math>. A path is ''rainbow'' if its arcs have pairwise distinct colours. Then {{mvar|S}} is rearrangeable exactly when <math>\mathrm{Cay}(G,S)</math> contains a rainbow directed path of length <math>|S|-1</math>, namely the path through the partial products of a valid ordering.<ref name="kuangwang_fin" /><ref name="bucic2025" />
+
+This viewpoint connects Graham's problem with a question attributed to [[Alexander Schrijver]]: must every {{mvar|d}}-[[regular graph]] with a proper {{mvar|d}}-[[edge coloring|edge colouring]] contain a rainbow path with {{math|<var>d</var> − 1}} edges? Bucić and coauthors proposed a directed version of the question, and a positive answer to it would imply that every subset of every finite group is rearrangeable.<ref name="kuangwang_fin" /><ref name="bucic2025" />
+
+==History==
+===Origins===
+The conjecture first appeared in a 1971 list of open problems by Ronald Graham and was reiterated by Erdős and Graham in their 1980 book ''Old and New Problems and Results in Combinatorial Number Theory'' (p. 95).<ref name="kravitz2024" /><ref name="pham2026" /><ref name="erdosgraham1980" /> In the original paper Graham posed the question together with several problems about sumsets, but later papers of Graham suggest that it was at least partly motivated by applications to [[juggling]].<ref name="bucic2025" /> Quanta Magazine describes the question as having been likely inspired by juggling.<ref name="quanta" />
+
+Orderings of group elements with distinct partial products had been studied earlier by Gordon, who considered them in connection with the construction of complete [[Latin square]]s,<ref name="gordon1961" /><ref name="kuangwang_fin" /> and the concept leads to the notion of a [[sequenceable group]]. In the terminology of Costa, Della Fiore and Engel, a ''sequencing'' of a set of group elements is a valid ordering in which in addition no partial product equals the identity.<ref name="costa_engel" /> Archdeacon, Dinitz, Mattern and Stinson (2016) conjectured the analogue of Graham's statement for all finite cyclic groups, and Alspach and Liversidge proposed a stronger statement for all finite abelian groups.<ref name="kuangwang_fin" /><ref name="archdeacon2016" />
+
+===Small sets===
+Early progress used algebraic methods. Costa and Pellegrini (2020) proved the conjecture for sets with at most 12 elements by means of Alon's [[Combinatorial Nullstellensatz]]; other work using the polynomial method and constructive approaches had appeared earlier.<ref name="costa_pellegrini" /><ref name="hicks2019" /><ref name="bedertkravitz" /> The conjecture was also known when the set has size {{math|<var>p</var> − 2}} or {{math|<var>p</var> − 3}} and its elements have nonzero sum.<ref name="kravitz2024" />
+
+In 2024 Noah Kravitz gave a short argument based on ''rectification'' showing that the conjecture holds for all sets of size at most <math>\log p / \log\log p</math>, the first result covering arbitrarily large sets. A comparable bound had been obtained independently by [[Will Sawin]], and an argument of this kind was also proposed in a 2015 online discussion.<ref name="bedertkravitz" /> Benjamin Bedert and Kravitz then went "beyond the rectification barrier", as their title puts it, and proved the conjecture for sets of size at most <math>\exp(c(\log p)^{1/4})</math> for every fixed {{mvar|c}} and sufficiently large {{mvar|p}}, using a structure theorem for ''dissociated sets'' and probabilistic tools.<ref name="bedertkravitz" /><ref name="kuangwang_fin" /> Costa and Della Fiore subsequently improved the exponent {{math|1/4}} to {{math|1/3}}.<ref name="costa_dellafiore" /><ref name="kuangwang_fin" />
+
+===Large sets===
+The opposite extreme was treated through techniques from the study of [[Latin square]] transversals and the [[Hall–Paige conjecture]]. Alp Müyesser and Alexey Pokrovskiy proved a "random Hall–Paige conjecture" in 2022, a combinatorial result about random-like subsets of a group that implies the validity of Graham's problem for sets of size <math>(1-o(1))|G|</math> in any finite group; the paper also addresses old problems on sequenceable groups going back to Gordon (1961) and Keedwell (1981), on {{mvar|R}}-sequenceable groups (Ringel, 1974) and on transversals in subsquares of multiplication tables (Snevily, 1999).<ref name="muyesser2022" /><ref name="kuangwang_fin" /> The method uses a random ordering in which a few reserved elements are used to break up zero-sum blocks.<ref name="quanta" />
+
+In 2025 Matija Bucić, Bryce Frederickson, Müyesser, Pokrovskiy and Liana Yepremyan connected the problem with rainbow paths and proved, for every group and every subset {{mvar|S}}, that some ordering of {{mvar|S}} makes all but a vanishing proportion of the partial products distinct. They described this as the first asymptotic version of Graham's conjecture with no restriction on the group or the set. The key step was a proof that a properly {{mvar|d}}-edge-coloured {{mvar|d}}-regular graph contains a rainbow path of length <math>d - o(d)</math>, answering Schrijver's question asymptotically.<ref name="bucic2025" />
+
+Later in 2025 Bedert, Bucić, Kravitz, Richard Montgomery and Müyesser proved that in the group <math>\mathbb{F}_2^n</math> every set of nonzero vectors of size at least an absolute constant {{mvar|C}} is rearrangeable, an essentially complete resolution for this group. For an arbitrary (not necessarily abelian) group they showed that there is a constant {{math|<var>c</var> > 0}} such that every set of non-identity elements of size at least <math>|G|^{1-c}</math> is rearrangeable, improving on the earlier range <math>(1-o(1))|G|</math>. Their methods include the [[Freiman's theorem|Freiman–Ruzsa theorem]], the absorption method, and a structural result in the spirit of the arithmetic regularity lemma that decomposes every Cayley graph into mildly quasirandom pieces.<ref name="bedert2025" />
+
+===Sets of intermediate size===
+A gap remained for sets of size between roughly <math>\exp((\log p)^{1/4})</math> and <math>p^{1-c}</math>. In February 2026 Huy Tuan Pham and Lisa Sauermann closed it by proving the following.
+
+{{Math theorem|name=Pham–Sauermann theorem (2026)|math_statement=For every <math>\alpha \in (0,1)</math> there is a constant <math>C_\alpha</math> such that, for every prime {{mvar|p}}, every set <math>S \subseteq \mathbb{Z}_p \setminus \{0\}</math> with <math>C_\alpha \le |S| \le p^{1-\alpha}</math> admits a valid ordering.<ref name="pham2026" /><ref name="kuangwang_fin" />}}
+
+Combined with the earlier results, this gives a complete resolution of the conjecture for all sufficiently large primes {{mvar|p}}.<ref name="pham2026" /> Because the argument is asymptotic, it leaves open only the finitely many remaining primes, which are not covered by the stated threshold.
+
+===Timeline of main results===
+{| class="wikitable sortable"
+|+ Principal results on Graham's rearrangement conjecture in <math>\mathbb{Z}_p</math><ref name="kuangwang_fin" /><ref name="pham2026" /><ref name="quanta" />
+! Year !! Authors !! Range of <math>|S|</math> !! Main method
+|-
+| 1971 || Graham || conjecture posed || —
+|-
+| 2020 || Costa, Pellegrini || <math>|S| \le 12</math> || Combinatorial Nullstellensatz
+|-
+| 2022 || Müyesser, Pokrovskiy || <math>|S| \ge (1-o(1))p</math> || random ordering with reserved elements
+|-
+| 2024 || Kravitz || <math>|S| \le \log p/\log\log p</math> || rectification
+|-
+| 2024 || Bedert, Kravitz || <math>|S| \le \exp(c(\log p)^{1/4})</math> || structure of dissociated sets; probabilistic arguments
+|-
+| 2025 || Bedert, Bucić, Kravitz, Montgomery, Müyesser || <math>|S| \ge p^{1-c}</math> || additive combinatorics, absorption, arithmetic-regularity-type decomposition
+|-
+| 2026 || Pham, Sauermann || <math>C_\alpha \le |S| \le p^{1-\alpha}</math> || anti-concentration; Fourier analysis
+|}
+
+==Techniques==
+===Rectification and Combinatorial Nullstellensatz===
+For small sets, one can either apply the polynomial method, encoding the requirement that the partial sums be distinct as the non-vanishing of a polynomial and applying the Combinatorial Nullstellensatz,<ref name="costa_pellegrini" /> or one can use a rectification argument that moves the problem from <math>\mathbb{Z}_p</math> to the integers. The analogous statement over the integers is known to hold.<ref name="kravitz2024" /><ref name="quanta" /> This second route stops working once the set is larger than about <math>\log p/\log\log p</math>, and Bedert and Kravitz go beyond this barrier using structural properties of dissociated sets.<ref name="bedertkravitz" />
+
+===Random orderings and absorption===
+For large sets the principal tool is a random ordering. By the zero-sum block criterion, a random ordering of {{mvar|S}} has a valid arrangement unless it contains a block of consecutive terms (not starting at the first term) that sums to zero. In the large-set results, one then modifies the random ordering locally to remove such blocks, reserving a few elements in advance for this purpose.<ref name="quanta" /> The more recent work on large sets also uses the absorption method.<ref name="bedert2025" />
+
+===Anti-concentration===
+For sets of intermediate size, Pham and Sauermann used ''anti-concentration'' estimates proved by [[Fourier analysis]], which show that sums of random subsets of {{mvar|S}} are unlikely to concentrate on any one value. According to the description in ''Quanta Magazine'', they bounded the probability of three kinds of bad events: a zero-sum block near the end of the ordering that leaves no spare element for swapping; too many zero-sum blocks occurring close together; and a repair that creates a new zero-sum block. Since the total probability of the bad events is below one, a good ordering exists.<ref name="quanta" />
+
+===Cayley graphs and general groups===
+Passing from <math>\mathbb{Z}_p</math> to general groups introduces a new difficulty: a set may map trivially into every abelian quotient of the group, so the abelian techniques do not apply. In the paper treating arbitrary finite groups, Kuang and Wang use the return probabilities of random walks and small cuts in Cayley digraphs, and they note that in a non-abelian group two edges of given colours traversed in opposite orders can lead to different endpoints.<ref name="kuangwang_fin" />
+
+==Generalizations==
+===Finite cyclic and abelian groups===
+Archdeacon, Dinitz, Mattern and Stinson conjectured that the statement holds for all finite cyclic groups, and Alspach and Liversidge conjectured a stronger statement for all finite abelian groups.<ref name="kuangwang_fin" /><ref name="archdeacon2016" /> In October 2026 Peiru Kuang and Yan Wang proved that there is an absolute integer <math>n_0</math> such that every subset of the nonzero elements of a finite abelian group with at least <math>n_0</math> elements has an ordering with pairwise distinct nonempty partial sums. This also settles the Alspach–Liversidge conjecture for all sufficiently large sets. A key tool is a criterion based on additive dimension: if a set of size {{mvar|n}} contains a dissociated subset of size at least <math>\Omega((\log n)^2/\log\log n)</math>, then it has an ordering in which no proper nonempty block of consecutive terms sums to zero.<ref name="kuangwang_ab" />
+
+Further results for small sets include a bound of 20 elements for arbitrary abelian groups (22 when the sum of the elements is zero) by Costa, Della Fiore, Fontana and Vena, results for certain cyclic groups with a bounded number of large prime factors by Costa, Della Fiore, Feng and Liu, and a treatment of dihedral groups by Costa, Della Fiore and Engel.<ref name="kuangwang_fin" /><ref name="costa_engel" />
+
+===Arbitrary finite groups===
+In December 2026 Kuang and Wang extended their result to arbitrary finite groups.<ref name="kuangwang_fin" />
+
+{{Math theorem|name=Kuang–Wang theorem (2026)|math_statement=There is an absolute constant <math>n_0</math> such that, for every finite group {{mvar|G}}, every subset <math>S \subseteq G \setminus \{1\}</math> with <math>|S| \ge n_0</math> is rearrangeable.<ref name="kuangwang_fin" />}}
+
+As a corollary, once <math>d \ge d_0</math> for an absolute constant <math>d_0</math>, the Cayley digraph <math>\mathrm{Cay}(G,S)</math> with its canonical colouring and out-degree {{mvar|d}} contains a rainbow directed path of length {{math|<var>d</var> − 1}}, which answers the directed form of Schrijver's question for such digraphs. The authors also prove that if {{math|π: <var>G</var> → <var>A</var>}} is a surjection onto an abelian group and the image <math>\pi(S)</math> has dissociated dimension at least <math>C(\log n)^2/\log\log n</math>, then <math>\mathrm{Cay}(G,S)</math> contains a rainbow path or cycle of length {{mvar|n}}.<ref name="kuangwang_fin" /> These results do not cover sets of size below the absolute threshold <math>n_0</math>, so the full statement for every finite group remains open.
+
+===Related problems===
+* '''Sequenceable groups.''' A finite group is sequenceable if its elements can be ordered so that the partial products are distinct and exhaust the group; characterising sequenceable groups is a classical problem of Gordon (1961) and Keedwell (1981), to which Müyesser and Pokrovskiy gave a solution for large groups.<ref name="muyesser2022" /><ref name="gordon1961" />
+* '''The Hall–Paige conjecture.''' A finite group has a complete mapping when the product of its elements is the identity in its abelianisation, as conjectured by Hall and Paige in 1955 and confirmed by Wilcox, Evans and Bray in 2009 using the classification of finite simple groups.<ref name="muyesser2022" />
+* '''Schrijver's question on rainbow paths''' in properly edge-coloured regular graphs (see above).<ref name="bucic2025" />
+
+==Reception==
+The completion of the proof was reported in ''[[Quanta Magazine]]'' on 28 September 2026 under the headline about a 55-year-old conjecture. The article describes a proof that spans four papers, by Müyesser and Pokrovskiy (2022), Bedert and Kravitz (2024), Bedert, Bucić, Kravitz, Montgomery and Müyesser (2025) and Pham and Sauermann (2026), the last of which closes the problem for large primes.<ref name="quanta" /> The conjecture is also covered by an entry on [[MathWorld]].<ref name="mathworld" />
+
+==References==
+{{reflist|refs=
+<ref name="archdeacon2016">{{cite journal |last1=Archdeacon |first1=Dan S. |last2=Dinitz |first2=Jeffrey H. |last3=Mattern |first3=Amelia |last4=Stinson |first4=Douglas R. |title=On partial sums in cyclic groups |journal=Journal of Combinatorial Mathematics and Combinatorial Computing |volume=98 |year=2016 |pages=327–342 |arxiv=1501.06872}}</ref>
+<ref name="bedert2025">{{cite arXiv |last1=Bedert |first1=Benjamin |last2=Bucić |first2=Matija |last3=Kravitz |first3=Noah |last4=Montgomery |first4=Richard |last5=Müyesser |first5=Alp |title=On Graham's rearrangement conjecture over <math>\mathbb{F}_2^n</math> |year=2025 |class=math.CO |eprint=2508.18254}}</ref>
+<ref name="bedertkravitz">{{cite journal |last1=Bedert |first1=Benjamin |last2=Kravitz |first2=Noah |title=Graham's rearrangement conjecture beyond the rectification barrier |journal=[[Israel Journal of Mathematics]] |volume=273 |year=2026 |pages=471–500 |doi=10.1007/s11856-025-2871-6 |arxiv=2409.07403}}</ref>
+<ref name="bucic2025">{{cite journal |last1=Bucić |first1=Matija |last2=Frederickson |first2=Bryce |last3=Müyesser |first3=Alp |last4=Pokrovskiy |first4=Alexey |last5=Yepremyan |first5=Liana |title=Towards Graham's rearrangement conjecture via rainbow paths |journal=[[Advances in Mathematics]] |volume=492 |year=2026 |article-number=110892 |doi=10.1016/j.aim.2026.110892 |arxiv=2503.01825}}</ref>
+<ref name="costa_dellafiore">{{cite arXiv |last1=Costa |first1=Simone |last2=Della Fiore |first2=Stefano |title=New bounds for (weak) sequenceability in <math>\mathbb{Z}_k</math> |date=23 February 2026 |eprint=2602.19989 |class=math.CO}}</ref>
+<ref name="costa_engel">{{cite arXiv |last1=Costa |first1=Simone |last2=Della Fiore |first2=Stefano |last3=Engel |first3=Eva R. |title=Graham's rearrangement for a class of semidirect products |year=2025 |class=math.CO |eprint=2503.18101}}</ref>
+<ref name="costa_pellegrini">{{cite journal |last1=Costa |first1=Simone |last2=Pellegrini |first2=Marco Antonio |title=Some new results about a conjecture by Brian Alspach |journal=[[Archiv der Mathematik]] |volume=115 |issue=5 |year=2020 |pages=479–488 |doi=10.1007/s00013-020-01507-7 |arxiv=2003.05939}}</ref>
+<ref name="erdosgraham1980">{{cite book |last1=Erdős |first1=Paul |author-link1=Paul Erdős |last2=Graham |first2=Ronald L. |author-link2=Ronald Graham |title=Old and New Problems and Results in Combinatorial Number Theory |series=Monographies de L'Enseignement Mathématique |volume=28 |publisher=L'Enseignement Mathématique |location=Geneva |year=1980 |page=95}}</ref>
+<ref name="gordon1961">{{cite journal |last=Gordon |first=Basil |author-link=Basil Gordon |title=Sequences in groups with distinct partial products |journal=[[Pacific Journal of Mathematics]] |volume=11 |issue=4 |year=1961 |pages=1309–1313 |doi=10.2140/pjm.1961.11.1309}}</ref>
+<ref name="hicks2019">{{cite journal |last1=Hicks |first1=Jacob |last2=Ollis |first2=M. A. |last3=Schmitt |first3=John R. |title=Distinct partial sums in cyclic groups: polynomial method and constructive approaches |journal=Journal of Combinatorial Designs |volume=27 |year=2019 |issue=6 |pages=369–385 |doi=10.1002/jcd.21652 |arxiv=1809.02684}}</ref>
+<ref name="kravitz2024">{{cite journal |last=Kravitz |first=Noah |title=Rearranging small sets for distinct partial sums |journal=Integers |volume=24 |date=23 December 2024 |article-number=A113 |doi=10.5281/zenodo.14547951 |arxiv=2407.01835 |url=https://math.colgate.edu/~integers/y113/y113.pdf}}</ref>
+<ref name="kuangwang_ab">{{cite arXiv |last1=Kuang |first1=Peiru |last2=Wang |first2=Yan |title=Graham's rearrangement conjecture in finite abelian groups |date=25 October 2026 |class=math.CO |eprint=2610.34424}}</ref>
+<ref name="kuangwang_fin">{{cite arXiv |last1=Kuang |first1=Peiru |last2=Wang |first2=Yan |title=Graham's rearrangement conjecture in finite groups |date=1 December 2026 |class=math.CO |eprint=2612.02209}}</ref>
+<ref name="mathworld">{{cite web |last=Weisstein |first=Eric W. |author-link=Eric W. Weisstein |title=Graham's Rearrangement Conjecture |website=[[MathWorld]] |url=https://mathworld.wolfram.com/GrahamsRearrangementConjecture.html |access-date=27 December 2026}}</ref>
+<ref name="muyesser2022">{{cite journal |last1=Müyesser |first1=Alp |last2=Pokrovskiy |first2=Alexey |title=A random Hall–Paige conjecture |journal=[[Inventiones Mathematicae]] |volume=240 |issue=3 |year=2025 |pages=779–867 |doi=10.1007/s00222-025-01328-x |arxiv=2204.09666 |bibcode=2025InMat.240..779M }}</ref>
+<ref name="pham2026">{{cite arXiv |last1=Pham |first1=Huy Tuan |last2=Sauermann |first2=Lisa |title=On Graham's rearrangement conjecture |date=17 February 2026 |eprint=2602.15797 |class=math.CO}}</ref>
+<ref name="quanta">{{cite magazine |last=Wegsman |first=Shalma |title=Mathematicians Harness Randomness To Crack a 55-Year-Old Conjecture |magazine=[[Quanta Magazine]] |date=28 September 2026 |url=https://www.quantamagazine.org/mathematicians-harness-randomness-to-crack-a-55-year-old-conjecture-20260928/ |access-date=27 December 2026}}</ref>
+}}
+
+{{Drafts moved from mainspace|date=December 2026}}

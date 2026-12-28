@@ -1,0 +1,157 @@
+{{AfC submission|d|ai|u=NocnyBiegaczPoTorach|ns=118|decliner=Sulfurboy|declinets=20261227230125|ts=20261227200406}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow LLMs to do translation because you do not have a solid understanding of English. Translations such as this can only be done in the case of [[WP:LLMTRANSLATE]]. Otherwise, you have to have the [[WP:COMPETENCE]] to read and write in English to participate on the English Wikipedia. We would much rather have a draft that has poor English but doesn't have AI assistance. [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 23:01, 27 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI-based language tool to proofread and polish the English in this draft because English is not my native language. The AI was used only to improve grammar, clarity, and wording; the substantive content, ideas, and arguments are my own. I no longer have the chat transcript, so I am describing how I used AI rather than providing a transcript.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:NocnyBiegaczPoTorach|NocnyBiegaczPoTorach]] ([[User talk:NocnyBiegaczPoTorach|talk]]) 20:04, 27 December 2026 (UTC)}}
+
+----
+{{Short description|Species of snake from New Guinea}}
+{{Draft topics|biology}}
+{{AfC topic|other}}
+
+{{Draft article|nomove=yes}}
+{{AI-generated|date=December 2026}}
+{{Use dmy dates|date=December 2026}}
+{{Taxobox
+| name = Slash's groundsnake
+| regnum = [[Animal]]ia
+| phylum = [[Chordate|Chordata]]
+| classis = [[Reptile|Reptilia]]
+| ordo = [[Squamata]]
+| subordo = [[Snake|Serpentes]]
+| familia = [[Colubridae]]
+| subfamilia = [[Colubrinae]]
+| genus = ''[[Lielaphis]]''
+| species = '''''L. slashi'''''
+| binomial = ''Lielaphis slashi''
+| binomial_authority = Huang, Austin, Bernstein, Iova, Roberts, Frederick & Ruane, 2026
+}}
+'''''Lielaphis slashi''''', commonly known as '''Slash's groundsnake''', is a species of [[Colubridae|colubrid]] [[snake]] found in the lowland forests of northern [[New Guinea]]. It is a medium-sized, nocturnal, terrestrial species with an unpatterned dark brown back and a pale, iridescent belly, and it is not considered dangerous to humans.<ref name="huang2026" /><ref name="fieldmuseum" /> It is one of 20 species in the genus ''[[Lielaphis]]'', a group of New Guinea groundsnakes that was recently resurrected from the synonymy of ''[[Stegonotus (snake)|Stegonotus]]''.<ref name="huang2026" />
+
+The species was formally described in August 2026 from a small series of specimens collected in Papua New Guinea in 2006 and 2012. Its recognition rests on a combination of genome-scale DNA data, counts of scales and [[ecological niche modelling]].<ref name="huang2026" /> The [[specific name (zoology)|specific name]] honours the musician [[Slash (musician)|Slash]] of [[Guns N' Roses]], a lifelong reptile enthusiast, and the naming attracted wide press coverage.<ref name="lsu" /><ref name="sciencedaily" />
+
+==Taxonomy==
+===Background===
+The genus ''Stegonotus'' was established in 1854 by [[André Marie Constant Duméril|Duméril]], [[Gabriel Bibron|Bibron]] and Duméril for a group of colubrid snakes ranging from Borneo and the Philippines through [[Wallacea]] and New Guinea to Australia. By 2018, 29 species had been described or recognised in it, and the names and identities of many populations remained confused, partly because the original descriptions used inconsistent terminology.<ref name="kaiser2018" /> A comprehensive review of the genus in 2018 by Christine Kaiser, Hinrich Kaiser and [[Mark O'Shea]] traced the history of the type specimens and synonyms and revised several species. Among other changes it removed ''S. australis'' from the synonymy of ''S. cucullatus'' on the basis of morphological differences and a distance of about 1,800&nbsp;km between their type localities.<ref name="kaiser2018" /><ref name="plazi_australis" />
+
+The genus-group name ''Lielaphis'' dates to 1863, when [[Albert Günther]] introduced it in a paper on the herpetology of [[Seram Island|Ceram]] (Seram), where he also described ''Coluber holochrous''.<ref name="kaiser2018_holochrous" /> The name later fell into the synonymy of ''Stegonotus''. In 2026, Bernstein and colleagues resurrected ''Lielaphis'' after genomic data showed that ''Stegonotus'' in the broad sense is not [[monophyletic]] when the genus ''[[Lycodon]]'' in the broad sense is also considered. ''Lielaphis'' is the [[sister group|sister taxon]] of ''Stegonotus'' in the strict sense, and its lineage is thought to have reached New Guinea in the late [[Miocene]]. Its type species is ''L. modestus'' (Schlegel, 1837), because ''Coluber holochrous'' is a junior synonym of that species.<ref name="huang2026" /><ref name="kaiser2018_holochrous" />
+
+At the time of the description of ''L. slashi'', the genus contained 19 species: 13 that had been placed in it on the basis of genomic data and six that were assigned on biogeographic grounds. Taxonomic work on the group has been hampered by lost or damaged type specimens, erroneous locality records and limited access to much of the region.<ref name="huang2026" />
+
+===Discovery===
+[[Christopher C. Austin]], curator of amphibians and reptiles at the [[Louisiana State University]] Museum of Natural Science, collected the first specimens in New Guinea in 2006 during night-time fieldwork. Austin has worked in New Guinea for more than three decades and has helped to describe dozens of new species of frogs, lizards and snakes.<ref name="lsu" /> The snake was at first assumed to belong to a known groundsnake species, and its distinctness only became apparent after DNA analysis.<ref name="lsu" /><ref name="sciencedaily" /> Sara Ruane, now associate curator of herpetology at the [[Field Museum of Natural History]], began working with Austin on New Guinea's poorly known snakes in 2016 after completing her doctorate.<ref name="sciencedaily" /><ref name="discover" />
+
+===Description of the species===
+''Lielaphis slashi'' was described in the journal ''[[Zootaxa]]'' on 11 August 2026 by Tianqi Huang, Christopher C. Austin, Justin M. Bernstein, Bulisa Iova, Jackson R. Roberts, Jeffrey H. Frederick and Sara Ruane, with Huang as first author and Ruane as senior author.<ref name="huang2026" /><ref name="sciencedaily" /> The authors were affiliated with the Field Museum, Louisiana State University, [[Rutgers University]], the [[American Museum of Natural History]], [[Slippery Rock University of Pennsylvania|Slippery Rock University]], the Papua New Guinea National Museum and Art Gallery, the Virginia Museum of Natural History and the [[University of Kentucky]].<ref name="sciencedaily" /> The research was supported by grants from the [[National Science Foundation]] and the [[National Geographic Society]].<ref name="huang2026" />
+
+The study sampled tissue from 90 ''Lielaphis'' individuals held in museum collections (99 tissue samples including outgroups, which comprised ''Stegonotus batjanensis'', ''S. muelleri'' and the natricid ''[[Tropidonophis]] dendrophiops''). Using target capture of [[ultraconserved element]]s, the researchers recovered 4,870 loci, of which 4,137 were retained in alignments that were at least 75% complete. The authors inferred [[maximum likelihood]] gene trees and a multispecies-coalescent species tree, ran population-structure analyses (STRUCTURE and discriminant analysis of principal components) on a subset of 29 samples, and built a mitochondrial [[cytochrome b]] tree of 36 samples.<ref name="huang2026" />
+
+Ecological niche modelling used 22 occurrence records from mainland New Guinea and four environmental predictors: precipitation of the driest month, mean temperature of the coldest quarter, evergreen broadleaf forest cover and soil pH. The model's mean test [[Receiver operating characteristic|AUC]] was 0.672.<ref name="huang2026" /> It indicated that the new species favours a different habitat from similar members of the genus.<ref name="fieldmuseum" />
+
+===Phylogenetic placement===
+In the species tree, ''L. slashi'' is the sister species of ''L. heterurus'', a snake known from islands of the [[Bismarck Archipelago]].<ref name="huang2026" /> The two differ in several characters (see [[#Similar species|below]]). The authors regarded the differences in scalation, belly colouration and genetic data together as sufficient evidence of a separate species, even though the snake could not be told apart from relatives with confidence by external appearance alone.<ref name="huang2026" /><ref name="sciencedaily" />
+
+The same dataset revealed a second northern lineage, identified in the field as ''L. modestus'' but genetically distinct from it. The authors did not formally name it. They treated it as a possible northern, brown form of ''L. aplini'', which until then was known only from south of the [[New Guinea Highlands|Central Cordillera]]. If that identification is confirmed, ''L. aplini'' would be the first ''Lielaphis'' species recorded on both sides of the cordillera. This northern lineage occurs in the same area as ''L. slashi''.<ref name="huang2026" />
+
+===Etymology===
+The specific name ''slashi'' honours Saul Hudson, known as Slash, the lead guitarist of Guns N' Roses. The paper cites his lifelong support of museums and zoos and his advocacy for snakes.<ref name="huang2026" /> The name was proposed by Ruane, who as a child had received a copy of ''Reptiles'' magazine that featured a photograph of Slash holding a python.<ref name="mongabay" /> When she later reread his interview, she was struck by how much he talked about museums, zoos and natural history and about searching for snakes as a boy, which led her to think of him as a fitting honoree for a new species.<ref name="fieldmuseum" /> Slash said he was honoured by the dedication.<ref name="sciencedaily" /> The common name "Slash's groundsnake" was introduced in press materials accompanying the description.<ref name="fieldmuseum" />
+
+==Description==
+''Lielaphis slashi'' is a medium-sized, terrestrial snake. The [[holotype]], an adult male, measures {{convert|726|mm|in|abbr=on}} in [[snout–vent length]], with a tail length of {{convert|285|mm|in|abbr=on}}.<ref name="huang2026" /> Press reports give its length as about {{convert|71|cm|in|abbr=on}}, close to the holotype's snout–vent length.<ref name="discover" />
+
+===Colouration===
+In life the back is dark brown with no markings and is lighter on the flanks. The belly is white and iridescent, with scattered dark brown spots. In preserved specimens the back fades to a uniform reddish-brown, the upper lip scales are cream to light tan, and the underside is white to cream.<ref name="huang2026" />
+
+===Scalation===
+The species is diagnosed by a combination of scale characters.<ref name="huang2026" />
+* 17 [[dorsal scales]] around the middle of the body
+* no apical pits on the dorsal scales
+* 165–181 [[ventral scales]]
+* 83–107 divided subcaudal scales
+* two preocular and two postocular scales
+* 8–9 [[supralabial scale]]s (usually 8)
+* 8–10 infralabial scales (usually 10)
+
+The holotype has 177 ventral scales, 99 divided subcaudals, nine supralabials and ten infralabials.<ref name="huang2026" />
+
+===Similar species===
+The authors compared ''L. slashi'' with four congeners that resemble it or occur nearby. The differences below are those reported in the description.<ref name="huang2026" />
+
+{| class="wikitable" style="font-size:90%"
+|+ Differences between ''Lielaphis slashi'' and similar species
+! Species !! Ventrals !! Subcaudals !! Supralabials !! Infralabials !! Other differences and range
+|-
+| '''''L. slashi''''' || 165–181 || 83–107, divided || 8–9 (usually 8) || 8–10 (usually 10) || 17 midbody rows; belly white to cream; northeastern New Guinea
+|-
+| ''L. heterurus'' || 179–198 || undivided || fewer || fewer || belly dark grey; islands of the Bismarck Archipelago
+|-
+| ''L. parvus'' || – || – || 7 || 8 || known only from [[Yapen Island]]
+|-
+| ''L. aplini'' (northern form) || 196–217 || – || usually 7 || 8–9 || occurs in the same area as ''L. slashi''
+|-
+| ''L. diehli'' || – || 65–85 || 7 || 8 || 15 midbody rows
+|}
+
+==Distribution and habitat==
+''Lielaphis slashi'' is known from the northern lowlands of mainland New Guinea, north of the Central Cordillera, in the Papua New Guinean provinces of [[Sandaun Province|Sandaun]], [[East Sepik Province|East Sepik]] and [[Madang Province|Madang]]. The authors suggest that it may also occur in the Indonesian part of the island north of the central mountain ranges.<ref name="huang2026" /> Specimens have been collected from sea level to 208&nbsp;m, and the species has been recorded in largely undisturbed secondary forest.<ref name="huang2026" />
+
+Niche modelling suggests that ''Lielaphis'' as a whole finds higher elevations less suitable, and the authors consider the Central Cordillera a biogeographic barrier for the genus.<ref name="huang2026" />
+
+===Type material===
+The type series consists of five specimens, all in the [[Louisiana State University]] Museum of Natural Science (LSUMZ).<ref name="huang2026" />
+
+{| class="wikitable" style="font-size:90%"
+! Catalogue number !! Status !! Age/sex !! Collected !! Locality
+|-
+| LSUMZ 92332 || Holotype || adult male || 4 July 2006 || Utai village, Sandaun Province, 208&nbsp;m ({{coord|3.3961|S|141.5829|E|display=inline}})
+|-
+| LSUMZ 92331 || Paratype || juvenile || 3 July 2006 || Utai village, Sandaun Province
+|-
+| LSUMZ 92333 || Paratype || adult || 6 July 2006 || Utai village, Sandaun Province
+|-
+| LSUMZ 97666 || Paratype || juvenile || 14 July 2012 || Kalibobo Point, Madang Province, sea level ({{coord|5.2097|S|145.8074|E|display=inline}})
+|-
+| LSUMZ 97667 || Paratype || juvenile || 15 July 2012 || Kalibobo Point, Madang Province
+|}
+
+==Ecology==
+Very little is known about the natural history of ''L. slashi''. The authors note that information on its biology is lacking.<ref name="huang2026" /> New Guinea groundsnakes in general are nocturnal and are usually found shortly after sunset near the bases of large trees, where they search for food.<ref name="sciencedaily" />
+
+===Diet===
+The diet of the species has not been observed. Because members of the genus have enlarged teeth at the back of the mouth, Ruane suggests that it may feed on small lizards with slippery scales and on reptile eggs. The snake does not seem to constrict its prey.<ref name="sciencedaily" /><ref name="discover" />
+
+===Danger to humans===
+The snake does not produce venom that could seriously harm a person.<ref name="fieldmuseum" /> Austin cautions that fieldworkers in New Guinea should be careful at night, because several highly venomous snakes closely resemble the harmless groundsnakes.<ref name="sciencedaily" />
+
+==Conservation==
+No formal conservation assessment accompanied the description of the species.<ref name="huang2026" /> The authors note that the fauna of New Guinea is poorly documented and faces pressure from industrial plantations and timber harvesting, and they argue that describing species is a precondition for planning their conservation.<ref name="huang2026" /> Ruane has also named coffee farming and mining as threats to the forests in which the snake lives.<ref name="sciencedaily" />
+
+The authors conclude that the snake fauna of New Guinea still holds considerable undiscovered diversity, and that cryptic species within ''Lielaphis'' are likely to remain.<ref name="huang2026" /> Austin has said that roughly 30 further potential new species from his New Guinea fieldwork await description.<ref name="lsu" />
+
+==Reception==
+The description was announced in a press release from the Field Museum on 20 August 2026, followed by a news item from Louisiana State University on 26 August.<ref name="fieldmuseum" /><ref name="lsu" /> It was covered by the Indonesian outlet ''Mongabay'' on 1 September and was republished by ''ScienceDaily'' on 18 September 2026.<ref name="mongabay" /><ref name="sciencedaily" /> Coverage focused mainly on the unusual namesake and on the long gap of almost two decades between the first collection of the snake in 2006 and its description.<ref name="lsu" />
+
+==References==
+{{Reflist|refs=
+<ref name="huang2026">{{cite journal |last1=Huang |first1=Tianqi |last2=Austin |first2=Christopher C. |last3=Bernstein |first3=Justin M. |last4=Iova |first4=Bulisa |last5=Roberts |first5=Jackson R. |last6=Frederick |first6=Jeffrey H. |last7=Ruane |first7=Sara |date=11 August 2026 |title=A new species of Papuan groundsnake (Squamata: Colubridae: ''Lielaphis'') from New Guinea |journal=[[Zootaxa]] |volume=5866 |issue=2 |pages=305–319 |doi=10.11646/zootaxa.5866.2.6}}</ref>
+<ref name="kaiser2018">{{cite journal |last1=Kaiser |first1=Christine M. |last2=Kaiser |first2=Hinrich |last3=O'Shea |first3=Mark |date=5 November 2018 |title=The taxonomic history of Indo-Papuan groundsnakes, genus ''Stegonotus'' Duméril et al., 1854 (Colubridae), with some taxonomic revisions and the designation of a neotype for ''S. parvus'' (Meyer, 1874) |journal=Zootaxa |volume=4512 |issue=1 |pages=1–73 |doi=10.11646/zootaxa.4512.1.1}}</ref>
+<ref name="kaiser2018_holochrous">{{cite journal |last1=Kaiser |first1=Christine M. |last2=Kaiser |first2=Hinrich |last3=O'Shea |first3=Mark |date=2018 |title=''Coluber holochrous'' Günther, 1863a: 59 (treatment) |journal=Zootaxa |volume=4512 |issue=1 |pages=22–25 |doi=10.11646/zootaxa.4512.1.1}}</ref>
+<ref name="plazi_australis">{{cite journal |last1=Kaiser |first1=Christine M. |last2=Kaiser |first2=Hinrich |last3=O'Shea |first3=Mark |date=2018 |title=''Stegonotus australis'' (Günther, 1872: 21), comb. nov. (treatment) |journal=Zootaxa |volume=4512 |issue=1 |doi=10.11646/zootaxa.4512.1.1 |url=https://treatment.plazi.org/id/C80EBE29-FFDD-FFED-FF75-FED00B7CFBE0}}</ref>
+<ref name="fieldmuseum">{{cite web |title=Welcome to the jungle: newly-discovered snake named after Slash from Guns N' Roses |url=https://www.fieldmuseum.org/about/press/welcome-to-the-jungle-newly-discovered-snake-named-after-slash-from-guns-n-roses |website=The Field Museum |date=20 August 2026 |access-date=20 December 2026}}</ref>
+<ref name="lsu">{{cite web |title=LSU Herpetologist's New Snake Discovery Gets a Rock 'n' Roll Name |url=https://lsu.edu/science/news/science-next/2026/08/slashi.php |website=Louisiana State University College of Science |date=26 August 2026 |access-date=20 December 2026}}</ref>
+<ref name="sciencedaily">{{cite web |title=Scientists just named a new snake after Guns N' Roses legend Slash |url=https://sciencedaily.com/releases/2026/09/260918024816.htm |website=ScienceDaily |via=Field Museum press release |date=18 September 2026 |access-date=20 December 2026}}</ref>
+<ref name="discover">{{cite web |last=Ellis |first=Sophie |date=24 August 2026 |title=Night-hunting snake discovered in New Guinea. It's almost a metre long and waits for prey at the bottom of trees |url=https://www.discoverwildlife.com/reptiles/slashs-groundsnake-discovery |website=Discover Wildlife |access-date=20 December 2026}}</ref>
+<ref name="mongabay">{{cite web |title=Ada ular spesies baru dari Papua bernama gitaris Guns N' Roses |url=https://mongabay.co.id/2026/09/01/ada-ular-spesies-baru-dari-papua-bernama-gitaris-guns-n-roses/ |website=Mongabay Indonesia |date=1 September 2026 |language=id |access-date=20 December 2026}}</ref>
+}}
+
+{{Snake-stub}}
+
+{{Draft categories|
+[[Category:Lielaphis]]
+[[Category:Snakes of New Guinea]]
+[[Category:Reptiles of Papua New Guinea]]
+[[Category:Reptiles described in 2026]]
+[[Category:Animals named after musicians]]
+}}
+
+{{Drafts moved from mainspace|date=December 2026}}

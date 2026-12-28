@@ -1,0 +1,95 @@
+{{AfC submission|d|bio|u=JohanAMichelsen|ns=118|decliner=S0091|declinets=20261227191222|reason2=ai|ts=20261227184650}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=If this is a translation of a Danish Wikipedia article, see [[WP:LLMTRANS]] for the requirements.  Otherwise, you cannot use AI to translate for you.  [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 19:12, 27 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiI used Claude (AI) to find sources and make a first English draft from the Danish article. I then rewrote the text myself and checked it against the sources.
+The captain Knud G. Michelsen was my great-grandfather.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:JohanAMichelsen|JohanAMichelsen]] ([[User talk:JohanAMichelsen|talk]]) 18:46, 27 December 2026 (UTC)}}
+
+----
+{{Short description|Danish cargo ship built in 1962}}
+{{Draft topics|oceania|politics-and-government}}
+{{AfC topic|other}}
+
+{{Use dmy dates|date=December 2026}}
+{{Infobox ship
+|section1={{Infobox ship/image
+ | image         = Nanok S in Antarctica with helicopter.jpg
+ | image_caption = Nanok S in Antarctica
+ }}
+|section2={{Infobox ship/career
+ | country        = Denmark
+ | flag           = [[File:Flag of Denmark.svg|60px]]
+ | name           = Nanok S
+ | owner          = A.E. Sørensen, [[Svendborg]]
+ | builder        = Svendborg Skibsværft, Svendborg
+ | yard_number    = 100
+ | launched       = 30 November 1961
+ | completed      = 28 March 1962
+ | identification =
+* {{IMO Number|5246922}}
+* Call sign OZKJ
+ | fate           = Sold to China in 1987
+ }}
+|section3={{Infobox ship/characteristics
+ | tonnage  = {{GRT|2,232}}, {{NRT|1,283}}
+ | length   = {{convert|88.55|m|ftin|abbr=on}}
+ | beam     = {{convert|12.75|m|ftin|abbr=on}}
+ | power    = 2,000 hp
+ | propulsion = 10-cylinder MaK diesel engine
+ | speed    = {{convert|13|kn}}
+ | capacity = 12 passengers (later 20)
+ | crew     = 30
+ }}
+}}
+MV '''''Nanok S''''' was a Danish ice-strengthened cargo ship, built at Svendborg Skibsværft in 1962 for the shipping company A.E. Sørensen of [[Svendborg]]. She sailed to [[Greenland]] for the [[Royal Greenland Trading Department]] (KGH), and for five seasons between 1979 and 1984 she was chartered to supply Australia's research stations in [[Antarctica]].<ref name="aad" /><ref name="marcussen" />
+
+== Construction ==
+KGH was short of a ship after the loss of [[MS Hans Hedtoft|MS ''Hans Hedtoft'']] in January 1959, and agreed with A.E. Sørensen that the company would have ''Nanok S'' built.<ref name="rasmussen" />{{rp|32}}
+
+The ship was launched on 30 November 1961 and delivered on 28 March 1962. She had four cargo holds, a refrigeration plant and [[ice class]] 1.<ref name="marcussen" />
+
+== Greenland ==
+From 6 April 1962 the ship sailed for KGH on a [[bareboat charter]], under which the charterer provides the crew and runs the ship. KGH returned her on 18 April 1973, but later hired her for individual voyages.<ref name="marcussen" />
+
+In September 1964 ''Nanok S'' carried the year's supplies to the settlement of [[Savissivik]] in [[Melville Bay]], where unusually heavy ice had blocked the way. An attempt without assistance was abandoned on 19–21 September because of a storm. On 25 September the ship got through with the help of the American icebreakers [[USCGC Westwind|''Westwind'']] and [[USCGC Southwind|''Atka'']]. The magazine ''KGH Orientering'' wrote afterwards that the settlement would probably have been evacuated if the captain and his crew had not arrived together with the Americans.<ref name="rasmussen" />{{rp|146–148}}
+
+== 1970 fire ==
+On 4 February 1970 a fire broke out in the accommodation while the ship was in dock at Helsingør Skibsværft in [[Helsingør]]. Four men died. The ship was rebuilt.<ref name="marcussen" /><ref name="arkiv" />
+
+== Antarctica ==
+The [[Australian National Antarctic Research Expeditions]] (ANARE) first chartered the ship for the 1979–80 season, and again for each of the four following seasons. She carried supplies for the rebuilding of the Australian stations [[Casey Station|Casey]], [[Davis Station|Davis]] and [[Mawson Station|Mawson]], and had room for 20 passengers.<ref name="aad" /><ref name="rasmussen" />{{rp|266–268}}
+
+The Australian shipping schedules list a total of 11 voyages by the ship.<ref name="s7980" /><ref name="s8081" /><ref name="s8182" /><ref name="s8283" /><ref name="s8384" />
+
+Knud G. Michelsen of Svendborg was captain of the ship for seven years. He retired in November 1979, when the ship was about to make her first voyage to Antarctica.<ref>{{Cite news |last=Baungaard |first=Jørgen |title=Tykhudet Svendborg-pige mod Sydpolen i morgen |date=November 1979 |language=da |via=Svendborg Museum}}</ref> Gisli Gudjonsson took over at the age of 27 and was still captain in May 1984.<ref>{{Cite news |title=Hvad det nu end er: Man er bare bidt af det! |date=May 1984 |language=da |via=Svendborg Museum}}</ref>
+
+The ship brought the doctor Louise Holliday to Davis Station, where she became the first woman to spend the winter at an Australian station in Antarctica.<ref name="aad" />
+
+In March 1983 the ship was stuck in the ice in [[Prydz Bay]] from the 11th to the 18th.<ref name="s8283" />
+
+On the last voyage of the following season, on 26 February 1984, she struck an uncharted rock shortly after leaving Mawson Station. Six bottom tanks were torn open. Bjarne Rasmussen, who was first mate on the voyage, passes on what the officer of the watch told him: the captain sat with his pipe, rang stop on the engine telegraph and calmly asked the mate to go below and see whether water was coming into the hold. The ship turned back for more fuel oil and reached [[Hobart]] on 13 March.<ref name="rasmussen" />{{rp|266–268}}<ref name="s8384" />
+
+[[Nanok Deep]], an area of Prydz Bay more than 500 metres deep, is named after the ship.<ref name="gaz" />
+
+== Sale ==
+In November 1986 the ship was taken over by Rederiet for Nanok S of [[Brønshøj]]. In August 1987 she was sold to Oujiang Shipping Co. in China and renamed ''Yan Dang Shan''.<ref name="marcussen" /><ref name="arkiv" />
+
+== References ==
+<references>
+<ref name="aad">{{Cite web |url=https://www.antarctica.gov.au/about-antarctica/history/transportation/shipping/nanok-s/ |title=MV Nanok S 1979–1984 |publisher=Australian Antarctic Division |language=en |access-date=27 December 2026}}</ref>
+<ref name="rasmussen">{{Cite book |last=Rasmussen |first=Bjarne |title=Dansk polarfart 1915-2015 |year=2016 |language=da |url=https://iceguide.dk/onewebmedia/Dansk%20polarfart%201915%20-%202015%20(Bib%20vers).pdf}}</ref>
+<ref name="marcussen">{{Cite web |url=https://www.jmarcussen.dk/maritim/skibsliste/side.php?id=711 |title=NANOK S |publisher=Jørgen Marcussen |language=da |access-date=27 December 2026}}</ref>
+<ref name="arkiv">{{Cite web |url=https://arkiv.dk/vis/5288829 |title=Nanok S, Svendborg, OZKJ, motorskib |publisher=Svendborg Byhistoriske Arkiv |language=da |access-date=27 December 2026}}</ref>
+<ref name="s7980">{{Cite web |url=https://www.antarctica.gov.au/antarctic-operations/travel-and-logistics/shipping-and-air-schedules/7980/ |title=Shipping and air schedules 1979–1980 |publisher=Australian Antarctic Division |language=en |access-date=27 December 2026}}</ref>
+<ref name="s8081">{{Cite web |url=https://www.antarctica.gov.au/antarctic-operations/travel-and-logistics/shipping-and-air-schedules/8081/ |title=Shipping and air schedules 1980–1981 |publisher=Australian Antarctic Division |language=en |access-date=27 December 2026}}</ref>
+<ref name="s8182">{{Cite web |url=https://www.antarctica.gov.au/antarctic-operations/travel-and-logistics/shipping-and-air-schedules/8182/ |title=Shipping and air schedules 1981–1982 |publisher=Australian Antarctic Division |language=en |access-date=27 December 2026}}</ref>
+<ref name="s8283">{{Cite web |url=https://www.antarctica.gov.au/antarctic-operations/travel-and-logistics/shipping-and-air-schedules/8283/ |title=Shipping and air schedules 1982–1983 |publisher=Australian Antarctic Division |language=en |access-date=27 December 2026}}</ref>
+<ref name="s8384">{{Cite web |url=https://www.antarctica.gov.au/antarctic-operations/travel-and-logistics/shipping-and-air-schedules/8384/ |title=Shipping and air schedules 1983–1984 |publisher=Australian Antarctic Division |language=en |access-date=27 December 2026}}</ref>
+<ref name="gaz">{{Cite web |url=https://placenames.aq/place-names/391 |title=Nanok Deep |publisher=SCAR Composite Gazetteer of Antarctica |language=en |access-date=27 December 2026}}</ref>
+</references>
+
+{{Draft categories|
+[[Category:1961 ships]]
+[[Category:Ships built in Denmark]]
+[[Category:Merchant ships of Denmark]]
+}}

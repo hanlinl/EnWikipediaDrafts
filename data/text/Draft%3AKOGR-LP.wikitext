@@ -1,0 +1,48 @@
+{{AfC submission|d|nn|u=Celltech161|ns=118|decliner=Sulfurboy|declinets=20261227225400|ts=20261227202512}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help explain how to use the draft editor and how to disclose the conflict of interest at the top of the editor.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Celltech161|Celltech161]] ([[User talk:Celltech161|talk]]) 20:25, 27 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Celltech161|Celltech161]] ([[User talk:Celltech161|talk]]) 19:31, 27 December 2026 (UTC)}}
+
+----
+{{Short description|Radio station in Minneapolis, Kansas}}
+{{Draft topics|radio|north-america}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox radio station
+| name = KOGR-LP
+| city = Minneapolis, Kansas
+| country = USA
+| frequency = {{Frequency|98.5|MHz}}
+| branding = Oak Grove Radio 98.5
+| format = Variety
+| owner = Oak Grove Radio Association
+| airdate = {{Start date|2024|07|01}}
+| callsign_meaning = Oak Grove Radio
+| licensing_authority = FCC
+| facility_id = 780037
+| class = LP1
+| erp = 100 watts
+| webcast = [https://oakgroveradio.com/player/ Listen Live]
+| website = {{URL|https:www.oakgroveradio.com|}}
+}}
+
+'''KOGR-LP''' (98.5 [[FM broadcasting|FM]]) is a nonprofit, noncommercial low-power FM community [[radio station]] [[City of license|licensed]] to [[Minneapolis, Kansas]], covering much of [[Ottawa County, Kansas]].  The station is owned and operated by Oak Grove Radio Association<ref name="Public_Notice:_Actions,_Report_No._PN-2-240703-012024-1">{{Cite web |title=Public Notice: Actions, Report No. PN-2-240703-01 |url=https://docs.fcc.gov/public/attachments/DOC-403676A1.pdf?utm_source=chatgpt.com |publisher=Federal Communications Commission |page=3 |publication-date=July 3, 2024}}</ref> and airs a variety of music, syndicated programming, and local news and weather information.<ref>{{Cite web |title=Oak Grove Radio 98.5 FM |url=https://www.minneapolis-ks.com/oak-grove-radio-98-5-fm |access-date=2026-12-27 |website=Minneapolis, Ks |language=en}}</ref><ref name="Fiedler2024-1">{{Cite news |last=Fiedler Jr. |first=Gordon D. |date=November 21, 2024 |title=Low-Power Radio Station Delivers High-Power Entertainment |work=The Minneapolis Messenger}}</ref>
+
+== History ==
+Oak Grove Radio began as an internet radio project in 2023 and has transitioned into a community FM radio station.<ref name="Fiedler2024-1" />  KOGR-LP began broadcasting over the air on July 1, 2024.<ref name="Public_Notice:_Actions,_Report_No._PN-2-240703-012024-1" />
+
+The station uses IsadoraAir open-source radio automation software developed in-house.<ref>{{Cite web |title=IsadoraAir/README.md at main · celltech161/IsadoraAir |url=https://github.com/celltech161/IsadoraAir/blob/main/README.md |access-date=2026-12-27 |website=GitHub |language=en}}</ref>
+
+== Programming ==
+KOGR-LP provides a variety of music spanning many decades, syndicated news and educational programming, and a focus on local and regional musicians and artists.<ref name="Fiedler2024-1" /><ref>{{Cite web |title=Local Legends - Oak Grove Radio 98.5 FM |url=https://oakgroveradio.com/shows/local-legends/ |access-date=2026-12-27 |website=oakgroveradio.com}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+
+== External links ==
+[https://www.oakgroveradio.com Oak Grove Radio official website]
+
+[https://fccdata.org/?facid=780037&utm_source=chatgpt.com KOGR-LP at FCCData.org]

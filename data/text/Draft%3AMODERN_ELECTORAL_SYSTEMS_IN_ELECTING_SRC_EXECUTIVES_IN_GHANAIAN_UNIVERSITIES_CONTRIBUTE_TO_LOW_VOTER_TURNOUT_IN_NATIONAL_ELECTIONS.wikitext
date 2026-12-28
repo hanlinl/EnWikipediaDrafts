@@ -1,0 +1,450 @@
+{{AfC submission|d|essay|u=Georgekoas|ns=118|decliner=ChrysGalley|declinets=20261227204356|ts=20261227204239}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We don't host essays, unfortunately. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 20:43, 27 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiDo you think as numbers are increasing, the turnout too must increase? 
+
+In the olden days, universities which are ment to serve as ground for educating students were using the ballot box system to elect their representatives to serve in the src, JCr , department .. which served as a example for students who have never voted in national elections to use these 4 years or 6 years of their stay on campus to learn 
+
+However, universities have now adopted new electoral systems which is online ( some are onsite where students queue to vote in designated places with university computers) whereas others are online offsite where students sit in their comfort zones ( homes , class , halls and hostels) 
+
+Although universities have cited security and violence reduction as reasons, a critical look at it in the psychological and in the national perspective is that students gets used to these systems and find it difficult perhaps new and lazy to queue during national elections 
+
+Using statistics of registered voters against voter turnout, do a research to support the argument raised by Asiedu Samuel that “ 
+
+“ ELECTORAL SYSTEMS IN ELECTING SRC EXECUTIVES IN GHANAIAN UNIVERSITIES CAN CONTRIBUTE TO LOW VOTER TURNOUT IN
+NATIONAL ELECTIONS. "</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Georgekoas|Georgekoas]] ([[User talk:Georgekoas|talk]]) 20:42, 27 December 2026 (UTC)}}
+
+----
+{{Short description|Article on student governance impacts on national democracy of Ghana }}
+{{Draft topics|politics-and-government}}
+{{AfC topic|other}}
+
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+
+
+MODERN ELECTORAL SYSTEMS IN ELECTING SRC EXECUTIVES IN GHANAIAN UNIVERSITIES AND THEIR POSSIBLE IMPLICATIONS FOR VOTER TURNOUT IN NATIONAL ELECTIONS
+
+Abstract
+
+The increasing adoption of electronic voting systems in Ghanaian universities has transformed the manner in which students elect their representatives. Although these systems offer convenience, accessibility and administrative efficiency, their possible implications for students’ subsequent participation in national elections remain an important subject for research. This article examines whether repeated exposure to electronically administered Students’ Representative Council (SRC) elections may influence students’ expectations of electoral participation and their willingness to participate in national elections that require physical attendance.
+
+Drawing on Rational Choice Theory, Political Socialisation Theory and the concept of Cognitive Offloading, the study adopts a descriptive and analytical approach based on secondary electoral data and relevant academic literature. It examines historical voter turnout in Ghana’s presidential elections between 1996 and 2024 and considers the 2025 University of Ghana SRC elections as an institutional case study. The supplied electoral dataset indicates a 4.55 percentage-point difference between average turnout in the earlier electoral period (1996–2012) and the digital expansion period (2016–2024). The University of Ghana SRC elections also recorded reported participation rates of approximately 40.81% and 42.77% in the initial election and presidential runoff, respectively.
+
+The findings do not establish a causal relationship between campus electronic voting and national electoral abstention. Rather, they identify a potential relationship that warrants further investigation. The article concludes that electoral convenience, political motivation, institutional trust, civic responsibility and political socialisation should be examined together when assessing voter participation. It recommends longitudinal research and stronger civic education to establish how university electoral experiences may influence subsequent national voting behaviour.
+
+Keywords: Electronic voting, voter turnout, SRC elections, political socialisation, electoral participation, youth political behaviour, Ghana.
+
+1.0 Introduction
+
+Technological advancement has significantly transformed electoral administration across different institutional settings. In Ghanaian universities, the adoption of electronic voting systems has changed how students elect their Students’ Representative Council (SRC) executives. Unlike conventional ballot-based elections, electronic voting can enable eligible students to participate through digital devices without necessarily attending designated physical polling stations.
+
+The adoption of these systems reflects broader developments in digital governance, where technology is increasingly used to improve institutional efficiency and accessibility. However, the implications of electronic voting extend beyond the immediate administration of university elections. They also raise questions about the relationship between electoral experiences within educational institutions and subsequent political participation at the national level.
+
+Universities constitute important environments for political socialisation. Through SRC elections, students encounter electoral competition, political campaigns, representation, constitutional governance and leadership accountability. These experiences may influence their understanding of democratic institutions and shape their expectations of electoral participation.
+
+The introduction of electronic voting has also changed the practical demands associated with participating in university elections. Students may be able to vote without travelling to polling stations, waiting in queues or interrupting their academic activities. National elections, however, generally require physical attendance at designated polling stations and compliance with established verification procedures.
+
+This difference raises an important research question: Does repeated exposure to convenient electronic voting systems in Ghanaian universities influence students’ willingness to participate in national elections that require physical attendance?
+
+The question is particularly relevant given the increasing integration of digital technology into everyday activities. Students routinely use digital platforms for financial transactions, academic registration, communication and access to institutional services. The normalisation of these platforms may influence expectations concerning the convenience of other institutional processes, including elections.
+
+Nevertheless, electronic voting may also strengthen democratic participation by reducing practical barriers and encouraging students to develop regular voting habits. Its effects should therefore not be assumed to be uniformly positive or negative.
+
+This article examines the possible relationship between modern electoral systems in Ghanaian universities and voter participation in national elections. It considers the behavioural implications of electoral convenience while recognising other factors, including political motivation, institutional trust, electoral competitiveness and civic responsibility.
+
+2.0 Literature Review and Theoretical Framework
+
+2.1 Rational Choice Theory and Electoral Participation
+
+Rational Choice Theory provides a framework for examining individual decisions concerning electoral participation. Downs (1957), in An Economic Theory of Democracy, explains political behaviour through the perceived costs and benefits associated with political choices.
+
+In electoral participation, these costs may include transportation expenses, time spent travelling, waiting in queues and interruptions to personal or professional responsibilities.
+
+The decision to participate may be represented through the following model:
+
+R = (P × B) + D − C
+
+Where:
+
+* R represents the expected net benefit of voting.
+* P represents the perceived probability of influencing an electoral outcome.
+* B represents the benefit associated with the preferred electoral outcome.
+* D represents civic duty and the intrinsic satisfaction derived from voting.
+* C represents the cost of electoral participation.
+
+Electronic voting can reduce some of these costs by allowing individuals to participate remotely. However, the relationship between reduced voting costs and participation is not necessarily straightforward. Political motivation, perceived electoral significance and institutional confidence may influence whether individuals take advantage of the available convenience.
+
+The theory therefore provides a basis for investigating whether students who become accustomed to low-cost electoral participation perceive the procedural demands of national elections differently.
+
+2.2 Political Socialisation Theory
+
+Political socialisation refers to the process through which individuals acquire political knowledge, values, attitudes and patterns of behaviour.
+
+Educational institutions are important environments for political socialisation because they expose students to democratic processes, leadership competition and representative governance.
+
+SRC elections provide practical opportunities for students to experience electoral participation. The methods through which these elections are conducted may influence their expectations concerning democratic processes.
+
+Repeated exposure to electronic voting may encourage familiarity with digital electoral systems. It may also shape preferences regarding the accessibility and convenience of voting.
+
+However, such exposure could have different implications. It may encourage regular participation by making voting easier, or it may increase expectations of convenience that are not met by conventional national electoral procedures.
+
+Political socialisation theory therefore provides a framework for examining the possible relationship between university electoral experiences and subsequent national voting behaviour.
+
+2.3 Cognitive Offloading and Technological Convenience
+
+Risko and Gilbert (2016) describe cognitive offloading as the use of external resources or actions to reduce the mental demands associated with performing tasks.
+
+Technological advancement has provided opportunities for individuals to complete activities through automated and digital systems. Although these developments can improve efficiency, they also raise questions about how repeated exposure to technological convenience influences behavioural expectations.
+
+Applied to electoral participation, the concept provides a basis for investigating whether students accustomed to digitally simplified voting processes develop different attitudes towards elections requiring physical attendance.
+
+However, cognitive offloading does not establish that technology produces laziness or electoral apathy. Its relevance to this study is theoretical: it helps explain how the use of external tools may change the perceived effort associated with performing certain activities.
+
+2.4 Electoral Convenience and Civic Responsibility
+
+Electoral convenience concerns the ease with which individuals can participate in elections, while civic responsibility concerns their willingness to exercise democratic rights and participate in public decision-making.
+
+These concepts are related but distinct.
+
+An individual may have convenient access to an electronic voting platform but remain uninterested in the election. Similarly, a citizen may willingly undertake significant physical effort to participate in a national election because of the perceived importance of the outcome.
+
+Consequently, electoral accessibility should not be treated as the sole determinant of voter turnout.
+
+The relevant research question is whether repeated exposure to convenient voting systems influences the balance between the perceived costs of participation and the motivation to exercise democratic rights.
+
+3.0 Research Methodology
+
+3.1 Research Design
+
+The study adopts a quantitative descriptive and analytical research design supported by documentary analysis.
+
+It uses secondary data from national electoral records, university election reports and relevant academic literature.
+
+The study examines historical patterns of voter turnout and considers the University of Ghana SRC elections as an institutional case study.
+
+The analytical methods include descriptive statistics, percentage-point comparisons, historical trend analysis and theoretical interpretation.
+
+3.2 Research Hypotheses
+
+The study examines two hypotheses:
+
+Alternative hypothesis (H₁): Repeated exposure to electronic voting in Ghanaian universities is associated with reduced willingness among students to participate in national elections requiring physical attendance.
+
+Null hypothesis (H₀): Repeated exposure to electronic voting in Ghanaian universities has no significant association with students’ participation in national elections requiring physical attendance.
+
+The hypotheses concern an association rather than an established causal relationship.
+
+3.3 Measurement of Voter Turnout
+
+Voter turnout is calculated using the formula:
+
+Voter Turnout = (Total Votes Cast / Registered Voters) × 100
+
+Average turnout is calculated using the arithmetic mean:
+
+X̄ = ΣX / N
+
+Differences between turnout rates are expressed in percentage points.
+
+The study does not employ individual-level regression analysis or an experimental design. Its statistical comparisons are therefore descriptive and cannot independently establish causation.
+
+3.4 Sources of Data
+
+The research draws on the following sources:
+
+1. International Foundation for Electoral Systems (IFES): Historical electoral records.
+2. Radio Univers: Reports on the 2025 University of Ghana SRC elections.
+3. Ghana Statistical Service: Population and Housing Census publications.
+4. Afrobarometer: Research on public attitudes towards elections and electoral institutions.
+5. Academic publications: Literature on electronic voting, political socialisation, rational choice and cognitive offloading.
+
+4.0 National Electoral Participation in Ghana
+
+4.1 Historical Presidential Election Turnout
+
+Ghana’s presidential elections under the Fourth Republic have recorded varying levels of voter participation.
+
+The historical dataset used in this study provides the following figures:
+
+Election year	Reported turnout
+1996	78.20%
+2000	61.74%
+2004	85.60%
+2008	69.52%
+2012	79.43%
+2016	68.62%
+2020	78.89%
+2024	63.55%
+
+Source: Historical dataset attributed to IFES. Individual election figures require verification against the corresponding official election records before publication.
+
+The figures indicate that voter turnout has fluctuated rather than followed a consistent downward trend.
+
+For example, turnout increased between 2008 and 2012, while it declined between 2020 and 2024.
+
+These variations indicate that national electoral participation is influenced by multiple political, institutional and socioeconomic factors.
+
+4.2 Comparison of Electoral Periods
+
+For analytical purposes, the elections are divided into two periods:
+
+* Earlier electoral period: 1996–2012.
+* Digital expansion period: 2016–2024.
+
+The average turnout for the earlier period is:
+
+(78.20 + 61.74 + 85.60 + 69.52 + 79.43) / 5 = 74.90%.
+
+The average turnout for the digital expansion period is:
+
+(68.62 + 78.89 + 63.55) / 3 = 70.35%.
+
+The difference is:
+
+70.35 − 74.90 = −4.55 percentage points.
+
+The comparison indicates that average turnout during the later period was approximately 4.55 percentage points lower.
+
+However, the difference should not be interpreted as evidence that electronic voting in universities caused the decline. The two periods also differ in political, economic, demographic and institutional circumstances.
+
+Furthermore, the expansion of digital technology in Ghana does not necessarily establish that all young voters were exposed to electronic voting in university elections.
+
+The comparison is therefore an observation of historical turnout patterns rather than a direct test of the research hypothesis.
+
+5.0 Electronic Voting and Student Participation
+
+5.1 The University of Ghana SRC Elections
+
+The 2025 University of Ghana SRC elections provide an institutional case for examining student electoral participation.
+
+Radio Univers reported that 24,265 out of 59,460 registered students participated in the initial election. The presidential runoff subsequently recorded 25,429 participants.
+
+Based on these figures, the turnout rates are:
+
+Initial election:
+
+24,265 / 59,460 × 100 = 40.81%.
+
+Presidential runoff:
+
+25,429 / 59,460 × 100 = 42.77%.
+
+Electoral exercise	Registered voters	Participants	Turnout
+Initial election	59,460	24,265	40.81%
+Presidential runoff	59,460	25,429	42.77%
+
+Source: Author’s calculations based on reported Radio Univers figures. The runoff calculation assumes that the registered electorate remained unchanged.
+
+The figures indicate that fewer than half of the registered students participated in either electoral exercise.
+
+This observation raises questions about the factors influencing participation in university elections.
+
+Although electronic voting can reduce procedural barriers, participation may also depend on students’ interest in campus politics, perceptions of candidate credibility, institutional confidence and the perceived relevance of SRC governance.
+
+5.2 Accessibility and Participation
+
+The relationship between electoral accessibility and voter participation requires careful examination.
+
+Electronic voting may reduce transportation costs and time constraints. These advantages can improve access for students with disabilities, academic commitments or geographical barriers.
+
+However, the availability of a convenient voting platform does not necessarily create sufficient motivation to participate.
+
+The University of Ghana case illustrates this distinction. Despite the reported accessibility of the electoral process, participation remained below half of the registered electorate.
+
+This does not demonstrate that electronic voting discourages participation. Rather, it indicates that accessibility alone cannot explain electoral turnout.
+
+5.3 Comparison with National Elections
+
+The reported turnout of 63.55% in Ghana’s 2024 presidential election was higher than the participation rates recorded in the 2025 University of Ghana SRC elections.
+
+However, the two electoral exercises differ in several respects.
+
+National elections determine the composition of government and involve wider political and socioeconomic interests. SRC elections concern institutional representation within a university.
+
+The electorates, political consequences and levels of public interest are therefore not directly comparable.
+
+The comparison is useful for illustrating differences in participation but cannot establish that the voting method accounts for those differences.
+
+6.0 Possible Behavioural Implications of Electoral Modernisation
+
+6.1 Expectations of Electoral Convenience
+
+One possible implication of repeated exposure to electronic voting is the development of expectations concerning electoral convenience.
+
+Students who regularly participate in elections through digital devices may become accustomed to voting without travelling to designated polling stations.
+
+When they subsequently encounter national elections requiring physical attendance, they may perceive the procedures as more demanding.
+
+Whether this difference in perceived convenience affects their willingness to vote is an empirical question.
+
+It is also possible that electronic voting strengthens electoral habits by making participation easier and more familiar.
+
+Both possibilities should be considered in evaluating the effects of electoral modernisation.
+
+6.2 The Role of Political Motivation
+
+Political motivation is an important determinant of electoral participation.
+
+Citizens who consider an election significant may be willing to undertake considerable effort to participate. Conversely, individuals with limited interest in an election may abstain even when voting is convenient.
+
+The relationship between electoral convenience and voter turnout may therefore depend on the perceived importance of the electoral outcome.
+
+6.3 Collective Electoral Experiences
+
+Physical elections can provide opportunities for collective participation, public interaction and observation of electoral procedures.
+
+Electronic voting may change these experiences by allowing individuals to participate independently through digital platforms.
+
+However, the absence of physical attendance does not necessarily weaken democratic engagement. Electronic elections may also facilitate participation among individuals who face practical barriers to attending polling stations.
+
+The extent to which different electoral arrangements influence collective political engagement requires further research.
+
+7.0 Institutional Trust and Political Efficacy
+
+7.1 Public Confidence in Electoral Institutions
+
+Institutional trust is another factor that may influence voter participation.
+
+Afrobarometer’s 2024 research on Ghana reported differences between public support for elections and confidence in the Electoral Commission.
+
+The research reported that 84% of respondents supported elections as the preferred means of selecting leaders, while 33% expressed some or substantial trust in the Electoral Commission.
+
+These figures suggest that support for democratic elections does not necessarily correspond with confidence in the institutions administering them.
+
+Institutional confidence should therefore be considered when investigating electoral abstention.
+
+7.2 Political Efficacy
+
+Political efficacy refers to individuals’ perceptions of their ability to understand political affairs and influence political outcomes.
+
+Citizens who believe that elections can produce meaningful changes may be more willing to participate.
+
+Conversely, individuals who perceive electoral participation as ineffective may abstain regardless of the convenience of the voting process.
+
+The relationship between electronic voting and national electoral participation should therefore be assessed alongside political efficacy.
+
+7.3 Political Participation Beyond Voting
+
+Electoral abstention does not necessarily indicate complete political disengagement.
+
+Young citizens may participate in public affairs through advocacy, demonstrations, petitions, community mobilisation and digital engagement.
+
+Research should therefore distinguish between abstention from elections and broader political disengagement.
+
+8.0 Comparative Perspectives
+
+International experiences demonstrate that electronic voting can have different implications depending on the institutional and political environment.
+
+Research by Goodman and Stokes (2020) on internet voting in Ontario municipal elections provides an example of how electronic voting may improve electoral participation under particular circumstances.
+
+Such findings challenge the assumption that electronic voting necessarily reduces voter turnout.
+
+Experiences involving electoral technology in other countries also demonstrate the importance of institutional credibility, transparency, ballot secrecy and public confidence.
+
+It is important to distinguish remote internet voting from other technologies, such as biometric identification and electronic results transmission. These systems serve different purposes and should not be treated as equivalent.
+
+The comparative evidence suggests that the effects of electoral technology should be assessed according to the specific institutional arrangements in which it is implemented.
+
+9.0 Constitutional and Legal Considerations
+
+The 1992 Constitution of Ghana establishes the legal foundation for electoral participation.
+
+Article 42 guarantees the right to vote to qualified Ghanaian citizens who have attained eighteen years of age.
+
+Article 45 establishes the Electoral Commission’s responsibilities, including the conduct and supervision of public elections.
+
+Article 49 provides for voting by secret ballot and addresses procedures for counting and recording ballots at polling stations.
+
+Article 51 empowers the Electoral Commission to make regulations for the performance of its functions.
+
+Any proposal to introduce remote electronic voting into national elections must therefore consider constitutional requirements, ballot secrecy, voter independence, verification and electoral transparency.
+
+The development of electoral technology should be assessed according to its compatibility with the constitutional and legal framework governing elections in Ghana.
+
+10.0 Discussion
+
+The analysis identifies several considerations relevant to the relationship between modern university electoral systems and national voter participation.
+
+First, the historical turnout comparison indicates that average national voter participation was lower during the selected digital expansion period than during the earlier period. However, this comparison does not establish that digital technology or campus electronic voting caused the difference.
+
+Second, the University of Ghana SRC election figures demonstrate that electronic accessibility does not automatically produce high student participation. Political motivation, institutional interest and perceived electoral relevance may also influence turnout.
+
+Third, the theoretical framework provides possible explanations for how repeated exposure to convenient voting arrangements may influence expectations concerning electoral participation.
+
+Finally, institutional trust, political efficacy and broader political engagement remain important considerations in explaining electoral behaviour.
+
+The findings therefore support further investigation into the proposed relationship rather than a definitive conclusion that electronic voting in universities contributes to low national voter turnout.
+
+11.0 Limitations and Areas for Further Research
+
+The study has several limitations.
+
+First, aggregate data limitations: National election turnout statistics do not identify whether individual voters previously participated in electronic university elections.
+
+Second, absence of direct behavioural measurements: The study does not measure students’ perceptions of electoral convenience or their willingness to attend physical polling stations.
+
+Third, institutional representation: The University of Ghana case cannot independently represent the electoral experiences of all Ghanaian universities.
+
+Fourth, alternative explanations: Economic conditions, political competitiveness, institutional trust, migration and political efficacy may influence voter turnout independently of electronic voting.
+
+Fifth, temporal limitations: The 2025 SRC elections occurred after the 2024 national election and cannot independently explain the earlier national turnout pattern.
+
+Future research should employ surveys and longitudinal methods to examine students’ electoral experiences and subsequent national voting behaviour.
+
+A comparative study involving several Ghanaian universities could also examine whether students exposed to different electoral arrangements demonstrate differences in their willingness to participate in national elections.
+
+12.0 Conclusion and Recommendations
+
+12.1 Conclusion
+
+This study examined the possible relationship between modern electoral systems used in electing SRC executives in Ghanaian universities and voter participation in national elections.
+
+The analysis considered historical national electoral turnout, student participation in the 2025 University of Ghana SRC elections and theoretical explanations relating to electoral convenience and political behaviour.
+
+The findings indicate that electronic voting does not automatically guarantee high participation. They also identify a difference in average national turnout between the selected earlier and digital expansion periods.
+
+However, the available evidence does not establish that repeated exposure to electronic voting in universities causes lower participation in national elections.
+
+The proposed relationship remains a subject for further empirical investigation.
+
+The study concludes that electoral participation is influenced by several interacting factors, including accessibility, political motivation, institutional trust, political efficacy and civic responsibility.
+
+12.2 Recommendations
+
+1. Strengthening civic education
+
+Universities should promote civic education programmes that explain the importance of electoral participation, democratic representation and accountability.
+
+2. Encouraging further empirical research
+
+Researchers should examine the relationship between students’ exposure to electronic voting and their subsequent participation in national elections through surveys and longitudinal studies.
+
+3. Improving electoral accessibility
+
+Universities and national electoral institutions should continue to identify ways of reducing unnecessary barriers to participation while maintaining electoral integrity.
+
+4. Promoting institutional confidence
+
+Electoral institutions should strengthen transparency, accountability and public communication to improve citizens’ confidence in electoral processes.
+
+5. Strengthening political literacy
+
+Educational institutions should encourage informed political engagement and critical evaluation of electoral information.
+
+6. Evaluating electoral modernisation
+
+The adoption of electronic voting should be assessed not only in terms of administrative efficiency but also in relation to accessibility, public confidence, electoral integrity and participation.
+
+12.3 Final Observation
+
+The relationship between technological convenience and democratic participation deserves continued academic attention. Electronic voting has the potential to improve accessibility and facilitate electoral participation. Its broader implications for political socialisation and national voting behaviour, however, remain open to investigation.
+
+The challenge for electoral institutions is to ensure that technological advancement supports inclusive participation, institutional credibility and informed democratic engagement.
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}<ref>{{Cite web |last=Owusu-Darko |first=Ama |date=2022-01-13 |title=rGhanaCensus: 2021 Ghana Population and Housing Census Results as Data Frames |url=https://doi.org/10.32614/cran.package.rghanacensus |access-date=2026-12-27 |website=CRAN: Contributed Packages |doi=10.32614/cran.package.rghanacensus }}</ref><ref>{{Cite journal |date=2024-12-05 |title=Understanding Media and Information Literacy (MIL) in the Digital Age: A Question of Democracy by Ulla Carlsson |url=https://doi.org/10.13187/ijmil.2024.2.491 |journal=International Journal of Media and Information Literacy |volume=9 |issue=2 |doi=10.13187/ijmil.2024.2.491 |issn=2500-106X}}</ref><ref>{{Cite journal |last=Kyei-Gyamfi |first=Sylvester |date=2024-09-02 |title=The Benefits of Social Media Among Children Aged 8 to 17 in Tema Metropolitan Area in Ghana |url=https://www.researchgate.net/publication/383670855 |journal=SAGE Open |volume=14 |issue=3 |article-number=21582440241278546 |doi=10.1177/21582440241278546 |doi-access=free }}</ref><ref>{{Cite web |date=2026-11-03 |title=Ghana records largest-ever youth population - GSS urges education, skills and job choices to turn youth window to dividend |url=https://www.graphic.com.gh/news/general-news/ghana-news-nation-records-largest-ever-youth-population-gss-urges-education-skills-and-job-choices-to-turn-youth-window-to-dividend.html |access-date=2026-12-27 |website=Graphic Online |language=en-gb}}</ref><ref>{{Citation |last=Boateng |first=Akwasi Bosompem |title=Social Media Marketing of Public Universities in Ghana |date=2024-04-11 |work=Digital Public Relations and Marketing Communication Trends in Africa |pages=127–148 |url=https://doi.org/10.4324/9781032689654-8 |access-date=2026-12-27 |place=London |publisher=Routledge |doi=10.4324/9781032689654-8 |isbn=978-1-032-68965-4}}</ref><ref>{{Cite web |last=Owusu-Darko |first=Ama |date=2022-01-13 |title=rGhanaCensus: 2021 Ghana Population and Housing Census Results as Data Frames |url=https://doi.org/10.32614/cran.package.rghanacensus |access-date=2026-12-27 |website=CRAN: Contributed Packages |doi=10.32614/cran.package.rghanacensus }}</ref><ref>{{Cite web |title=country-profileprofil-du-pays-ghana-country-profile-jan-1990-57-pp |url=https://doi.org/10.1163/2210-7975_hrd-4371-0019 |access-date=2026-12-27 |website=Human Rights Documents online |doi=10.1163/2210-7975_hrd-4371-0019 }}</ref><ref>{{Cite web |title=AD781: Ghanaians want fair and competitive elections, but mistrust the electoral commission |url=https://www.afrobarometer.org/publication/ad781-ghanaians-want-fair-and-competitive-elections-but-mistrust-the-electoral-commission/ |access-date=2026-12-27 |website=www.afrobarometer.org |language=en-GB}}</ref><ref>{{Cite web |date=2025-08-21 |title=Richmond and Ebenezer win UG SRC presidential runoff with 63% of votes - Ghana Weekend |url=https://ghanaweekend.com/2025/08/21/raymond-and-ebenezer-win-ug-src-presidential-runoff-with-63-of-votes/ |access-date=2026-12-27 |language=en-US}}</ref><ref>{{Cite journal |last=Musil |first=M. |date=November 1975 |title=Serological differences between some isolates of bean yellow mosaic virus |journal=Acta Virologica |language=eng |volume=19 |issue=6 |pages=473–480 |issn=0001-723X |pmid=1992}}</ref><ref>{{Cite web |title=2024 – Page 3 – Electoral Commission |url=https://ec.gov.gh/2024/page/3/ |access-date=2026-12-27 |website=ec.gov.gh}}</ref><ref>{{Cite web |last=admin |date=2024-11-11 |title=ICT and Elections in Ghana: Navigating Conflict Zones with E-Voting Solutions |url=https://fosda.org/ict-and-elections-in-ghana-navigating-conflict-zones-with-e-voting-solutions/ |access-date=2026-12-27 |website=FOSDA GHANA |language=en-US}}</ref><ref>{{Cite journal |last1=Duncan |first1=EE |last2=Mensah |first2=F |date=2007 |title=Real Time Kinematic GPS in Open Pit Survey – A Case study at Goldfields Ghana Limited, Tarkwa, Ghana |url=https://doi.org/10.4314/gm.v9i1.42603 |journal=Ghana Mining Journal |volume=9 |doi=10.4314/gm.v9i1.42603 |issn=0855-210X}}</ref><ref>{{Cite journal |last1=Risko |first1=Evan F. |last2=Gilbert |first2=Sam J. |date=September 2016 |title=Cognitive Offloading |url=https://linkinghub.elsevier.com/retrieve/pii/S1364661316300985 |journal=Trends in Cognitive Sciences |language=en |volume=20 |issue=9 |pages=676–688 |doi=10.1016/j.tics.2016.07.002 |pmid=27542527 }}</ref><ref>{{Cite web |date=2024-04-17 |title=CSA boss warns of misinformation surge ahead of 2024 elections |url=https://thebftonline.com/article/csa-boss-warns-of-misinformation-surge-ahead-of-2024-elections |access-date=2026-12-27 |website=thebftonline.com |language=en}}</ref>
+<references /><ref>{{Citation |title=Studying Online Voting in Ontario Local Elections |date=2024-06-04 |work=Voting Online |pages=3–34 |url=https://doi.org/10.2307/jj.17102072.5 |access-date=2026-12-27 |publisher=McGill-Queen's University Press |isbn=978-0-2280-2178-0}}</ref><ref>{{Cite journal |last=Odartey-Wellington |first=Felix |last2=Ahmed |first2=Abubakari Sidick |last3=Alhassan |first3=Amin |date=2020-03-03 |title=<i>Radio Univers</i>             : The Story of Ghana’s Pioneer Campus-Community Radio Station |url=https://doi.org/10.1080/19376529.2020.1732392 |journal=Journal of Radio &amp; Audio Media |volume=27 |issue=2 |pages=255–273 |doi=10.1080/19376529.2020.1732392 |issn=1937-6529}}</ref><ref>{{Cite journal |last=Seli |first=Paul |last2=Risko |first2=Evan F. |last3=Smilek |first3=Daniel |last4=Schacter |first4=Daniel L. |date=2016-08 |title=Mind-Wandering With and Without Intention |url=https://doi.org/10.1016/j.tics.2016.05.010 |journal=Trends in Cognitive Sciences |volume=20 |issue=8 |pages=605–617 |doi=10.1016/j.tics.2016.05.010 |issn=1364-6613}}</ref>
