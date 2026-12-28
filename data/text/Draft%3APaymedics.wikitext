@@ -1,0 +1,34 @@
+{{AfC submission|d|corp|u=StevenAtPaymedics|ns=118|decliner=S0091|declinets=20261228154744|ts=20261228154030}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>wrote the article text myself. Since it's a Company Details page, I included what is true and accurate about our company</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:StevenAtPaymedics|StevenAtPaymedics]] ([[User talk:StevenAtPaymedics|talk]]) 15:40, 28 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:StevenAtPaymedics|StevenAtPaymedics]] ([[User talk:StevenAtPaymedics|talk]]) 15:29, 28 December 2026 (UTC)}}
+
+----
+{{Short description|American medical billing company}}
+{{Draft topics|software|business-and-economics|medicine-and-health|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Infobox company
+| name = Paymedics
+| type = [[Privately held company|Private]]
+| industry = Healthcare
+| hq_location = [[Richardson, Texas]], U.S.
+| services = Medical billing, medical coding, revenue cycle management
+| website = {{URL|https://paymedics.com}}
+}}
+'''Paymedics''' is an American company headquartered in [[Richardson, Texas]],<ref name="bbb">{{cite web |title=Paymedics |url=https://www.bbb.org/us/tx/richardson/profile/medical-supplies/paymedics-0875-91352166 |website=Better Business Bureau |access-date=28 December 2026}}</ref> that provides [[revenue cycle management]] and [[medical billing]] services to healthcare practices and hospitals across the United States.<ref name="home">{{cite web |title=Paymedics |url=https://paymedics.com/ |website=Paymedics |access-date=28 December 2026}}</ref>
+
+== History ==
+According to the company, its founders established the business in response to the administrative challenges associated with managing healthcare revenue cycles.<ref name="about" /> The company reports using [[artificial intelligence]] in its medical billing and coding operations.<ref name="about">{{cite web |title=About Us |url=https://paymedics.com/about-us/ |website=Paymedics |access-date=28 December 2026}}</ref>
+
+== Services ==
+Paymedics provides revenue cycle management services, including medical billing, medical coding, provider credentialing, claims denial management and practice audits.<ref name="oneoseven">{{cite web |last=Mahone |first=Alex |title=Medical Billing Companies in Texas: 10 Scored for 2026 |url=https://www.oneosevenrcm.com/blog/medical-billing-companies-in-texas/ |website=One O Seven RCM |date=8 October 2026 |access-date=28 December 2026}}</ref><ref name="rcmmatter">{{cite web |last=Williams |first=Sara |title=10 Best Medical Billing Companies in Texas 2026 |url=https://rcmmatter.com/medical-billing-companies-in-texas |website=RCM Matter |date=18 November 2026 |access-date=28 December 2026}}</ref> The company also offers virtual medical assistance, remote patient monitoring, chronic care management and digital marketing services.<ref name="about" />
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://paymedics.com/}}

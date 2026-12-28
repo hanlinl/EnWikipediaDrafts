@@ -1,0 +1,55 @@
+{{Short description|Kleopatra - a graphical manager for OpenPGP (using software GnuPG—GPG) and S/MIME (X.509) key}}
+{{Draft topics|internet-culture|software|computing|technology}}
+{{AfC topic|other}}
+{{AfC submission|||ts=20261228145453|u=Virkastoro|ns=2}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Source: https://cs.wikipedia.org/wiki/Kleopatra_(software)</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Virkastoro|Virkastoro]] ([[User talk:Virkastoro|talk]]) 14:54, 28 December 2026 (UTC)}}
+{{Infobox software
+| name = Kleopatra
+| logo = Kleopatra logo.svg
+| screenshot = Kleopatra_software_EN.png
+| caption = List of keys and certificates (the personal key pair is shown in bold).
+| developer = KDE, Tobias Fella
+| programming_language = C++
+| operating_system = Windows, Linux
+| website = https://apps.kde.org/kleopatra/
+}}
+
+'''Kleopatra''' is a graphical manager for [[OpenPGP]]<ref>{{Cite report |url=https://datatracker.ietf.org/doc/rfc9580/ |title=OpenPGP |last=Wouters |first=P. |last2=Huigens |first2=D. |last3=Winter |first3=J. |last4=Niibe |first4=Y. |date=2024-07 |publisher=Internet Engineering Task Force |doi=10.17487/RFC9580}}</ref> (using software [[GNU Privacy Guard|GnuPG]]—GPG) and [[S/MIME]] ([[X.509]])<ref>{{Cite report |url=https://datatracker.ietf.org/doc/rfc8550/ |title=Secure/Multipurpose Internet Mail Extensions (S/MIME) Version 4.0 Certificate Handling |last=Schaad |first=J. |last2=Ramsdell |first2=B. |last3=Turner |first3=S. |date=2019-04 |publisher=Internet Engineering Task Force |doi=10.17487/RFC8550}}</ref> keys and certificates.<ref>{{Cite web |last=OpenPGP |date=2026-12-23 |title=Kleopatra |url=https://www.openpgp.org/software/kleopatra/ |access-date=2026-12-28 |website=OpenPGP |language=en}}</ref> On Windows, it is included in the [[gpg4win]]<ref>{{Cite web |title=Gpg4win -- secure e-mail and file encryption |url=https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Freie-Software/E-Mail-Verschluesselung/GPG4Win/gpg4win.html?nn=918200 |access-date=2026-12-28 |website=Federal Office for Information Security |language=en}}</ref><ref>{{Cite web |title=Gpg4win - About Gpg4win |url=https://gpg4win.org/about.html |archive-url=http://web.archive.org/web/20261201203538/https://gpg4win.org/about.html |archive-date=2026-12-01 |access-date=2026-12-28 |website=www.gpg4win.org}}</ref> software suite; on Linux, it is installed through the package management system. Using GPG from the command line can be difficult and complex. Kleopatra aims to make this easier by providing a user-friendly graphical interface.
+
+== Usage ==
+Comprehensive management of keys and certificates for asymmetric public-key encryption.<ref>{{Cite web |title=Chapter 1. Introduction |url=https://docs.kde.org/stable_kf6/en/kleopatra/kleopatra/introduction.html |access-date=2026-12-28 |website=docs.kde.org}}</ref> Public-key encryption is most commonly used for email communication through an email client (such as [[Mozilla Thunderbird]], [[Claws Mail]], or [[Microsoft Outlook]]), where messages are encrypted (making them inaccessible to unauthorized parties) and digitally signed (to verify their authenticity and integrity).<ref>{{Cite web |last=Hoffman |first=Chris |date=2013-07-02 |title=Why Most Web Services Don't Use End-to-End Encryption |url=https://www.howtogeek.com/166507/why-most-web-services-dont-use-end-to-end-encryption/ |access-date=2026-12-28 |website=How-To Geek |language=en}}</ref>
+
+== Characteristics ==
+If Alice and Bob decide to communicate securely, they must each create a key pair consisting of two keys: one private (secret) key and one public key. They can do this either from the [[Command-line interface|command line]] with <code>gpg --full-gen-key</code> or, more conveniently, in Kleopatra by selecting <code>File > New OpenPGP Key Pair…</code> and entering a name and email address.
+
+S/MIME (Secure/Multipurpose Internet Mail Extensions) public keys use a certificate authority to verify authenticity. This trust is based on trusting the [[certificate authority]].
+
+OpenPGP public keys use a [[web of trust]] or “trust on first use” (TOFU)<ref>{{Cite web |title=GPG Configuration Options (Using the GNU Privacy Guard) |url=https://gnupg.org/documentation/manuals/gnupg/GPG-Configuration-Options.html |access-date=2026-12-28 |website=gnupg.org}}</ref> to verify authenticity. Therefore, when creating new key pairs, Alice and Bob must each upload their public key to an OpenPGP public key server. Bob then downloads Alice’s public key, verifies her fingerprint through a trusted method, signs the key (certify), and can sends it back to keyserver. Alice does the same for Bob’s key.<ref>{{Cite web |title=Operational GPG Commands (Using the GNU Privacy Guard) |url=https://gnupg.org/documentation/manuals/gnupg/Operational-GPG-Commands.html?utm_source=chatgpt.com |access-date=2026-12-28 |website=gnupg.org}}</ref>
+
+The main identifiers of a public key are:
+
+# Name (real name or nickname)
+# Email address
+# Key ID
+# Fingerprint
+
+An OpenPGP public key can then be searched for on a key server using one of these identifiers (items 2–4).
+[[File:Kleopatra_key_details_EN.png|alt=key details|none|frame|Main identifiers of an OpenPGP key]]
+
+== See also ==
+
+* [[Email privacy]]
+* [[Email encryption]]
+
+== External links ==
+
+* [https://keys.openpgp.org/ OpenPGP key server] – allows you to download the public key of the person you’re communicating with.
+* [https://commondocs.org/guides/security/software/pgp-encryption#what-can-i-use-pgp-for PGP Encryption with Kleopatra] - How to encrypt using OpenPGP in Kleopatra.
+* [https://www.lawfaremedia.org/article/end-to-end-encryption-is-a-critical-national-security-tool End-to-End Encryption (E2EE)] - a Critical National Security Tool
+
+==References==
+{{reflist}}
+
+[[Category:Internet privacy]]
+[[Category:Email authentication]]
+[[Category:Public key infrastructure]]
