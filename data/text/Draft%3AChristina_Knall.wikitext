@@ -1,0 +1,59 @@
+{{AfC submission|d|bio|u=Nknall|ns=118|decliner=Sulfurboy|declinets=20261228012944|ts=20261228011557}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The text is an AI-assisted (machine) translation of the Swedish Wikipedia article sv:Christina Knall, see the draft history for attribution. The submitter (Nknall) is the son of the subject.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Nknall|Nknall]] ([[User talk:Nknall|talk]]) 01:15, 28 December 2026 (UTC)}}
+
+----
+{{Short description|Swedish artist (born 1947)}}
+{{Draft topics|women|visual-arts|northern-europe}}
+{{AfC topic|blp}}
+
+{{LLM-assisted translation|lang=sv}}
+<!-- Translation attribution: place {{Translated page|sv|Christina Knall|version=48891158}} on the talk page of this draft, and put in the edit summary: "Content in this edit is translated from the existing Swedish Wikipedia article at [[:sv:Christina Knall]]; see its history for attribution." -->
+{{Use dmy dates|date=December 2026}}
+{{Infobox artist
+| name = Christina Knall
+| birth_date = {{Birth year and age|1947}}
+| birth_place = [[Stockholm]], Sweden
+| education = [[Konstfack]]
+| occupation = Painter, printmaker, textile artist
+}}
+'''Christina Knall''' (born 1947) is a Swedish painter, [[Printmaking|printmaker]] and [[Textile arts|textile artist]].<ref name="Amanda">{{cite web |title=Christina Knall |url=https://www.lexikonettamanda.se/show.php?aid=15157 |website=Lexikonett Amanda |publisher=KULTUR1.se |language=sv |access-date=28 December 2026 |archive-url=https://web.archive.org/web/20160917193319/http://www.lexikonettamanda.se/show.php?aid=15157 |archive-date=17 September 2016 |url-status=live}}</ref>
+
+== Life and career ==
+Knall was born in [[Stockholm]] in 1947 and studied at [[Konstfack]] in Stockholm from 1967 to 1971.<ref name="Amanda"/> She worked with textiles and tapestries and later turned increasingly to oil painting, watercolour and printmaking.<ref name="Amanda"/>
+
+From 1973 she collaborated with the artist Ingrid Nilsson, and many of their works are signed jointly as Nilsson & Knall.<ref name="Amanda"/> Her commissions for public and corporate settings include works for SPP, [[Kooperativa Förbundet]], [[SEB Group|SE-banken]], Trygg-Hansa, [[Skandia]], [[Saab-Scania]] in Södertälje, [[Länsförsäkringar]], PK-banken and the [[Swedish Trade Union Confederation]], as well as for hospitals and health centres.<ref name="Amanda"/> Together with Ingrid Nilsson-Olsson she made ceiling paintings depicting water scenes at Vår gård.<ref name="DN">{{cite news |title=Sommarnöjet som alltid har konst på schemat |url=https://www.dn.se/arkiv/pa-stan/sommarnojet-som-alltid-har-konst-pa-schemat/ |work=[[Dagens Nyheter]] |date=7 March 1997 |language=sv |access-date=28 December 2026 |url-access=subscription}}</ref>
+
+Her paintings include views of Stockholm and scenes of parties, with friends gathered around food and drink and dancing.<ref name="SD">{{cite magazine |title=Färgstarkt vernissage lockade |url=https://www.ziniounlimited.com/se/publications/svensk-damtidning/34003/issues/673677/articles |magazine=[[Svensk Damtidning]] |issue=5 |year=2025 |language=sv |access-date=28 December 2026}}</ref><ref name="Lifestyle">{{cite magazine |title=Stockholm i mitt hjärta |url=https://www.ziniounlimited.com/se/publications/lifestyle-magazine-sweden/45908/issues/737257/articles |magazine=Lifestyle Magazine Sweden |issue=86/87 |year=2026 |language=sv |access-date=28 December 2026}}</ref> She has also worked in glass art.<ref name="SD"/> She divides her time between Sweden and France.<ref name="SD"/>
+
+Knall exhibits at Galleri Knall<ref name="Amanda"/> and runs her own studio shop on Hornsgatspuckeln.<ref name="Vastrum">{{cite web |title=Christina Knall |url=https://www.vastrumkonstrum.se/christina_knall.html |publisher=Västrum Konstrum |language=sv |access-date=28 December 2026}}</ref>
+
+== Collections and exhibitions ==
+A 1974 woven textile work by Knall, made of wool, linen and metal thread, is held by Helsingborgs museum in [[Helsingborg]].<ref name="Helsingborg">{{cite web |title=Konsttextil (inventory no. 4802-2010) |url=https://museum.helsingborg.se/object/223756 |publisher=Helsingborgs museum |language=sv |access-date=28 December 2026}}</ref>
+
+She has exhibited at Galleri 55 in [[Västervik]]<ref name="Amanda"/> and at Västrum Konstrum in Västervik in 2006.<ref name="Vastrum"/> In 2013 and 2014 she was one of 21 Swedish artists in a group exhibition at [[Nice Côte d'Azur Airport]].<ref name="Nice">{{cite web |last=Almroth |first=Åke |title=Svensk Konst –Vernissage |url=https://www.consulat-suede.fr/artiklar/486/svensk-konst-%E2%80%93vernissage/ |publisher=Consulate of Sweden in Nice |date=3 December 2013 |language=sv |access-date=28 December 2026}}</ref>
+
+== References ==
+{{Reflist}}
+
+== Further reading ==
+* {{cite book |last=Hellström |first=Göran |title=Christina Knall: happy days |publisher=Kolofon |year=2014 |language=sv, en, fr |url=https://libris.kb.se/q82bpvs209hlscx}}
+
+== External links ==
+* [https://knall.com/eng/ Official website]
+
+{{Authority control}}
+
+{{DEFAULTSORT:Knall, Christina}}
+{{Draft categories|
+[[Category:1947 births]]
+[[Category:Living people]]
+[[Category:20th-century Swedish painters]]
+[[Category:21st-century Swedish painters]]
+[[Category:20th-century Swedish women painters]]
+[[Category:21st-century Swedish women painters]]
+[[Category:Swedish printmakers]]
+[[Category:Swedish textile artists]]
+[[Category:Artists from Stockholm]]
+[[Category:Konstfack alumni]]
+}}

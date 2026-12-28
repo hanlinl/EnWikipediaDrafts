@@ -1,0 +1,73 @@
+{{Short description|American physicist and engineer}}
+{{Draft topics|biography|physics}}
+{{AfC topic|bdp}}
+{{AfC submission|||ts=20261228043005|u=~2026-66958-36|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to assist with formatting citations, and correcting Wikipedia markup and infobox errors.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-66958-36|~2026-66958-36]] ([[User talk:~2026-66958-36|talk]]) 04:30, 28 December 2026 (UTC)}}
+{{AfC submission|t||ts=20261228041650|u=~2026-66958-36|ns=118|demo=}}
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox scientist
+| name = Walter Gerard Driscoll
+| birth_date = 1917
+| death_date = {{Death date|1993|5|3}}
+| fields = [[Physics]], [[Optics]], [[Biomedical engineering]]
+| education = [[Boston College]]<br />[[Brown University]]
+| workplaces = [[Federal Bureau of Investigation]]<br />Baird-Atomic<br />Boston College<br />St. Vincent Hospital
+| known_for = Editor of the ''Handbook of Optics'' (1978)
+}}
+
+'''Walter Gerard Driscoll''' (1917–1993) was an American physicist and engineering researcher.
+
+== Education and early scientific work ==
+
+Driscoll received a Bachelor of Science degree from Boston College in 1938 and was appointed a physics fellow there.<ref>[https://archive.org/details/bostoncollegecol3839bost ''Boston College Bulletin, 1938–1939''], pp. 20, 26, 32.</ref>
+
+He subsequently received a master's degree in physics in 1940; his surviving thesis concerns electromechanical circuits under weight and size constraints.<ref>{{cite web |title=Boston College Libraries master's thesis catalogue |url=https://bc.primo.exlibrisgroup.com/nde/fulldisplay?docid=alma99106019970001021&vid=01BC_INST:bclib_nde&lang=en |publisher=Boston College Libraries}}</ref>
+
+Brown University's catalogue records his 1953 doctoral dissertation on acoustic disturbances in a moving compressible fluid.<ref>{{cite web |title=Brown University thesis database |url=https://library.brown.edu/theses/theses.php?task=search |publisher=Brown University Library}}</ref>
+
+== Federal scientific service ==
+
+Contemporary publications establish Driscoll's affiliation with the FBI's technical laboratory during the Second World War. A 1942 optics paper identifies his professional affiliation, and a July 1945 FBI publication includes a laboratory photograph captioned with his name.<ref>{{cite journal |last=Driscoll |first=Walter G. |title=Optics in Sabotage and Espionage |journal=Journal of the Optical Society of America |year=1942 |volume=32 |issue=3 |pages=134–138 |doi=10.1364/JOSA.32.000134}}</ref><ref>[https://fbistudies.com/wp-content/uploads/2015/04/FBI-This-Week-7-July-1945.pdf#page=14 ''FBI This Week''], July 1945, pp. 12–13.</ref>
+
+== Industrial optics ==
+
+In 1957 ''Electronics'' reported his appointment as vice president of research at Baird-Atomic.<ref>[https://www.worldradiohistory.com/Archive-Electronics/50s/Electronics-1957-04.pdf#page=366 ''Electronics''], April 1, 1957, p. 366.</ref>
+
+On January 13, 1957, Driscoll appeared in ''Seeing in the Dark'', an educational television program now preserved by Johns Hopkins University Libraries.<ref>{{cite web |title=Seeing in the Dark |url=https://digitalcollections.library.jhu.edu/Documents/Detail/seeing-in-the-dark/82298 |publisher=Johns Hopkins University Libraries |date=January 13, 1957}}</ref>
+
+The 1960 Institute of Radio Engineers directory identifies him as Baird-Atomic vice president of research and records senior membership dating from 1956.<ref>[https://www.worldradiohistory.com/Archive-IRE/60s/IRE-Directory-1960-Members.pdf#page=165 ''IRE Directory''], 1960, p. 165.</ref>
+
+== University research ==
+
+Boston College established a university research administration under Driscoll in 1963. A 1967 student newspaper article also identifies him as director of university research.<ref>{{cite web |title=Boston College: Office for Sponsored Programs |url=https://findingaids.bc.edu/agents/corporate_entities/272 |publisher=John J. Burns Library, Boston College}}</ref><ref>{{cite news |title=Research: Do we want it? |newspaper=The Heights |date=May 5, 1967 |url=https://newspapers.bc.edu/?a=d&d=bcheights19670505.2.62}}</ref>
+
+== Biomedical engineering ==
+
+By 1975, Driscoll held a facilities development and biomedical engineering leadership position at St. Vincent Hospital in Worcester, Massachusetts. He coauthored published research on a biomedical engineering internship program, a study cited in later literature on engineering education.<ref>[https://digital.wpi.edu/pdfviewer/2r36v128x ''WPI Journal''], February 1975, p. 8.</ref><ref>{{cite journal |last1=Peura |first1=R. A. |last2=Boyd |first2=J. R. |last3=Shahnarian |first3=A. |last4=Driscoll |first4=W. G. |last5=Wheeler |first5=H. B. |title=Organization and function of a hospital biomedical engineering internship program |journal=IEEE Transactions on Biomedical Engineering |year=1975 |volume=22 |issue=2 |pages=134–140 |doi=10.1109/TBME.1975.324433 |pmid=1123243}}</ref><ref>{{cite journal |title=Synthetic biology education and pedagogy: a review of evolving practices in a growing discipline |journal=Frontiers in Education |year=2024 |doi=10.3389/feduc.2024.1441720 |doi-access=free}}</ref>
+
+== Publications and inventions ==
+
+Driscoll edited the Optical Society of America's 1978 ''Handbook of Optics'', a compiled reference work published by McGraw-Hill. William Vaughan was associate editor.<ref>{{cite journal |title=Books Received |journal=Review of Scientific Instruments |year=1978 |volume=49 |issue=11 |page=1604 |url=https://hdl.handle.net/2027.42/70375#page=2}}</ref>
+
+A United States patent granted in 1970 also lists Driscoll as a co-inventor of a spectroscopic apparatus.<ref>{{cite web |title=Temperature compensated spectroscopic apparatus, US3503685A |url=https://patents.google.com/patent/US3503685A/en |date=March 31, 1970}}</ref>
+
+== Selected publications ==
+
+* Driscoll, Walter G. (1942). "Optics in Sabotage and Espionage". ''Journal of the Optical Society of America'', 32(3), 134–138.
+* Peura, R. A.; Boyd, J. R.; Shahnarian, A.; Driscoll, W. G.; Wheeler, H. B. (1975). "Organization and function of a hospital biomedical engineering internship program". ''IEEE Transactions on Biomedical Engineering'', 22(2), 134–140.
+* Driscoll, Walter G., ed.; Vaughan, William, associate ed. (1978). ''Handbook of Optics''. McGraw-Hill.
+
+== Death ==
+
+Boston College's 1993 alumni magazine records Driscoll's death on May 3 of that year.<ref>[https://archive.org/details/bostoncollegemagf1993bost ''Boston College Magazine''], Fall 1993, p. 30.</ref>
+
+== References ==
+
+{{Reflist}}
+
+== External links ==
+
+* [https://digitalcollections.library.jhu.edu/Documents/Detail/seeing-in-the-dark/82298 Seeing in the Dark (1957)] — Johns Hopkins University Libraries
+* [https://patents.google.com/patent/US3503685A/en United States Patent 3503685]
+
+{{DEFAULTSORT:Driscoll, Walter Gerard}}
