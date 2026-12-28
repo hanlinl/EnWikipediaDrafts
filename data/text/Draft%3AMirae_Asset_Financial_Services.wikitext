@@ -1,0 +1,96 @@
+{{AfC submission|d|ai|u=FinWizard94|ns=118|decliner=TurquoiseGoose|declinets=20261228115810|reason2=corp|ts=20261228094705}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiI used ChatGPT to review my original draft, suggest editorial revisions to improve neutrality, convert the content into Wikipedia markup, format citations and assist with the Articles for Creation submission process.
+
+Chat transcript: [https://chatgpt.com/share/6b322f7e-08bc-83e8-87c7-d157ae6b6d15](https://chatgpt.com/share/6b322f7e-08bc-83e8-87c7-d157ae6b6d15)</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:FinWizard94|FinWizard94]] ([[User talk:FinWizard94|talk]]) 09:47, 28 December 2026 (UTC)}}
+
+----
+{{Short description|Indian non-banking financial company}}
+{{Draft topics|south-asia|business-and-economics}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = Mirae Asset Financial Services (India) Private Limited
+| type = Private
+| industry = Financial services
+| founded = {{Start date|2020|2|13|df=yes}}
+| headquarters_location = [[Mumbai]], Maharashtra, India
+| key_people = Ravi Doshi (CEO)
+| products = Loans against mutual funds and shares
+| website = {{URL|https://www.miraeassetfin.com/}}
+}}
+
+'''Mirae Asset Financial Services (India) Private Limited''' is an Indian [[non-banking financial company]] headquartered in [[Mumbai]], Maharashtra.<ref name="crisil">{{cite web
+ |title=Mirae Asset Financial Services (India) Private Limited
+ |url=https://www.crisilratings.com/mnt/winshare/Ratings/RatingList/RatingDocs/MiraeAssetFinancialServicesIndiaPrivateLimited_October%2023_%202026_RR_407278.html
+ |publisher=Crisil Ratings
+ |date=23 October 2026
+}}</ref> Part of [[Mirae Asset Financial Group]], the company provides loans against mutual funds and shares.<ref name="crisil"/><ref name="moneycontrol">{{cite news
+ |title=Loans against mutual funds: Borrowers not eligible for higher loan amount when market rises during tenure
+ |url=https://www.moneycontrol.com/news/business/personal-finance/loans-against-mutual-fundsborrowers-not-eligible-for-higher-loan-amount-when-market-rises-during-tenure-mirae-asset-financial-services-ceo-12765988.html
+ |work=Moneycontrol
+}}</ref>
+
+== History ==
+
+The company was incorporated on 13 February 2020. The [[Reserve Bank of India]] issued it a Certificate of Registration (No. N-13.02408) on 23 February 2021.<ref name="crisil"/> It began lending in July 2022 with the launch of its loan against mutual funds.<ref>{{cite news
+ |author=BS Reporter
+ |title=Mirae NBFC arm floats new product offering loans against MF holdings
+ |url=https://www.business-standard.com/article/markets/mirae-nbfc-arm-floats-new-product-offering-loans-against-mf-holdings-122070400803_1.html
+ |work=Business Standard
+ |date=4 July 2022
+}}</ref> By 2024, the company was also lending against listed shares.<ref name="moneycontrol"/>
+
+In November 2024, Mirae Asset Financial Group completed its acquisition of the [[Sharekhan]] group, which included the lending company subsequently renamed Mirae Asset Sharekhan Financial Services Limited.<ref>{{cite news
+ |last=Awasthi
+ |first=Nishtha
+ |title=Mirae Asset Financial Group completes acquisition of Sharekhan
+ |url=https://economictimes.indiatimes.com/markets/stocks/news/mirae-asset-financial-group-completes-acquisition-of-sharekhan/articleshow/115765375.cms
+ |work=The Economic Times
+ |date=28 November 2024
+}}</ref><ref name="icra">{{cite web
+ |title=Mirae Asset Financial Services (India) Private Limited
+ |url=https://www.icra.in/Rating/GetRationalReportFilePdf?id=141655
+ |publisher=ICRA
+ |date=18 March 2026
+ |format=PDF
+}}</ref>
+
+Following a Reserve Bank of India directive to consolidate the group's Indian lending businesses, the Mumbai bench of the [[National Company Law Tribunal]] approved the amalgamation in February 2026.<ref name="icra"/><ref>{{cite news
+ |last=Lotlikar
+ |first=Pranali
+ |title=NCLT Clears Mirae Asset NBFC Merger Following RBI Directive For Consolidation
+ |url=https://www.freepressjournal.in/mumbai/mumbai-news-nclt-clears-mirae-asset-nbfc-merger-following-rbi-directive-for-consolidation
+ |work=The Free Press Journal
+ |date=25 February 2026
+}}</ref> The merger took effect on 11 March 2026, consolidating the group's Indian lending operations under Mirae Asset Financial Services (India).<ref name="merger">{{cite web
+ |title=Communication on the merger of MASF with MAFS
+ |url=https://www.sharekhan.com/MediaGalary/Newsletter/Merger-of-MASF-with-MAFS-120326-web.html
+ |publisher=Mirae Asset Sharekhan
+ |date=19 March 2026
+}}</ref>
+
+On 10 September 2026, Ravi Doshi succeeded Krishna Kanhaiya as chief executive officer. Doshi had previously led Mirae Asset Sharekhan Financial Services Limited.<ref name="crisil"/><ref>{{cite news
+ |title=Mirae Asset Financial Services appoints Ravi Doshi as CEO
+ |url=https://hr.economictimes.indiatimes.com/amp/news/industry/mirae-asset-financial-services-appoints-ravi-doshi-as-ceo/134068795
+ |work=ETHRWorld
+ |date=11 September 2026
+}}</ref>
+
+== Operations ==
+
+The company provides loans against mutual fund units and listed shares.<ref name="moneycontrol"/> Its lending against shares facility accepts eligible securities held in [[demat account]]s with [[National Securities Depository Limited]] (NSDL) and [[Central Depository Services]] (CDSL). The facility was extended to CDSL account holders in August 2026.<ref>{{cite web
+ |title=Mirae Asset Financial Services Launches Digital Loan Against Shares for CDSL Demat Holders
+ |url=https://investmentguruindia.com/newsdetail/mirae-asset-financial-services-launches-digital-loan-against-shares-for-cdsl-demat-holders605827
+ |website=InvestmentGuruIndia
+ |date=11 August 2026
+ |type=Press release
+}}</ref>
+
+The company also provides branch-assisted lending against securities, a facility previously offered by Mirae Asset Sharekhan Financial Services Limited.<ref name="merger"/>
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://www.miraeassetfin.com/}}

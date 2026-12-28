@@ -1,0 +1,222 @@
+{{AI-generated|reason=[[Special:Diff/1393652170]]|date=December 2026}}
+{{AfC submission|d|ai|u=Alejandra.felixdiaz|ns=118|decliner=Gurkubondinn|declinets=20261228074856|ts=20261228064244}} <!-- Do not remove this line! -->
+{{AfC submission|d|ilc|u=Alejandra.felixdiaz|ns=118|decliner=TurquoiseGoose|declinets=20261228062906|small=yes|ts=20261228055503}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: nowikiI used ChatGPT to assist with the translation and adaptation of the existing Spanish Wikipedia article into English, including its structure, formatting, internal links and bibliographic references.
+
+Following the initial reviewer's feedback, AI assistance was also used to identify additional sources and incorporate inline citations.
+
+I am the granddaughter of the subject and have disclosed this relationship on the draft's talk page. I welcome independent editorial review and any further recommendations regarding the article's content and sourcing.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Alejandra.felixdiaz|Alejandra.felixdiaz]] ([[User talk:Alejandra.felixdiaz|talk]]) 06:42, 28 December 2026 (UTC)}}
+
+----
+{{Short description|Spanish painter and sculptor}}
+{{Draft topics|biography|visual-arts|southern-europe}}
+{{AfC topic|other}}
+
+{{Infobox artist
+| name = José Manuel Félix Magdalena
+| birth_date = {{Birth date and age|1941|10|14|df=yes}}
+| birth_place = Brañanoveles, [[Mieres, Asturias|Mieres]], Asturias, Spain
+| field = Painting, sculpture, drawing
+| training = [[University of Oviedo]]
+}}
+
+'''José Manuel Félix Magdalena''' (born 14 October 1941) is a Spanish painter and sculptor from [[Asturias]]. His public sculptures include monuments depicting the Asturian mining industry and regional cultural traditions.<ref name="urban">{{cite web
+ |title=José Manuel Félix Magdalena
+ |url=https://esculturaurbana.com/podescultor/felix-magdalena-jose-manuel/
+ |website=Escultura Urbana
+ |language=es
+ |access-date=28 December 2026
+}}</ref><ref name="municipal-exhibition">{{cite web
+ |title=Exposición «El arte por el arte», pinturas y esculturas de José M. Félix Magdalena
+ |url=https://www.mieres.es/evento/exposicion-el-arte-por-el-arte-pinturas-y-esculturas-de-jose-m-felix-magdalena-22jun-11sep/
+ |publisher=Ayuntamiento de Mieres
+ |language=es
+ |access-date=28 December 2026
+}}</ref>
+
+== Biography ==
+[[File:Troyas Polemos.jpg|thumb|''Troyas Polemos''.]]
+[[File:M. Llaneza.jpg|thumb|Manuel Llaneza.]]
+
+=== Early life and education ===
+
+Félix Magdalena was born in Brañanoveles, in the municipality of Mieres, on 14 October 1941. He grew up in an Asturian mining community and attended the Aniceto Sela school, the Lastra Academy and the apprentice school of Fábrica de Mieres.<ref name="municipal-exhibition"/><ref name="artist-biography">{{cite web
+ |title=Biography
+ |url=https://felixmagdalena.com/en/biografia.html
+ |website=Félix Magdalena
+ |access-date=28 December 2026
+}}</ref>
+
+He trained in mining engineering and completed his technical engineering studies in 1963. He subsequently worked in the mining industry and obtained a degree in [[Art history|art history]] from the [[University of Oviedo]].<ref name="municipal-exhibition"/><ref name="artist-biography"/>
+
+=== Artistic training and career ===
+
+Félix Magdalena is largely self-taught. He developed his artistic practice alongside his career in the mining industry.<ref name="urban"/><ref name="artist-biography"/>
+
+According to his official biography, he established his art studio in Oviedo in 1975 and continued his professional career in the mining industry until 1993.<ref name="artist-biography"/>
+
+He received third prize in painting at a provincial art competition in 1967 and first prize at the corresponding competition in 1968.<ref name="artist-biography"/>
+
+=== Artistic style and subject matter ===
+
+His public sculptures include realist and naturalist representations of miners, portraits and subjects associated with Asturian cultural traditions.
+
+His bronze monument to retired miners in Turón depicts the passing of a mining lamp from an older worker to a younger miner. The municipal heritage catalogue describes the work as naturalistic and identifies similarities with the mining subjects of Belgian sculptor [[Constantin Meunier]].<ref name="miners">{{cite web
+ |title=Monumento al Minero Jubilado
+ |url=https://www.mieres.es/turismo/patrimonio/patrimonio-artistico/monumento-al-minero-jubilado/
+ |publisher=Ayuntamiento de Mieres
+ |language=es
+ |access-date=28 December 2026
+}}</ref>
+
+His sculpture ''El escanciador de sidra'' depicts the traditional Asturian practice of pouring cider. The bronze figure also functions as a fountain and incorporates a pose associated with classical sculpture.<ref name="cider">{{cite web
+ |title=Escanciador de Sidra
+ |url=https://www.mieres.es/turismo/patrimonio/patrimonio-artistico/escanciador-de-sidra/
+ |publisher=Ayuntamiento de Mieres
+ |language=es
+ |access-date=28 December 2026
+}}</ref>
+
+== Exhibitions ==
+[[File:Gigantomaquia_-_dibujo.jpg|thumb|''Gigantomachy'', drawing.]]
+
+His exhibitions and participation in art competitions include the following:<ref name="urban"/>
+
+* 1965 – Provincial drawing exhibition, Royal Institute of Asturian Studies, Oviedo.
+* 1967 – ''Hijos de Mieres'' exhibition.
+* 1967 – Provincial workers' art competition, Oviedo.
+* 1968 – Provincial workers' art competition, Oviedo.
+* 1969 – ''Hijos de Mieres'' exhibition.
+* 1969 – National workers' art competition, Barcelona.
+* 1975 – ''Hijos de Mieres'' exhibition.
+* 1980 – Exhibition commemorating the 125th anniversary of the School of Mines in Mieres.
+* 1993 – Solo exhibition, Faculty of Geography and History, El Milán Campus, University of Oviedo.
+* 1995 – ''Hijos de Mieres'' exhibition.
+* 2013 – ''Contraste y Armonía'', Campus of Mieres.
+
+In 2022, the Mieres Centru Cultural hosted an exhibition of his paintings and sculptures entitled ''El arte por el arte'' (Art for Art's Sake), from 22 June to 11 September.<ref name="municipal-exhibition"/>
+
+== Public works ==
+
+{| class="wikitable sortable"
+! Year
+! Work
+! Location
+! Reference
+|-
+| 1979
+| Monument to the retired miner
+| San Francisco neighbourhood, Turón
+| <ref name="miners"/>
+|-
+| 1982
+| ''El escanciador de sidra'' (The Cider Pourer)
+| Plaza del Requexu, Mieres
+| <ref name="cider"/>
+|-
+| 1984
+| Monument to the miners
+| [[Cangas del Narcea]]
+| <ref name="urban"/>
+|-
+| 1984
+| Monument to [[Francisco Goya]]
+| Plaza de Goya, Mieres
+| <ref name="goya">{{cite web
+ |title=Monumento a Goya
+ |url=https://www.mieres.es/turismo/patrimonio/patrimonio-artistico/monumento-a-goya/
+ |publisher=Ayuntamiento de Mieres
+ |language=es
+ |access-date=28 December 2026
+}}</ref>
+|-
+| 1984
+| Bust of Salustiano Fernández
+| Rozamayor recreational area, Mieres
+| <ref name="urban"/>
+|-
+| 1985
+| Monument to Mayor Vital Álvarez Buylla
+| Outside the church of La Peña, Mieres
+| <ref name="urban"/>
+|-
+| 1986
+| Bust of Vital Álvarez Buylla
+| Vital Álvarez Buylla Hospital, Mieres
+| <ref name="urban"/>
+|-
+| 1995
+| Memorial to miners killed in accidents
+| El Batán, Mieres
+| <ref name="urban"/>
+|-
+| 1998
+| Monument to Vicente Vallina
+| Plaza Mayor, Sotrondio
+| <ref name="urban"/>
+|-
+| 2006
+| Commemorative plaque
+| Casa de la Música, Mieres
+| <ref name="urban"/>
+|-
+| Undated
+| Portrait of Víctor Alperi
+| Municipal art collection, Mieres
+| <ref>{{cite web
+ |title=Fondo artístico municipal
+ |url=https://www.mieres.es/turismo/patrimonio/patrimonio-artistico/fondo-artistico-municipal/
+ |publisher=Ayuntamiento de Mieres
+ |language=es
+ |access-date=28 December 2026
+}}</ref>
+|}
+
+== Other artistic works ==
+
+[[File:Centauromaquia.jpg|thumb|''Centauromachy''.]]
+[[File:Lucha de Heracles con el león de Nemea.jpg|thumb|''Heracles and the Nemean Lion''.]]
+
+His artistic production also includes painting, portraiture and sculpture. Examples of his paintings and sculptures were presented in the 2022 exhibition at Mieres Centru Cultural.<ref name="municipal-exhibition"/>
+
+== Publications ==
+
+* Félix Magdalena, José Manuel (1992). ''Siguiendo las estrellas por caminos de Europa hacia Santiago''. ISBN 84-604-3653-5.
+
+[[File:Monumento al minero jubilado Turón Asturias.jpg|thumb|Monument to the retired miner, Turón, Asturias.]]
+
+== References ==
+{{Reflist}}
+
+== Bibliography ==
+
+* ''Gran Enciclopedia Asturiana''. Silverio Cañada, Gijón, 1970. ISBN 84-7286-130-9.
+* Cabal, Arturo (2001). ''Asturias. Arte por concejos''. Cajastur, Oviedo.
+* Cuervo, J. Interview with José Manuel Félix Magdalena. ''[[La Nueva España]]'', 4 December 1984.
+* Gancedo, L. Interview with José Manuel Félix Magdalena. ''La Nueva España'', 20 September 1992.
+* Castaño, P. Interview with José Manuel Félix Magdalena. ''La Nueva España'', 27 September 1998.
+* Bouza, A. Interview in the series ''Hombres de Asturias''. ''La Voz de Asturias'', 24 February 1980.
+* ''Minería y Siderurgia'', issues from 1980, 1985 and 1993.
+* ''Hulla'' magazine and information bulletins published by HUNOSA.
+* ''Boletín de la Asociación Asturleonesa del Camino de Santiago'', no. 6, December 1995.
+* Articles in ''Región'' (Oviedo), ''Voluntad'' (Gijón) and ''Comarca'' (Mieres).
+
+== External links ==
+
+{{Commons category|José Manuel Félix Magdalena}}
+
+* [https://felixmagdalena.com/ Official website]
+* [https://esculturaurbana.com/podescultor/felix-magdalena-jose-manuel/ Artist's profile at Escultura Urbana]
+
+{{Authority control}}
+
+{{Draft categories|
+[[Category:1941 births]]
+[[Category:People from Mieres, Asturias]]
+[[Category:Spanish male painters]]
+[[Category:Spanish male sculptors]]
+[[Category:20th-century Spanish painters]]
+[[Category:20th-century Spanish sculptors]]
+[[Category:University of Oviedo alumni]]
+}}
