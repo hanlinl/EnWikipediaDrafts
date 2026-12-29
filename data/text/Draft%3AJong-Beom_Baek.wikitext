@@ -1,0 +1,77 @@
+{{AfC submission|d|ai|u=Eh7song|ns=118|decliner=Sulfurboy|declinets=20261229034629|ts=20261229030710}} <!-- Do not remove this line! -->
+{{AfC submission|d|ns|u=Eh7song|ns=118|decliner=Z. Patterson|declinets=20261229022201|reason2=resume|small=yes|ts=20261229021508}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow AI usage such as you disclosed and is present in this draft. Please see [[WP:NOLLM]] . [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 03:46, 29 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Chat-GPT to have source of this draft. I provided Jong-Beom Baek's original draft and asked to fix the errors from first declined message.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Eh7song|Eh7song]] ([[User talk:Eh7song|talk]]) 03:07, 29 December 2026 (UTC)}}
+
+{{AfC comment|1=This biography of a living person is completely unsourced and reads similarly to a CV. [[User:Z. Patterson|Z. Patterson]] ([[User talk:Z. Patterson|talk]]) 02:22, 29 December 2026 (UTC)}}
+
+----
+{{Short description|South Korean chemical engineer and polymer scientist}}
+{{Draft topics|biography|east-asia|stem}}
+{{AfC topic|blp}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox scientist
+| name              = Jong-Beom Baek
+| native_name       = 백종범
+| native_name_lang  = ko
+| fields            = [[Chemical engineering]], [[polymer science]], [[mechanochemistry]], [[nanomaterials]]
+| workplaces        = [[Ulsan National Institute of Science and Technology]] (UNIST)<br />[[Chungbuk National University]]<br />[[Air Force Research Laboratory]]
+| alma_mater        = [[Kyungpook National University]] (B.S., M.S.)<br />[[University of Akron]] (Ph.D.)
+| known_for         = Dynamic mechanochemistry, edge-selectively functionalized graphitic nanoplatelets, covalent organic frameworks
+| awards            = Clarivate Highly Cited Researcher (2018–2026)<br />Toray Science and Technology Prize (2022)<br />National Academy of Sciences of the Republic of Korea Award (2023)
+}}
+
+'''Jong-Beom Baek''' ({{Korean|hangul=백종범|hanja=白鍾範}}) is a South Korean chemical engineer and polymer scientist. He is a Distinguished Professor in the Department of Energy and Chemical Engineering at the [[Ulsan National Institute of Science and Technology]] (UNIST), where he also served as Director of the Center for Dimension-Controllable Organic Frameworks (2014–2026).<ref name="UNIST_profile">{{cite web |title=Jong-Beom Baek – School of Energy and Chemical Engineering |url=https://unist.ac.kr |website=Ulsan National Institute of Science and Technology |access-date=29 December 2026}}</ref> His research spans dynamic [[mechanochemistry]], carbon nanostructures, [[covalent organic framework]]s (COFs), [[electrocatalysis]], and [[polymer chemistry]].
+
+== Education ==
+Baek earned a Bachelor of Science in Industrial Chemistry in 1991 and a Master of Science in Polymer Engineering in 1993 from [[Kyungpook National University]] in South Korea. He subsequently moved to the United States to pursue doctoral studies, receiving a Ph.D. in Polymer Science from the [[University of Akron]] in 1998.
+
+== Career ==
+Following his doctorate, Baek worked as a postdoctoral fellow at the Liquid Crystal Institute (LCI) at [[Kent State University]] from 1998 to 1999. From 1999 to 2003, he served as a research scientist in the Polymer Branch of the [[Air Force Research Laboratory]] (AFRL/UDRI).
+
+In 2003, Baek returned to South Korea and joined the Department of Chemical Engineering at [[Chungbuk National University]] as an assistant professor, becoming an associate professor in 2007. In 2008, he moved to the [[Ulsan National Institute of Science and Technology]] (UNIST) as a professor in the Department of Energy and Chemical Engineering, where he was later appointed Distinguished Professor.<ref name="UNIST_profile" /> From 2014 to 2026, he directed the Center for Dimension-Controllable Organic Frameworks at UNIST, supported by the Leader Research Program of the National Research Foundation of Korea (NRF).
+
+During his academic career, Baek held several visiting appointments, including visiting researcher in the School of Materials Science and Engineering at the [[Georgia Institute of Technology]] (with Satish Kumar, 2008–2009), visiting professor at the [[Pacific Northwest National Laboratory]] (PNNL, 2016–2017), and Mercator Fellow visiting researcher at [[TU Dresden]] in Germany (with [[Xinliang Feng]], 2023–2024).
+
+== Research ==
+Baek's research focuses on sustainable materials synthesis and energy conversion technologies:
+* '''Dynamic mechanochemistry:''' Developing ball-milling and mechanochemical methods for ambient [[ammonia]] synthesis, [[carbon dioxide]] reduction and fixation, [[hydrogen production]], [[urea]] synthesis, and mixed [[plastic recycling|plastic waste upcycling]].<ref name="SciTech_2020">{{cite news |title=이달의 과학기술인상에 백종범 UNIST 교수 |trans-title=UNIST Professor Jong-Beom Baek wins Scientist of the Month Award |url=https://yna.co.kr |work=Yonhap News Agency |date=4 November 2020 |access-date=29 December 2026}}</ref><ref name="Joule_2026a">{{cite journal |last1=Baek |first1=Jong-Beom |display-authors=etal |title=Mechanochemistry drives the mild activation of stable small molecules |journal=Joule |date=2026 |volume=10 |pages=102358 |doi=10.1016/j.joule.2026.102358}}</ref>
+* '''Carbon nanostructures and graphene:''' Synthesizing edge-selectively functionalized graphitic nanoplatelets (EFGnPs) for scalable applications, including industrial technology transfer completed in 2026.<ref name="DongA_Graphene">{{cite news |title=백종범 UNIST 교수, 그래핀 대량생산 원천기술 개발 |trans-title=UNIST Professor Jong-Beom Baek develops core technology for mass production of graphene |url=https://dongascience.com |work=Dong-A Science |date=2016 |access-date=29 December 2026}}</ref>
+* '''Organic frameworks:''' Designing and synthesizing two- and three-dimensional [[covalent organic framework]]s (COFs) and porous organic frameworks (POFs).
+* '''Electrocatalysis and energy devices:''' Developing catalysts for the [[hydrogen evolution reaction]] (HER), [[water splitting]], and [[fuel cell]]s.
+* '''Organic plastic magnets:''' Conducting theoretical verification and experimental demonstrations of metal-free organic magnetism.<ref name="Toray_2022">{{cite news |title=제5회 한국도레이 과학기술상 수상자에 백종범·조길원 교수 |trans-title=Professors Jong-Beom Baek and Kilwon Cho win 5th Korea Toray Science and Technology Prize |url=https://hankyung.com |work=The Korea Economic Daily |date=5 September 2022 |access-date=2026-12-29}}</ref>
+
+== Selected publications ==
+* {{cite journal |last1=Baek |first1=Jong-Beom |display-authors=etal |title=Mechanochemistry drives the mild activation of stable small molecules |journal=[[Joule (journal)|Joule]] |date=2026 |volume=10 |pages=102358 |doi=10.1016/j.joule.2026.102358}}
+* {{cite journal |last1=Baek |first1=Jong-Beom |display-authors=etal |title=Reaching the theoretical limit of H<sub>2</sub> production from the self-limiting silicon-water reaction via mechanochemistry |journal=[[Joule (journal)|Joule]] |date=2026 |doi=10.1016/j.joule.2026.102389}}
+* {{cite journal |last1=Han |first1=Gao-Feng |last2=Li |first2=Feng |last3=Chen |first3=Zhi-Wen |last4=Coppex |first4=Cédric |last5=Kim |first5=Seok-Jin |last6=Noh |first6=Hyuk-Jun |last7=Fu |first7=Zhong |last8=Lu |first8=Yalin |last9=Singh |first9=Chandra Veer |last10=Siahrostami |first10=Samira |last11=Jiang |first11=Qing |last12=Baek |first12=Jong-Beom |title=Mechanochemistry for ammonia synthesis under mild conditions |journal=[[Nature Nanotechnology]] |date=2021 |volume=16 |issue=3 |pages=325–330 |doi=10.1038/s41565-020-00809-9 |pmid=33257862}}
+* {{cite journal |last1=Jeon |first1=In-Yup |last2=Shin |first2=Yeon-Ran |last3=Sohn |first3=Gyu-Jin |last4=Choi |first4=Hwa-Jin |last5=Bae |first5=Seo-Yoon |last6=Mahmood |first6=Javeed |last7=Jung |first7=Sun-Min |last8=Seo |first8=Jeong-Min |last9=Kim |first9=Min-Jung |last10=Chang |first10=Dong Wook |last11=Dai |first11=Liming |last12=Baek |first12=Jong-Beom |title=Edge-carboxylated graphene nanosheets via ball milling |journal=[[Proceedings of the National Academy of Sciences of the United States of America]] |date=2012 |volume=109 |issue=15 |pages=5588–5593 |doi=10.1073/pnas.1116897109 |pmc=3326458 |pmid=22454498}}
+
+== Awards and honors ==
+* 2018–2026: [[Clarivate]] Highly Cited Researcher (8 times)<ref name="HCR_UNIST">{{cite news |title=UNIST, '세계에서 가장 영향력 있는 연구자' 9명 배출 |trans-title=UNIST produces 9 'Highly Cited Researchers' |url=https://yna.co.kr |work=Yonhap News Agency |date=19 November 2024 |access-date=29 December 2026}}</ref>
+* 2020: Scientist of the Month Award, [[Ministry of Science and ICT]] (South Korea)<ref name="SciTech_2020" />
+* 2021: Elected Member, [[Korean Academy of Science and Technology]] (KAST)<ref name="KAST_2021">{{cite web |title=회원소개 – 백종범 |trans-title=Member Profile – Jong-Beom Baek |url=https://kast.or.kr |website=Korean Academy of Science and Technology |access-date=29 December 2026}}</ref>
+* 2022: 5th Toray Science and Technology Laureate (Applied Sciences), Korea Toray Science Foundation<ref name="Toray_2022" />
+* 2023: 68th [[National Academy of Sciences of the Republic of Korea]] Award (Applied Natural Sciences)<ref name="NAS_2023">{{cite news |title=제68회 대한민국학술원상 시상식 개최…백종범 교수 등 6명 수상 |trans-title=68th National Academy of Sciences of the Republic of Korea Award Ceremony held; 6 recipients including Prof. Jong-Beom Baek |url=https://yna.co.kr |work=Yonhap News Agency |date=18 September 2023 |access-date=29 December 2026}}</ref>
+* 2024: Presidential Award (South Korea)
+
+== Professional service ==
+Baek has served as a guest editor and peer reviewer for major international scientific journals, including ''[[Science (journal)|Science]]''-family journals, ''[[Nature (journal)|Nature]]''-family journals, ''[[Proceedings of the National Academy of Sciences of the United States of America|PNAS]]'', ''[[Journal of the American Chemical Society]]'' (JACS), ''[[Angewandte Chemie International Edition]]'', and ''[[Advanced Materials]]''-family journals.
+
+== References ==
+{{Reflist}}
+
+{{Authority control}}
+
+[[:Category:Living people]]
+[[:Category:South Korean chemical engineers]]
+[[:Category:Polymer scientists and engineers]]
+[[:Category:Kyungpook National University alumni]]
+[[:Category:University of Akron alumni]]
+[[:Category:Chungbuk National University faculty]]
+[[:Category:Ulsan National Institute of Science and Technology faculty]]
+[[:Category:Members of the Korean Academy of Science and Technology]]
+[[:Category:Clarivate Highly Cited Researchers]]

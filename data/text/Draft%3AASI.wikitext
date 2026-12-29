@@ -1,0 +1,106 @@
+{{Short description|ASI, boston-based startup, involved with FAA, Air Force, Army}}
+{{Draft topics|transportation|engineering|technology}}
+{{AfC topic|org}}
+{{AfC submission|||ts=20261229021157|u=Ibuprofenchocolate|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Grammarly to proofread this and make some light grammar fixes.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Ibuprofenchocolate|Ibuprofenchocolate]] ([[User talk:Ibuprofenchocolate|talk]]) 02:11, 29 December 2026 (UTC)}}
+{{AfC submission|t||ts=20261229020552|u=Ibuprofenchocolate|ns=118|demo=}}
+
+{{Infobox company
+| name                  = Air Space Intelligence, Inc.<ref name="legal" />
+| type                  = [[Privately held company|Private]]
+| industry              = {{ubl|[[Software industry|Software]]|[[Arms industry|Defense technology]]}}
+| founded               = {{Start date and age|2018}} in [[Silicon Valley]], California, United States<ref name="company" /><ref name="move" />
+| founder               = {{ubl|Phillip Buckendorf|Lucas Kukielka|Kris Dorosz}}
+| headquarters_location = [[Boston]], Massachusetts, United States
+| key_people            = {{ubl|Phillip Buckendorf (CEO)|Dan Rickert (COO)|Jon Varsanik (CTO)|Kris Dorosz (chief research officer)}}<ref name="company" />
+| products              = {{ubl|Flyways AI|NITMRE-Geo|[[Strategic Management of Airspace, Routes and Trajectories|SMART]]}}
+| num_employees         = 150<ref name="builtin" />
+| website               = {{URL|https://www.asi.com/}}
+}}
+
+'''ASI''', formerly known as '''Air Space Intelligence''', is an American [[artificial intelligence]] company based in [[Boston]], Massachusetts, that develops software for managing [[critical infrastructure]].<ref name="globe" /><ref name="seriesC" /> Its software helps airline dispatchers select flight routes, military planners coordinate missions and electric utilities plan for power outages.<ref name="npr" /><ref name="geo" /><ref name="grid" />
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+In 2026, the [[Federal Aviation Administration]] (FAA) selected ASI to replace the system it uses to manage the flow of air traffic across the United States.<ref name="award" /><ref name="tfms" /> A $325 million funding round that October valued ASI at $3 billion.<ref name="globe" />
+
+== History ==
+Phillip Buckendorf, Lucas Kukielka (Łukasz Kukiełka) and Kris Dorosz (Krzysztof Dorosz) founded Air Space Intelligence in 2018.<ref name="company" /><ref name="poland" /> Buckendorf, who had worked on [[self-driving car]]s in California, became chief executive. Dorosz oversaw technology development and Kukielka managed the engineering teams.<ref name="move" /><ref name="poland" />
+
+ASI registered its Polish subsidiary in [[Gdańsk]] in May 2021 and recruited engineers there to develop civil aviation software.<ref name="register" /><ref name="poland" /> In 2024, ASI moved its headquarters from [[Silicon Valley]] to Boston.<ref name="move" />
+
+=== Financing ===
+Renegade Partners led the company's [[Series A round|Series A]] financing in 2020.<ref name="early" /> In December 2023, ASI raised $34 million in a Series B round led by [[Andreessen Horowitz]] to expand its work with the [[United States Department of Defense]].<ref name="seriesB" /><ref name="bloomberg" />
+
+[[Spark Capital]] led ASI's $325 million Series C round in October 2026. Other investors included [[Meritech Capital Partners|Meritech Capital]], [[Craft Ventures]] and affiliates of [[Citadel Securities]].<ref name="seriesC" />
+
+== Commercial aviation ==
+ASI developed Flyways AI with [[Alaska Airlines]], the first airline to use the software in 2021. ASI later worked with [[Delta Air Lines]] and [[United Airlines]].<ref name="npr" />
+
+Flyways uses air traffic data and weather forecasts to estimate the conditions a flight will encounter along its route. [[Flight dispatcher]]s can compare routes before departure and reconsider them while the aircraft is in flight. In 2026, Alaska estimated that Flyways saved the airline about a million gallons of fuel a year.<ref name="npr" />
+
+== Federal Aviation Administration ==
+In June 2026, the FAA awarded ASI a 12-year contract worth up to $875.95 million to develop Flow Management Data and Services (FMDS).<ref name="award" /><ref name="spending" /> The FAA intends FMDS to replace its Traffic Flow Management System (TFMS).<ref name="tfms" /> At the FAA's [[Air Traffic Control System Command Center]], traffic managers use forecasts of demand and available capacity to decide when to delay departures or reroute flights.<ref name="faa" />
+
+=== SMART ===
+One component of FMDS, [[Strategic Management of Airspace, Routes and Trajectories]] (SMART), combines flight schedules with weather forecasts and estimates of airport and airspace capacity. If thunderstorms are likely to close part of a busy route, for example, traffic managers can identify flights that may need a different route before they depart.<ref name="faa" /><ref name="award" />
+
+The FAA began testing SMART in the [[Washington metropolitan area]] in September 2026. The agency said the tool helped staff reroute 180 flights during the trial, saving an average of ten minutes per flight.<ref name="pilot" /> It expanded access nationwide on November 10.<ref name="rollout" />
+
+After the [[2026 FAA nationwide ground stop|nationwide ground stop]] on November 13, the FAA ruled out SMART as a cause. The agency said SMART collects data but does not send information back into the air traffic control system.<ref name="stop" /> Later that month, two dozen members of the [[United States House of Representatives]] asked the FAA about its testing of SMART and its plans for handling outages.<ref name="rollout" /> On December 1, FAA administrator [[Bryan Bedford]] told Congress that installing a router on a faulty fiber-optic line in El Dorado, Arkansas, had triggered a flood of messages that overwhelmed the agency's network.<ref name="hearing" />
+
+== Military applications ==
+=== Air Force ===
+ASI worked with the [[United States Air Force]]'s [[Air Mobility Command]] on NITMRE-Geospatial (NITMRE-Geo), an application that lets planners track and coordinate missions worldwide. In October 2025, ASI announced that the application was moving into production.<ref name="geo" />
+
+The application is part of the command's Next-Generation Information Technology for Mobility Readiness Enhancement (NITMRE) program. The program's tools bring together information that [[airlift]] and [[aerial refueling]] crews would otherwise have to look up in mission schedules, cargo manifests and messages from planners.<ref name="nitmre" /><ref name="geo" />
+
+The Air Force initially purchased $5 million in Flyways AI licenses for the [[618th Air Operations Center]] and Air Mobility Command headquarters staff.<ref name="order" /> On September 28, 2026, it awarded Air Space Intelligence Federal a follow-on order worth up to $26 million for the center to use and customize Flyways through September 2031. The Air Force committed $5 million at the time of the award, which it announced on November 9.<ref name="aoc" /><ref name="order" />
+
+=== Army ===
+ASI, [[Anduril Industries]], [[General Dynamics Mission Systems]] and TheIncLab developed the Realtime Airspace Management Suite (RAMS) for the [[United States Army]]'s Next Generation Command and Control program.<ref name="team" /> RAMS displays aircraft routes and the projected paths of artillery rounds on the same map so that soldiers can identify conflicts between flight operations and artillery fire.<ref name="army" /><ref name="team" />
+
+The [[4th Infantry Division (United States)|4th Infantry Division]] tested RAMS during its Ivy Sting exercises and at Project Convergence Capstone 6 in 2026. The Army reported that a team using RAMS took less than five minutes to check for conflicts between aircraft and artillery fire, compared with more than 45 minutes using the previous method.<ref name="army" />
+
+On September 29, 2026, the Army awarded Air Space Intelligence Federal a five-year [[indefinite delivery, indefinite quantity]] contract with a ceiling of $99 million. The ASI Apps Enterprise contract allows the Army to order software and support services for its command and control systems.<ref name="sam" /><ref name="idiq" />
+
+== Electric grid planning ==
+In May 2026, ASI and [[National Grid plc|National Grid]] announced plans to use ASI's software to detect power outages and assess how well the [[electrical grid]] could withstand disruptions.<ref name="move" /><ref name="grid" /> The project also examined where to install [[grid energy storage]] systems. The Massachusetts Clean Energy Center awarded ASI $350,000 to demonstrate how its models could help utilities compare storage options.<ref name="grid" /><ref name="masscec" />
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist|refs=
+<ref name="legal">{{cite web |title=Privacy & Cookie Policy |url=https://www.asi.com/privacy-policy |publisher=ASI |access-date=2026-12-28}}</ref>
+<ref name="company">{{cite web |title=Company |url=https://www.asi.com/company |publisher=ASI |access-date=2026-12-28}}</ref>
+<ref name="builtin">{{cite web |title=Air Space Intelligence |url=https://www.builtinboston.com/company/air-space-intelligence |website=Built In Boston |access-date=2026-12-28}}</ref>
+<ref name="tfms">{{cite web |title=FAA Launches Vendor Challenge to Modernize Air Traffic Flow System |url=https://www.faa.gov/newsroom/faa-launches-vendor-challenge-modernize-air-traffic-flow-system |publisher=Federal Aviation Administration |date=2025-09-24 |access-date=2026-12-28}}</ref>
+<ref name="stop">{{cite web |title=Nationwide Ground Stop: Questions and Answers |url=https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers |publisher=Federal Aviation Administration |date=2026-11-15 |access-date=2026-12-28}}</ref>
+<ref name="hearing">{{cite news |title=FAA leader explains how faulty technology in Arkansas disrupted air traffic across the US |url=https://apnews.com/article/f2aaaa3cde2fe6af57298ee59b9bd686 |agency=Associated Press |date=2026-12-01 |access-date=2026-12-28}}</ref>
+<ref name="grid">{{cite web |title=ASI and National Grid collaborate to deploy operational AI to the electric grid |url=https://www.asi.com/news/asi-and-national-grid-collaboration |website=ASI |date=2026-05-06 |access-date=2026-12-28}}</ref>
+<ref name="masscec">{{cite web |title=MassCEC Awards $3.6 Million to Advance Clean Energy and Climatetech Innovation |url=https://www.masscec.com/press/masscec-awards-36-million-advance-clean-energy-and-climatetech-innovation |website=Massachusetts Clean Energy Center |access-date=2026-12-28}}</ref>
+<ref name="globe">{{cite web |title=Boston AI firm valued at $3 billion after winning big contracts from the FAA and US Army |url=https://www.bostonglobe.com/2026/10/20/business/asi-unicorn-ai-funding-transportation/ |website=The Boston Globe |author=Aaron Pressman |date=2026-10-20 |access-date=2026-12-28}}</ref>
+<ref name="seriesC">{{cite news |last=Wheatley |first=Mike |title=AI infrastructure management software startup ASI hits $3B valuation after raising $325M in funding |url=https://siliconangle.com/2026/10/20/ai-infrastructure-management-software-startup-asi-hits-3b-valuation-after-raising-325m-in-funding/ |work=SiliconANGLE |date=2026-10-20 |access-date=2026-12-28}}</ref>
+<ref name="move">{{cite web |title=This AI company bailed on Silicon Valley to come to Boston. Why? |url=https://www.bostonglobe.com/2026/07/24/business/ai-boston-silicon-valley-talent-jobs/ |website=The Boston Globe |author=Jon Chesto |date=2026-07-24 |access-date=2026-12-28}}</ref>
+<ref name="early">{{cite web |title=The Sky is the Limit - Our Investment in Air Space Intelligence |url=https://www.renegadepartners.com/news/the-sky-is-the-limit---our-investment-in-air-space-intelligence |website=Renegade Partners |author=Roseanne Wincek |date=2023-12-07 |access-date=2026-12-28}}</ref>
+<ref name="seriesB">{{cite web |title=Air Space Intel Raises $34M For Machine Learning-Run Flight Ops |url=https://aviationweek.com/defense/budget-policy-operations/air-space-intel-raises-34m-machine-learning-run-flight-ops |website=Aviation Week Network |author=Garrett Reim |date=2023-12-07 |access-date=2026-12-28}}</ref>
+<ref name="bloomberg">{{cite web |title=AI Startup for Aerospace Raises $34 Million in New Funding |url=https://news.bloomberglaw.com/private-equity/ai-startup-for-aerospace-raises-34-million-in-new-funding |website=Bloomberg News |author=Lizette Chapman |date=2023-12-07 |access-date=2026-12-28}}</ref>
+<ref name="award">{{cite web |title=US FAA taps ASI for software overhaul to improve flight schedules, cut delays |url=https://www.reuters.com/business/aerospace-defense/us-faa-taps-asi-software-overhaul-improve-flight-schedules-cut-delays-2026-06-22/ |website=Reuters |date=2026-06-22 |access-date=2026-12-28}}</ref>
+<ref name="spending">{{cite web |title=Contract 693KA726C00064 to Air Space Intelligence, Inc. |url=https://www.usaspending.gov/award/CONT_AWD_693KA726C00064_6920_-NONE-_-NONE-/ |website=USAspending.gov |access-date=2026-12-28}}</ref>
+<ref name="faa">{{cite web |title=MODERN SKIES: Trump’s Transportation Secretary Sean P. Duffy Selects Air Space Intelligence to Deploy State-of-the-Art Air Traffic Control Software, Revolutionize Our Skies |url=https://www.faa.gov/newsroom/modern-skies-trumps-transportation-secretary-sean-p-duffy-selects-air-space-intelligence |website=Federal Aviation Administration |date=2026-06-22 |access-date=2026-12-28}}</ref>
+<ref name="pilot">{{cite web |title=Questions swirl around FAA's new SMART AI system, though officials say no link to ground stop |url=https://apnews.com/article/08af345749c81fd8364299cd75275fa6 |website=Associated Press |date=2026-11-16 |access-date=2026-12-28}}</ref>
+<ref name="rollout">{{cite web |title=US lawmakers raise alarm at FAA decision to deploy aviation AI tool nationally |url=https://www.reuters.com/legal/government/us-lawmakers-raise-alarm-faa-decision-deploy-aviation-ai-tool-nationally-2026-11-24/ |website=Reuters |date=2026-11-24 |access-date=2026-12-28}}</ref>
+<ref name="nitmre">{{cite web |title=How An AI Called NITMRE Could Prevent Airlift Nightmares |url=https://www.airandspaceforces.com/nitmre-ai-airlift-nightmare/ |website=Air & Space Forces Magazine |author=David Roza |date=2025-08-06 |access-date=2026-12-28}}</ref>
+<ref name="geo">{{cite web |title=ASI and U.S. Air Force accelerate partnership for NITMRE-GEO |url=https://www.asi.com/news/asi-and-us-air-force-accelerate-partnership-for-nitmre-geo |website=ASI |date=2025-10-01 |access-date=2026-12-28}}</ref>
+<ref name="aoc">{{cite press release |title=Contracts for Nov. 9, 2026 |url=https://www.publicnow.com/view/E529E702596C3BA253595DFAC2BF3AE839025180 |publisher=U.S. Department of War |via=PublicNow |date=2026-11-09 |access-date=2026-12-28}}</ref>
+<ref name="order">{{cite web |title=Air Space Intelligence Federal Wins $26 Million Air Force Flyways AI Platform Order |url=https://www.highergov.com/news/air-space-intelligence-federal-wins-26-million-ai-6500186/ |website=HigherGov |date=2026-11-17 |access-date=2026-12-28}}</ref>
+<ref name="team">{{cite web |title='Pressure test': Largest Project Convergence yet puts strain on 4th Infantry Division |url=https://insidedefense.com/share/228129 |website=Inside Defense |author=Dominic Minadeo |date=2026-07-27 |access-date=2026-12-28}}</ref>
+<ref name="army">{{cite web |title=When Seconds Count: Realtime Airspace Management Suite (RAMS) Accelerates Decision Dominance |url=https://www.army.mil/article/294175/when_seconds_count_realtime_airspace_management_suite_rams_accelerates_decision_dominance |website=United States Army |author=Nelson Ballew |date=2026-07-28 |access-date=2026-12-28}}</ref>
+<ref name="sam">{{cite web |title=Air Space Intelligence Federal (ASI) Apps Enterprise Contract (W9128Z26DA023) |url=https://sam.gov/opp/5982e0e86c684725b0edf391fd9aa5db/view |website=SAM.gov |date=2026-09-30 |access-date=2026-12-28}}</ref>
+<ref name="idiq">{{cite web |title=Air Space Intelligence wins $99 million Army IDIQ for mission software |url=https://www.militaryaerospace.com/home/article/55410699/air-space-intelligence-wins-99-million-army-idiq-for-mission-software |website=Military & Aerospace Electronics |date=2026-10-09 |access-date=2026-12-28}}</ref>
+<ref name="poland">{{cite web |title=Armia USA podpisała z Air Space Intelligence kontrakt do 99 mln dolarów. Firmę współtworzyli dwaj Polacy |url=https://aiport.pl/co-nowego-w-ai/armia-usa-podpisala-z-air-space-intelligence-kontrakt-do-99-mln-dolarow-firme-wspoltworzyli-dwaj-polacy/ |website=AIPORT.pl |language=pl |access-date=2026-12-28}}</ref>
+<ref name="register">{{cite web |title=AIR SPACE INTELLIGENCE POLAND sp. z o.o. - KRS 0000902622 |url=https://rejestr.io/krs/902622/air-space-intelligence-poland |website=Rejestr.io |language=pl |access-date=2026-12-28}}</ref>
+<ref name="npr">{{cite web |title=The FAA wants to reboot the nation's airspace. This airline shows how it might work |url=https://www.knpr.org/npr/2026-08-10/the-faa-wants-to-reboot-the-nations-airspace-this-airline-shows-how-it-might-work |website=NPR |via=Nevada Public Radio |date=2026-08-10 |access-date=2026-12-28}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://www.asi.com/}}

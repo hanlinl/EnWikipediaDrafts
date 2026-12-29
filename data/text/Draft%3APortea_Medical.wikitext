@@ -1,0 +1,56 @@
+{{AfC submission|d|ai|u=PriyaPal ( Portea Medical)|ns=118|decliner=Sulfurboy|declinets=20261229050729|reason2=corp|ts=20261229043103}} <!-- Do not remove this line! -->
+{{AfC submission|d|corp|u=PriyaPal ( Portea Medical)|ns=118|decliner=TurquoiseGoose|declinets=20261228094649|small=yes|ts=20261228093214}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=We do not allow AI usage such as you disclosed and is present in this draft. Please see [[WP:NOLLM]] . [[User:Sulfurboy|Sulfurboy]] ([[User talk:Sulfurboy|talk]]) 05:07, 29 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (an AI assistant by Anthropic) to help draft the article text, format the citations and locate sources. I reviewed the content, and the sources and their wording were checked against the original articles. I am a disclosed paid editor (Portea Medical employee).</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:PriyaPal ( Portea Medical)|PriyaPal ( Portea Medical)]] ([[User talk:PriyaPal ( Portea Medical)|talk]]) 04:31, 29 December 2026 (UTC)}}
+
+----
+{{Short description|Indian home healthcare company}}
+{{Draft topics|south-asia|business-and-economics|stem}}
+{{AfC topic|org}}
+
+{{Multiple issues|
+{{Promotional|date=December 2026}}
+{{Paid contributions|date=December 2026}}
+{{AI-generated|date=December 2026}}
+}}
+{{Infobox company
+| name = Portea Medical
+| type = Private
+| industry = [[Home health care]]
+| founded = {{start date|2012}}
+| founder = Zachary Jones<br />Karan Aneja
+| key_people = Meena Ganesh (chairperson)<br />Vaibhav Tewari (CEO)
+| parent = Healthvista India Limited
+| website = {{URL|portea.com}}
+}}
+
+'''Portea Medical''' is an Indian [[home health care]] company based in [[Bangalore|Bengaluru]], owned by Healthvista India Limited.<ref name="bs2022">{{cite news |title=Healthvista India files draft papers for IPO to raise about Rs 1,000 cr |url=https://www.business-standard.com/article/markets/healthvista-india-files-draft-papers-for-ipo-to-raise-about-rs-1-000-cr-122063001398_1.html |work=Business Standard |agency=Press Trust of India |date=30 June 2022 |access-date=28 December 2026}}</ref> It provides nursing, physiotherapy, attendant care, medical equipment and laboratory tests at patients' homes.<ref name="entrackr2026">{{cite news |title=Portea posts Rs 160 Cr revenue in FY25; narrows losses |url=https://entrackr.com/fintrackr/portea-posts-rs-160-cr-revenue-in-fy25-narrows-losses-11003816 |work=Entrackr |date=16 January 2026 |access-date=17 December 2026}}</ref> The company expanded quickly after raising venture capital between 2013 and 2017, later scaled back its operations, and filed for an [[initial public offering]] in 2022.<ref name="ken2019" /><ref name="bs2022" />
+
+== History ==
+Portea was started in mid-2012 by Zachary Jones and Karan Aneja, and was bought in 2013 by Meena Ganesh and K. Ganesh.<ref name="ent2015">{{cite news |title=Meena Ganesh led Portea Medical eyes expansion in India, Malaysia; bags funding from Accel, others |url=https://www.entrepreneur.com/en-in/finance/meena-ganesh-led-portea-medical-eyes-expansion-in-india/250879 |work=Entrepreneur India |date=2015 |access-date=17 December 2026}}</ref> Meena Ganesh became managing director and CEO, and K. Ganesh became chairman.<ref name="inc42interview">{{cite news |title=How Healthtech Is Transforming Healthcare in India With Focus On Bridging Access Gap |url=https://inc42.com/?p=157228 |work=Inc42 |access-date=17 December 2026}}</ref>
+
+In November 2015, Portea acquired Medybiz Pharma, a pharmaceutical distributor.<ref name="bio2017">{{cite news |title=Portea pumps $26 million funding in its Series C round from Sabre Partners, others |url=https://biospectrumindia.com/news/95/9898/portea-pumps-26-million-funding-in-its-series-c-round-from-sabre-partners-others.html |work=BioSpectrum India |date=27 November 2017 |access-date=28 December 2026}}</ref> In 2016 it acquired Health Mantra India, a home medical equipment provider, and a majority stake in the health-technology startup PSTakeCare.<ref name="bio2016">{{cite news |title=Portea Medical acquires Health Mantra |url=https://biospectrumindia.com/article/pdf/7352 |work=BioSpectrum India |date=1 April 2016 |access-date=17 December 2026}}</ref><ref name="inc42pstakecare">{{cite news |title=Portea Medical Acquires Majority Stake In PSTakeCare |url=https://inc42.com/?p=37451 |work=Inc42 |date=18 January 2016 |access-date=28 December 2026}}</ref>
+
+Portea expanded rapidly after its 2015 funding round, and its expenses grew alongside its revenue. In its filings for the 2016 financial year, the company wrote down its investment in its Malaysian business because of eroded net worth.<ref name="ken2018">{{cite news |last=Singh |first=Seema |title=Portea: No shortcuts to homecare |url=https://the-ken.com/story/porteas-long-short-cut-home-care/ |work=The Ken |date=6 January 2017 |access-date=28 December 2026}}</ref> ''The Ken'' reported that in the year ending March 2018 the operating company, Portea Medical Pvt Ltd, carried out no business itself, while its parent Healthvista India ran the services and handled acquisitions and write-downs, and questioned whether the company had misjudged the home healthcare market.<ref name="ken2019">{{cite news |last1=Singh |first1=Seema |last2=P |first2=Suraksha |title=Portea Medical's scale back: A case of misdiagnosing home healthcare? |url=https://the-ken.com/story/portea-medicals-scale-back-a-case-of-misdiagnosing-home-healthcare/ |work=The Ken |date=29 May 2019 |access-date=28 December 2026}}</ref>
+
+During the [[COVID-19 pandemic in India|COVID-19 pandemic]], the company provided remote monitoring and home care for COVID-19 patients.<ref name="itv2021">{{cite news |title=Meena Ganesh named chairperson of Portea Medical, Vaibhav Tewari new CEO |url=https://indiantelevision.com/?p=41649 |work=Indiantelevision.com |date=23 August 2021 |access-date=28 December 2026}}</ref> In August 2021, Meena Ganesh became chairperson and Vaibhav Tewari became chief executive officer.<ref name="bs2021">{{cite news |title=Portea Medical elevates Meena Ganesh as chairperson, Vaibhav Tewari is CEO |url=https://www.business-standard.com/article/companies/portea-medical-elevates-meena-ganesh-as-chairperson-vaibhav-tewari-is-ceo-121082300764_1.html |work=Business Standard |date=23 August 2021 |access-date=17 December 2026}}</ref>
+
+== Funding and finances ==
+Portea raised about US$9 million in 2013, US$37.5 million in 2015 and US$26 million in 2017 from investors including [[Accel (company)|Accel]], [[Qualcomm Ventures]], the [[International Finance Corporation]], Sabre Partners and MEMG CDC.<ref name="ent2015" /><ref name="tc2017">{{cite news |title=Indian home healthcare platform Portea Medical raises $26M Series C |url=https://techcrunch.com/2017/11/22/indian-home-healthcare-platform-portea-medical-raises-26m-series-c |work=TechCrunch |date=22 November 2017 |access-date=28 December 2026}}</ref> It also took venture debt in 2018<ref name="inc42alteria">{{cite news |title=Venture Debt Fund Alteria Capital Invests $3.6 Mn in Portea Medical |url=https://inc42.com/buzz/alteria-capital-invests-3-6-mn-in-portea-medical |work=Inc42 |date=December 2018 |access-date=17 December 2026}}</ref> and raised about US$20 million through a rights issue in 2024.<ref name="entrackr2024">{{cite news |last=Upadhyay |first=Harsh |title=Exclusive: IPO-bound Portea Medical raises $20 Mn via right issue |url=https://entrackr.com/2024/04/exclusive-ipo-bound-portea-medical-raises-20-mn-via-right-issue |work=Entrackr |date=April 2024 |access-date=17 December 2026}}</ref>
+
+The company was still loss-making in the financial year ending March 2025, when its revenue from operations was {{INR}}160 crore, up from {{INR}}139 crore the year before, and its net loss roughly halved.<ref name="entrackr2026" />
+
+== Proposed initial public offering ==
+In June 2022, Healthvista India filed draft papers with the [[Securities and Exchange Board of India]] (SEBI) for an initial public offering of about {{INR}}1,000 crore,<ref name="bs2022" /><ref name="bt2022">{{cite news |last=Rukhaiyar |first=Ashish |title=Home healthcare services brand Portea plans IPO; key things to know |url=https://www.businesstoday.in/markets/ipo-corner/story/home-healthcare-services-brand-portea-plans-ipo-key-things-to-know-340322-2022-07-05 |work=Business Today |date=5 July 2022 |access-date=28 December 2026}}</ref> which ''BW Businessworld'' described as the first by a home healthcare company in India.<ref name="bw">{{cite news |title=Homing in on growth |url=https://businessworld.in/article/homing-in-on-growth-481624 |work=BW Businessworld |access-date=28 December 2026}}</ref> SEBI objected that the draft did not identify any promoters; after the founders were reclassified as promoters, the regulator approved the offering in 2023.<ref name="inc42sebi">{{cite news |title=Healthtech Startup Portea Receives SEBI Nod For INR 1,000 Cr IPO |url=https://inc42.com/buzz/healthtech-startup-portea-receives-sebi-nod-inr-1000-cr-ipo/ |work=Inc42 |date=2023 |access-date=28 December 2026}}</ref>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://www.portea.com}}
+
+[[:Category:Health care companies of India]]
+[[:Category:Companies based in Bangalore]]
+[[:Category:Indian companies established in 2012]]
