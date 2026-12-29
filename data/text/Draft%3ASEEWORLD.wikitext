@@ -1,0 +1,61 @@
+{{AfC submission|d|ai|u=LSM322|ns=118|decliner=ChrysGalley|declinets=20261229083550|reason2=corp|ts=20261229072219}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=The AI usage has gone too far here, the words from AI have ended up in the draft, and we can't then accept such drafts: [[WP:NOLLM]].
+In addition the sourcing here does not meet the criteria for [[WP:NCORP]], and is some distance away from the required corporate depth. The one and only reliable source here, AP News, has a big banner on the top saying this is a paid-for PR press release, not AP News' own content.
+To fix this: fire your AI tool, get a refund if you can, and rewrite this article via human beings. But don't start to do that unless you have (a) three robust good quality independent sources and (b) those sources are showing notability, not corporate routine trivia. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 08:35, 29 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to assist with English grammar and spelling checks and source research.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:LSM322|LSM322]] ([[User talk:LSM322|talk]]) 07:22, 29 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:LSM322|LSM322]] ([[User talk:LSM322|talk]]) 03:50, 29 December 2026 (UTC)}}
+
+----
+{{Short description|Chinese GPS tracking technology company}}
+{{Draft topics|internet-culture|software|business-and-economics|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox company
+| type = [[Privately held company|Private]]
+| industry = Internet of things
+Telematics
+| founded = 2008
+| founder = Liu Dehai
+| headquarters_location = Guangzhou,China
+| area_served = Worldwide
+| products = GPS tracking devices
+Vehicle telematics devices
+Fleet management software
+| website = www.seeworld.com
+}}
+
+SEEWORLD Technology Co., Ltd. is a Chinese technology company headquartered in Guangzhou, Guangdong.<ref>{{Cite web |title=GPS Tracker Manufacturer, GPS Tracking Device, GPS Software Supplier - Seeworld Tech Co., Ltd |url=https://www.made-in-china.com/showroom/seeworld06 |access-date=2026-12-29 |website=www.made-in-china.com}}</ref> Founded in 2008, the company specializes in the development and manufacturing of GPS tracking and telematics solutions. It provides GPS tracking devices and SaaS-based platforms for fleet [[Fleet digitalization|digitalization]] and asset tracking.<ref>{{Cite web |date=December 10, 2026 |title=SEEWORLD Named Among Wialon's 2026 GPS Hardware Manufacturers Top 10 for the Second Consecutive Year |url=https://apnews.com/press-release/marketersmedia/press-release-852e4de0ab51033e92e3394ee082b0d5 |website=AP News |publisher=Marketers MEDIA}}</ref> Its product portfolio includes vehicle GPS trackers, wireless trackers, OBD trackers, pet trackers, and video telematics devices. The company has successfully completed more than 5,400 projects worldwide and served over 60 Fortune China 500 companies.<ref>{{Cite web |date=2024-11-26 |title=About Us - SEEWORLD |url=https://www.seeworld.com/about-us/ |access-date=2026-12-29 |language=en-US}}</ref>
+
+== History ==
+SEEWORLD was founded in 2008 in Guangzhou, China, initially focusing on Internet of Vehicles technologies. The company introduced its first-generation GPS tracking products, marking the beginning of its development in vehicle tracking.<ref>{{Cite web |title=2026年值得关注的十大GPS定位器品牌排名_车家号_发现车生活 |url=https://chejiahao.autohome.com.cn/info/26940695 |access-date=2026-12-29 |website=汽车之家 |language=en}}</ref>
+
+In 2010, SEEWORLD began expanding into international markets and developing its overseas brand presence. Its connected products subsequently entered markets across five continents.<ref name="www.seeworld.com-1">{{Cite web |title=企业简介 |url=https://www.seeworld.com/zh/about |access-date=2026-12-29 |website=www.seeworld.com}}</ref>
+
+In 2014, the company developed an integrated software architecture incorporating location-based services (LBS), a connectivity management platform (CMP), and over-the-air (OTA) update capabilities, laying the foundation for its digital transformation.<ref name="www.seeworld.com-1" />
+
+By 2016, the number of connected devices worldwide had surpassed five million.<ref name="www.seeworld.com-1" />
+
+In 2017, the company was recognized as a National High-Tech Enterprise in China and expanded its IoT applications into automotive finance, smart sanitation, and logistics monitoring.<ref>{{Cite web |date=2018-04-27 |title=List of the First Batch of High-Tech Enterprises in Guangdong Province in 2017 |url=https://gdstc.gd.gov.cn/msg/image_new/wenjian/2018/04/20180427gxc03-02.pdf#page=80 |website=gdstc.gd.gov.cn |publisher=Department of Science and Technology of Guangdong Province}}</ref>
+
+In 2018, SEEWORLD signed a cooperation agreement with China Mobile’s Guangzhou branch covering vehicle telematics, mobile data services and enterprise information management.<ref>{{Cite web |title=斯沃德与中国移动签署“大连接”战略合作伙伴协议 |url=https://www.seeworld.com/zh/news/81 |access-date=2026-12-29 |website=www.seeworld.com}}</ref>
+
+In 2020, SEEWORLD entered into a strategic partnership with Alibaba Cloud covering Internet of Things (IoT) applications, artificial intelligence and transportation.<ref>{{Cite web |title=重磅！斯沃德与阿里云达成全球战略合作 |url=https://www.seeworld.com/zh/news/48 |access-date=2026-12-29 |website=www.seeworld.com}}</ref> In the same year, SEEWORLD’s subsidiary, Smart Technology (Guangzhou) Co., Ltd., was listed on the Science and Technology Innovation Board of the Guangdong Equity Exchange.<ref>{{Cite web |title=斯马特科技（广州）股份有限公司-广东股权交易中心 |url=https://www.gdotc.com.cn/company/1017983 |access-date=2026-12-29 |website=www.gdotc.com.cn}}</ref>
+
+In 2022, SEEWORLD was recognized as a Specialized and Sophisticated SME in China.<ref>{{Cite web |date=2023-01-18 |title=List of Specialized and Innovative SMEs in Guangdong Province in 2022 |url=https://gdii.gd.gov.cn/attachment/0/515/515720/4084454.pdf#page=3 |website=gdii.gd.gov.cn |publisher=Department of Industry and Information Technology of Guangdong Province}}</ref> In the same year, SEEWORLD provided fleet management solutions for transportation operations associated with the 2022 FIFA World Cup in Qatar.<ref>{{Cite web |title=六成世界杯商品中国制造：从旗帜、球衣到吉祥物，盘点世界杯产业带-中新网 |url=https://www.chinanews.com/cj/2022/11-26/9902796.shtml |access-date=2026-12-29 |website=www.chinanews.com}}</ref> SEEWORLD also proposed and co-drafted T/GDC 152-2022, an association standard for intelligent positioning terminals and systems in dynamic IoT applications.<ref>{{Cite web |date=2022-04-13 |title=Group Standard for Dynamic IoT Intelligent Positioning Terminals and Systems |url=https://img.antpedia.com/standard/pdf/1/2212/T_GDC%20152%E2%80%942022.pdf |website=Antpedia |publisher=Guangdong Product Certification Service Association}}</ref>
+
+In 2023, SEEWORLD expanded its product portfolio with solutions incorporating Advanced Driver Assistance Systems (ADAS) and Driver Monitoring Systems (DMS), extending its vehicle telematics applications into driver assistance and safety monitoring.<ref>{{Cite web |title=恭贺斯沃德荣获13项国家级“计算机软件著作权”登记证书 |url=https://www.seeworld.com/zh/news/96 |access-date=2026-12-29 |website=www.seeworld.com}}</ref>
+
+In 2025, SEEWORLD established an IoT Research Institute to focus on the development of industry-specific algorithms and artificial intelligence models.<ref>{{Cite web |title=企业简介 |url=https://www.seeworld.com/zh/about |access-date=2026-12-29 |website=www.seeworld.com}}</ref> In the same year, the company was recognized as a National-Level Specialized and Sophisticated "Little Giant" Enterprise.<ref>{{Cite web |title=喜报！斯沃德科技荣获国家级专精特新“小巨人”企业！ |url=https://www.seeworld.com/zh/news/1481 |access-date=2026-12-29 |website=www.seeworld.com}}</ref>
+
+In 2026, SEEWORLD launched its AI data intelligence assistant and open platform API assistant for commercial use, enabling natural-language access to operational data and AI agent integration through Skills and MCP.<ref>{{Cite web |title=斯沃德开放平台AI能力升级——智能助手全面商用-北京科技报 |url=https://www.bkmedia.cn/staff/Index/detail?id=966277415905357824 |access-date=2026-12-29 |website=www.bkmedia.cn}}</ref> The same year, SEEWORLD ranked among Wialon’s GPS Hardware Manufacturers Top 10 for the second consecutive year.<ref>{{Cite web |last=Liavonau |first=Raman |date=2026-12-08 |title=GPS Hardware Manufacturers Top 10: 2026 edition |url=https://wialon.com/en/blog/2026-gps-hardware-manufacturers-top-10 |access-date=2026-12-29 |website=Wialon |language=en-US}}</ref><ref>{{Cite web |last=Melnikova |first=Lena |date=2025-10-13 |title=GPS Hardware Manufacturers Top 10: 2025 edition |url=https://wialon.com/en/blog/2025-gps-hardware-manufacturers-top-10 |access-date=2026-12-29 |website=Wialon |language=en-US}}</ref>
+
+== External links ==
+
+{{Official website|https://www.seeworld.com}}
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
