@@ -1,0 +1,150 @@
+{{Short description|American film podcast}}
+{{Draft topics|internet-culture|films}}
+{{AfC topic|media}}
+{{AfC submission|||ts=20261228230414|u=Iguanadon-jm|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I wrote the draft and selected all sources. I used Claude (Anthropic) to review the draft for Wikipedia style, neutrality, typos and citation formatting. It gave me guidance on establishing notability and gave me an updated URL for one source. I reviewed every change and personally verified that each source supports the text it's cited for.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Iguanadon-jm|Iguanadon-jm]] ([[User talk:Iguanadon-jm|talk]]) 23:04, 28 December 2026 (UTC)}}
+{{AfC submission|t||ts=20261228223145|u=Iguanadon-jm|ns=118|demo=}}
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Use mdy dates|date=December 2026}}
+{{Infobox podcast
+| title         = The Film Vault
+| image         =
+| caption       =
+| genre         = [[Film]], [[Film criticism]], [[Comedy]]
+| format        =
+| country       = United States
+| language      = English
+| creator       = {{Plainlist|
+* [[Bryan Bishop]]
+* Anderson Cowan
+}}
+| host          = {{Plainlist|
+* Anderson Cowan
+* Avery McKinney
+* [[Bryan Bishop]] (former host)
+}}
+| production    =
+| length        = 90–150 minutes
+| num_seasons   =
+| num_episodes  =
+| list_episodes = <!-- Title of episode list article, without [[ ]] -->
+
+| began         = {{Start date|2007}}
+| ended         = <!-- Leave blank if ongoing -->
+| status        = Active
+| provider      = <!-- Podcast network or distributor -->
+
+| website       = {{URL|https://www.thefilmvaultpod.com}}
+}}
+
+'''''The Film Vault''''' is a weekly [[podcast]] about film, hosted by filmmaker Anderson Cowan and comedian Avery McKinney. It began in 2007 as a radio segment created by Cowan and [[Bryan Bishop]], became a podcast on [[Adam Carolla]]'s ACE Broadcasting Network (now [[Carolla Digital]]) in 2010, and has been produced independently since 2011. McKinney, the show's producer since 2021, became co-host after Bishop's death in 2026. {{As of|2026|12}}, more than 1,400 episodes had been released, according to the podcast database Podchaser.<ref name="podchaser"/>
+
+== Format ==
+Each episode is built around a top-five list: each host presents their five picks in a category chosen in advance. Categories range from settings and genres to specific scenes and characters. Some lists are of films, such as "Top 5 Films Set in the Midwest"<ref name="midwest"/> or "Top 5 Movies with the Character's Name in the Title",<ref name="charnames"/> while others cover specific scenes, such as "Top 5 Drinking Scenes",<ref name="drinking"/> or characters, such as "Top 5 Talking Animals".<ref name="talkinganimals"/>
+
+The hosts take turns revealing and discussing their picks one at a time, counting down from five to one.
+
+== History ==
+=== Origins on radio and the ACE Broadcasting Network ===
+Anderson Cowan and Bryan Bishop met while working on the call-in [[radio show]] ''[[Loveline]]'' on [[KROQ-FM]] in Los Angeles.<ref name="Welch"/>
+
+Bishop wanted to start his own show and persuaded Cowan to join him. They chose to focus on movies and, with the help of ''Loveline'' co-host Adam Carolla, began ''The Film Vault'' as a weekly radio segment.
+
+After his morning radio program on [[KNX-FM|KLSX]] was cancelled in February 2009, Carolla began podcasting, and in 2010 he launched the ACE Broadcasting Network.<ref name="amp"/><ref name="mcgirt"/> That year, ''The Film Vault'' switched to a podcast format and joined the network as one of its first shows.<ref name="Welch"/><ref name="laist"/> It has been produced as a podcast ever since.
+
+=== Departure from the ACE Broadcasting Network ===
+In 2011, Cowan and Bishop left the ACE Broadcasting Network. After a brief hiatus, they relaunched ''The Film Vault'' independently, bringing producer Logan Moy with them.<ref name="back"/>
+
+The show remains available as a free download on its website and on platforms such as [[Spotify]]. In 2017, a paid version with extra content and benefits for subscribers was introduced on [[Patreon]].
+
+Moy left the show in 2019.<ref name="logan"/> After a period without a full-time producer, Avery McKinney joined as producer in 2021.<ref name="avery"/>
+
+=== Death of Bryan Bishop ===
+Bryan Bishop died of a brain tumor in September 2026.<ref name="bbdeath"/>
+
+McKinney, who had often filled in while Bishop was hospitalized, then became permanent co-host.
+
+== Regular segments ==
+In addition to the top-five lists, most episodes include several recurring segments.
+
+=== Flickfessions ===
+Each week, the hosts discuss films they have watched since the previous episode. These typically include a mix of recent theatrical releases and older films the hosts have seen for the first time.<ref name="flickfessions"/>
+
+=== Fanflicktions ===
+Listeners send their own film reviews to the show via social media, and the hosts read a selection of them on air.<ref name="fanflicktions" />
+
+=== Gambling ===
+At the end of each episode, the hosts pick a film opening that weekend and each predict the score it will receive on the review aggregator [[Rotten Tomatoes]].<ref name="gambling" /> On the next episode, the host whose guess was closer assigns the other a film to watch, which is typically discussed in the following Flickfessions segment.
+
+== Recurring special episodes ==
+=== Summer Preview and Summer Recap ===
+Each year, the hosts record a "Summer Preview" episode listing their most anticipated films of the coming season,<ref name="summer-preview"/> and they often refer back to it when reviewing those films later in the year. At the end of the summer, a "Summer Recap" episode looks back at their favorite releases of the season.<ref name="summer-recap"/>
+
+=== Vaulties, ReVaulties and New Old Movies ===
+Early each year, the hosts devote one episode to the "Vaulties", listing their favorite releases of the previous year, and another to the "Revaulties", listing their picks for the worst films of the year.<ref name="vaulties" /><ref name="revaulties"/>
+
+Because the hosts often watch older films, frequently through the Flickfessions and Gambling segments, a further annual episode is devoted to "New Old Movies", in which each host lists the best older films they saw for the first time during the previous year.<ref name="newold"/>
+
+== Reception ==
+According to Bishop, ''The Film Vault'' debuted at number one on the [[iTunes]] podcast charts in 2010.<ref name="boldjourney"/> {{As of|2026|12}}, the podcast search engine Listen Notes gave the show a Listen Score of 57, placing it in the top 0.5% of the podcasts it tracks.<ref name="listennotes"/>
+
+== References ==
+{{Reflist|refs=
+<ref name="mcgirt">{{cite magazine |last=McGirt |first=Ellen |title=How Adam Carolla Became a Podcast Superstar |magazine=Fast Company |date=April 1, 2010 |url=https://www.fastcompany.com/1579342/how-adam-carolla-became-podcast-superstar |access-date=December 12, 2026}}</ref>
+ 
+<ref name="amp">{{cite web |title=FM Talk 97.1 KLSX Los Angeles becomes Amp Radio |url=https://formatchangearchive.com/fm-talk-971-klsx-los-angeles-becomes-chr-ampradio/ |website=Format Change Archive |date=February 20, 2009 |access-date=August 16, 2026}}</ref>
+ 
+<ref name="charnames">{{cite podcast |title=Top 5 Movies With The Character's Name In The Title |url=https://tfvpodcast.wordpress.com/2012/03/02/top-5-movies-with-the-characters-name-in-the-title/ |website=The Film Vault |date=March 2, 2012 |access-date=March 26, 2012}}</ref>
+ 
+<ref name="midwest">{{cite podcast |title=Top 5 Films Set in the Midwest |url=https://tfvpodcast.wordpress.com/2015/03/20/top-5-films-set-in-the-midwest/ |website=The Film Vault |date=March 20, 2015}}</ref>
+ 
+<ref name="drinking">{{cite podcast |title=Top 5 Drinking Scenes |url=https://tfvpodcast.wordpress.com/2015/04/17/top-5-drinking-scenes/ |website=The Film Vault |date=April 17, 2015}}</ref>
+ 
+<ref name="summer-preview">{{cite podcast |title=Summer Preview 2026 |url=https://www.podchaser.com/podcasts/the-film-vault-42806/episodes/summer-preview-2026-michaelthe-293103388 |website=The Film Vault |via=Podchaser |date=April 30, 2026}}</ref>
+ 
+<ref name="summer-recap">{{cite podcast |title=Summer Recap 2026 |url=https://www.podchaser.com/podcasts/the-film-vault-42806/episodes/summer-recap-2026-you-can-see-314684531 |website=The Film Vault |via=Podchaser|date=2026-10-22}}</ref>
+
+<ref name="vaulties">{{cite podcast |title=The Vaulties 2026|url=https://www.podchaser.com/podcasts/the-film-vault-42806/episodes/the-vaulties-2026-hamnetarcoth-288184848 |website=The Film Vault |via=Podchaser|date=2026-03-19}}</ref>
+
+<ref name="revaulties">{{cite podcast |title=The ReVaulties 2026|url=https://www.podchaser.com/podcasts/the-film-vault-42806/episodes/the-revaulties-2026-project-ha-288936984 |website=The Film Vault |via=Podchaser|date=2026-03-26}}</ref>
+
+<ref name="newold">{{cite podcast |title=Top 5 New Old Movies 2025|url=https://www.podchaser.com/podcasts/the-film-vault-42806/episodes/top-5-new-old-movies-2025-28-y-280522456 |website=The Film Vault |via=Podchaser|date=2026-01-22}}</ref>
+ 
+<ref name="talkinganimals">{{cite podcast |title=Top 5 Talking Animals |url=https://www.podchaser.com/podcasts/the-film-vault-42806/episodes/top-5-talking-animals-the-devi-294238089 |website=The Film Vault |via=Podchaser |date=May 7, 2025}}</ref>
+ 
+<ref name="podchaser">{{cite web |title=The Film Vault |url=https://www.podchaser.com/podcasts/the-film-vault-42806 |website=Podchaser |access-date=December 2, 2026}}</ref>
+ 
+<ref name="logan">{{cite podcast |title=The 2019 Vaulties |url=https://www.podchaser.com/podcasts/the-film-vault-42806/episodes/the-2019-vaulties-abducted-in-37283212 |website=The Film Vault |via=Podchaser |date=March 1, 2019 |access-date=December 11, 2026}}</ref>
+ 
+<ref name="back">{{cite podcast |title=And We're Back |url=https://www.podchaser.com/podcasts/the-film-vault-42806/episodes/and-were-back-3519706 |website=The Film Vault |via=Podchaser |access-date=September 23, 2026}}</ref>
+ 
+<ref name="Welch">{{cite news |last=Welch |first=Sam |title=Anderson Cowan's 'The Film Vault'; Podcast Feature by Sam Welch |work=Timber |date=June 30, 2020 |url=https://timber.fm/stories/the-film-vault-anderson-cowan/ |access-date=September 23, 2026 |archive-date=October 7, 2020 |archive-url=https://web.archive.org/web/20201007083218/https://timber.fm/stories/the-film-vault-anderson-cowan/ |url-status=live}}</ref>
+ 
+<ref name="gambling">{{cite podcast |title=Top 5 Drug Lords (Gambling Segment)|url=https://www.podchaser.com/podcasts/the-film-vault-42806/episodes/top-5-drug-lords-22721647 |website=The Film Vault |via=Podchaser |time=1:45:23 |access-date=December 28, 2026}}</ref>
+ 
+<ref name="bbdeath">{{cite news |title=What happened to Bryan Bishop? Wife Christie's heartbreaking GoFundMe update in focus amid brain tumor battle |url=https://www.hindustantimes.com/world-news/us-news/bryan-bishop-cause-of-death-update-all-on-brain-tumor-battle-wife-christie-shares-heartbreaking-message-on-gofundme-101789802764417.html |work=Hindustan Times |date=September 19, 2026 |access-date=September 19, 2026}}</ref>
+ 
+<ref name="listennotes">{{cite web |title=The Film Vault |url=https://www.listennotes.com/podcasts/the-film-vault-andersonandbryancom-8ZHdy2grphV/ |website=Listen Notes |access-date=December 5, 2026}}</ref>
+ 
+<ref name="boldjourney">{{cite web |title=Meet Bryan Bishop |url=https://boldjourney.com/meet-bryan-bishop/ |website=Bold Journey |date=September 3, 2024}}</ref>
+ 
+<ref name="laist">{{cite news |last=Bacon |first=Caleb |title='The Film Vault' Swings Open |url=https://laist.com/news/entertainment/the-film-vault |work=LAist |date=April 22, 2010 |access-date=December 12, 2026}}</ref>
+
+<ref name="avery">{{cite podcast |title=Top 5 Young Romances |url=https://www.patreon.com/cw/thefilmvault/posts?sort=published_at&filters%5Buser_can_access%5D=true&filters%5Bsearch_query%5D=Belfast|website=The Film Vault |via=Patreon |date=2021-11-16| time=1:11:00 |access-date=December 11, 2026}}</ref>
+
+<ref name="flickfessions">{{cite podcast |title=Top 5 Cold Opens (Flickfessions Segment) | url=https://www.podchaser.com/podcasts/the-film-vault-42806/episodes/top-5-movies-released-on-chris-277354282 | website=The Film Vault |via=Podchaser |date=2021-02-24| time=0:14:00 |access-date=December 12, 2026}}</ref>
+
+<ref name="fanflicktions">{{cite podcast |title=Top 5 Cool Character (Fanflicktions Segment) | url=https://www.podchaser.com/podcasts/the-film-vault-42806/episodes/top-5-cool-characters-the-furt-321474989 | website=The Film Vault |via=Podchaser |date=2026-12-03| time=0:10:45 |access-date=December 11, 2026}}</ref>
+}}
+
+== External links ==
+* {{Official website|https://www.thefilmvaultpod.com/}}
+* {{X profile|id=TheFilmVault|name=The Film Vault}}
+* {{IMDb name|id=6656762|name=Anderson Cowan}}
+* {{IMDb name|id=3271240|name=Bryan Bishop}}
+
+{{Draft categories | 
+[[Category:American podcasts]]
+[[Category:Film and television podcasts]]
+[[Category:Comedy and humor podcasts]]
+}}
