@@ -1,0 +1,42 @@
+{{Short description|English agricultural economist}}
+{{Draft topics|biography|africa}}
+{{AfC topic|bdp}}
+{{AfC submission|||ts=20261229140914|u=Leonstojka|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The actual writing and structure is all me. I did resort to AI for help tracking down a couple of the more obscure sources, but that's it.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Leonstojka|Leonstojka]] ([[User talk:Leonstojka|talk]]) 14:09, 29 December 2026 (UTC)}}
+{{AfC submission|t||ts=20261229135553|u=Leonstojka|ns=118|demo=}}
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+'''Michael Porter Collinson''' (1937–2024) was an English [[agricultural economist]] known for helping to pioneer the concept of Farming Systems Research in [[East Africa]].<ref>{{cite book |last=Auerbach |first=Raymond |chapter=The Developing Organic Sector in Southern and Eastern Africa: What Have We Learned About Sustainable Development? |editor-last=Auerbach |editor-first=Raymond |title=Organic Food Systems: Meeting the Needs of Southern Africa |publisher=CABI |year=2020 |page=8 |isbn=978-1-78639-960-1 |url=https://foodsecurity.ac.za/wp-content/uploads/2019/11/Organic-Food-Systems-Meeting-the-Needs-of-Southern-Africa.Auerbach.10.2019.pdf#page=43}}</ref>
+
+==Early life and education==
+Collinson was born in [[Preston, Lancashire]] and attended [[Kirkham Grammar School]]. He graduated from [[Durham University]] ([[Hatfield College, Durham|Hatfield College]]) with a degree in politics and economics in 1959. He completed further studies in agriculture at [[Reading University]] and [[Wye College]].<ref>{{cite web |title=Remembering Michael Collinson 1937–2024 |url=https://www.farmafrica.org/remembering-michael-collinson-1937-2024/ |website=Farm Africa |access-date=29 December 2026|date=21 November 2024}}</ref>
+
+==Career==
+===Farming Systems Research===
+From 1961 he worked in [[Tanzania]] as the first farm management extension economist in the East African agricultural research service. Realising that African smallholders had "multiple objectives and constraints" beyond a simple [[profit motive]], he began to move away from his training and pioneered a more direct approach by "talking to farmers to understand their goals and constraints" and took a particular interest in seasonal use of labour, gender roles, and cash resources. His methods were later formalised as Farming Systems Research (FSR).<ref name="byerlee">{{cite web |last=Byerlee |first=Derek |title=Michael Collinson: Pioneer of Farming Systems Research |url=https://taa-international.org/obituaries/ |website=Tropical Agriculture Association International |access-date=29 December 2026}}</ref>
+
+One of his innovations was the use of trial farms at research stations, managed by a local farmer and his family to test proposed technologies.<ref name=byerlee /> His 1972 "classic work", ''Farm Management in Peasant Agriculture'', became a standard reference text for agriculturalists in Africa.<ref name=byerlee /><ref>{{cite journal |last=Vincent |first=Warren H. |title=Review of Farm Management in Peasant Agriculture and Farm Management in Africa |journal=American Journal of Agricultural Economics |date=May 1974 |volume=56 |issue=2 |pages=460–461 |doi=10.2307/1238789}}</ref><ref>{{cite report |last1=Murphy |first1=Josette |last2=Casley |first2=Dennis J. |last3=Curry |first3=John J. |title=Farmers' Estimations as a Source of Production Data: Methodological Guidelines for Cereals in Africa |publisher=World Bank |year=1991 |page=43 |series=World Bank Technical Papers |number=132 |url=https://documents1.worldbank.org/curated/en/313721468002132955/pdf/multi-page.pdf#page=53}}</ref>
+
+===Later career===
+From 1975 to 1987, he managed the East African programme of the [[International Maize and Wheat Improvement Center]] (CIMMYT), promoting farming systems research, before becoming social science adviser to the [[CGIAR]] Secretariat in [[Washington, D.C.]] Following retirement in 1996, he served on the governing boards of the [[International Institute of Tropical Agriculture]] (IITA) and the [[International Centre of Insect Physiology and Ecology]], and also chaired the [[Farm Africa]] [[NGO]] from 2001 to 2004.<ref name=byerlee />
+
+At the request of the [[Food and Agriculture Organization]] (FAO), Collinson edited ''A History of Farming Systems Research'' (2000), which brought together contributions from more than 30 authors to give a "frank assessment" of both the achievements and disappointments of FSR.<ref name=byerlee /><ref>{{cite journal |last=Zandstra |first=Hubert |title=A History of Farming Systems Research |journal=Experimental Agriculture |date=October 2001 |volume=37 |issue=4 |pages=549–552 |doi=10.1017/S001447970122047X}}</ref><ref>{{cite journal |last=Flichman |first=G. |title=A History of Farming Systems Research |journal=European Review of Agricultural Economics |date=March 2001 |volume=28 |issue=1 |pages=79–81 |doi=10.1093/erae/28.1.79}}</ref><ref>{{cite journal |last=Thiele |first=Graham |title=Michael Collinson. A History of Farming Systems Research |journal=Agriculture and Human Values |year=2002 |volume=19 |issue=4 |page=365 |url=https://www.proquest.com/scholarly-journals/michael-collinson-history-farming-systems/docview/214181383/se-2 |access-date=29 December 2026 |url-access=subscription|via=ProQuest}}</ref>
+
+== Selected publications ==
+* {{cite book |last=Collinson |first=Michael |title=Farm Management in Peasant Agriculture: A Handbook for Rural Development Planning in Africa |publisher=Praeger |location=New York |year=1972 |isbn=978-0-275-28240-0}}
+* {{cite book |editor-last=Collinson |editor-first=Michael |editor1-mask=3|title=A History of Farming Systems Research |publisher=CABI Publishing |location=Wallingford |year=2000 |isbn=978-0-85199-405-5 |doi=10.1079/9780851994055.0000}}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+
+{{Authority control}}
+{{DEFAULTSORT:Collinson, Michael}}
+
+{{Draft categories|
+[[Category:1937 births]]
+[[Category:2024 deaths]]
+[[Category:Alumni of Hatfield College, Durham]]
+[[Category:People educated at Kirkham Grammar School]]
+[[Category:Agricultural economists]]
+}}

@@ -1,0 +1,39 @@
+{{AfC submission|d|ai|u=Xoshnawarkan|ns=118|decliner=Gurkubondinn|declinets=20261229124203|ts=20261229124028}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI assistant to help draft the English text and structure the infobox, and added published historical book citations</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Xoshnawarkan|Xoshnawarkan]] ([[User talk:Xoshnawarkan|talk]]) 12:40, 29 December 2026 (UTC)}}
+
+----
+{{Short description|11th-century Seljuk military campaigns}}
+{{AI-generated|reason=[[Special:Diff/1393850488]]|date=December 2026}}
+{{Draft topics|west-asia|military-and-warfare}}
+{{AfC topic|soc}}
+
+Alp Arslan's invasions of Georgia were two military campaigns led by the Seljuk Sultan Alp Arslan against the Kingdom of Georgia in 1064 and 1068, during the reign of King Bagrat IV.
+
+== First invasion (1064) ==
+In 1064, Alp Arslan marched into southern Georgia and captured Akhalkalaki along with surrounding frontier strongholds. Although Bagrat IV sought peace through diplomatic concessions, including a marriage alliance, he refused to pay regular tribute to the Seljuk Empire.
+
+== Second invasion (1068) ==
+In 1068, Alp Arslan launched a second campaign with the support of regional allies, including Aghsartan I of Kakheti, Kiurike of Tashir-Dzoraget, and the Emir of Tbilisi. Seljuk forces raided Kartli and Argveti, while Georgian defenders halted further advances into western Georgia near the Sveri Fortress. Before withdrawing, Alp Arslan handed Tbilisi and Rustavi to Fadl ibn Shavur of the Shaddadids.
+
+== Aftermath<ref>{{Cite book |last=Mikaberidze |first=Alexander |title=Historical dictionary of Georgia |date=2007 |publisher=Scarecrow Press |isbn=978-0-8108-5580-9 |series=Historical dictionaries of Europe |location=Lanham, Md}}</ref> ==
+{{Infobox military conflict
+| conflict          = Alp Arslan's invasions of Georgia
+| location          = Kingdom of Georgia
+| date              = 1064 and 1068
+| territory         = Akhalkalaki captured (1064); Tbilisi and Rustavi transferred to Fadl ibn Shavur (1068)
+| result            = Seljuk tactical victories; later Georgian recovery
+| combatant1        = Seljuk Empire
+| combatant2        = Kingdom of Georgia
+| commander1        = Alp Arslan
+| commander2        = Bagrat IV of Georgia
+}}
+After Alp Arslan left Georgia, Bagrat IV recovered Kartli, defeated Fadl ibn Shavur, and regained control over Tbilisi by reinstating a local emir as his vassal.
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+<ref>{{Cite book |last=Rayfield |first=Donald |title=Edge of empires: a history of Georgia |date=2012 |publisher=Reaktion Books |isbn=978-1-78023-030-6 |location=London |language=eng}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

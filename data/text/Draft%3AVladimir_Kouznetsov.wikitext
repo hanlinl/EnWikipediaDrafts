@@ -1,0 +1,194 @@
+{{AfC submission|d|v|u=Neverstopneverstopping|ns=118|decliner=Bobby Cohn|declinets=20261229165511|reason2=ai|ts=20261229164439}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used AI to help me find patents, old articles and other evidence. It was a great help.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Neverstopneverstopping|Neverstopneverstopping]] ([[User talk:Neverstopneverstopping|talk]]) 16:44, 29 December 2026 (UTC)}}
+
+----
+{{Short description|Russian–Swedish plasma physicist and inventor}}
+{{Draft topics|biography|physics}}
+{{AfC topic|bdp}}
+
+{{Infobox scientist
+| name              = Vladimir Kouznetsov
+| native_name       = Владимир Михайлович Кузнецов
+| native_name_lang  = ru
+| birth_date        = {{Birth date|1946|3|2|df=yes}}
+| birth_place       = Perm, Soviet Union
+| death_date        = {{Death date and age|2008|8|18|1946|3|2|df=yes}}
+| citizenship       = Russian and Swedish
+| fields            = Plasma physics, materials science
+| workplaces        = Ioffe Institute<br />Linköping University<br />KTH Royal Institute of Technology
+| known_for         = High-power impulse magnetron sputtering
+| alma_mater        = Leningrad Polytechnic Institute
+}}
+'''Vladimir Mikhailovich Kouznetsov''' (Russian: Владимир Михайлович Кузнецов; 2 March 1946 – 18 August 2008), also published as '''V. M. Kuznetsov''', was a physicist and inventor who held both Russian and Swedish citizenship. He is best known for developing [[high-power impulse magnetron sputtering]] (HiPIMS), a method used to produce thin coatings with controlled properties. His research also covered rotating plasma, magnetic confinement, plasma accelerators and vibration-damping [[Nanocomposite|nanocomposite coatings]].<ref name="Greczynski2019">{{cite journal |last1=Greczynski |first1=Grzegorz |last2=Petrov |first2=Ivan |last3=Greene |first3=J. E. |last4=Hultman |first4=Lars |year=2019 |title=Paradigm shift in thin-film growth by magnetron sputtering: From gas-ion to metal-ion irradiation of the growing film |journal=Journal of Vacuum Science & Technology A |volume=37 |issue=6 |pages=060801 |doi=10.1116/1.5121226}}</ref><ref name="Damping2013">{{cite journal |last1=Fu |first1=Qilin |last2=Lundin |first2=Daniel |last3=Nicolescu |first3=Cornel M. |year=2013 |title=Anti-vibration Engineering in Internal Turning Using a Carbon Nanocomposite Damping Coating Produced by PECVD Process |url=https://www.diva-portal.org/smash/get/diva2:622303/FULLTEXT01.pdf |journal=Journal of Materials Engineering and Performance |doi=10.1007/s11665-013-0781-y}}</ref>
+
+Kouznetsov began his scientific career at the [[Ioffe Institute|Ioffe Physical-Technical Institute]] in Leningrad and later worked in [[Linköping University]] and [[KTH Royal Institute of Technology]] in Sweden, bringing his experience with plasma sources into materials research. His work connected the study of plasma with practical questions about how to deposit better coatings, control electrical discharges and reduce vibration in machinery. A later scientific review credited him with developing HiPIMS while serving as a visiting professor at Linköping University.<ref name="Greczynski2019" />
+
+== Early life and education ==
+Kouznetsov was born in Perm, in the Soviet Union, on 2 March 1946. He spent his childhood in Murmansk and nearby Safonovo before moving to Severodonetsk, where he spent his youth.<!-- PHOTO: vladimir_childhood_cropped.jpg
+Suggested caption: Vladimir Kouznetsov during childhood. Family archive.
+Insert the actual Wikimedia Commons filename after upload. --> 
+
+He attended Secondary School No. 5 in Severodonetsk. A photograph from the 1962–1963 school year shows his tenth-class group.<!-- PHOTO: vladimir_severodonetsk_school_1962_1963_cropped.jpg
+Suggested caption: The tenth class of Secondary School No. 5, Severodonetsk, 1962–1963. --> 
+
+From 1964 to 1970, he studied at the [[Peter the Great St. Petersburg Polytechnic University|Leningrad Polytechnic Institute]]. His later work combined physics with the practical skills needed to build and run experiments, including electrical engineering, vacuum equipment and scientific measurement.<!-- PHOTO: vladimir_polytechnic_years_cropped.jpg
+Suggested caption: Kouznetsov during his Polytechnic Institute years. Family archive. -->
+
+His dissertation, ''Investigation of Rotating Plasma in the Tornado-650 Magnetic Trap'', was dated 1986. He was awarded the degree of Candidate of Physical and Mathematical Sciences in 1987.
+
+== Career ==
+
+=== Early research at the Ioffe Institute ===
+Kouznetsov joined the [[Ioffe Institute|Ioffe Physical-Technical Institute]] in Leningrad in the early 1970s.{{citation needed|date=December 2026}} At the Ioffe Institute, Kouznetsov studied rotating plasma in magnetic traps. He coauthored the 1977 paper [https://lac913.epfl.ch/epsppd3/1977/EPS_08_Vol1_1977.pdf?#page=135 Rotating Plasma in the “Tornado-650]” Trap, reporting experiments conducted jointly by the Ioffe Institute and KTH. His later work examined plasma density distribution in Tornado traps.
+
+There he worked on the '''Tornado''' programme, studying how plasma could be made to rotate and held within a magnetic field.
+
+This research involved both the construction of experimental devices and the measurement of what happened inside them. His work included spectroscopy, laser interferometry, microwave measurements and electrical and magnetic probes. His published studies examined the behaviour and density distribution of rotating plasma in Tornado magnetic traps.<ref name="Kuznetsov1984">{{cite journal |last1=Kuznetsov |first1=V. M. |last2=Pakhomov |first2=A. B. |last3=Rusakov |first3=A. I. |year=1984 |title=Density Distribution of Rotating Plasma in Magnetic Tornado Traps |url=https://www.mathnet.ru/eng/jtf2077 |journal=Zhurnal Tekhnicheskoi Fiziki |language=ru |volume=54 |issue=12 |pages=2297–2304}}</ref>
+
+As his career developed, he took on responsibility for a Plasma Accelerators Laboratory and later a Plasma Technology Group. He continued to combine research with the development of equipment and new plasma sources.
+
+From 1987 to 2003, the Ioffe Institute was led by [[Zhores Alferov]], who received the 2000 Nobel Prize in Physics.<ref>{{cite web |title=Directors of the Institute |url=https://www3.ioffe.ru/en/institut/history/directors-of-the-institute/ |access-date=2026-12-29 |website=Ioffe Institute}}</ref>
+
+=== International collaborations ===
+Kouznetsov’s cooperation with Sweden began long before he settled there. The Tornado programme brought researchers at Ioffe together with colleagues at the Royal Institute of Technology in Stockholm, now [[KTH Royal Institute of Technology]].<ref name="Tornado1977">{{cite conference |author=Bergström, J.; et al. |year=1977 |title=Rotating Plasma in the “Tornado-650” Trap |url=https://lac913.epfl.ch/epsppd3/1977/EPS_08_Vol1_1977.pdf#page=135 |location=Prague |volume=1 |pages=132 |book-title=Proceedings of the Eighth European Conference on Controlled Fusion and Plasma Physics}}</ref>
+
+In 1973, he attended the Sixth [https://wiki.fusion.ciemat.es/fusionwiki/index.php/European_Physical_Society_Conference_on_Plasma_Physics European Conference on Controlled Fusion and Plasma Physics] in Moscow. The meeting was held from 30 July to 4 August.<ref>{{cite book |url=https://books.google.com/books/about/Sixth_European_Conference_on_Controlled.html?id=VO8HAAAAMAAJ |title=Sixth European Conference on Controlled Fusion and Plasma Physics, Moscow, USSR, July 30–August 4, 1973: Contributed Papers |publisher=Joint Institute for Nuclear Research |year=1973 |volume=1}}</ref> Among the results presented were the first findings from France’s [[Tokamak de Fontenay-aux-Roses]], known as TFR.<ref>{{cite web |year=1973 |title=First results on T.F.R. |url=https://www.osti.gov/biblio/4933716 |access-date=2026-12-29 |website=Office of Scientific and Technical Information}}</ref><!-- PHOTO: plasma_physics_conference_moscow_1973_cropped.jpg
+Suggested caption: Vladimir Kouznetsov, front row, at the Sixth European Conference on Controlled Fusion and Plasma Physics, Moscow, 1973. Identification supplied by his family. -->
+
+His collaborators included [[Bo Lehnert]] and Jan Bergström. In 1977, '''Kouznetsov coauthored''' ''Rotating Plasma in the “Tornado-650” Trap'', published in the proceedings of the Eighth European Conference on Controlled Fusion and Plasma Physics in Prague. Named in the paper as '''V. M. Kuznetsov''', he was one of the researchers reporting experiments jointly prepared and conducted by KTH and the Ioffe Institute.<ref name="Tornado1977" /><!-- PHOTO: vladimir_laboratory_colleagues_cropped.jpg
+Suggested caption: Kouznetsov, left, with laboratory colleagues. Jan Bergström is partly hidden behind the cables, and Sergey Jakimov stands at the back. Identifications supplied by the family.
+Family recollection for possible later use: Jakimov was a skilled and dependable technician whom Kouznetsov greatly valued. --> 
+
+His international collaborations also extended to [[Risø DTU National Laboratory for Sustainable Energy|Risø National Laboratory]] in Denmark.<!-- FOLLOW-UP: The family recalls two visits to Silicon Valley in California. The host institutions or companies, dates and work undertaken remain to be verified. -->
+
+=== Research in Sweden ===
+After moving to Sweden, Kouznetsov turned increasingly towards the use of plasma in materials processing. At '''Chemfilt R&D AB''', where he worked from 1998 to 2005, he led research and development and also served as chief executive.
+
+He was a visiting professor at [[Linköping University]], where he developed HiPIMS.<ref name="Greczynski2019" /> He also taught postgraduate plasma physics, covering magnetic fields, plasma instabilities, diagnostic methods and arc discharges.
+
+His collaborations extended to '''[https://www.researchgate.net/profile/W-D-Muenz Wolf-Dieter Münz]''' at [[Sheffield Hallam University]]. Their coauthored research, published in 2002, examined the effect of high power densities on pulsed magnetron plasmas and the production of metal ions.<ref name="Ehiasarian2002">{{cite journal |last1=Ehiasarian |first1=A. P. |last2=New |first2=R. |last3=Münz |first3=W.-D. |last4=Hultman |first4=L. |last5=Helmersson |first5=U. |last6=Kouznetsov |first6=V. |year=2002 |title=Influence of High Power Densities on the Composition of Pulsed Magnetron Plasmas |journal=Vacuum |volume=65 |pages=147–154 |doi=10.1016/S0042-207X(01)00475-4}}</ref>
+
+Later, at KTH, Kouznetsov worked with '''[https://www.researchgate.net/profile/Cornel-Nicolescu-2 Cornel-Mihai Nicolescu]''' on coatings that could reduce mechanical vibration. Their research became associated with '''[https://plasmatrix-materials.com/ Plasmatrix Materials]''' and plans to bring damping materials into industrial use.<ref name="Wallerius2007">{{cite news |last=Wallerius |first=Anders |date=2007-09-26 |title=Han tar bort de dåliga vibbarna |trans-title=He Gets Rid of the Bad Vibrations |work=Ny Teknik |language=sv |issue=39}}</ref>
+
+On 26 September 2007, the Swedish technology newspaper ''[[Ny Teknik]]'' featured Kouznetsov in its Innovation section. The headline, “Han tar bort de dåliga vibbarna,” translates approximately as “He Gets Rid of the Bad Vibrations.” The article described his work on sound- and vibration-damping nanoscale coatings and discussed possible uses in precision machinery, data-storage equipment and aircraft engines.<ref name="Wallerius2007" /><!-- PHOTO: vladimir_ny_teknik_2007_cropped.jpg
+Suggested caption: Kouznetsov featured in the Innovation section of Ny Teknik, 26 September 2007, issue 39.
+The newspaper page needs a separate copyright assessment before any Wikimedia upload. -->
+
+== Scientific contributions ==
+
+=== High-power impulse magnetron sputtering ===
+HiPIMS uses short, powerful electrical pulses to create a dense plasma at a coating source. A large proportion of the material released from the source becomes ionized, allowing electric fields to influence how it reaches the surface being coated.
+
+This gives researchers more control over the growth of a [[thin film]], including its density, structure and properties. The pauses between pulses keep the average power and heating at manageable levels.<ref name="Greczynski2019" />
+
+Kouznetsov was the first author of the 1999 paper that demonstrated the technique using a conventional planar magnetron and a copper target. The experiments reached a peak target power density of '''2.8 kW/cm²''', with an estimated '''70% of the deposited copper flux ionized'''. They also showed how the method could deposit material inside deep, narrow structures.<ref name="Kouznetsov1999">{{cite journal |last1=Kouznetsov |first1=Vladimir |last2=Macák |first2=Karol |last3=Schneider |first3=Jochen M. |last4=Helmersson |first4=Ulf |last5=Petrov |first5=Ivan |year=1999 |title=A Novel Pulsed Magnetron Sputter Technique Utilizing Very High Target Power Densities |journal=Surface and Coatings Technology |volume=122 |issue=2–3 |pages=290–293 |doi=10.1016/S0257-8972(99)00292-3}}</ref>
+
+A 2014 review called the paper '''“seminal”''', highlighting its demonstration of highly ionized deposition without a separate assisting discharge.<ref name="Anders2014">{{cite journal |last=Anders |first=André |year=2014 |title=A Review Comparing Cathodic Arcs and High Power Impulse Magnetron Sputtering (HiPIMS) |journal=Surface and Coatings Technology |volume=257 |pages=308–325 |doi=10.1016/j.surfcoat.2014.08.043}}</ref>
+
+Kouznetsov was also the named inventor of US6296742B1, a patent for magnetically enhanced sputtering with priority dating to 1997.<ref name="SputteringPatent">{{cite web |title=US6296742B1: Method and apparatus for magnetically enhanced sputtering |url=https://patents.google.com/patent/US6296742B1/en |access-date=2026-12-29 |website=Google Patents}}</ref>
+
+=== Vibration-damping nanocomposite coatings ===
+Kouznetsov and Nicolescu proposed making damping coatings by mixing '''carbon nanoparticles into a metal matrix'''. The aim was to absorb energy from vibration while preserving the stiffness needed in a working machine. A journal paper published online in 2013 explicitly credited them with originating this idea.<ref name="Damping2013" />
+
+Later experiments tested coatings deposited by [[Plasma-enhanced chemical vapor deposition|plasma-enhanced chemical vapour deposition]] on boring bars used for internal turning. Under the tested conditions, the coated tools produced smoother workpieces: surface roughness fell from approximately '''3–6 μm to below 2 μm''', with half the cases below 1 μm. The coating did not reduce the tool’s rigidity.<ref name="Damping2013" />
+
+The research offered a way to address [[machining vibrations]] through the material at a tool’s contact surfaces, helping improve accuracy and surface finish.
+
+=== Tornado and plasma accelerators ===
+Kouznetsov’s Tornado research explored how rotation and magnetic-field shape affect the confinement of plasma. His publications included a 1984 study of rotating-plasma density distributions and a 1987 study of a neutron source based on the Tornado trap.<ref name="Kuznetsov1984" /><ref name="Tornado1987">{{cite journal |author=Voronin, A. V.; Kuznetsov, V. M.; Peregud, B. P.; Rozhkov, R. Yu.; Rusakov, A. I.; Sorin, V. M.; Furman, M. A. |year=1987 |title=Neutron Source Based on the Tornado Trap |url=https://www.mathnet.ru/eng/jtf609 |journal=Zhurnal Tekhnicheskoi Fiziki |language=ru |volume=57 |issue=3 |pages=469–477}}</ref><!-- PHOTO: vladimir_beside_tornado_cropped.jpg
+Suggested caption: Vladimir Kouznetsov, in the brown shirt, beside the Tornado apparatus. Family archive. -->
+
+His work on [[Plasma acceleration|plasma accelerators]] focused on accelerating magnetized rotating plasma using plasma rotation and magnetic-field geometry. Kouznetsov and Jan Bergström were among the inventors named in US5300861A, granted in 1994 with priority dating to 1988. The patent describes using forces associated with rotation to accelerate plasma along the device’s axis.<ref name="AcceleratorPatent">{{cite web |title=US5300861A: Method in a pulsed accelerator for accelerating a magnetized rotating plasma |url=https://patents.google.com/patent/US5300861A/en |access-date=2026-12-29 |website=Google Patents}}</ref><!-- PHOTO: tornado_detail_cropped.jpg
+Suggested caption: Detail of the Tornado apparatus. Family archive. -->
+
+=== Other research and inventions ===
+Kouznetsov also worked on the control of [[Electric arc|electric arcs]]. An invention published as SU1267633A1, with priority dating to 1983, concerned moving an arc within a heating installation.<ref>{{cite web |title=SU1267633A1 |url=https://patents.google.com/patent/SU1267633A1/en |access-date=2026-12-29 |website=Google Patents}}</ref>
+
+His research extended to thermography, rotating-plasma sources and the synthesis of fullerenes using carbon plasma.
+
+In 1996, he coauthored a study of an active-nitrogen source used in growing zinc selenide by [[molecular-beam epitaxy]]. This brought his experience with plasma sources into semiconductor research.<ref name="ZnSe1996">{{cite journal |year=1996 |title=Легирование ZnSe с помощью высокоэффективного источника активного азота в процессе молекулярно-пучковой эпитаксии |trans-title=Doping ZnSe using a highly efficient active-nitrogen source during molecular-beam epitaxy |url=https://journals.ioffe.ru/articles/18452 |journal=Физика и техника полупроводников |language=ru}}</ref>
+
+== Personal life ==
+Kouznetsov enjoyed sailing. His family photographs show boats, races, crews and life around the water. A handwritten note identifies a dinghy as his first sailing boat.
+
+He sailed aboard the yacht '''''[[:ru:Л-6_(класс_гоночных_яхт)|Kama]]'''''. The yacht represented Leningrad’s '''Trud''' club.<ref name="Kama1978">{{cite magazine |year=1978 |title=VIII всесоюзные гонки крейсерских яхт на кубок Балтийского моря 1978 года |trans-title=Eighth All-Union Cruising Yacht Races for the Baltic Sea Cup, 1978 |url=https://www.barque.ru/sport/1978/viii_race_cruising_yachts_on_baltic_sea_cup |magazine=Катера и яхты |language=ru |issue=76}}</ref> He and his crew took third place in the [[:ru:Кубок_Балтийского_моря|Baltic Cup]].<!-- FOLLOW-UP: Confirm the year and racing category of the third-place finish. Do not assign it to 1977 without further evidence. --> <!-- PHOTO: vladimir_sailing_archive_cropped.jpg
+Suggested caption: Sailing photograph from Kouznetsov’s family archive. -->
+
+Away from the laboratory, he liked building, renovating and repairing houses and flats. He undertook practical work himself, including electrical work and alterations. His family remembers a similar approach at home and in his research: he wanted to understand how things worked and enjoyed finding ways to improve them.<!-- PHOTO: vladimir_balcony_portrait_cropped.jpg
+Suggested caption: Vladimir Kouznetsov on a balcony. Family archive.
+Date and location remain to be confirmed. -->
+
+== Death and legacy ==
+Kouznetsov died on 18 August 2008.
+
+HiPIMS continued to develop after his death and became part of industrial coating technology. Commercial systems, including equipment produced by CemeCon, use the process to coat cutting tools and inserts.<ref>{{cite web |title=Coating systems |url=https://www.cemecon.com/us/en/coating-systems |access-date=2026-12-29 |website=CemeCon}}</ref>
+
+The damping-material research also continued. A 2015 KTH doctoral thesis described its work as a continuation of the idea developed by Kouznetsov and [https://www.researchgate.net/profile/Cornel-Nicolescu-2 Nicolescu]. The research received support through projects including '''NanoComfort''', '''PoPJIM''' and '''HIPPOCAMP'''.<ref name="Fu2015">{{cite thesis |last=Fu |first=Qilin |title=High Dynamic Stiffness Nano-structured Composites for Vibration Control: A Study of Applications in Joint Interfaces and Machining Systems |type=Doctoral thesis |publisher=KTH Royal Institute of Technology |url=https://www.diva-portal.org/smash/get/diva2:868453/FULLTEXT01.pdf |year=2015}}</ref>
+
+In 2016, [https://plasmatrix-materials.com/ Plasmatrix Materials] coordinated the European '''VibraCoat''' project, which studied how nanostructured damping materials could be developed for industrial tooling, including testing, production and preparation for commercial use.<ref>{{cite web |title=High Performance Nano-structured Composites for Tooling Industry: VibraCoat |url=https://cordis.europa.eu/project/id/718518/reporting |access-date=2026-12-29 |website=CORDIS |publisher=European Commission}}</ref>
+
+== Selected publications ==
+
+* '''1971:''' Study of plasma stability in the Tornado-2 trap. "''[https://journals.ioffe.ru/articles/33018?utm_source=chatgpt.com Магнитные силовые линии ловушки Торнадо]"''
+* '''1977:''' “Rotating Plasma in the ‘Tornado-650’ Trap.” ''Proceedings of the Eighth European Conference on Controlled Fusion and Plasma Physics'', Prague, volume 1, p. 132.<ref name="Tornado1977" />
+* '''1984:''' “Density Distribution of Rotating Plasma in Magnetic Tornado Traps.” ''Zhurnal Tekhnicheskoi Fiziki'', '''54'''(12), 2297–2304.<ref name="Kuznetsov1984" />
+* '''1987:''' “Neutron Source Based on the Tornado Trap.” ''Zhurnal Tekhnicheskoi Fiziki'', '''57'''(3), 469–477.<ref name="Tornado1987" />
+* '''1993:''' Conference contribution on an efficient source of rotating plasma, associated with ''Nanostructures: Physics and Technology''. {{citation needed|date=December 2026}}
+* '''1994:''' Conference contribution on fullerene synthesis using a low-energy carbon-plasma flux, San Francisco, May 1994. {{citation needed|date=December 2026}}
+* '''1996:''' “Doping ZnSe Using a Highly Efficient Active-Nitrogen Source During Molecular-Beam Epitaxy” [English translation of the Russian title]. ''Fizika i Tekhnika Poluprovodnikov''.<ref name="ZnSe1996" />
+* '''1999:''' “A Novel Pulsed Magnetron Sputter Technique Utilizing Very High Target Power Densities.” ''Surface and Coatings Technology'', '''122'''(2–3), 290–293. {{doi|10.1016/S0257-8972(99)00292-3}}.
+* '''2000:''' “Ionized Sputter Deposition Using an Extremely High Plasma Density Pulsed Magnetron Discharge.” ''Journal of Vacuum Science & Technology A'', '''18''', 1533–1537. {{doi|10.1116/1.582380}}.
+* '''2002:''' “Influence of High Power Densities on the Composition of Pulsed Magnetron Plasmas.” ''Vacuum'', '''65''', 147–154. {{doi|10.1016/S0042-207X(01)00475-4}}.<!-- Full titles and bibliographic details for the incomplete early entries must be checked against the original publications. --> 
+
+== Selected patents and applications ==
+Kouznetsov was named as an inventor or co-inventor in the following documents. Related patents are grouped together where they belong to the same family. Several grants were issued after his death.
+{| class="wikitable"
+!Subject
+!Patent or application
+!Dates
+|-
+|Electric-arc movement in a heating installation
+|[https://patents.google.com/patent/SU1267633A1/en SU1267633A1]
+|Priority 1983; published 1986
+|-
+|Acceleration of magnetized rotating plasma
+|[https://patents.google.com/patent/US5300861A/en US5300861A]; [https://patents.google.com/patent/EP0424402B1/en EP0424402B1]
+|Priority 1988; grants 1994
+|-
+|Magnetically enhanced sputtering
+|[https://patents.google.com/patent/US6296742B1/en US6296742B1]
+|Priority 1997; granted 2001
+|-
+|Highly ionized pulsed magnetron sputtering
+|[https://patents.google.com/patent/US20040020760A1/en US20040020760A1]
+|Priority 2000; published 2004
+|-
+|Plasma generation
+|[https://patents.google.com/patent/US8685213B2/en US8685213B2]
+|Priority 2001; granted 2014
+|-
+|Processing workpieces using pulsed plasma
+|[https://patents.google.com/patent/US8262869B2/en US8262869B2]; [https://patents.google.com/patent/US9941102B2/en US9941102B2]
+|Family priority 2003; grants 2012 and 2018
+|-
+|Reactive plasma deposition
+|[https://patents.google.com/patent/WO2005050696A1/en WO2005050696A1]
+|Priority 2003; published 2005
+|-
+|Enhancing dynamic stiffness
+|[https://patents.google.com/patent/US8460763B2/en US8460763B2]
+|Priority 2007; granted 2013
+|-
+|Plasma-activated chemical vapour deposition
+|[https://patents.google.com/patent/US8883246B2/en US8883246B2]
+|Priority 2007; granted 2014
+|}
+
+== References ==
+{{Reflist}}<!-- LATER RESEARCH:
+1. Search the complete Moscow 1973 proceedings for V. M. Kuznetsov/Kouznetsov and Tornado.
+2. Identify the hosts, dates and work undertaken during the two reported Silicon Valley visits.
+3. Confirm the year and category of the Baltic Cup third-place finish aboard Kama.
+-->
+<!-- EDIT BELOW THIS LINE -->
