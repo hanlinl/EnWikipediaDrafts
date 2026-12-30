@@ -1,0 +1,20 @@
+{{AfC submission|d|n|u=Goofyburger0|ns=118|decliner=Theroadislong|declinets=20261229225640|reject=yes|ts=20261229225404}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I wrote the current text myself. An earlier version used wording from Claude, which also helped with the infobox and editing. I am connected to the project.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Goofyburger0|Goofyburger0]] ([[User talk:Goofyburger0|talk]]) 22:54, 29 December 2026 (UTC)}}
+
+----
+{{Short description|Private Web Browser}}
+{{Draft topics|software|computing|technology}}
+{{AfC topic|product}}
+
+'''Snowflake''' is a [[Free and open-source software|free and open-source]] [[web browser]] based on [[Firefox]], developed by Snowflake Software, a team based in [[Finland]]. It describes itself as a privacy-focused browser. It is developed primarily for [[macOS]], with versions for [[Linux]] and [[Microsoft Windows|Windows]].
+
+== History ==
+Snowflake began as a native macOS browser written in [[Swift (programming language)|Swift]], but was later rebuilt on [[Firefox#Extended Support Release|Firefox Extended Support Release]], and its source code was published on [[GitHub]] under the [[MIT License]].<ref>{{cite web |title=snowflake |url=https://github.com/snowflake-browser/snowflake |access-date=30 December 2026 |website=GitHub}}</ref> It was officially released in December 2026.
+
+== References ==
+{{Reflist}}
+
+== External links ==
+
+* {{Official website|https://snowflake-browser.github.io/snowflake/}}
