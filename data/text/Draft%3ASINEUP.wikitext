@@ -1,0 +1,532 @@
+{{AfC submission|d|ai|u=Najjda|ns=118|decliner=S0091|declinets=20261230154914|ts=20261230144127}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Also read [[WP:MEDRS]]. [[User:S0091|S0091]] ([[User talk:S0091|talk]]) 15:49, 30 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used Claude (Anthropic) to structure the text and convert it to Wikipedia formatting (sections, wikilinks, citation templates), and to prepare the paid-contribution disclosures. It also suggested corrections to spelling, punctuation and capitalisation, which I reviewed and applied by hand, and advised me on section order, categories and sourcing. The original text was provided by Istituto Italiano di Tecnologia.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Najjda|Najjda]] ([[User talk:Najjda|talk]]) 14:41, 30 December 2026 (UTC)}}
+
+----
+{{Short description|Class of long non-coding RNAs}}
+{{Draft topics|biology}}
+{{AfC topic|stem}}
+
+'''SINEUPs''' are [[antisense RNA|antisense]] [[long non-coding RNA]]s that increase the amount of [[protein]] made from a particular [[messenger RNA]] (mRNA) without a corresponding increase in the abundance of that mRNA.<ref name="carrieri2012"/><ref name="zucchelli2015rnabiol"/> The first example, ''AS Uchl1'', was described in 2012 in a study of the mouse ''[[UCHL1|Uchl1]]'' gene.<ref name="carrieri2012"/> Its activity depends on two regions. A Binding Domain (BD) recognises the target mRNA, and an Effector Domain (ED) promotes its [[Translation (biology)|translation]].<ref name="zucchelli2015fncel"/> The name '''SINEUP''' refers to the inverted SINEB2 repeat that serves as the Effector Domain in ''AS Uchl1'' and to its ability to [[Regulation of gene expression|upregulate]] translation.<ref name="zucchelli2015rnabiol"/><ref name="zucchelli2015fncel"/> Other naturally occurring SINEUPs contain different repeat elements.<ref name="schein2016"/> Synthetic SINEUPs have also been designed to act on selected mRNAs.<ref name="zucchelli2015fncel"/><ref name="arnoldi2022"/>
+
+== Discovery ==
+
+The activity of ''AS Uchl1'' was first described in 2012 by Stefano Gustincich’s laboratory at the [[International School for Advanced Studies]] (SISSA) in [[Trieste]], in collaboration with Claudio Santoro, Piero Carninci and colleagues.<ref name="carrieri2012"/> The study showed that a [[long non-coding RNA]] transcribed from the opposite strand of the mouse ''Uchl1'' gene could increase synthesis of the UCHL1 protein.<ref name="carrieri2012"/> Two features of the natural RNA, an antisense region and an inverted SINEB2 repeat, could also confer this activity on an artificial lncRNA directed against [[green fluorescent protein]].<ref name="carrieri2012"/> In 2015, the term SINEUP was introduced for natural and synthetic antisense RNAs with this activity.<ref name="zucchelli2015rnabiol"/><ref name="zucchelli2015fncel"/>
+
+== Natural SINEUPs ==
+
+The mouse ''AS Uchl1'' transcript partially overlaps the mRNA encoding [[ubiquitin carboxy-terminal hydrolase L1]] (UCHL1). A second mouse antisense transcript, ''AS Uxt'', was also shown to increase synthesis of the protein encoded by its overlapping gene.<ref name="zucchelli2015rnabiol"/>
+
+In human cells, the antisense RNA ''R12A-AS1'' increases production of the protein encoded by ''PPP1R12A''. Its Effector Domain contains a free right [[Alu element|Alu]] monomer (FRAM), a human repetitive element distinct from mouse SINEB2.<ref name="schein2016"/> Another human antisense RNA, ''RAB11B-AS1'', was identified in a neuronal cell model with reduced ''[[CHD8]]'' levels. Increased ''RAB11B-AS1'' expression was associated with higher RAB11B protein levels without a corresponding increase in ''RAB11B'' mRNA.<ref name="zarantonello2021"/> A SINEUP-like mechanism has also been described for ''CDH3-AS1'' in [[melanoma]] cells.<ref name="chadourne2025"/> ''CDH3-AS1'' interacts with ''CDH3'' mRNA and increases its translation into [[P-cadherin]], a [[cell adhesion molecule|cell adhesion protein]]. This activity depends on both a region complementary to the target mRNA and a separate region containing an AluJb repeat.<ref name="chadourne2025"/> Overexpression of CDH3-AS1 increased melanoma cell aggregation and reduced tumour growth in [[Xenotransplantation|xenograft]] models, supporting a tumour-suppressive role.<ref name="chadourne2025"/>
+
+== Structure ==
+
+=== Binding Domain ===
+
+The '''Binding Domain''' (BD) is the region of a SINEUP that recognises a complementary sequence in the target mRNA. In ''AS Uchl1'', the two transcripts overlap across 72 [[nucleotide]]s around the [[Translation initiation site|translation initiation site]]. This region includes the end of the [[Five prime untranslated region|5′ untranslated region]], the AUG [[start codon]] and the beginning of the [[Coding region|protein-coding sequence]].<ref name="carrieri2012"/><ref name="zucchelli2015fncel"/>
+
+=== Effector Domain ===
+
+The '''Effector Domain''' (ED) is the region responsible for translational enhancement. In ''AS Uchl1'', it lies outside the region of overlap with the target mRNA and contains an inverted [[Short interspersed nuclear element|short interspersed nuclear element]] of the B2 family (invSINEB2).<ref name="carrieri2012"/><ref name="zucchelli2015fncel"/> Structural studies have identified a shorter, folded region within invSINEB2, named Stem Loop 1, that retains full activity.<ref name="podbevsek2018"/><ref name="sharma2024"/> Human SINEUPs can use other repeat-derived effector domains, including elements of the [[Alu element|Alu]] and [[Mammalian-wide interspersed repeat]] (MIR) families.<ref name="schein2016"/>
+
+== Mechanism of action ==
+
+Studies of ''AS Uchl1'' linked its activity to the association of the target mRNA with [[polysome]]s.<ref name="carrieri2012"/> In mouse MN9D cells, treatment with [[rapamycin]], an inhibitor of [[MTORC1|mTORC1]], increased the amount of ''AS Uchl1'' in the [[cytoplasm]] and was accompanied by an increase in UCHL1 protein.<ref name="carrieri2012"/> Following treatment, ''AS Uchl1'' caused the shift of ''Uchl1'' mRNA towards heavier polysomes, indicating that more [[ribosome]]s were bound to each mRNA, increasing translation.<ref name="carrieri2012"/>
+
+SINEUP Effector Domains have also been linked to [[Internal ribosome entry site|internal ribosome entry sites]] (IRESs), RNA sequences that can support translation initiation internally. In a 2025 study, the inverted SINEB2 element from ''AS Uchl1'' showed IRES activity when placed on the same RNA as the sequence being translated, an arrangement called ''cis''.<ref name="dagostino2025"/> Conversely, selected cellular and viral IRES sequences could replace the Effector Domain of a synthetic SINEUP and enhance translation of a separate mRNA ''in trans'' recognised by its Binding Domain.<ref name="dagostino2025"/> In this arrangement, SINEUP RNAs are IRES sequences acting in trans.<ref name="dagostino2025"/>
+
+Chemical modification of the SINEUP RNA can also influence its activity. In the SINEUPs examined, depletion of the RNA [[methyltransferase]] [[METTL3]] or disruption of specific sites of [[N6-Methyladenosine|N⁶-methyladenosine]] (m⁶A) modification impaired translational enhancement.<ref name="pierattini2023"/>
+
+== Synthetic SINEUPs ==
+
+Synthetic SINEUPs use the two-domain organisation of natural SINEUPs to increase production of a selected protein. The Binding Domain can be replaced with a sequence complementary to a different mRNA while retaining the same Effector Domain. This approach has been used to target both endogenous proteins and proteins introduced into cells for experimental purposes.<ref name="zucchelli2015fncel"/><ref name="arnoldi2022"/>
+
+Shortened synthetic constructs are known as '''miniSINEUPs'''. They retain the Binding and Effector Domains while omitting much of the surrounding sequence present in the original ''AS Uchl1'' lncRNA.<ref name="zucchelli2015fncel"/><ref name="arnoldi2022"/> The Binding Domain itself can also be shortened. Some synthetic SINEUPs retain activity with an 18-nucleotide Binding Domain (−14/+4) that spans the 14 nucleotides immediately upstream of the AUG start codon and the first four nucleotides of the coding sequence.<ref name="arnoldi2022"/> MiniSINEUPs have been used to increase the production of proteins including [[frataxin]] and [[Glial cell line-derived neurotrophic factor|glial cell line-derived neurotrophic factor]] (GDNF).<ref name="bon2019"/><ref name="espinoza2020"/>
+
+== Applications ==
+
+=== Molecular biology and biomanufacturing ===
+
+Synthetic SINEUPs have been used in [[cell culture|cultured cells]] to increase expression of [[Reporter gene|reporter proteins]], including [[green fluorescent protein]], and of proteins carrying a [[FLAG-tag|FLAG tag]].<ref name="zucchelli2015fncel"/> Their use in [[recombinant protein]] production has also been investigated in mammalian cell cultures. Experiments with antibody-producing cells showed that a SINEUP could increase the amount of recombinant [[antibody]] recovered from the culture medium.<ref name="patrucco2015"/>
+
+=== Preclinical research ===
+
+In [[Preclinical research|preclinical studies]], SINEUPs have been used for two purposes: to compensate for a shortage of functional protein in models of [[genetic disorder]]s and to increase the production of proteins that protect cells from damage in disease models.
+
+'''Microphthalmia with linear skin lesions syndrome (2016).''' A SINEUP targeting ''cox7B'' was studied in [[Japanese rice fish|medaka]] fish embryos with reduced expression of the gene. The embryos develop abnormally small eyes and heads, features of an experimental model of [[Microphthalmia with linear skin defects syndrome|microphthalmia with linear skin lesions syndrome]]. The SINEUP improved eye and head development without increasing ''cox7B'' mRNA abundance.<ref name="indrieri2016"/>
+
+'''Friedreich’s ataxia (2019).''' Synthetic SINEUPs targeting ''FXN'' mRNA increased endogenous frataxin in patient-derived cells. In [[lymphoblast]]s from a person with [[Friedreich's ataxia]], miniSINEUPs also restored the activity of [[aconitase]], an [[iron–sulfur protein|iron–sulphur enzyme]] whose activity is impaired by frataxin deficiency.<ref name="bon2019"/>
+
+'''Parkinson’s disease (2020).''' A miniSINEUP targeting GDNF, a protein that supports the survival of [[Dopaminergic pathways|dopaminergic neurons]], increased endogenous GDNF levels in the mouse [[striatum]]. In a [[neurotoxin]]-induced mouse model of [[Parkinson's disease]], treatment was associated with preservation of dopaminergic neurons and improved motor performance.<ref name="espinoza2020"/>
+
+'''CHD8 haploinsufficiency (2025).''' SINEUPs targeting ''CHD8'', a gene associated with a form of [[autism spectrum disorder]], increased CHD8 protein in cellular models, including patient-derived [[fibroblast]]s. In cells with reduced CHD8 expression, treatment reversed changes in [[gene expression]] and [[histone methylation]]. In [[zebrafish]] models, it also reduced the enlarged head size and excessive neuronal proliferation associated with ''chd8'' deficiency.<ref name="dileva2025"/>
+
+'''UBA5-associated encephalopathy (2025).''' A study compared two approaches to increasing UBA5 protein levels in cells carrying a partially functional ''UBA5'' variant. A SINEUP enhanced translation of ''UBA5'' mRNA, while [[CRISPR activation]] (CRISPRa) increased [[Transcription (biology)|transcription]] of the gene. In patient-derived cortical [[organoid]]s, the SINEUP increased UBA5 protein abundance and transiently reduced abnormally high neuronal firing.<ref name="chen2025"/>
+
+'''GABRA1-associated encephalopathy (2026).''' [[Haploinsufficiency]] of the gene encoding the α1 subunit of the [[GABA receptor|GABA receptor]] ([[GABRA1]]) underlies epileptic encephalopathy associated with impaired inhibition. SINEUP-GABRA1 restored GABAergic signaling, thus limiting [[absence seizure]]s and correcting behavioral abnormalities in a mouse model of GABRA1 haploinsufficiency.<ref name="nencini2026"/>
+
+== See also ==
+
+* [[Long non-coding RNA]]
+* [[Antisense RNA]]
+* [[Short interspersed nuclear element]]
+* [[Messenger RNA]]
+* [[Translation (biology)]]
+* [[Internal ribosome entry site]]
+* [[Haploinsufficiency]]
+* [[RNA therapeutics]]
+
+== References ==
+
+{{reflist|refs=
+
+<ref name="carrieri2012">{{cite journal
+ |last1=Carrieri
+ |first1=C.
+ |last2=Cimatti
+ |first2=L.
+ |last3=Biagioli
+ |first3=M.
+ |last4=Beugnet
+ |first4=A.
+ |last5=Zucchelli
+ |first5=S.
+ |last6=Fedele
+ |first6=S.
+ |display-authors=etal
+ |title=Long non-coding antisense RNA controls Uchl1 translation through an embedded SINEB2 repeat
+ |journal=Nature
+ |year=2012
+ |volume=491
+ |issue=7424
+ |pages=454–457
+ |doi=10.1038/nature11508
+ |pmid=23064229
+}}</ref>
+
+<ref name="zucchelli2015rnabiol">{{cite journal
+ |last1=Zucchelli
+ |first1=S.
+ |last2=Cotella
+ |first2=D.
+ |last3=Takahashi
+ |first3=H.
+ |last4=Carrieri
+ |first4=C.
+ |last5=Cimatti
+ |first5=L.
+ |last6=Fasolo
+ |first6=F.
+ |display-authors=etal
+ |title=SINEUPs: A new class of natural and synthetic antisense long non-coding RNAs that activate translation
+ |journal=RNA Biology
+ |year=2015
+ |volume=12
+ |issue=8
+ |pages=771–779
+ |doi=10.1080/15476286.2015.1060395
+ |doi-access=free
+ |pmid=26259533
+ |pmc=4615742
+}}</ref>
+
+<ref name="zucchelli2015fncel">{{cite journal
+ |last1=Zucchelli
+ |first1=S.
+ |last2=Fasolo
+ |first2=F.
+ |last3=Russo
+ |first3=R.
+ |last4=Cimatti
+ |first4=L.
+ |last5=Patrucco
+ |first5=L.
+ |last6=Takahashi
+ |first6=H.
+ |display-authors=etal
+ |title=SINEUPs are modular antisense long non-coding RNAs that increase synthesis of target proteins in cells
+ |journal=Frontiers in Cellular Neuroscience
+ |year=2015
+ |volume=9
+ |article-number=174
+ |doi=10.3389/fncel.2015.00174
+ |doi-access=free
+ |pmid=26029048
+ |pmc=4429562
+}}</ref>
+
+<ref name="schein2016">{{cite journal
+ |last1=Schein
+ |first1=A.
+ |last2=Zucchelli
+ |first2=S.
+ |last3=Kauppinen
+ |first3=S.
+ |last4=Gustincich
+ |first4=S.
+ |last5=Carninci
+ |first5=P.
+ |title=Identification of antisense long noncoding RNAs that function as SINEUPs in human cells
+ |journal=Scientific Reports
+ |year=2016
+ |volume=6
+ |article-number=33605
+ |doi=10.1038/srep33605
+ |doi-access=free
+ |pmid=27646849
+ |pmc=5028707
+}}</ref>
+
+<ref name="zarantonello2021">{{cite journal
+ |last1=Zarantonello
+ |first1=G.
+ |last2=Arnoldi
+ |first2=M.
+ |last3=Filosi
+ |first3=M.
+ |last4=Tebaldi
+ |first4=T.
+ |last5=Spirito
+ |first5=G.
+ |last6=Barbieri
+ |first6=A.
+ |display-authors=etal
+ |title=Natural SINEUP RNAs in autism spectrum disorders: RAB11B-AS1 dysregulation in a neuronal CHD8 suppression model leads to RAB11B protein increase
+ |journal=Frontiers in Genetics
+ |year=2021
+ |volume=12
+ |article-number=745229
+ |doi=10.3389/fgene.2021.745229
+ |doi-access=free
+ |pmid=34880900
+ |pmc=8647803
+}}</ref>
+
+<ref name="chadourne2025">{{cite journal
+ |last1=Chadourne
+ |first1=M.
+ |last2=Griffith
+ |first2=C.
+ |last3=Jasani
+ |first3=N.
+ |last4=Xu
+ |first4=X.
+ |last5=Brennan
+ |first5=E.
+ |last6=Vera
+ |first6=O.
+ |display-authors=etal
+ |title=CDH3-AS1 antisense RNA enhances P-cadherin translation and acts as a tumor suppressor in melanoma
+ |journal=Cell Reports
+ |year=2025
+ |volume=44
+ |issue=10
+ |article-number=116362
+ |doi=10.1016/j.celrep.2025.116362
+ |pmid=41037395
+ |pmc=12588357
+}}</ref>
+
+<ref name="podbevsek2018">{{cite journal
+ |last1=Podbevšek
+ |first1=P.
+ |last2=Fasolo
+ |first2=F.
+ |last3=Bon
+ |first3=C.
+ |last4=Cimatti
+ |first4=L.
+ |last5=Reißer
+ |first5=S.
+ |last6=Carninci
+ |first6=P.
+ |display-authors=etal
+ |title=Structural determinants of the SINE B2 element embedded in the long non-coding RNA activator of translation AS Uchl1
+ |journal=Scientific Reports
+ |year=2018
+ |volume=8
+ |issue=1
+ |article-number=3189
+ |doi=10.1038/s41598-017-14908-6
+ |doi-access=free
+ |pmid=29453387
+ |pmc=5816658
+}}</ref>
+
+<ref name="sharma2024">{{cite journal
+ |last1=Sharma
+ |first1=H.
+ |last2=Valentine
+ |first2=M. N. Z.
+ |last3=Toki
+ |first3=N.
+ |last4=Sueki
+ |first4=H. N.
+ |last5=Gustincich
+ |first5=S.
+ |last6=Takahashi
+ |first6=H.
+ |last7=Carninci
+ |first7=P.
+ |title=Decryption of sequence, structure, and functional features of SINE repeat elements in SINEUP non-coding RNA-mediated post-transcriptional gene regulation
+ |journal=Nature Communications
+ |year=2024
+ |volume=15
+ |issue=1
+ |article-number=1400
+ |doi=10.1038/s41467-024-45517-3
+ |doi-access=free
+ |pmid=38383605
+ |pmc=10881587
+}}</ref>
+
+<ref name="dagostino2025">{{cite journal
+ |last1=D'Agostino
+ |first1=S.
+ |last2=Tettey-Matey
+ |first2=A.
+ |last3=Volpe
+ |first3=M.
+ |last4=Pierattini
+ |first4=B.
+ |last5=D'Agostino
+ |first5=M.
+ |display-authors=etal
+ |title=Internal ribosome entry sites enhance translation in trans in antisense non-coding SINEUP and circular RNAs
+ |journal=Nucleic Acids Research
+ |year=2025
+ |volume=53
+ |issue=15
+ |article-number=gkaf788
+ |doi=10.1093/nar/gkaf788
+ |doi-access=free
+ |pmid=40823812
+ |pmc=12359042
+}}</ref>
+
+<ref name="pierattini2023">{{cite journal
+ |last1=Pierattini
+ |first1=B.
+ |last2=D'Agostino
+ |first2=S.
+ |last3=Bon
+ |first3=C.
+ |last4=Peruzzo
+ |first4=O.
+ |last5=Alendar
+ |first5=A.
+ |last6=Codino
+ |first6=A.
+ |display-authors=etal
+ |title=SINEUP non-coding RNA activity depends on specific N6-methyladenosine nucleotides
+ |journal=Molecular Therapy – Nucleic Acids
+ |year=2023
+ |volume=32
+ |pages=402–414
+ |doi=10.1016/j.omtn.2023.04.002
+ |doi-access=free
+ |pmid=37187707
+ |pmc=10176434
+}}</ref>
+
+<ref name="arnoldi2022">{{cite book
+ |last1=Arnoldi
+ |first1=M.
+ |last2=Zarantonello
+ |first2=G.
+ |last3=Espinoza
+ |first3=S.
+ |display-authors=etal
+ |chapter=Design and Delivery of SINEUP: A New Modular Tool to Increase Protein Translation
+ |title=Antisense RNA Design, Delivery, and Analysis
+ |series=Methods in Molecular Biology
+ |volume=2434
+ |pages=63–87
+ |year=2022
+ |doi=10.1007/978-1-0716-2010-6_4
+ |pmid=35213010
+ |pmc=9703201
+}}</ref>
+
+<ref name="patrucco2015">{{cite journal
+ |last1=Patrucco
+ |first1=L.
+ |last2=Chiesa
+ |first2=A.
+ |last3=Soluri
+ |first3=M. F.
+ |last4=Fasolo
+ |first4=F.
+ |last5=Takahashi
+ |first5=H.
+ |last6=Carninci
+ |first6=P.
+ |display-authors=etal
+ |title=Engineering mammalian cell factories with SINEUP noncoding RNAs to improve translation of secreted proteins
+ |journal=Gene
+ |year=2015
+ |volume=569
+ |issue=2
+ |pages=287–293
+ |doi=10.1016/j.gene.2015.05.070
+ |pmid=26045368
+}}</ref>
+
+<ref name="indrieri2016">{{cite journal
+ |last1=Indrieri
+ |first1=A.
+ |last2=Grimaldi
+ |first2=C.
+ |last3=Zucchelli
+ |first3=S.
+ |last4=Tammaro
+ |first4=R.
+ |last5=Gustincich
+ |first5=S.
+ |last6=Franco
+ |first6=B.
+ |title=Synthetic long non-coding RNAs [SINEUPs] rescue defective gene expression in vivo
+ |journal=Scientific Reports
+ |year=2016
+ |volume=6
+ |article-number=27315
+ |doi=10.1038/srep27315
+ |doi-access=free
+ |pmid=27265476
+ |pmc=4893607
+}}</ref>
+
+<ref name="bon2019">{{cite journal
+ |last1=Bon
+ |first1=C.
+ |last2=Luffarelli
+ |first2=R.
+ |last3=Russo
+ |first3=R.
+ |last4=Fortuni
+ |first4=S.
+ |last5=Pierattini
+ |first5=B.
+ |last6=Santulli
+ |first6=C.
+ |display-authors=etal
+ |title=SINEUP non-coding RNAs rescue defective frataxin expression and activity in a cellular model of Friedreich's Ataxia
+ |journal=Nucleic Acids Research
+ |year=2019
+ |volume=47
+ |issue=20
+ |pages=10728–10743
+ |doi=10.1093/nar/gkz798
+ |doi-access=free
+ |pmid=31584077
+ |pmc=6847766
+}}</ref>
+
+<ref name="espinoza2020">{{cite journal
+ |last1=Espinoza
+ |first1=S.
+ |last2=Scarpato
+ |first2=M.
+ |last3=Damiani
+ |first3=D.
+ |last4=Managò
+ |first4=F.
+ |last5=Mereu
+ |first5=M.
+ |last6=Contestabile
+ |first6=A.
+ |display-authors=etal
+ |title=SINEUP non-coding RNA targeting GDNF rescues motor deficits and neurodegeneration in a mouse model of Parkinson's disease
+ |journal=Molecular Therapy
+ |year=2020
+ |volume=28
+ |issue=2
+ |pages=642–652
+ |doi=10.1016/j.ymthe.2019.08.005
+ |doi-access=free
+ |pmid=31495777
+ |pmc=7000958
+}}</ref>
+
+<ref name="dileva2025">{{cite journal
+ |last1=Di Leva
+ |first1=F.
+ |last2=Arnoldi
+ |first2=M.
+ |last3=Santarelli
+ |first3=S.
+ |last4=Massonot
+ |first4=M.
+ |last5=Lemée
+ |first5=M. V.
+ |last6=Bon
+ |first6=C.
+ |display-authors=etal
+ |title=SINEUP RNA rescues molecular phenotypes associated with CHD8 suppression in autism spectrum disorder model systems
+ |journal=Molecular Therapy
+ |year=2025
+ |volume=33
+ |issue=3
+ |pages=1180–1196
+ |doi=10.1016/j.ymthe.2024.12.043
+ |doi-access=free
+ |pmid=39741407
+ |pmc=11897779
+}}</ref>
+
+<ref name="chen2025">{{cite journal
+ |last1=Chen
+ |first1=H.
+ |last2=LaFlamme
+ |first2=C. W.
+ |last3=Wang
+ |first3=Y. D.
+ |last4=Blan
+ |first4=A. W.
+ |last5=Koehler
+ |first5=N.
+ |last6=Mendonca Moraes
+ |first6=R.
+ |display-authors=etal
+ |title=Patient-derived models of UBA5-associated encephalopathy identify defects in neurodevelopment and highlight potential therapeutic avenues
+ |journal=Science Translational Medicine
+ |year=2025
+ |volume=17
+ |issue=797
+ |article-number=eadn8417
+ |doi=10.1126/scitranslmed.adn8417
+ |pmid=40333994
+}}</ref>
+
+<ref name="nencini2026">{{cite web
+ |last1=Nencini
+ |first1=S.
+ |last2=Petrini
+ |first2=E. M.
+ |last3=Hervás Povo
+ |first3=B.
+ |last4=Bruno
+ |first4=M.
+ |last5=Rostagny
+ |first5=C.
+ |last6=Di Fonzo
+ |first6=A.
+ |display-authors=etal
+ |title=SINEUP long non-coding RNAs normalize inhibitory transmission, reverse the epileptic phenotype, and restore cognitive function in an animal model of absence epilepsy
+ |url=https://land.iit.it/publications?id=266&sctype=1
+ |website=Istituto Italiano di Tecnologia
+ |date=2026
+ |access-date=21 December 2026
+}}</ref>
+
+}}
+
+{{Portal|Molecular and cellular biology}}
+
+{{Draft categories|
+[[Category:Non-coding RNA]]
+[[Category:Molecular biology]]
+[[Category:Gene expression]]
+}}

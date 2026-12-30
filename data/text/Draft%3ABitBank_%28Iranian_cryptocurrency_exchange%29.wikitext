@@ -1,0 +1,49 @@
+{{AfC submission|d|corp|u=Samaxne|ns=118|decliner=S0091|declinets=20261230154730|reason2=ai|ts=20261230154500}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to help draft and revise portions of the Persian-language Wikipedia draft and to translate and adapt it into English. ChatGPT also helped prepare the English wikitext and format the citations.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Samaxne|Samaxne]] ([[User talk:Samaxne|talk]]) 15:45, 30 December 2026 (UTC)}}
+
+----
+{{Short description|Cryptocurrency exchange in Iran}}
+{{Draft topics|internet-culture}}
+{{AfC topic|org}}
+
+{{LLM-assisted translation}}{{Infobox company
+| name = BitBank
+| industry = [[Cryptocurrency exchange]]
+| founded = 2024
+| area_served = Iran
+| services = Cryptocurrency trading
+| website = {{URL|https://bit3.ir/}}
+| trading_name = BitBank3
+}}
+
+'''BitBank''', also known as '''BitBank3''', is a [[cryptocurrency exchange]] in Iran.<ref name="TRM">{{cite web |author=TRM Team |date=17 September 2026 |title=OFAC Sanctions BitBank, Expanding Action Against Babak Zanjani's Digital Asset Network |url=https://www.trmlabs.com/resources/blog/ofac-sanctions-bitbank-expanding-action-against-babak-zanjanis-digital-asset-network |website=TRM Labs}}</ref><ref name="OFAC">{{cite web |date=17 September 2026 |title=Iran-related Designations; Cuba Designations; Belarus-related Designations Removals |url=https://ofac.treasury.gov/recent-actions/20260917 |publisher=Office of Foreign Assets Control}}</ref>
+
+== History ==
+BitBank was established in 2024.<ref name="OFAC" /> On 23 January 2025, Ramzarz News reported that a video introducing BitBank had been posted on an [[Twitter|X]] account attributed to [[Babak Zanjani]]. The outlet reported that Iranian cryptocurrency exchanges faced restrictions on access to rial payment gateways at the time.<ref>{{cite web |last=Sasan |first=Zahra |date=23 January 2025 |script-title=fa:جامعه کریپتو ایران در شوک؛ بابک زنجانی با صرافی «بیت بانک» بازمی‌گردد؟! |trans-title=Iran's crypto community in shock: Is Babak Zanjani returning with the BitBank exchange? |url=https://ramzarz.news/news/118022/ |website=Ramzarz News |language=fa}}</ref><ref>{{cite web |date=24 January 2025 |script-title=fa:بابک زنجانی و ماجرای صرافی «بیت بانک»: یک جنجال جدید در دنیای رمزارز! |trans-title=Babak Zanjani and the BitBank exchange: A new controversy in cryptocurrency |url=https://www.coingraam.com/news/8420/بابک-زنجانی-و-ماجرای-صرافی-بیت-بانک-یک-جنجال-جدید-در-دنیای-رمزارز |website=Coingraam |language=fa}}</ref>
+
+In September 2026, the [[United States Department of the Treasury|U.S. Treasury Department]] described BitBank as an exchange controlled by Zanjani and said he had promoted its services on social media since at least 2024.<ref name="Treasury">{{cite web |date=17 September 2026 |title=Operation Economic Outcast Disrupts Digital Asset Exchange Enabling the Iranian Regime |url=https://home.treasury.gov/news/press-releases/sb0632 |publisher=U.S. Department of the Treasury}}</ref><ref name="Reuters">{{cite news |date=17 September 2026 |title=US sanctions Iranian financier's crypto exchange, says it processes Hormuz payments |url=https://www.arabnews.com/world/us-sanctions-iranian-financiers-crypto-exchange-says-it-processes-hormuz-payments-3002157 |work=Arab News |agency=Reuters}}</ref> Kharon had previously reported that Zanjani promoted BitBank on Instagram.<ref>{{cite web |date=3 February 2026 |title=One Iranian Tycoon's Roller Coaster: An Oil Empire, a Death Sentence, Freedom and Now Western Sanctions |url=https://www.kharon.com/brief/iran-news-babak-zanjani-us-uk-sanctions-dotone |website=Kharon}}</ref>
+
+== Relationship with Dot One ==
+Pishtaz Simorgh Electronic Trade Company developed the exchange's software.<ref name="Reuters" /><ref>{{cite web |title=US sanctions Iranian crypto exchange and its software developer over alleged IRGC Bitcoin transfers |url=https://cryptoslate.com/us-sanctions-iranian-crypto-exchange-and-its-software-developer-over-alleged-irgc-bitcoin-transfers/ |website=CryptoSlate}}</ref> The U.S. Treasury described the developer as a subsidiary of the Dot One Value Creation Group.<ref name="Treasury" /> According to TRM Labs, several businesses operating under the Dot One brand publicly identified BitBank as a partner.<ref name="TRM" />
+
+== Services ==
+BitBank provides a platform for buying and selling cryptocurrencies.<ref name="TRM" />
+
+=== DOTO trading ===
+DOTO is the native cryptocurrency of Dot One Smart Chain, a blockchain compatible with the [[Ethereum Virtual Machine]].<ref name="TRM" /><ref>{{cite web |script-title=fa:دوتو (DOTO) چیست؟ عرضه دات‌وان و هشدار امنیتی |trans-title=What is DOTO? Dot One's launch and a security warning |url=https://ravand724.ir/doto-dotone-token-sale/ |website=Ravand724 |language=fa}}</ref>
+
+BitBank lists DOTO on its [[spot market]] against the [[Iranian rial]] (IRR) and [[Tether (cryptocurrency)|Tether]] (USDT).<ref>{{cite web |script-title=fa:اطلاعیه رسمی لیستینگ کوین DOTO |trans-title=Official DOTO listing announcement |url=https://www.babakzanjani.business/اخبار-ایران-و-جهان/اطلاعیه-رسمی-لیستینگ-کوین-doto |website=Babak Zanjani's website |language=fa}}</ref><ref>{{cite web |script-title=fa:دات‌وان به مردم رویای درآمدزایی می‌فروشد |trans-title=Dot One sells people the dream of earning income |url=https://eghtesaddigital.com/21440/داتوان-به-مردم-رویای-درآمدزایی-میف/ |website=Farday-e Tose'e-ye Eghtesad-e Digital |language=fa}}</ref><ref>{{cite web |title=DOTO/IRR spot market |url=https://bit3.ir/ex/fa_IR/trade/DOTO_IRR |website=BitBank |language=fa}}</ref><ref>{{cite web |title=DOTO/USDT spot market |url=https://bit3.ir/ex/fa_IR/trade/DOTO_USDT |website=BitBank |language=fa}}</ref> The exchange also offers peer-to-peer trading in DOTO.<ref name="TRM" /><ref>{{cite web |script-title=fa:بازار معاملات همتابه‌همتا (P2P) در بیت‌بانک فعال است |trans-title=BitBank's peer-to-peer trading market is active |url=https://www.babakzanjani.business/اخبار-ایران-و-جهان/بازار-معاملات-همتابه-همتا-p-p-در-بیت-بانک-فعال-است |website=Babak Zanjani's website |language=fa}}</ref>
+
+=== Relationship with MyDot ===
+According to TRM Labs, users of the MyDot social platform could convert reward points called ''stars'' into DOTO under a Dot One rewards program. Dot One encouraged users to transfer DOTO to BitBank and offer it for sale on the exchange's peer-to-peer market.<ref name="TRM" />
+
+== Sanctions ==
+On 17 September 2026, the U.S. Treasury Department sanctioned BitBank and Pishtaz Simorgh Electronic Trade Company.<ref name="OFAC" /><ref name="Reuters" /> The department said the exchange had been used to transfer [[Bitcoin]] to the [[Islamic Revolutionary Guard Corps]].<ref name="Treasury" /><ref name="Reuters" /><ref>{{cite news |date=18 September 2026 |script-title=fa:آمریکا «بیت‌بانک» را تحریم کرد؛ «بابک زنجانی صدها میلیون دلار بیت‌کوین به سپاه منتقل کرده است» |trans-title=U.S. sanctions BitBank, says Babak Zanjani transferred hundreds of millions of dollars in Bitcoin to the IRGC |url=https://parsi.euronews.com/2026/09/18/us-sanctions-bitbank-babak-zanjani-transferred-hundreds-of-millions-of-dollars-to-irgc |work=Euronews Persian |language=fa}}</ref>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+
+* {{Official website|https://bit3.ir/}}
