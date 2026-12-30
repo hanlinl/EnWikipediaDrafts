@@ -1,0 +1,203 @@
+{{Short description|Japanese rock band}}
+{{Draft topics|biography|music|east-asia}}
+{{AfC topic|media}}
+{{AfC submission|||ts=20261230113218|u=Eraiguma|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: {{Hidden begin}}<nowiki># Publishing Your Own Wikipedia Page
+
+*Created: 12/30/2026, 11:20:52 AM*
+
+---
+
+**You** · 12/30/2026, 11:20:52 AM
+
+Can I publish my own Wikipedia pages?
+
+---
+
+**Assistant** · 12/30/2026, 11:20:52 AM
+
+I’ll check English Wikipedia’s rules for creating an article, including what changes if it’s about you.
+
+Yes—you can write and publish a new article on English Wikipedia. **Creating an article is different from creating a personal profile.**
+
+- **If you’re writing about a topic you’re not connected to:** First check that there isn’t already an article, then look for several reliable, independent sources that cover the topic in depth. A passing mention, press release, or official website doesn’t establish what Wikipedia calls *notability*. Use the [Article Wizard](https://en.wikipedia.org/wiki/Wikipedia:Article_Wizard) to start a draft. If your account isn’t confirmed, you’ll need to submit it for volunteer review rather than publish it directly. [^1][^1][^1][^1]
+- **If you’re writing about yourself, your business, or your project:** Wikipedia recommends letting an independent editor write it. If you do draft it yourself, disclose your connection and submit it through [Articles for Creation](https://en.wikipedia.org/wiki/Wikipedia:Articles_for_creation) rather than publishing it directly. The same sourcing requirements still apply. [^2][^1][^1]
+
+**References**
+
+[^1]: [Help:Your first article - Wikipedia](https://en.wikipedia.org/wiki/Help:Your_first_article) (95%)
+[^2]: [Wikipedia:Autobiographies](https://en.wikipedia.org/wiki/Wikipedia:Autobiographies) (5%)
+
+---
+
+**You** · 12/30/2026, 12:18:08 PM
+
+Can I use a markdown editor in Wikipedia
+
+---
+
+**Assistant** · 12/30/2026, 12:18:08 PM
+
+I’ll check what Wikipedia supports and how to bring in a draft you’ve written in Markdown.
+
+Yes, you can **write your draft in a Markdown editor**, but English Wikipedia doesn’t render raw Markdown. Its built-in options are **VisualEditor**, which works like a word processor, and **Edit source**, which uses Wikipedia’s own formatting language, called *wikitext*. [^1]
+
+- **For a short draft:** Copy from your Markdown editor’s **rendered preview** (not the raw `.md` text) and paste into VisualEditor. Check that headings, lists, and links survived the paste.
+- **For a longer draft:** Convert it with Pandoc: `pandoc -f markdown -t mediawiki draft.md -o draft.wiki`. In plain English: this reads your Markdown file and makes a new file in Wikipedia’s format. Paste the result into **Edit source**, then preview it and double-check citations and links.
+
+For example, a Markdown heading `## History` becomes `== History ==` in wikitext. [^2]
+
+**References**
+
+[^1]: [Help:Your first article - Wikipedia](https://en.wikipedia.org/wiki/Help:Your_first_article) (92%)
+[^2]: [Help:Formatting](https://www.mediawiki.org/wiki/Help:Formatting) (8%)
+
+---
+
+**You** · 12/30/2026, 12:19:20 PM
+
+Could you convert this to wiki text for me 
+
+**Age Factory** is a Japanese [rock](https://en.wikipedia.org/wiki/Rock_music "Rock music") band formed in [Nara Prefecture]([https://en.wikipedia.org/wiki/Wilmette,_Illinois "Wilmette, Illinois"](https://en.wikipedia.org/wiki/Nara_Prefecture)) in 2010. The band consists of lead vocalist and guitarist Eisuke Shimizu, bassist Naoto Nishiguchi and drummer Nakato Mashiko. 
+## History
+
+Age Factory was formed by Shimizu in April of 2001 with his classmates Kita and Usui, who played drums and the bass, respectively.  Usui would leave the band in November of 2011 and get replaced by Nishiguchi the same month. Kita left the band in May of 2012, with Mashiko providing support in his stead. Yoshimura Mai joined the band in January of 2013 but left again in February of 2014, prompting Mashiko to join as a full-time member that same month.[^352] 
+
+In August of 2022, Age Factory joined forces with fellow Japanese act [JUBEE](https://ja.wikipedia.org/wiki/JUBEE "JUBEE") to join the [Supergroup](https://en.wikipedia.org/wiki/Supergroup_(music)) AFJB.[^351] 
+
+Age Factory created their own label "0A" (Zero A) in 2025.
+
+### Name origin
+The band’s name was coined by combining the word "Age", which Shimizu thought was “cool” while reading the manga [ONE PIECE](https://en.wikipedia.org/wiki/One_Piece) and "Factory", stemming from the guitar pick by the [Osaka](https://en.wikipedia.org/wiki/Osaka)-based guitar shop Jams Factory he was using while playing the guitar as he read the manga.
+
+## Band members
+
+| **Current**<br>- Eisuke Shimizu – lead vocals, guitar<br>- Naoto Nishiguchi – bass, backing vocals<br>- Nakato Mashiko – drums, backing vocals | **Former**<br>- Usui – bass (2010-2011)<br>- Kita - drums (2010-2012)<br>- Yoshimura Mai - drums (2013-2014) |
+| ---------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+
+
+## References
+### Footnotes
+
+[^352]: [Age Factoryの2014年2月15日 午前10:21のツイート](https://x.com/agefactory_/status/434497688453648384) . Retrieved December 30, 2026.
+
+---
+
+**Assistant** · 12/30/2026, 12:19:20 PM
+
+I’ll convert the draft to wikitext, fix the malformed Nara link, and flag the conflicting dates and missing reference.
+
+[Download the Age Factory wikitext](sandbox:/mnt/data/output/age-factory.wikitext) and paste it into Wikipedia’s **Edit source** tab. I fixed the broken Nara Prefecture link and converted the band members table and supplied footnote to Wikipedia format.
+
+Before publishing, check two things I flagged in comments in the file:
+
+- **Formation date:** The lead says **2010**, but the History section says **April 2001**. I left both unchanged rather than guessing.
+- **AFJB citation:** The draft points to footnote **351**, but its source wasn’t included. Add that source after the AFJB sentence.
+
+---
+
+**You** · 12/30/2026, 12:24:30 PM
+
+Could you also convert the following hyperlink to wikitext (for the External Links section)
+Band website - https://agefactory.biz/
+
+---
+
+**Assistant** · 12/30/2026, 12:24:30 PM
+
+```wikitext
+== External links ==
+* [https://agefactory.biz/ Official website]
+```
+
+If you already have an **External links** section, just add the bullet.
+
+---
+
+**You** · 12/30/2026, 12:26:10 PM
+
+How can I refer back to the Japanese original in the editor
+
+---
+
+**Assistant** · 12/30/2026, 12:26:11 PM
+
+I’ll check how to credit the Japanese article in the editor and how to link the two pages.
+
+If you translated or adapted the [Japanese Age Factory article](https://ja.wikipedia.org/wiki/Age_Factory), put this in the **edit summary** when you save your English draft—not in the article body or the External links section. This credits the Japanese article’s contributors. [^1][^2]
+
+```text
+Content in this edit was translated from the Japanese Wikipedia article at [[:ja:Age Factory]]; see its history for attribution.
+```
+
+If you want readers to see **日本語** in the article’s language menu, that’s a separate step: once the English article is published, add it to the same Wikidata item as the Japanese article. For factual citations, use the underlying sources rather than citing Japanese Wikipedia itself. [^3][^4]
+
+One correction for your draft: the Japanese article says the band formed in **April 2010**, not April 2001. The band’s official site also gives **2010**. [^2][^5]
+
+**References**
+
+[^1]: [Wikipedia:Translation - Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:Translation) (12%)
+[^2]: [Age Factory - Wikipedia](https://ja.wikipedia.org/wiki/Age_Factory) (11%)
+[^3]: [Help:Interlanguage links](https://en.wikipedia.org/wiki/Help:Interlanguage_links) (17%)
+[^4]: [Help:Your first article - Wikipedia](https://en.wikipedia.org/wiki/Help:Your_first_article) (44%)
+[^5]: [Age Factory](https://agefactory.biz/) (15%)
+
+---
+
+**You** · 12/30/2026, 12:28:25 PM
+
+How can I denominate the band as "Japanese Rock Band" via the wikipedia search when looking for the article
+
+---
+
+**Assistant** · 12/30/2026, 12:28:25 PM
+
+I’ll check how to add “Japanese rock band” beneath the article title in Wikipedia search results.
+
+To show **“Japanese rock band”** under **Age Factory** in Wikipedia’s search suggestions, add a **short description**. In **Edit source**, paste this on the first line of your draft, above the opening paragraph: [^1]
+
+```wikitext
+{{Short description|Japanese rock band}}
+```
+
+Keep the article title as **Age Factory**. The short description is a label that helps readers identify the article in search results; it doesn’t rename the page. [^1]
+
+**References**
+
+[^1]: [Wikipedia:Short description](https://en.wikipedia.org/wiki/Wikipedia:Short_description) (100%)
+
+---</nowiki>{{hidden end}} <!--Comment automatically added by the Submission Wizard--> [[User:Eraiguma|Eraiguma]] ([[User talk:Eraiguma|talk]]) 11:32, 30 December 2026 (UTC)}}
+{{AfC submission|t||ts=20261230112534|u=Eraiguma|ns=118|demo=}}'''Age Factory''' is a Japanese [[Rock music|rock]] band formed in [[Nara Prefecture]] in 2010. The band consists of lead vocalist and guitarist Eisuke Shimizu, bassist Naoto Nishiguchi and drummer Nakato Mashiko.
+
+== History ==
+Age Factory was formed by Shimizu in April of 2010 with his classmates Kita and Usui, who played drums and the bass, respectively. Usui would leave the band in November of 2011 and get replaced by Nishiguchi the same month. Kita left the band in May of 2012, with Mashiko providing support in his stead. Yoshimura Mai joined the band in January of 2013 but left again in February of 2014, prompting Mashiko to join as a full-time member that same month.<ref>{{cite web |title=Age Factoryの2014年2月15日 午前10:21のツイート |url=https://x.com/agefactory_/status/434497688453648384 |access-date=December 30, 2026 |website=X |language=ja}}</ref>
+In August of 2022, Age Factory joined forces with fellow Japanese act [[:ja:JUBEE|JUBEE]] to join the [[Supergroup (music)|supergroup]] AFJB.
+
+Age Factory created their own label "0A" (Zero A) in 2025.
+
+=== Name origin ===
+The band’s name was coined by combining the word "Age", which Shimizu thought was “cool” while reading the manga ''[[One Piece]]'' and "Factory", stemming from the guitar pick by the [[Osaka]]-based guitar shop Jams Factory he was using while playing the guitar as he read the manga.
+
+== Band members ==
+{| class="wikitable"
+!Current
+!Former
+|-
+|
+* Eisuke Shimizu – lead vocals, guitar
+* Naoto Nishiguchi – bass, backing vocals
+* Nakato Mashiko – drums, backing vocals
+|
+* Usui – bass (2010–2011)
+* Kita – drums (2010–2012)
+* Yoshimura Mai – drums (2013–2014)
+|}
+
+== References ==
+
+=== Footnotes ===
+{{reflist}}
+
+== External Links ==
+
+* [https://agefactory.biz/ Official website]

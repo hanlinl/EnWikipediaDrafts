@@ -1,0 +1,100 @@
+{{AfC submission|d|corp|u=AI.Corp.infomation|ns=118|decliner=ChrysGalley|declinets=20261230084414|ts=20261230083207}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Only two working sources, and both are examples of [[WP:ORGTRIV]]. It's highly unlikely that this company can qualify for corporate depth, and it's certainly not showing at the moment. [[User:ChrysGalley|ChrysGalley]] ([[User talk:ChrysGalley|talk]]) 08:44, 30 December 2026 (UTC)}}
+
+{{AfC comment|1=I don't speak Korean, but two of those sources have the shape of press release to me, and the third doesn't work. [[User:Stuartyeates|Stuartyeates]] ([[User talk:Stuartyeates|talk]]) 08:36, 30 December 2026 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>ChatGPT assisted with English translation, neutral wording, and infobox formatting. The submitter is affiliated with Bluebird Travel Inc. and requests independent review through AfC.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:AI.Corp.infomation|AI.Corp.infomation]] ([[User talk:AI.Corp.infomation|talk]]) 08:32, 30 December 2026 (UTC)}}
+
+----
+{{Short description|Canadian travel agency}}
+{{Draft topics|north-america|business-and-economics}}
+{{AfC topic|org}}
+
+{{Infobox company
+| name = Bluebird Travel Inc.
+| native_name = 블루버드여행사
+| type = [[Privately held company|Private]]
+| industry = [[Tourism]], [[Travel agency|travel services]]
+| founded = 1994
+| headquarters_location = [[Burnaby]], [[British Columbia]], Canada
+| num_locations = 7
+| area_served = Canada, United States, South Korea
+| services = Airline ticketing, tour operations, destination management, corporate travel, event management
+| parent = SSD Holdings Co., Ltd.
+| subsidiaries = {{ubl
+| Bluebird Development
+| Bluebird Edu Consulting
+| Bluebird IMM Consulting
+| Bluebird Management
+| Bluebird Media
+| Bluebird Partners
+}}
+| website = {{URL|https://www.bluebirdcanada.com}}
+}}
+
+'''Bluebird Travel Inc.''' is a Canadian travel agency headquartered in Burnaby, British Columbia. Established in 1994, the company provides airline ticketing, tour operations, corporate travel, destination management, and meetings, incentives, conferences and exhibitions (MICE) services.
+
+The company is accredited by the [[International Air Transport Association]] (IATA) and licensed by Consumer Protection BC.
+
+== History and operations ==
+
+Following its acquisition by a South Korean company, Bluebird Travel expanded its operations across Canada, the United States, and South Korea. The company operates 7 offices: its headquarters in Burnaby and branch offices in Vancouver, Calgary, Toronto, Yellowkinfe, Seattle, and Seoul.
+
+== Business activities ==
+
+Bluebird Travel offers guided tours, vacation packages, cruises, and airline ticketing. Its tour operations cover destinations in Canada and the United States, including the Canadian Rockies, Yellowknife, Victoria, Whistler, Joffre Lakes, Toronto, Quebec, Montreal, Ottawa, Niagara Falls, and Seattle.
+
+The company provides airline ticketing through IATA's [[Billing and Settlement Plan]] (BSP) and works with airlines and other travel service providers.
+
+== Corporate travel and events ==
+
+The company's corporate travel and event management services include arranging corporate events, official visits, training programs abroad, production logistics, protocol services for VIP delegations, and international exhibitions. It also provides destination management services in Canada and the United States and is involved in concert planning, promotion, and management.
+
+== Corporate structure ==
+
+=== Subsidiaries ===
+
+* Bluebird Development
+* Bluebird Edu Consulting
+* Bluebird IMM Consulting
+* Bluebird Management
+* Bluebird Media
+* Bluebird Partners
+
+=== Affiliated companies ===
+
+* Bluebird Group Inc.
+* Big Project Investments Ltd.
+
+== Investment and capital markets ==
+
+In the second half of 2026, Korean news outlets reported that Bluebird Group Inc., a holding company associated with Bluebird Travel, had secured investment from South Korean private equity and strategic investors. The same reports stated that the group was considering a possible initial public offering (IPO) on the [[TSX Venture Exchange]] (TSXV) and pursuing expansion through mergers and acquisitions, with an interest in artificial intelligence and intellectual property-related businesses.<ref>{{cite web
+| title = Canada's Bluebird Group attracts Korean private equity investment and accelerates expansion into AI and intellectual property
+| url = https://www.koreadaily.com/article/20261102215939835
+| website = Korea Daily
+| language = ko
+}}</ref><ref>{{cite web
+| title = Canada's Bluebird Group partners with Korean investors and pursues a TSXV listing
+| url = https://www.mediafine.co.kr/news/articleView.html?idxno=94487
+| website = MediaFine
+| language = ko
+}}</ref><ref>{{cite web
+| title = Canada's Bluebird Group establishes a holding company structure through private equity investment and mergers and acquisitions
+| url = https://www.newsroad.co.kr/news/articleView.html?idxno=66887
+| website = Newsroad
+| language = ko
+}}</ref>
+
+== References ==
+
+{{Reflist}}
+
+== External links ==
+
+* [https://www.bluebirdcanada.com Official website]
+
+[[:Category:Travel agencies]]
+[[:Category:Companies based in Burnaby]]
+[[:Category:Companies established in 1994]]
+[[:Category:Canadian companies established in 1994]]

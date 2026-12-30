@@ -1,0 +1,67 @@
+{{AfC submission|||u=ShaniKittycat|ns=118|ts=20261230114052}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used an AI assistant (Claude by Anthropic) to help with the following: reviewing my draft for Wikipedia policy compliance (notability, neutral tone, reliable sources), suggesting which sources qualify as independent under Wikipedia guidelines, formatting the final text into correct wikitext syntax (ref tags, section headers, templates), and identifying sentences that sounded promotional so I could rewrite them. The article content, research, and all factual decisions were made by me. The AI did not generate the article text.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:ShaniKittycat|ShaniKittycat]] ([[User talk:ShaniKittycat|talk]]) 11:40, 30 December 2026 (UTC)}}
+
+----
+{{Short description|Ukrainian software development and IT services company}}
+{{Draft topics|stem}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+CHI Software is an international software development and IT services company founded in 2006 in Kharkiv, Ukraine, by Volodymyr Dumyak. It specializes in artificial intelligence, data engineering, cloud technologies, and web and mobile solutions. The company is headquartered in Limassol, Cyprus.<ref>{{cite web |title=About CHI Software |url=https://chisw.com/about/ |publisher=CHI Software}}</ref>
+
+The company operates offices in Lviv (Ukraine), Kraków (Poland), Barcelona (Spain), Limassol (Cyprus), and Tampa (FL), USA.<ref>{{cite web |title=About CHI Software |url=https://chisw.com/about/ |publisher=CHI Software}}</ref>
+
+== History ==
+
+=== 2006–2012 ===
+The company was founded in 2006 as City Hall Illustrations (CHI), a small web studio in Kharkiv. Volodymyr Dumyak started the project with a team of ten. Initially, it was a digital agency that provided UI/UX design and front-end development services to the local market.
+
+Three years after its launch, the company had already added Ruby, Python, Java, .NET, C++, and JavaScript to its technology stack. The team grew from 10 to 30 people, and the company began forming international partnerships. Soon after, City Hall Illustrations became CHI Software Development Center.
+
+=== 2013–2019 ===
+In 2013, the company expanded its services to include developing mobile and embedded applications. By then, the team had grown to more than 50 specialists. That same year, CHI launched its first corporate internship program, CHI IT Academy, which included in-house mentors for undergraduate and graduate students.<ref>{{cite web |title=Opening of CHI IT Academy |url=https://acit.kname.edu.ua/en/74-vidkrittya-chi-it-academy |publisher=O.M. Beketov National University of Urban Economy}}</ref>
+
+In 2015, the company entered new international markets, including the United States, Europe, and Israel. The first international offices were opened in these locations.<ref>{{cite web |title=About CHI Software |url=https://chisw.com/about/ |publisher=CHI Software}}</ref>
+
+In 2019, CHI Software established two new development centers in Ukrainian cities (Kyiv and Lviv) and continued to form international partnerships with clients in Northern European countries. Noteworthy achievements include the company's first partnership with Japanese firms<ref>{{cite web |date=2021-02-15 |title=How Ukrainian IT companies conquer the Japanese market: the story of CHI Software |url=https://ain.ua/ru/2021/02/15/kak-ukrainskie-ajtishniki-zavoevyvayut-rynok-yaponii-istoriya-centra-razrabotki-chi/ |publisher=AIN.UA}}</ref> and its award of Microsoft Gold Partner status.<ref>{{cite web |title=About CHI Software |url=https://chisw.com/about/ |publisher=CHI Software}}</ref>
+
+=== 2020–2021 ===
+The shift to remote work in 2020 transformed the traditional work model, leading businesses to move from outstaffing to outsourcing projects. CHI Software opened a new development center in Zaporizhzhia, Ukraine, which was later suspended due to the security situation caused by the Russian invasion. The company also joined the Kharkiv IT Cluster.<ref>{{cite web |date=2020-09-08 |title=CHI Software joins Kharkiv IT Cluster |url=https://it-kharkiv.com/news/en/membery-kharkiv-it-cluster-chi-software |publisher=Kharkiv IT Cluster}}</ref>
+
+In 2021, CHI Software received ISO 27001 and ISO 9001 certifications.<ref>{{cite web |date=2021 |title=ISO Certifications |url=https://chisw.com/blog/iso-certifications/ |publisher=CHI Software}}</ref> Clutch named the company one of the leading providers of artificial intelligence and machine learning services in its 2021 "B2B AI Leaders" ranking.<ref>{{cite web |date=2021 |title=CHI Software included in Clutch B2B Leaders |url=https://chisw.com/blog/the-top-ai-provider-chi-software-has-been-included-in-the-clutch-b2b-leaders/ |publisher=CHI Software}}</ref>
+
+=== 2022 ===
+When Russia invaded Ukraine in February 2022, most of the development centers found themselves in grave danger. The company helped its employees relocate and arranged for them to take shelter in an office in Lviv, a city in western Ukraine. Due to the security situation, the office in Kharkiv was forced to close.
+
+CHI faced challenges but maintained its growth trajectory. It opened new offices in Spain and Poland and expanded recruitment initiatives. The company also became an AWS Consulting Partner.<ref>{{cite web |date=2022 |title=CHI Software became an AWS Consulting Partner |url=https://chisw.com/blog/aws-partnership-chi-software/ |publisher=CHI Software}}</ref>
+
+In May 2022, the CHI Software development team created the "Be With UA" mobile app. The app teaches users Ukrainian dialects and directs advertising revenue to support the Armed Forces of Ukraine.<ref>{{cite web |date=2022-06-04 |title=Допомагати ЗСУ, дивлячись рекламу: як працює додаток BE WITH UA |url=https://ain.ua/2022/06/04/dopomagaty-zsu-dyvlyachys-reklamu-yak-praczyuye-dodatok-be-with-ua/ |publisher=AIN.UA}}</ref>
+
+In August 2022, CHI Software opened an office in Kobe, Japan, as part of the Ukrainian "IT Export Boost" initiative, implemented with the support of the IT Ukraine Association and the Kobe City Government.<ref>{{cite web |date=2022-08-11 |title=Ukrainian IT company CHI Software opens office in Japan's Kobe |url=https://interfax.com/newsroom/top-stories/82168/ |publisher=Interfax}}</ref>
+
+=== 2023–present ===
+After the prolonged crisis of 2022, CHI Software took significant steps toward recovery in 2023. The company strengthened its capabilities in areas including computer vision, natural language processing, machine learning, and data science. CHI Software began developing ChatGPT-integrated chatbots. Additionally, the team implemented an SAP project for a European client.
+
+To ensure continuous employee training and internship programs, the company established a dedicated division: the CHI Education Office.<ref>{{cite web |title=About CHI Software |url=https://chisw.com/about/ |publisher=CHI Software}}</ref>
+
+In 2023, the company was included in the Global Outsourcing 100 list, which ranks the world's best outsourcing companies, as compiled by the International Association of Outsourcing Professionals (IAOP).<ref>{{cite web |date=2023-03-20 |title=CHI Software is among 17 Ukrainian companies included in the top 100 Global Outsourcing list 2023 |url=https://startupsmagazine.co.uk/article-chi-software-among-17-ukrainian-companies-included-top-100-global-outsourcing-list-2023 |publisher=Startups Magazine}}</ref>
+
+In 2024, the company decided to narrow the scope of its business and underwent a rebranding. The offices in Kyiv and Kobe were closed during this period.
+
+In 2025, CHI Software joined the Lviv IT Cluster<ref>{{cite web |date=2025-01-31 |title=CHI Software joins the Lviv IT Cluster |url=https://itcluster.lviv.ua/en/chi-software-joins-the-lviv-it-cluster/ |publisher=Lviv IT Cluster}}</ref> and was awarded the status of Microsoft Solutions Partner for Digital & App Innovation.<ref>{{cite web |title=About CHI Software |url=https://chisw.com/about/ |publisher=CHI Software}}</ref>
+
+== Social responsibility ==
+CHI Software cooperates with several Ukrainian universities, including Kharkiv National University of Radio Electronics, Lviv Polytechnic University, and Ukrainian Catholic University. The company conducts lectures and seminars for students and participates in the accreditation of educational programs in computer science and applied mathematics.<ref>{{cite web |title=CSR Report 2024–2025 |url=https://chisw.com/blog/csr-report-4/ |publisher=CHI Software}}</ref>
+
+Since 2013, CHI Software has run CHI IT Academy, a corporate educational program for students. By 2024–2025, the program had grown to nine courses with more than 130 enrolled students.<ref>{{cite web |title=Opening of CHI IT Academy |url=https://acit.kname.edu.ua/en/74-vidkrittya-chi-it-academy |publisher=O.M. Beketov National University of Urban Economy}}</ref>
+
+During the Russian invasion of Ukraine in 2022, the company donated over 100,000 UAH to the "Volunteers: From Adults to Children" charitable foundation that supports students forced to flee their homes.<ref>{{cite web |date=2023-01-09 |title=Corporate Social Responsibility Report 2022 |url=https://chisw.com/blog/csr-report-2/ |publisher=CHI Software}}</ref>
+
+== See also ==
+
+* [[Information technology in Ukraine]]
+* [[Software industry in Ukraine]]
+
+== References ==
+{{Reflist}}

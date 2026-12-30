@@ -1,0 +1,41 @@
+{{AfC submission|d|ns|u=~2026-67082-19|ns=118|decliner=EatingCarBatteries|declinets=20261230071227|ts=20261230070820}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>did't use AI I type the text by myself</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2026-67082-19|~2026-67082-19]] ([[User talk:~2026-67082-19|talk]]) 07:08, 30 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[Special:Contributions/~2026-67082-19|~2026-67082-19]] ([[User talk:~2026-67082-19|talk]]) 07:05, 30 December 2026 (UTC)}}
+
+----
+{{Short description|American short-form video hosting platform}}
+{{Draft topics|internet-culture|software|business-and-economics|technology}}
+{{AfC topic|product}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+{{Infobox website
+| name = Tangi
+| logo = Tangi logo.png
+| logo_alt = A rounded turquoise play-button icon containing a white lightning bolt above the lowercase wordmark "tangi"
+| logo_caption = 
+| website_type = [[Social networking service]], [[Online video platform|video sharing]]
+| language = English
+| website = {{URL|https://tangi.co}}
+| commercial = Yes
+| owner = [[Google]] ([[Area 120]], later [[Google Search]])
+| editor = Coco Mao ([[Area 120]])
+| headquarters = [[Mountain View, California]], U.S.
+| launched = {{Start date and age|2020|01|29}}
+| current_status = Defunct
+| dissolved = {{End date and age|2021|07|30}}
+}}
+'''Tangi''' (stylized as '''tangi''') was an American [[Short-form content|short-form]] [[Online video platform|video hosting platform]] which allowed users to create vertical how-to-videos up to 60 seconds long and post photo re-creations using its "Try it" feature it was owned by [[Google]]
+
+== History ==
+Tangi was developed in 2019 inside [[Area 120]], Google's internal incubator, by a team led by product manager Coco Mao. Its name combined the phrase "TeAch aNd GIve" with the word "tangible."
+
+The service launched publicly on January 29, 2020, on the web at <code>tangi.co</code> and on [[iOS]] via the [[App Store (Apple)|App Store]] as a free, ad-free platform for vertical how-to videos up to 60 seconds long. At debut, anyone could browse and post photo re-creations using its "Try It" feature, while video uploads were limited to approved creators via a waitlist. In June 2020, Google released an [[Android (operating system)|Android]] app on [[Google Play]].
+
+In October 2020, Tangi graduated from Area 120 and moved into [[Google Search]]. In July 2021, Google notified users of the upcoming shutdown and provided a temporary export tool at <code>tangi.co/download</code> so creators could save their uploaded videos and "Try It" submissions. Tangi closed on July 30, 2021, with its website, social accounts, and remaining user data removed.
+[[:Category:Discontinued Google services]]
+[[:Category:Defunct social networking services]]
+[[:Category:Defunct video hosting services]]
+[[:Category:Internet properties established in 2020]]
+[[:Category:Internet properties disestablished in 2021]]
