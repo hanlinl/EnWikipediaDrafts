@@ -1,0 +1,34 @@
+{{AI-generated|reason=[[Special:Diff/1394133413]]|date=December 2026}}
+{{AfC submission|d|ai|u=Novatrail.global|ns=118|decliner=TurquoiseGoose|declinets=20261230234938|reason2=corp|ts=20261230234502}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>The draft text from a research report and cited sources, following my instructions. I intend to add more details about how and where the content was generated.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Novatrail.global|Novatrail.global]] ([[User talk:Novatrail.global|talk]]) 23:45, 30 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:Novatrail.global|Novatrail.global]] ([[User talk:Novatrail.global|talk]]) 23:43, 30 December 2026 (UTC)}}
+
+----
+{{Short description|Indian defence and aerospace company}}
+{{Draft topics|internet-culture|software|technology}}
+{{AfC topic|org}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+[[File:Pranjal-Mishra-CEO.jpg|thumb|Pranjal Mishra, founder and CEO of NovaTrail]]
+
+Novatrail LLP is a limited liability partnership registered in Noida, Uttar Pradesh, India. It was incorporated on 25 July 2025; its designated partners are Pranjal Mishra and Ansh Sharma.<ref>{{Cite web |last=Check |first=The Company |date=2025-07-26 |title=Novatrail LLP - LLP Profile & Partners |url=https://www.thecompanycheck.com/company/novatrail-llp/ACQ-1252 |access-date=2026-12-30 |website=The Company Check |language=en-IN}}</ref>
+
+== History ==
+In 2024, before the LLP's incorporation, the IEEE Uttar Pradesh Section newsletter reproduced a Galgotias University poster on hydrogen as an internal combustion engine fuel credited to Pranjal Mishra.<ref>{{Cite web |date=2024 |title=IEEE UP Section Newsletter, Volume 8, Issue 3, p. 11 |url=https://www.ieeeup.org/img/news/IEEE-UP-Section-Newsletter-Vol-8-Issue-1-2024.pdf#page=11}}</ref>
+
+The StartinUP directory names Pranjal Mishra as founder and Ansh Sharma as director. It lists the Galgotias Incubation Centre for Research Innovation Start-up and Entrepreneurship as the venture's incubator and describes its stage as ideation.<ref name="www.startinup.up.gov.in-1">{{Cite web |title=StartinUp |url=https://www.startinup.up.gov.in/crm/Welcome/startup_user_details/6330646535656164323462666337323764613262343662653830666234363237643961623230633966656566366161353061636236633064366661333334393132366461656137613237393037323864643664366234346637383637383031326138343739666165306264343436316164363637323066386330366566313730526b38716564657561517a344d6349334462544539764b6c5a5748374c58385876617842326441544356383d |access-date=2026-12-30 |website=www.startinup.up.gov.in}}</ref> NovaTrail's website also identifies Mishra as its chief executive officer.<ref>{{Cite web |date=2026-03-18 |title=Pranjal Mishra, Founder & CEO of NovaTrail |url=https://novatrail.in/pranjal-mishra/ |access-date=2026-12-30 |website=novatrail.in |language=en-IN}}</ref>
+
+At Galgotias University's Investo Pitch 2026, Novatrail LLP was listed among the ventures announced for grant support of ₹1.5 lakh.<ref name="www.galgotiasuniversity.edu.in-1">{{Cite web |title=Investo Pitch 2026 Entrepreneurship Event - Galgotias |url=https://www.galgotiasuniversity.edu.in/p/Galgotias-Investo-Pitch-2026 |access-date=2026-12-30 |website=www.galgotiasuniversity.edu.in}}</ref><ref>{{Cite web |last=ten_hindi |date=2026-03-23 |title=गलगोटियास विश्वविद्यालय में ‘गलगोटियास इन्वेस्टो पिच 2026’ का आयोजन, 12 स्टार्टअप्स को मिला अनुदान |url=https://hindi.tennews.in/%E0%A4%97%E0%A4%B2%E0%A4%97%E0%A5%8B%E0%A4%9F%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%B8-%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2-28/ |access-date=2026-12-30 |website=टेन न्यूज हिंदी |language=en-US}}</ref> The event took place on 17–18 March 2026, and the university's list included 12 ventures.<ref name="www.galgotiasuniversity.edu.in-1" />
+
+== Technology ==
+[[File:NovaTrail-NT-C4X-render.png|thumb|Blender rendering of the NovaTrail NT-C4X aircraft in a synthetic scene]]
+
+According to NovaTrail, it is developing SP-24, a drone carrier for ground-penetrating radar surveys, and Charlie AI, software designed to flag possible underground cavities for field checks.<ref name="novatrail.in2026-1">{{Cite web |date=2026-12-30 |title=NovaTrail {{!}} SP-24 Drone Carrier & Subsurface Mapping AI |url=https://novatrail.in/ |access-date=2026-12-30 |website=novatrail.in |language=en-IN}}</ref> The company describes SP-24 as a hybrid carrier designed to fly to a site and move on the ground with the same sensor package. Charlie AI is described as onboard software designed to compare readings and mark areas for review on a local map without a network connection.<ref name="novatrail.in2026-1" />
+
+In its StartinUP listing, the venture describes a sensing platform combining ground-penetrating radar, ultra-wideband radar and seismic sensors with AI to analyze subsurface conditions. It also describes an autonomous, modular drone system under development.<ref name="www.startinup.up.gov.in-1" />
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}

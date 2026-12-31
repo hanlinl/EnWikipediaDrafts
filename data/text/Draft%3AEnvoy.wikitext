@@ -1,0 +1,112 @@
+{{AfC submission|d|ai|u=BlueLikeNorway|ns=118|decliner=TurquoiseGoose|declinets=20261230234842|ts=20261230234420}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I used ChatGPT to research publicly available third-party coverage of Envoy, evaluate sources, and format citations in Wikipedia wikitext. I am employed by Envoy as Head of Content and have disclosed my affiliation on my user page.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:BlueLikeNorway|BlueLikeNorway]] ([[User talk:BlueLikeNorway|talk]]) 23:44, 30 December 2026 (UTC)}}
+
+{{AfC comment|1=In accordance with the Wikimedia Foundation's [[wmf:Terms of Use/en#paid-contrib-disclosure|Terms of Use]], I disclose that I have been paid by my employer for my contributions to this article. <!--Comment automatically added by the Article Wizard--> [[User:BlueLikeNorway|BlueLikeNorway]] ([[User talk:BlueLikeNorway|talk]]) 23:30, 30 December 2026 (UTC)}}
+
+----
+{{Short description|American workplace and security software company}}
+{{Draft topics|software|north-america|technology}}
+{{AfC topic|other}}
+
+<!-- Important, do not remove anything above this line before article has been created. -->
+'''Envoy''' is an American software company that develops workplace management and physical security software. The company was founded in 2013 by Larry Gadea, a former software engineer at Google and Twitter, and is headquartered in San Francisco, California.<ref name="envoy01" /><ref name="envoy02" />
+
+Envoy initially developed an iPad-based visitor management system intended to replace paper sign-in books at workplaces. It later expanded into software for workplace operations, including deliveries, workplace access, space management, employee presence, emergency communications, and threat and incident management.<ref name="envoy01" /><ref name="envoy03" /><ref name="envoy08" /><ref name="envoy10" /><ref name="envoy15" />
+
+The company raised $111 million in Series C financing in 2022 at a valuation of $1.4 billion.<ref name="envoy06" /><ref name="envoy16" />
+
+== History ==
+
+=== Founding and visitor management ===
+Larry Gadea began developing Envoy in 2013 after working as a software engineer at Google and Twitter. The company's initial product was an iPad-based visitor registration system designed to replace paper sign-in books used in office lobbies.<ref name="envoy01" />
+
+Early versions of the software allowed organizations to register visitors, collect signatures on documents such as nondisclosure agreements, take photographs, print visitor badges, and notify employees when guests arrived.<ref name="envoy01" />
+
+Envoy raised $1.5 million in seed funding in 2014. Early investors included Marc Benioff, Adam D'Angelo, Jeremy Stoppelman, Alexis Ohanian, Garry Tan, and Tobi Lütke.<ref name="envoy01" />
+
+In June 2015, Envoy raised $15 million from Andreessen Horowitz. At the time, the company had approximately 15 employees and had surpassed 1,000 customers.<ref name="envoy02" />
+
+=== Expansion into workplace management ===
+Envoy began expanding beyond visitor registration in 2017 with the introduction of Envoy Deliveries, a product for managing packages delivered to workplaces. TechCrunch reported that more than 5,000 companies were using Envoy at the time and that its visitor management software had processed more than 15 million visitor arrivals.<ref name="envoy03" />
+
+Gadea described the company's broader ambition as creating an office operating system connecting functions such as visitor registration, deliveries, meeting-room booking, office maps, and door access.<ref name="envoy03" />
+
+In October 2018, Envoy raised $43 million in Series B financing led by Menlo Ventures, with participation from Initialized Capital and Andreessen Horowitz. The financing brought the company's total funding at the time to $59.5 million.<ref name="envoy04" />
+
+TechCrunch reported that Envoy's customer base spanned 72 countries and that the platform had processed more than 32 million visitor sign-ins by 2018.<ref name="envoy04" />
+
+=== COVID-19 pandemic and hybrid work ===
+During the COVID-19 pandemic, office closures reduced demand for Envoy's original visitor-management product. The company reduced staffing and expanded into tools for managing workplace access and hybrid work. In October 2020, it introduced Envoy Protect, which helped employers manage entry based on health screening and workplace capacity. It also developed desk-booking tools for employees working partly from home.<ref name="envoy05" /><ref name="envoy16" />
+
+In January 2022, Envoy raised $111 million in Series C financing led by Brookfield Growth. The financing valued the company at $1.4 billion. VentureBeat described Envoy at the time as having evolved from a reception sign-in system into a broader workplace management platform supporting desk and room booking, visitors, deliveries, and workplace access.<ref name="envoy06" /><ref name="envoy16" />
+
+In 2022, Envoy acquired workplace scheduling companies OfficeTogether and Worksphere as it expanded its hybrid workplace management capabilities. VentureBeat reported that the Worksphere acquisition followed Envoy's acquisition of OfficeTogether the previous month.<ref name="envoy07" />
+
+In September 2022, Envoy introduced Envoy Connect, a visitor management system for multi-tenant buildings designed to connect visitor information between tenants and building management or security systems.<ref name="envoy08" />
+
+=== Workplace analytics, security, and safety ===
+In 2023, Envoy introduced workplace occupancy analytics that combined data from access-control systems, Wi-Fi and other workplace systems to measure attendance and space utilization.<ref name="envoy09" /><ref name="envoy11" />
+
+In November 2023, Envoy introduced Emergency Notifications, extending its workplace presence data into emergency communications. Facilities Dive reported that the capability allowed organizations to communicate with employees based on workplace location through channels including text messages, push notifications, and email.<ref name="envoy10" />
+
+In 2024, the company added visitor identity verification and automated presence detection, and extended emergency notifications to visitors.<ref name="envoy11" />
+
+Envoy also introduced Virtual Front Desk in 2024, a tool for remotely managing reception and visitor access at locations without continuously staffed front desks.<ref name="envoy12" />
+
+=== Emergency Notifications and Envoy Response ===
+In 2025, Envoy expanded Emergency Notifications to include message acknowledgments, two-way safety check-ins and incident communication logs.<ref name="envoy13" />
+
+In October 2025, the company introduced Envoy Screens, a digital signage product with emergency messaging capabilities.<ref name="envoy14" />
+
+In August 2026, Envoy launched Envoy Response, expanding its emergency-management capabilities into threat intelligence and incident management. SiliconANGLE reported that Response combines information about who is physically present at workplaces with external threat information, emergency communications, and incident-management tools.<ref name="envoy15" /><ref name="envoy18" />
+
+Emergency Notifications, first introduced in 2023 and expanded over the following years, became part of the broader Envoy Response offering, connecting emergency communications with presence, threat intelligence, and incident response.<ref name="envoy10" /><ref name="envoy13" /><ref name="envoy15" /><ref name="envoy18" />
+
+In October 2026, Fast Company reported that the Minnesota Twins had adopted Envoy for deliveries and visitor registration in 2019 and began using its emergency communications system in 2025. The team participated in the beta testing of Envoy Response and used the system to notify employees about a nearby public-safety incident in 2026.<ref name="envoy18" />
+
+=== Visitor security and compliance ===
+In September 2026, Facilities Dive reported on the difficulty of connecting separate physical-security systems. The publication discussed Envoy alongside other security providers working to integrate information on identity, authorization, access and presence.<ref name="envoy17" />
+
+In November 2026, Envoy introduced Visitors Critical, a visitor-management tier intended for defense contractors, semiconductor fabrication facilities and other sites with heightened security requirements. SiliconANGLE reported that the offering combines identity verification, screening against denied-party and export-control lists, contractor qualification checks, policy-based approvals and records for audits.<ref name="envoy19" />
+
+In October 2026, Fast Company reported that, according to Envoy, 92 of the Fortune 500 companies used its software. Envoy reiterated the figure the following month.<ref name="envoy18" /><ref name="envoy19" />
+
+== Products ==
+Envoy develops software for visitor registration and screening, workplace reservations and occupancy analytics, remote reception, digital signage and emergency management. Its Response product combines threat intelligence, emergency communications and incident management with workplace presence data.<ref name="envoy01" /><ref name="envoy06" /><ref name="envoy09" /><ref name="envoy12" /><ref name="envoy14" /><ref name="envoy15" /><ref name="envoy19" />
+
+== See also ==
+
+* [[Visitor management]]
+* [[Workplace management]]
+* [[Physical security]]
+* [[Access control]]
+* [[Facility management]]
+
+== References ==
+{{reflist|refs=<ref name="envoy01">{{cite news |author=Alexia Tsotsis |title=Envoy Brings In $1.5 Million To Kill The Lobby Sign-In Book |url=https://techcrunch.com/2014/09/16/visitor-registration/ |work=TechCrunch |date=September 16, 2014}}</ref>
+<ref name="envoy02">{{cite news |author=Jon Russell |title=Envoy Lands $15M From Andreessen Horowitz To Digitize The Office |url=https://techcrunch.com/2015/06/23/envoy-15-million-a16z/ |work=TechCrunch |date=June 23, 2015}}</ref>
+<ref name="envoy03">{{cite news |author=Jon Russell |title=Envoy digitizes another inefficient office chore with new service for deliveries |url=https://techcrunch.com/2017/10/17/envoy-deliveries/ |work=TechCrunch |date=October 17, 2017}}</ref>
+<ref name="envoy04">{{cite news |author=Jon Russell |title=Envoy raises $43 million to digitize your office |url=https://techcrunch.com/2018/10/23/envoy-raises-43-million/ |work=TechCrunch |date=October 23, 2018}}</ref>
+<ref name="envoy05">{{cite news |author=Jordan Crook |title=Envoy launches Protect to help workers return to the office safely |url=https://techcrunch.com/2020/10/06/envoy-protect-workers-return-to-the-office/ |work=TechCrunch |date=October 6, 2020}}</ref>
+<ref name="envoy06">{{cite news |author=Paul Sawers |title=Workplace management platform Envoy nabs $111M to power the hybrid workforce |url=https://venturebeat.com/ai/workplace-management-platform-envoy-nabs-111m-to-power-the-hybrid-workforce |work=VentureBeat |date=January 11, 2022}}</ref>
+<ref name="envoy07">{{cite news |author=Kolawole Samuel Adebayo |title=Seeking to be hybrid work all-in-1 platform, Envoy acquires Worksphere |url=https://venturebeat.com/virtual/seeking-to-be-hybrid-work-all-in-1-platform-envoy-acquires-worksphere |work=VentureBeat |date=September 16, 2022}}</ref>
+<ref name="envoy08">{{cite news |author=Ron Miller |title=Envoy Connect brings automated visitor management to high-rise buildings |url=https://techcrunch.com/2022/09/21/envoy-connect-brings-automated-visitor-management-to-high-rise-buildings/ |work=TechCrunch |date=September 21, 2022}}</ref>
+<ref name="envoy09">{{cite news |author=Victor Dey |title=Envoy unveils workplace occupancy analytics solution to empower informed decision-making |url=https://venturebeat.com/ai/envoy-unveils-workplace-occupancy-analytics-solution-to-empower-informed-decision-making |work=VentureBeat |date=May 17, 2023}}</ref>
+<ref name="envoy10">{{cite news |author=Joe Burns |title=Envoy adds emergency notifications to combat hybrid work safety concerns |url=https://www.facilitiesdive.com/news/envoy-emergency-notifications-hybrid-safety-concerns/699882/ |work=Facilities Dive |date=November 15, 2023}}</ref>
+<ref name="envoy11">{{cite news |author=S.L. Fuller |title=Envoy rolls out 5 tools to bolster workplace safety as more employees return to office |url=https://www.facilitiesdive.com/news/envoy-hybrid-workplace-safety-return-to-office-occupancy-features/713023/ |work=Facilities Dive |date=April 12, 2024}}</ref>
+<ref name="envoy12">{{cite news |author=Benton Graham |title=Virtual front desk helps companies maintain remote and after-hours building entrances, Envoy says |url=https://www.facilitiesdive.com/news/envoy-virtual-front-desk-tool-companies-offices/724194/ |work=Facilities Dive |date=August 14, 2024}}</ref>
+<ref name="envoy13">{{cite news |author=Facility Executive Staff |title=Envoy Adds New Emergency Notifications Features |url=https://www.facilityexecutive.com/products-and-services/article/16540858/envoy-adds-new-emergency-notifications-features |work=Facility Executive |date=August 11, 2025}}</ref>
+<ref name="envoy14">{{cite news |author=Facility Executive Staff |title=Envoy Screens Brings Enterprise-Grade Safety & Compliance |url=https://www.facilityexecutive.com/products-and-services/product-news/article/16541026/envoy-screens-brings-enterprisegrade-safety-compliance |work=Facility Executive |date=November 3, 2025}}</ref>
+<ref name="envoy15">{{cite news |author=Kyt Dotson |title=Envoy launches Response to provide threat intelligence and incident management for businesses |url=https://siliconangle.com/2026/08/06/envoy-launches-response-provide-threat-intelligence-incident-management-businesses/ |work=SiliconANGLE |date=August 6, 2026}}</ref>
+<ref name="envoy16">{{cite news |author=Melia Robinson |title=Smart office startup Envoy was hit hard by the pandemic. But with a savvy pivot, business took off and it's now worth $1.4 billion. |url=https://www.businessinsider.com/envoy-pivot-in-pandemic-raise-series-c-funding-2022-1 |work=Business Insider |date=January 11, 2022}}</ref>
+<ref name="envoy17">{{cite news |author=Joe Burns |title=Many operators don’t know who’s in their building: Envoy |url=https://www.facilitiesdive.com/news/many-operators-dont-know-whos-in-their-building-envoy/831388/ |work=Facilities Dive |date=September 25, 2026}}</ref>
+<ref name="envoy18">{{cite news |author=Ada Carlston |title=How the Minnesota Twins kept fans safe during a recent nearby shooting |url=https://www.fastcompany.com/91622633/how-the-minnesota-twins-kept-fans-safe-during-a-recent-nearby-shooting |work=Fast Company |date=October 15, 2026}}</ref>
+<ref name="envoy19">{{cite news
+ |author=Duncan Riley
+ |title=Exclusive: Envoy targets defense contractors and semiconductor fabs with Visitors Critical
+ |url=https://siliconangle.com/2026/11/17/exclusive-envoy-targets-defense-contractors-and-semiconductor-fabs-with-visitors-critical/
+ |work=SiliconANGLE
+ |date=November 17, 2026
+}}</ref>
+</references>
