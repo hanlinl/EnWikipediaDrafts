@@ -1,0 +1,104 @@
+{{Short description|Software developer and entrepreneur}}
+{{Draft topics|internet-culture|software|technology}}
+{{AfC topic|blp}}
+{{AfC submission|||ts=20261231115802|u=KristiyanTsvetanov|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I am the subject of this biography. I used ChatGPT to research publicly available sources, draft and expand biographical content, organise references and select relevant images.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:KristiyanTsvetanov|KristiyanTsvetanov]] ([[User talk:KristiyanTsvetanov|talk]]) 11:58, 31 December 2026 (UTC)}}
+{{AfC submission|t||ts=20261231111702|u=KristiyanTsvetanov|ns=118|demo=}}{{AFC comment|1=In accordance with Wikipedia's [[Wikipedia:Conflict of interest|Conflict of interest guideline]], I disclose that I have a conflict of interest regarding the subject of this article. <!--Comment automatically added by the Article Wizard--> [[User:KristiyanTsvetanov|KristiyanTsvetanov]] ([[User talk:KristiyanTsvetanov|talk]]) 11:17, 31 December 2026 (UTC)}}
+
+----
+<!-- Important, do not remove anything above this line before article has been created. -->
+
+{{Use British English|date=December 2026}}
+{{Use dmy dates|date=December 2026}}
+{{Infobox person
+| name = Kristiyan Tsvetanov
+| occupation = Entrepreneur
+| years_active = 2022–present
+| website = {{URL|tsvtnv.com}}
+}}
+
+'''Kristiyan Tsvetanov''' is an [[Entrepreneurship|entrepreneur]] based in [[Birmingham]], England. He founded the web design studio Octelis and the email platform Warmerly. He also works as a platform engineer at WHY Hospitality.<ref name="about">{{cite web |url=https://tsvtnv.com/about |title=About and project timeline |website=Kristiyan Tsvetanov}}</ref><ref name="founder">{{cite web |url=https://warmerly.com/founder |title=Founder's account |website=Warmerly}}</ref><ref name="whypartner">{{cite web |url=https://whyhospitality.com/partners/warmerly |title=Warmerly partnership |website=WHY Hospitality}}</ref>
+
+In 2026 he founded NOVTAR, a British venture developing [[model rocket]]s and the computers that record their flights.<ref name="novtar">{{cite web |url=https://novtar.com/about/ |title=About NOVTAR |website=NOVTAR}}</ref>
+
+In the first issue of his newsletter, ''Launch Notes'', Tsvetanov reported that Warmerly's monthly recurring revenue had doubled in November 2026. He also described cutting the birch fins for Solace, NOVTAR's first rocket.<ref name="launchnotes">{{cite web |url=https://tsvtnv.com/p/warmerly-doubled-and-solace-got-fins |title=First issue |website=Launch Notes |date=30 November 2026}}</ref>
+
+He writes under the name tsvtnv, a shortened form of his surname with the vowels removed.<ref name="about" />
+
+== Selected milestones ==
+* '''2022''': He founded TsvWeb to design websites for small businesses.<ref name="octelisabout">{{cite web |url=https://octelis.com/about |title=Studio history |website=Octelis}}</ref>
+* '''2025''': The studio became Octelis. Work began on the booking app Vonlix.<ref name="about" />
+* '''26 May 2026''': Tsvetanov wrote the first code for Warmerly.<ref name="about" />
+* '''November–December 2026''': He started NOVTAR and released five software products.<ref name="about" />
+
+== Career ==
+[[File:Birmingham Skyline from Digbeth.jpg|thumb|Birmingham city centre from Digbeth, January 2023]]
+
+Tsvetanov began coding for clients in his teens. He named his first business, TsvWeb, after himself. Its first client was a medical aesthetics clinic in Birmingham.<ref name="founder" /><ref name="octelisabout" />
+
+=== TsvWeb and Octelis ===
+Tsvetanov offered a monthly subscription so businesses could spread the cost of a website. In 2023 the studio added [[search engine optimisation]] and online advertising.<ref name="octelisabout" /><ref name="octelisproduct">{{cite web |url=https://tsvtnv.com/products/octelis |title=Octelis |website=Kristiyan Tsvetanov}}</ref>
+
+He later recalled that prospective clients often opened a conversation by asking how to pronounce TsvWeb. In 2025 he changed the name to Octelis. Existing clients kept their websites and prices.<ref name="octelisproduct" />
+
+For the skincare retailer NexaSkinMed, Tsvetanov built an online shop with separate accounts for clinics and individual customers. Professionals could sign in to see trade prices and products reserved for their use.<ref>{{cite web |url=https://tsvtnv.com/work/nexaskinmed |title=NexaSkinMed |website=Kristiyan Tsvetanov}}</ref>
+
+=== WHY Hospitality ===
+At WHY Hospitality, Tsvetanov and founder Gareth Hazard worked on the company website. Tsvetanov set up hosting and enquiry forms, then added calculators for estimating a dish's profit and the cost of staff turnover.<ref name="whypartner" /><ref>{{cite web |url=https://tsvtnv.com/work/why-hospitality |title=WHY Hospitality |website=Kristiyan Tsvetanov}}</ref>
+
+He also worked on WHY HATS, a recruitment platform where applicants can describe their experience without a CV. Employers initially see a numbered profile. The applicant's name appears when they accept an interview.<ref name="whyhats">{{cite web |url=https://tsvtnv.com/products/whyhats |title=WHY HATS |website=Kristiyan Tsvetanov}}</ref>
+
+WHY HATS suggests interview questions for both sides. If a venue offers a taxi after a late shift, for example, a candidate can ask who books it and who pays.<ref name="whyhats" />
+
+== Software ==
+=== Early applications ===
+Tsvetanov began work on Vonlix in December 2025. It let salons and barbers take bookings without a monthly charge. Clients paid a fee when booking by card. The site later went offline.<ref name="about" /><ref>{{cite web |url=https://tsvtnv.com/products/vonlix |title=Vonlix |website=Kristiyan Tsvetanov}}</ref>
+
+In March 2026 he began developing The Revision Hub for [[GCSE]] and [[A-level (United Kingdom)|A-level]] students. By November he had narrowed its scope to A-level physics for the OCR A specification.<ref name="revisionhub">{{cite web |url=https://tsvtnv.com/products/the-revision-hub |title=The Revision Hub |website=Kristiyan Tsvetanov}}</ref>
+
+In one exercise, a student who chooses the right equation for electrical resistance but divides incorrectly keeps the method mark. The site shows where the second mark was lost. Tsvetanov later paused development to focus on Warmerly.<ref name="revisionhub" />
+
+In April 2026 Tsvetanov began Scribtly, a tool for freelancers to write scripts in a client's preferred style and send them for approval. He later discontinued the project.<ref name="about" /><ref>{{cite web |url=https://tsvtnv.com/products/scribtly |title=Scribtly |website=Kristiyan Tsvetanov}}</ref>
+
+=== Warmerly ===
+While looking for clients for Octelis, Tsvetanov found that emails from one of his domains were landing in [[Email spam|spam]] folders. He says it took weeks to recover. After studying reports from Google and Microsoft, he built a prototype and launched Warmerly in 2026.<ref name="founder" /><ref name="warmerlyproduct">{{cite web |url=https://tsvtnv.com/products/warmerly |title=Warmerly |website=Kristiyan Tsvetanov}}</ref>
+
+The dashboard separates delivery from inbox placement. A recipient's mail server may accept a message and still put it in spam. Warmerly uses test messages between participating mailboxes to estimate where mail arrives.<ref name="founder" /><ref>{{cite web |url=https://warmerly.com/help/dashboard-overview |title=Dashboard guide |website=Warmerly}}</ref>
+
+The software also lets businesses schedule follow-ups and stops a sequence when the recipient replies.<ref name="whypartner" />
+
+Early versions paused all activity when a mailbox ran into trouble. In September 2026 Tsvetanov changed the software to keep test exchanges running while it paused campaigns. He also added support for automated emails such as receipts.<ref name="warmerlyproduct" /><ref>{{cite web |url=https://warmerly.com/changelog |title=Release history |website=Warmerly}}</ref>
+
+=== Five products in five weeks ===
+As his businesses grew, Tsvetanov wanted to see which visitors became customers and manage support requests across several brands. He built tools for both tasks.<ref name="about" />
+
+* '''16 November 2026''': Holiday Pay Check compares [[Xero (company)|Xero]] payroll records with an estimate based on past earnings. Tsvetanov tested it on fictional employees, including one who regularly worked overtime.<ref>{{cite web |url=https://tsvtnv.com/products/holiday-pay |title=Holiday Pay Check |website=Kristiyan Tsvetanov}}</ref>
+* '''24 November 2026''': Nudge SEO groups search suggestions from Google, Bing and YouTube by topic. Its one-to-five scores estimate interest in a query. The search engines do not supply exact counts to the tool.<ref>{{cite web |url=https://tsvtnv.com/products/nudge-seo |title=Nudge SEO |website=Kristiyan Tsvetanov}}</ref>
+* '''1 December 2026''': Deskbaton gathers support messages for several brands in one inbox. It drafts replies and passes refund requests to a person.<ref name="deskbaton">{{cite web |url=https://tsvtnv.com/products/deskbaton |title=Deskbaton |website=Kristiyan Tsvetanov}}</ref>
+* '''2 December 2026''': UnlimitedSend provides email accounts and domains. Customers pay by monthly email volume, with a daily sending limit on each account.<ref>{{cite web |url=https://tsvtnv.com/products/unlimitedsend |title=UnlimitedSend |website=Kristiyan Tsvetanov}}</ref>
+* '''20 December 2026''': Revlantic links visits to [[Stripe, Inc.|Stripe]] payments using a code passed to the checkout. It counts payments that arrive without a code and records the source as unknown.<ref>{{cite web |url=https://tsvtnv.com/products/revlantic |title=Revlantic |website=Kristiyan Tsvetanov}}</ref>
+
+During a test on 3 December, Deskbaton sent a notification to a team member whose address doubled as a support inbox. It treated the notification as a new request and sent another. Tsvetanov broke the loop by labelling outgoing notices so the system could recognise and ignore them on arrival.<ref name="deskbaton" />
+
+== Model rocketry ==
+=== NOVTAR and Solace ===
+Tsvetanov started NOVTAR on 17 November 2026. Its first project was Solace, a model rocket with an onboard computer to log data during flight.<ref name="about" /><ref name="novtar" /><ref name="launchnotes" /> The planned rocket is 800 mm long.<ref name="launchnotes" /> Solace had yet to fly in December 2026.<ref>{{cite web |url=https://novtar.com/rockets/solace/ |title=Solace design and flight status |website=NOVTAR}}</ref>
+
+On 18 November, Tsvetanov tested his [[Laser cutting|laser cutter]] on plywood. The next day he cut three fins and a spare. When the body tubes arrived on 23 November, he measured them and revised the design to fit.<ref name="launchnotes" /><ref>{{cite web |url=https://tsvtnv.com/ |title=Project updates |website=Kristiyan Tsvetanov}}</ref>
+
+=== Flight computers ===
+Lodestar's design includes sensors to record motion and air pressure, a satellite navigation receiver and a radio. NOVTAR plans to use the simpler Lodestar Lite computer for its first flights.<ref name="lodestar">{{cite web |url=https://novtar.com/flight-computer/lodestar/ |title=Lodestar flight computer |website=NOVTAR}}</ref> The board was still at the design stage in December 2026.<ref name="lodestar" />
+
+By late November, readers could follow a simulated flight in a browser. Tsvetanov had yet to test the flight software on a physical board.<ref name="launchnotes" /><ref>{{cite web |url=https://novtar.com/journal/ |title=Project journal |website=NOVTAR}}</ref>
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://tsvtnv.com}}
+* [https://warmerly.com Warmerly]
+* [https://octelis.com Octelis]
+* [https://novtar.com NOVTAR]
+* [https://revlantic.com Revlantic]
+* [https://holidaypay.co.uk Holiday Pay Check]
+* [https://whyhospitality.com WHY Hospitality]
