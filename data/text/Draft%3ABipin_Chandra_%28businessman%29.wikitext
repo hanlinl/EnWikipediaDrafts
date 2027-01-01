@@ -1,0 +1,42 @@
+{{AfC submission|d|ai|u=Jaseel-Writes|ns=118|decliner=TurquoiseGoose|declinets=20270101103056|ts=20270101102307}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>In preparing this draft, I disclose that AI assistance was used as follows: We prepared the draft using independent news coverage, published reports, and factual details from the company's website. Claude (Anthropic) was used during the drafting process to help find and check sources, organize section structure, compare how sources covered his career and role at Esyasoft, and draft and refine wording for clarity and neutrality. All article prose, dates, figures, and citations were reviewed and verified against the cited sources through multiple editorial passes to remove promotional language and ensure accuracy. A single shareable chat transcript is not available, as the work took place across multiple working sessions.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Jaseel-Writes|Jaseel-Writes]] ([[User talk:Jaseel-Writes|talk]]) 10:23, 1 January 2027 (UTC)}}
+
+----
+{{Short description|Indian business executive}}
+{{Draft topics|biography|south-asia|stem}}
+{{AfC topic|blp}}
+
+{{Use dmy dates|date=November 2026}}
+{{Infobox person
+| name = Bipin Chandra
+| nationality = Indian
+| education = [[National Institute of Technology, Jamshedpur]] (mechanical engineering, 2002)
+| occupation = Business executive
+| known_for = Founding Esyasoft
+| title = Founder and group chief executive, Esyasoft
+}}
+'''Bipin Chandra''' is an Indian business executive. He founded the energy technology company Esyasoft in [[Bengaluru]] in 2014 and is its group chief executive.<ref name="gerns">{{cite press release |date=27 January 2025 |title=Recommended Cash Acquisition of Good Energy Group |publisher=Good Energy Group plc |url=https://goodenergy2018corp.q4web.com/ir-iframe/regulatory-news/regulatory-news-details/2025/Recommended-Cash-Acquisition-of-Good-Energy-Group/default.aspx |access-date=30 November 2026}}</ref><ref name="bio">{{cite web |title=Bipin Chandra – Founder and Group CEO |publisher=Esyasoft |url=https://esyasoft.com/bipin-chandra |access-date=30 November 2026}}</ref>
+
+== Early life and education ==
+Chandra studied mechanical engineering at the [[National Institute of Technology, Jamshedpur]], and graduated in 2002.<ref name="bio" />
+
+== Career ==
+According to his company biography, Chandra worked for [[Tech Mahindra]], [[IBM]] and [[HSBC]] before starting Esyasoft.<ref name="bio" />
+
+He founded Esyasoft in Bengaluru in 2014.<ref name="gerns" /> The company became part of the Abu Dhabi investment group [[International Holding Company]] in 2023.<ref name="gerns" /> Later that year Esyasoft formed a smart metering joint venture with India's [[Adani Energy Solutions]]. In an interview with ''BQ Prime'', Chandra said the partnership would help the company expand and support its decarbonisation aims.<ref name="bq">{{cite news |last=Aravindh |first=Sai |date=29 December 2023 |title=Adani, IHC Tie-Up To Boost India's Green, Digital Transformation, Say Top Executives |work=NDTV Profit |url=https://www.ndtvprofit.com/business/adani-ihc-tie-up-to-boost-indias-green-digital-transformation-say-top-executives-10032443 |access-date=30 November 2026}}</ref> When Esyasoft agreed to buy the British renewable electricity supplier [[Good Energy]] in January 2025, Chandra said the two businesses offered "highly complementary" services.<ref name="ind">{{cite news |last=Williams |first=Holly |date=27 January 2025 |title=Good Energy agrees £99.4m takeover by Dubai's Esyasoft |work=The Independent |url=https://www.independent.co.uk/news/business/good-energy-agrees-ps99-4m-takeover-by-dubai-s-esyasoft-b2686846.html |access-date=30 November 2026}}</ref>
+
+Chandra has represented the company in its work in Azerbaijan. In November 2024, during the [[2024 United Nations Climate Change Conference|COP29]] conference in Baku, he signed an agreement with [[SOCAR]] president Rovshan Najaf as chief executive of IntelliGrid, a joint venture between Esyasoft and Presight, to introduce a smart gas network management system.<ref name="report">{{cite news |date=11 November 2024 |title=SOCAR inks agreement with IntelliGrid to implement smart gas network management system |work=Report.az |url=https://report.az/en/energy/socar-inks-agreement-with-intelligrid-to-implement-smart-gas-network-management-system |access-date=30 November 2026}}</ref> In July 2025, together with Najaf and Azerigaz director-general Azer Mammadov, he officiated at the signing of the follow-on US$480&nbsp;million contract between Esyasoft and SOCAR's subsidiary Azerigaz.<ref name="ot">{{cite news |last=Sailo |first=Robert |date=18 July 2025 |title=Azerigaz and Esyasoft sign $480m Smart Gas Network contract |work=Offshore Technology |url=https://www.offshore-technology.com/news/azerigaz-and-esyasoft-sign-480m-smart-gas-network-contract/ |access-date=30 November 2026}}</ref>
+
+== Recognition ==
+In October 2026 the business magazine ''EDGE'' included Chandra in its list of Technology Power Players, in the energy, utilities and industrial technology category.<ref name="itp">{{cite web |last=Kaur |first=Pavneet |date=12 October 2026 |title=EDGE's Technology Power Players 2026 |work=ITP.net |url=https://www.itp.net/listing/edges-technology-power-players-2026 |access-date=30 November 2026}}</ref> In December 2026, ET Edge named him among the winners of its India's Impactful CEO 2026 awards, in the Impactful Unicorn CEO category.<ref name="etedge">{{cite web |title=Winners &#124; India's Impactful CEOs Awards 2026 |url=https://et-edge.com/conferences/indias-impactful-ceos/winner/ |publisher=ET Edge |access-date=1 January 2027}}</ref>
+
+== References ==
+{{reflist}}
+
+{{Draft categories|
+[[Category:Living people]]
+[[Category:Indian business executives]]
+[[Category:Indian company founders]]
+[[Category:National Institute of Technology, Jamshedpur alumni]]
+}}
