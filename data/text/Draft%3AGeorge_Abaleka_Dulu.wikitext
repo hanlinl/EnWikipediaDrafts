@@ -1,0 +1,55 @@
+{{AfC submission|d|ai|u=JiloDulu|ns=118|decliner=Gurkubondinn|declinets=20270101162827|ts=20270101161744}} <!-- Do not remove this line! -->
+{{AfC submission|d|dup|George Dulu|u=JiloDulu|ns=118|decliner=Dan arndt|declinets=20270101055214|small=yes|ts=20270101052105}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I requested Claude to assist me with creating a draft for the Judge who is a Kenyan Public Servant.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:JiloDulu|JiloDulu]] ([[User talk:JiloDulu|talk]]) 16:17, 1 January 2027 (UTC)}}
+
+----
+{{Short description|Kenyan Lawyer and High Court Judge}}
+{{AI-generated|reason=[[Special:Diff/1394392237]]|date=January 2027}}
+{{Draft topics|biography|africa}}
+{{AfC topic|blp}}
+
+<!-- Birth date, birthplace village and secondary school are deliberately omitted until a reliable published source is found (WP:BLP). Draft details to add once sourced: born 10 February 1955, Wema Village, Tana River County; attended Alliance High School. -->
+
+{{Infobox judge
+| name         = George Dulu
+| office       = Judge of the [[High Court of Kenya]]
+| appointed    = 2003
+| birth_place  = [[Tana River County]], Kenya
+| education    = [[University of Nairobi]] (LLB)<br>[[Kenya School of Law]] (PGD)<br>[[International Maritime Law Institute]] (LLM)
+| occupation   = Judge, lawyer
+}}
+
+'''George Abaleka Dulu''' is a Kenyan lawyer and judge who was appointed to the [[High Court of Kenya]] in 2003.<ref name="judiciary">{{cite web |url=https://judiciary.go.ke/?p=33460 |title=Hon. Justice George Abaleka Dulu |publisher=Judiciary of Kenya |date=20 May 2024 |access-date=31 December 2026}}</ref> Before joining the bench he worked as a state counsel and then as legal counsel and later Corporation Secretary of the [[Kenya Ports Authority]].<ref name="judiciary" /> He has served as a presiding judge of the High Court at Homa Bay<ref name="bt">{{cite news |url=https://businesstoday.co.ke/full-list-105-judges-moved-in-judiciary-reshuffle/ |title=Full list: 105 judges moved in judiciary reshuffle |work=Business Today Kenya |access-date=31 December 2026}}</ref> and Garissa.<ref name="garissa">{{cite web |url=https://judiciary.go.ke/?p=13027 |title=Garissa bids farewell to Justice Dulu |publisher=Judiciary of Kenya |date=22 March 2019 |access-date=31 December 2026}}</ref> In 2020 and 2021 he sat with Justices William Musyoka and James Wakiaga on the High Court bench that heard a petition by the [[Katiba Institute]] over the President's failure to appoint judges recommended by the [[Judicial Service Commission (Kenya)|Judicial Service Commission]], in which the court held that the President is not immune from civil and constitutional proceedings.<ref name="star-2020">{{cite news |url=https://www.the-star.co.ke/news/2020-12-18-uhuru-can-be-sued-if-he-violates-the-law-court-says |title=Uhuru can be sued if he violates the law, court says |work=The Star |date=18 December 2020 |access-date=31 December 2026}}</ref>
+
+== Early life and education ==
+Dulu was born in [[Tana River County]].<ref name="judiciary" /> He holds a Bachelor of Laws (LLB) degree from the [[University of Nairobi]] and a Postgraduate Diploma in Law from the [[Kenya School of Law]], and was admitted to the Bar in 1979.<ref name="judiciary" /> He is also a Certified Public Secretary (Kenya).<ref name="judiciary" /> He later completed a Master of Laws (LLM) in international maritime law at the [[International Maritime Law Institute]] in [[Malta]], where he is listed in the Class of 1991.<ref name="judiciary" /><ref>{{cite web |url=https://imli.org/?p=851 |title=Dulu, George M.A. |publisher=International Maritime Law Institute |access-date=31 December 2026}}</ref>
+
+== Legal career ==
+Dulu began his career as a State Counsel in the Attorney General's Office from 1979 to 1984.<ref name="judiciary" /> From 1984 to 2003 he worked in the legal department of the Kenya Ports Authority, rising to Corporation Secretary and Head of Legal Services.<ref name="judiciary" /> During this period he was a member of Kenya's delegations to meetings of the [[International Maritime Organization]], and served as assisting counsel to the Commission of Inquiry into the Bombolulu Girls' Secondary School fire tragedy.<ref name="judiciary" />
+
+== Judicial career ==
+Dulu was appointed a Judge of the High Court of Kenya in 2003.<ref name="judiciary" /> According to the Judiciary, he has served at the High Court stations of Eldoret, Nairobi, Machakos, Kakamega, Garissa, Kericho, Milimani, Makueni and Voi.<ref name="judiciary" /> In a reshuffle of 105 judges announced by Chief Justice [[Willy Mutunga]], he was named presiding judge at Homa Bay.<ref name="bt" /> He was deployed to Garissa in October 2014 as presiding judge and was later transferred to Kericho.<ref name="garissa" />
+
+=== Katiba Institute litigation on judicial appointments ===
+The Katiba Institute petitioned the High Court after President [[Uhuru Kenyatta]] declined to appoint all 41 judges whom the Judicial Service Commission had recommended in 2019.<ref name="allafrica-2020">{{cite news |url=https://allafrica.com/stories/202006220142.html |title=Kenya: Katiba Institute Seeks to Block Partial Appointment of Judges |work=allAfrica |date=22 June 2020 |access-date=31 December 2026}}</ref> The petition was heard by a bench of Justices Dulu, William Musyoka and James Wakiaga.<ref name="star-2021b">{{cite news |url=https://www.the-star.co.ke/news/2021-10-21-high-court-gives-uhuru-14-days-to-appoint-six-judges |title=High Court gives Uhuru 14 days to appoint six judges |work=The Star |date=21 October 2021 |access-date=31 December 2026}}</ref>
+
+'''Presidential immunity (December 2020).''' In a ruling reported in December 2020, the bench rejected an objection by the [[Attorney General of Kenya|Attorney General]] that the President could not be sued and the petition should be struck out. The judges held that the President's immunity from prosecution does not bar civil or constitutional cases that challenge the exercise of presidential power, while observing that such proceedings should be commenced through the Attorney General.<ref name="star-2020" /><ref>{{cite news |url=https://www.the-star.co.ke/news/2021-01-14-maraga-uhuru-should-be-impeached |title=Maraga: Uhuru should be impeached |work=The Star |date=14 January 2021 |access-date=31 December 2026}}</ref>
+
+'''Six omitted nominees (October 2021).''' After the President appointed 34 of the nominees in June 2021 and left out six, the bench ruled on 21 October 2021 that the President's power to appoint them had expired. It directed that the six would be deemed appointed if he did not act within 14 days, leaving the Chief Justice at liberty to swear them in.<ref name="star-2021b" /><ref name="allafrica-2021">{{cite news |url=https://allafrica.com/stories/202110220317.html |title=Kenya: Inside High Court Plan to Side-Step President Kenyatta |work=allAfrica |date=22 October 2021 |access-date=31 December 2026}}</ref><ref name="kbc1">{{cite news |url=https://www.kbc.co.ke/court-directs-president-kenyatta-to-appoint-six-omitted-judges/ |title=Court directs President Kenyatta to appoint six omitted judges |work=Kenya Broadcasting Corporation |date=October 2021 |access-date=31 December 2026}}</ref> The Court of Appeal later temporarily suspended the order after the President's lawyer challenged the judgment.<ref>{{cite news |url=https://www.kbc.co.ke/reprieve-for-uhuru-after-court-of-appeal-halts-appointment-of-judges/ |title=Reprieve for Uhuru after Court of Appeal halts appointment of judges |work=Kenya Broadcasting Corporation |date=2021 |access-date=31 December 2026}}</ref>
+
+=== Other notable rulings ===
+* '''Tax dispute (2010):''' Dulu declined to issue orders stopping the [[Kenya Revenue Authority]] from collecting about KSh 127 million in taxes that it claimed from Beta Healthcare International Limited.<ref>{{cite news |url=https://allafrica.com/stories/201004071175.html |title=Kenya: KRA Free to Demand Tax From Firm |work=The Nation (Nairobi), via allAfrica |date=7 April 2010 |access-date=31 December 2026}}</ref>
+* '''Garissa human rights case:''' Sitting at Garissa, he ruled in favour of four of seven petitioners who sued the State over alleged torture and cruelty by soldiers of the [[Kenya Defence Forces]], ordering compensation.<ref>{{cite news |url=https://nation.africa/kenya/counties/garissa/justice-at-last-for-victims-of-kdf-brutality-in-garissa-1236628 |title=Justice at last for victims of KDF brutality in Garissa |work=Daily Nation |access-date=31 December 2026}}</ref>
+* '''Sub-county headquarters dispute (2020):''' At Kericho, he declined to determine the location of the Soin/Sigowet constituency sub-county headquarters, holding that the decision belonged to the Executive and that the court's intervention would contradict the separation of powers and the requirement of public participation.<ref>{{cite news |url=https://www.standardmedia.co.ke/rift-valley/article/2001371115/court-declines-to-be-drawn-into-headquarters-row |title=Court declines to be drawn into headquarters row |last=Tanui |first=Nikko |work=The Standard |date=13 May 2020 |access-date=31 December 2026}}</ref>
+* '''Wajir governor election petition:''' He allowed an application to amend an election petition challenging the election of Wajir Governor Ahmed Abdullahi, rejecting an objection that the application was time-barred.<ref>{{cite news |url=https://nation.africa/kenya/counties/wajir/petitioner-adan-mohamed-wins-round-one-in-wajir-governor-election-case-4088688 |title=Petitioner Adan Mohamed wins round one in Wajir governor election case |work=Daily Nation |access-date=31 December 2026}}</ref>
+
+== References ==
+{{reflist}}
+
+[[:Category:Living people]]
+[[:Category:Kenyan judges]]
+[[:Category:High Court of Kenya judges]]
+[[:Category:University of Nairobi alumni]]
+[[:Category:Kenya School of Law alumni]]
+[[:Category:People from Tana River County]]
