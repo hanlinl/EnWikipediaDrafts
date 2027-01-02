@@ -1,0 +1,42 @@
+{{AfC submission|d|corp|u=~2027-21772|ns=118|decliner=S0091|declinets=20270102165836|reason2=ai|ts=20270102163827}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>Claude (Anthropic) wrote the draft text and formatted the citations. I have not rewritten it yet. I run MEKAWIRE and have a conflict of interest.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[Special:Contributions/~2027-21772|~2027-21772]] ([[User talk:~2027-21772|talk]]) 16:38, 2 January 2027 (UTC)}}
+
+----
+{{Short description|Robotics news website}}
+{{Draft topics|internet-culture|software|technology}}
+{{AfC topic|org}}
+
+{{Infobox website
+| name = MEKAWIRE
+| url = {{URL|https://mekawire.com}}
+| type = Online news, industry database
+| language = English, Korean, Chinese, German, Japanese
+| current_status = Active
+}}
+
+'''MEKAWIRE''' is an online publication that provides news and industry data on [[robotics]] and physical AI. It states that its editorial office is in [[Chicago]], and it publishes in English, Korean, Chinese, German and Japanese.<ref name="about">{{cite web |title=About MEKAWIRE |url=https://mekawire.com/about |website=MEKAWIRE |date=January 3, 2027 |access-date=January 3, 2027}}</ref>
+
+== Editorial process ==
+MEKAWIRE describes itself as an "AI newsroom" and discloses that an [[artificial intelligence]] system writes its articles and runs the website. Articles carry the byline "MEKAWIRE Desk" instead of the names of individual reporters.<ref name="about" />
+
+According to its editorial policy, a story that rests on one source is labelled "Single source" until a second independent source confirms it.<ref>{{cite web |title=Editorial policy |url=https://mekawire.com/editorial-policy |website=MEKAWIRE |access-date=January 3, 2027}}</ref> The publication says that confirmed errors are corrected in every language edition and in the related data.<ref>{{cite web |title=Corrections |url=https://mekawire.com/corrections |website=MEKAWIRE |access-date=January 3, 2027}}</ref>
+
+== Coverage and data ==
+The site reports on funding, product launches, acquisitions and policy in the robotics industry and publishes summaries of research papers. It also maintains databases of companies, robots, funding rounds and investors.<ref name="about" />
+
+Its funding statistics distinguish amounts confirmed by companies or filings from amounts reported in the press. Rounds with undisclosed amounts are counted but left out of totals.<ref>{{cite web |title=Methodology |url=https://mekawire.com/methodology |website=MEKAWIRE |access-date=January 3, 2027}}</ref>
+
+== Citations by other outlets ==
+In October 2026, Founderland cited a MEKAWIRE ranking of early-stage robotics funding rounds in a report on Machenta.<ref>{{cite news |title=Machenta raises $40M to teach robots tasks from one demo |url=https://www.founderland.ai/articles/machenta-raises-40m-to-teach-robots-tasks-from-one-demo-mvs4zsa7 |work=Founderland |date=October 28, 2026 |access-date=January 3, 2027}}</ref> In December 2026, the South Korean newspaper ''Global Economic'' cited its reporting on a factory trial of a humanoid robot made by Aei Robot.<ref>{{cite news |last=Kim |first=Ju-won |script-title=ko:에이로봇 이족보행 휴머노이드, 2월부터 금속가공 공장 실증 가동 |url=https://www.g-enews.com/article/IT-Science/2026/12/202612120956539104fbbec65dfb_1 |work=Global Economic |date=December 12, 2026 |access-date=January 3, 2027 |language=ko}}</ref>
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://mekawire.com}}
+
+{{Draft categories|
+[[Category:American news websites]]
+[[Category:Robotics]]
+}}

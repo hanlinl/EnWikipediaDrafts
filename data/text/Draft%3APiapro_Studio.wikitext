@@ -1,0 +1,51 @@
+{{Short description|Singing voice synthesis software}}
+{{Draft topics|internet-culture|software|technology}}
+{{AfC topic|other}}
+{{AfC submission|||ts=20270102100504|u=Lakdlsnd78|ns=2}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I wrote all the text myself and did not use an LLM to generate the article. The previous ITmedia links were dead, which caused the confusion. I have removed them and replaced all citations with verified working independent sources (BARKS and DTM Station).</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Lakdlsnd78|Lakdlsnd78]] ([[User talk:Lakdlsnd78|talk]]) 10:05, 2 January 2027 (UTC)}}
+{{AfC submission|d|v|u=Lakdlsnd78|ns=2|decliner=DoubleGrazing|declinets=20270102091212|reason2=ai|ts=20270102085716}} <!-- Do not remove this line! -->
+{{AfC submission|d|blank|u=Lakdlsnd78|ns=2|decliner=A.Classical-Futurist|declinets=20270102014112|small=yes|ts=20270102012136}} <!-- Do not remove this line! -->
+
+{{AfC comment|1=Sources appear to be hallucinations? [[User:DoubleGrazing|DoubleGrazing]] ([[User talk:DoubleGrazing|talk]]) 09:12, 2 January 2027 (UTC)}}
+
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>I wrote the sentences myself and used translation and spell-check tools to verify English grammar, as I am still learning English.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Lakdlsnd78|Lakdlsnd78]] ([[User talk:Lakdlsnd78|talk]]) 08:57, 2 January 2027 (UTC)}}
+
+----
+
+
+<!-- EDIT BELOW THIS LINE -->
+{{Infobox software
+| name                   = Piapro Studio
+| developer              = [[Crypton Future Media]]
+| released               = {{Start date and age|2013|02|15}}
+| latest_release_version = Piapro Studio NT2
+| latest_release_date    = {{Start date and age|2025|03|18}}
+| operating_system       = [[Microsoft Windows]], [[macOS]]
+| license                = Proprietary
+| website                = {{URL|https://piaprostudio.com}}
+}}
+
+'''Piapro Studio''' ({{nihongo2|ピアプロスタジオ}}) is singing voice synthesis software developed by Crypton Future Media for Windows and macOS.<ref name="DTMKaito">{{cite web |title=KAITO V3がいよいよ登場、新エディタ、Piapro Studioを使ってみた！ |url=https://dtmstation.com/archives/51841784.html|website=DTM Station |language=ja |date=13 February 2013 |access-date=2 January 2027}}</ref>
+
+== History ==
+Piapro Studio was released on February 15, 2013, along with the KAITO V3 voicebank package.<ref name="BarksKaito">{{cite web |title=クリプトンからボーカロイド「KAITO V3」登場、3種類の日本語＆英語DBを収録 |url=https://barks.jp/news/691468/|website=BARKS |language=ja |date=3 March 2013 |access-date=2 January 2027}}</ref> It initially used Yamaha's Vocaloid engine.<ref name="DTMKaito"/> The prototype version of Piapro Studio NT was released in June 2020, and the full version, along with Hatsune Miku NT, was released on November 27, 2020.<ref name="DTMNTVer2">{{cite web |title=初音ミク NTバージョン2がリリース |url=https://www.dtmstation.com/archives/70423.html |website=DTM Station |language=ja |date=19 March 2025 |access-date=2 January 2027}}</ref>This release marked the transition to Crypton Future Media's proprietary "NT" (New Type) synthesis engine.<ref name="ITmediaNTRelease"/> Piapro Studio NT2 was released in early access in October 2024, and the full version, along with Hatsune Miku NT (Ver.2), was released on March 18, 2025.<ref name="DTMNT2">{{cite web |title=Piapro Studio NT2とVOCALOID 6のデータ相互互換が11月19日に実現。鏡音リン・レンNTリリースを機に加速するNTプロジェクト |url=https://dtmstation.com/archives/74903.html|website=DTM Station |language=ja |date=1 December 2025 |access-date=2 January 2027}}</ref> Additionally, the Kagamine Rin/Len NT voicebanks were released on November 13, 2025.<ref name="DTMNT2"/>
+
+== Features ==
+* '''DAW integration and standalone mode:''' Older versions worked as plugins (VSTi / Audio Units) within digital audio workstations (DAWs).<ref name="BarksKaito"/> Piapro Studio NT and NT2 versions work as both plugins (VST3 / Audio Units) and standalone applications.<ref name="ITmediaNTRelease"/>
+* '''Voice editing and effectors:''' NT and NT2 versions include built-in effects such as Voice Drive and Voice Voltage to alter voice character.<ref name="DTMNTVer2"/>
+* '''Voicebank compatibility:''' Older versions load Vocaloid 2, Vocaloid 3, and Vocaloid 4 voicebanks, while the NT and NT2 versions work with Crypton's NT voicebanks.<ref name="DTMKaito"/><ref name="DTMNT2"/>
+
+== See also ==
+* [[Vocaloid]]
+* [[Hatsune Miku]]
+* [[Crypton Future Media]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://piaprostudio.com}}
+
+[[:Category:Crypton Future Media]]
+[[:Category:Singing synthesis]]
+[[:Category:Vocaloid]]
