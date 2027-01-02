@@ -1,0 +1,33 @@
+{{Short description|Approach to industrial production}}
+{{Draft topics|business-and-economics|stem}}
+{{AfC topic|stem}}
+{{AfC submission|||ts=20270102090044|u=Rachitty|ns=118}}
+{{AfC comment|1=In preparing this draft, I disclose that AI assistance was used as follows: <nowiki>AI assistance included preparing an earlier reference draft from supplied material. The contributor personally rewrote the text. AI then compared versions, selected and shortened passages, made copyedits, researched sources, formatted citations and images, and entered the draft for review. This is a summary because the conversation also contains unrelated private material.</nowiki> <!--Comment automatically added by the Submission Wizard--> [[User:Rachitty|Rachitty]] ([[User talk:Rachitty|talk]]) 09:00, 2 January 2027 (UTC)}}
+{{AfC submission|T}}
+'''Regenerative manufacturing''' aims to enhance both the environmental and social aspects of manufacturing. Concepts relating to [[regenerative design]], [[industrial ecology]], a [[circular economy]] and ‘living’ systems are incorporated within regenerative manufacturing. Supporters of regenerative manufacturing suggest that manufacturing organisations can help to restore and regenerate the environment and re-establish resources whilst providing products and services.<ref name="brazil">{{cite journal |title=Sustainability transition of production systems: A longitudinal study investigating regenerative manufacturing attributes |author1=Thayse Andreza de Medeiros Costa |author2=Sofia Vitoria Cavalcante de Pontes |author3=Ivan Bolis |author4=Sandra Naomi Morioka |journal=Procedia CIRP |volume=140 |pages=851–856 |year=2026 |doi=10.1016/j.procir.2026.05.143}}</ref><ref name="models">{{cite journal |title=Towards regenerative business models: A necessary shift? |author1=Jan Konietzko |author2=Ankita Das |author3=Nancy Bocken |journal=Sustainable Production and Consumption |volume=38 |pages=372–388 |year=2023 |doi=10.1016/j.spc.2023.04.014}}</ref>
+
+== Features ==
+Four key features of regenerative manufacturing were recognised in a 2026 paper in ''Procedia CIRP'' following an analysis of previous work and an investigation of manufacturing systems in Brazil. These features related to linking with natural systems, achieving material circularity, social justice and production ethics, and learning and adaptation.<ref name="brazil" />
+
+Regenerative manufacturing also analyses the social and economic aspects of manufacturing. Factors analysed include working practices and staff involvement, relationships with suppliers and access to information, as well as the distribution of benefits along supply chains.<ref name="models" /><ref name="brazil" />
+
+Manufacturing organisations work within an ever-changing environment, as well as within an evolving economy. Regenerative manufacturing emphasises an organisation’s ability to learn and adapt in response to these changes. Organisations may analyse environmental information and obtain information from staff and suppliers. They can then alter their manufacturing practices as required.<ref name="brazil" />
+
+== Other approaches ==
+=== Circular economy ===
+The circular economy focuses on re-using, repairing and re-fabricating, as well as recycling products and components and materials to prolong their use. Many of these practices are incorporated within regenerative manufacturing. However, regenerative manufacturing also analyses the environmental and social aspects of the flow of materials.<ref name="models" />
+
+=== Industrial ecology ===
+[[File:Kalundborg industrial symbiosis diagram.jpg|thumb|alt=Diagram of resource exchanges between organisations in Kalundborg.|Materials and energy are shared between organisations in Kalundborg, Denmark.]]
+One example of industrial ecology in practice is [[industrial symbiosis]], whereby organisations share resources (for example, water and energy) and industrial by-products. The Kalundborg industrial area in Denmark is a well-known example of industrial symbiosis. Organisations based there have developed ways of sharing resources – including water and steam. A 2006 paper published in the ''Journal of Industrial Ecology'' analysed the economic and environmental impacts of resource sharing at Kalundborg. Different environmental benefits were found to be associated with different ways of sharing resources.<ref name="denmark">{{cite journal |title=Industrial Symbiosis in Kalundborg, Denmark: A Quantitative Assessment of Economic and Environmental Aspects |author=Noel Brings Jacobsen |journal=Journal of Industrial Ecology |volume=10 |issue=1–2 |pages=239–255 |year=2006 |doi=10.1162/108819806775545411}}</ref>
+
+== Research ==
+A 2026 study analysed regenerative manufacturing features within production systems in Brazil. A ‘multi-level’ approach was used to analyse links between emerging technologies and existing manufacturing practices, as well as broader economic and institutional factors.<ref name="brazil" />
+
+Regenerative manufacturing has also been analysed in relation to digitalisation and artificial intelligence, as well as product design within manufacturing. Industry research on manufacturing organisations in Southeast Asia has analysed the use of ‘digital twins’ and modular manufacturing, as well as computer-based modelling, to enhance organisations’ use of resources and planning of manufacturing.<ref name="edb">{{cite web |title=Regenerative manufacturing: Unlocking growth in Southeast Asia through design and AI |website=Singapore Economic Development Board |url=https://www.edb.gov.sg/en/business-insights/insights/regenerative-manufacturing-unlocking-growth-in-southeast-asia-through-design-and-ai.html}}</ref>
+
+== Challenges ==
+Regenerative manufacturing is still developing and different definitions and understandings of regenerative manufacturing exist within both academia and industry. Researchers have identified challenges associated with distinguishing regenerative business practices from both sustainable and circular economy practices. Developing agreed definitions and analysing and quantifying the outcomes of regenerative practices are areas of current research.<ref name="models" /><ref name="brazil" />
+
+== References ==
+{{reflist}}
